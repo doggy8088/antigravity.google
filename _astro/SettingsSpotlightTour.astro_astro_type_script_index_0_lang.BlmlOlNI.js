@@ -1,0 +1,1 @@
+import{t as e}from"./getting-started-options-controller.DuNtCn-i.js";e();
