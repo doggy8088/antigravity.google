@@ -27,7 +27,7 @@ Brightleaf Q3 上市就緒簡報導覽：在 Knowledge Work 版面配置中開�
 | **Antigravity 介面** | [Antigravity 應用程式](/download) （建議使用最新版本） |
 | **練習檔案** | [brightleaf-q3-packet.zip](/assets/docs/learn/brightleaf-q3-packet.zip) （45 KB，4 份用於範例上市審查的虛構檔案，沒有機密內容） |
 | **外掛程式** | 選用：
-**選項 A（Google Workspace）**：新增 [Google 文件](/docs/marketplace/?plugin=gdocs#browse-marketplace-plugins) 和 [Gmail](/docs/marketplace/?plugin=gmail#browse-marketplace-plugins) 外掛程式，來自 **外掛程式** > **市集** ，位於左側邊欄（標示為 **自訂項目** 在較早的 2.x 版本中）。
+**選項 A（Google Workspace）**：新增 [Google 文件](/docs/marketplace/?plugin=gdocs#browse-marketplace-plugins) 和 [Gmail](/docs/marketplace/?plugin=gmail#browse-marketplace-plugins) 外掛程式，來自 **外掛程式** > **市集** 在左側邊欄中。
 **選項 B（無外掛程式）**：在步驟 4 使用內建 PDF 匯出。 |
 
 ## 您將製作什麼
@@ -240,7 +240,7 @@ Read the files in this folder and draft a one-page <document type, such as proje
 
 | 症狀 | 發生了什麼事以及如何修復 |
 | --- | --- |
-| 側邊面板檔案樹顯示 **工作區** 而非 **資料夾**，或 **介面版面配置** 在「設定」中缺失 | The **知識工作** 版面配置可在個人 Google 帳戶上使用（`v2.30.0+`）。企業與 Gemini Enterprise 帳戶使用 **軟體工程** 版面配置。本導覽的每個步驟運作方式相同；請使用 **工作區** 在本指南提到 **資料夾**. |
+| 側邊面板檔案樹顯示 **工作區** 而非 **資料夾**，或 **介面版面配置** 在「設定」中缺失 | The **知識工作** 版面配置可在個人 Google 帳戶使用。企業與 Gemini Enterprise 帳戶使用 **軟體工程** 版面配置。本導覽的每個步驟運作方式相同；請使用 **工作區** 在本指南提到 **資料夾**. |
 | 聊天拒絕大型 ZIP 封存檔或一批檔案 | 聊天附件有大小和檔案數量限制。將封存檔解壓縮到一般本機資料夾（使用例如 `Documents\ProjectName` 這樣的短路徑，在 Windows 上避免檔名長度限制），並從 Home 訊息方塊底部的專案選單連接它（**新專案** > **新增資料夾**). |
 | 你的新訊息位於 **已排入佇列的訊息** 之下，且 Antigravity 沒有回覆 | 查看訊息方塊上方是否有開啟的核准卡片等待你的答覆，然後核准、拒絕或略過它。如果提示詞顯示不熟悉的技術名稱，或要求讀取你未預期的敏感設定或密碼檔案，請拒絕它，並先要求 Antigravity 解釋它需要什麼。 |
 | Google Workspace 外掛程式要求你再次登入，或登入停滯 | 每個 Google Workspace 外掛程式都與你的主要 Antigravity 登入分開連接。開啟 **外掛程式** > **已安裝** 檢查或重新連接外掛程式，或直接切換到 **選項 B** （內建 PDF 匯出），讓你的工作不受阻礙。 |
@@ -261,7 +261,7 @@ Read the files in this folder and draft a one-page <document type, such as proje
 工作流程擴充 Antigravity將可重複的例行工作轉成已儲存的技能、連接 Marketplace 外掛程式，並與團隊分享設定。
 
 上一個
-3D pop-out 海報工作室
+Knowledge Work 入門指南
 
 下一步
 互動式季度檢討 hub

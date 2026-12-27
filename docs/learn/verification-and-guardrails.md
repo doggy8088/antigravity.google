@@ -53,14 +53,14 @@ AI 模型可能會寫出看似合理、卻在執行時出錯、遺漏邊界案�
 - **權限（`Deny > Ask > Allow`)**：控制檔案存取 （`read_file`, `write_file`）、Shell 命令 （`command`）、網頁 URL （`read_url`, `execute_url`, `download_url`），以及 MCP 工具 （`mcp`）。相互衝突的規則 一律依優先順序評估： **拒絕 > 詢問 > 允許**。請參閱 [權限](/docs/permissions).
 - **終端機沙箱**：在 OS 層級隔離 Shell 命令 （Linux 命名空間、macOS `sandbox-exec`，以及 Windows 11 24H2 以上版本上的 Windows 處理程序安全性環境）。對外網路存取為 **預設為封鎖** （僅 `read_url` 網域已列入允許清單），以及敏感檔案，例如 `~/.ssh` 和 `.env` 遭到封鎖。請參閱 [終端機沙箱](/docs/sandbox).
 - **生命週期掛鉤**：以下位置中的確定性 Shell 指令碼 `.agents/hooks.json` 或 `~/.gemini/config/hooks.json` (`PreToolUse`, `PostToolUse`）。與提示詞 指示不同，掛鉤每次都會執行，可封鎖不安全的命令或自動執行 Linter。請參閱 [掛鉤](/docs/hooks).
-- **計畫核准（[產出物審查](/docs/artifact-review))**：控制項 **計畫審查政策** (**一律詢問** vs. **一律繼續**） 用於 實作計畫。呼叫 [`/plan`](/docs/plan) 在程式碼編輯開始前，一律會暫停以取得您的 核准。
+- **計畫核准（[計畫檢閱政策](/docs/implementation-plan#plan-review-policy))**：控制項 **計畫審查政策** (**一律詢問** vs. **一律繼續**） 用於 實作計畫。呼叫 [`/plan`](/docs/plan) 在程式碼編輯開始前，一律會暫停以取得您的 核准。
 - **Diff 檢閱 ([審查變更](/docs/review-changes))**：逐檔檢查 Git 差異， 為代理留下行內行註解，暫存或捨棄 檔案，滿意後再提交。
 
 ### 依介面區分的防護措施
 
 標題為「依介面區分的防護機制」的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-431)[Antigravity CLICLI](#tab-panel-432)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1) **權限預設集**：選擇 **要求審查**, **自動**，或 **Turbo** (`v2.39.0+`；較早版本有獨立的 **預設** 列）。 **要求 審查** 在可用時於沙箱中執行指令，並在外部執行前詢問（若沙箱不可用，則在 每個指令前詢問）。 **自動** 會自動檢查安全的主機指令（`v2.23.0+` macOS/Linux， `v2.26.0+` Windows、個人帳號）。在以下位置切換預設集 **設定**，依專案而定，或 從訊息方塊。 **內建瀏覽器防護措施**: 在個人 Google 帳戶、Google Workspace 隨用隨付、Gemini Team 與 Gemini Enterprise 方案上（具 **瀏覽器存取** 已啟用），以及已連線的 Google Cloud 隨用隨付 專案，內建瀏覽器會隔離 `localhost` 依連接埠並遮罩登入 或付款畫面。檔案上傳（與 `data:`/`blob:` 下載）需要 一次性核准，而標準檔案下載會依網域提示，除非由以下方式允許 **瀏覽器操作規則** 或 **Turbo**. 免費層級或未受管理的 Google Workspace 帳戶使用 `/browser` 搭配本機 Chrome（`v144+`). **審查窗格**: 開啟 **審查** 來自 **總覽** (Cmd + Option + O 或 Ctrl + Alt + O）。檢查 **未提交**, **分支**，或 **代理編輯** 差異 並傳送行內留言。 Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2) **執行模式**：按下 Shift + Tab 在兩者之間循環切換 `default`, `accept-edits`, `auto`，與 `plan`. `auto` 自以下版本起為預設值 `v1.5.7` （如有提供），並自動啟用沙箱。在外部 `auto` 模式，請使用以下方式啟用沙箱 `agy --sandbox` 或 `"enableTerminalSandbox": true`. **瀏覽器檢查**：執行 [`/browser`](/docs/commands/browser) 針對本機 Google Chrome（`v144+`） 且已啟用遠端偵錯。 **互動式差異檢視器**：執行 [`/diff`](/docs/cli/commands/diff) 檢查 **所有變更**, **每輪**，與 **提交樹** 檢視。按下 c 於任何一行，以為您的下一個提示詞附加意見回饋。
+[Antigravity 應用程式應用程式](#tab-panel-445)[Antigravity CLICLI](#tab-panel-446)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1) **權限預設集**：選擇 **要求審查**, **自動**，或 **Turbo**. **要求審查** 在可用時於沙箱中執行指令，並在沙箱外 詢問（或若沙箱不可用，則在每道指令前詢問）。 **自動** 在符合資格的帳戶上自動檢查安全的 host 指令。在以下位置切換 預設 **設定**，每個專案，或從訊息方塊。 **內建瀏覽器防護措施**: 在個人 Google 帳戶、Google Workspace 隨用隨付、Gemini Team 與 Gemini Enterprise 方案上（具 **瀏覽器存取** 已啟用），以及已連線的 Google Cloud 隨用隨付 專案，內建瀏覽器會隔離 `localhost` 依連接埠並遮罩登入 或付款畫面。檔案上傳（與 `data:`/`blob:` 下載）需要 一次性核准，而標準檔案下載會依網域提示，除非由以下方式允許 **瀏覽器操作規則** 或 **Turbo**. 免費層級或未受管理的 Google Workspace 帳戶使用 `/browser` 搭配本機 Chrome（`v144+`). **審查窗格**: 開啟 **審查** 來自 **總覽** (Cmd + Option + O 或 Ctrl + Alt + O）。檢查 **未提交**, **分支**，或 **代理編輯** 差異 並傳送行內留言。 Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2) **執行模式**：按下 Shift + Tab 在兩者之間循環切換 `default`, `accept-edits`, `auto`，與 `plan`. `auto` 是在可用處的預設值， 並自動啟用沙箱。在以下之外 `auto` 模式，請使用以下方式啟用沙箱 `agy --sandbox` 或 `"enableTerminalSandbox": true`. **瀏覽器檢查**：執行 [`/browser`](/docs/commands/browser) 針對本機 Google Chrome（`v144+`） 且已啟用遠端偵錯。 **互動式差異檢視器**：執行 [`/diff`](/docs/cli/commands/diff) 檢查 **所有變更**, **每輪**，與 **提交樹** 檢視。按下 c 於任何一行，以為您的下一個提示詞附加意見回饋。
 
 ### 範例 `Deny` 規則
 
@@ -108,6 +108,6 @@ Run the unit tests, start the local dev server, and use /browser to verify the m
 AI 代理如何運作
 
 下一步
-選擇介面
+選擇使用介面
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

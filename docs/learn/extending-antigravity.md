@@ -37,11 +37,14 @@ Antigravity 已可直接讀取與編輯檔案、搜尋網路、執行指令，�
 | **[背景輔助程式 (sidecar)](/docs/sidecars)** | 在 App 旁執行的自訂背景程式碼（啟用前為關閉狀態）。 | 監看事件或自訂排程。 |
 | **[外掛程式](/docs/plugins)** | 一個可分享的套件，將自訂項目打包在一起。 | 重複使用或分享設定。 |
 
-三個夥伴也會與此堆疊並行運作：
+另有四個夥伴與此技術堆疊並肩運作：
 
 - **[規則](/docs/rules)** 設定常駐習慣，例如語氣或命名 （[提示與指示](/docs/learn/prompting)).
 - **[掛鉤](/docs/hooks)** 在動作前後執行自動檢查，讓 防護機制總是觸發 （[驗證與防護機制](/docs/learn/verification-and-guardrails)).
 - **[自訂代理](/docs/subagents)** 是具有自己 指令與允許工具的專家角色 （[選擇代理模式](/docs/learn/choosing-an-agent-pattern)).
+- **[自訂主題](/docs/themes)** 為 Antigravity App 打包自訂 UI 色彩配置與 桌布，或為 Antigravity CLI 打包終端機色彩配置。
+
+當你想從零撰寫自己的伺服器或可共用套件時，請參閱 [建置 MCP 伺服器](/docs/build-mcp-servers) 和 [建置外掛](/docs/build-plugins).
 
 ---
 
@@ -143,7 +146,7 @@ A **[外掛](/docs/plugins)** 不是在你的電腦上執行的新工具。它 �
 參考Model Context Protocol (MCP)連線、登入與疑難排解的完整設定詳細資料。
 
 上一個
-選擇介面
+選擇使用介面
 
 下一步
 選擇代理模式

@@ -12,7 +12,9 @@ Antigravity CLI
 
 以非互動方式執行 Antigravity CLI，以編寫代理任務指令碼、與 CI 管線整合，並擷取機器可讀的輸出。
 
-無頭模式（亦稱列印模式）會向代理傳送單一提示詞，串流或回傳回應後結束。每當您需要在程式中（而非終端機 UI）取得代理輸出時使用。
+Headless 模式（又稱 print 模式）會將單一提示詞傳送給代理，串流或回傳回應後結束。當你需要在指令碼或管線中取得代理的輸出，而非使用互動式終端機 UI 時，請使用此模式。
+
+尋找指令碼或 CI 詳細資料？跳至 [輸出格式](#output-formats), [無頭模式中的權限](#permissions-in-headless-mode), [結束代碼與錯誤](#handle-exit-codes-and-errors), [旗標參考](#flag-reference)，或 [CI 指令碼範例](#example-run-the-agent-in-ci).
 
 ## 執行單一提示詞
 
@@ -36,8 +38,6 @@ answer=$(agy -p "Name three popular version control systems, comma-separated.")
 ```
 
 本頁範例使用 bash 語法。在 PowerShell 中，使用以下方式擷取回應 `$answer = agy -p "..."`, 並以反引號而非反斜線結束每個續行。
-
-> **備註：** 無頭模式使用您快取的憑證。使用互動式驗證一次 `agy` 先進行工作階段。在沒有終端機的非互動式環境（例如 CI）中，尚未驗證的執行會以…結束 `authentication required` 錯誤而非卡住。
 
 ## 輸出格式
 
@@ -260,8 +260,6 @@ agy -p "In one sentence, what is a git rebase?" --output-format stream-json \
   | jq 'select(.event=="result") | .result.usage'
 ```
 
-> **提示：** 使用 `jq -j` （連接輸出）於串接時 `text_delta` 片段 以便 `jq` 不會在它們之間插入換行。
-
 ## 繼續對話
 
 「繼續對話」章節
@@ -285,8 +283,6 @@ agy -p "Summarize what we discussed" --conversation 055a398f-db14-4c5f-abbb-1bf0
 使用 `--input-format stream-json` 維持單一、連續的對話處理程序，逐一透過標準輸入（stdin）餵入提示詞。每個提示詞執行完整的一輪並發出自己的 `result` 事件。
 
 這種方法非常適合會根據上一個答案動態決定下一個提示詞的應用程式。由於流程只啟動一次，後續回合可略過啟動負擔，並重複使用已熱機的對話。這比使用…重複執行指令快得多 `--continue`.
-
-> **備註：** `--input-format stream-json` 需要 `--output-format stream-json`。 在串流工作階段中，CLI 會發出一個 `result` 每回合事件。
 
 ### 傳送提示詞
 
@@ -371,8 +367,6 @@ printf '%s\n' \
 「以程式化方式驅動工作階段」章節
 
 若不預先傳入所有提示詞，您可以保留 `stdin` 在指令碼中保持管道開啟。這讓您的應用程式可在提交下一個提示詞前評估模型的答案。
-
-> **提示：** 您可以閱讀 `stdout` 逐行與基於 的分派邏輯 `event` 欄位。等收到 `result` 在寫入下一個提示詞之前，觸發目前提示詞的事件。
 
 例如：
 
@@ -513,7 +507,7 @@ agy -p "Review this function for edge cases." --agent <agent-name>
 
 無頭模式沒有互動式提示詞，因此通常會要求確認的工具會改由政策處理。
 
-根據預設，CLI 會遵循你設定中的執行與權限模式。自 `v1.5.7`, if `agentMode` 未設定， `agy -p` 在以下位置執行 `auto` 模式，其中 `auto` 模式可用，以及 `default` 模式；否則傳遞 `--mode` 或設定 `agentMode` 在 CI 管線中固定一種模式。在 `default` 模式中，Shell 命令等動作預設為 **詢問**; in `auto` 模式、工作區檔案編輯、工作區外檔案讀取（`v1.5.14+`），且沙箱內或安全、可還原的指令會自動執行，而工作區外檔案寫入與具風險或不可還原的動作仍須核准。任何在無頭模式中無法取得核准的工具動作會被軟性拒絕：執行會繼續，並結束 `0`，並將通知列印至 `stderr` 列出工具名稱以及如何允許它。
+預設情況下，CLI 會遵循您設定中的執行與權限模式。如果 `agentMode` 未設定， `agy -p` 在以下位置執行 `auto` 模式，其中 `auto` 模式可用，以及 `default` 模式；否則傳遞 `--mode` 或設定 `agentMode` 在 CI 管線中固定一種模式。在 `default` 模式中，Shell 命令等動作預設為 **詢問**; in `auto` 模式，工作區檔案編輯、工作區外檔案讀取，以及沙箱化或安全、可回復的指令會自動執行，而工作區外檔案寫入與有風險或不可回復的動作仍需核准。任何在無頭模式中無法取得核准的工具動作都會被軟性拒絕：執行會繼續，結束 `0`，並將通知列印至 `stderr` 列出工具名稱以及如何允許它。
 
 提前新增一個，預先授權工具 `action(target)` 規則，位於 `permissions.allow` 於 `~/.gemini/antigravity-cli/settings.json`:
 
@@ -535,8 +529,6 @@ agy -p "Review this function for edge cases." --agent <agent-name>
 agy -p "Run the test suite and report failures" --dangerously-skip-permissions
 ```
 
-> **警告：** `--dangerously-skip-permissions` 核准所有工具呼叫，包括檔案寫入與指令執行。建議使用限定範圍的 `permissions.allow` 規則，除非你完全信任該提示詞與環境。請參閱 [權限](/docs/permissions?tab=cli) 查看完整規則語法。
-
 ## 處理結束代碼與錯誤
 
 「處理結束代碼與錯誤」章節
@@ -550,7 +542,7 @@ agy -p "hi" --model does-not-exist-model --output-format json; echo "exit=$?"
 ```
 
 ```
-{"conversation_id":"","status":"ERROR","response":"","error":"invalid model selection (--model \"does-not-exist-model\" --effort \"\"): model does-not-exist-model is not recognized as a known model or custom model in settings\nAvailable models:\n  Gemini 3.6 Flash (High)\n  ...","duration_seconds":0,"num_turns":0,"usage":{"input_tokens":0,"output_tokens":0,"thinking_tokens":0,"cache_read_tokens":0,"total_tokens":0}}
+{"conversation_id":"","status":"ERROR","response":"","error":"invalid model selection (--model \"does-not-exist-model\" --effort \"\"): model does-not-exist-model is not recognized as a known model or custom model in settings\nAvailable models:\n  Gemini Helium (High)\n  ...","duration_seconds":0,"num_turns":0,"usage":{"input_tokens":0,"output_tokens":0,"thinking_tokens":0,"cache_read_tokens":0,"total_tokens":0}}
 ```
 
 ```
@@ -630,9 +622,9 @@ echo "$result" | jq -r '.response' > result.txt
 - **[參考](/docs/cli/reference)**：完整的指令與旗標參考。
 
 上一個
-審查產出物
+瀏覽器網頁介面 (--hub)
 
 下一步
-Web UI（--hub）
+執行模式
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

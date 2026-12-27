@@ -54,7 +54,7 @@ Antigravity 應用程式
 
 標題為「政策、工具與網路」的區段
 
-**代理無法讀取工作區資料夾以外的檔案** **原因**：初始安全性政策預設值。 **解析度**:  **Google Cloud 主控台（Gemini Enterprise）**：在以下項目下 **Gemini 企業版 > 設定 > AI 開發人員工具**, **在檔案存取政策之外** 預設為 `Deny` 在首次設定時——將其切換為 `Always ask` 讓開發者核准外部檔案存取。 **Gemini Admin Console（Gemini Team 方案與 Workspace）**：在以下項目下 **開發人員工具 > Antigravity > 安全性**, **權限預設** 預設為 **自動** (工作區外檔案存取需要核准）；開發人員可核准提示詞，管理員可調整預設值（請參閱 [Gemini 管理員主控台](/docs/business/gemini-admin-console)).
+**代理無法讀取工作區資料夾以外的檔案** **原因**：初始安全性政策預設值。 **解析度**:  **Google Cloud 主控台（Gemini Enterprise）**：在以下項目下 **Gemini 企業版 > 設定 > AI 開發人員工具**, **在檔案存取政策之外** 預設為 `Deny` 在首次設定時——將其切換為 `Always ask` 讓開發者核准外部檔案存取。 **Gemini Admin Console（Gemini Team 方案與 Workspace）**：在以下項目下 **開發人員工具 > Antigravity > 安全性**, **權限預設** 預設為 **自動** (工作區外檔案存取需要核准）；開發人員可核准提示詞，管理員可調整預設值（請參閱 [Gemini Admin Console](/docs/business/gemini-admin-console)).
 
 **MCP 工具、內建瀏覽器或 `/browser` 無法使用** **原因**: 在 Google Cloud 主控台中預設停用、由管理員關閉、較舊的 Antigravity App 版本，或未使用 Workspace 隨用隨付、Gemini Team、Gemini Enterprise，或未連接 Google Cloud 專案的免費層級 Google Workspace 帳戶。 **解析度**:  **Google Cloud 主控台（Gemini Enterprise）**：啟用 **MCP 伺服器** 或 **瀏覽器存取** 下方 **Gemini 企業版 > 設定 > AI 開發人員工具** (預設停用；請參閱 [管理員控制與安全性](/docs/business/security)), 並將 Antigravity App 更新至 `v2.41.0` 或更新版本，適用於內建瀏覽器。 **Gemini Admin Console（Gemini Team 方案、Workspace 隨用隨付，以及由 Gemini Admin Console 管理的 Gemini Enterprise）**：檢查 **開發人員工具 > Antigravity > 安全性** 確認 **MCP 伺服器** 和 **瀏覽器** 已開啟（預設啟用），並更新 Antigravity App（`v2.40.0+` 適用於 Workspace 隨用隨付與 Gemini Team； `v2.41.0+` 適用於 Gemini Enterprise）以供內建瀏覽器使用。 **免費層級或未受管理的 Google Workspace 帳戶**: 未使用 Workspace 隨用隨付、Gemini Team、Gemini Enterprise，或未連接 Google Cloud 專案的帳戶不包含內建瀏覽器——請使用 [`/browser`](/docs/commands/browser) 使用本機 Google Chrome（`v144+`) 或請你的管理員啟用支援的方案.
 
@@ -81,7 +81,7 @@ Antigravity 應用程式
 
 標題為「相關頁面」的章節
 
-Gemini 管理員主控台
+Gemini Admin Console
 
 設定權限預設集、瀏覽器與 MCP 控制項，以及預付額度。
 Gemini Enterprise 方案

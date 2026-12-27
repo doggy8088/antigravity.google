@@ -109,7 +109,7 @@ The `/context` 指令會開啟互動式 **情境用量** 面板，於 Antigravit
 - **[CLI 參考資料](/docs/cli/reference)**：檢視所有可用的斜線指令與鍵盤快速鍵。
 
 上一個
-/codesearch
+/changelog
 
 下一步
 /credits

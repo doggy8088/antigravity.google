@@ -53,11 +53,11 @@ Antigravity App 提供自動遷移指令，可探索你現有的工作流程，�
 
 「使用 /migrate-workflows」章節
 
-The `/migrate-workflows` 指令僅適用於 Antigravity App 2.12.0 及更新版本，不適用於 Antigravity CLI 或 Antigravity IDE。若要在不安裝 Antigravity App 的情況下遷移，請依照 [手動遷移指南](#manual-migration-guide).
+The `/migrate-workflows` 指令僅在 Antigravity App 中可用，Antigravity CLI 或 Antigravity IDE 中沒有。若要在沒有 Antigravity App 的情況下遷移，請依照 [手動遷移指南](#manual-migration-guide).
 
 完成下列步驟以自動遷移您的工作流程：
 
-1. 開啟 Antigravity App 2.12.0 或更新版本。
+1. 開啟 Antigravity 應用程式。
 2. 執行遷移指令： `/migrate-workflows`
 3. 代理會執行下列動作：  掃描全域（`~/.gemini/config/global_workflows/` 和 `~/.gemini/config/workflows/`）與工作區層級（`.agents/workflows/`）目錄。 解析每個工作流程的 YAML 前置資料與內文。 鷹架 `~/.gemini/config/skills/<workflow-name>/SKILL.md` （全域工作流程）或 `.agents/skills/<workflow-name>/SKILL.md` （工作區工作流程）搭配符合規範的中繼資料。 透過附加以下內容來封存原始工作流程檔 `.bak` （例如， `deploy.md` 變為 `deploy.md.bak`). 立即啟用斜線指令與自主代理使用的新技能。
 
@@ -69,7 +69,7 @@ The `/migrate-workflows` 指令僅適用於 Antigravity App 2.12.0 及更新版�
 
 若您偏好手動遷移工作流程，或想將單體式提示詞重構為模組化技能套件，請依下列步驟操作：
 
-1. 建立技能目錄[「建立技能目錄」章節](#create-the-skill-directory) 在工作區或全域設定目錄中，建立以工作流程命名的新資料夾 `skills/`: [工作區技能](#tab-panel-449)[全域技能](#tab-panel-450)`mkdir -p .agents/skills/deploy-staging``mkdir -p ~/.gemini/config/skills/deploy-staging`
+1. 建立技能目錄[「建立技能目錄」章節](#create-the-skill-directory) 在工作區或全域設定目錄中，建立以工作流程命名的新資料夾 `skills/`: [工作區技能](#tab-panel-463)[全域技能](#tab-panel-464)`mkdir -p .agents/skills/deploy-staging``mkdir -p ~/.gemini/config/skills/deploy-staging`
 2. 建立並填入 `SKILL.md`[「建立並填寫 SKILL.md」章節](#create-and-populate-skillmd) 將您現有的工作流程 Markdown 檔案移至 `SKILL.md` 於新的 資料夾內： `mv .agents/workflows/deploy-staging.md .agents/skills/deploy-staging/SKILL.md`
 3. 標準化 YAML 前置資訊[「標準化 YAML 前置資訊」章節](#standardize-the-yaml-frontmatter) 確認您的 `SKILL.md` 以標準開頭 `name` 和 `description` frontmatter 欄位。描述應清楚說明 **什麼** 技能的作用與 **當** 代理應使用它： `---
 name: deploy-staging
@@ -189,6 +189,6 @@ Execute the project verification pipeline:
 Firebase Studio
 
 下一步
-方案
+總覽
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

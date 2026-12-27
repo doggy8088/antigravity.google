@@ -85,12 +85,12 @@ list only ⇄ split (list) ⇄ split (chat) ⇄ conversation only
 
 在 CLI 的任何位置使用這些快捷鍵沿著軌道移動：
 
-| 動作 | macOS | Windows 與 Linux |
-| --- | --- | --- |
-| 向左步進一個版面配置（或開啟 Agent View） | Option + [ | Alt + [ |
-| 向右步進一個版面配置（朝向單一聊天） | Option + ] | Alt + ] |
-| 在沒有文字游標移動時向左步進 | Option + ← | Alt + ← |
-| 在沒有文字游標移動時向右步進 | Option + → | Alt + → |
+| 動作 | 快速鍵 |
+| --- | --- |
+| 向左步進一個版面配置（或開啟 Agent View） | 選項 + [Alt + [ |
+| 向右步進一個版面配置（朝向單一聊天） | 選項 + ]Alt + ] |
+| 在沒有文字游標移動時向左步進 | 選項 + ←Alt + ← |
+| 在沒有文字游標移動時向右步進 | 選項 + →Alt + → |
 
 括號快捷鍵一律在版面配置之間步進。從 **僅限對話**, 向左逐步移動會直接跳至 **分割（清單已聚焦）** 讓您可以立即瀏覽。從 **僅清單**、向右移動會一次一站地往回經過 **分割（清單已聚焦）**, **分割（聊天已聚焦）**，與 **僅限對話**. 按下 Esc 當清單已聚焦時（且沒有進行中的搜尋），會直接關閉 Agent View 並返回 **僅限對話**.
 
@@ -132,7 +132,7 @@ Agent View 將您的對話分為六個區段，依最需要您注意的順序排
 | **需要你** | 等待您核准、選擇或輸入的對話（包括來自其子代理的請求）。未回覆的請求會離開 **需要你** 7 天後。 |
 | **工作中** | 有作用中回合正在執行的對話。 |
 | **未讀** | 自您上次檢視後已完成，或您標記為未讀的對話。您已讀的列會留在原位（讓清單在您瀏覽時不會跳動），直到您聚焦聊天窗格、摺疊 **未讀**, 或關閉 Agent View. |
-| **最近** | 過去 3 天內進行中的其他對話。顯示前 10 列，含 **顯示更多** / **顯示較少** toggle. |
+| **最近** | 過去 3 天內進行中的其他對話。顯示前 10 列，含 **顯示更多** / **顯示較少** 切換。 |
 | **較舊** | 超過 3 天的對話，在您捲動到底部或按下下列按鍵時，每次載入 20 則 Enter 載入更多，以及搜尋中的較舊相符項目。 |
 
 每列顯示狀態圖示、對話標題，以及任何等待中的提示詞標籤\n（`Approve`, `Choose`, `Input`，或 `Error`、在子代理等待時以子代理名稱為前綴），以及其相對時間：
@@ -149,7 +149,7 @@ Agent View 將您的對話分為六個區段，依最需要您注意的順序排
 **摺疊時的警示：** 即使您返回單一對話，\nCLI 仍會讓您留意已封鎖的工作階段：
 
 - **狀態列：** 顯示即時計數（例如 `⚑ 2 need you`) 以及用來在至少有一個對話等待你時開啟 Agent View 的 快速鍵提示.
-- **終端機視窗標題：** 在您的視窗標題前加上等待數量 （包括自訂 [`title`](/docs/cli/title) 指令碼），並在結束時還原您的 原始標題，除非您已關閉標題更新。
+- **終端機視窗標題：** 在您的視窗標題前加上等待數量 （包括自訂 [`title`](/docs/cli/commands/title#custom-title-scripting) 指令碼），並在結束時還原您的 原始標題，除非您已關閉標題更新。
 - **通知：** 何時 **通知** (`notifications`) 已啟用於 `/settings`、CLI 會在終端機未聚焦時，針對每個新的等待請求響一次終端機鈴聲並傳送桌面通知。
 
 ## 預覽並核准內嵌內容
@@ -317,7 +317,7 @@ agy remote-control stop && agy remote-control start
 請留意另外兩種互動方式：
 
 - **在下列之後啟動遠端控制 `agy server`:** 若本機 `agy server` 已持有 `cli-server.lock`, `agy remote-control start` 不會取代它 作為共用伺服器。執行 `agy server stop` 先執行，讓 Remote Control 同時提供 遠端與本機 CLI 工作階段服務。
-- **Session-scoped `/remote-control`:** 當終端機連接到任何 共用伺服器時，該 `/remote-control` 斜線指令已停用。
+- **工作階段範圍 `/remote-control`:** 當終端機連接到任何 共用伺服器時，該 `/remote-control` 斜線指令已停用。
 
 ## 遠端代理工作階段
 
@@ -329,7 +329,7 @@ agy remote-control stop && agy remote-control start
 agy agentview --remote-agent
 ```
 
-你也可以使用以下方式開啟 Agent View Option + [ （macOS）或 Alt + [ (Windows 和 Linux) 位於任何 `agy --remote-agent` session.
+你也可以使用以下方式開啟 Agent View Option + [ （macOS）或 Alt + [ (Windows 和 Linux) 位於任何 `agy --remote-agent` 工作階段。
 
 使用雲端工作階段時，請留意以下差異：
 
@@ -461,9 +461,9 @@ CLI 設定鍵的完整清單，請參閱 [CLI 設定](/docs/settings?tab=cli).
 - **[遠端代理](/docs/remote-agents?tab=cli)**: 在 Google 管理的雲端環境中執行對話，並使用以下方式監控 `--remote-agent`.
 
 上一個
-管理對話
+執行模式
 
 下一步
-執行模式
+最佳實務
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

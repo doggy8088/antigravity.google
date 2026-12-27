@@ -152,6 +152,7 @@ Always validate request payloads with Zod before calling service handlers.
 - **[從 Claude Code 遷移](/docs/migration/claude-code)**：匯入 Claude Code MCP 伺服器、技能、指令、子代理、 `CLAUDE.md`，以及外掛程式。
 - **[從 Codex 遷移](/docs/migration/codex)**：移轉 Codex `config.toml` MCP 伺服器、技能、提示詞，以及 `AGENTS.md`.
 - **[從 Gemini CLI 遷移](/docs/cli/gcli-migration)**：匯入 Gemini CLI 擴充功能、技能與 MCP 伺服器。
+- **[從 Jules 遷移](/docs/migration/jules)**：將 Jules 設定指令碼、記憶、環境變數與排程工作匯出至 Antigravity。
 - **[規則](/docs/rules)** 和 **[MCP](/docs/mcp)**：在 Antigravity 中設定工作區與全域規則及 MCP 伺服器。
 - **[VS Code 與 Cursor 擴充功能](/docs/ide/extensions/vscode)**：直接在 VS Code 相容編輯器內執行 Antigravity。
 

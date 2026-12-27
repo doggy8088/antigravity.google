@@ -50,7 +50,7 @@ Team Premium
 | 類別 | 詳細資料 |
 | --- | --- |
 | **包含的 Gemini 模型** | 基本方案配額涵蓋 **Gemini Neon**, **Gemini Carbon**, **Gemini Helium**, **Gemini Hydrogen**，與 **[Orchestrator](/docs/models#orchestrator)** *(動態配對管理員啟用的規劃器與執行器模型)*. |
-| **第三方模型** | **Claude Sonnet 5.5（thinking）** 和 **Claude Opus 5.5（thinking）** 可透過以下使用 **pay-as-you-go** 在 Gemini 管理主控台中啟用預付額度後即可使用（請參閱 [第三方模型常見問題](/docs/faq#how-can-i-access-third-party-models-with-a-work-account)). |
+| **第三方模型** | **Claude Sonnet 5.5（thinking）** 和 **Claude Opus 5.5（thinking）** 可透過以下使用 **依用量付費** 在 Gemini 管理主控台中啟用預付額度後即可使用（請參閱 [第三方模型常見問題](/docs/faq#how-can-i-access-third-party-models-with-a-work-account)). |
 | **僅限企業版的模型** | **Gemini Argon** 和 **Gemini 3.8 Flash** 可在以下使用 [Gemini 企業版](/docs/business/models) 專用。 |
 | **支援的用戶端** | **Antigravity 應用程式**, **Antigravity CLI（`agy`)**，與 **[IDE 擴充功能](/docs/ide/extensions)** (VS Code、Visual Studio、Eclipse、JetBrains IDE、Android Studio、Zed 與 Xcode）。 |
 | **內建瀏覽器** | 包含 [內建瀏覽器與瀏覽器代理](/docs/browser) 在 Antigravity App 中，預設啟用，除非您的管理員在以下位置將其關閉 [Gemini Admin Console](/docs/business/gemini-admin-console). |

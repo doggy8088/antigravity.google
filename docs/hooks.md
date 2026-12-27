@@ -18,7 +18,7 @@ Antigravity IDE
 
 掛鉤可讓您在 Antigravity 執行迴圈的特定位點執行自訂指令碼或 Shell 指令，以強制執行規則、執行程式碼檢查器或擷取診斷資訊。
 
-[Antigravity 應用程式應用程式](#tab-panel-377)[Antigravity CLICLI](#tab-panel-378)[Antigravity IDEIDE](#tab-panel-379)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在 Antigravity 應用程式中管理掛鉤[「在 Antigravity App 中管理掛鉤」章節](#managing-hooks-in-the-antigravity-app)在 Antigravity 應用程式中，掛鉤設定於 `hooks.json` 檔案位於您的 自訂目錄中： **工作區層級**: `.agents/hooks.json` 在您的工作區根目錄。在受限模式（Restricted Mode）下會遭到封鎖，直到您信任專案中的每個資料夾（請參閱 [工作區信任](/docs/workspace-trust)). **全域層級**: `~/.gemini/config/hooks.json`. **外掛程式層級**：封裝於已安裝外掛程式的以下項目內 `hooks.json` 檔案（由以下位置管理 **外掛程式** > **已安裝**). 對於 Antigravity App， `<app_data_dir>` 於掛鉤承載中解析為 `~/.gemini/antigravity`.Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在 Antigravity CLI 中管理掛鉤[「在 Antigravity CLI 中管理掛鉤」章節](#managing-hooks-in-antigravity-cli)掛鉤會在代理動作執行前或執行後立即攔截。它們適用於執行自動化的起飛前檢查或產生後格式化工具（例如執行 `prettier` 寫入檔案後）。您可以在以下任何位置定義掛鉤： **工作區層級**: `.agents/hooks.json` 於您的專案根目錄。 **全域層級**: `~/.gemini/config/hooks.json`. 位於以下位置的掛鉤 `~/.gemini/antigravity-cli/settings.json` 不會載入。 **外掛程式層級**：封裝於已安裝外掛程式的以下項目內 `hooks.json` 檔案。 您可以在 TUI 中輸入以下指令，以互動方式檢視所有已載入且啟用中的掛鉤：`/hooks`對於 Antigravity CLI， `<app_data_dir>` 於掛鉤承載中解析為 `~/.gemini/antigravity-cli`。以 ACP 為基礎的 IDE 整合（JetBrains IDE、Android Studio、Zed 與自訂 `agy acp` 用戶端）使用相同的掛鉤位置與執行模型；請參閱 [ACP 掛鉤](/docs/ide/extensions/acp#hooks).Antigravity IDE[「Antigravity IDE」章節](#sr-tab-3)在 Antigravity IDE 中管理掛鉤[「在 Antigravity IDE 中管理掛鉤」章節](#managing-hooks-in-antigravity-ide)在獨立的 Antigravity IDE 中，掛鉤設定於 `hooks.json` 檔案： **工作區層級**: `.agents/hooks.json` 於您開啟的專案。 **全域層級**: `~/.gemini/config/hooks.json`. 您可以從以下位置管理啟用中的掛鉤 **…** > **自訂項目** > **掛鉤** 選單，於代理側邊面板。適用於 Antigravity IDE， `<app_data_dir>` 於掛鉤 承載中解析為 `~/.gemini/antigravity-ide`.
+[Antigravity 應用程式應用程式](#tab-panel-385)[Antigravity CLICLI](#tab-panel-386)[Antigravity IDEIDE](#tab-panel-387)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在 Antigravity 應用程式中管理掛鉤[「在 Antigravity App 中管理掛鉤」章節](#managing-hooks-in-the-antigravity-app)在 Antigravity 應用程式中，掛鉤設定於 `hooks.json` 檔案位於您的 自訂目錄中： **工作區層級**: `.agents/hooks.json` 在您的工作區根目錄。在受限模式（Restricted Mode）下會遭到封鎖，直到您信任專案中的每個資料夾（請參閱 [工作區信任](/docs/workspace-trust)). **全域層級**: `~/.gemini/config/hooks.json`. **外掛程式層級**：封裝於已安裝外掛程式的以下項目內 `hooks.json` 檔案（由以下位置管理 **外掛程式** > **已安裝**). 對於 Antigravity App， `<app_data_dir>` 於掛鉤承載中解析為 `~/.gemini/antigravity`.Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在 Antigravity CLI 中管理掛鉤[「在 Antigravity CLI 中管理掛鉤」章節](#managing-hooks-in-antigravity-cli)掛鉤會在代理動作執行前或執行後立即攔截。它們適用於執行自動化的起飛前檢查或產生後格式化工具（例如執行 `prettier` 寫入檔案後）。您可以在以下任何位置定義掛鉤： **工作區層級**: `.agents/hooks.json` 於您的專案根目錄。 **全域層級**: `~/.gemini/config/hooks.json`. 位於以下位置的掛鉤 `~/.gemini/antigravity-cli/settings.json` 不會載入。 **外掛程式層級**：封裝於已安裝外掛程式的以下項目內 `hooks.json` 檔案。 您可以在 TUI 中輸入以下指令，以互動方式檢視所有已載入且啟用中的掛鉤：`/hooks`對於 Antigravity CLI， `<app_data_dir>` 於掛鉤承載中解析為 `~/.gemini/antigravity-cli`。以 ACP 為基礎的 IDE 整合（JetBrains IDE、Android Studio、Zed 與自訂 `agy acp` 用戶端）使用相同的掛鉤位置與執行模型；請參閱 [ACP 掛鉤](/docs/ide/extensions/acp#hooks).Antigravity IDE[「Antigravity IDE」章節](#sr-tab-3)在 Antigravity IDE 中管理掛鉤[「在 Antigravity IDE 中管理掛鉤」章節](#managing-hooks-in-antigravity-ide)在獨立的 Antigravity IDE 中，掛鉤設定於 `hooks.json` 檔案： **工作區層級**: `.agents/hooks.json` 於您開啟的專案。 **全域層級**: `~/.gemini/config/hooks.json`. 您可以從以下位置管理啟用中的掛鉤 **…** > **自訂項目** > **掛鉤** 選單，於代理側邊面板。適用於 Antigravity IDE， `<app_data_dir>` 於掛鉤 承載中解析為 `~/.gemini/antigravity-ide`.
 
 ## 結構描述與檔案格式
 
@@ -218,7 +218,7 @@ Antigravity 支援以下掛鉤事件：
 | `lastUserInput` | 字串 | 對話中最近一則使用者提示詞。 |
 | `hookEventName` | 字串 | 正在執行的掛鉤事件，如 `hooks.json` （例如， `"PreToolUse"`). |
 | `cwd` | 字串 | 代理執行指令的預設工作目錄（非掛鉤處理程序的工作目錄）。當對話沒有工作區時為空。 |
-| `rootConversationId` | 字串 | 頂層對話的 ID。在子代理中，這是它所屬頂層對話的 ID，因此你可以將一個對話及其所有子代理視為一個單位。等於 `conversationId` 在頂層對話中。由 Antigravity App 傳送 `v2.38.0` 及更新版本與 Antigravity CLI `v1.5.22` 及更新版本。 |
+| `rootConversationId` | 字串 | 頂層對話的 ID。在子代理中，這是它所屬頂層對話的 ID，因此你可以將一個對話及其所有子代理視為一個單位。等於 `conversationId` 在頂層對話中。 |
 
 ---
 
@@ -232,7 +232,7 @@ Antigravity 支援以下掛鉤事件：
 
 | 欄位 | 類型 | 描述 |
 | --- | --- | --- |
-| *（常用欄位）* |  | 包含 `conversationId`, `workspacePaths`, `transcriptPath`, `artifactDirectoryPath`, `modelName`, `lastUserInput`, `hookEventName`, `cwd`，與 `rootConversationId` （App `v2.38.0+`，CLI `v1.5.22+`). |
+| *（常用欄位）* |  | 包含 `conversationId`, `workspacePaths`, `transcriptPath`, `artifactDirectoryPath`, `modelName`, `lastUserInput`, `hookEventName`, `cwd`，與 `rootConversationId`. |
 
 **輸出欄位 (stdout)**:
 
@@ -287,7 +287,7 @@ Antigravity 支援以下掛鉤事件：
 | `toolCall.name` | 字串 | 正在執行的工具名稱（例如， `run_command`). |
 | `toolCall.args` | 物件 | 傳遞至工具呼叫的引數。 |
 | `stepIdx` | 整數 | 軌跡中目前步驟的 0 起始索引。 |
-| *（常用欄位）* |  | 包含 `conversationId`, `workspacePaths`, `transcriptPath`, `artifactDirectoryPath`, `modelName`, `lastUserInput`, `hookEventName`, `cwd`，與 `rootConversationId` （App `v2.38.0+`，CLI `v1.5.22+`). |
+| *（常用欄位）* |  | 包含 `conversationId`, `workspacePaths`, `transcriptPath`, `artifactDirectoryPath`, `modelName`, `lastUserInput`, `hookEventName`, `cwd`，與 `rootConversationId`. |
 
 **輸出欄位 (stdout)**:
 
@@ -353,15 +353,15 @@ Antigravity 支援以下掛鉤事件：
 | --- | --- | --- |
 | `toolCall` | 物件 | 已執行的工具呼叫詳細資料（`id`, `name`，與 `args`). |
 | `stepIdx` | 整數 | 已完成步驟的 0 起始索引。 |
-| `result` | 字串 | 工具呼叫的文字輸出，或對於不回傳文字的工具則為空。若先前的 `PostToolUse` 掛鉤已取代輸出，這就是取代後的文字。由 Antigravity App 傳送 `v2.38.0` 及更新版本與 Antigravity CLI `v1.5.22` 及更新版本。 |
+| `result` | 字串 | 工具呼叫的文字輸出，或對於不回傳文字的工具則為空。若先前的 `PostToolUse` 掛鉤取代了輸出，這是取代後的文字。 |
 | `error` | 字串 | 選用。工具呼叫失敗時的詳細執行階段錯誤訊息；成功時為空。 |
-| *（常用欄位）* |  | 包含 `conversationId`, `workspacePaths`, `transcriptPath`, `artifactDirectoryPath`, `modelName`, `lastUserInput`, `hookEventName`, `cwd`，與 `rootConversationId` （App `v2.38.0+`，CLI `v1.5.22+`). |
+| *（常用欄位）* |  | 包含 `conversationId`, `workspacePaths`, `transcriptPath`, `artifactDirectoryPath`, `modelName`, `lastUserInput`, `hookEventName`, `cwd`，與 `rootConversationId`. |
 
 **輸出欄位 (stdout)**：回傳空的 JSON 物件 `{}` 讓工具輸出保持不變。
 
 | 欄位 | 類型 | 描述 |
 | --- | --- | --- |
-| `overwriteResult` | 字串 | **選用。** 在代理看到工具輸出之前將它取代，例如遮蔽機密。將它設為 `""` 以完全移除輸出。若多個 `PostToolUse` 掛鉤符合同一個工具呼叫，每個都會收到目前的輸出，而最後一個設定此欄位的掛鉤獲勝。支援於 Antigravity App `v2.38.0` 及更新版本與 Antigravity CLI `v1.5.21` 及更新版本。 |
+| `overwriteResult` | 字串 | **選用。** 在代理看到工具輸出之前將它取代，例如遮蔽機密。將它設為 `""` 以完全移除輸出。若多個 `PostToolUse` 掛鉤符合同一個工具呼叫，每個都會收到目前輸出，最後設定此欄位的掛鉤勝出。 |
 
 **範例**:
 
@@ -413,7 +413,7 @@ Antigravity 支援以下掛鉤事件：
 | --- | --- | --- |
 | `invocationNum` | 整數 | 目前模型呼叫的 0 起始序號（第一次呼叫為 0）。 |
 | `initialNumSteps` | 整數 | 軌跡中目前的步驟數。 |
-| *（常用欄位）* |  | 包含 `conversationId`, `workspacePaths`, `transcriptPath`, `artifactDirectoryPath`, `modelName`, `lastUserInput`, `hookEventName`, `cwd`，與 `rootConversationId` （App `v2.38.0+`，CLI `v1.5.22+`). |
+| *（常用欄位）* |  | 包含 `conversationId`, `workspacePaths`, `transcriptPath`, `artifactDirectoryPath`, `modelName`, `lastUserInput`, `hookEventName`, `cwd`，與 `rootConversationId`. |
 
 **輸出欄位 (stdout)**:
 
@@ -528,7 +528,7 @@ Antigravity 支援以下掛鉤事件：
 | `error` | 字串 | 選用。若終止由系統錯誤引起，則為錯誤訊息。 |
 | `fullyIdle` | boolean | **必要。** `true` 若代理已完全完成，且所有背景指令或非同步任務皆已完成。 `false` 若背景任務仍在執行。 |
 | `continuationActive` | boolean | `true` 當此輪次已是由較早的 `Stop` 掛鉤（`executionNum > 0`）。回傳前請檢查此欄位 `{"decision": "continue"}` 以避免無限迴圈。 |
-| *（常用欄位）* |  | 包含 `conversationId`, `workspacePaths`, `transcriptPath`, `artifactDirectoryPath`, `modelName`, `lastUserInput`, `hookEventName`, `cwd`，與 `rootConversationId` （App `v2.38.0+`，CLI `v1.5.22+`). |
+| *（常用欄位）* |  | 包含 `conversationId`, `workspacePaths`, `transcriptPath`, `artifactDirectoryPath`, `modelName`, `lastUserInput`, `hookEventName`, `cwd`，與 `rootConversationId`. |
 
 **輸出欄位 (stdout)**:
 
@@ -568,9 +568,9 @@ Antigravity 支援以下掛鉤事件：
 ```
 
 上一個
-自訂項目探索
+規則
 
 下一步
-市集
+邊車
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

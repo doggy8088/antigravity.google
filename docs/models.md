@@ -73,7 +73,7 @@ Claude 模型
 | ![](/assets/image/icons/models/gemini.png)[Gemini Carbon](/blog/gemini-4-carbon-in-google-antigravity) | ❌ | ✅† | ✅ | ✅ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini Helium](/blog/gemini-helium-in-google-antigravity) | ✅ | ✅ | ✅ | ✅ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini Hydrogen](/blog/gemini-4-hydrogen-in-google-antigravity) | ✅ | ✅ | ✅ | ✅ |
-| [Orchestrator](/docs/models#orchestrator) | ❌ | ✅† | ✅ | ✅‡ |
+| ![](/assets/image/icons/models/orchestrator.svg)[Orchestrator](/docs/models#orchestrator) | ❌ | ✅† | ✅ | ✅‡ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini Argon](/blog/gemini-4-argon-in-google-antigravity) | ❌ | ❌ | ❌ | ✅ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini 3.8 Flash](/blog/gemini-3-8-flash-in-google-antigravity) | ❌ | ❌ | ❌ | ✅ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini 3.7 Flash](/blog/gemini-3-7-flash-in-google-antigravity) | ❌ | ❌ | ❌ | ✅ |
@@ -112,7 +112,7 @@ Claude 模型
 - **思考等級**: `Low`, `Medium`, `High` （預設值），且 `Extra`。在…中 [Antigravity CLI](/docs/cli/commands/effort)，這些是 `low`, `medium`, `high`，與 `xhigh` （例如， `--model gemini-helium-xhigh`).
 - **上下文視窗**：最多 512K 個權杖。
 - **可用性**：所有方案，包括 Free、Google AI Plus、Google AI Pro (試用與付費方案)、Google AI Ultra、 [Gemini Team 方案](/docs/teams), [Google Workspace pay-as-you-go](/docs/workspace)，與 [Gemini 企業版](/docs/business/models#supported-models-in-gemini-enterprise).
-- **Orchestrator**: **Gemini Helium** 是以下項目的預設執行模型 [Orchestrator](#orchestrator) 只要您的方案、區域 與用戶端版本可用時——將較大的規劃者模型（例如 Gemini Neon、 Gemini Carbon、Gemini Argon 或 Claude Opus 5.5）與 Gemini Helium 配對，以快速 實作（當 Gemini Helium 不可用時，回復為 Gemini Hydrogen）。
+- **Orchestrator**: **Gemini Helium** 是以下項目的預設執行模型 [Orchestrator](#orchestrator) 只要你的方案、區域 與用戶端版本支援時——搭配較大的規劃模型（例如 Gemini Neon、 Gemini Carbon、Enterprise 上的 Gemini Argon，或 Claude Opus 5.5）與 Gemini Helium 進行快速 實作（當 Gemini Helium 不 可用時，退回使用 Gemini Hydrogen）。
 
 ## Orchestrator
 
@@ -127,8 +127,8 @@ Claude 模型
 | **協調器模型** （規劃者） | 探索程式碼庫、撰寫計畫並檢視進度 | [**Gemini Neon**](#gemini-neon) （預設值）， [**Gemini Carbon**](/blog/gemini-4-carbon-in-google-antigravity), [**Gemini Argon**](/blog/gemini-4-argon-in-google-antigravity) *(僅限透過 Google Cloud 主控台或 Gemini Platform API 的 Gemini Enterprise)*, **Claude Opus 5.5** |
 | **執行器模型** | 搜尋、編輯檔案、執行建置與測試 | [**Gemini Helium**](#gemini-helium) （預設值）， [**Gemini Hydrogen**](/blog/gemini-4-hydrogen-in-google-antigravity) *(Gemini Helium 無法使用時的備援)*, [**Gemini Neon**](#gemini-neon), **Claude Sonnet 5.5** |
 
-- **預設值與相同模型行為**: 模型與思考層級符合您的方案與管理員目錄（[推理模型表格](#reasoning-model)), 預設為第一個已啟用模型, 位於 `High` 強度（或最高已啟用強度）。配對 **Gemini Neon** 以不同投入程度（例如， `High` 規劃者、 `Low` 執行器）會正常交接；將兩者設為相同強度（`v2.36.0+` App / `v1.5.17+` CLI）會直接執行該模型，無需交接。
-- **Antigravity CLI**：執行 `/model` 選擇 **規劃工具**，一個 **執行器**, 以及其程度等級於 **Orchestrator** row.
+- **預設值與相同模型行為**: 模型與思考層級符合您的方案與管理員目錄（[推理模型表格](#reasoning-model)), 預設為第一個已啟用模型, 位於 `High` 強度（或最高已啟用強度）。配對 **Gemini Neon** 以不同投入程度（例如， `High` 規劃者、 `Low` Executor）會正常交接；將兩者設為相同努力程度，會直接執行該模型而不交接。
+- **Antigravity CLI**：執行 `/model` 選擇 **規劃工具**，一個 **執行器**, 以及其程度等級於 **Orchestrator** 列。
 
 | 介面或方案 | Orchestrator 支援 |
 | --- | --- |
@@ -149,8 +149,8 @@ Claude 模型
 
 標題為「選取 Orchestrator」的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-468)[Antigravity Mobile行動裝置](#tab-panel-469)[Antigravity CLICLI](#tab-panel-470)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)  點按對話提示詞方塊下方的模型選取器。   按一下 **Orchestrator** 使用您進行中的 **協調器模型** 來自 **設定** > **模型** > **Orchestrator 設定** （顯示在…旁邊 **Orchestrator**), 或將滑鼠停留在 **Orchestrator** 僅為目前對話挑選規劃者模型與 思考層級。  在 Antigravity App 中選取 Orchestrator：開啟提示詞方塊下方的模型選擇器，將游標停留在 Orchestrator 上的 New 徽章以檢視其摘要，開啟 Orchestrator 子選單以選擇 Gemini Carbon High 作為對話的規劃器，然後輸入任務。如要變更預設 **協調器模型** 和 **執行器模型** 套用於所有 新的 Orchestrator 對話，請開啟 **設定** > **模型** *(標示為 **模型 & 用量** 於 `v2.42`)* 並更新 **Orchestrator 設定**:![Antigravity App 中 Settings > Models 下方的 Orchestrator Settings，顯示 Orchestrator Model 與 Executor Model 選取器。](/assets/image/docs/models/orchestrator-settings-v3.png)與其他模型一樣，Orchestrator 會在對話其餘期間 保持選取，直到你選擇其他模型為止。自訂 orchestrator 與 執行器模型選擇適用於本機對話，以及託管服務上的個人 Google 帳戶 [遠端代理](/docs/remote-agents); 商業與企業 託管的遠端工作階段不支援自訂選取。Antigravity Mobile[標題為「Antigravity Mobile」的章節](#sr-tab-2)開啟 **Android**, **iOS**，與 **iPadOS**，你可以直接從撰寫器模型工作表切換模型與思考等級 (在支援時為 Low、Medium、High、Extra 或 Max)，適用於兩者 **遠端** 和 **遠端控制** 執行： **遠端執行**：點選行動撰寫器中的模型選取器，並挑選任何方案符合資格的預設 **Orchestrator** 選項（例如 **Orchestrator（Neon）** 或 **Orchestrator (Carbon)**) 與獨立的前沿模型並列。 **已配對的 Remote Control 執行**：透過下列方式連線至已配對的桌面、Googlebook 或 CLI 電腦 [遠端控制](/docs/remote-control/?tab=mobile)，點選模型選取器，選擇 **Orchestrator**, 並 (在符合資格的方案上) 自訂該對話的規劃器模型和思考程度. Antigravity CLI[「Antigravity CLI」章節](#sr-tab-3)在 Antigravity CLI 中選取 Orchestrator：按 Tab 補全 /model，反白 Orchestrator 列，使用 Planner 列上的左、右方向鍵選擇 Carbon，按 Enter 確認，並確認 /effort 不適用於它。你可以透過下列任一方式選取 Orchestrator：  **互動式選取器**：執行 `/model`，醒目顯示 **Orchestrator**，使用 ← / → 變更角色或投入程度，請按下 Tab 在兩者之間移動 **規劃工具**, **執行器**, 以及其程度 控制項, 並按下 Enter. 您的選擇會跨工作階段保留 （需要 `v1.5.14+` 在個人方案上，或 `v1.5.28+` 在商務與 企業方案上）。   **啟動時**：傳入 `gemini-pro-orchestrator` (或另一個 Orchestrator 識別碼, 來自 `agy models`) 當你啟動 CLI 或執行它於 [無頭模式](/docs/cli/headless). 在支援版本的本機工作階段中， Orchestrator 會使用您已儲存的 `/model` 規劃者與執行者角色（或您的 方案預設值）： `agy --model gemini-pro-orchestrator
-agy -p "Add input validation to the signup form and run the tests." --model gemini-pro-orchestrator`  執行 `agy models` 以列出您帳戶可用的每個模型識別碼。 由於 Orchestrator 規劃器與執行器的 effort 等級是在內部設定 `/model`，獨立 `--effort` 和 `/effort` 不適用於它；執行 `/effort` 在選取 Orchestrator 時，會回報 effort 無法 針對其調整，例如 `Effort isn't adjustable for Orchestrator (Carbon).`
+[Antigravity 應用程式應用程式](#tab-panel-482)[Antigravity Mobile行動裝置](#tab-panel-483)[Antigravity CLICLI](#tab-panel-484)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)  點按對話提示詞方塊下方的模型選取器。   按一下 **Orchestrator** 使用您進行中的 **協調器模型** 來自 **設定** > **模型** > **Orchestrator 設定** （顯示在…旁邊 **Orchestrator**), 或將滑鼠停留在 **Orchestrator** 僅為目前對話挑選規劃者模型與 思考層級。  在 Antigravity App 中選取 Orchestrator：開啟提示詞方塊下方的模型選擇器，將游標停留在 Orchestrator 上的 New 徽章以檢視其摘要，開啟 Orchestrator 子選單以選擇 Gemini Carbon High 作為對話的規劃器，然後輸入任務。如要變更預設 **協調器模型** 和 **執行器模型** 套用於所有 新的 Orchestrator 對話，請開啟 **設定** > **模型** *(標示為 **模型 & 用量** 於 `v2.42`)* 並更新 **Orchestrator 設定**:![Antigravity App 中 Settings > Models 下方的 Orchestrator Settings，顯示 Orchestrator Model 與 Executor Model 選取器。](/assets/image/docs/models/orchestrator-settings-v3.png)與其他模型一樣，Orchestrator 會在對話其餘期間 保持選取，直到你選擇其他模型為止。自訂 orchestrator 與 執行器模型選擇適用於本機對話，以及託管服務上的個人 Google 帳戶 [遠端代理](/docs/remote-agents); 商業與企業 託管的遠端工作階段不支援自訂選取。Antigravity Mobile[標題為「Antigravity Mobile」的章節](#sr-tab-2)開啟 **Android**, **iOS**，與 **iPadOS**，你可以直接從撰寫器模型工作表切換模型與思考等級 (在支援時為 Low、Medium、High、Extra 或 Max)，適用於兩者 **遠端** 和 **遠端控制** 執行： **遠端執行**：點選行動撰寫器中的模型選取器，並挑選任何方案符合資格的預設 **Orchestrator** 選項（例如 **Orchestrator（Neon）** 或 **Orchestrator (Carbon)**) 與獨立的前沿模型並列。 **已配對的 Remote Control 執行**：透過下列方式連線至已配對的桌面、Googlebook 或 CLI 電腦 [遠端控制](/docs/remote-control/?tab=mobile)，點選模型選取器，選擇 **Orchestrator**, 並 (在符合資格的方案上) 自訂該對話的規劃器模型和思考程度. Antigravity CLI[「Antigravity CLI」章節](#sr-tab-3)在 Antigravity CLI 中選取 Orchestrator：以 Tab 完成 /model、反白 Orchestrator、以左右方向鍵選擇 Gemini Carbon 作為 Planner、按 Tab 檢閱 Executor 列上的 Gemini Helium 與 Gemini Hydrogen、以 Enter 確認，並檢查 /effort 不適用於它。你可以透過下列任一方式選取 Orchestrator：  **互動式選取器**：執行 `/model`，醒目顯示 **Orchestrator**，使用 ← / → 變更角色或投入程度，請按下 Tab 在兩者之間移動 **規劃工具**, **執行器**, 以及其程度 控制項, 並按下 Enter. 您的選擇會跨工作階段保留 （需要 `v1.5.28+` 在企業與公司方案上）。   **啟動時**：傳入 `gemini-pro-orchestrator` (或另一個 Orchestrator 識別碼, 來自 `agy models`) 當你啟動 CLI 或執行它於 [無頭模式](/docs/cli/headless). 在支援版本的本機工作階段中， Orchestrator 會使用您已儲存的 `/model` 規劃者與執行者角色（或您的 方案預設值）： `agy --model gemini-pro-orchestrator
+agy -p "Add input validation to the signup form and run the tests." --model gemini-pro-orchestrator`  執行 `agy models` 以列出您帳戶可用的每個模型識別碼。 由於 Orchestrator 規劃器與執行器的 effort 等級是在內部設定 `/model`，獨立 `--effort` 和 `/effort` 不適用於它；執行 `/effort` 在選取 Orchestrator 時，會回報 effort 無法 針對其調整，例如 `Effort isn't adjustable for Orchestrator (Neon).`
 
 ### 何時使用 Orchestrator
 
@@ -166,7 +166,7 @@ Orchestrator 在對話中維持單一代理，並在每個回合內於規劃與�
 
 標題為「自備 Gemini API 金鑰」的章節
 
-如果你在桌面版以個人 Google 帳戶登入 **Antigravity 應用程式** (`v2.38.0+`），你可以從 加入自己的 Gemini API 金鑰 [Google AI Studio](https://aistudio.google.com/apikey) 直接針對 Gemini Developer API 執行 Gemini 模型。當你希望本機對話模型用量直接計入你的 Gemini API 帳戶，而非取用你的 Antigravity 方案配額時，請使用此選項。
+如果你在桌面版以個人 Google 帳戶登入 **Antigravity 應用程式**，您可以從下列來源新增自己的 Gemini API 金鑰 [Google AI Studio](https://aistudio.google.com/apikey) 直接針對 Gemini Developer API 執行 Gemini 模型。當你希望本機對話模型用量直接計入你的 Gemini API 帳戶，而非取用你的 Antigravity 方案配額時，請使用此選項。
 
 ### 在 Antigravity App 中設定 Gemini API 金鑰
 
@@ -175,8 +175,8 @@ Orchestrator 在對話中維持單一代理，並在每個回合內於規劃與�
 若要新增個人 Gemini API 金鑰，請執行以下步驟：
 
 1. 在以下位置建立 Gemini API 金鑰 [Google AI Studio](https://aistudio.google.com/apikey).
-2. 登入桌面版 **Antigravity 應用程式** (`v2.38.0+`）使用你的個人 Google 帳號。
-3. 開啟 **設定** > **模型** 並找到 **API 金鑰** 上方區段 **模型配額**.
+2. 登入桌面版 **Antigravity 應用程式** 使用你的個人 Google 帳戶。
+3. 開啟 **設定** > **模型** 並捲動至 **API 金鑰** 區段。
 4. 將你的金鑰貼上到 **Gemini API 金鑰** 欄位，然後按下 Enter 或點擊欄位外側以自動儲存。按下 Esc 捨棄未儲存的草稿。
 5. 按一下 **重新啟動** 在以下項目旁邊 **未啟用 — 重新啟動以套用** 通知（或手動重新啟動 Antigravity App）。重新啟動後，狀態會變更為 **使用中**.
 
@@ -219,12 +219,12 @@ Orchestrator 在對話中維持單一代理，並在每個回合內於規劃與�
 
 | 區域 | 限制 |
 | --- | --- |
-| **帳戶資格** | **僅限個人 Google 帳戶** (非 Google Workspace, [Gemini 企業版](/docs/business), [隨用隨付](/docs/gemini-api)、或企業管理的帳戶）。您必須保持登入 Google 帳戶。 |
-| **支援的介面** | **桌面版 Antigravity App（`v2.38.0+`）僅限**——不適用於 Web、Android、IDE 擴充功能或由 CLI 啟動的網頁工作階段。對於 CLI，請設定 `modelProvider` 和 `GEMINI_API_KEY` ([CLI API 金鑰指南](/docs/install?tab=cli#using-a-gemini-api-key)). |
+| **帳戶資格** | **僅限個人 Google 帳戶** (非 Google Workspace, [Gemini 企業版](/docs/business), [Google Cloud 專案 pay-as-you-go](/docs/gemini-api#gemini-platform-api-google-cloud)、或企業管理的帳戶）。您必須保持登入 Google 帳戶。 |
+| **支援的介面** | **僅限桌面 Antigravity App**——不適用於 Web、Android、IDE 擴充功能或由 CLI 啟動的網頁工作階段。對於 CLI，請設定 `modelProvider` 和 `GEMINI_API_KEY` ([CLI API 金鑰指南](/docs/install?tab=cli#using-a-gemini-api-key)). |
 | **模型與工作階段** | **僅限本機 Gemini 模型**: 金鑰啟用期間，第三方合作夥伴模型（Claude、OpenAI）無法在本機使用，且 [遠端（雲端）代理](/docs/remote-agents) 一律使用你的 Antigravity 方案配額。 |
 | **切換與重新啟動** | **無切換或自動備援**: 儲存、取代或刪除金鑰需要重新啟動 Antigravity App。如果您的金鑰達到配額/速率限制或驗證錯誤，請求將失敗，直到您修正、取代或刪除它並重新啟動。 |
 | **遠端控制與範圍** | 封鎖超過 [遠端控制](/docs/remote-control). 金鑰依 OS 使用者登入儲存（而非依 Google 帳戶），且僅在以符合資格的個人帳戶登入時啟用。 |
-| **端點與驗證** | 僅連接到公開的 Gemini Developer API（`GOOGLE_GEMINI_BASE_URL` 是 [CLI-only](/docs/install?tab=cli#point-the-cli-to-a-custom-endpoint)). 金鑰會在第一則訊息時驗證, 而非儲存時 — 驗證金鑰於 [Google AI Studio](https://aistudio.google.com/apikey) 如果請求失敗。 |
+| **端點與驗證** | 僅連接到公開的 Gemini Developer API（`GOOGLE_GEMINI_BASE_URL` 是 [僅限 CLI](/docs/install?tab=cli#point-the-cli-to-a-custom-endpoint)). 金鑰會在第一則訊息時驗證, 而非儲存時 — 驗證金鑰於 [Google AI Studio](https://aistudio.google.com/apikey) 如果請求失敗。 |
 
 ## 其他模型
 

@@ -22,9 +22,9 @@ Antigravity SDK
 
 | 您的目標 | 由此開始 | 您將獲得的內容 |
 | --- | --- | --- |
-| **寫作、研究與日常知識工作** | [Knowledge Work 入門指南](/docs/learn/knowledge-work) 和 [Knowledge Work 指南](#knowledge-work-guides) | 第一天的工作區設定、Google Workspace 連接、文件內嵌檢閱、安全團隊分享，以及附範例檔案的逐步導覽。 |
+| **寫作、研究與日常知識工作** | [Knowledge Work 入門指南](/docs/learn/knowledge-work) 和 [知識工作](#knowledge-work) | 第一天的工作區設定、Google Workspace 連接、文件內嵌檢閱、安全團隊分享，以及附範例檔案的逐步導覽。 |
 | **AI 代理新手** | [AI 基礎](#ai-foundations) 依序 | 提示詞、情境衛生、工具與驗證的核心心智模型。 |
-| **依任務配對功能** | [選擇你的工作流程](#choosing-your-workflow) | 並排指南，協助選擇工作位置、新增擴充功能、使用多個代理、遠端工作、設定權限，以及設定知識工作。 |
+| **依任務配對功能** | [決策指南](#decision-guides) | 並排指南，協助挑選工作地點、新增擴充功能、使用多個代理、遠端工作，以及設定權限與自動化。 |
 | **透過建構軟體學習** | [建置指南](#build-guides) | 從空資料夾以可執行提示詞建置的可玩 3D 世界與即時瀏覽器遊戲。 |
 | **擴展現有工作流程** | [情境視窗與權杖](/docs/learn/context-and-tokens) 和 [驗證與防護機制](/docs/learn/verification-and-guardrails) | Antigravity 上下文命令 （`/compact`, `/btw`）、沙箱、掛鉤與審查關卡。 |
 
@@ -46,23 +46,21 @@ Antigravity SDK
 
 ---
 
-## 選擇你的工作流程
+## 決策指南
 
-標題為“選擇你的工作流程”的章節
+標題為「決策指南」的區段
 
-為眼前的任務挑選最簡單的設定：在何處工作、如何 擴充 Antigravity、何時使用多個代理、如何遠端工作、哪些內容 無需詢問即可執行，以及如何設定知識工作工作區。
+為眼前的任務挑選最簡單的設定：在哪裡工作、如何 擴充 Antigravity、何時使用多個代理、如何遠端工作，以及什麼 可以不經詢問就執行。
 
-工作流程選擇介面比較桌面 App、終端機 CLI、程式碼編輯器擴充功能與 Python 程式庫（SDK），並了解切換時哪些內容會延續。
+決策指南選擇使用介面比較桌面 App、Mobile、Web、終端機 CLI、程式碼編輯器擴充功能與 Python SDK，並查看切換時哪些內容會延續。
 
-工作流程擴充 Antigravity先使用內建工具，再只加入你需要的：技能、外部連接（MCP）、互動面板、背景助手或外掛程式。
+決策指南選擇擴充方式先使用內建工具，再只加入你需要的：技能、外部連接（MCP）、互動面板、背景助手或外掛程式。
 
-工作流程選擇代理模式依任務挑選單一聊天、Orchestrator（規劃模型 + 快速模型）、用於一個棘手問題的 /boost、用於協作幫手的 /swarm，或用於可重複多步驟執行的 /run-workflow。
+決策指南選擇代理模式依任務挑選單一聊天、Orchestrator（規劃模型 + 快速模型）、用於一個棘手問題的 /boost、用於協作幫手的 /swarm，或用於可重複多步驟執行的 /run-workflow。
 
-工作流程遠端工作依據你在哪裡輸入、Antigravity 在哪裡工作，在 Connect over SSH、Remote Control 與 Remote Agents 之間選擇。
+決策指南選擇遠端工作流程依您輸入的位置與 Antigravity 工作的地點，在 Connect over SSH、Remote Control、Remote Agents 與 CLI 瀏覽器網頁介面 (--hub) 之間選擇。
 
-工作流程權限與無人值守執行設定 Antigravity 不經詢問能做多少，並在聊天內計時器 (/schedule)、背景工作 (/automation) 與一次性終端機執行 (agy -p) 之間挑選。
-
-知識工作Knowledge Work 入門指南設定知識工作版面、連接本機資料夾與 Google Workspace、以內嵌留言審查草稿，並與團隊成員安全分享工作。
+決策指南選擇權限與自動化設定 Antigravity 不經詢問能做多少，並在聊天內計時器 (/schedule)、背景工作 (/automation) 與一次性終端機執行 (agy -p) 之間挑選。
 
 ---
 
@@ -78,13 +76,17 @@ Antigravity SDK
 
 ![京都暮色海報，以 Ambient Dark 背景為中心，位於霧面深色玻璃的 1 平面海報轉 3D 立體彈出標題膠囊下，展示朱紅色鳥居、石階、燈籠與三花貓。](/assets/image/docs/learn/build-3d-pop-out-poster-studio-poster.webp)建置指南建立 3D 立體彈出海報工作室建立一個零相依性的 Node.js 工作室，由 Nano Banana 3 驅動，將平面海報拆成可編輯的漂浮 3D 圖層，使用 /rewind 俐落地還原大膽的視覺實驗，並用 /copy btw 貼上量身打造的圖層替換提示詞。1 個提示詞/rewind + /copy應用程式 & CLI開啟建置指南
 
+![Cozy Main Street 以 Ambient Dark 背景為中心，位於磨砂深色玻璃的「與朋友一起打造虛擬街道」藥丸按鈕下方，展示三間金色秋日黃昏店面，飄著楓葉，動物店主揮手迎客（Midnight Book Emporium 的貓頭鷹、Sugarplum Bakehouse 的柯基犬，以及 Fireside Cat Cafe 的虎斑貓），上方懸著發光的新月。](/assets/image/docs/learn/build-cozy-main-street-poster.webp)建置指南打造並代管您自己的可分享主街道打造並發佈 Cozy Main Street，一個共用的虛擬社區，具備 Nano Banana 繪本美術素材、Cloud Firestore 與 Google 登入，直接從 Remote Agents 發佈到即時的 .cloud.run 連結。1 個提示詞遠端代理Web、App、行動裝置 & CLI開啟建置指南
+
 ---
 
-## Knowledge Work 指南
+## 知識工作
 
-標題為「知識工作指南」的章節
+標題為「Knowledge Work」的區段
 
-使用可下載或自動產生的 範例檔案，練習日常知識工作工作流程。依照專為 Antigravity App 中的寫作、研究與團隊 審查打造的逐步指南操作。
+在 Antigravity App 中設定 Knowledge Work 版面配置，並以逐步指南練習日常 寫作、研究與團隊檢閱工作流程。
+
+第一天設定Knowledge Work 入門指南設定知識工作版面、連接本機資料夾與 Google Workspace、以內嵌留言審查草稿，並與團隊成員安全分享工作。
 
 ![Google Antigravity 知識工作實作指南標題卡，Ambient Dark 背景上寫著「從雜亂檔案起草發表簡報，四個來源檔案，一份可分享的簡報」。](/assets/image/docs/learn/draft-a-launch-brief-poster.webp)Knowledge Work 指南從雜亂檔案草擬上市簡報在 10 至 15 分鐘內將四個範例發表檔案轉化為精緻的一頁簡報，以內嵌草稿留言加以完善，並封裝供團隊審查。10 至 15 分鐘範例資料夾僅限 App開啟指南
 

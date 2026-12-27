@@ -180,6 +180,7 @@ Antigravity 支援 [`/btw`](/docs/commands/btw) 直接用於不會汙染主討�
 - **[從 Codex 遷移](/docs/migration/codex)**：移轉 Codex `config.toml` MCP 伺服器、技能、提示詞，以及 `AGENTS.md`.
 - **[從 Cursor 遷移](/docs/migration/cursor)**：轉換 Cursor `.mdc` 規則與 `mcp.json` 設定。
 - **[從 Gemini CLI 遷移](/docs/cli/gcli-migration)**：匯入 Gemini CLI 擴充功能、技能與 MCP 伺服器。
+- **[從 Jules 遷移](/docs/migration/jules)**：將 Jules 設定指令碼、記憶、環境變數與排程工作匯出至 Antigravity。
 - **[外掛程式](/docs/plugins)**：安裝、檢查、啟用、停用與驗證 Antigravity 外掛程式。
 - **[代理技能](/docs/skills)**, **[MCP](/docs/mcp)**，與 **[規則](/docs/rules)**：了解 Antigravity 如何探索與載入自訂項目。
 

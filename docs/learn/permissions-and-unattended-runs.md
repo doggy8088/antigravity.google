@@ -48,7 +48,7 @@ Antigravity SDK
 
 標題為“快速變更權限層級”的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-423)[Antigravity CLICLI](#tab-panel-424)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在下列位置挑選全域預設 **設定** > **權限** > **權限預設**，在以下位置依專案覆寫 **設定** > **專案**，或 從訊息框的權限選單切換。請參閱 [權限](/docs/permissions).![在 Antigravity App 訊息框上方開啟的本地權限選擇器，顯示 Request Review 已勾選，旁邊有 Default、Auto 與 Turbo](/assets/image/docs/learn/permissions-picker-learn.png)*顯示於下列項目之前 `v2.39.0`；較新的版本會合併沙箱化的 **預設** 預設值至 **要求審查**.*Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)按下 Shift + Tab 以循環切換 `default`, `accept-edits` (自動核准檔案編輯)， `auto`，與 `plan` (在編輯前 概述計畫)。你也可以傳入 `--mode` 或 `--sandbox` 用於一次執行，或以以下方式編輯 規則 [`/permissions`](/docs/cli/commands/permissions)。請參閱 [選擇執行模式](/docs/cli/modes).![自動模式下的 Antigravity CLI，顯示 auto 狀態列標籤與 Shift+Tab 模式提示](/assets/image/docs/learn/cli-modes-auto-learn.png)
+[Antigravity 應用程式應用程式](#tab-panel-437)[Antigravity CLICLI](#tab-panel-438)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在下列位置挑選全域預設 **設定** > **權限** > **權限預設**，在以下位置依專案覆寫 **設定** > **專案**，或 從訊息框的權限選單切換。請參閱 [權限](/docs/permissions).![權限選擇器在 Antigravity App 訊息方塊上方開啟，顯示 Request Review 已勾選，旁邊有 Auto 與 Turbo](/assets/image/docs/learn/permissions-picker-learn.png)Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)按下 Shift + Tab 以循環切換 `default`, `accept-edits` (自動核准檔案編輯)， `auto`，與 `plan` (在編輯前 概述計畫)。你也可以傳入 `--mode` 或 `--sandbox` 用於一次執行，或以以下方式編輯 規則 [`/permissions`](/docs/cli/commands/permissions)。請參閱 [選擇執行模式](/docs/cli/modes).![自動模式下的 Antigravity CLI，顯示 auto 狀態列標籤與 Shift+Tab 模式提示](/assets/image/docs/learn/cli-modes-auto-learn.png)
 
 需要 allow/deny 以外的自動化護欄嗎？請參閱 [擴充 Antigravity](/docs/learn/extending-antigravity) 和 [掛鉤](/docs/hooks).
 
@@ -65,7 +65,7 @@ Antigravity SDK
 | **一般聊天** | 在你聊天時 | App、CLI、IDE 擴充功能（程式碼編輯器） | 暫停並詢問 | 日常寫作、程式設計、問題解答。 |
 | **[`/goal`](/docs/commands/goal)** | 直到 Antigravity 驗證目標完成 | App、CLI、IDE 擴充功能 | 暫停並詢問 | 有明確終點的較大任務。 |
 | **[`/schedule`](/docs/commands/schedule)** | 聊天保持開啟時的一次性計時器或重複排程 | App、CLI、IDE 擴充功能 | 目前的聊天規則 | 當天提醒與簽到確認。 |
-| **[`/automation`](/docs/commands/automation)** | 在 App 重新啟動後仍保留；每次執行都是全新聊天 | 應用程式 | 自動封鎖 | 每日摘要與每週報告。 |
+| **[`/automation`](/docs/commands/automation)** | 在 App 重新啟動後仍存續並在雲端執行；每次執行都是新聊天 | App、Web | 自動封鎖 | 每日摘要與每週報告。 |
 | **[`agy -p`](/docs/cli/headless)** | 一次性終端機執行（無互動聊天）；執行一次後結束 | CLI | 自動封鎖 | 指令碼與自動化檢查。 |
 
 皆非 `/automation` 亦不 `agy -p` 停滯等待點擊；任何 未核准的內容都會自動被封鎖（`agy -p` 將被封鎖的動作記錄到錯誤 輸出，並仍正常結束，結束碼為 `0`，因此指令碼應檢查其輸出）。 要在 Python 中嵌入 Antigravity？請使用 [Python SDK（開發者程式庫）政策](/docs/sdk/policies).
@@ -78,19 +78,19 @@ Antigravity SDK
 
 標題為“聊天內簽到確認 (/schedule)”的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-425)[Antigravity CLICLI](#tab-panel-426)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-3)`/schedule every weekday at 9am, check meeting-notes for new files and list open action items with owners`隨時請 Antigravity 列出或取消它。在 Antigravity App 中設定平日上午 9 點的 /schedule 計時器，同時訊息框保持就緒。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-4)在互動式的 `agy` 終端機工作階段， `/schedule` 使用相同指令， 並在該終端機工作階段保持開啟期間保持作用中：`/schedule every weekday at 9am, check meeting-notes for new files and list open action items with owners`使用中的排程會顯示在畫面底部的任務計數與以下位置 `/tasks`，你可以在該處按下 Enter 以了解詳細資訊或 k 以 停止一個（或請 Antigravity 取消它）。在 Antigravity CLI 中設定平日上午 9 點的 /schedule 計時器，並在 /tasks 中檢視。
+[Antigravity 應用程式應用程式](#tab-panel-439)[Antigravity CLICLI](#tab-panel-440)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-3)`/schedule every weekday at 9am, check meeting-notes for new files and list open action items with owners`隨時請 Antigravity 列出或取消它。在 Antigravity App 中設定平日上午 9 點的 /schedule 計時器，同時訊息框保持就緒。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-4)在互動式的 `agy` 終端機工作階段， `/schedule` 使用相同指令， 並在該終端機工作階段保持開啟期間保持作用中：`/schedule every weekday at 9am, check meeting-notes for new files and list open action items with owners`使用中的排程會顯示在畫面底部的任務計數與以下位置 `/tasks`，你可以在該處按下 Enter 以了解詳細資訊或 k 以 停止一個（或請 Antigravity 取消它）。在 Antigravity CLI 中設定平日上午 9 點的 /schedule 計時器，並在 /tasks 中檢視。
 
 #### 背景任務 (`/automation`)
 
 標題為“背景任務 (/automation)”的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-427)[Antigravity CLICLI](#tab-panel-428)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-5)`/automation every Monday at 9am Pacific time, check my open pull requests and list any with failing checks`挑選執行頻率、你的時區，以及選用的測試執行。新工作會以 **已暫停** 於 **自動化** 分頁，讓你可以先檢閱已儲存的權限。在 Antigravity App 的 Automations 分頁中設定並開啟重複工作。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-6)`/automation` 僅限 App。在 CLI 中，請使用 [`/schedule`](/docs/commands/schedule) 在開啟的聊天期間，或觸發 [`agy -p`](/docs/cli/headless) 從你的系統 排程器。
+[Antigravity 應用程式應用程式](#tab-panel-441)[Antigravity CLICLI](#tab-panel-442)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-5)`/automation every Monday at 9am Pacific time, check my open pull requests and list any with failing checks`挑選執行頻率、你的時區，以及選用的測試執行。新工作會以 **已暫停** 於 **自動化** 分頁，讓你可以先檢閱已儲存的權限。在 Antigravity App 的 Automations 分頁中設定並開啟重複工作。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-6)`/automation` 僅限 App。在 CLI 中，請使用 [`/schedule`](/docs/commands/schedule) 在開啟的聊天期間，或觸發 [`agy -p`](/docs/cli/headless) 從你的系統 排程器。
 
 #### 一次性終端機執行（`agy -p`)
 
 標題為“一次性終端機執行 (agy -p)”的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-429)[Antigravity CLICLI](#tab-panel-430)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-7)一次性 `-p` 模式僅限 CLI。在 App 中，請使用 [`/schedule`](/docs/commands/schedule) 或 [`/automation`](/docs/commands/automation).Antigravity CLI[「Antigravity CLI」章節](#sr-tab-8)將你的提示詞緊接在下列項目之後 `-p`:`agy -p "Check README.md for broken relative file links and list any mismatches." \
+[Antigravity 應用程式應用程式](#tab-panel-443)[Antigravity CLICLI](#tab-panel-444)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-7)一次性 `-p` 模式僅限 CLI。在 App 中，請使用 [`/schedule`](/docs/commands/schedule) 或 [`/automation`](/docs/commands/automation).Antigravity CLI[「Antigravity CLI」章節](#sr-tab-8)將你的提示詞緊接在下列項目之後 `-p`:`agy -p "Check README.md for broken relative file links and list any mismatches." \
   --sandbox \
   --output-format json \
   --print-timeout 10m`請參閱 [無頭模式](/docs/cli/headless) 用於輸出格式與指令碼撰寫 選項。執行沙箱化的一次性 agy -p 指令，為指令碼印出機器可讀結果並乾淨結束。
@@ -101,7 +101,7 @@ Antigravity SDK
 
 標題為“確保無人值守執行安全”的章節
 
-- 保持沙箱開啟，使指令留在你的專案資料夾內，且無 未經核准的網際網路存取。
+- 保持沙箱開啟，讓指令留在你的專案資料夾內、無 未核准的網際網路存取，並在 Restricted Mode 中檢閱不熟悉的存放庫，使用 [工作區信任](/docs/workspace-trust).
 - 只核准任務所需的特定動作，並在啟用已暫停的 自動化之前，檢視其權限。
 - 通過 `--print-timeout` (加上特定模式與模型）於 `agy -p` 指令碼， 因為沒有預設逾時。
 - 以互動方式登入一次，使用 `agy` 在撰寫指令碼之前，並檢查錯誤輸出 以查看被封鎖的動作（`agy -p` 仍會結束 `0` 當動作被封鎖時）。
@@ -113,7 +113,7 @@ Antigravity SDK
 
 「後續步驟」章節
 
-學習單元下一篇Knowledge Work 入門指南設定知識工作版面、連接本機資料夾與 Google Workspace，並安全審查草稿。
+學習單元下一篇建置可遊玩的 3D 瀏覽器世界在實作建置指南中運用提示詞技巧、群集協作與即時瀏覽器檢查。
 
 參考權限完整的允許/詢問/拒絕規則、優先順序，以及 App 與 CLI 設定。
 
@@ -122,9 +122,9 @@ Antigravity SDK
 CLI 自動化無頭模式agy -p 的選項、輸出格式與指令碼模式。
 
 上一個
-遠端工作
+選擇遠端工作流程
 
 下一步
-Knowledge Work 入門指南
+可遊玩的 3D 瀏覽器世界
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

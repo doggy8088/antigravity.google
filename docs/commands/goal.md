@@ -31,7 +31,7 @@ The `/goal` 指令將代理置於 **目標模式** 適用於目前的請求：
 - **執行直到完成或取消**：沒有迭代次數上限。目標只在代理宣告完成，或您要求代理停止時才會結束。
 - **等待輔助程式**：目標模式不會在代理所依賴的 子代理或背景任務仍在執行時強制代理繼續，因此委派的 工作可正常完成。
 
-目標模式只會改變代理的停止行為。它不會改變你的 [工具權限](/docs/permissions) 或 [產出物審查政策](/docs/artifact-review)，因此您通常 會被要求的所有核准仍然適用。
+目標模式只會改變代理的停止行為。它不會改變你的 [工具權限](/docs/permissions) 或 [計畫審查政策](/docs/implementation-plan#plan-review-policy)，因此您通常 會被要求的所有核准仍然適用。
 
 ## 開始目標
 
@@ -39,7 +39,7 @@ The `/goal` 指令將代理置於 **目標模式** 適用於目前的請求：
 
 類型 `/goal` 後接您希望代理追求的目標。撰寫 目標時請使用明確、可驗證的完成條件，讓代理在 結束前知道應檢查哪些證據。
 
-[Antigravity 應用程式應用程式](#tab-panel-314)[Antigravity CLICLI](#tab-panel-315)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在撰寫器中輸入指令：`/goal Migrate the auth package from session cookies to OAuth2 and make sure all unit and integration tests pass`An **進行中目標** 指示器顯示於撰寫器上方，目標執行 時。對話中較早的目標列於側邊面板 並附其 **使用中**, **已完成**，或 **已取消** 狀態。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在互動式提示中輸入指令：`/goal Migrate the auth package from session cookies to OAuth2 and make sure all unit and integration tests pass`代理會在終端機中跨回合持續工作。使用 `/tasks` 監控它沿途啟動的任何背景殼層命令、計時器或子代理。
+[Antigravity 應用程式應用程式](#tab-panel-321)[Antigravity CLICLI](#tab-panel-322)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在撰寫器中輸入指令：`/goal Migrate the auth package from session cookies to OAuth2 and make sure all unit and integration tests pass`An **進行中目標** 指示器顯示於撰寫器上方，目標執行 時。對話中較早的目標列於側邊面板 並附其 **使用中**, **已完成**，或 **已取消** 狀態。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在互動式提示中輸入指令：`/goal Migrate the auth package from session cookies to OAuth2 and make sure all unit and integration tests pass`代理會在終端機中跨回合持續工作。使用 `/tasks` 監控它沿途啟動的任何背景殼層命令、計時器或子代理。
 
 ## 目標模式的運作方式
 
@@ -74,6 +74,7 @@ Stop the current goal. I'll take it from here.
 - **劃定工作範圍**：列出範圍內的套件、服務或檔案，讓代理 不會過早停止或無限擴展。
 - **大幅變更先擬定計畫**：執行 [`/plan`](/docs/plan) 或 [`/grill-me`](/docs/commands/grill-me) 之前 `/goal` 就 方法達成共識，然後將核准的計畫交給目標模式執行。
 - **與計時器配對**：若要在長期目標期間進行循環簽到，請使用 [`/schedule`](/docs/commands/schedule) 讓代理定期回報進度。
+- **在長時間執行中管理配額**：因為 `/goal` 沒有迭代上限，開放式 目標可能快速消耗配額。請將明確範圍與可驗證的停止 條件與以下結合 [`/plan`](/docs/plan)，選擇 [Orchestrator](/docs/models#orchestrator) 或更快的模型（**Gemini Helium** 或 **Gemini Hydrogen**）當每個步驟都不需要最高推理深度時， 並在下列位置檢查剩餘配額與重設計時器 **設定** > **用量** 或 CLI [`/usage`](/docs/cli/commands/usage) （請參閱 [方案與 AI 點數](/docs/plans#manage-quota-during-multi-agent-and-autonomous-runs)).
 
 ## 後續步驟
 

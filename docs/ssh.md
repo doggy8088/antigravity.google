@@ -31,7 +31,7 @@ Antigravity 應用程式
 
 確認兩台機器都符合這些需求：
 
-- **本機電腦**：Antigravity App（`v2.33.0+` 在 macOS、Windows 或 Linux 上） 以及 OpenSSH（`ssh` 或 `ssh.exe` 於 `PATH`，或設定 `ANTIGRAVITY_SSH_BIN`).
+- **本機電腦**：Antigravity App（在 macOS、Windows 或 Linux 上） 與 OpenSSH（`ssh` 或 `ssh.exe` 於 `PATH`，或設定 `ANTIGRAVITY_SSH_BIN`).
 - **遠端作業系統**：64 位元 Linux（`x86_64` 或 `arm64`）搭配 `glibc` 2.26+（例如 Ubuntu 18.04+、Debian 10+ 或 RHEL 8+）。macOS、Windows 與 `musl` Linux （例如 Alpine）不受支援。
 - **SSH 連接埠轉送**: `AllowTcpForwarding yes` （或 `local`) in `sshd_config` 在主機以及任何 `ProxyJump` 主機。
 - **儲存空間與網路**：對外 HTTPS 存取權與可寫入、可執行的 `$HOME` 目錄（`~/.antigravity-hub-server/` 適用於伺服器與 `~/.gemini/` 適用於代理資料）。

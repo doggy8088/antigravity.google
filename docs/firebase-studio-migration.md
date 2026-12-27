@@ -69,7 +69,7 @@ Antigravity 是本機代理優先 IDE，將 AI 的力量帶入您的本機開發
 1. 在 Firebase Studio 中，點選 **立即移動** 工作區頂部的按鈕。
 2. 依照出現的視窗選擇匯出方式：  如果 **壓縮並下載** 按鈕出現時，按一下它。 否則，請開啟指令面板（Cmd + Shift + P 於 macOS 或 Ctrl + Shift + P 於 ChromeOS、Windows 或 Linux）並執行 **Firebase Studio：Zip & 下載** 指令。
 3. 在本機解壓縮資料夾，並在 Antigravity 中開啟。
-4. 在 Antigravity 的代理面板中輸入以下提示詞。為了最佳化工作流程並節省 Token，建議選取 **Gemini Flash** 模型，專為高速率轉換任務（如檔案轉換）的速度與效率設計： `@fbs-to-agy-export` Antigravity 代理開始專案遷移，過程中會請求您的協助。請依照代理的指引完成遷移流程。如果遇到錯誤，請提示代理再試一次。
+4. 在 Antigravity 的 Agent 窗格中，輸入以下提示詞。為了最佳化你的工作流程並節省權杖，我們建議選取 **Gemini Helium**，其設計著重於大量轉換工作（如檔案轉換）的速度與效率： `@fbs-to-agy-export` Antigravity 代理開始專案遷移，過程中會請求您的協助。請依照代理的指引完成遷移流程。如果遇到錯誤，請提示代理再試一次。
 
 **選項 2：手動匯出**
 

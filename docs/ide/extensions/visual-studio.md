@@ -109,8 +109,8 @@ Antigravity 在 Visual Studio 中的快速鍵是以 開頭的組合鍵 Ctrl + \.
 
 在 **Antigravity 設定** 工具視窗，您可以控制代理 自行處理的程度：
 
-- **[終端機指令自動執行](/docs/agent-settings#terminal-command-auto-execution)**： 在建立規則、技能、外掛程式、 掛鉤或 MCP 伺服器之前，請先載入自訂參考資料。 **要求審查** 以核准每個指令，或 **一律繼續** 以 讓代理執行指令時無須詢問。
-- **[非工作區檔案存取](/docs/agent-settings#agent-non-workspace-file-access)**： 詢問如何使用或設定 Antigravity，並從官方 文件取得答案。
+- **[終端機指令自動執行](/docs/permissions#terminal-command-auto-execution)**： 在建立規則、技能、外掛程式、 掛鉤或 MCP 伺服器之前，請先載入自訂參考資料。 **要求審查** 以核准每個指令，或 **一律繼續** 以 讓代理執行指令時無須詢問。
+- **[非工作區檔案存取](/docs/permissions#agent-non-workspace-file-access)**： 詢問如何使用或設定 Antigravity，並從官方 文件取得答案。
 
 ---
 

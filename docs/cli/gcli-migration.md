@@ -1,8 +1,8 @@
-遷移 - Antigravity CLI
+從 Gemini CLI 遷移 - Antigravity CLI
 cli
 Antigravity CLI
 開始使用
-遷移 - Antigravity CLI Antigravity CLI 開始使用
+從 Gemini CLI 遷移 - Antigravity CLI Antigravity CLI 開始使用
 Antigravity CLI
 # 從 Gemini CLI 遷移
 
@@ -159,7 +159,7 @@ Antigravity 要求遠端 MCP 伺服器使用 Streamable HTTP，且不支援舊�
 
 開始設定新的視覺參數並排解任何設定異常，或探索其他遷移指南：
 
-- **[從 Claude Code 遷移](/docs/migration/claude-code)**, **[Codex](/docs/migration/codex)**，或 **[游標](/docs/migration/cursor)**：使用內建 `/migrate-agent-settings` 技能，位於 Antigravity App 中，可將 MCP 伺服器、技能、規則與指示匯入單一可還原的外掛程式。
+- **[從 Claude Code 遷移](/docs/migration/claude-code)**, **[Codex](/docs/migration/codex)**, **[游標](/docs/migration/cursor)**，或 **[Jules](/docs/migration/jules)**：將 MCP 伺服器、技能、規則、設定指令碼與指示帶入 Antigravity。
 - **[設定、算繪與按鍵繫結](/docs/settings?tab=cli)**：自訂鍵盤快速鍵、主題與螢幕緩衝區。
 - **[疑難排解](/docs/cli/troubleshooting)**：了解如何解決驗證鎖定或路徑問題。
 - **[CLI 參考資料](/docs/cli/reference)**：存取標準參數清單與斜線指令對應。

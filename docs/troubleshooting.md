@@ -41,7 +41,7 @@ App 開啟後呈現空白或深色視窗，且永遠無法載入。
 
 「原因」章節
 
-已知原因之一是防毒或端點安全性軟體在 App 載入時造成干擾。2.0.11 版已修復當時回報的案例。
+已知原因之一是防毒或端點安全軟體在 App 載入時造成干擾。
 
 ### 解析度
 
@@ -76,7 +76,7 @@ App 會在你的電腦上執行背景服務。如果安全軟體封鎖該服務�
 
 1. 完全結束 App 後重新開啟。
 2. 如果你使用防毒或端點安全軟體，請確認它沒有封鎖 Antigravity。
-3. 釋放磁碟空間。2.39.0 版修復了 App 寫入記錄時磁碟已滿導致的當機，2.40.0 版修復了更多由磁碟已滿造成的問題。
+3. 釋放磁碟空間。磁碟已滿可能導致 App 在寫入記錄時當機（2.40.0 版已修復磁碟已滿的當機問題）。
 4. 從以下位置更新至最新版本 [下載頁面](/download).
 
 ---
@@ -102,7 +102,7 @@ App 會在你的電腦上執行背景服務。如果安全軟體封鎖該服務�
 「解決方式」章節
 
 - 直接從以下位置下載最新安裝程式： [下載頁面](/download) 並安裝它。
-- **從較舊的 Linux 安裝升級：** 請參閱 [從較舊的 Linux 安裝升級](/docs/getting-started/#upgrading-from-an-older-linux-install) 切換至自動更新的 `.deb` 或 `.AppImage` package.
+- **從較舊的 Linux 安裝升級：** 請參閱 [從較舊的 Linux 安裝升級](/docs/getting-started/#upgrading-from-an-older-linux-install) 切換至自動更新的 `.deb` 或 `.AppImage` 套件。
 - 在工作網路上，請要求你的管理員允許以下列出的更新與下載主機 [網路允許清單與 mTLS 端點](/docs/business/networking#network-allowlists-and-mtls-endpoints).
 
 ---
@@ -123,7 +123,7 @@ App 會在你的電腦上執行背景服務。如果安全軟體封鎖該服務�
 
 - **如果瀏覽器沒有開啟，** 選取 **複製登入連結**，將連結貼到瀏覽器中，並在該處完成登入。
 - **如果 App 在你登入後持續等待，** 選取 **返回** 在登入畫面上，並再次登入。
-- **如果 App 表示你的帳戶無法登入，** 檢查您帳戶類型的帳戶要求：  個人 Google 帳戶： [為什麼我無法使用個人 Google 帳戶登入？](/docs/faq#why-cant-i-sign-in-with-my-personal-google-account) Google Workspace 帳戶： [我可以使用 Google Workspace 帳戶使用 Antigravity 嗎？](/docs/faq#can-i-use-antigravity-with-my-google-workspace-account) Gemini Enterprise：使用以下方式登入 **使用商務帳戶**, 並查看 [常見登入與授權問題](/docs/business/troubleshooting#common-sign-in-and-license-issues).
+- **如果 App 表示你的帳戶無法登入，** 檢查您帳戶類型的帳戶要求：  個人 Google 帳戶： [為什麼我無法使用個人 Google 帳戶登入？](/docs/faq#why-cant-i-sign-in-with-my-personal-google-account) Google Workspace 帳戶： [我可以使用 Google Workspace 帳戶使用 Antigravity 嗎？](/docs/faq#can-i-use-antigravity-with-my-google-workspace-account) Gemini Enterprise：使用以下方式登入 **使用 Google 繼續** 使用您的工作帳戶（或 **使用企業 SSO (Workforce Identity Federation)** 供外部身分提供者），並參閱 [企業驗證](/docs/business/authentication) 和 [常見登入與授權問題](/docs/business/troubleshooting#common-sign-in-and-license-issues).
 - **如果登入仍然失敗，** 選擇 **登入遇到問題嗎？** 登入畫面上的連結，並傳送附有記錄的報告。
 
 ---
@@ -142,7 +142,7 @@ App 會在你的電腦上執行背景服務。如果安全軟體封鎖該服務�
 
 「解決方式」章節
 
-- **Windows 與 macOS：** 更新至 2.39.0 版或更新版本。App 會使用您的系統 Proxy 設定。
+- **Windows 與 macOS：** 從以下位置更新至最新版本 [下載頁面](/download)。App 使用您的系統 Proxy 設定。
 - **Linux：** 設定 `HTTPS_PROXY` 環境變數（以及 `NO_PROXY` 用於應略過 Proxy 的主機），然後從同一個終端機啟動 App，讓它能取得這些設定。
 - 如果你的網路仍然封鎖連線，請要求你的管理員允許以下列出的主機 [網路允許清單與 mTLS 端點](/docs/business/networking#network-allowlists-and-mtls-endpoints).
 

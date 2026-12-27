@@ -29,7 +29,7 @@ Antigravity 應用程式
 | ![](/assets/image/icons/models/gemini.png)[Gemini Carbon](/blog/gemini-4-carbon-in-google-antigravity) | `gemini-4-carbon` | ✅ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini Helium](/blog/gemini-helium-in-google-antigravity) | `gemini-helium` | ✅ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini Hydrogen](/blog/gemini-4-hydrogen-in-google-antigravity) | `gemini-4-hydrogen` | ✅ |
-| [Orchestrator](/docs/models#orchestrator) | `gemini-pro-orchestrator` | ✅† |
+| ![](/assets/image/icons/models/orchestrator.svg)[Orchestrator](/docs/models#orchestrator) | `gemini-pro-orchestrator` | ✅† |
 | ![](/assets/image/icons/models/gemini.png)[Gemini Argon](/blog/gemini-4-argon-in-google-antigravity) | `gemini-4-argon` | ✅ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini 3.8 Flash](/blog/gemini-3-8-flash-in-google-antigravity) | `gemini-3.8-flash` | ✅ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini 3.7 Flash](/blog/gemini-3-7-flash-in-google-antigravity) | `gemini-3.7-flash` | ✅ |
@@ -50,8 +50,8 @@ Antigravity 應用程式
 
 你的管理員啟用後，模型會自動出現在你的用戶端中：
 
-[Antigravity 應用程式與 IDE](#tab-panel-299)[Antigravity CLI](#tab-panel-300)[Orchestrator](#tab-panel-301)Antigravity 應用程式與 IDE[標題為「Antigravity App 與 IDE」的區段](#sr-tab-1)開啟 **模型選擇器** 於聊天撰寫器選擇您偏好的模型（第三方模型顯示於 下） **其他模型**).**Anthropic Claude Opus 5.5** 和 **Anthropic Claude Sonnet 5.5** 提供四種思考層級——`Low`, `Medium` （預設值）， `High`，與 `Max`—在選取器中顯示為個別項目（例如， **Claude Opus 5.5（High）**). 較高層級允許對複雜任務進行更深入的推理，並消耗更多權杖。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)使用以下方式開始工作階段 `--model` 或在工作階段中途使用以下方式切換： `/model`:`agy --model claude-opus-5-5-medium
-agy --model claude-sonnet-5-5-medium`或使用以下指定基礎模型 ID `--effort` （或 `/effort` 工作階段中途， `agy v1.2.11+`) 以設定推理層級（`low`, `medium`, `high`，或 `max` 用於 Claude 5.5； `xhigh` 支援於 Gemini Neon、Gemini Helium 與 Gemini Hydrogen）：`agy --model claude-opus-5-5 --effort high
+[Antigravity 應用程式與 IDE](#tab-panel-306)[Antigravity CLI](#tab-panel-307)[Orchestrator](#tab-panel-308)Antigravity 應用程式與 IDE[標題為「Antigravity App 與 IDE」的區段](#sr-tab-1)開啟 **模型選擇器** 於聊天撰寫器選擇您偏好的模型（第三方模型顯示於 下） **其他模型**).**Anthropic Claude Opus 5.5** 和 **Anthropic Claude Sonnet 5.5** 提供四種思考層級——`Low`, `Medium` （預設值）， `High`，與 `Max`—在選取器中顯示為個別項目（例如， **Claude Opus 5.5（High）**). 較高層級允許對複雜任務進行更深入的推理，並消耗更多權杖。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)使用以下方式開始工作階段 `--model` 或在工作階段中途使用以下方式切換： `/model`:`agy --model claude-opus-5-5-medium
+agy --model claude-sonnet-5-5-medium`或使用以下指定基礎模型 ID `--effort` （或 `/effort` 工作階段中途）設定推理層級（`low`, `medium`, `high`，或 `max` 用於 Claude 5.5； `xhigh` 支援於 Gemini Neon、Gemini Helium 與 Gemini Hydrogen）：`agy --model claude-opus-5-5 --effort high
 agy --model claude-sonnet-5-5 --effort high`Orchestrator[標題為「Orchestrator」的章節](#sr-tab-3)**[Orchestrator](/docs/models#orchestrator)** (`gemini-pro-orchestrator`) 會自動出現在 **Antigravity 應用程式** 和 **Antigravity CLI** (`agy --model gemini-pro-orchestrator`) 每當你的帳戶已啟用符合資格的規劃器與執行器模型時. 它支援跨 **Gemini 企業版**, **Google Cloud 專案 pay-as-you-go**, **[Application Default Credentials (ADC)](/docs/business/authentication#application-default-credentials-adc)**, **Gemini Team 方案**，與 **Google Workspace pay-as-you-go**.每個角色都會從管理員啟用的目錄中動態解析，預設為第一個啟用的模型，位於 `High` 思考投入程度（或若下列項目則為最高已啟用投入程度 `High` 無法使用）： **規劃器（協調器模型）**: **Gemini Neon** *（預設）*, **Gemini Carbon**, **Gemini Argon** *(僅限透過 Google Cloud 主控台或 Gemini Platform API 的 Gemini Enterprise)*，或 **Claude Opus 5.5** **執行器模型**: **Gemini Helium** *（預設）*, **Gemini Hydrogen** *(Gemini Helium 無法使用時的備援)*, **Gemini Neon**，或 **Claude Sonnet 5.5** 在支援版本上的本機 App 與 CLI 工作階段中，可在以下位置自訂規劃器與執行器模型及推理層級 **設定** > **模型** *(標示為 **模型 & 用量** 於 `v2.42`)* > **Orchestrator 設定** (或輸入框 **Orchestrator** 子選單），位於 App 中，或位於下列項目下 **Orchestrator** 列，位於 `/model` 在 CLI 中。獨立的 `--effort` 和 `/effort` 不適用於 Orchestrator，因為投入程度依角色設定。 範圍需求與備援**自訂選取版本**需要 **Antigravity 應用程式 `v2.40.0+`** 或 **CLI `v1.5.28+`** 涵蓋上方列出的所有商務與企業版方案。Gemini Enterprise、Google Cloud 專案隨用隨付與 ADC 上的較早版本會改用配對 **Gemini Carbon (`High`)** 與 **Gemini Hydrogen (`High`)**.**Enterprise 與 Google Cloud 隨用隨付方案上的 Gemini Helium**需要 **Antigravity 應用程式 `v2.41.1+`** 或 **CLI `v1.5.32+`** 加上管理員啟用；可於下列項目中使用 `global` 和 `us` 位置。固定於其他區域的組織會退回至 **Gemini Hydrogen** 作為預設執行器。**託管的 Remote Agents**託管環境不提供自訂 Orchestrator 選取 [遠端代理](/docs/remote-agents) (`antigravity.google.com/remote`) 供商務與企業版帳戶使用.
 
 ## 架構透明度：混合執行
@@ -73,7 +73,7 @@ Gemini Enterprise 設定
 
 在 Google Cloud 主控台的 AI 開發人員工具下，啟用第三方合作夥伴模型。
 上一個
-Google Cloud 控制台
+企業安全性與治理
 
 下一步
 網路與端點

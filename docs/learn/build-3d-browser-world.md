@@ -25,7 +25,7 @@ Skycrest Archipelago 導覽：執行一個 /swarm 提示詞，觀看四個平行
 | 需求 | 詳細資料 |
 | --- | --- |
 | **格式** | 單一起始提示詞＋即時視覺檢查 |
-| **Antigravity 介面** | [Antigravity 應用程式](/download) (`v2.30.0+` 適用於內建瀏覽器； `v2.31.0+` 下載提示）或 Antigravity CLI（`agy`) |
+| **Antigravity 介面** | [Antigravity 應用程式](/download) 或 Antigravity CLI（`agy`) |
 | **本機工具** | Node.js `22+` （適用於 `node --test`，加上 `npx` 適用於 CLI `/browser`） 與 Python 3 （用於提供靜態檔案）。Three.js CDN 模組需要網際網路存取。 |
 | **瀏覽器後端** | 符合資格 App 帳戶上的內建瀏覽器（個人、Workspace 隨用隨付、Gemini Team、Gemini Enterprise 與 Google Cloud 隨用隨付）。本地 Google Chrome `v144+` 與 `chrome://inspect/#remote-debugging` 已為 CLI 與免費層級或未受管理的 Workspace 帳戶開啟。 |
 | **MCP 或外掛程式** | 無。不需要 Blender、Unity 或外部材質包。 |
@@ -47,12 +47,12 @@ Skycrest Archipelago 導覽：執行一個 /swarm 提示詞，觀看四個平行
 
 如要從頭開始建置並驗證 Skycrest Archipelago，請執行下列步驟：
 
-1. **建立空的專案資料夾** 名為 `skycrest-archipelago` 並在 Antigravity 中開啟它 ： [Antigravity 應用程式應用程式](#tab-panel-389)[Antigravity CLICLI](#tab-panel-390)建立空的 `skycrest-archipelago` 使用 Finder、檔案總管 或資料夾選擇器開啟資料夾，然後在以下位置將其開啟為新專案 **Antigravity App**：點擊 **新專案** 左側邊欄中的圖示，點擊 **新增 資料夾** 選取 `skycrest-archipelago`，並按一下 **建立** （請參閱 [專案](/docs/projects)).在終端機中建立資料夾並啟動 `agy` 在其中：`mkdir skycrest-archipelago
+1. **建立空的專案資料夾** 名為 `skycrest-archipelago` 並在 Antigravity 中開啟它 ： [Antigravity 應用程式應用程式](#tab-panel-397)[Antigravity CLICLI](#tab-panel-398)建立空的 `skycrest-archipelago` 使用 Finder、檔案總管 或資料夾選擇器開啟資料夾，然後在以下位置將其開啟為新專案 **Antigravity App**：點擊 **新專案** 左側邊欄中的圖示，點擊 **新增 資料夾** 選取 `skycrest-archipelago`，並按一下 **建立** （請參閱 [專案](/docs/projects)).在終端機中建立資料夾並啟動 `agy` 在其中：`mkdir skycrest-archipelago
 cd skycrest-archipelago
 agy`
 2. **執行起始提示詞。** 請確認 `skycrest-archipelago` 是您作用中的 專案。點選 **在應用程式中開啟** 於下方的卡片，或點選 **複製提示詞** 並將其貼到您的工作區編輯器中，或 `agy`: `/swarm Build a playable 3D explorer ("Skycrest Archipelago") using a Three.js CDN import map in index.html (no bundler or npm install) in four slices: @world (src/terrain_math.js, src/world.js: island, ocean, pines, rocks, 4 sky islands, clouds, Daylight/Golden Sunset/Starlight presets toggled with T), @physics (src/player.js: glider with WASD or arrow-key movement, Space jump/glide, Shift boost, island landings, terrain-clamped Follow and C-key Orbit camera), @gameplay (src/gameplay.js, index.html, src/main.js: 8 glowing crystals, Web Audio chimes, glass HUD, inline SVG favicon), and @verifier (tests/world_math.test.mjs Node tests for terrain, islands, and crystals, plus local server and /browser check of all 3 sky presets with zero console errors).` 工作者擁有的檔案職責**`@world`**`src/terrain_math.js`, `src/world.js`程序化群島、動畫海洋、實例化松樹與岩石、4 座漂浮天空島、雲朵，以及三種可透過⋯⋯切換的天空預設 `T`.**`@physics`**`src/player.js`Glider-explorer 搭配 `WASD` 或方向鍵移動， `Space` 跳躍與滑翔， `Shift` 加速、島嶼著陸與 Follow 加 `C`-鍵環繞攝影機。**`@gameplay`**`src/gameplay.js`, `index.html`, `src/main.js`Three.js CDN import map、8 顆發光的天空水晶、Web Audio 風鈴音效、玻璃 HUD，以及內嵌 SVG favicon。**`@verifier`**`tests/world_math.test.mjs`針對高程、島嶼與水晶的 Node 單元測試，以及本機伺服器與 `/browser` 驗證全部 3 種天空預設。
-3. **在 Swarm 看板上追蹤平行代理。** 觀看 `@world`, `@physics`, `@gameplay`，與 `@verifier` 在共用看板上張貼進度、測試執行結果與 螢幕截圖： [Antigravity 應用程式應用程式](#tab-panel-391)[Antigravity CLICLI](#tab-panel-392)按一下 **開啟群體 UI** 位於協調者的回覆中，以開啟 **群組** 側邊窗格。在兩者之間切換 **看板**, **成員**，與 **圖表** 檢查 即時訊息與作用中的工作者。![Antigravity App 正在執行 Skycrest Archipelago 叢集，左側的協調者對話列出世界、物理、玩法、驗證器與監控工作者，上方為「Open the Swarm UI」連結；右側的 Swarm 側邊窗格在 Board 分頁中顯示第 1 至 9 則貼文，呈現各工作者將檔案交接給驗證器、驗證器確認 12 項測試通過且瀏覽器主控台零錯誤的過程](/assets/image/docs/learn/build-3d-swarm-board.webp)執行 `/swarm board` 或按下 Alt + S 以全螢幕開啟即時 看板。按下 Alt + J 跳至待處理的 核准，或 Ctrl + K 從提示詞核准。![Antigravity CLI 全螢幕 Swarm 看板，呈現 Skycrest Archipelago 的六人 Roster（使用 Gemini 4 Carbon Medium）、包含協調者簡報與世界、物理、玩法、驗證器交接訊息的 Posts 動態，以及選取的 Message 8，其中驗證器確認 12 項單元測試通過，且三種天空預設皆無瀏覽器主控台錯誤](/assets/image/docs/learn/build-3d-swarm-cli-board.webp)
-4. **在本機驗證並啟動 Skycrest Archipelago：** [Antigravity 應用程式應用程式](#tab-panel-393)[Antigravity CLICLI](#tab-panel-394)`@verifier` 已在建置期間執行單元測試，並可直接從對話為你啟動或 重新啟動本機伺服器。如果 伺服器尚未執行，請要求 Antigravity 在以下連接埠啟動或重新啟動 Skycrest Archipelago `4173`.從你的以下位置執行單元測試並啟動本機伺服器 `skycrest-archipelago` 資料夾：`node --test tests/world_math.test.mjs
+3. **在 Swarm 看板上追蹤平行代理。** 觀看 `@world`, `@physics`, `@gameplay`，與 `@verifier` 在共用看板上張貼進度、測試執行結果與 螢幕截圖： [Antigravity 應用程式應用程式](#tab-panel-399)[Antigravity CLICLI](#tab-panel-400)按一下 **開啟群體 UI** 位於協調者的回覆中，以開啟 **群組** 側邊窗格。在兩者之間切換 **看板**, **成員**，與 **圖表** 檢查 即時訊息與作用中的工作者。![Antigravity App 正在執行 Skycrest Archipelago 叢集，左側的協調者對話列出世界、物理、玩法、驗證器與監控工作者，上方為「Open the Swarm UI」連結；右側的 Swarm 側邊窗格在 Board 分頁中顯示第 1 至 9 則貼文，呈現各工作者將檔案交接給驗證器、驗證器確認 12 項測試通過且瀏覽器主控台零錯誤的過程](/assets/image/docs/learn/build-3d-swarm-board.webp)執行 `/swarm board` 或按下 Alt + S 以全螢幕開啟即時 看板。按下 Alt + J 跳至待處理的 核准，或 Ctrl + K 從提示詞核准。![Antigravity CLI 全螢幕 Swarm 看板，呈現 Skycrest Archipelago 的六人 Roster（使用 Gemini 4 Carbon Medium）、包含協調者簡報與世界、物理、玩法、驗證器交接訊息的 Posts 動態，以及選取的 Message 8，其中驗證器確認 12 項單元測試通過，且三種天空預設皆無瀏覽器主控台錯誤](/assets/image/docs/learn/build-3d-swarm-cli-board.webp)
+4. **在本機驗證並啟動 Skycrest Archipelago：** [Antigravity 應用程式應用程式](#tab-panel-401)[Antigravity CLICLI](#tab-panel-402)`@verifier` 已在建置期間執行單元測試，並可直接從對話為你啟動或 重新啟動本機伺服器。如果 伺服器尚未執行，請要求 Antigravity 在以下連接埠啟動或重新啟動 Skycrest Archipelago `4173`.從你的以下位置執行單元測試並啟動本機伺服器 `skycrest-archipelago` 資料夾：`node --test tests/world_math.test.mjs
 python3 -m http.server 4173` 開啟 `http://localhost:4173` 在你的瀏覽器（或 Antigravity App 中的內建瀏覽器）中探索：  w a s d 或 ↑ ↓ ← → 移動 Space 跳至，並按住 Space 滑動 Shift 提升 t 在兩者之間切換 **Daylight**, **金色夕陽**，與 **Starlight** c 在兩者之間切換 **追蹤** 和 **Orbit** 攝影機
 5. **編輯場景時隨時執行視覺檢查。** 複製並貼上此提示詞 到您的 `skycrest-archipelago` 對話（或點選 **在 App 中開啟** 在該專案處於作用中時）： `/browser Open http://localhost:4173, verify zero console errors, cycle through Daylight, Golden Sunset, and Starlight modes with the T key, test WASD and Space gliding, and show screenshots confirming the camera never clips into terrain.`
 
@@ -112,7 +112,7 @@ python3 -m http.server 4173` 開啟 `http://localhost:4173` 在你的瀏覽器�
 Add a top-right HUD button that downloads the island as a standard 3D model file (.glb) you can open in other 3D apps using Three.js's built-in GLTFExporter (three/addons/exporters/GLTFExporter.js), then verify in /browser that clicking it triggers a clean download with zero console errors.
 ```
 
-在 Antigravity 應用程式內建瀏覽器（`v2.31.0+`), `blob:` 檔案下載 會暫停一次以取得核准。點選 **是，僅允許這次** 在提示時。
+在 Antigravity App 內建瀏覽器中， `blob:` 檔案下載 會暫停一次以取得核准。點選 **是，僅允許這次** 在提示時。
 
 ---
 
@@ -138,7 +138,7 @@ Add a top-right HUD button that downloads the island as a standard 3D model file
 AI 基礎提示與指示審查此建置背後的提示詞結構與限制模式。
 
 上一個
-Knowledge Work 入門指南
+選擇權限與自動化
 
 下一步
 即時彈跳球賠率遊戲

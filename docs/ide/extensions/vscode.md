@@ -138,14 +138,14 @@ The `/usage` 斜線指令僅適用於 Antigravity CLI 與 ACP 編輯器，不適
 
 當代理編輯檔案時，其變更會以內嵌差異的形式顯示在編輯器中：
 
-| 動作 | 選單或按鈕 | macOS | Windows 與 Linux |
-| --- | --- | --- | --- |
-| 接受取得焦點的變更 | **接受** CodeLens 或 **Antigravity：接受取得焦點的變更** | Option + Enter | Alt + Enter |
-| 拒絕取得焦點的變更 | **拒絕** CodeLens 或 **Antigravity：拒絕取得焦點的變更** | Option + Shift + Enter | Alt + Shift + Enter |
-| 解決目前檔案 | **接受目前檔案中的變更** / **拒絕目前檔案中的變更** 在編輯器標題列或操作選單中 | — | — |
-| 解決所有待處理檔案 | **接受所有檔案中的變更** / **拒絕所有檔案中的變更** | — | — |
-| 復原檢視決策 | 復原個別或檔案層級的 **接受** 或 **拒絕** | Cmd + Z | Ctrl + Z |
-| 重做檢視決策 | 重做已復原的 **接受** 或 **拒絕** | Cmd + Shift + Z | Ctrl + Y / Ctrl + Shift + Z |
+| 動作 | 選單或按鈕 | 快速鍵 |
+| --- | --- | --- |
+| 接受取得焦點的變更 | **接受** CodeLens 或 **Antigravity：接受取得焦點的變更** | 選項 + 輸入Alt + 輸入 |
+| 拒絕取得焦點的變更 | **拒絕** CodeLens 或 **Antigravity：拒絕取得焦點的變更** | 選項 + Shift + 輸入Alt + Shift + 輸入 |
+| 解決目前檔案 | **接受目前檔案中的變更** / **拒絕目前檔案中的變更** 在編輯器標題列或操作選單中 | — |
+| 解決所有待處理檔案 | **接受所有檔案中的變更** / **拒絕所有檔案中的變更** | — |
+| 復原檢視決策 | 復原個別或檔案層級的 **接受** 或 **拒絕** | Cmd + ZCtrl + Z |
+| 重做檢視決策 | 重做已復原的 **接受** 或 **拒絕** | Cmd + Shift + ZCtrl + Y / Ctrl + Shift + Z |
 
 若要改在並排差異分頁中檢閱變更，請關閉 `antigravity.enableInlineDiff`。若要允許以下位置上的每個通訊埠 **接受 目前檔案中的變更** 和 **拒絕目前檔案中的變更** 按鈕。
 
@@ -194,14 +194,14 @@ antigravity.google/docs/ide/extensions/vscode
 
 當你選擇 **Antigravity 樣式**時，這些快速鍵會取代預設值：
 
-| 動作 | macOS | Windows 與 Linux |
-| --- | --- | --- |
-| 將焦點移到聊天或附加程式碼 | Cmd + I | Ctrl + I |
-| 開始新的對話 | Cmd + Shift + O | Ctrl + Shift + O |
-| 在聊天中挑選對話 | Cmd + K | Ctrl + K |
-| 開啟 Antigravity 設定 | Cmd + , | Ctrl + , |
-| 記錄中的上一個或下一個對話 | Cmd + [ / Cmd + ] | Ctrl + [ / Ctrl + ] |
-| 開啟 VS Code 設定（已重新綁定） | Cmd + Option + , | Ctrl + Alt + , |
+| 動作 | 快速鍵 |
+| --- | --- |
+| 將焦點移到聊天或附加程式碼 | Cmd + ICtrl + I |
+| 開始新的對話 | Cmd + Shift + OCtrl + Shift + O |
+| 在聊天中挑選對話 | Cmd + KCtrl + K |
+| 開啟 Antigravity 設定 | Cmd + ,Ctrl + , |
+| 記錄中的上一個或下一個對話 | Cmd + [ / Cmd + ]Ctrl + [ / Ctrl + ] |
+| 開啟 VS Code 設定（已重新綁定） | Cmd + 選項 + ,Ctrl + Alt + , |
 
 ### 預設快速鍵
 
@@ -209,22 +209,22 @@ antigravity.google/docs/ide/extensions/vscode
 
 下表列出預設 **VS Code Default** 方案的快速鍵：
 
-| 動作 | macOS | Windows 與 Linux |
-| --- | --- | --- |
-| 切換聊天焦點，或將編輯器選取範圍或目前檔案新增到聊天 | Cmd + L | Ctrl + L |
-| 將終端機選取範圍或輸出加入對話（終端機已聚焦） | Cmd + L | Ctrl + L （選取範圍）／ Ctrl + Alt + L |
-| 開始新的對話 | Cmd + Shift + L | Ctrl + Shift + L |
-| 搜尋或挑選對話 | Cmd + Shift + A | Ctrl + Shift + A |
-| 開啟 Antigravity 設定 | Cmd + Shift + , | Ctrl + Shift + , |
-| 切換模型選取器（面板取得焦點時） | Cmd + / | Ctrl + / |
-| 選取上一個或下一個對話（面板取得焦點時） | Option + ↑ / Option + ↓ | Alt + ↑ / Alt + ↓ |
-| 在對話中尋找（面板取得焦點時） | Cmd + F | Ctrl + F |
-| 為選取的程式碼為 Antigravity 留言 | Cmd + Option + M | Ctrl + Alt + M |
-| 接受取得焦點的內嵌 diff 變更或並排 diff | Option + Enter | Alt + Enter |
-| 拒絕取得焦點的內嵌 diff 變更或並排 diff | Option + Shift + Enter | Alt + Shift + Enter |
-| 復原內嵌差異決策 | Cmd + Z | Ctrl + Z |
-| 重新執行行內差異決策 | Cmd + Shift + Z | Ctrl + Y / Ctrl + Shift + Z |
-| 取消或停止生成（面板取得焦點時） | Esc | Esc |
+| 動作 | 快速鍵 |
+| --- | --- |
+| 切換聊天焦點，或將編輯器選取範圍或目前檔案新增到聊天 | Cmd + LCtrl + L |
+| 將終端機選取範圍或輸出加入對話（終端機已聚焦） | Cmd + LCtrl + L （選取範圍） / Ctrl + Alt + L |
+| 開始新的對話 | Cmd + Shift + LCtrl + Shift + L |
+| 搜尋或挑選對話 | Cmd + Shift + ACtrl + Shift + A |
+| 開啟 Antigravity 設定 | Cmd + Shift + ,Ctrl + Shift + , |
+| 切換模型選取器（面板取得焦點時） | Cmd + /Ctrl + / |
+| 選取上一個或下一個對話（面板取得焦點時） | 選項 + ↑ / 選項 + ↓Alt + ↑ / Alt + ↓ |
+| 在對話中尋找（面板取得焦點時） | Cmd + FCtrl + F |
+| 為選取的程式碼為 Antigravity 留言 | Cmd + 選項 + MCtrl + Alt + M |
+| 接受取得焦點的內嵌 diff 變更或並排 diff | 選項 + 輸入Alt + 輸入 |
+| 拒絕取得焦點的內嵌 diff 變更或並排 diff | 選項 + Shift + 輸入Alt + Shift + 輸入 |
+| 復原內嵌差異決策 | Cmd + ZCtrl + Z |
+| 重新執行行內差異決策 | Cmd + Shift + ZCtrl + Y / Ctrl + Shift + Z |
+| 取消或停止生成（面板取得焦點時） | Esc |
 
 若要變更快速鍵，請開啟 **偏好設定：開啟鍵盤快速鍵** 並搜尋 其指令 ID：
 

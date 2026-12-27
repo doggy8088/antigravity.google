@@ -44,7 +44,7 @@ Antigravity 會自動處理附 PKCE 的 OAuth 2.0 (`S256`) 適用於遠端 MCP �
 連線至受 OAuth 保護的 MCP 伺服器時，Antigravity 會探索伺服器的 Protected Resource Metadata（`/.well-known/oauth-protected-resource`，其 `resource` 值必須與 MCP 伺服器網址相符），以及以下位置的第一個項目： `authorization_servers` (`/.well-known/oauth-authorization-server` 或 `/.well-known/openid-configuration`），然後依下列順序解析用戶端憑證：
 
 1. **手動或預先註冊的用戶端憑證**：使用 `oauth.clientId` （以及選用的 `oauth.clientSecret`）如果在 `mcp_config.json`，或為內建或市集整合設定的預先註冊 OAuth 用戶端。
-2. **用戶端 ID 中繼資料文件 (CIMD)** *（僅限本機介面）*：使用 Antigravity 代管的中繼資料 URL 作為 `client_id` 如果授權伺服器的中繼資料包含 `"client_id_metadata_document_supported": true` （Antigravity App、Antigravity CLI 與 Antigravity IDE 2.6.0 以上版本支援；以下介面不使用 [遠端代理](/docs/remote-agents)).
+2. **用戶端 ID 中繼資料文件 (CIMD)** *（僅限本機介面）*：使用 Antigravity 代管的中繼資料 URL 作為 `client_id` 如果授權伺服器的中繼資料包含 `"client_id_metadata_document_supported": true` （支援 Antigravity App、Antigravity CLI 和 Antigravity IDE；不由下列項目使用： [遠端代理](/docs/remote-agents)).
 3. **動態用戶端註冊 (DCR)**：透過以下方式動態註冊用戶端 [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591) 如果授權伺服器中繼資料包含 `registration_endpoint`.
 
 ### 重新導向 URI 與動態用戶端註冊
@@ -68,7 +68,7 @@ Antigravity 在本機介面與以下介面使用不同的 OAuth 重新導向 URI
 
 標題為「Client ID Metadata Document (CIMD)」的章節
 
-Antigravity 發佈其 [OAuth 用戶端 ID 中繼資料文件](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-client-id-metadata-document) 適用於本機介面（Antigravity App、Antigravity CLI 與 Antigravity IDE 2.6.0 或更新版本），網址如下（Remote Agents 使用 Dynamic Client Registration 或預先註冊的 OAuth 用戶端，而非 CIMD）：
+Antigravity 發佈其 [OAuth 用戶端 ID 中繼資料文件](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-client-id-metadata-document) 供本機介面（Antigravity App、Antigravity CLI 與 Antigravity IDE）使用，網址如下（Remote Agents 使用動態用戶端註冊或預先註冊的 OAuth 用戶端，而非 CIMD）：
 
 ```
 https://antigravity.google/oauth/client-metadata.json
@@ -126,9 +126,9 @@ MCP 伺服器與 OAuth 授權伺服器可以使用 CIMD 驗證本機 Antigravity
 - [建置外掛](/docs/build-plugins)：將你的 MCP 伺服器打包成可分享或 Marketplace 外掛程式。
 
 上一個
-技能
+建置外掛
 
 下一步
-建置外掛
+權限
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

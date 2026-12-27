@@ -1,10 +1,10 @@
-Gemini 管理員主控台
+Gemini Admin Console
 應用程式
 Antigravity 應用程式
 業務
-Gemini 管理員主控台 Antigravity App Business
+Gemini Admin Console Antigravity App 商務版
 Antigravity 應用程式
-# Gemini 管理員主控台
+# Gemini Admin Console
 
 標題為「Gemini 管理主控台」的區段
 
@@ -39,13 +39,13 @@ The **[Gemini Admin Console（`gemini.admin.google.com`)](https://gemini.admin.g
 | **自動** *（預設）* | 開啟 | 未使用沙箱指令的背景安全檢查；存取工作區以外檔案需要核准。 |
 | **Turbo** | 關閉 | 終端機指令、工作區外檔案存取，以及允許的 MCP 與瀏覽器動作會自動執行。 |
 
-Antigravity App 中的開發人員（`v2.37.0+`) 可選擇所選預設值或更嚴格的預設值（萬用字元允許規則會在以下項目下方被移除： **Turbo**). 當主機沒有沙箱時, **要求審查** 和 **自動** 在每個指令前詢問。在 Antigravity CLI 中， `auto` 模式尚不適用於組織管理的帳戶，因此 **要求審查** 和 **自動** 強制執行沙箱化執行，並在沙箱與工作區外顯示提示詞。
+Antigravity App 中的開發人員可選擇所選預設集或更嚴格的預設集（萬用字元 allow 規則會在下列層級以下被移除 **Turbo**). 當主機沒有沙箱時, **要求審查** 和 **自動** 在每個指令前詢問。在 Antigravity CLI 中， `auto` 模式尚不適用於組織管理的帳戶，因此 **要求審查** 和 **自動** 強制執行沙箱化執行，並在沙箱與工作區外顯示提示詞。
 
 ### 瀏覽器與 MCP
 
 標題為「瀏覽器與 MCP」的區段
 
-- **瀏覽器存取**：開啟 **瀏覽器** 開啟或關閉 *(預設啟用)*，設定 **瀏覽器 JavaScript** (**已停用**, **要求審查**，或 **允許** [預設]——適用於以 Chrome 為基礎的 `/browser` 工作階段），並使用下列項目限制代理導覽 **允許的 URL**. 同時控制 [內建瀏覽器與瀏覽器代理](/docs/browser) 在 Antigravity App 與 Chrome DevTools 中 `/browser` access.
+- **瀏覽器存取**：開啟 **瀏覽器** 開啟或關閉 *(預設啟用)*，設定 **瀏覽器 JavaScript** (**已停用**, **要求審查**，或 **允許** [預設]——適用於以 Chrome 為基礎的 `/browser` 工作階段），並使用下列項目限制代理導覽 **允許的 URL**. 同時控制 [內建瀏覽器與瀏覽器代理](/docs/browser) 在 Antigravity App 與 Chrome DevTools 中 `/browser` 存取權。
 - **MCP 伺服器**：開啟 **MCP 伺服器** 開啟或關閉，並可選擇 **允許的伺服器設定** JSON 允許清單。
 
 ### 語音聽寫
@@ -115,7 +115,7 @@ Google Cloud 控制台
 
 設定 Google Cloud 主控台 AI 開發者工具政策、VPC Service Controls 與 Cloud Audit Logs。
 上一個
-Gemini API
+Gemini Enterprise 方案
 
 下一步
 驗證

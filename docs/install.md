@@ -33,7 +33,7 @@ Antigravity 在以下範圍使用統一的驗證層 **Antigravity 應用程式**
 1. 啟動 **Antigravity 應用程式**.
 2. 按一下 **登入** 開啟瀏覽器驗證流程。
 3. 使用您的個人 Google 帳戶（Free、Pro 或 Ultra 方案）完成以瀏覽器為基礎的 OAuth 流程。
-4. 完成重新導向回 Antigravity App。首次啟動時（`v2.30.0+`), 選擇你的工作角色 (或按一下 **略過** 供 **軟體工程**) 並確認 **條款 & 資料使用** 設定您的初始 [介面版面配置](/docs/settings#interface-layout) 與入門提示詞（[開始使用](/docs/getting-started)).
+4. 完成重新導向回 Antigravity App。首次啟動時，選擇您的工作角色（或點按 **略過** 供 **軟體工程**) 並確認 **條款 & 資料使用** 設定您的初始 [介面版面配置](/docs/settings#interface-layout) 與入門提示詞（[開始使用](/docs/getting-started)).
 
 ### 商務、Google Workspace 與 Gemini Enterprise 帳戶
 

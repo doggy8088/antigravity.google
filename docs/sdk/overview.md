@@ -168,9 +168,6 @@ Beta 版工作流程使用 beta.workflows 編排確定性多代理管線、平�
 - **[更新日誌](/docs/changelog)**：追蹤新功能、模型預設值與 跨 Antigravity SDK 版本的重大變更（亦可於以下項目取得 [`CHANGELOG.md`](https://github.com/google-antigravity/antigravity-sdk-python/blob/main/google/antigravity/CHANGELOG.md)).
 - **[Gemini API Antigravity Agent](https://ai.google.dev/gemini-api/docs/antigravity-agent)**： 請使用受管雲端 REST 與 gRPC Antigravity Agent API，而非本地 Python SDK 執行階段。
 
-上一個
-互動式季度檢討 hub
-
 下一步
 快速入門
 

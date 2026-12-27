@@ -126,7 +126,7 @@ agy --hub --hub-port 8080
 - **內建側邊面板瀏覽器**: 連結會在您的一般瀏覽器中開啟，而非 內嵌的側邊面板分頁。 [`/browser`](/docs/commands/browser/) 需要 Node.js（`npx` 於 `PATH`) 並附加至本機 Google Chrome (`v144+` 與 `chrome://inspect/#remote-debugging` 已啟用）位於同一個主機上，該主機 `agy --hub` 執行——它無法跨下列項目連接 `ssh -L` 至您本機 電腦上的 Chrome。
 - **邊車**: 全部 [sidecars](/docs/sidecars/)——自訂外掛程式 UI sidecar 面板與背景／排程自動化 sidecar——都需要桌面 Antigravity App，且不會在下列項目中啟動 `--hub` 模式。
 - **工作區信任（限制模式）**: Restricted Mode 提示專屬於 桌面 Antigravity App； `agy --hub` 將已開啟的工作區視為 受信任。
-- **透過 SSH 連線**: 受管理的遠端 SSH 視窗與自動遠端伺服器 佈建需要桌面 Antigravity App（`v2.33.0+`).
+- **透過 SSH 連線**：受管理的遠端 SSH 視窗與自動遠端伺服器 佈建需要桌面版 Antigravity App。
 - **更新**: 使用以下方式從 shell 更新二進位檔 `agy update` 而非 應用程式內自動更新工具。
 
 ## 疑難排解
@@ -150,16 +150,16 @@ agy --hub --hub-port 8080
 「後續步驟」章節
 
 - [Agent View](/docs/cli/agent-view/): 在由共用本機伺服器支援的分割終端機工作區中，監控並分類平行 CLI 對話。
-- [CLI 指令與旗標](/docs/cli/reference/): 檢閱所有 Antigravity CLI 旗標、子指令與 `settings.json` keys.
+- [CLI 指令與旗標](/docs/cli/reference/): 檢閱所有 Antigravity CLI 旗標、子指令與 `settings.json` 金鑰。
 - [透過 SSH 連線](/docs/ssh/): 透過 OpenSSH 直接在 專用 Antigravity App 視窗中開啟遠端 Linux 電腦。
 - [遠端控制](/docs/remote-control/): 透過 WebRTC 或雲端中繼，從任何裝置監控並驅動桌面或 CLI 工作階段。
 - [遠端代理](/docs/remote-agents/): 在 Google 管理的雲端環境中執行背景代理任務。
 - [無頭模式](/docs/cli/headless/): 使用以下方式編寫非互動式單一提示詞 與 CI 執行指令碼 `agy -p`.
 
 上一個
-無頭模式
+Antigravity Mobile 工作流程
 
 下一步
-ACP 伺服器 (agy acp)
+無頭模式
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

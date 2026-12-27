@@ -56,7 +56,6 @@ antigravity.google/docs/cli/reference
 | **[`/btw`](/docs/commands/btw) `<query>`** | 公用程式 | — | 詢問 [在背景執行的旁支問題](/docs/commands/btw) 不中斷主對話。 |
 | **[`/changelog`](/docs/cli/commands/changelog)** | 公用程式 | — | 開啟 [互動式版本說明檢視器](/docs/cli/commands/changelog) 或於無頭模式列印 CLI 變更。 |
 | **`/clear`** | 公用程式 | `/new` | 清除終端機並重設作用中的對話情境。 |
-| **[`/codesearch`](/docs/cli/commands/codesearch)** | 公用程式 | `/cs`, `/search` | 已從 Antigravity CLI 移除。輸入 `/codesearch`, `/cs`，或 `/search` 會列印移除通知，且不再開啟搜尋面板。 |
 | **[`/compact`](/docs/commands/compact) `[message]`** | 對話 | — | 將目前為止的對話摘要為 [壓縮檢查點](/docs/commands/compact) 釋出情境，並可選擇繼續 `<message>`. |
 | **`/config`** | 設定 | `/settings` | 開啟互動式設定編輯器覆疊層。 |
 | **[`/context`](/docs/cli/commands/context)** | 公用程式 | — | 開啟 [情境用量視覺化面板](/docs/cli/commands/context). |
@@ -116,9 +115,10 @@ antigravity.google/docs/cli/reference
 | 金鑰 | TUI 指令 | 動作行為 |
 | --- | --- | --- |
 | Esc | `cli.escape` | 關閉作用中的面板、停止作用中的串流，或清除空白提示詞。 |
-| Esc 兩次 | `cli.escape` | 在代理閒置時的空提示詞上，開啟 [逐字稿模式](/docs/cli/conversations#browsing-and-rewinding-with-transcript-mode) 在全螢幕模式中，或 inline 模式中的僅聊天倒回選擇器（`v1.5.19+`). |
+| Esc 兩次 | `cli.escape` | 在代理閒置時的空提示詞上，開啟 [逐字稿模式](/docs/cli/conversations#browsing-and-rewinding-with-transcript-mode) 在全螢幕模式，或內嵌模式中僅限聊天的倒帶選擇器。 |
 | Ctrl + C | `cli.escape` | 中斷代理目前的回合。當沒有任何工作在執行時，按兩次即可結束 CLI。 |
 | Ctrl + D | `cli.exit` | 離開 CLI 工作階段（僅在提示詞方塊為空時）。 |
+| Ctrl + Z | `cli.suspend` | 將 CLI 工作階段暫停至終端機背景。 |
 | Ctrl + L | `cli.clear_screen` | 重新整理並清除視覺終端機緩衝區。 |
 | Alt + [ | `agent_view.focus_left` | 開啟 [Agent View](/docs/cli/agent-view) 或向左移動一個版面配置，朝向僅清單檢視（`v1.6.0+`）。請參閱 [Agent View 鍵盤快捷鍵](/docs/cli/agent-view#keyboard-shortcuts) 以了解清單動作。 |
 | Alt + ] | `agent_view.focus_right` | 步進一個 [Agent View](/docs/cli/agent-view) 版面配置向右朝向單一對話檢視（`v1.6.0+`). |
@@ -132,9 +132,10 @@ antigravity.google/docs/cli/reference
 | 金鑰 | TUI 指令 | 動作行為 |
 | --- | --- | --- |
 | Enter | `cli.enter` | 將您的提示詞或目前的選單選項提交給代理。 |
-| Shift + Enter / Ctrl + J | `prompt.insert_newline` | 插入乾淨的換行而不送出。 |
+| Alt + M | `prompt.submit_alternate` | 以相反方向傳送一則訊息，從你的 **已排入佇列的訊息** 設定：在目前步驟之後，而非排入佇列等到回合結束；或排入佇列，而非在回合中途。 |
+| Alt + Enter / Ctrl + J / Shift + Enter | `prompt.insert_newline` | 插入乾淨的換行而不送出。 |
 | Shift + Tab | `cli.cycle_mode` | 在執行模式之間循環切換 (`default` > `accept-edits` > `auto` > `plan`; `auto` 僅在可用的情況下）。 |
-| Ctrl + V | `edit.paste` | 將圖形媒體檔案或剪貼簿區塊貼入提示詞。 |
+| Ctrl + V / Alt + V | `edit.paste` | 將文字、圖形媒體檔案或剪貼簿區塊貼到提示詞中。 |
 | Ctrl + O | `view.toggle_trajectory` | 展開或收合詳細的工具推理輸出。 |
 | Ctrl + R | `view.review_artifact` | 開啟產出物審查面板。 |
 | Ctrl + G | `edit.open_editor` | 在外部編輯器中開啟您的提示詞（ `editor` 設定；預設為 `$EDITOR`). |
@@ -146,6 +147,7 @@ antigravity.google/docs/cli/reference
 | Ctrl + E | `—` | 將提示詞插入游標移至行尾。 |
 | Ctrl + _ / Ctrl + Shift + - | `edit.undo` | 還原上一個編輯。 |
 | Ctrl + Shift + Z | `edit.redo` | 重做上一個復原的文字操作。 |
+| Ctrl + Y | `edit.yank` | 貼上（yank）kill ring 中的文字。 |
 | Ctrl + D | `—` | 向前刪除（僅在提示詞框非空白時）。 |
 | F5 | `voice.start_dictation` | 啟動或停止 [語音聽寫](/docs/cli/commands/voice). |
 | F6 | `live.toggle` | 開始即時語音通話，或在通話進行中切換靜音。 |
@@ -163,8 +165,11 @@ antigravity.google/docs/cli/reference
 | ↑ / ↓ | `navigation.up` / `navigation.down` | 將反白選取項目向上或向下捲動一個項目。 |
 | PgUp / Shift + ↑ | `navigation.page_up` / `navigation.half_page_up` | PgUp 將使用中的文字檢視區向上捲動一頁； Shift + ↑ 向上捲動半頁。 |
 | PgDn / Shift + ↓ | `navigation.page_down` / `navigation.half_page_down` | PgDn 將使用中的文字檢視區向下捲動一頁； Shift + ↓ 向下捲動半頁。 |
+| Ctrl + Home / Ctrl + End | `navigation.go_to_top` / `navigation.go_to_bottom` | 直接將使用中的檢視區跳至頂部或底部。 |
 | ← / → | `navigation.left` / `navigation.right` | 在多頁結構（如工作階段選擇器）內切換頁面。 |
 | Tab | `navigation.tab` | 確認醒目提示的斜線指令自動填入選項。 |
+| F2 | `item.rename` | 重新命名對話選擇器中反白的對話。 |
+| F4 | `item.delete` | 刪除對話選取器中醒目提示的對話。 |
 
 ### 工具確認
 
@@ -176,6 +181,7 @@ antigravity.google/docs/cli/reference
 | --- | --- | --- |
 | y | `confirm.yes` | 授權建議的工具、指令或使用中產出物。 |
 | n | `confirm.no` | 拒絕提議的工具、指令或使用中的產出物。 |
+| Ctrl + G | `—` | 將待處理的 Shell 指令展開為 CLI 內的完整畫面編輯器，讓您在核准前編輯（固定快捷鍵；不會開啟您的外部編輯器）。 |
 | Shift + A | `—` | （位於審查面板內）以單一動作核准所有生成的產出物（內建快速鍵）。 |
 
 ## 命令列旗標
@@ -186,7 +192,7 @@ antigravity.google/docs/cli/reference
 
 | 旗標 | 預設 | 描述 |
 | --- | --- | --- |
-| **`--mode`** | `""` | 設定代理 [執行模式](/docs/cli/modes) 用於此工作階段： `accept-edits`, `auto` (`v1.3.5+` 在 macOS 與 Linux 上， `v1.4.4+` 在 Windows 上；需要終端機沙箱；不適用於商務或企業版帳戶；如果無法使用，CLI 會在以下模式中執行： `default` 模式和 `auto` 會從 Shift+Tab 和 `/config`), or `plan`. |
+| **`--mode`** | `""` | 設定代理 [執行模式](/docs/cli/modes) 用於此工作階段： `accept-edits`, `auto` （需要終端機沙箱；不適用於企業或商用帳戶；若無法使用，CLI 會以此模式執行： `default` 模式和 `auto` 會從 Shift+Tab 和 `/config`), or `plan`. |
 | **`--model`** | — | 選取目前 CLI 工作階段的模型（請參閱 `agy models`). |
 | **`--effort`** | — | 設定 [推理強度](/docs/cli/commands/effort) 用於目前的 CLI 工作階段 (`low` 透過 `max`，視模型而定）。 |
 | **`--agent`** | — | 選取目前 CLI 工作階段的代理（請參閱 `agy agents`). |
@@ -200,7 +206,7 @@ antigravity.google/docs/cli/reference
 | **`--json-schema`** | — | JSON schema 字串或 schema 檔案路徑，用於在列印模式中強制結構化輸出。 |
 | **`--print-timeout`** | `0s` | 列印模式的選用時間限制（`0` 等到回合完成為止）。 |
 | **`--disable-slash-commands`** | `false` | 在列印模式下停用斜線指令和技能展開。 |
-| **`--sandbox`** | `false` | 在啟用 OS 隔離限制的終端機沙箱中執行（在 `v1.4.4+`, 若您的電腦無法使用沙箱，則不會有任何效果). |
+| **`--sandbox`** | `false` | 在已啟用 OS 圍堵限制的終端機沙箱中執行（若你的電腦無法使用沙箱則無效果）。 |
 | **`--settings`** | `""` | 覆寫 `settings.json` 鍵，僅供此工作階段使用（絕不儲存至磁碟）。傳入以 `{` 開頭的內嵌 JSON 物件，或 JSON 檔案路徑。 |
 | **`--dangerously-skip-permissions`** | `false` | 自動核准所有工具權限要求，不進行提示。 |
 | **`--hub`** | `false` | 提供 [Antigravity Web UI](/docs/cli/hub/) 在本機 HTTP 連接埠上，而非啟動終端機 UI（`v1.6.0+`). |
@@ -221,9 +227,9 @@ antigravity.google/docs/cli/reference
 
 | 子指令 | 描述 |
 | --- | --- |
-| **`agy acp`** | 開始 [代理用戶端通訊協定 (ACP)](/docs/cli/acp) stdio 伺服器。 |
+| **`agy acp`** | 開始 [代理用戶端通訊協定 (ACP)](/docs/ide/extensions/acp/) stdio 伺服器，讓 ACP 編輯器可以執行 Antigravity CLI。 |
 | **`agy agents`** (`agent`) | 列出可用的自訂代理。 |
-| **`agy agentview`** | 在以下位置開啟互動式 CLI [Agent View](/docs/cli/agent-view) (`v1.6.0+`）。支援 `--needs-you`, `--remote-agent`, 以及可選的 `[search]` query. |
+| **`agy agentview`** | 在以下位置開啟互動式 CLI [Agent View](/docs/cli/agent-view) (`v1.6.0+`）。支援 `--needs-you`, `--remote-agent`, 以及可選的 `[search]` 查詢。 |
 | **`agy changelog`** | 顯示 [更新日誌與版本說明](/docs/cli/commands/changelog). |
 | **`agy conversations`** | [列出、清理與壓縮已儲存的對話](/docs/cli/conversations#listing-cleaning-and-compacting-saved-conversations) (`list`, `clean`, `compact`). |
 | **`agy help`** | 顯示子指令的說明。 |
@@ -237,7 +243,7 @@ antigravity.google/docs/cli/reference
 | **`agy remote-control`** | 管理 [遠端控制](/docs/remote-control?tab=cli) 背景常駐程式（`start`, `status`, `stop`). |
 | **`agy server`** | 管理 [共用的本機 CLI 伺服器](/docs/cli/agent-view#shared-local-cli-server) (`start`, `status`, `stop`, `restart`, `run`) (`v1.6.0+`). |
 | **`agy update`** | 將 Antigravity CLI 更新至最新版本。 |
-| **`agy usage`** | 顯示你的 [模型配額](/docs/cli/commands/usage) 不啟動 TUI（`v1.5.22+`）。加入 `--json` 或 `--output-format` (`text`, `json`, `stream-json`）供指令碼使用。 |
+| **`agy usage`** | 顯示你的 [模型配額](/docs/cli/commands/usage) 而不啟動 TUI。新增 `--json` 或 `--output-format` (`text`, `json`, `stream-json`）供指令碼使用。 |
 
 ## 設定鍵（`settings.json`)
 
@@ -264,14 +270,14 @@ antigravity.google/docs/cli/reference
 
 | 選項鍵名稱 | 值類型 | 系統預設值 | 參數特性 & 選項 |
 | --- | --- | --- | --- |
-| **`agentMode`** | 字串 | `"auto"` 適用時（`v1.5.7+`)，否則 `""` （預設模式） | 預設啟動方式 [執行模式](/docs/cli/modes): `""` （標準 `default` 模式）， `"accept-edits"` （自動核准工作區檔案編輯）， `"auto"` (`v1.3.5+` 在 macOS 與 Linux 上， `v1.4.4+` 在 Windows 上；需要終端機沙箱；自動核准工作區編輯，允許在不提示的情況下讀取工作區以外的檔案，位於 `v1.5.14+`，自動核准其他 VCS 儲存庫中的安全編輯，以及安全、非隱藏、非系統路徑上的非取代式新增，同時其他工作區外寫入仍會提示；預設在終端機沙箱中執行指令；並自動檢查任何需要在沙箱外執行的指令，讓安全、可還原的指令無需提示即可執行，而不可還原的動作仍會提示；不適用於商務或企業版帳號；如果無法使用，CLI 會以 `default` 模式和 `auto` 已對以下對象隱藏 Shift + Tab 和 `/config`), or `"plan"` （在撰寫程式碼前先研究並擬定大綱）。可透過下列方式依工作階段覆寫： `--mode`. |
+| **`agentMode`** | 字串 | `"auto"` 如有提供，否則 `""` （預設模式） | 預設啟動方式 [執行模式](/docs/cli/modes): `""` （標準 `default` 模式）， `"accept-edits"` （自動核准工作區檔案編輯）， `"auto"` （需要終端機沙箱；自動核准工作區編輯、允許不經提示讀取工作區外的檔案、自動核准其他 VCS 存放庫中的安全編輯，以及在安全、非隱藏、非系統路徑上進行不取代既有內容的新增，而其他工作區外寫入仍會提示、預設在終端機沙箱中執行指令，並自動檢查任何需要在沙箱外執行的指令，讓安全、可還原的指令不經提示即可執行，而不可逆的動作仍會提示；不適用於企業或商用帳戶；若無法使用，CLI 會以此模式執行： `default` 模式和 `auto` 已對以下對象隱藏 Shift + Tab 和 `/config`), or `"plan"` （在撰寫程式碼前先研究並擬定大綱）。可透過下列方式依工作階段覆寫： `--mode`. |
 | **`agentViewOnStart`** | boolean | `false` | 直接在以下位置開啟裸互動式工作階段 [Agent View](/docs/cli/agent-view) 在下次啟動時（`v1.6.0+`). 本機工作階段會附加至共用的本機 CLI 伺服器或啟動它, 除非 `--no-server` 已傳入。以以下方式啟動 `-c`, `-r`, `--conversation`, `--resume`, `-i`，或 `--remote-control` 保持單一對話檢視。 |
 | **`sharedServer`** | 字串 | `"off"` | 控制預設附加至 [共用的本機 CLI 伺服器](/docs/cli/agent-view#shared-local-cli-server) 適用於本機互動式工作階段（`v1.6.0+`): `"off"` (保持獨立運作, 除非 `--server`, `agy agentview`，或 `agentViewOnStart` 已使用）， `"attach"` (在伺服器已執行時附加; 否則保持獨立運作), 或 `"auto-start"` (附加至執行中的伺服器, 或在未作用時於背景啟動一個). 於下次啟動時生效. |
-| **`colorScheme`** | 字串 | `"terminal"` | 色彩主題： `"light"`, `"solarized light"`, `"colorblind-friendly light"`, `"dark"`, `"solarized dark"`, `"colorblind-friendly dark"`, `"tokyo night"`, `"terminal"` (繼承原生 Shell 顏色)， `"adaptive"` (`v1.5.23+`；在 之間切換 `lightColorScheme` 和 `darkColorScheme` 當您的終端機背景在淺色與深色之間變更時），或下列項目的名稱 [自訂顏色主題](/docs/themes?tab=cli) 於 `~/.gemini/antigravity-cli/themes/` (`v1.6.1+`). |
-| **`lightColorScheme`** | 字串 | `"light"` | 該配置 `"adaptive"` 在淺色終端機背景上使用（`v1.5.23+`): `"light"`, `"solarized light"`, `"colorblind-friendly light"`, `"terminal"`，或自訂淺色主題 (`v1.6.1+`）。其他色彩配置會忽略。 |
-| **`darkColorScheme`** | 字串 | `"dark"` | 該配置 `"adaptive"` 在深色終端機背景上使用（`v1.5.23+`): `"dark"`, `"solarized dark"`, `"colorblind-friendly dark"`, `"tokyo night"`, `"terminal"`，或自訂深色主題 (`v1.6.1+`）。其他色彩配置會忽略。 |
+| **`colorScheme`** | 字串 | `"terminal"` | 色彩主題： `"light"`, `"solarized light"`, `"colorblind-friendly light"`, `"dark"`, `"solarized dark"`, `"colorblind-friendly dark"`, `"tokyo night"`, `"terminal"` (繼承原生 Shell 顏色)， `"adaptive"` （在下列項目之間切換 `lightColorScheme` 和 `darkColorScheme` 當您的終端機背景在淺色與深色之間變更時），或下列項目的名稱 [自訂顏色主題](/docs/themes?tab=cli) 於 `~/.gemini/antigravity-cli/themes/` (`v1.6.1+`). |
+| **`lightColorScheme`** | 字串 | `"light"` | 該配置 `"adaptive"` 在淺色終端機背景上使用的項目： `"light"`, `"solarized light"`, `"colorblind-friendly light"`, `"terminal"`，或自訂淺色主題 (`v1.6.1+`）。其他色彩配置會忽略。 |
+| **`darkColorScheme`** | 字串 | `"dark"` | 該配置 `"adaptive"` 在深色終端機背景上使用的項目： `"dark"`, `"solarized dark"`, `"colorblind-friendly dark"`, `"tokyo night"`, `"terminal"`，或自訂深色主題 (`v1.6.1+`）。其他色彩配置會忽略。 |
 | **`altScreenMode`** | 字串 | `"default"` | 螢幕緩衝區用量： `"default"` （以行內方式呈現對話，並在替換畫面中開啟全螢幕檢視）， `"always"` （在替換畫面中執行整個 TUI），或 `"never"` （從不使用替換畫面；僅適用於 `settings.json`). |
-| **`toolPermission`** | 字串 | `"request-review"` | 全域安全預設： `"request-review"` （對 write、bash、網路與 MCP 工具提示，除非允許規則涵蓋它們）， `"proceed-in-sandbox"` （當沙箱開啟且指令在其中執行時，執行終端機指令不提示；在 `v1.4.4+`，行為類似 `"request-review"` 若沙箱無法使用）， `"always-proceed"` （執行指令、網路要求與 MCP 工具時不提示，除非詢問或拒絕規則相符），或 `"strict"` （在每個工具動作前提示，包括檔案讀取，即使允許規則相符亦然）。拒絕規則適用於每種模式。 |
+| **`toolPermission`** | 字串 | `"request-review"` | 全域安全預設： `"request-review"` （對 write、bash、網路與 MCP 工具提示，除非允許規則涵蓋它們）， `"proceed-in-sandbox"` （當沙箱開啟且指令在其中執行時，不經提示執行終端機指令；行為如同 `"request-review"` 若沙箱無法使用）， `"always-proceed"` （執行指令、網路要求與 MCP 工具時不提示，除非詢問或拒絕規則相符），或 `"strict"` （在每個工具動作前提示，包括檔案讀取，即使允許規則相符亦然）。拒絕規則適用於每種模式。 |
 | **`artifactReviewPolicy`** | 字串 | `"asks-for-review"` | 當代理就產出物（例如實作計畫）徵求意見回饋時，是否等待您的審查： `"asks-for-review"` （一律等待）， `"agent-decides"` （目前與以下相同： `"asks-for-review"`), or `"always-proceed"` （從不等待）。不影響檔案編輯。 |
 | **`notifications`** | boolean | `false` | 當代理需要您的核准或答覆，或完成其回合時，響起終端機鈴聲並顯示桌面通知。 |
 | **`showTips`** | boolean | `true` | 在代理產生回覆時顯示有用的使用提示。 |
@@ -279,8 +285,8 @@ antigravity.google/docs/cli/reference
 | **`editor`** | 字串 | `"auto"` | 用於開啟產出物和檔案以及撰寫提示詞的外部編輯器 (Ctrl + G): `"auto"` （使用 `$EDITOR`, 然後改用 `vim`，或 `edit` 和 `notepad` 在 Windows 上）， `"vim"`, `"emacs"`, 或任何其他編輯器指令. |
 | **`editorMode`** | 字串 | `"default"` | 提示詞編輯模型： `"default"` （純文字編輯）或 `"vim"` （模態編輯）。有別於 `editor`，選取外部程式。請參閱 [Vim 編輯器模式](/docs/cli/vim-editor-mode). |
 | **`vimInsertFirst`** | boolean | `false` | 以插入模式啟動 Vim 編輯，並建立空白的 Enter 提交。需要 `editorMode` 設為 `"vim"`. |
-| **`allowNonWorkspaceAccess`** | boolean | `false` | 讓代理能讀取並編輯工作區資料夾之外的檔案，但須遵守 `toolPermission`, `agentMode`，以及您的權限規則（位於 `auto` 模式，位於 `v1.5.14+`，讀取工作區外檔案預設已允許，且其他 VCS 儲存庫中的安全編輯，以及安全、非隱藏、非系統路徑上的非取代式新增都會自動核准；其他工作區外寫入仍會詢問，除非此設定為 `true` 或 `write_file` 允許規則比對結果）。 |
-| **`enableTerminalSandbox`** | boolean | `false` | 將代理啟動的所有本機執行指令限制在 OS 隔離環內（在 `v1.4.4+`, 若您的電腦無法使用沙箱，則不會有任何效果). |
+| **`allowNonWorkspaceAccess`** | boolean | `false` | 讓代理能讀取並編輯工作區資料夾之外的檔案，但須遵守 `toolPermission`, `agentMode`，以及您的權限規則（位於 `auto` 模式，讀取工作區外檔案預設已允許，其他 VCS repo 中的安全編輯，以及安全、非隱藏、非系統路徑上的非取代新增，都會自動核准；其他工作區外寫入仍會詢問，除非此設定為 `true` 或 `write_file` 允許規則比對結果）。 |
+| **`enableTerminalSandbox`** | boolean | `false` | 將代理啟動的所有本機執行指令限制在 OS 圍堵環內（若你的電腦無法使用沙箱則無效果）。 |
 | **`useG1Credits`** | boolean | `false` | 在您方案的配額用完後，使用您的 AI 點數進行模型請求。不適用於商業帳戶。 |
 | **`verbosity`** | 字串 | `"medium"` | 視覺詳細程度： `"high"` （完整呈現每個工具呼叫、指令與想法）， `"medium"` （將相關的工具呼叫與想法彙整為摘要，同時保持指令與回應可見），或 `"low"` （僅呈現回應，並將工具活動收合為 token 用量摘要）。 |
 | **`runningLightSpeed`** | 字串 | `"medium"` | 視覺跑馬燈進度動畫速度： `"fast"`, `"medium"`, `"slow"`，或 `"off"`. |

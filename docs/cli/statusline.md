@@ -40,7 +40,7 @@ Antigravity CLI
 
 `quota` 和 `reset` 會在內建狀態列中呈現，且當自訂 `statusLine` 指令會取代它，除非你設定 `"stack_with_default": true`.
 
-![Antigravity CLI 顯示選擇加入的使用量指標，底部提示詞分隔線上有 ctx 25.4k/1M，狀態列中有 78% 配額條與 6h 重設倒數計時](/assets/image/docs/cli/usage-indicators-statusline.png)
+![Antigravity CLI 顯示選擇加入的用量指標，底部提示詞分隔線上為 ctx 3%，狀態列中 Gemini Helium 旁有 96% 配額列與 5h 重置倒數](/assets/image/docs/cli/usage-indicators-statusline.png)
 
 ![Antigravity CLI 設定中的 Usage Indicators 多選選單，顯示 Context window、Model quota 與 Quota reset time 已勾選](/assets/image/docs/cli/usage-indicators-settings.png)
 
@@ -127,8 +127,8 @@ The `statusLine` 區塊接受以下屬性：
     "transcript_path": "/home/user/.gemini/antigravity/brain/12345678-abcd-ef01-2345-6789abcdef01/.system_generated/logs/transcript.jsonl",
     "conversation_title": "Explain the factorial function",
     "model": {
-        "id": "Gemini 4 Argon (Medium)",
-        "display_name": "Gemini 4 Argon (Medium)",
+        "id": "gemini-4-neon-medium",
+        "display_name": "Gemini Neon (Medium)",
         "effort": "medium"
     },
     "workspace": {
@@ -193,7 +193,7 @@ chmod +x ~/.gemini/antigravity-cli/statusline.sh
 
 設定好指令碼後，您的狀態列會取代提示詞輸入框下方的內建狀態列：
 
-![提示詞方塊下方的自訂狀態列，顯示 READY、Gemini 4 Argon (Medium)、1.0% 的脈絡用量列、產出物、子代理與工作計數，以及沙箱狀態](/assets/image/docs/cli/statusline-custom-script.png)
+![提示詞框下方自訂的狀態列，顯示 READY、Gemini Helium (Medium)、3.5% 的上下文用量列、產出物、子代理與工作計數，以及沙箱狀態](/assets/image/docs/cli/statusline-custom-script.png)
 
 ## 終端機進度列 (OSC 9;4)
 
@@ -237,15 +237,15 @@ export AGY_CLI_OSC94=off
 探索下列指南以自訂其他 CLI 元素：
 
 - **[狀態列指令](/docs/cli/commands/statusline)**：互動式切換狀態列元素。
-- **[終端機標題自訂](/docs/cli/title)**：設定動態視窗標題。
+- **[視窗標題指令（`/title`)](/docs/cli/commands/title#custom-title-scripting)**：設定動態視窗標題與自訂標題指令碼。
 - **[設定、算繪與按鍵繫結](/docs/settings?tab=cli)**: 自訂鍵盤快速鍵與緩衝區，並查看每個 `statusLine` 屬性。
 - **[CLI 參考資料](/docs/cli/reference)**: 斜線指令、按鍵綁定與設定鍵的快速參考。
 - **[權限與沙箱](/docs/sandbox?tab=cli)**：管理安全的目錄權限。
 
 上一個
-ACP 伺服器 (agy acp)
+管理對話
 
 下一步
-終端機標題自訂
+Vim 編輯器模式
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

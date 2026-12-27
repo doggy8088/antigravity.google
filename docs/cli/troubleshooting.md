@@ -191,13 +191,13 @@ Antigravity CLI 內含原生、靜態連結的自我更新器，會在背景執�
 存取速查表或設定進階權限：
 
 - **[CLI 參考資料](/docs/cli/reference)**：列出所有斜線指令與視覺設定鍵的參考表。
-- **[Web UI（`--hub`)](/docs/cli/hub/)**: 使用以下方式啟動視覺化瀏覽器工作區 `agy --hub`，包括 `ssh -L` 連接埠轉送與 `Origin` troubleshooting.
+- **[Web UI（`--hub`)](/docs/cli/hub/)**: 使用以下方式啟動視覺化瀏覽器工作區 `agy --hub`，包括 `ssh -L` 連接埠轉送與 `Origin` 疑難排解。
 - **[權限](/docs/permissions?tab=cli)**：設定精細的允許與拒絕動作政策。
 - **[沙箱](/docs/sandbox?tab=cli)**：強制執行 OS 層級容器隔離邊界。
 - **[外掛程式與技能](/docs/plugins?tab=cli)**：建立您自己的自訂技能。
 
 上一個
-設定與訣竅
+設定與快速提示
 
 下一步
 CLI 功能

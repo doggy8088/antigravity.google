@@ -93,7 +93,7 @@ Antigravity CLI 支援直接從系統剪貼簿貼上富媒體格式。按下 Ctr
 - **[提示與指示](/docs/learn/prompting)**：將廣泛的請求轉化為明確的規格，包含目標、限制條件與檢查。
 - **[情境視窗與權杖](/docs/learn/context-and-tokens)**：使用以下方式保持使用中上下文精簡 `@`-提及與 `/compact`.
 - **[驗證與防護機制](/docs/learn/verification-and-guardrails)**：在接受差異之前，搭配快速測試、瀏覽器檢查與沙箱規則。
-- **[審查產出物](/docs/cli/artifacts)**：學習檢查與管理檔案編輯、計畫與測試執行。
+- **[審查產出物](/docs/artifacts?tab=cli)**：學習檢查與管理檔案編輯、計畫與測試執行。
 - **[管理對話](/docs/cli/conversations)**：恢復先前的執行緒並分叉作用中的工作階段。
 - **[背景工作與子代理](/docs/subagents?tab=cli)**：監控非同步背景代理。
 

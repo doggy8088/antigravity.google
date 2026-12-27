@@ -16,6 +16,11 @@ Antigravity IDE 擴充功能將 Google 的代理式開發平台直接帶入您�
 
 「支援的 IDE 與編輯器」章節
 
+Antigravity 以兩種方式與編輯器整合：
+
+- **完整面板擴充功能 (**[Visual Studio Code](/docs/ide/extensions/vscode), [Visual Studio](/docs/ide/extensions/visual-studio)，與 [Eclipse](/docs/ide/extensions/eclipse)**)**：將 Antigravity 代理面板直接內嵌至您的編輯器。探索 [編輯器代理側邊面板](/docs/ide/agent-side-panel/) 和 [在編輯器中檢視變更](/docs/ide/review-changes-editor/) 指南，讓你充分利用內嵌 diff 與註解。
+- **Agent Client Protocol (ACP) 編輯器 (**[JetBrains IDEs](/docs/ide/extensions/jetbrains), [Android Studio](/docs/ide/extensions/android-studio), [Zed](/docs/ide/extensions/zed)，與 [Xcode](/docs/ide/extensions/xcode)**)**：透過下列方式在編輯器的原生代理面板內執行 Antigravity `agy acp`.
+
 Top IDE Tabs
 Carousel Viewport
 Left: Info & CTA
@@ -32,6 +37,14 @@ Left: Info & CTA
 Visual Studio 2026 與 .NET 解決方案架構的官方 VSIX 擴充功能。
 
 安裝 & Visual Studio 指南
+
+Right: Screenshot
+Left: Info & CTA
+### Eclipse
+
+在 macOS、Linux 與 Windows 上的 Eclipse 內進行代理工作流程、多步驟工作執行與差異審查。
+
+安裝 & Eclipse 指南
 
 Right: Screenshot
 Left: Info & CTA
@@ -66,14 +79,6 @@ Left: Info & CTA
 安裝 & Xcode 指南
 
 Right: Screenshot
-Left: Info & CTA
-### Eclipse
-
-在 macOS、Linux 與 Windows 上的 Eclipse 內進行代理工作流程、多步驟工作執行與差異審查。
-
-安裝 & Eclipse 指南
-
-Right: Screenshot
 Bottom Controls Bar
 ### 其他編輯器與工具 (ACP)
 
@@ -81,9 +86,19 @@ Bottom Controls Bar
 
 Antigravity 也可在其他支援以下功能的編輯器中使用 [代理用戶端通訊協定 (ACP)](https://agentclientprotocol.com)。Antigravity CLI 內含 ACP 伺服器， `agy acp`，這些編輯器會啟動它，以便在自己的聊天面板中執行代理。可用功能取決於編輯器。
 
-其他編輯器 (ACP)
+代理用戶端通訊協定 (ACP)
 
-將 VS Code、Zed、JetBrains IDE、Android Studio、Xcode 及其他 ACP 用戶端連結至 Antigravity CLI。
+將 JetBrains IDE、Android Studio、Zed、Xcode 與其他 ACP 用戶端連接到 Antigravity CLI (agy acp)。
+### 在全面板擴充功能中工作
+
+標題為「在全面板擴充功能中工作」的區段
+
+編輯器代理側邊面板
+
+附加檔案、螢幕截圖與 @terminal 上下文、切換模型，並從編輯器側邊面板引導代理執行。
+在編輯器中檢視變更
+
+逐項接受或拒絕行內差異，並直接從編輯器排入行註解。
 ---
 
 ## 驗證與授權
@@ -119,7 +134,7 @@ Gemini 企業版文件
 
 深入了解企業部署、IAM 角色對應、VPC Service Controls 與資料落地。
 上一個
-工作流程與 UI
+開始使用
 
 下一步
 Visual Studio Code

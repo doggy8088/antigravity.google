@@ -18,7 +18,7 @@ Vim 編輯器模式會取代 CLI 中每個多行輸入介面的編輯模型：
 | --- | --- |
 | 提示詞方塊 | 您傳送給代理的訊息，包括多行提示詞與斜線指令。 |
 | …中的註解編輯器 [`/diff`](/docs/cli/commands/diff) | 您在變更的檔案上留下的審查留言。 |
-| 產出物審查面板中的註解編輯器 | 對產生的 意見回饋 [產出物](/docs/cli/artifacts) 您接受之前。 |
+| 產出物審查面板中的註解編輯器 | 對產生的 意見回饋 [產出物](/docs/artifacts?tab=cli) 您接受之前。 |
 
 它也新增了 `vim` 分頁至說明覆蓋層，以及模式徽章至 [狀態列](/docs/cli/statusline).
 
@@ -55,8 +55,6 @@ Vim 編輯器模式預設為關閉。請從互動式設定面板開啟，或直�
 
 CLI 會從…載入此檔案 `~/.gemini/antigravity-cli/settings.json` 在啟動時。 `editorMode` 接受 `"default"` 和 `"vim"`. `vimInsertFirst` 控制每個新提示詞啟動時的模式，僅在以下情況適用 `editorMode` 是 `"vim"`；請參閱 [以插入模式啟動](#start-in-insert-mode).
 
-> **備註：** `editorMode` 與 無關 [`editor` 設定](/docs/settings?tab=cli). `editor` 選擇外部程式 ，使其 Ctrl + G 啟動，因此設定 `editor` 至 `"vim"` 在單獨的 視窗開啟 Vim，對提示詞不做任何事。 `editorMode` 是控制 CLI 提示詞內部模態編輯的項目。
-
 ## 切換模式
 
 「在模式之間切換」章節
@@ -85,8 +83,6 @@ Vim 編輯器模式從 NORMAL 開始。請按下 `i` 輸入，且 Esc 返回 NOR
 | VISUAL LINE | `-- V-LINE --` |
 
 空白的徽章區表示您處於 NORMAL 模式。如果您執行 [自訂狀態列](#show-the-mode-in-a-custom-status-line)，除非您將它與預設值疊加，否則它會取代此徽章。
-
-> **提示：** 按下 ? 在一般模式下開啟快速鍵覆蓋層，或執行 `/help` 並選取 `vim` 分頁以查看完整速查表。
 
 ## 提交您的提示詞
 
@@ -239,8 +235,6 @@ yiw    Yank the word under the cursor
 | `~` | 切換大小寫 |
 | `u` `U` | 小寫，大寫 |
 
-> **備註：** `~`, `u`，與 `U` 僅在 VISUAL 模式下變更大小寫。在 NORMAL 模式下， `u` 和 `U` 是復原與重做。
-
 ## 執行斜線與殼層指令
 
 「執行斜線與 Shell 指令」章節
@@ -296,8 +290,6 @@ yiw    Yank the word under the cursor
 
 設定 `vimInsertFirst` 至 `true` 無需編輯按鍵綁定即可達到相同的送出行為，但這也會改變每個新提示詞啟動時的模式。
 
-> **警告：** Enter 一律在 NORMAL 模式下送出。重新對應 `vim.normal.submit` 只會新增按鍵，絕不移除 Enter.
-
 ## 在自訂狀態列中顯示模式
 
 「在自訂狀態列中顯示模式」章節
@@ -335,8 +327,6 @@ mode=$(echo "$input" | jq -r '.vim.mode // empty')
 [ -n "$mode" ] && printf -- '-- %s -- ' "$mode"
 echo "$input" | jq -r '.model.display_name'
 ```
-
-> **備註：** `vim.mode` 回報 `NORMAL`，與內建徽章不同，後者在 該模式下不渲染任何內容。列印每個模式的指令碼會顯示 `-- NORMAL --` 內建行永不顯示的徽章。
 
 ## 快速參考
 
@@ -379,9 +369,9 @@ antigravity.google/docs/cli/vim-editor-mode
 - **[CLI 參考資料](/docs/cli/reference)**：查詢每個組態鍵與預設按鍵綁定。
 
 上一個
-終端機標題自訂
+狀態列自訂
 
 下一步
-代理側欄
+編輯器代理側邊面板
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

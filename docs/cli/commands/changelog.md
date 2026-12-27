@@ -92,6 +92,6 @@ agy changelog
 /agents
 
 下一步
-/codesearch
+/context
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

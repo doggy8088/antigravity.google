@@ -23,7 +23,7 @@ Antigravity SDK
 
 安裝 `google-antigravity` 套件，來自 [PyPI](https://pypi.org/project/google-antigravity/) 使用您偏好的 Python 套件管理員：
 
-[pip](#tab-panel-507)[uv](#tab-panel-508)[poetry](#tab-panel-509)pip[標題為「pip」的章節](#sr-tab-1)`python3 -m venv .venv
+[pip](#tab-panel-523)[uv](#tab-panel-524)[poetry](#tab-panel-525)pip[標題為「pip」的章節](#sr-tab-1)`python3 -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 pip install google-antigravity`uv[標題為「uv」的章節](#sr-tab-2)`uv add google-antigravity`poetry[標題為「poetry」的章節](#sr-tab-3)`poetry add google-antigravity`
 

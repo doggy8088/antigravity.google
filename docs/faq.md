@@ -8,7 +8,13 @@ Antigravity 應用程式
 
 「常見問題」章節
 
-## 為什麼我無法使用個人 Google 帳戶登入？
+關於下列主題的常見問題解答 [登入與帳戶](#sign-in-and-accounts), [方案與配額](#plans-and-quotas), [企業與 Google Workspace](#business-and-google-workspace), [地理可用性](#geographical-availability), [隱私與使用政策](#privacy-and-usage-policies), [功能與相容性](#features-and-compatibility)，與 [支援](#support).
+
+## 登入與帳戶
+
+標題為「登入與帳戶」的區段
+
+### 為什麼我無法使用個人 Google 帳戶登入？
 
 標題為「Why can’t I sign in with my personal Google Account?」的章節
 
@@ -18,24 +24,53 @@ Antigravity 應用程式
 - **年齡**: Antigravity 不提供給 18 歲以下的使用者。請參閱 [為何我的年齡尚未驗證？](#why-is-my-age-unverified) 如果您認為這是錯誤。
 - **帳戶類型**：由組織管理的工作或學校帳戶，例如 Google Workspace 帳戶，並非個人 Google 帳戶。請參閱 [我可以使用 Google Workspace 帳戶使用 Antigravity 嗎？](#can-i-use-antigravity-with-my-google-workspace-account)
 
-## 我可以使用 Google Workspace 帳戶使用 Antigravity 嗎？
+### 為何我的年齡尚未驗證？
+
+「為何我的年齡未驗證？」章節
+
+目前，Antigravity 不開放給未滿 18 歲的使用者。若您符合最低年齡要求，您可以 [驗證你的年齡](https://myaccount.google.com/age-verification) 繼續使用 Antigravity。
+
+### 如何使用 Google Cloud 專案登入？
+
+「如何使用 Google Cloud 專案登入？」章節
+
+若要使用自己的 Google Cloud 專案按權杖付費，請參閱 [隨用隨付](/docs/gemini-api)。 如要使用 Gemini Enterprise 授權登入，請依照 [Gemini Enterprise 方案](/docs/enterprise).
+
+## 方案與配額
+
+標題為「方案與配額」的區段
+
+### 模型的速率限制為何？
+
+「模型的速率限制為何？」章節
+
+請參閱 [方案](/docs/plans) 更多詳細資訊的文件。
+
+### 如何升級至付費 Google AI 方案？
+
+「如何升級至付費 Google AI 方案？」章節
+
+付費 **Google AI Pro** 和 **Google AI Ultra** 訂閱適用於個人 `@gmail.com` 僅限消費者帳戶（非 Google Workspace 或企業帳戶——工作帳戶請參閱 [商務方案與定價](/pricing?tab=business)). 它們包含更高的配額權利與額外的前沿模型，這些可能不包含在免費試用中（請參閱 [方案](/docs/plans) 以取得詳細資訊）。若要升級：
+
+- **免費或 Google AI Plus 使用者**：訂閱付費 **Google AI Pro** 或 **Google AI Ultra** 計畫於 [Google One](https://one.google.com/ai).
+- **Google AI Pro 試用使用者**: [提交取消試用的請求](https://one.google.com/support) 並切換到付費 **Google AI Pro** 計畫，或直接升級至付費 **Google AI Ultra** 計畫於 [Google One](https://one.google.com/ai)。對於透過第三方合作夥伴、Pixel Pass 或 Google Fi 的會籍， [了解如何管理第三方訂閱](https://support.google.com/googleone/answer/15801606).
+
+## 企業與 Google Workspace
+
+標題為「商務與 Google Workspace」的區段
+
+### 我可以使用 Google Workspace 帳戶使用 Antigravity 嗎？
 
 標題為「我可以使用 Google Workspace 帳戶使用 Antigravity 嗎？」的區段
 
 是的。Google Workspace 訂閱不包含 Antigravity 用量、更高的速率 限制或 AI 點數——即使貴組織訂閱了具 Gemini 功能的 Workspace 方案。 取而代之，Workspace 組織可透過兩種方式取得 Antigravity， 無需 Google Cloud 專案：
 
 - **[Gemini Team 方案](/docs/teams)** *(最多 200 個席位, 供符合資格的直接線上團隊使用, 無論是否使用 Google Workspace; 轉售帳戶和淨額條款計費尚不提供)*: **Team Standard** 或 **Team Premium** (5 倍用量），每位使用者的用量與 Gemini 代理共用（請參閱 [方案與定價](/pricing?tab=business)). 該 [Antigravity 服務條款](/terms) 治理用量，且預設情況下，您的公司資料不會用於訓練 AI 模型。
-- **[隨用隨付](/docs/workspace#set-up-pay-as-you-go)** *(不需要席位授權、無席位上限；需要 Google Workspace 帳戶）*：Workspace 超級管理員開啟 **pay-as-you-go** 並購買共用的 **預付點數** 於 [Gemini Admin Console](https://gemini.admin.google.com) 讓開發者可使用其 `@yourcompany.com` 以下所屬的帳戶 [Antigravity 服務條款](/terms).
+- **[隨用隨付](/docs/workspace#set-up-pay-as-you-go)** *(不需要席位授權、無席位上限；需要 Google Workspace 帳戶）*：Workspace 超級管理員開啟 **依用量付費** 並購買共用的 **預付點數** 於 [Gemini Admin Console](https://gemini.admin.google.com) 讓開發者可使用其 `@yourcompany.com` 以下所屬的帳戶 [Antigravity 服務條款](/terms).
 
 需要超過 200 個席次、區域資料落地（`us` 或 `eu`), API 金鑰，或共用的每席位配額也可連接 [Google Cloud 專案](/docs/gemini-api) 或部署 [Gemini 企業版](/docs/enterprise)。設定與登入 步驟請參閱 [Google Workspace 帳號](/docs/workspace).
 
-## Google Workspace 使用者可在哪裡找到更多資訊？
-
-標題為「Google Workspace 使用者可在哪裡找到其他資訊？」的區段
-
-如需 Workspace 專屬常見問題（包括資格、管理員設定與\n方案管理），請造訪 [Google Workspace 說明中心](https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity).
-
-## 為什麼我無法使用企業帳戶登入？
+### 為什麼我無法使用企業帳戶登入？
 
 標題為「Why can’t I sign in with my enterprise account?」的章節
 
@@ -48,7 +83,7 @@ Antigravity 應用程式
 
 如果你的組織使用 Google Workspace 但未使用 Gemini Enterprise，請參閱 [Google Workspace 帳號](/docs/workspace) 改為上述方式。如需 Gemini Enterprise 設定步驟與更多疑難排解資訊，請參閱 [企業疑難排解](/docs/business/troubleshooting#common-sign-in-and-license-issues).
 
-## 如何用工作帳戶存取第三方模型？
+### 如何用工作帳戶存取第三方模型？
 
 標題為「如何使用工作帳戶存取第三方模型？」的區段
 
@@ -58,13 +93,17 @@ Antigravity 應用程式
 - **獨立的 Gemini Team 方案（Team Standard 或 Team Premium）**：基本方案配額僅涵蓋 Google Gemini 模型。若要解鎖第三方模型，您的管理員須 啟用 **隨用隨付** 使用預付額度，位於 [Gemini Admin Console](https://gemini.admin.google.com) （請參閱 [Gemini Team 方案](/docs/teams)).
 - **Google Cloud 與 Gemini Enterprise**：將 Antigravity 連接到符合資格且已啟用隨用隨付的 Google Cloud 帳單專案（請參閱 [Gemini Enterprise 方案](/docs/enterprise) 或 [Gemini API](/docs/gemini-api)). 對於在 Gemini Admin Console 中管理的 Gemini Enterprise，管理員可啟用第三方模型，並在可用時接受 Google Cloud 第三方模型條款。
 
-## 為何我的年齡尚未驗證？
+### Google Workspace 使用者可在哪裡找到更多資訊？
 
-「為何我的年齡未驗證？」章節
+標題為「Google Workspace 使用者可在哪裡找到其他資訊？」的區段
 
-目前，Antigravity 不開放給未滿 18 歲的使用者。若您符合最低年齡要求，您可以 [驗證你的年齡](https://myaccount.google.com/age-verification) 繼續使用 Antigravity。
+如需 Workspace 專屬常見問題（包括資格、管理員設定與\n方案管理），請造訪 [Google Workspace 說明中心](https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/set-up-antigravity).
 
-## Google Antigravity 的地理可用性為何？
+## 地理可用性
+
+標題為「地理可用性」的區段
+
+### Google Antigravity 的地理可用性為何？
 
 「Google Antigravity 的地理可用性為何？」章節
 
@@ -80,7 +119,7 @@ Google Antigravity 目前支援以下國家與地區。若您不在其中任一�
 
 大洋洲與南極洲（27 個國家與地區） 南極洲 澳洲 庫克群島 斐濟 關島 赫德島 吉里巴斯 馬紹爾群島 密克羅尼西亞 諾魯 新喀里多尼亞 紐西蘭 紐埃 諾福克島 北馬里亞納群島 帛琉 巴布亞紐幾內亞 皮特凱恩群島 薩摩亞 索羅門群島 托克勞 東加 吐瓦魯 美國外島 萬那杜 瓦利斯和富圖納
 
-## 為何我不符合 Google One AI 方案的資格？
+### 為何我不符合 Google One AI 方案的資格？
 
 「為何我不符合 Google One AI 方案資格？」章節
 
@@ -118,46 +157,17 @@ Google Antigravity 目前支援以下國家與地區。若您不在其中任一�
 - 美屬維京群島
 - 瓦利斯和富圖納
 
-## Google Antigravity 對資料收集的立場為何？
+## 隱私與用量政策
+
+標題為「隱私與用量政策」的區段
+
+### Google Antigravity 對資料收集的立場為何？
 
 「Google Antigravity 對資料收集的立場為何？」章節
 
 請參閱 [服務條款](/terms)。您可隨時從…選擇退出資料收集 **設定** 面板。
 
-## 如何使用 Google Cloud 專案登入？
-
-「如何使用 Google Cloud 專案登入？」章節
-
-若要使用自己的 Google Cloud 專案按權杖付費，請參閱 [隨用隨付](/docs/gemini-api)。 如要使用 Gemini Enterprise 授權登入，請依照 [Gemini Enterprise 方案](/docs/enterprise).
-
-## 如何取得支援？
-
-「如何取得支援？」章節
-
-在下列平台追蹤 Google Antigravity 社群頻道 [X](https://x.com/antigravity), [YouTube](https://www.youtube.com/@GoogleAntigravity)，與 [LinkedIn](https://www.linkedin.com/showcase/google-antigravity/), 或瀏覽指南和疑難排解於 [文件](/docs/overview).
-
-## 如何提交法律通知或監管詢問？
-
-「如何提交法律通知或法規詢問？」章節
-
-若要提交法律通知、法規查詢，或依據適用地方法律檢舉內容，請使用 Google 的 [法律問題排解員](https://support.google.com/legal/troubleshooter/1114905?hl=en#ts=1115658).
-
-## 模型的速率限制為何？
-
-「模型的速率限制為何？」章節
-
-請參閱 [方案](/docs/plans) 更多詳細資訊的文件。
-
-## 如何升級至付費 Google AI 方案？
-
-「如何升級至付費 Google AI 方案？」章節
-
-付費 **Google AI Pro** 和 **Google AI Ultra** 訂閱適用於個人 `@gmail.com` 僅限消費者帳戶（非 Google Workspace 或企業帳戶——工作帳戶請參閱 [商務方案與定價](/pricing?tab=business)). 它們包含更高的配額權利與額外的前沿模型，這些可能不包含在免費試用中（請參閱 [方案](/docs/plans) 以取得詳細資訊）。若要升級：
-
-- **免費或 Google AI Plus 使用者**：訂閱付費 **Google AI Pro** 或 **Google AI Ultra** 計畫於 [Google One](https://one.google.com/ai).
-- **Google AI Pro 試用使用者**: [提交取消試用的請求](https://one.google.com/support) 並切換到付費 **Google AI Pro** 計畫，或直接升級至付費 **Google AI Ultra** 計畫於 [Google One](https://one.google.com/ai)。對於透過第三方合作夥伴、Pixel Pass 或 Google Fi 的會籍， [了解如何管理第三方訂閱](https://support.google.com/googleone/answer/15801606).
-
-## 我可以將第三方軟體（例如 Hermes、OpenClaw、OpenCode 或 Claude Code）與我的 Antigravity 帳號搭配使用嗎？
+### 我可以將第三方軟體（例如 Hermes、OpenClaw、OpenCode 或 Claude Code）與我的 Antigravity 帳號搭配使用嗎？
 
 標題為“我可以將第三方軟體（例如 Hermes、OpenClaw、OpenCode 或 Claude Code）與我的 Antigravity 帳戶搭配使用嗎？”的章節
 
@@ -165,17 +175,21 @@ A **Google AI Ultra** 方案可獨立於你的 Antigravity 登入使用，在參
 
 根據我們的 [服務條款](/terms)，您不得在官方 Antigravity 執行階段以外的第三方軟體、工具或服務中，直接使用 Antigravity 授權或憑證（例如 OAuth 權杖）。您也不得修改或繞過 Antigravity 執行階段、將 Antigravity 框架改作外部代理迴圈或推論後端的原始模型代理，或跨多名使用者分享、共用或轉售個別授權。
 
-透過支援的介面執行未經修改的 Antigravity 執行環境是允許的，包括使用第三方 UI 包裝（例如透過 [代理用戶端通訊協定](/docs/cli/acp)），從另一個框架將其作為工具或子代理呼叫，或在以下環境中使用 Antigravity CLI [無頭模式](/docs/cli/headless)，或透過支援的自訂與擴充機制進行設定（例如自訂代理、 [MCP 伺服器](/docs/mcp), [技能](/docs/skills), [規則](/docs/rules), [掛鉤](/docs/hooks), [外掛](/docs/plugins)，或支援的提示詞擴充功能）。
+透過支援的介面執行未經修改的 Antigravity 執行環境是允許的，包括使用第三方 UI 包裝（例如透過 [代理用戶端通訊協定](/docs/ide/extensions/acp/)），從另一個框架將其作為工具或子代理呼叫，或在以下環境中使用 Antigravity CLI [無頭模式](/docs/cli/headless)，或透過支援的自訂與擴充機制進行設定（例如自訂代理、 [MCP 伺服器](/docs/mcp), [技能](/docs/skills), [規則](/docs/rules), [掛鉤](/docs/hooks), [外掛](/docs/plugins)，或支援的提示詞擴充功能）。
 
 違規可能導致你的 Antigravity 存取權被暫停，並有申訴恢復的途徑，且不會影響你更廣泛的 Google 帳戶。
 
-## 我可以從另一個框架使用 Antigravity CLI 無頭模式，或共用帳戶嗎？
+### 我可以從另一個框架使用 Antigravity CLI 無頭模式，或共用帳戶嗎？
 
 標題為「Can I use Antigravity CLI headless mode from another harness or share accounts?」的章節
 
 是的，在以下環境中執行未修改的 Antigravity CLI [無頭模式](/docs/cli/headless) (`agy -p`）—包括從另一個框架將其作為工具或子代理呼叫—均在我們的以下規範下獲得允許 [服務條款](/terms)。不過，將 Antigravity 框架改作外部代理迴圈的原始模型代理，或跨多名使用者分享、共用或轉售個別授權，均不被允許。
 
-## Google Antigravity 支援哪些程式語言與架構？
+## 功能與相容性
+
+標題為「功能與相容性」的區段
+
+### Google Antigravity 支援哪些程式語言與架構？
 
 標題為「Google Antigravity 支援哪些程式語言與架構？」的章節
 
@@ -205,26 +219,42 @@ Google Antigravity 支援 Antigravity App、Antigravity CLI、Antigravity IDE �
 - TypeScript
 - Visual Basic / VB.NET
 
-## 哪些裝置與帳戶可搭配 Antigravity Mobile 使用？
+### 哪些裝置與帳戶可搭配 Antigravity Mobile 使用？
 
 標題為「哪些裝置與帳戶可搭配 Antigravity Mobile 使用？」的章節
 
 [Antigravity Mobile](/docs/mobile/overview/) 在下列項目上執行 **Android 14+** (透過 Google Play 的手機、摺疊裝置和平板電腦) 以及 **iOS 26 / iPadOS 26+** (iPhone、iPhone Duo 和 iPad，透過 Apple App Store)，並支援 **個人 Google 帳戶** 在所有方案以及符合資格、由管理員啟用的 **[Google Workspace](/docs/workspace)** Android、iOS 與 iPadOS 上的帳戶（**Gemini 企業版** 不受支援）。它可在以下範圍使用 [支援 Antigravity 的國家／地區](#mobile-regional-availability) 在 EEA（包括 EU）、英國與瑞士之外；在這些區域，Google Antigravity 仍支援桌面版（macOS、Windows、Linux 與 Googlebook）、網路、IDE 與 CLI。如需完整的裝置、方案與主機版本詳細資料，請參閱 [支援的裝置、作業系統版本與方案](/docs/mobile/overview/#eligibility).
 
-## Google Antigravity 目前支援 worktree 嗎？
+### Google Antigravity 目前支援 worktree 嗎？
 
 「Google Antigravity 目前是否支援工作樹？」章節
 
 是的，你可以在 Antigravity App 中使用 Git 工作樹，並從 Antigravity Mobile 在配對的遠端控制主機上建立或挑選工作樹。
 
-## 當我的電腦進入睡眠時會發生什麼事？
+### 當我的電腦進入睡眠時會發生什麼事？
 
 「當我的電腦進入睡眠時會發生什麼事？」章節
 
 代理執行時，Antigravity 會防止您的電腦進入睡眠。
 
+## 支援
+
+標題為「支援」的區段
+
+### 如何取得支援？
+
+「如何取得支援？」章節
+
+在下列平台追蹤 Google Antigravity 社群頻道 [X](https://x.com/antigravity), [YouTube](https://www.youtube.com/@GoogleAntigravity)，與 [LinkedIn](https://www.linkedin.com/showcase/google-antigravity/), 或瀏覽指南和疑難排解於 [文件](/docs/overview).
+
+### 如何提交法律通知或監管詢問？
+
+「如何提交法律通知或法規詢問？」章節
+
+若要提交法律通知、法規查詢，或依據適用地方法律檢舉內容，請使用 Google 的 [法律問題排解員](https://support.google.com/legal/troubleshooter/1114905?hl=en#ts=1115658).
+
 上一個
-CLI AI 點數
+依用量付費（Gemini API）
 
 下一步
 App 疑難排解

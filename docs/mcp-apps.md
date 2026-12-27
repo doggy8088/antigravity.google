@@ -22,13 +22,13 @@ Antigravity App 中的 MCP Apps：檢查聊天中的行內部署卡片、開啟�
 
 每個 MCP App 都來自 [外掛](/docs/plugins) 或你安裝或建置的 MCP 伺服器。每個工具透過以下方式控制其檢視的轉譯位置 `_meta`:
 
-[在聊天中以行內方式呈現](#tab-panel-445)[側邊面板](#tab-panel-446)[整頁](#tab-panel-447)[檔案檢視器](#tab-panel-448)在聊天中以行內方式呈現[標題為「對話中的行內顯示」的章節](#sr-tab-1)![互動式 Acme Cloud Deployments MCP App 卡片以內嵌方式算繪於 Antigravity App 對話中，顯示服務狀態列、Promote 與 Rollback 按鈕，以及附加至提示詞](/assets/image/docs/mcp-apps/mcp-apps-inline-chat.png)側邊面板[標題為「側邊面板」的章節](#sr-tab-2)![Acme Deployments MCP App 在 Antigravity App 側邊面板中開啟於對話旁，顯示發布檢查清單、區域流量推出長條圖、動作按鈕，以及撰寫框上方附加的脈絡標籤](/assets/image/docs/mcp-apps/mcp-apps-side-panel.png)整頁[標題為「完整頁面」的章節](#sr-tab-3)![從 Antigravity App 左側邊欄的 Plugins 開啟 Acme Deployments MCP App，展開為全寬畫面，顯示 KPI 卡片、環境篩選器與多服務部署表格](/assets/image/docs/mcp-apps/mcp-apps-full-page.png)檔案檢視器[標題為「檔案檢視器」的章節](#sr-tab-4)![自訂 prod-cluster.acmetopo 檔案檢視器 MCP App 分頁，在 Antigravity App 中開啟於對話旁，顯示互動式服務拓撲圖、讀取與寫入徽章、已選取節點詳細資訊，以及儲存變更按鈕](/assets/image/docs/mcp-apps/mcp-apps-file-viewer.png)
+[在聊天中以行內方式呈現](#tab-panel-459)[側邊面板](#tab-panel-460)[整頁](#tab-panel-461)[檔案檢視器](#tab-panel-462)在聊天中以行內方式呈現[標題為「對話中的行內顯示」的章節](#sr-tab-1)![互動式 Acme Cloud Deployments MCP App 卡片以內嵌方式算繪於 Antigravity App 對話中，顯示服務狀態列、Promote 與 Rollback 按鈕，以及附加至提示詞](/assets/image/docs/mcp-apps/mcp-apps-inline-chat.png)側邊面板[標題為「側邊面板」的章節](#sr-tab-2)![Acme Deployments MCP App 在 Antigravity App 側邊面板中開啟於對話旁，顯示發布檢查清單、區域流量推出長條圖、動作按鈕，以及撰寫框上方附加的脈絡標籤](/assets/image/docs/mcp-apps/mcp-apps-side-panel.png)整頁[標題為「完整頁面」的章節](#sr-tab-3)![從 Antigravity App 左側邊欄的 Plugins 開啟 Acme Deployments MCP App，展開為全寬畫面，顯示 KPI 卡片、環境篩選器與多服務部署表格](/assets/image/docs/mcp-apps/mcp-apps-full-page.png)檔案檢視器[標題為「檔案檢視器」的章節](#sr-tab-4)![自訂 prod-cluster.acmetopo 檔案檢視器 MCP App 分頁，在 Antigravity App 中開啟於對話旁，顯示互動式服務拓撲圖、讀取與寫入徽章、已選取節點詳細資訊，以及儲存變更按鈕](/assets/image/docs/mcp-apps/mcp-apps-file-viewer.png)
 
 | 介面 | 使用以下方式宣告 | 開啟方式與行為 |
 | --- | --- | --- |
 | **在聊天中以行內方式呈現** | `_meta.ui.resourceUri` | 直接在對話串流中取代已收合的 MCP 工具步驟卡片。自動調整大小，最高至 `800 px` (`150 px` 備援）。具有以下條件的工具 `aux_pane` 或 `global` 進入點不會以行內方式顯示。 |
 | **側邊面板**
-`aux_pane` | `aux_pane` 進入點 | 當代理完成工具呼叫時，會在對話旁邊開啟，來自 **在側邊窗格中開啟**，或來自 **總覽** > **外掛程式**，側邊面板 **`+`** 選單，或 **更多動作** (`⋯`) > **外掛程式**。每…一個分頁 `(server, tool)`。手動啟動會傳入 `{}`；重複的代理呼叫會就地更新已開啟的分頁。 |
+`aux_pane` | `aux_pane` 進入點 | 當代理完成工具呼叫時，會在對話旁邊開啟，來自 **在側邊窗格中開啟**，或來自 **總覽** > **外掛程式**，側邊面板 **`+`** 選單，或 **更多動作** (`⋯`) > **外掛程式**。每…一個分頁 `(server, tool)` 預設，或每個以下共用一個分頁 `ui://` 資源，搭配 `tabKey: "resourceUri"`。手動啟動會傳入 `{}`；重複的代理呼叫會就地更新已開啟的分頁。 |
 | **整頁**
 `global` | `global` 進入點 | 從以下位置在任何對話之外以全寬開啟： **外掛程式** 在左側邊欄中。手動啟動會傳遞 `{}`。僅限對話的功能（`message`, `updateModelContext`）會被省略。 |
 | **檔案檢視器**
@@ -58,7 +58,7 @@ Antigravity App 內建 [`/mcp-app-development`](/docs/commands/mcp-app-developme
 
 標題為「Antigravity 擴充功能」的章節
 
-在 MCP 期間 `initialize`，Antigravity App 會宣告 `com.google.antigravity/ui` (`{"entrypoints": ["aux_pane", "global", "file"]}`）一併 `io.modelcontextprotocol/ui`.
+在 MCP 期間 `initialize`，Antigravity App 會宣告 `com.google.antigravity/ui` (`{"entrypoints": ["aux_pane", "global", "file"], "tabKeys": ["resourceUri"]}`）一併 `io.modelcontextprotocol/ui`.
 
 ### 進入點
 
@@ -95,7 +95,8 @@ Antigravity App 內建 [`/mcp-app-development`](/docs/commands/mcp-app-developme
 
 | 類型 | 額外欄位 | 主機行為 |
 | --- | --- | --- |
-| `aux_pane` | `title` （選用 `string`) | 由代理呼叫時，會在目前對話旁自動開啟；手動從選單啟動時會傳入 `{}`。不會以內嵌方式算繪。每…一個分頁 `(server, tool)`. |
+| `aux_pane` | `title` （選用 `string`)
+`tabKey` （選用 `"resourceUri"`) | 由代理呼叫時，會在目前對話旁自動開啟；手動從選單啟動時會傳入 `{}`。不會內嵌呈現。每個下列項目開啟一個分頁 `(server, tool)` 預設；設定 `"tabKey": "resourceUri"` 讓多個指向相同 `ui://` 資源分享，並就地更新一個分頁。 |
 | `global` | `title` （選用 `string`) | 從以下位置以全寬開啟： **外掛程式** 在左側邊欄中搭配 `{}`。不會以內嵌方式算繪。 |
 | `file` | `title` （選用 `string`)
 `extensions` (**必要** `string[]`) | 無論如何，一律對模型隱藏 `visibility`。副檔名會正規化為小寫並加上前導句點。第一個啟用的伺服器若宣告某個副檔名，即取得該副檔名。 |
@@ -146,13 +147,13 @@ Antigravity 會將外掛程式伺服器命名空間化為 `<plugin-name>_<server
 - **[`@modelcontextprotocol/ext-apps` API 參考資料](https://apps.extensions.modelcontextprotocol.io/api/)**：用戶端與伺服器 SDK 文件。
 - **[Model Context Protocol (MCP)](/docs/mcp)**：連線並設定本機 `stdio` 以及 Antigravity 中的遠端 Streamable HTTP MCP 伺服器。
 - **[建置外掛](/docs/build-plugins)**：套件 `plugin.json`, `mcp_config.json`，以及技能，並發佈到 Marketplace。
-- **[側邊面板與總覽面板](/docs/side-panel)**：使用側邊面板分頁與 **外掛程式** 選單。
+- **[App 面板與分割檢視](/docs/side-panel)**：使用側邊面板分頁與 **外掛程式** 選單。
 - **[生成式 UI（`/generative_ui`)](/docs/commands/generative-ui)**：無須 MCP 伺服器，即可建置一次性互動式 HTML 產出物。
 
 上一個
-MCP
+MCP 伺服器
 
 下一步
-外掛程式
+市集
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

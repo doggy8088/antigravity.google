@@ -67,7 +67,7 @@ The `/plan` 指令在以下開發情境中特別有價值：
 
 您可以呼叫 `/plan` 使用特定任務提示詞，或不帶引數以開始開放式探索工作階段。
 
-[Antigravity 應用程式應用程式](#tab-panel-474)[Antigravity CLICLI](#tab-panel-475)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)類型 `/plan` 後接您的目標，輸入於提示詞輸入區：`/plan Refactor our authentication middleware to support OIDC token verification with JWKS caching`若要在沒有預定義提示詞的情況下，為目前的工作區內容啟動互動式探索工作階段：`/plan`代理會檢查您目前的使用中檔案與最近的對話歷程， 然後提出釐清問題以協助制定計畫。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)類型 `/plan` 直接輸入互動式提示詞：`/plan Add rate limiting middleware to all public API endpoints using Redis token buckets`您也可以執行 `/plan` 不帶引數：`/plan`CLI 會進入規劃模式、執行程式碼庫分析，並直接在終端機介面中呈現 結構化計畫。
+[Antigravity 應用程式應用程式](#tab-panel-488)[Antigravity CLICLI](#tab-panel-489)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)類型 `/plan` 後接您的目標，輸入於提示詞輸入區：`/plan Refactor our authentication middleware to support OIDC token verification with JWKS caching`若要在沒有預定義提示詞的情況下，為目前的工作區內容啟動互動式探索工作階段：`/plan`代理會檢查您目前的使用中檔案與最近的對話歷程， 然後提出釐清問題以協助制定計畫。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)類型 `/plan` 直接輸入互動式提示詞：`/plan Add rate limiting middleware to all public API endpoints using Redis token buckets`您也可以執行 `/plan` 不帶引數：`/plan`CLI 會進入規劃模式、執行程式碼庫分析，並直接在終端機介面中呈現 結構化計畫。
 
 ---
 
@@ -79,7 +79,7 @@ The `/plan` 指令在以下開發情境中特別有價值：
 
 - **內嵌註解**：突顯文字或選取特定計畫步驟以新增 針對性意見回饋。
 - **範圍調整**：請代理將任務拆解為更小的步驟，或 在繼續前移除選用的工作項目。
-- **產出物審查政策**：使用您專案的以下項目，設定代理是否暫停以進行計畫 核准 [產出物審查政策](/docs/artifact-review).
+- **計畫檢閱政策**：使用您專案的以下項目，設定代理是否暫停以進行計畫 核准 [計畫審查政策](/docs/implementation-plan#plan-review-policy).
 - **繼續**：按一下 **繼續** 將代理轉換為執行模式。代理會逐步遵循核准的計畫，並以測試驗證每個里程碑。
 
 關於產出物瀏覽與註解工作流程的詳細指示，請參閱 [實作計畫指南](/docs/implementation-plan).
@@ -109,8 +109,7 @@ Antigravity 會根據任務範圍與複雜度，提供互補的規劃指令與�
 探索相關規劃與自動化文件：
 
 - [建置即時彈跳球賠率遊戲](/docs/learn/build-live-bouncing-ball-odds-game)： 依循逐步建置指南，使用 `/plan` 在建置前鎖定伺服器 物理、即時賠率串流與對手機器人，然後以以下方式驗證 應用程式 `/browser`.
-- [實作計畫產出物](/docs/implementation-plan)：了解如何審查、 註解與核准計畫產出物。
-- [產出物審查政策](/docs/artifact-review)：設定審查行為與 自動繼續設定。
+- [實作計畫產出物](/docs/implementation-plan)：了解如何審查、 留言並核准計畫產出物，以及設定您的計畫審查政策。
 - [斜線指令目錄](/docs/slash-commands)：探索 斜線指令的完整目錄。
 - [提升深度推理（`/boost`)](/docs/boost)：運用多代理推理 循環，應對艱難的工程挑戰。
 - [群體（`/swarm`)](/docs/swarm)：協調具名工作者與驗證者，在共用訊息板上執行平行任務。

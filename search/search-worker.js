@@ -13,10 +13,20 @@ const SURFACE_LABELS = {
 	ide: "IDE extensions",
 	learn: "Learn",
 	sdk: "Antigravity SDK",
+	business: "Business",
 	blog: "Blog",
 	releases: "Releases",
 	models: "Models"
 };
+/** Product surfaces eligible for cross-surface (`surface: 'all'`) docs chunks. */
+const DOCS_PRODUCT_SURFACES = /* @__PURE__ */ new Set([
+	"app",
+	"mobile",
+	"cli",
+	"antigravity-ide",
+	"ide",
+	"sdk"
+]);
 // src/search/modules/stop-words.js
 /**
 * @fileoverview Multilingual stop words set for Antigravity Hybrid Search.
@@ -695,7 +705,360 @@ const STOP_WORDS = /* @__PURE__ */ new Set([
 	"คืออะไร",
 	"คือ",
 	"อะไร",
-	"อย่างไร"
+	"อย่างไร",
+	"что",
+	"такое",
+	"это",
+	"как",
+	"где",
+	"когда",
+	"почему",
+	"зачем",
+	"кто",
+	"какой",
+	"какая",
+	"какое",
+	"какие",
+	"во",
+	"со",
+	"ко",
+	"по",
+	"из",
+	"от",
+	"до",
+	"для",
+	"без",
+	"при",
+	"об",
+	"за",
+	"над",
+	"под",
+	"между",
+	"или",
+	"но",
+	"не",
+	"ни",
+	"же",
+	"ли",
+	"бы",
+	"быть",
+	"есть",
+	"на",
+	"про",
+	"через",
+	"можно",
+	"нужно",
+	"работает",
+	"использовать",
+	"настроить",
+	"в",
+	"и",
+	"с",
+	"к",
+	"о",
+	"у",
+	"а",
+	"що",
+	"таке",
+	"це",
+	"як",
+	"де",
+	"коли",
+	"чому",
+	"навіщо",
+	"хто",
+	"який",
+	"яка",
+	"яке",
+	"які",
+	"та",
+	"або",
+	"але",
+	"чи",
+	"від",
+	"після",
+	"перед",
+	"між",
+	"щоб",
+	"потрібно",
+	"працює",
+	"використовувати",
+	"налаштувати",
+	"бути",
+	"є",
+	"їх",
+	"його",
+	"її",
+	"з",
+	"і",
+	"й",
+	"nedir",
+	"nasıl",
+	"nasil",
+	"nerede",
+	"neden",
+	"niçin",
+	"nicin",
+	"kim",
+	"hangi",
+	"bir",
+	"bu",
+	"şu",
+	"ve",
+	"veya",
+	"ile",
+	"için",
+	"icin",
+	"gibi",
+	"kadar",
+	"daha",
+	"çok",
+	"cok",
+	"mi",
+	"mı",
+	"mu",
+	"mü",
+	"olan",
+	"olarak",
+	"nasıldır",
+	"nasildir",
+	"çalışır",
+	"calisir",
+	"kullanılır",
+	"kullanilir",
+	"ayarlanır",
+	"ayarlanir",
+	"là",
+	"gì",
+	"như",
+	"thế",
+	"nào",
+	"đâu",
+	"khi",
+	"tại",
+	"sao",
+	"của",
+	"và",
+	"hoặc",
+	"trong",
+	"trên",
+	"dưới",
+	"với",
+	"cho",
+	"từ",
+	"đến",
+	"không",
+	"có",
+	"các",
+	"những",
+	"một",
+	"này",
+	"đó",
+	"để",
+	"cách",
+	"làm",
+	"dùng",
+	"được",
+	"bằng",
+	"về",
+	"wat",
+	"zijn",
+	"hoe",
+	"ik",
+	"op",
+	"het",
+	"een",
+	"van",
+	"voor",
+	"aan",
+	"naar",
+	"uit",
+	"bij",
+	"tot",
+	"met",
+	"zonder",
+	"tussen",
+	"onder",
+	"door",
+	"tegen",
+	"niet",
+	"geen",
+	"dit",
+	"dat",
+	"deze",
+	"er",
+	"jij",
+	"wij",
+	"als",
+	"maar",
+	"om",
+	"te",
+	"kan",
+	"kun",
+	"kunt",
+	"kunnen",
+	"wordt",
+	"worden",
+	"heeft",
+	"hebben",
+	"waar",
+	"wanneer",
+	"waarom",
+	"wie",
+	"welke",
+	"werkt",
+	"gebruiken",
+	"gebruik",
+	"stel",
+	"vad",
+	"är",
+	"hur",
+	"jag",
+	"och",
+	"eller",
+	"men",
+	"inte",
+	"ett",
+	"det",
+	"att",
+	"som",
+	"för",
+	"med",
+	"utan",
+	"från",
+	"fran",
+	"till",
+	"på",
+	"av",
+	"hos",
+	"mellan",
+	"genom",
+	"mot",
+	"efter",
+	"före",
+	"fore",
+	"över",
+	"vilken",
+	"vilket",
+	"vilka",
+	"när",
+	"nar",
+	"varför",
+	"varfor",
+	"vem",
+	"ska",
+	"skulle",
+	"har",
+	"hade",
+	"blir",
+	"bli",
+	"fungerar",
+	"använda",
+	"anvanda",
+	"ställer",
+	"staller",
+	"jsou",
+	"je",
+	"jsem",
+	"jsi",
+	"jsme",
+	"jste",
+	"být",
+	"byt",
+	"jaký",
+	"jaky",
+	"jaká",
+	"jaka",
+	"jaké",
+	"jake",
+	"kde",
+	"kdy",
+	"proč",
+	"kdo",
+	"který",
+	"ktery",
+	"která",
+	"ktera",
+	"které",
+	"ktere",
+	"kteří",
+	"kteri",
+	"bez",
+	"při",
+	"pri",
+	"před",
+	"pred",
+	"mezi",
+	"nebo",
+	"však",
+	"vsak",
+	"že",
+	"aby",
+	"když",
+	"kdyz",
+	"pokud",
+	"není",
+	"neni",
+	"tento",
+	"tato",
+	"toto",
+	"tyto",
+	"může",
+	"muze",
+	"mohu",
+	"lze",
+	"funguje",
+	"použít",
+	"pouzit",
+	"používat",
+	"pouzivat",
+	"nastavit",
+	"sunt",
+	"este",
+	"fost",
+	"fi",
+	"cum",
+	"care",
+	"unde",
+	"când",
+	"cand",
+	"cine",
+	"pentru",
+	"din",
+	"cu",
+	"pe",
+	"fără",
+	"fara",
+	"sau",
+	"și",
+	"dar",
+	"însă",
+	"insa",
+	"nu",
+	"unui",
+	"unei",
+	"niște",
+	"niste",
+	"acest",
+	"această",
+	"aceasta",
+	"acești",
+	"acesti",
+	"aceste",
+	"acel",
+	"acea",
+	"îmi",
+	"imi",
+	"pot",
+	"poate",
+	"poți",
+	"poti",
+	"funcționează",
+	"functioneaza",
+	"folosi",
+	"folosesc",
+	"configurez",
+	"configura"
 ]);
 // src/search/modules/synonyms.js
 /**
@@ -932,6 +1295,43 @@ const SYNONYM_MAP = {
 		"vertex",
 		"credits",
 		"pricing"
+	],
+	login: [
+		"sign-in",
+		"signin",
+		"authenticate",
+		"authentication",
+		"oauth",
+		"account"
+	],
+	signin: [
+		"sign-in",
+		"login",
+		"authenticate",
+		"authentication",
+		"oauth"
+	],
+	"sign-in": [
+		"login",
+		"signin",
+		"authenticate",
+		"authentication",
+		"oauth"
+	],
+	vpc: [
+		"vpc-sc",
+		"security",
+		"networking",
+		"psc",
+		"perimeter",
+		"enterprise"
+	],
+	"vpc-sc": [
+		"vpc",
+		"security",
+		"perimeter",
+		"exfiltration",
+		"enterprise"
 	],
 	workspace: [
 		"google",
@@ -3468,9 +3868,15 @@ const SYNONYM_MAP = {
 		"control",
 		"remote-control"
 	],
+	リモートエージェント: [
+		"remote-agents",
+		"remote",
+		"agents",
+		"agent"
+	],
 	リモート: [
 		"remote",
-		"control",
+		"remote-agents",
 		"remote-control"
 	],
 	コントロール: [
@@ -3478,9 +3884,15 @@ const SYNONYM_MAP = {
 		"remote",
 		"remote-control"
 	],
+	원격에이전트: [
+		"remote-agents",
+		"remote",
+		"agents",
+		"agent"
+	],
 	원격: [
 		"remote",
-		"control",
+		"remote-agents",
 		"remote-control"
 	],
 	제어: [
@@ -3528,6 +3940,24 @@ const SYNONYM_MAP = {
 		"remote",
 		"remote-control"
 	],
+	远程智能体: [
+		"remote-agents",
+		"remote",
+		"agents",
+		"agent"
+	],
+	远程代理: [
+		"remote-agents",
+		"remote",
+		"agents",
+		"agent"
+	],
+	远端智能体: [
+		"remote-agents",
+		"remote",
+		"agents",
+		"agent"
+	],
 	远程控制: [
 		"remote",
 		"control",
@@ -3535,13 +3965,31 @@ const SYNONYM_MAP = {
 	],
 	远程: [
 		"remote",
-		"control",
+		"remote-agents",
 		"remote-control"
 	],
 	控制: [
 		"control",
 		"remote",
 		"remote-control"
+	],
+	遠端智能體: [
+		"remote-agents",
+		"remote",
+		"agents",
+		"agent"
+	],
+	遠端代理程式: [
+		"remote-agents",
+		"remote",
+		"agents",
+		"agent"
+	],
+	遠端代理: [
+		"remote-agents",
+		"remote",
+		"agents",
+		"agent"
 	],
 	遠端控制: [
 		"remote",
@@ -3550,7 +3998,7 @@ const SYNONYM_MAP = {
 	],
 	遠端: [
 		"remote",
-		"control",
+		"remote-agents",
 		"remote-control"
 	],
 	erste: [
@@ -4322,7 +4770,991 @@ const SYNONYM_MAP = {
 		"slash",
 		"commands",
 		"slash-commands"
-	]
+	],
+	начало: [
+		"getting",
+		"started",
+		"getting-started",
+		"начать",
+		"install"
+	],
+	начать: [
+		"getting",
+		"started",
+		"getting-started",
+		"начало",
+		"install"
+	],
+	работы: [
+		"started",
+		"getting-started",
+		"работу"
+	],
+	навыки: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	навык: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	агента: [
+		"agent",
+		"agents",
+		"агентов",
+		"агентів",
+		"skills",
+		"subagents"
+	],
+	агентов: [
+		"agent",
+		"agents",
+		"агента",
+		"skills",
+		"subagents"
+	],
+	агентів: [
+		"agent",
+		"agents",
+		"агента",
+		"skills",
+		"subagents"
+	],
+	разрешения: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	разрешение: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	разрешений: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	песочница: [
+		"sandbox",
+		"terminal",
+		"isolation"
+	],
+	песочницы: [
+		"sandbox",
+		"terminal",
+		"isolation"
+	],
+	удаленное: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	удалённое: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	управление: [
+		"control",
+		"remote",
+		"remote-control"
+	],
+	расширения: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	расширение: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	субагенты: [
+		"subagents",
+		"subagent",
+		"custom-subagents"
+	],
+	субагент: [
+		"subagents",
+		"subagent",
+		"custom-subagents"
+	],
+	початок: [
+		"getting",
+		"started",
+		"getting-started",
+		"install"
+	],
+	почати: [
+		"getting",
+		"started",
+		"getting-started",
+		"install"
+	],
+	навички: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	навичка: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	дозволи: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	дозвіл: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	дозволів: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	пісочниця: [
+		"sandbox",
+		"terminal",
+		"термінальна",
+		"isolation"
+	],
+	пісочниці: [
+		"sandbox",
+		"terminal",
+		"термінальна",
+		"isolation"
+	],
+	терміналу: [
+		"terminal",
+		"cli",
+		"sandbox"
+	],
+	термінальна: [
+		"terminal",
+		"cli",
+		"sandbox"
+	],
+	віддалене: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	керування: [
+		"control",
+		"remote",
+		"remote-control"
+	],
+	розширення: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	başlarken: [
+		"getting",
+		"started",
+		"getting-started",
+		"install"
+	],
+	baslarken: [
+		"getting",
+		"started",
+		"getting-started",
+		"install"
+	],
+	becerileri: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	beceriler: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	beceri: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	izinler: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	izinleri: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	korumalı: [
+		"sandbox",
+		"terminal",
+		"isolation"
+	],
+	korumali: [
+		"sandbox",
+		"terminal",
+		"isolation"
+	],
+	uzaktan: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	uzantıları: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	uzantilari: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	uzantılar: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	uzantilar: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	uzantı: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	uzanti: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	kỹ: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	năng: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	quyền: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	quyen: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	điều: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	khiển: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	tiện: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	ích: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	machtigingen: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	machtiging: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	bediening: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	afstand: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	extensies: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	extensie: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	terminalsandbox: [
+		"sandbox",
+		"terminal",
+		"isolation"
+	],
+	vaardigheden: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	fjärrkontroll: [
+		"remote",
+		"control",
+		"remote-control",
+		"fjärrstyrning"
+	],
+	fjarrkontroll: [
+		"remote",
+		"control",
+		"remote-control",
+		"fjärrstyrning"
+	],
+	fjärrstyrning: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	fjarrstyrning: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	behörigheter: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	behorigheter: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	behörighet: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	agentfärdigheter: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	agentfardigheter: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	färdigheter: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	fardigheter: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	tillägg: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	tillagg: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	terminalsandlåda: [
+		"sandbox",
+		"terminal",
+		"isolation"
+	],
+	terminalsandlada: [
+		"sandbox",
+		"terminal",
+		"isolation"
+	],
+	sandlåda: [
+		"sandbox",
+		"terminal",
+		"isolation"
+	],
+	sandlada: [
+		"sandbox",
+		"terminal",
+		"isolation"
+	],
+	subagenter: [
+		"subagents",
+		"subagent",
+		"custom-subagents"
+	],
+	dovednosti: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	dovednost: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	oprávnění: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	opravneni: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	vzdálené: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	vzdalene: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	ovládání: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	ovladani: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	rozšíření: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	rozsireni: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	začínáme: [
+		"getting",
+		"started",
+		"getting-started",
+		"install"
+	],
+	zaciname: [
+		"getting",
+		"started",
+		"getting-started",
+		"install"
+	],
+	abilitățile: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	abilitatile: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	abilități: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	abilitati: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	permisiunile: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	permisiuni: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	permisiune: [
+		"permissions",
+		"permission",
+		"sandbox",
+		"security"
+	],
+	distanță: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	distanta: [
+		"remote",
+		"control",
+		"remote-control"
+	],
+	extensii: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	extensiile: [
+		"extensions",
+		"ide",
+		"extension"
+	],
+	izolare: [
+		"sandbox",
+		"terminal",
+		"isolation"
+	],
+	subagenți: [
+		"subagents",
+		"subagent",
+		"custom-subagents"
+	],
+	soc2: [
+		"compliance",
+		"security",
+		"enterprise",
+		"audit"
+	],
+	hipaa: [
+		"compliance",
+		"security",
+		"enterprise",
+		"audit"
+	],
+	retention: [
+		"privacy",
+		"data",
+		"collection",
+		"telemetry",
+		"security"
+	],
+	train: [
+		"training",
+		"data-collection",
+		"privacy",
+		"retention",
+		"telemetry"
+	],
+	training: [
+		"train",
+		"data-collection",
+		"privacy",
+		"retention",
+		"telemetry"
+	],
+	econnrefused: [
+		"troubleshooting",
+		"networking",
+		"proxy",
+		"connection",
+		"error"
+	],
+	etimedout: [
+		"troubleshooting",
+		"networking",
+		"proxy",
+		"timeout",
+		"error"
+	],
+	enotfound: [
+		"troubleshooting",
+		"networking",
+		"proxy",
+		"dns",
+		"error"
+	],
+	zscaler: [
+		"proxy",
+		"certificate",
+		"networking",
+		"enterprise",
+		"troubleshooting"
+	],
+	429: [
+		"rate-limit",
+		"quota",
+		"retry",
+		"troubleshooting",
+		"limits"
+	],
+	مهارات: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	المهارات: [
+		"skills",
+		"skill",
+		"agent-skills"
+	],
+	تثبيت: [
+		"install",
+		"download",
+		"getting-started"
+	],
+	التثبيت: [
+		"install",
+		"download",
+		"getting-started"
+	],
+	تسعير: [
+		"pricing",
+		"plans",
+		"credits"
+	],
+	الأسعار: [
+		"pricing",
+		"plans",
+		"credits"
+	],
+	الاسعار: [
+		"pricing",
+		"plans",
+		"credits"
+	],
+	وكلاء: [
+		"remote-agents",
+		"agents",
+		"subagents"
+	],
+	الوكلاء: [
+		"remote-agents",
+		"agents",
+		"subagents"
+	],
+	تحكم: [
+		"remote-control",
+		"remote",
+		"control"
+	],
+	التحكم: [
+		"remote-control",
+		"remote",
+		"control"
+	],
+	بعد: [
+		"remote",
+		"remote-control",
+		"remote-agents"
+	],
+	أذونات: [
+		"permissions",
+		"permission",
+		"security"
+	],
+	اذونات: [
+		"permissions",
+		"permission",
+		"security"
+	],
+	الأذونات: [
+		"permissions",
+		"permission",
+		"security"
+	],
+	صلاحيات: [
+		"permissions",
+		"permission",
+		"security"
+	],
+	الصلاحيات: [
+		"permissions",
+		"permission",
+		"security"
+	],
+	إعدادات: [
+		"settings",
+		"config",
+		"configuration"
+	],
+	اعدادات: [
+		"settings",
+		"config",
+		"configuration"
+	],
+	الإعدادات: [
+		"settings",
+		"config",
+		"configuration"
+	],
+	إضافات: [
+		"plugins",
+		"extensions",
+		"marketplace"
+	],
+	اضافات: [
+		"plugins",
+		"extensions",
+		"marketplace"
+	],
+	الإضافات: [
+		"plugins",
+		"extensions",
+		"marketplace"
+	],
+	ملحقات: [
+		"extensions",
+		"plugins",
+		"ide"
+	],
+	نماذج: [
+		"models",
+		"model",
+		"gemini"
+	],
+	النماذج: [
+		"models",
+		"model",
+		"gemini"
+	],
+	تحديث: [
+		"changelog",
+		"update",
+		"releases"
+	],
+	تحديثات: [
+		"changelog",
+		"releases",
+		"whats-new"
+	],
+	تغييرات: [
+		"changelog",
+		"releases",
+		"whats-new"
+	],
+	التغييرات: [
+		"changelog",
+		"releases",
+		"whats-new"
+	],
+	متصفح: ["browser", "browser-use"],
+	المتصفح: ["browser", "browser-use"],
+	خطط: [
+		"plans",
+		"pricing",
+		"credits"
+	],
+	الخطط: [
+		"plans",
+		"pricing",
+		"credits"
+	],
+	أمان: [
+		"security",
+		"permissions",
+		"sandbox"
+	],
+	امان: [
+		"security",
+		"permissions",
+		"sandbox"
+	],
+	الأمان: [
+		"security",
+		"permissions",
+		"sandbox"
+	],
+	خصوصية: [
+		"privacy",
+		"security",
+		"data-collection"
+	],
+	الخصوصية: [
+		"privacy",
+		"security",
+		"data-collection"
+	],
+	صوت: [
+		"voice-mode",
+		"voice",
+		"dictation"
+	],
+	الصوت: [
+		"voice-mode",
+		"voice",
+		"dictation"
+	],
+	إملاء: [
+		"voice-mode",
+		"dictation",
+		"voice"
+	],
+	جدولة: [
+		"schedule",
+		"automation",
+		"cron"
+	],
+	مجدولة: [
+		"schedule",
+		"automation",
+		"cron"
+	],
+	خطافات: [
+		"hooks",
+		"hook",
+		"lifecycle"
+	],
+	الخطافات: [
+		"hooks",
+		"hook",
+		"lifecycle"
+	],
+	قواعد: [
+		"rules",
+		"rule",
+		"agents.md"
+	],
+	القواعد: [
+		"rules",
+		"rule",
+		"agents.md"
+	],
+	دخول: [
+		"install",
+		"authentication",
+		"login"
+	],
+	الدخول: [
+		"install",
+		"authentication",
+		"login"
+	],
+	مصادقة: [
+		"authentication",
+		"login",
+		"oauth"
+	],
+	عزل: [
+		"sandbox",
+		"permissions",
+		"isolation"
+	],
+	سرب: [
+		"swarm",
+		"multi-agent",
+		"parallel"
+	],
+	اختصارات: [
+		"shortcuts",
+		"keybindings",
+		"cheatsheet"
+	],
+	أوامر: [
+		"commands",
+		"slash-commands",
+		"cli"
+	],
+	اوامر: [
+		"commands",
+		"slash-commands",
+		"cli"
+	],
+	مشاكل: [
+		"troubleshooting",
+		"errors",
+		"diagnostics"
+	],
+	أخطاء: [
+		"troubleshooting",
+		"errors",
+		"diagnostics"
+	],
+	اشتراك: [
+		"plans",
+		"pricing",
+		"billing"
+	],
+	فوترة: [
+		"billing",
+		"plans",
+		"pricing"
+	],
+	права: [
+		"permissions",
+		"permission",
+		"разрешения"
+	],
+	доступа: [
+		"permissions",
+		"access",
+		"разрешения"
+	],
+	настроить: [
+		"configure",
+		"settings",
+		"setup"
+	],
+	создать: [
+		"create",
+		"build",
+		"new"
+	],
+	configurar: [
+		"configure",
+		"settings",
+		"setup"
+	],
+	configurare: [
+		"configure",
+		"settings",
+		"setup"
+	],
+	einrichten: [
+		"configure",
+		"setup",
+		"settings"
+	],
+	richte: ["configure", "setup"],
+	erstellen: ["create", "build"],
+	erstelle: ["create", "build"]
 };
 // src/search/modules/search-light-utils.js
 /**
@@ -4345,7 +5777,7 @@ function foldDiacritics(str) {
 	if (!str) return "";
 	const s = String(str);
 	if (!HAS_LATIN_EXTENDED_RE.test(s)) return s;
-	return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\u0142/g, "l").replace(/\u0141/g, "L").replace(/\u00df/g, "ss").replace(/\u1e9e/g, "SS").replace(/\u00f8/g, "o").replace(/\u00d8/g, "O").replace(/\u00e6/g, "ae").replace(/\u00c6/g, "AE").replace(/\u0153/g, "oe").replace(/\u0152/g, "OE").replace(/\u0111/g, "d").replace(/\u0110/g, "D").replace(/\u00f0/g, "d").replace(/\u00d0/g, "D").replace(/\u00fe/g, "th").replace(/\u00de/g, "TH").normalize("NFC");
+	return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\u0142/g, "l").replace(/\u0141/g, "L").replace(/\u0131/g, "i").replace(/\u0130/g, "I").replace(/\u00df/g, "ss").replace(/\u1e9e/g, "SS").replace(/\u00f8/g, "o").replace(/\u00d8/g, "O").replace(/\u00e6/g, "ae").replace(/\u00c6/g, "AE").replace(/\u0153/g, "oe").replace(/\u0152/g, "OE").replace(/\u0111/g, "d").replace(/\u0110/g, "D").replace(/\u00f0/g, "d").replace(/\u00d0/g, "D").replace(/\u00fe/g, "th").replace(/\u00de/g, "TH").normalize("NFC");
 }
 /**
 * Light morphological stemmer for English and multilingual (Romance & Germanic)
@@ -4387,7 +5819,7 @@ function stemToken(word) {
 */
 function stripSurfaceSuffix(text) {
 	if (!text) return "";
-	return text.replace(/\s*(?:\((?:Antigravity\s+(?:IDE|CLI|SDK|2\.0|app)|IDE\s+Extensions)\)|[—–-]\s*(?:Antigravity\s+(?:IDE|CLI|SDK|2\.0|app)|IDE\s+Extensions))\s*$/i, "").trim();
+	return text.replace(/\s*(?:\((?:Antigravity\s+(?:IDE|CLI|SDK|2\.0|app|mobile)|IDE\s+Extensions)\)|[—–-]\s*(?:Antigravity\s+(?:IDE|CLI|SDK|2\.0|app|mobile)|IDE\s+Extensions))\s*$/i, "").trim();
 }
 /**
 * Finds a chunk's entry in a locale overlay's `chunks` map: by chunk id, then by
@@ -4916,12 +6348,31 @@ function detectQuerySurfaceIntent(query) {
 		"扩展",
 		"扩展程序",
 		"擴充",
-		"擴充功能"
+		"擴充功能",
+		"расширение",
+		"расширения",
+		"расширений",
+		"розширення",
+		"uzantı",
+		"uzanti",
+		"uzantılar",
+		"uzantilar",
+		"uzantıları",
+		"uzantilari",
+		"extensie",
+		"extensies",
+		"tillägg",
+		"tillagg",
+		"rozšíření",
+		"rozsireni",
+		"extensii",
+		"extensiile"
 	]);
 	const allToks = Array.from(qTokens);
-	const wantsIdeExtensions = wantsJetbrains || wantsZed || wantsXcode || wantsVscode || wantsVisualStudio || wantsEclipse || allToks.some((t) => extensionWords.has(t)) || qLower.includes("ide") && (qLower.includes("拡張") || qLower.includes("扩展") || qLower.includes("擴充") || qLower.includes("확장") || qLower.includes("ส่วนขยาย") || qLower.includes("एक्सटेंशन"));
+	const wantsIdeExtensions = wantsJetbrains || wantsZed || wantsXcode || wantsVscode || wantsVisualStudio || wantsEclipse || allToks.some((t) => extensionWords.has(t)) || qLower.includes("tiện ích mở rộng") || qLower.includes("tien ich mo rong") || qLower.includes("ide") && (qLower.includes("拡張") || qLower.includes("扩展") || qLower.includes("擴充") || qLower.includes("확장") || qLower.includes("ส่วนขยาย") || qLower.includes("एक्सटेंशन"));
 	const explicitAntigravityIde = qLower.includes("antigravity ide") && !wantsIdeExtensions || !wantsIdeExtensions && qTokens.has("ide");
-	const wants20 = /\b2\.0\b/.test(qLower) || qLower.includes("antigravity 2") || qLower.includes("antigravity app") || qLower.includes("desktop app") || /\b(?:in|for|on)\s+(?:the\s+)?app\b/.test(qLower) || /\bapp\s+(?:overview|settings|permissions|changelog|releases?|features?|download|install|shortcuts)\b/.test(qLower) || qLower === "app" || qLower === "hub";
+	const wantsMobile = qTokens.has("mobile") || qTokens.has("android") && !qLower.includes("android studio") || qTokens.has("ios") || qTokens.has("ipados") || qTokens.has("iphone") || qTokens.has("ipad") || qTokens.has("foldable") || qTokens.has("foldables") || qLower.includes("play store") || qLower.includes("app store");
+	const wants20 = /\b2\.0\b/.test(qLower) || qLower.includes("antigravity 2") || qLower.includes("antigravity app") || qLower.includes("desktop app") || !wantsMobile && /\b(?:in|for|on)\s+(?:the\s+)?app\b/.test(qLower) || !wantsMobile && /\bapp\s+(?:overview|settings|permissions|changelog|releases?|features?|download|install|shortcuts)\b/.test(qLower) || qLower === "app" || qLower === "hub";
 	const CLI_ONLY_SLASH_COMMANDS = /* @__PURE__ */ new Set([
 		"/codesearch",
 		"/cs",
@@ -4951,8 +6402,8 @@ function detectQuerySurfaceIntent(query) {
 	const isCursorMigrationQuery = qTokens.has("cursor") && /\b(?:migrat(?:e|ing|ion)|import(?:ing)?|switch(?:ing)?|convert(?:ing)?|from\s+cursor|cursor\s+(?:rules|mdc|mcp|migration|settings))\b/.test(qLower);
 	const wantsAntigravityIde = explicitAntigravityIde || !wantsIdeExtensions && (qTokens.has("cursor") && !isCursorMigrationQuery || qLower.includes("missing import") || qLower.includes("import statement") || qLower.includes("tab-to-jump") || qLower.includes("tab-to-import") || qLower.includes("supercomplete") || qLower.includes("chrome profile") || qLower.includes("browser profile") || qLower.includes("allowlist") || qLower.includes("denylist") || qLower.includes("blocklist") || qLower.includes("malicious url") || qLower.includes("side panel") || qLower.includes("inline command"));
 	const wantsBlog = qTokens.has("blog") || qTokens.has("article") || qTokens.has("announcement") || qLower.includes("built an os") || qLower.includes("knuth") || qLower.includes("research partner");
-	const wantsGettingStarted = /\b(get(?:ting)?\s+started|quickstart|onboarding|install\s+(?:google\s+)?antigravity|primeros\s+pasos|primeiros\s+passos|premiers\s+pas|erste\s+schritte|pierwsze\s+kroki|per\s+iniziare|memulai)\b/i.test(qLower) || qLower.includes("はじめに") || qLower.includes("快速入门") || qLower.includes("快速入門") || qLower.includes("시작하기") || qLower.includes("เริ่มต้นใช้งาน") || qLower.includes("शुरुआत करें");
-	const coreTopicQuery = qLower.replace(/\b(?:in|for|on|with|using|from|to)\s+(?:the\s+)?(?:google\s+)?(?:antigravity\s+)?(?:2\.0|app|hub|cli|ide\s+extensions?|ide|sdk|python(?:\s+sdk)?|terminal|desktop)\b/gi, " ").replace(/^(?:google\s+)?(?:antigravity\s+)?(?:2\.0|app|hub|cli|ide|sdk|python(?:\s+sdk)?)\s+/i, "").replace(/\s+(?:google\s+)?(?:antigravity\s+)?(?:2\.0|app|hub|cli|ide|sdk|python(?:\s+sdk)?)$/i, "").replace(/\s+/g, " ").trim();
+	const wantsGettingStarted = /\b(get(?:ting)?\s+started|quickstart|onboarding|install\s+(?:google\s+)?antigravity|primeros\s+pasos|primeiros\s+passos|premiers\s+pas|erste\s+schritte|pierwsze\s+kroki|per\s+iniziare|memulai|aan\s+de\s+slag|kom\s+ig[aå]ng|za[cč][ií]n[aá]me|primii\s+pa[sș]i|ba[sş]larken|b[aắ]t\s+[dđ][aầ]u)\b/i.test(qLower) || qLower.includes("начало работы") || qLower.includes("начать работу") || qLower.includes("початок роботи") || qLower.includes("почати роботу") || qLower.includes("はじめに") || qLower.includes("快速入门") || qLower.includes("快速入門") || qLower.includes("시작하기") || qLower.includes("เริ่มต้นใช้งาน") || qLower.includes("शुरुआत करें");
+	const coreTopicQuery = qLower.replace(/\b(?:in|for|on|with|using|from|to)\s+(?:the\s+)?(?:google\s+)?(?:antigravity\s+)?(?:2\.0|app|hub|mobile|cli|ide\s+extensions?|ide|sdk|python(?:\s+sdk)?|terminal|desktop)\b/gi, " ").replace(/^(?:google\s+)?(?:antigravity\s+)?(?:2\.0|app|hub|mobile|cli|ide|sdk|python(?:\s+sdk)?)\s+/i, "").replace(/\s+(?:google\s+)?(?:antigravity\s+)?(?:2\.0|app|hub|mobile|cli|ide|sdk|python(?:\s+sdk)?)$/i, "").replace(/\s+/g, " ").trim();
 	const overviewMetaWords = /* @__PURE__ */ new Set([
 		"what",
 		"whats",
@@ -4994,11 +6445,16 @@ function detectQuerySurfaceIntent(query) {
 		"0",
 		"app",
 		"hub",
-		"desktop"
+		"desktop",
+		"mobile",
+		"android",
+		"ios",
+		"ipados"
 	]);
 	return {
 		wantsSdk,
 		wantsCli,
+		wantsMobile,
 		wants20,
 		wantsIdeExtensions,
 		wantsJetbrains,
@@ -5016,14 +6472,6 @@ function detectQuerySurfaceIntent(query) {
 		isSurfaceOverview: !wantsGettingStarted && allToks.length > 0 && allToks.every((t) => overviewMetaWords.has(t) || surfaceOnlyWords.has(t) || extensionWords.has(t))
 	};
 }
-const DOCS_PRODUCT_SURFACES = /* @__PURE__ */ new Set([
-	"app",
-	"mobile",
-	"cli",
-	"antigravity-ide",
-	"ide",
-	"sdk"
-]);
 /**
 * Expands `excludedSurfaces` so muting the consolidated `ide` pill (`IDEs and
 * extensions`) also excludes standalone `antigravity-ide` chunks.
@@ -5043,10 +6491,23 @@ function expandExcludedSurfaces(excludedSet) {
 	}
 	return excludedSet;
 }
-const FACET_SURFACES = /* @__PURE__ */ new Set(["commands", "learn"]);
+const FACET_SURFACES = /* @__PURE__ */ new Set([
+	"commands",
+	"learn",
+	"business"
+]);
+/**
+* Checks whether a canonical route belongs to the Business docs & landing scope.
+* @param {string | undefined} pageUrl
+* @returns {boolean}
+*/
+function isBusinessRoute(pageUrl) {
+	if (typeof pageUrl !== "string") return false;
+	return pageUrl === "/business" || pageUrl === "/business/" || pageUrl === "/docs/business" || pageUrl === "/docs/business/" || pageUrl.startsWith("/docs/business/") || pageUrl === "/docs/enterprise" || pageUrl === "/docs/enterprise/" || pageUrl.startsWith("/docs/enterprise/") || pageUrl === "/docs/workspace" || pageUrl === "/docs/workspace/" || pageUrl.startsWith("/docs/workspace/") || pageUrl === "/docs/teams" || pageUrl === "/docs/teams/" || pageUrl.startsWith("/docs/teams/");
+}
 /**
 * Checks whether a chunk is muted by `effectiveExcluded`.
-* Facet pills (`commands`, `learn`) exclude matching chunks directly when muted;
+* Facet pills (`commands`, `learn`, `business`) exclude matching chunks directly when muted;
 * product pills exclude a chunk only when all of its product surfaces are muted
 * (defensively ignoring any legacy non-pill `'web'` tag).
 *
@@ -5060,6 +6521,7 @@ function isChunkExcludedBySurfaces(chunk, surfaces, effectiveExcluded) {
 	if (effectiveExcluded.has("commands") && (chunk?.surface === "commands" || surfaces.includes("commands"))) return true;
 	const isLearnRoute = typeof chunk?.pageUrl === "string" && (chunk.pageUrl === "/docs/learn/" || chunk.pageUrl.startsWith("/docs/learn/"));
 	if (effectiveExcluded.has("learn") && (chunk?.surface === "learn" || surfaces.includes("learn") || isLearnRoute)) return true;
+	if (effectiveExcluded.has("business") && (chunk?.surface === "business" || surfaces.includes("business") || isBusinessRoute(chunk?.pageUrl))) return true;
 	const productSurfaces = surfaces.filter((s) => s !== "web" && !FACET_SURFACES.has(s));
 	if (productSurfaces.length > 0) return productSurfaces.every((s) => effectiveExcluded.has(s));
 	const filterable = surfaces.filter((s) => s !== "web");
@@ -5116,6 +6578,8 @@ function chunkMatchesSurfaceFilter(chunk, requestedSurface, excludedSet) {
 		} else if (requestedSurface === "learn") {
 			const isLearnRoute = typeof chunk?.pageUrl === "string" && (chunk.pageUrl === "/docs/learn/" || chunk.pageUrl.startsWith("/docs/learn/"));
 			if (chunk?.surface !== "learn" && !surfaces.includes("learn") && !isLearnRoute) return false;
+		} else if (requestedSurface === "business") {
+			if (chunk?.surface !== "business" && !surfaces.includes("business") && !isBusinessRoute(chunk?.pageUrl)) return false;
 		} else if (chunk?.surface === "all") {
 			if (!DOCS_PRODUCT_SURFACES.has(requestedSurface)) return false;
 		} else if (chunk?.surface !== requestedSurface && !surfaces.includes(requestedSurface)) return false;
@@ -5278,27 +6742,53 @@ function suggestTypoCorrectedQuery(indexData, rawQuery) {
 	}
 	return changed ? parts.join("") : null;
 }
-function matchesTokenInText(text, tok) {
-	if (!text || !tok) return false;
-	if (!text.includes(tok)) return false;
-	if (/[^a-z0-9-]/.test(tok) || !tok.startsWith("-") && tok.length >= 7) return true;
+const NON_ASCII_TOKEN_RE = /[^a-z0-9-]/;
+/**
+* Resolves the compiled word-boundary RegExp for `tok`, or `null` when plain
+* substring inclusion (`text.includes(tok)`) is already exact. Hoisting this
+* lookup out of per-chunk loops avoids repeated regex checks and Map lookups.
+* @param {string} tok
+* @returns {RegExp | null}
+*/
+function getTokenBoundaryRegex(tok) {
+	if (!tok) return null;
+	if (NON_ASCII_TOKEN_RE.test(tok) || !tok.startsWith("-") && tok.length >= 7 || tok.startsWith("-") && tok.length > 3) return null;
 	let re = TOKEN_REGEX_CACHE.get(tok);
 	if (!re) {
 		const esc = tok.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-		if (tok.startsWith("-") && tok.length <= 3) re = new RegExp(`(?<![a-z0-9-])${esc}(?![a-z0-9-])`);
-		else if (tok.startsWith("-")) return true;
+		if (tok.startsWith("-")) re = new RegExp(`(?<![a-z0-9-])${esc}(?![a-z0-9-])`);
 		else if (tok.length >= 5) re = new RegExp(`(?<![a-z0-9])${esc}`);
 		else if (tok.length === 4) re = new RegExp(`(?<![a-z0-9])${esc}(?:s|es|ed|ing|er|ers|ly|tion|ment|able)?(?![a-z0-9])`);
 		else re = new RegExp(`(?<![a-z0-9])${esc}(?:s|es|ed|ing)?(?![a-z0-9])`);
 		TOKEN_REGEX_CACHE.set(tok, re);
 	}
-	return re.test(text);
+	return re;
+}
+function matchesTokenInText(text, tok) {
+	if (!text || !tok) return false;
+	if (!text.includes(tok)) return false;
+	const re = getTokenBoundaryRegex(tok);
+	return re ? re.test(text) : true;
 }
 // src/search/modules/index-preparation.js
 /**
 * @fileoverview Compact search index unpacking, chunk normalization, BM25 IDF preparation,
 * token field bitmask caching, and release-cache invalidation.
 */
+const NON_ASCII_RE = /[^\x20-\x7f\n\r\t]/;
+const TITLE_SLASH_SUFFIX_RE = /\s*\(\/[a-z0-9_-]+\)\s*$/;
+const TOP_LEVEL_DOCS_SLUG_RE = /^\/docs\/([a-z0-9-]+)\/$/;
+const PLAIN_MASK_CACHE = /* @__PURE__ */ new WeakMap();
+const EXACT_PHRASE_MASK_CACHE = /* @__PURE__ */ new WeakMap();
+const MAX_PLAIN_MASK_ENTRIES = 512;
+function fastNfkcLower(str) {
+	if (!str) return "";
+	return (NON_ASCII_RE.test(str) ? str.normalize("NFKC") : str).toLowerCase();
+}
+function fastFold(str) {
+	if (!str) return "";
+	return NON_ASCII_RE.test(str) ? foldDiacritics(str) : str;
+}
 /**
 * Marks the lazily built release structures stale (after `prepareSearchIndex()`
 * or a locale overlay switch). `getReleaseInfo()` rebuilds them on demand.
@@ -5307,51 +6797,73 @@ function matchesTokenInText(text, tok) {
 */
 function invalidateReleaseInfo(indexData) {
 	indexData._releaseInfo = null;
-	indexData._releaseChunks = indexData.chunks.filter((c) => c.kind === "release");
+	const releases = [];
+	const docs = [];
+	for (let i = 0; i < indexData.chunks.length; i++) {
+		const c = indexData.chunks[i];
+		if (c.kind === "release") releases.push(c);
+		else docs.push(c);
+	}
+	indexData._releaseChunks = releases;
+	indexData._docChunks = docs;
 }
 /**
-* Prepares or refreshes cached token arrays (`_titleTokens`, `_sectionTokens`, `_bodyTokens`)
-* and BM25 IDF weights across `indexData.chunks`. When `chunk._searchExtraText` is present
-* (from `applyLocaleOverlay`), both the localized text and canonical English text are indexed.
+* Normalizes chunk fields (`_norm`), prepares BM25 IDF weights, and initializes
+* lazy token field bitmask/IDF caches across `indexData.chunks`. When
+* `chunk._searchExtraText` is present (from `applyLocaleOverlay`), both the
+* localized text and canonical English text are indexed.
 *
 * @param {object} indexData
 * @returns {object}
 */
 function computeChunkNorm(chunk) {
-	const titleLower = (chunk.title || "").normalize("NFKC").toLowerCase();
-	const rawTitleLower = (chunk.rawTitle || chunk.title || "").normalize("NFKC").toLowerCase();
-	const titleFolded = foldDiacritics(titleLower);
-	const rawTitleFolded = foldDiacritics(rawTitleLower);
-	const enTitleLower = (chunk._en?.title || "").normalize("NFKC").toLowerCase();
-	const enRawTitleLower = (chunk._en?.rawTitle || chunk._en?.title || "").normalize("NFKC").toLowerCase();
+	const titleLower = fastNfkcLower(chunk.title || "");
+	const rawTitleLower = fastNfkcLower(chunk.rawTitle || chunk.title || "");
+	const titleFolded = fastFold(titleLower);
+	const rawTitleFolded = fastFold(rawTitleLower);
+	const enTitleLower = fastNfkcLower(chunk._en?.title || "");
+	const enRawTitleLower = fastNfkcLower(chunk._en?.rawTitle || chunk._en?.title || "");
+	const cleanRawTitleLower = rawTitleLower.includes("(/") ? rawTitleLower.replace(TITLE_SLASH_SUFFIX_RE, "") : rawTitleLower;
+	const cleanEnRawTitleLower = enRawTitleLower.includes("(/") ? enRawTitleLower.replace(TITLE_SLASH_SUFFIX_RE, "") : enRawTitleLower;
+	const canonicalMetaTitle = cleanEnRawTitleLower || cleanRawTitleLower;
+	const isGenericMetaTitle = canonicalMetaTitle === "settings" || canonicalMetaTitle === "cli reference" || canonicalMetaTitle === "overview" || canonicalMetaTitle === "features" || canonicalMetaTitle === "learn" || canonicalMetaTitle === "faq";
+	const pageUrl = chunk.pageUrl || "";
+	const topLevelDocsSlug = TOP_LEVEL_DOCS_SLUG_RE.test(pageUrl) ? pageUrl.slice(6, -1) : "";
+	const topLevelSlugSingular = topLevelDocsSlug.length > 3 && topLevelDocsSlug.endsWith("s") ? topLevelDocsSlug.slice(0, -1) : topLevelDocsSlug;
+	const trimmedPageUrl = pageUrl.replace(/^\/|\/$/g, "");
+	const pageUrlParts = trimmedPageUrl ? trimmedPageUrl.split("/") : [];
+	const pathDepth = pageUrlParts.length;
+	const leafSlug = (pageUrlParts[pathDepth - 1] || "").toLowerCase();
 	const titleSearchLower = [
 		titleLower,
 		titleFolded !== titleLower ? titleFolded : "",
 		enTitleLower && enTitleLower !== titleLower ? enTitleLower : ""
 	].filter(Boolean).join(" ");
 	const displayHeading = chunk.heading || chunk.section || "";
-	const headingLower = (chunk.parentHeading ? `${chunk.parentHeading} ${displayHeading}` : displayHeading).normalize("NFKC").toLowerCase();
-	const headingCleanLower = stripSurfaceSuffix(displayHeading).normalize("NFKC").toLowerCase();
-	const headingFolded = foldDiacritics(headingLower);
-	const headingCleanFolded = foldDiacritics(headingCleanLower);
-	const enHeadingLower = (chunk._en?.heading || chunk._en?.section || "").normalize("NFKC").toLowerCase();
+	const headingLower = fastNfkcLower(chunk.parentHeading ? `${chunk.parentHeading} ${displayHeading}` : displayHeading);
+	const headingCleanLower = fastNfkcLower(stripSurfaceSuffix(displayHeading));
+	const headingFolded = fastFold(headingLower);
+	const headingCleanFolded = fastFold(headingCleanLower);
+	const enHeadingLower = fastNfkcLower(chunk._en?.heading || chunk._en?.section || "");
 	const headingSearchLower = [
 		headingLower,
 		headingFolded !== headingLower ? headingFolded : "",
 		enHeadingLower && enHeadingLower !== headingLower ? enHeadingLower : ""
 	].filter(Boolean).join(" ");
 	const displaySnippet = chunk.snippet ?? chunk.text ?? "";
-	const rawSnippetLower = [
+	const rawSnippetLower = fastNfkcLower([
 		chunk.rest ? `${displaySnippet}${chunk.rest}` : displaySnippet,
 		chunk.text && chunk.text !== displaySnippet ? chunk.text : "",
 		chunk._searchExtraText || ""
-	].filter(Boolean).join(" ").normalize("NFKC").toLowerCase();
-	const snippetFolded = foldDiacritics(rawSnippetLower);
+	].filter(Boolean).join(" "));
+	const snippetFolded = fastFold(rawSnippetLower);
 	const snippetLower = snippetFolded !== rawSnippetLower ? `${rawSnippetLower} ${snippetFolded}` : rawSnippetLower;
 	const keywordsStr = (chunk.keywords || []).join(" ").toLowerCase();
 	const symbolsLower = (chunk.symbols || []).map((s) => s.toLowerCase());
+	const symbolsLowerSet = symbolsLower.length > 0 ? new Set(symbolsLower) : null;
 	const symbolsStrippedLower = symbolsLower.map((s) => s.replace(/^--?|^\/|^@/, ""));
 	const symbolsStr = symbolsLower.join(" ");
+	const hasSymbols = symbolsStr.length > 0;
 	const urlLower = (chunk.url || "").toLowerCase();
 	const rawTitleCompact = rawTitleLower.replace(/\s+/g, "");
 	const headingCleanCompact = headingCleanLower.replace(/\s+/g, "");
@@ -5361,16 +6873,26 @@ function computeChunkNorm(chunk) {
 		enHeadingLower && enHeadingLower !== headingCleanLower ? enHeadingLower : ""
 	].filter(Boolean).join(" ");
 	const metaSearchText = `${titleSearchLower}\n${headingSearchLower}\n${keywordsStr}\n${symbolsStr}\n${urlLower}\n${displayHeadingSearchLower}`;
-	const hasNonAscii = /[^\x20-\x7f\n\r\t]/.test(metaSearchText) || /[^\x20-\x7f\n\r\t]/.test(snippetLower);
+	const hasNonAscii = NON_ASCII_RE.test(metaSearchText) || NON_ASCII_RE.test(snippetLower);
 	const chunkIdStr = String(chunk.id || "");
+	const isRootChunk = chunkIdStr.endsWith("sec-0") || chunkIdStr.endsWith("sec-1") || chunkIdStr.endsWith("shared-0") || chunkIdStr.endsWith("shared-1") || chunk.headingLevel === 1 || Boolean(chunk.url && chunk.pageUrl && chunk.url === chunk.pageUrl) || /::tab-[a-z0-9-]+-\d+-[01]$/.test(chunkIdStr) || headingLower === rawTitleLower || headingCleanLower === rawTitleLower || Boolean(enHeadingLower && enHeadingLower === enRawTitleLower) || headingLower === "overview" || enHeadingLower === "overview";
+	const isBoilerplateHeading = headingLower === "next steps" || headingLower === "see also" || headingLower === "related resources" || enHeadingLower === "next steps" || enHeadingLower === "see also" || enHeadingLower === "related resources";
 	return {
 		titleLower,
 		rawTitleLower,
+		cleanRawTitleLower,
 		rawTitleCompact,
 		titleFolded,
 		rawTitleFolded,
 		enTitleLower,
 		enRawTitleLower,
+		cleanEnRawTitleLower,
+		titleContainsRaw: titleLower.includes(rawTitleLower) && enTitleLower.includes(enRawTitleLower),
+		isGenericMetaTitle,
+		topLevelDocsSlug,
+		topLevelSlugSingular,
+		leafSlug,
+		pathDepth,
 		titleSearchLower,
 		displayHeading,
 		headingLower,
@@ -5385,17 +6907,19 @@ function computeChunkNorm(chunk) {
 		snippetLower,
 		keywordsStr,
 		symbolsLower,
+		symbolsLowerSet,
 		symbolsStrippedLower,
 		symbolsStr,
+		hasSymbols,
 		urlLower,
 		metaSearchText,
 		hasNonAscii,
 		chunkIdStr,
-		isRootChunk: chunkIdStr.endsWith("sec-0") || chunkIdStr.endsWith("sec-1") || chunkIdStr.endsWith("shared-0") || chunkIdStr.endsWith("shared-1") || chunk.headingLevel === 1 || Boolean(chunk.url && chunk.pageUrl && chunk.url === chunk.pageUrl) || /::tab-[a-z0-9-]+-\d+-[01]$/.test(chunkIdStr) || headingLower === rawTitleLower || headingCleanLower === rawTitleLower || Boolean(enHeadingLower && enHeadingLower === enRawTitleLower) || headingLower === "overview" || enHeadingLower === "overview",
-		isBoilerplateHeading: headingLower === "next steps" || headingLower === "see also" || headingLower === "related resources" || enHeadingLower === "next steps" || enHeadingLower === "see also" || enHeadingLower === "related resources"
+		isRootChunk,
+		isBoilerplateHeading
 	};
 }
-function getTokenFieldMask(indexData, tok) {
+function getTokenFieldMask(indexData, tok, hintMask = null) {
 	if (!tok) return null;
 	let cache = indexData._tokenFieldMasks;
 	if (!cache) {
@@ -5404,30 +6928,270 @@ function getTokenFieldMask(indexData, tok) {
 	}
 	let mask = cache.get(tok);
 	if (mask !== void 0) return mask;
+	let dfCache = indexData._tokenDocFreq;
+	if (!dfCache) {
+		dfCache = /* @__PURE__ */ new Map();
+		indexData._tokenDocFreq = dfCache;
+	}
+	let plainCache = PLAIN_MASK_CACHE.get(cache);
+	if (!plainCache) {
+		plainCache = {
+			entries: [],
+			zeroKeys: []
+		};
+		PLAIN_MASK_CACHE.set(cache, plainCache);
+	}
 	const chunks = indexData.chunks;
 	const nChunks = chunks.length;
 	mask = new Uint8Array(nChunks);
-	const tokHasNonAscii = /[^\x20-\x7f\n\r\t]/.test(tok);
-	for (let i = 0; i < nChunks; i++) {
+	const tokHasNonAscii = NON_ASCII_RE.test(tok);
+	const tokRe = getTokenBoundaryRegex(tok);
+	const docChunks = indexData._docChunks;
+	const canPrune = Boolean(docChunks) && !tok.includes("\n");
+	let bestSubMask = null;
+	let bestSubHits = null;
+	let bestDf = Infinity;
+	if (canPrune) {
+		const tokLen = tok.length;
+		const zeroKeys = plainCache.zeroKeys;
+		for (let z = 0; z < zeroKeys.length; z++) {
+			const zk = zeroKeys[z];
+			if (zk.length < tokLen && tok.includes(zk)) {
+				cache.set(tok, mask);
+				dfCache.set(tok, 0);
+				return mask;
+			}
+		}
+		if (hintMask && hintMask.length === nChunks) {
+			bestSubMask = hintMask;
+			bestDf = docChunks.length;
+		}
+		const entries = plainCache.entries;
+		for (let e = 0; e < entries.length; e++) {
+			const entry = entries[e];
+			if (entry.df < bestDf && entry.key.length < tokLen && entry.mask.length === nChunks && tok.includes(entry.key)) {
+				bestDf = entry.df;
+				bestSubMask = entry.mask;
+				bestSubHits = entry.hits;
+			}
+		}
+	}
+	let df = 0;
+	const trackHits = tokRe === null && canPrune;
+	let hitList = null;
+	if (docChunks) {
+		const nDocs = docChunks.length;
+		if (bestSubMask) {
+			if (bestSubHits) for (let h = 0; h < bestSubHits.length; h++) {
+				const d = bestSubHits[h];
+				const c = docChunks[d];
+				const i = c._idx ?? d;
+				const sb = bestSubMask[i];
+				const norm = c._norm || (c._norm = computeChunkNorm(c));
+				if (tokHasNonAscii && !norm.hasNonAscii) continue;
+				let bits = 0;
+				if ((sb & 95) !== 0 && norm.metaSearchText.includes(tok)) {
+					if ((sb & 1) !== 0 && norm.titleSearchLower.includes(tok) && (!tokRe || tokRe.test(norm.titleSearchLower))) bits |= 1;
+					if ((sb & 2) !== 0 && norm.headingSearchLower.includes(tok) && (!tokRe || tokRe.test(norm.headingSearchLower))) bits |= 2;
+					if ((sb & 4) !== 0 && norm.keywordsStr.includes(tok) && (!tokRe || tokRe.test(norm.keywordsStr))) bits |= 4;
+					if ((sb & 8) !== 0 && norm.hasSymbols && norm.symbolsStr.includes(tok) && (!tokRe || tokRe.test(norm.symbolsStr))) bits |= 8;
+					if ((sb & 16) !== 0 && norm.urlLower.includes(tok) && (!tokRe || tokRe.test(norm.urlLower))) bits |= 16;
+					if ((sb & 64) !== 0 && norm.displayHeadingSearchLower.includes(tok) && (!tokRe || tokRe.test(norm.displayHeadingSearchLower))) bits |= 64;
+					if (norm.rawTitleLower === tok || norm.enRawTitleLower === tok || norm.headingCleanLower === tok || norm.enHeadingLower === tok) bits |= 128;
+				}
+				if ((sb & 32) !== 0 && norm.snippetLower.includes(tok) && (!tokRe || tokRe.test(norm.snippetLower))) bits |= 32;
+				if (bits !== 0) {
+					mask[i] = bits;
+					if (trackHits && df < 512) {
+						if (!hitList) hitList = [];
+						hitList.push(d);
+					}
+					df++;
+				}
+			}
+			else for (let d = 0; d < nDocs; d++) {
+				const c = docChunks[d];
+				const i = c._idx ?? d;
+				const sb = bestSubMask[i];
+				if (sb === 0) continue;
+				const norm = c._norm || (c._norm = computeChunkNorm(c));
+				if (tokHasNonAscii && !norm.hasNonAscii) continue;
+				let bits = 0;
+				if ((sb & 95) !== 0 && norm.metaSearchText.includes(tok)) {
+					if ((sb & 1) !== 0 && norm.titleSearchLower.includes(tok) && (!tokRe || tokRe.test(norm.titleSearchLower))) bits |= 1;
+					if ((sb & 2) !== 0 && norm.headingSearchLower.includes(tok) && (!tokRe || tokRe.test(norm.headingSearchLower))) bits |= 2;
+					if ((sb & 4) !== 0 && norm.keywordsStr.includes(tok) && (!tokRe || tokRe.test(norm.keywordsStr))) bits |= 4;
+					if ((sb & 8) !== 0 && norm.hasSymbols && norm.symbolsStr.includes(tok) && (!tokRe || tokRe.test(norm.symbolsStr))) bits |= 8;
+					if ((sb & 16) !== 0 && norm.urlLower.includes(tok) && (!tokRe || tokRe.test(norm.urlLower))) bits |= 16;
+					if ((sb & 64) !== 0 && norm.displayHeadingSearchLower.includes(tok) && (!tokRe || tokRe.test(norm.displayHeadingSearchLower))) bits |= 64;
+					if (norm.rawTitleLower === tok || norm.enRawTitleLower === tok || norm.headingCleanLower === tok || norm.enHeadingLower === tok) bits |= 128;
+				}
+				if ((sb & 32) !== 0 && norm.snippetLower.includes(tok) && (!tokRe || tokRe.test(norm.snippetLower))) bits |= 32;
+				if (bits !== 0) {
+					mask[i] = bits;
+					if (trackHits && df < 512) {
+						if (!hitList) hitList = [];
+						hitList.push(d);
+					}
+					df++;
+				}
+			}
+		} else for (let d = 0; d < nDocs; d++) {
+			const c = docChunks[d];
+			const i = c._idx ?? d;
+			const norm = c._norm || (c._norm = computeChunkNorm(c));
+			if (tokHasNonAscii && !norm.hasNonAscii) continue;
+			let bits = 0;
+			if (norm.metaSearchText.includes(tok)) {
+				if (norm.titleSearchLower.includes(tok) && (!tokRe || tokRe.test(norm.titleSearchLower))) bits |= 1;
+				if (norm.headingSearchLower.includes(tok) && (!tokRe || tokRe.test(norm.headingSearchLower))) bits |= 2;
+				if (norm.keywordsStr.includes(tok) && (!tokRe || tokRe.test(norm.keywordsStr))) bits |= 4;
+				if (norm.hasSymbols && norm.symbolsStr.includes(tok) && (!tokRe || tokRe.test(norm.symbolsStr))) bits |= 8;
+				if (norm.urlLower.includes(tok) && (!tokRe || tokRe.test(norm.urlLower))) bits |= 16;
+				if (norm.displayHeadingSearchLower.includes(tok) && (!tokRe || tokRe.test(norm.displayHeadingSearchLower))) bits |= 64;
+				if (norm.rawTitleLower === tok || norm.enRawTitleLower === tok || norm.headingCleanLower === tok || norm.enHeadingLower === tok) bits |= 128;
+			}
+			if (norm.snippetLower.includes(tok) && (!tokRe || tokRe.test(norm.snippetLower))) bits |= 32;
+			if (bits !== 0) {
+				mask[i] = bits;
+				if (trackHits && df < 512) {
+					if (!hitList) hitList = [];
+					hitList.push(d);
+				}
+				df++;
+			}
+		}
+	} else for (let i = 0; i < nChunks; i++) {
 		const c = chunks[i];
 		if (c.kind === "release") continue;
 		const norm = c._norm || (c._norm = computeChunkNorm(c));
 		if (tokHasNonAscii && !norm.hasNonAscii) continue;
 		let bits = 0;
 		if (norm.metaSearchText.includes(tok)) {
-			if (matchesTokenInText(norm.titleSearchLower, tok)) bits |= 1;
-			if (matchesTokenInText(norm.headingSearchLower, tok)) bits |= 2;
-			if (matchesTokenInText(norm.keywordsStr, tok)) bits |= 4;
-			if (matchesTokenInText(norm.symbolsStr, tok)) bits |= 8;
-			if (matchesTokenInText(norm.urlLower, tok)) bits |= 16;
-			if (matchesTokenInText(norm.displayHeadingSearchLower, tok)) bits |= 64;
+			if (norm.titleSearchLower.includes(tok) && (!tokRe || tokRe.test(norm.titleSearchLower))) bits |= 1;
+			if (norm.headingSearchLower.includes(tok) && (!tokRe || tokRe.test(norm.headingSearchLower))) bits |= 2;
+			if (norm.keywordsStr.includes(tok) && (!tokRe || tokRe.test(norm.keywordsStr))) bits |= 4;
+			if (norm.hasSymbols && norm.symbolsStr.includes(tok) && (!tokRe || tokRe.test(norm.symbolsStr))) bits |= 8;
+			if (norm.urlLower.includes(tok) && (!tokRe || tokRe.test(norm.urlLower))) bits |= 16;
+			if (norm.displayHeadingSearchLower.includes(tok) && (!tokRe || tokRe.test(norm.displayHeadingSearchLower))) bits |= 64;
 			if (norm.rawTitleLower === tok || norm.enRawTitleLower === tok || norm.headingCleanLower === tok || norm.enHeadingLower === tok) bits |= 128;
 		}
-		if (matchesTokenInText(norm.snippetLower, tok)) bits |= 32;
-		mask[i] = bits;
+		if (norm.snippetLower.includes(tok) && (!tokRe || tokRe.test(norm.snippetLower))) bits |= 32;
+		if (bits !== 0) {
+			mask[i] = bits;
+			df++;
+		}
 	}
 	cache.set(tok, mask);
+	dfCache.set(tok, df);
+	if (trackHits) {
+		if (df === 0) {
+			if (plainCache.zeroKeys.length < MAX_PLAIN_MASK_ENTRIES) plainCache.zeroKeys.push(tok);
+		} else if (df <= docChunks.length * .45 && plainCache.entries.length < MAX_PLAIN_MASK_ENTRIES) plainCache.entries.push({
+			key: tok,
+			mask,
+			df,
+			hits: hitList && df <= 512 ? Int32Array.from(hitList) : null
+		});
+	}
 	return mask;
+}
+/**
+* Returns a cached plain-substring bitmask (`1=title`, `2=heading`, `8=symbols`,
+* `32=snippet`) for phrases whose `matchesExactPhrase()` behavior is pure
+* `.includes()` (e.g. 6-char ASCII words like `"skills"` or `"remote"` where
+* `getTokenFieldMask()` applies a word-initial boundary regex). Cache lifetime
+* tracks `indexData._tokenFieldMasks` automatically via a WeakMap.
+*
+* @param {any} indexData
+* @param {string} phrase
+* @returns {Uint8Array | null}
+*/
+function getPlainPhraseMask(indexData, phrase) {
+	if (!phrase) return null;
+	let tokCache = indexData._tokenFieldMasks;
+	if (!tokCache) {
+		tokCache = /* @__PURE__ */ new Map();
+		indexData._tokenFieldMasks = tokCache;
+	}
+	let phraseCache = EXACT_PHRASE_MASK_CACHE.get(tokCache);
+	if (!phraseCache) {
+		phraseCache = /* @__PURE__ */ new Map();
+		EXACT_PHRASE_MASK_CACHE.set(tokCache, phraseCache);
+	}
+	let mask = phraseCache.get(phrase);
+	if (mask !== void 0) return mask;
+	const chunks = indexData.chunks;
+	const nChunks = chunks.length;
+	mask = new Uint8Array(nChunks);
+	const phraseHasNonAscii = NON_ASCII_RE.test(phrase);
+	const docChunks = indexData._docChunks;
+	if (docChunks) {
+		const nDocs = docChunks.length;
+		for (let d = 0; d < nDocs; d++) {
+			const c = docChunks[d];
+			const i = c._idx ?? d;
+			const norm = c._norm || (c._norm = computeChunkNorm(c));
+			if (phraseHasNonAscii && !norm.hasNonAscii) continue;
+			let bits = 0;
+			if (norm.metaSearchText.includes(phrase)) {
+				if (norm.titleSearchLower.includes(phrase)) bits |= 1;
+				if (norm.headingSearchLower.includes(phrase)) bits |= 2;
+				if (norm.hasSymbols && norm.symbolsStr.includes(phrase)) bits |= 8;
+			}
+			if (norm.snippetLower.includes(phrase)) bits |= 32;
+			if (bits !== 0) mask[i] = bits;
+		}
+	} else for (let i = 0; i < nChunks; i++) {
+		const c = chunks[i];
+		if (c.kind === "release") continue;
+		const norm = c._norm || (c._norm = computeChunkNorm(c));
+		if (phraseHasNonAscii && !norm.hasNonAscii) continue;
+		let bits = 0;
+		if (norm.metaSearchText.includes(phrase)) {
+			if (norm.titleSearchLower.includes(phrase)) bits |= 1;
+			if (norm.headingSearchLower.includes(phrase)) bits |= 2;
+			if (norm.hasSymbols && norm.symbolsStr.includes(phrase)) bits |= 8;
+		}
+		if (norm.snippetLower.includes(phrase)) bits |= 32;
+		if (bits !== 0) mask[i] = bits;
+	}
+	phraseCache.set(phrase, mask);
+	return mask;
+}
+/**
+* Returns the BM25 IDF weight for `tok`, reading precomputed `indexData.idf`
+* first and falling back to an exact on-demand calculation backed by
+* `getTokenFieldMask()` (which is already called during scoring, so zero
+* duplicate chunk scans occur). Never mutates `indexData.idf`.
+*
+* @param {any} indexData
+* @param {string} tok
+* @param {number | undefined} [fallback=undefined]
+* @returns {number | undefined}
+*/
+function getTokenIdf(indexData, tok, fallback = void 0) {
+	if (!tok) return fallback;
+	const existing = indexData?.idf ? getOwnNumber(indexData.idf, tok) : void 0;
+	if (existing !== void 0) return existing;
+	if (!indexData || !Array.isArray(indexData.chunks)) return fallback;
+	let lazyCache = indexData._lazyIdf;
+	if (!lazyCache) {
+		lazyCache = /* @__PURE__ */ new Map();
+		indexData._lazyIdf = lazyCache;
+	}
+	const cached = lazyCache.get(tok);
+	if (cached !== void 0) return cached === null ? fallback : cached;
+	getTokenFieldMask(indexData, tok);
+	const df = indexData._tokenDocFreq?.get(tok) || 0;
+	if (df <= 0) {
+		lazyCache.set(tok, null);
+		return fallback;
+	}
+	const docCount = indexData._docChunkCount || indexData.chunks.length;
+	const val = Number(Math.max(.35, Math.log(1 + (docCount - df + .5) / (df + .5))).toFixed(3));
+	lazyCache.set(tok, val);
+	return val;
 }
 /**
 * Release titles are "<Product> <version> — <description>"; returns the tail.
@@ -5523,39 +7287,31 @@ function prepareSearchIndex(indexData) {
 	if (!indexData._baseIdf) indexData._baseIdf = { ...indexData.idf || {} };
 	const isEnActive = !indexData.activeLocale || indexData.activeLocale === "en-US";
 	if (isEnActive && indexData._enPreparedIdf) {
-		let allHaveEnTokens = true;
+		let allHaveEnNorm = true;
 		for (let i = 0; i < indexData.chunks.length; i++) {
 			const chunk = indexData.chunks[i];
 			chunk._idx = i;
 			if (chunk.kind === "release") continue;
-			if (chunk._enTitleTokens && chunk._enSectionTokens && chunk._enBodyTokens && chunk._enNorm && !chunk._searchExtraText) {
-				chunk._titleTokens = chunk._enTitleTokens;
-				chunk._sectionTokens = chunk._enSectionTokens;
-				chunk._bodyTokens = chunk._enBodyTokens;
-				chunk._norm = chunk._enNorm;
-			} else {
-				allHaveEnTokens = false;
+			if (chunk._enNorm && !chunk._searchExtraText) chunk._norm = chunk._enNorm;
+			else {
+				allHaveEnNorm = false;
 				break;
 			}
 		}
-		if (allHaveEnTokens) {
+		if (allHaveEnNorm) {
 			indexData.idf = indexData._enPreparedIdf;
 			indexData._tokenFieldMasks = indexData._enTokenFieldMasks || (indexData._enTokenFieldMasks = /* @__PURE__ */ new Map());
+			indexData._tokenDocFreq = indexData._enTokenDocFreq || (indexData._enTokenDocFreq = /* @__PURE__ */ new Map());
+			indexData._lazyIdf = indexData._enLazyIdf || (indexData._enLazyIdf = /* @__PURE__ */ new Map());
 			invalidateReleaseInfo(indexData);
 			indexData._prepared = true;
 			return indexData;
 		}
 	}
-	const docFreq = /* @__PURE__ */ new Map();
 	let N = 0;
 	for (const c of indexData.chunks) if (c.kind !== "release") N++;
-	const mergeUniqueTokens = (a, b) => {
-		if (!b || b.length === 0) return a;
-		if (!a || a.length === 0) return b;
-		const set = new Set(a);
-		for (const t of b) set.add(t);
-		return Array.from(set);
-	};
+	indexData._docChunkCount = N;
+	const docFreq = Object.keys(indexData._baseIdf).length > 0 ? null : /* @__PURE__ */ new Map();
 	for (let i = 0; i < indexData.chunks.length; i++) {
 		const chunk = indexData.chunks[i];
 		chunk._idx = i;
@@ -5579,55 +7335,47 @@ function prepareSearchIndex(indexData) {
 			chunk._norm = void 0;
 			continue;
 		}
-		const titlePrimary = chunk.title && chunk.rawTitle && chunk.title !== chunk.rawTitle ? `${chunk.title} ${chunk.rawTitle}` : chunk.title || chunk.rawTitle || "";
-		const sectionPrimary = [
-			chunk.section || "",
-			chunk.heading && chunk.heading !== chunk.section ? chunk.heading : "",
-			chunk.parentHeading && chunk.parentHeading !== chunk.section && chunk.parentHeading !== chunk.heading ? chunk.parentHeading : ""
-		].filter(Boolean).join(" ");
-		const baseBodyText = chunk.snippet ?? chunk.text ?? "";
-		const bodyPrimary = [chunk.rest ? `${baseBodyText}${chunk.rest}` : baseBodyText, chunk.text && chunk.text !== baseBodyText ? chunk.text : ""].filter(Boolean).join(" ");
-		if (chunk._searchExtraText && chunk._enTitleTokens && chunk._enSectionTokens && chunk._enBodyTokens) {
-			chunk._titleTokens = mergeUniqueTokens(tokenize(titlePrimary, false), chunk._enTitleTokens);
-			chunk._sectionTokens = mergeUniqueTokens(tokenize(sectionPrimary, false), chunk._enSectionTokens);
-			chunk._bodyTokens = mergeUniqueTokens(tokenize(bodyPrimary, false), chunk._enBodyTokens);
-		} else {
-			const extraTitle = chunk._en?.title && chunk._en.title !== chunk.title ? chunk._en.title : "";
-			const extraSection = [chunk._en?.section && chunk._en.section !== chunk.section ? chunk._en.section : "", chunk._en?.heading && chunk._en.heading !== chunk.heading && chunk._en.heading !== chunk._en?.section ? chunk._en.heading : ""].filter(Boolean).join(" ");
-			const extraBody = chunk._searchExtraText || "";
-			chunk._titleTokens = tokenize(extraTitle ? `${titlePrimary} ${extraTitle}` : titlePrimary, false);
-			chunk._sectionTokens = tokenize(extraSection ? `${sectionPrimary} ${extraSection}` : sectionPrimary, false);
-			chunk._bodyTokens = tokenize(extraBody ? `${bodyPrimary} ${extraBody}` : bodyPrimary, false);
-			if (!chunk._searchExtraText && isEnActive) {
-				chunk._enTitleTokens = chunk._titleTokens;
-				chunk._enSectionTokens = chunk._sectionTokens;
-				chunk._enBodyTokens = chunk._bodyTokens;
-			}
-		}
 		chunk._norm = computeChunkNorm(chunk);
 		if (!chunk._searchExtraText && isEnActive) chunk._enNorm = chunk._norm;
-		const tokenSet = /* @__PURE__ */ new Set([
-			...chunk._titleTokens,
-			...chunk._sectionTokens,
-			...chunk._bodyTokens
-		]);
-		for (const t of tokenSet) {
-			if (!t) continue;
-			docFreq.set(t, (docFreq.get(t) || 0) + 1);
-			const stem = stemToken(t);
-			if (stem && stem !== t) docFreq.set(stem, (docFreq.get(stem) || 0) + 1);
+		if (docFreq) {
+			const baseBodyText = chunk.snippet ?? chunk.text ?? "";
+			const fullBodyText = chunk.rest ? `${baseBodyText}${chunk.rest}` : baseBodyText;
+			const combinedText = [
+				chunk.title || "",
+				chunk.rawTitle && chunk.rawTitle !== chunk.title ? chunk.rawTitle : "",
+				chunk.section || "",
+				chunk.heading && chunk.heading !== chunk.section ? chunk.heading : "",
+				chunk.parentHeading || "",
+				fullBodyText,
+				chunk.text && chunk.text !== baseBodyText ? chunk.text : "",
+				chunk._searchExtraText || ""
+			].filter(Boolean).join(" ");
+			const tokenSet = new Set(tokenize(combinedText, false));
+			for (const t of tokenSet) {
+				if (!t) continue;
+				docFreq.set(t, (docFreq.get(t) || 0) + 1);
+				const stem = stemToken(t);
+				if (stem && stem !== t) docFreq.set(stem, (docFreq.get(stem) || 0) + 1);
+			}
 		}
 	}
-	const nextIdf = { ...indexData._baseIdf };
-	for (const [term, df] of docFreq.entries()) if (!Object.hasOwn(nextIdf, term)) {
-		const val = Math.log(1 + (N - df + .5) / (df + .5));
-		nextIdf[term] = Number(Math.max(.35, val).toFixed(3));
+	let nextIdf = indexData._baseIdf;
+	if (docFreq) {
+		nextIdf = { ...indexData._baseIdf };
+		for (const [term, df] of docFreq.entries()) if (!Object.hasOwn(nextIdf, term)) {
+			const val = Math.log(1 + (N - df + .5) / (df + .5));
+			nextIdf[term] = Number(Math.max(.35, val).toFixed(3));
+		}
 	}
 	indexData.idf = nextIdf;
 	indexData._tokenFieldMasks = /* @__PURE__ */ new Map();
+	indexData._tokenDocFreq = /* @__PURE__ */ new Map();
+	indexData._lazyIdf = /* @__PURE__ */ new Map();
 	if (isEnActive) {
 		indexData._enPreparedIdf = nextIdf;
 		indexData._enTokenFieldMasks = indexData._tokenFieldMasks;
+		indexData._enTokenDocFreq = indexData._tokenDocFreq;
+		indexData._enLazyIdf = indexData._lazyIdf;
 	}
 	invalidateReleaseInfo(indexData);
 	indexData._prepared = true;
@@ -5676,7 +7424,39 @@ const GENERIC_CONCEPT_MODIFIERS = /* @__PURE__ */ new Set([
 	"personalizzati",
 	"personalizzate",
 	"kustom",
-	"niestandardowi"
+	"niestandardowi",
+	"агент",
+	"агента",
+	"агентов",
+	"агенты",
+	"агентів",
+	"агенти",
+	"пользовательские",
+	"власні",
+	"ajan",
+	"ajanlar",
+	"ajanı",
+	"ajani",
+	"özel",
+	"ozel",
+	"tác",
+	"nhân",
+	"tùy",
+	"chỉnh",
+	"aangepaste",
+	"aangepast",
+	"anpassade",
+	"anpassad",
+	"vlastní",
+	"vlastni",
+	"agentului",
+	"agenți",
+	"agenti",
+	"agenților",
+	"agentilor",
+	"personalizați",
+	"personalizati",
+	"personalizate"
 ]);
 /**
 * Extracts 1–3 core concept word/script tokens from a title, heading, or category phrase
@@ -6036,13 +7816,9 @@ function applyLocaleOverlay(indexData, localeOverlay) {
 			}
 			chunk._searchExtraText = `${chunk._en.title} ${chunk._en.section} ${chunk._en.heading || ""} ${chunk._en.text}`.trim();
 		}
-		if (cachedOverlayPrep?.chunkTokens?.[i]) {
-			const ct = cachedOverlayPrep.chunkTokens[i];
+		if (cachedOverlayPrep?.chunkNorms?.[i]) {
 			chunk._idx = i;
-			chunk._titleTokens = ct.titleTokens;
-			chunk._sectionTokens = ct.sectionTokens;
-			chunk._bodyTokens = ct.bodyTokens;
-			chunk._norm = ct.norm;
+			chunk._norm = cachedOverlayPrep.chunkNorms[i];
 		}
 	}
 	if (cachedOverlayPrep) {
@@ -6054,17 +7830,57 @@ function applyLocaleOverlay(indexData, localeOverlay) {
 		indexData.localeConceptBridge = cachedOverlayPrep.localeConceptBridge;
 		indexData.idf = cachedOverlayPrep.idf;
 		indexData._tokenFieldMasks = cachedOverlayPrep.tokenFieldMasks || (cachedOverlayPrep.tokenFieldMasks = /* @__PURE__ */ new Map());
+		indexData._tokenDocFreq = cachedOverlayPrep.tokenDocFreq || (cachedOverlayPrep.tokenDocFreq = /* @__PURE__ */ new Map());
+		indexData._lazyIdf = cachedOverlayPrep.lazyIdf || (cachedOverlayPrep.lazyIdf = /* @__PURE__ */ new Map());
 		indexData.activeLocale = localeOverlay.locale || "en-US";
 		invalidateReleaseInfo(indexData);
 		indexData._prepared = true;
 		return indexData;
 	}
-	const baseVocabSource = Object.keys(indexData._enVocab64).length > 0 ? indexData._enVocab64 : indexData._enQueryVocab;
-	const bridge = buildCrossLingualConceptBridge(indexData.chunks, overlayChunks, baseVocabSource, indexData._enSynonyms);
-	const mergedOverlayVocab = {
-		...bridge.queryVocab,
-		...localeOverlay.queryVocab && typeof localeOverlay.queryVocab === "object" ? localeOverlay.queryVocab : {}
-	};
+	const hasPrebuiltBridge = Boolean(localeOverlay.localeSynonyms && typeof localeOverlay.localeSynonyms === "object") && Boolean(localeOverlay.localeHighlightMap && typeof localeOverlay.localeHighlightMap === "object") && Boolean(localeOverlay.localeConceptBridge && typeof localeOverlay.localeConceptBridge === "object");
+	let mergedOverlayVocab;
+	let nextSynonyms;
+	let nextHighlightMap;
+	let nextConceptBridge;
+	if (hasPrebuiltBridge) {
+		mergedOverlayVocab = localeOverlay.queryVocab && typeof localeOverlay.queryVocab === "object" ? { ...localeOverlay.queryVocab } : {};
+		nextSynonyms = { ...indexData._enSynonyms };
+		for (const [k, addedVals] of Object.entries(localeOverlay.localeSynonyms)) {
+			if (!Array.isArray(addedVals) || addedVals.length === 0) continue;
+			const baseVals = Object.hasOwn(nextSynonyms, k) ? nextSynonyms[k] : null;
+			if (Array.isArray(baseVals) && baseVals.length > 0) {
+				const seen = new Set(baseVals.map((v) => String(v).toLowerCase()));
+				const combined = [...baseVals];
+				for (const v of addedVals) {
+					if (typeof v !== "string" || !v) continue;
+					const vl = v.toLowerCase();
+					if (!seen.has(vl)) {
+						seen.add(vl);
+						combined.push(vl);
+					}
+				}
+				nextSynonyms[k] = combined;
+			} else nextSynonyms[k] = addedVals.slice();
+		}
+		nextHighlightMap = { ...localeOverlay.localeHighlightMap };
+		nextConceptBridge = { ...localeOverlay.localeConceptBridge };
+	} else {
+		const baseVocabSource = Object.keys(indexData._enVocab64).length > 0 ? indexData._enVocab64 : indexData._enQueryVocab;
+		const bridge = buildCrossLingualConceptBridge(indexData.chunks, overlayChunks, baseVocabSource, indexData._enSynonyms);
+		mergedOverlayVocab = {
+			...bridge.queryVocab,
+			...localeOverlay.queryVocab && typeof localeOverlay.queryVocab === "object" ? localeOverlay.queryVocab : {}
+		};
+		nextSynonyms = bridge.synonyms;
+		nextHighlightMap = {
+			...bridge.localeHighlightMap,
+			...localeOverlay.localeHighlightMap && typeof localeOverlay.localeHighlightMap === "object" ? localeOverlay.localeHighlightMap : {}
+		};
+		nextConceptBridge = {
+			...bridge.localeConceptBridge,
+			...localeOverlay.localeConceptBridge && typeof localeOverlay.localeConceptBridge === "object" ? localeOverlay.localeConceptBridge : {}
+		};
+	}
 	indexData.queryVocab = {
 		...indexData._enQueryVocab,
 		...mergedOverlayVocab
@@ -6073,15 +7889,9 @@ function applyLocaleOverlay(indexData, localeOverlay) {
 		...indexData._enVocab64,
 		...mergedOverlayVocab
 	};
-	indexData.synonyms = bridge.synonyms;
-	indexData.localeHighlightMap = {
-		...bridge.localeHighlightMap,
-		...localeOverlay.localeHighlightMap && typeof localeOverlay.localeHighlightMap === "object" ? localeOverlay.localeHighlightMap : {}
-	};
-	indexData.localeConceptBridge = {
-		...bridge.localeConceptBridge,
-		...localeOverlay.localeConceptBridge && typeof localeOverlay.localeConceptBridge === "object" ? localeOverlay.localeConceptBridge : {}
-	};
+	indexData.synonyms = nextSynonyms;
+	indexData.localeHighlightMap = nextHighlightMap;
+	indexData.localeConceptBridge = nextConceptBridge;
 	indexData.activeLocale = localeOverlay.locale || "en-US";
 	delete indexData._prepared;
 	prepareSearchIndex(indexData);
@@ -6094,12 +7904,9 @@ function applyLocaleOverlay(indexData, localeOverlay) {
 		localeConceptBridge: indexData.localeConceptBridge,
 		idf: indexData.idf,
 		tokenFieldMasks: indexData._tokenFieldMasks,
-		chunkTokens: indexData.chunks.map((c) => ({
-			titleTokens: c._titleTokens,
-			sectionTokens: c._sectionTokens,
-			bodyTokens: c._bodyTokens,
-			norm: c._norm
-		}))
+		tokenDocFreq: indexData._tokenDocFreq,
+		lazyIdf: indexData._lazyIdf,
+		chunkNorms: indexData.chunks.map((c) => c._norm)
 	});
 	return indexData;
 }
@@ -6154,7 +7961,37 @@ const RELEASE_INTENT_PATTERNS = [
 	/\bco\s+nowego\b/,
 	/\bnowosci\b/,
 	/\bapa\s+yang\s+baru\b/,
-	/\bcatatan\s+rilis\b/
+	/\bcatatan\s+rilis\b/,
+	/\byenilikler\b/,
+	/\bne\s+yeni\b/,
+	/\bdegisiklik\s+gunlugu\b/,
+	/\bsurum\s+notlari\b/,
+	/\b(?:eklendi|duzeltildi)\b/,
+	/\bco\s+gi\s+moi\b/,
+	/\btinh\s+nang\s+moi\b/,
+	/\bnhat\s+ky\s+thay\s+doi\b/,
+	/\bghi\s+chu\s+phat\s+hanh\b/,
+	/\bwat\s+is\s+(?:er\s+)?nieuw\b/,
+	/\bnieuwe\s+functies\b/,
+	/\bwijzigingslogboek\b/,
+	/\breleaseopmerkingen\b/,
+	/\btoegevoegd\b/,
+	/\bvad\s+ar\s+nytt\b/,
+	/\bnya\s+funktioner\b/,
+	/\bandringslogg\b/,
+	/\bversionsanteckningar\b/,
+	/\btillagd\b/,
+	/\bco\s+je\s+noveho\b/,
+	/\bnove\s+funkce\b/,
+	/\bprehled\s+zmen\b/,
+	/\bpoznamky\s+k\s+vydani\b/,
+	/\bpridano\b/,
+	/\bce\s+(?:este|e)\s+nou\b/,
+	/\bnoutati\b/,
+	/\bfunctii\s+noi\b/,
+	/\bjurnal\s+de\s+modificari\b/,
+	/\bnote\s+de\s+lansare\b/,
+	/\badaugat\b/
 ];
 /** Scriptio-continua intent markers (substring match). */
 const RELEASE_INTENT_SUBSTRINGS = [
@@ -6192,7 +8029,12 @@ const RELEASE_INTENT_SUBSTRINGS = [
 	"चेंजलॉग",
 	"что нового",
 	"новые функции",
-	"список изменений"
+	"список изменений",
+	"журнал изменений",
+	"що нового",
+	"нові функції",
+	"журнал змін",
+	"список змін"
 ];
 /** Substrings stripped from CJK/Thai query runs before content matching. */
 const RELEASE_INTENT_STRIP_SUBSTRINGS = [
@@ -6204,7 +8046,7 @@ const RELEASE_INTENT_STRIP_SUBSTRINGS = [
 	"新"
 ];
 /** Signals that the user wants the *first* release that introduced something. */
-const EARLIEST_INTENT_RE = /\b(?:when|since|introduced|first|cuando|quand|wann|quando|kiedy|kapan)\b|いつ|什么时候|什麼時候|何时|何時|언제/;
+const EARLIEST_INTENT_RE = /\b(?:when|since|introduced|first|cuando|quand|wann|quando|kiedy|kapan|wanneer|nar|kdy|cand|ne\s+zaman|khi\s+nao)\b|когда|коли|いつ|什么时候|什麼時候|何时|何時|언제/;
 /**
 * Words that carry release intent or product scope but not topical content.
 * They are removed before matching release text.
@@ -6280,7 +8122,75 @@ const RELEASE_GENERIC_WORDS = /* @__PURE__ */ new Set([
 	"nowosci",
 	"baru",
 	"rilis",
-	"catatan"
+	"catatan",
+	"что",
+	"нового",
+	"новые",
+	"функции",
+	"список",
+	"изменений",
+	"журнал",
+	"примечания",
+	"выпуску",
+	"що",
+	"нові",
+	"функції",
+	"змін",
+	"примітки",
+	"випуску",
+	"yenilikler",
+	"yeni",
+	"degisiklik",
+	"gunlugu",
+	"surum",
+	"notlari",
+	"eklendi",
+	"duzeltildi",
+	"gi",
+	"moi",
+	"ghi",
+	"chu",
+	"nhat",
+	"ky",
+	"thay",
+	"doi",
+	"phat",
+	"hanh",
+	"tinh",
+	"nang",
+	"nieuw",
+	"nieuwe",
+	"wijzigingslogboek",
+	"releaseopmerkingen",
+	"release-opmerkingen",
+	"opmerkingen",
+	"functies",
+	"toegevoegd",
+	"ar",
+	"nytt",
+	"nya",
+	"andringslogg",
+	"versionsanteckningar",
+	"versionsinformation",
+	"funktioner",
+	"tillagd",
+	"noveho",
+	"nove",
+	"prehled",
+	"seznam",
+	"zmen",
+	"poznamky",
+	"vydani",
+	"funkce",
+	"pridano",
+	"nou",
+	"noi",
+	"noutati",
+	"jurnal",
+	"modificari",
+	"lansare",
+	"functii",
+	"adaugat"
 ]);
 /** Query words that scope releases to one product (`chunk.product`). */
 const RELEASE_PRODUCT_WORDS = {
@@ -6355,7 +8265,7 @@ function detectReleaseIntent(query) {
 	const wantsEarliest = EARLIEST_INTENT_RE.test(qFolded);
 	let fixOnly = false;
 	if (hasIntentWords) {
-		const noFix = qFolded.replace(/\b(?:fixed|fixes|fix|corregido|corrigido|corrige|behoben)\b/g, " ").replace(/修正された|修正/g, " ");
+		const noFix = qFolded.replace(/\b(?:fixed|fixes|fix|corregido|corrigido|corrige|behoben|duzeltildi)\b/g, " ").replace(/修正された|修正/g, " ");
 		fixOnly = !RELEASE_INTENT_PATTERNS.some((re) => re.test(noFix)) && !RELEASE_INTENT_SUBSTRINGS.some((sub) => noFix.includes(sub));
 	}
 	const products = [];
@@ -6441,7 +8351,9 @@ function getReleaseInfo(indexData) {
 	if (!indexData._releaseChunks) invalidateReleaseInfo(indexData);
 	const chunks = indexData._releaseChunks;
 	let newestMs = 0;
-	for (const c of chunks) {
+	for (let i = 0; i < chunks.length; i++) {
+		const c = chunks[i];
+		c._relIdx = i;
 		const norm = c._norm = computeChunkNorm(c);
 		const desc = String(c.description || "").normalize("NFKC").toLowerCase();
 		const descFolded = foldDiacritics(desc);
@@ -6464,7 +8376,8 @@ function getReleaseInfo(indexData) {
 	}
 	indexData._releaseInfo = {
 		chunks,
-		newestMs
+		newestMs,
+		variantWeightsCache: /* @__PURE__ */ new Map()
 	};
 	return indexData._releaseInfo;
 }
@@ -6474,24 +8387,36 @@ function releaseDedupeTokens(chunk) {
 	return rel.dedupeTokens;
 }
 /**
-* Returns how well a release matches one content word (any of its literal,
-* folded, stemmed, or cross-lingual bridged variants): 0 = no match, otherwise a
-* field weight (title/description > intro > bullets).
+* Returns a cached Float32Array of per-release field weights (`0`, `1.0`, `1.4`, `2.0`)
+* for a single variant token `v` across `info.chunks`, along with its document frequency
+* (`df`). Cleared automatically whenever `invalidateReleaseInfo()` runs.
+*
+* @param {{ chunks: any[], variantWeightsCache: Map<string, { weights: Float32Array, df: number }> }} info
+* @param {string} v
+* @returns {{ weights: Float32Array, df: number }}
 */
-function releaseWordMatch(rel, variants) {
-	let best = 0;
-	for (const { v, weight } of variants) {
-		if (!v) continue;
-		const isCjk = CJK_THAI_TEST_RE.test(v);
-		const hit = (text) => isCjk ? text.includes(v) : matchesTokenInText(text, v);
-		if (!hit(rel.allText)) continue;
-		let w = 1;
-		if (hit(rel.headText)) w = 2;
-		else if (hit(rel.introText)) w = 1.4;
-		w *= weight;
-		if (w > best) best = w;
+function getReleaseVariantWeights(info, v) {
+	let entry = info.variantWeightsCache.get(v);
+	if (entry !== void 0) return entry;
+	const chunks = info.chunks;
+	const n = chunks.length;
+	const weights = new Float32Array(n);
+	const tokRe = CJK_THAI_TEST_RE.test(v) ? null : getTokenBoundaryRegex(v);
+	let df = 0;
+	for (let i = 0; i < n; i++) {
+		const rel = chunks[i]._rel;
+		if (!rel.allText.includes(v) || tokRe !== null && !tokRe.test(rel.allText)) continue;
+		if (rel.headText.includes(v) && (tokRe === null || tokRe.test(rel.headText))) weights[i] = 2;
+		else if (rel.introText.includes(v) && (tokRe === null || tokRe.test(rel.introText))) weights[i] = 1.4;
+		else weights[i] = 1;
+		df++;
 	}
-	return best;
+	entry = {
+		weights,
+		df
+	};
+	info.variantWeightsCache.set(v, entry);
+	return entry;
 }
 function buildWordVariants(word, index) {
 	const conceptBridge = index.localeConceptBridge || {};
@@ -6676,22 +8601,47 @@ function rankReleases(index, query, ctx) {
 	const wordVariants = contentWords.map((w) => buildWordVariants(w, index));
 	const required = contentWords.length <= 2 ? contentWords.length : Math.ceil(contentWords.length * .65);
 	const total = info.chunks.length;
-	const wordDf = new Array(wordVariants.length).fill(0);
-	const fieldWeights = /* @__PURE__ */ new Map();
-	for (const c of info.chunks) {
-		const weights = wordVariants.map((variants) => releaseWordMatch(c._rel, variants));
-		for (let i = 0; i < weights.length; i++) if (weights[i] > 0) wordDf[i]++;
-		fieldWeights.set(c, weights);
+	const nWords = wordVariants.length;
+	const wordWeightArrays = new Array(nWords);
+	const wordIdf = new Array(nWords);
+	for (let wIdx = 0; wIdx < nWords; wIdx++) {
+		const variants = wordVariants[wIdx];
+		let combined;
+		let df = 0;
+		if (variants.length === 1 && variants[0].v && variants[0].weight === 1) {
+			const entry = getReleaseVariantWeights(info, variants[0].v);
+			combined = entry.weights;
+			df = entry.df;
+		} else {
+			combined = new Float32Array(total);
+			for (let vIdx = 0; vIdx < variants.length; vIdx++) {
+				const { v, weight } = variants[vIdx];
+				if (!v) continue;
+				const vWeights = getReleaseVariantWeights(info, v).weights;
+				for (let rIdx = 0; rIdx < total; rIdx++) {
+					const wv = vWeights[rIdx] * weight;
+					if (wv > combined[rIdx]) combined[rIdx] = wv;
+				}
+			}
+			for (let rIdx = 0; rIdx < total; rIdx++) if (combined[rIdx] > 0) df++;
+		}
+		wordWeightArrays[wIdx] = combined;
+		wordIdf[wIdx] = Math.log(1 + (total - df + .5) / (df + .5));
 	}
-	const wordIdf = wordDf.map((df) => Math.log(1 + (total - df + .5) / (df + .5)));
 	let matched = [];
-	for (const c of scoped) {
+	for (let sIdx = 0; sIdx < scoped.length; sIdx++) {
+		const c = scoped[sIdx];
+		const rIdx = c._relIdx;
 		let lex = 0;
 		let hits = 0;
-		const weights = fieldWeights.get(c);
-		for (let i = 0; i < weights.length; i++) if (weights[i] > 0) {
-			hits++;
-			lex += weights[i] * wordIdf[i];
+		let strong = true;
+		for (let i = 0; i < nWords; i++) {
+			const wv = wordWeightArrays[i][rIdx];
+			if (wv > 0) {
+				hits++;
+				lex += wv * wordIdf[i];
+				if (wv < 2) strong = false;
+			}
 		}
 		if (hits < required) continue;
 		const phrase = phraseInText(c._rel.allText, contentWords);
@@ -6701,16 +8651,13 @@ function rankReleases(index, query, ctx) {
 			const v = c.vec64 instanceof Int8Array ? c.vec64 : c.vec64 ? c.vec64 = decodeVec64(c.vec64) : void 0;
 			if (v) dense = Math.max(0, cosineSimilarityVec(ctx.queryVec64, v));
 		}
-		let strong = true;
-		for (let i = 0; i < weights.length; i++) if (weights[i] > 0 && weights[i] < 2) strong = false;
 		matched.push({
 			chunk: c,
 			lex,
 			dense,
 			phrase,
 			hits,
-			strong,
-			weights
+			strong
 		});
 	}
 	if (matched.length === 0) return {
@@ -6872,6 +8819,419 @@ function withResultsProp(arr, releaseGroup) {
 	});
 	return arr;
 }
+// src/search/modules/surface-boosts.js
+/**
+* @fileoverview Query-invariant surface disambiguation context builder and per-chunk
+* surface boost/penalty evaluator. Separated from `hybrid-ranking.js` so V8 compiles
+* the core per-chunk lexical/exact scoring loop quickly without 1,200 lines of cold
+* surface-disambiguation branches in the same function body.
+*/
+/**
+* Computes all query-invariant surface disambiguation predicates, target URLs,
+* and sets once per query so `computeChunkSurfaceBoost()` does zero regex or
+* string-building work per chunk.
+*
+* @param {object} params
+* @returns {object}
+*/
+function buildSurfaceBoostContext({ qLower, qFolded, intent, requestedSurface, primaryTokens, primaryTokenSet, bridgedEnglishStems, wantsChangelogOrVersion, hasSandboxTerm, hasPermissionTerm, preparedSymbols, isSingleTechnicalIdentifier, singlePrimarySynDocUrls, jaSettingTopic, jaSettingTopicBridge }) {
+	const wantsMcpCanonical = !intent.wantsSdk && /\bmcp\b/i.test(qLower) && !qLower.includes("mcp_config") && !qLower.includes("import gemini") && !qLower.includes("build") && !qLower.includes("author") && !qLower.includes("mcp app") && !qLower.includes("oauth");
+	const wantsSandboxCanonical = hasSandboxTerm && !qLower.includes("agent-settings") && !qLower.includes("agent settings") && !qLower.includes("strict") && !qLower.includes("troubleshoot");
+	const wantsPurePermissionsBoost = hasPermissionTerm && !hasSandboxTerm && requestedSurface !== "business" && !/\b(?:business|company|org|organization|team)\b/.test(qFolded) && !intent.wantsSdk && !qLower.includes("/permissions") && !qFolded.includes("browser") && !qFolded.includes("admin") && !qFolded.includes("enterprise") && !qFolded.includes("workspace") && !qFolded.includes("trust") && !qFolded.includes("hook") && !qFolded.includes("remote") && !qFolded.includes("unattended") && !qFolded.includes("guardrail") && !qFolded.includes("audit");
+	const wantsSubagentsCanonical = !intent.wantsSdk && (qLower.includes("子代理") || qLower.includes("子智能体") || qLower.includes("子代理程式") || qLower.includes("サブエージェント") || qLower.includes("서브에이전트") || qLower.includes("ซับเอเจนต์") || qLower.includes("सब-एजेंट") || qLower.includes("सबएजेंट") || qFolded.includes("subagent") || qFolded.includes("sub-agent") || qFolded.includes("sous-agent") || qFolded.includes("podagen") || qFolded.includes("subagen"));
+	const wantsApprovalMode = qLower.includes("approval-mode");
+	const wantsLocalizedBrowserAuto = (qLower.includes("ブラウザ") || qLower.includes("浏览器") || qLower.includes("瀏覽器") || qLower.includes("브라우저") || qLower.includes("เบราว์เซอร์") || qLower.includes("ब्राउज़र") || qLower.includes("browser")) && (qLower.includes("自動化") || qLower.includes("自动化") || qLower.includes("자동화") || qLower.includes("อัตโนมัติ") || qLower.includes("ऑटोमेशन") || qLower.includes("otomatisasi"));
+	const wantsLocalizedShortcuts = qLower.includes("ショートカット") || qLower.includes("단축키") || qLower.includes("คีย์ลัด") || qLower.includes("शॉर्टकट") || qLower.includes("pintasan") || qLower.includes("快捷键") || qLower.includes("快速鍵");
+	const wantsLocalizedAutocomplete = qLower.includes("补全") || qLower.includes("コード補完") || qLower.includes("코드 완성");
+	const wantsLocalizedInstallAuth = (qLower.includes("安装") || qLower.includes("安裝") || qLower.includes("설치") || qLower.includes("การติดตั้ง") || qLower.includes("इंस्टॉलेशन") || qLower.includes("instalasi")) && (qLower.includes("验证") || qLower.includes("认证") || qLower.includes("驗證") || qLower.includes("인증") || qLower.includes("การยืนยันตัวตน") || qLower.includes("ऑथेंटिकेशन") || qLower.includes("प्रमाणीकरण") || qLower.includes("autentikasi"));
+	const wantsNamedModel = (qLower.includes("claude 5.5") || qLower.includes("opus 5.5") || qLower.includes("sonnet 5.5") || qLower.includes("gemini neon") || qLower.includes("gemini carbon") || qLower.includes("gemini helium") || qLower.includes("gemini hydrogen") || qLower.includes("gemini argon") || qLower.includes("gemini 4 neon") || qLower.includes("gemini 4 carbon") || qLower.includes("gemini 4 hydrogen") || qLower.includes("gemini 4 argon")) && !qLower.includes("enterprise") && !intent.wantsBlog && requestedSurface !== "blog";
+	const wantsOrchestrator = /\borchestrator\b/.test(qLower) && !qLower.includes("enterprise") && !intent.wantsBlog && requestedSurface !== "blog";
+	const wantsKnowledgeWork = qLower.includes("knowledge work") && !intent.wantsBlog && requestedSurface !== "blog";
+	const wantsPaygo = (qLower.includes("pay as you go") || qLower.includes("pay-as-you-go") || qLower.includes("paygo")) && !qLower.includes("workspace") && !qLower.includes("enterprise") && !qLower.includes("team") && !qLower.includes("admin");
+	const wantsWorkspacePaygo = qLower.includes("workspace") && (qLower.includes("pay as you go") || qLower.includes("pay-as-you-go") || qLower.includes("paygo") || qLower.includes("prepaid"));
+	const wantsApiKey = (/\bapi\s+keys?\b/.test(qLower) || qLower === "byok") && !qLower.includes("plugin") && !qLower.includes("marketplace") && !qLower.includes("oauth") && !qLower.includes("mcp") && !intent.wantsSdk;
+	const wantsBusinessApiKey = wantsApiKey && (requestedSurface === "business" || /\b(?:enterprise|business|company|org|admin)\b/.test(qLower));
+	const hasTroubleshootCue = /\b(?:troubleshoot(?:ing)?|fix|broken|fail(?:ed|ing|s)?|error|issue|issues|problem|stuck|cant|cannot|unable)\b/.test(qLower);
+	const hasLoginCue = /\b(?:log\s*in|login|sign[\s-]?in|signin)\b/.test(qLower);
+	const wantsLoginTroubleshoot = hasTroubleshootCue && hasLoginCue && !intent.wantsCli && !intent.wantsSdk && !intent.wantsIdeExtensions && !intent.wantsAntigravityIde && !qLower.includes("acp");
+	const wantsBusinessTroubleshoot = wantsLoginTroubleshoot && (requestedSurface === "business" || /\b(?:business|enterprise|workspace|team|license|sso|byoid|wif|admin|org)\b/.test(qLower));
+	const wantsVpc = /\bvpc(?:\s*[- ]?sc|\s+service\s+controls?)?\b/.test(qLower);
+	const wantsVpcNetworking = wantsVpc && /\b(?:psc|private\s+service\s+connect|network(?:ing)?|endpoint|endpoints|dns|firewall|proxy|mtls|region(?:al)?)\b/.test(qLower);
+	const hasSkillsPrimaryOrBridge = primaryTokens.includes("skills") || primaryTokens.includes("skill") || bridgedEnglishStems.has("skills") || bridgedEnglishStems.has("skill");
+	const hasRulesPrimaryOrBridge = primaryTokens.includes("rules") || primaryTokens.includes("rule") || bridgedEnglishStems.has("rules") || bridgedEnglishStems.has("rule");
+	const isRulesVsSkillsComparison = /\b(?:vs\.?|versus|compare|comparison|difference|differences|or)\b/.test(qLower) && hasSkillsPrimaryOrBridge && hasRulesPrimaryOrBridge;
+	const wantsFeatureWord = qLower.includes("feature");
+	const mentionsExternalMigrationTool = /\b(?:migrat[a-z]*|cursor|claude|codex|jules|firebase|gemini\s+cli|copilot|windsurf|revert)\b/.test(qLower);
+	const wantsAgentsMd = /\bagents\.md\b/.test(qLower) && !mentionsExternalMigrationTool && !qLower.includes("plugin");
+	const wantsGoogleAiPlan = (/\bgoogle\s+ai\s+(?:pro|ultra)\b/.test(qLower) || /\b(?:pro|ultra)\s+plan\b/.test(qLower)) && !intent.wantsBlog && requestedSurface !== "blog";
+	const wantsBrowserAutomation = /\bbrowser\s+automation\b/.test(qLower);
+	const wantsSwarmCanonical = /\bswarm\b/.test(qLower) && !qLower.includes("teamwork") && !qLower.includes("subagent") && !/\b(?:vs|versus|compare|difference)\b/.test(qLower);
+	const wantsParallelAgents = (/\b(?:parallel|concurrent|simultaneous)\s+(?:ai\s+)?agents?\b/.test(qLower) || /\bagents?\s+in\s+parallel\b/.test(qLower) || /\bmultiple\s+(?:ai\s+)?agents?\b/.test(qLower) && /\b(?:parallel|concurrent|simultaneous|different\s+parts|separate\s+parts)\b/.test(qLower)) && !qLower.includes("project") && !qLower.includes("workspace") && !qLower.includes("worktree") && !/\b(?:teamwork|critique|propose|proof|research|debate)\b/.test(qLower);
+	const isComplianceQuery = /\b(?:soc\s*2|hipaa|zero\s+data\s+retention|data\s+retention)\b/.test(qLower);
+	const isPrivacyOrTrainingQuery = !isComplianceQuery && qLower !== "privacy" && !/^privacy\s+policy$/.test(qLower) && /\b(?:train(?:ing|ed)?|collect(?:ion|ed|ing)?|sent|send|share(?:d|ing)?|retain(?:ed)?|retention|privacy|telemetry|opt[\s-]?out)\b/.test(qLower) && /\b(?:code|prompts?|data|google|servers?|training|privacy|telemetry)\b/.test(qLower) && !qLower.includes("mcp") && !qLower.includes("proxy");
+	const wantsLogsLocation = /\blog(?:s|file|files)?\b/.test(qLower) && /\b(?:where|find|locat(?:e|ion)|stor(?:e|ed)|path|dir(?:ectory)?|folder|debug|troubleshoot)\b/.test(qLower) && !qLower.includes("sidecar") && !qLower.includes("audit") && !qLower.includes("changelog");
+	const wantsUpdateCli = /\b(?:update|upgrade)\s+(?:the\s+)?(?:antigravity\s+)?cli\b/.test(qLower) || /\bagy\s+update\b/.test(qLower);
+	const wantsUninstall = /\buninstall\b/.test(qLower) && !/\b(?:migrat[a-z]*|cursor|claude|codex|jules)\b/.test(qLower);
+	const wantsMarketplaceTool = /^(?:slack|figma|linear|jira|notion)$/i.test(qLower) && !intent.wantsBlog && requestedSurface !== "blog";
+	const wantsAdcAuth = /\bagy_adc_auth\b/.test(qLower);
+	const isRemoteComparisonQuery = qLower.includes("remote agent") && qLower.includes("remote control") || /\b(?:vs|versus|difference|differences|compare|comparison|or)\b/.test(qLower) && (qLower.includes("remote agent") || qLower.includes("remote control"));
+	const hasLocalRemoteControlCue = /\b(?:control|ssh|qr|pair(?:ing)?|local|workstation|desktop|phone|host|webrtc|tunnel|daemon)\b/.test(qLower);
+	const isGenericRemoteQuery = !isRemoteComparisonQuery && !hasLocalRemoteControlCue && !qLower.includes("jules") && !qLower.includes("cursor") && !qLower.includes("admin") && !qLower.includes("enterprise") && !qLower.includes("mcp") && !qLower.includes("debug") && !qLower.includes("repo") && !qLower.includes("git") && /^(?:remote(?:\s+(?:sessions?|coding|work|mobile|app|cli|tasks?|runs?))?|远程|遠端|リモート|원격)$/i.test(qLower);
+	const isExactRemotePairQuery = !isRemoteComparisonQuery && !requestedSurface && (qLower === "remote agents" || qLower === "remote agent" || qLower === "remote control");
+	const wantsCloudRemoteAgents = !intent.isCursorMigrationQuery && !isRemoteComparisonQuery && !hasLocalRemoteControlCue && !qLower.includes("cursor") && !qLower.includes("jules") && (/\bbackground agents?\b/.test(qLower) || /\bcloud agents?\b/.test(qLower) || /\bhosted\s+remote\s+agents?\b/.test(qLower) || /\blaptop\s+(?:is\s+)?closed\b/.test(qLower) || /\btasks?\s+in\s+the\s+cloud\b/.test(qLower) || /\brun\s+(?:autonomous\s+)?tasks?\s+remotely\b/.test(qLower) || qLower.includes("antigravity web") && !qLower.includes("main street"));
+	const wantsQrRemoteControl = !isRemoteComparisonQuery && !intent.wantsMobile && requestedSurface !== "mobile" && (/\bqr\s+code\b/.test(qLower) || /\bpair(?:ing)?\s+(?:a\s+)?(?:device|computer|workstation|desktop)\b/.test(qLower));
+	const wantsAgentView = qLower.includes("agentview");
+	const wantsAntigravityLive = qLower.includes("antigravity live") || qLower.includes("live chat");
+	const strippedCmdUnfiltered = qLower.replace(/^\/|\.(json|md)$/g, "");
+	const hyphenCmdUnfiltered = strippedCmdUnfiltered.replace(/_/g, "-");
+	const isExplicitSlashQuery = qLower.startsWith("/") && !qLower.startsWith("//");
+	const unfilteredDocUrl = `/docs/${hyphenCmdUnfiltered}/`;
+	const unfilteredDocUrlPlural = `/docs/${hyphenCmdUnfiltered}s/`;
+	const unfilteredCmdUrl = `/docs/commands/${hyphenCmdUnfiltered}/`;
+	const unfilteredCmdUrlPlural = `/docs/commands/${hyphenCmdUnfiltered}s/`;
+	const unfilteredCliCmdUrl = `/docs/cli/commands/${hyphenCmdUnfiltered}/`;
+	const unfilteredCliCmdUrlPlural = `/docs/cli/commands/${hyphenCmdUnfiltered}s/`;
+	const slashSymbolsUnfiltered = preparedSymbols.filter((s) => s.hasCmdSlug);
+	const noExplicitSurfaceIntent = !intent.wantsCli && !intent.wantsMobile && !intent.wantsAntigravityIde && !intent.wantsSdk && !intent.wantsIdeExtensions;
+	const wantsFileAccess = qLower.includes("file access") || qLower.includes("secret files") || qLower.includes("dotenv");
+	const wantsBlockCommand = qLower.includes("block") && (qLower.includes("command") || qLower.includes("terminal"));
+	const wantsAllowlist = qLower.includes("allowlis") || qLower.includes("denylis") || qLower.includes("blocklist");
+	const wantsStatusLine = qLower.includes("status line");
+	const wantsTabAutocomplete = qLower.includes("tab autocomplete");
+	const wantsClearOrContext = qLower.includes("clear conversation") || qLower.includes("context window");
+	const wantsContextUsage = qLower.includes("context usage") || qLower.includes("context") && (qLower.includes("panel") || qLower.includes("breakdown") || qLower.includes("capacity") || qLower.includes("grid"));
+	const wantsCliChangelog = wantsChangelogOrVersion && (qLower.includes("terminal") || qLower.includes("tui") || qLower.includes("viewer") || qLower.includes("scrollable") || qLower.includes("command") || qLower.includes("/changelog") || qLower.includes("agy changelog"));
+	const wantsReasoningEffort = qLower.includes("thinks") || qLower.includes("reasoning depth") || qLower.includes("thinking budget") || qLower.includes("thoroughness");
+	const wantsReusableSkills = qLower.includes("reusable") || qLower.includes("playbook") || qLower.includes("instruction folder");
+	const wantsBareSkillsBoost = !intent.wantsAntigravityIde && !intent.wantsCli && !intent.wantsSdk && primaryTokens.length <= 2 && hasSkillsPrimaryOrBridge && !qLower.includes("migrat") && !qLower.includes("переход") && !qLower.includes("перехід") && !qLower.includes("workflow") && !qLower.includes("discover") && !qLower.includes("plugin") && !qLower.includes("slash") && !qLower.includes("command");
+	const wantsSkillsAndRulesBoost = !isRulesVsSkillsComparison && !intent.wantsAntigravityIde && !intent.wantsCli && !intent.wantsSdk && hasSkillsPrimaryOrBridge && hasRulesPrimaryOrBridge;
+	const wantsSummarizeHistory = qLower.includes("summarize") && qLower.includes("history");
+	const wantsDiagnosticLogs = qLower.includes("diagnostic") || qLower.includes("cli.log");
+	const wantsCiHeadless = qLower.includes("github actions") || /(?:^|[^\p{L}\p{M}\p{N}_-])ci(?:$|[^\p{L}\p{M}\p{N}_-])/u.test(qLower);
+	const wantsNanoBanana = qLower.includes("nano banana");
+	const wantsDangerSkip = (!requestedSurface || requestedSurface === "cli") && (qLower.startsWith("danger") || qLower.includes("skip-permissions") || qLower.includes("skip permissions"));
+	const hasSpecificEditorIntent = intent.wantsJetbrains || intent.wantsZed || intent.wantsXcode || intent.wantsVscode || intent.wantsVisualStudio || intent.wantsEclipse;
+	return {
+		qLower,
+		intent,
+		requestedSurface,
+		primaryTokenSet,
+		wantsChangelogOrVersion,
+		hasSandboxTerm,
+		hasPermissionTerm,
+		isSingleTechnicalIdentifier,
+		singlePrimarySynDocUrls,
+		wantsMcpCanonical,
+		wantsSandboxCanonical,
+		wantsPurePermissionsBoost,
+		wantsSubagentsCanonical,
+		wantsApprovalMode,
+		wantsLocalizedBrowserAuto,
+		wantsLocalizedShortcuts,
+		wantsLocalizedAutocomplete,
+		wantsLocalizedInstallAuth,
+		wantsNamedModel,
+		wantsOrchestrator,
+		wantsKnowledgeWork,
+		wantsPaygo,
+		wantsWorkspacePaygo,
+		wantsApiKey,
+		wantsBusinessApiKey,
+		wantsLoginTroubleshoot,
+		wantsBusinessTroubleshoot,
+		wantsVpc,
+		wantsVpcNetworking,
+		isRulesVsSkillsComparison,
+		wantsFeatureWord,
+		mentionsExternalMigrationTool,
+		wantsAgentsMd,
+		wantsGoogleAiPlan,
+		wantsBrowserAutomation,
+		wantsSwarmCanonical,
+		wantsParallelAgents,
+		isComplianceQuery,
+		isPrivacyOrTrainingQuery,
+		wantsLogsLocation,
+		wantsUpdateCli,
+		wantsUninstall,
+		wantsMarketplaceTool,
+		wantsAdcAuth,
+		isRemoteComparisonQuery,
+		isGenericRemoteQuery,
+		isExactRemotePairQuery,
+		wantsCloudRemoteAgents,
+		wantsQrRemoteControl,
+		wantsAgentView,
+		wantsAntigravityLive,
+		strippedCmdUnfiltered,
+		hyphenCmdUnfiltered,
+		isExplicitSlashQuery,
+		unfilteredDocUrl,
+		unfilteredDocUrlPlural,
+		unfilteredCmdUrl,
+		unfilteredCmdUrlPlural,
+		unfilteredCliCmdUrl,
+		unfilteredCliCmdUrlPlural,
+		slashSymbolsUnfiltered,
+		noExplicitSurfaceIntent,
+		wantsFileAccess,
+		wantsBlockCommand,
+		wantsAllowlist,
+		wantsStatusLine,
+		wantsTabAutocomplete,
+		wantsClearOrContext,
+		wantsContextUsage,
+		wantsCliChangelog,
+		wantsReasoningEffort,
+		wantsReusableSkills,
+		wantsBareSkillsBoost,
+		wantsSkillsAndRulesBoost,
+		wantsSummarizeHistory,
+		wantsDiagnosticLogs,
+		wantsCiHeadless,
+		wantsNanoBanana,
+		wantsDangerSkip,
+		hasSpecificEditorIntent,
+		allowIdeExtensionBoosts: !requestedSurface || requestedSurface === "ide" || requestedSurface === "ide-extensions",
+		wantsDownloadPage: !hasSpecificEditorIntent && !intent.wantsCli && !intent.wantsSdk && !intent.wantsAntigravityIde && !qLower.includes("release") && !qLower.includes("press") && !qLower.includes("logo") && /\bdownload\b/.test(qLower),
+		wantsProductWord: qLower.includes("product"),
+		jaSettingTopic,
+		jaSettingTopicBridge
+	};
+}
+/**
+* Evaluates surface disambiguation boosts/penalties and applies any blog exact-score
+* cap in place on `scoredItem`.
+*
+* @param {any} scoredItem
+* @param {any} norm
+* @param {any} sb - Context returned by `buildSurfaceBoostContext()`
+*/
+function applyChunkSurfaceBoost(scoredItem, norm, sb) {
+	const chunk = scoredItem.chunk;
+	let exactScore = scoredItem.exactScore;
+	const { rawTitleLower, enRawTitleLower, topLevelDocsSlug, topLevelSlugSingular, symbolsLower, hasSymbols, chunkIdStr, isRootChunk } = norm;
+	const { qLower, intent, requestedSurface, primaryTokenSet, wantsChangelogOrVersion, hasSandboxTerm, hasPermissionTerm, isSingleTechnicalIdentifier, singlePrimarySynDocUrls, wantsMcpCanonical, wantsSandboxCanonical, wantsPurePermissionsBoost, wantsSubagentsCanonical, wantsApprovalMode, wantsLocalizedBrowserAuto, wantsLocalizedShortcuts, wantsLocalizedAutocomplete, wantsLocalizedInstallAuth, wantsNamedModel, wantsOrchestrator, wantsKnowledgeWork, wantsPaygo, wantsWorkspacePaygo, wantsApiKey, wantsBusinessApiKey, wantsLoginTroubleshoot, wantsBusinessTroubleshoot, wantsVpc, wantsVpcNetworking, isRulesVsSkillsComparison, wantsFeatureWord, mentionsExternalMigrationTool, wantsAgentsMd, wantsGoogleAiPlan, wantsBrowserAutomation, wantsSwarmCanonical, wantsParallelAgents, isComplianceQuery, isPrivacyOrTrainingQuery, wantsLogsLocation, wantsUpdateCli, wantsUninstall, wantsMarketplaceTool, wantsAdcAuth, isRemoteComparisonQuery, isGenericRemoteQuery, isExactRemotePairQuery, wantsCloudRemoteAgents, wantsQrRemoteControl, wantsAgentView, wantsAntigravityLive, strippedCmdUnfiltered, hyphenCmdUnfiltered, isExplicitSlashQuery, unfilteredDocUrl, unfilteredDocUrlPlural, unfilteredCmdUrl, unfilteredCmdUrlPlural, unfilteredCliCmdUrl, unfilteredCliCmdUrlPlural, slashSymbolsUnfiltered, noExplicitSurfaceIntent, wantsFileAccess, wantsBlockCommand, wantsAllowlist, wantsStatusLine, wantsTabAutocomplete, wantsClearOrContext, wantsContextUsage, wantsCliChangelog, wantsReasoningEffort, wantsReusableSkills, wantsBareSkillsBoost, wantsSkillsAndRulesBoost, wantsSummarizeHistory, wantsDiagnosticLogs, wantsCiHeadless, wantsNanoBanana, wantsDangerSkip, hasSpecificEditorIntent, allowIdeExtensionBoosts, wantsDownloadPage, wantsProductWord, jaSettingTopic, jaSettingTopicBridge } = sb;
+	let surfaceBoost = 0;
+	if (wantsMcpCanonical && chunk.pageUrl === "/docs/mcp/") surfaceBoost += isRootChunk ? 16 : 6;
+	if (wantsSandboxCanonical && chunk.pageUrl === "/docs/sandbox/") surfaceBoost += isRootChunk ? hasPermissionTerm ? 18 : 34 : 8;
+	if (hasSandboxTerm && hasPermissionTerm && chunk.pageUrl === "/docs/permissions/") surfaceBoost += isRootChunk ? 34 : 8;
+	if (wantsPurePermissionsBoost && chunk.pageUrl === "/docs/permissions/") surfaceBoost += isRootChunk ? 12 : 4;
+	if (wantsSubagentsCanonical && chunk.pageUrl === "/docs/subagents/") surfaceBoost += isRootChunk ? 18 : 8;
+	if (wantsApprovalMode && chunk.pageUrl === "/docs/permissions/") surfaceBoost += isRootChunk ? 18 : 10;
+	if (wantsLocalizedBrowserAuto && (chunk.pageUrl === "/docs/browser/" || chunk.pageUrl === "/docs/subagents/")) surfaceBoost += isRootChunk ? 18 : 10;
+	if (wantsLocalizedShortcuts && (chunk.pageUrl === "/docs/cli/using/" || chunk.pageUrl === "/docs/settings/")) surfaceBoost += isRootChunk ? 16 : 10;
+	if (wantsLocalizedAutocomplete && chunk.pageUrl === "/docs/ide/tab/") surfaceBoost += isRootChunk ? 18 : 10;
+	if (wantsLocalizedInstallAuth && (chunk.pageUrl === "/docs/install/" || chunk.pageUrl === "/docs/getting-started/")) surfaceBoost += isRootChunk ? 18 : 10;
+	if (wantsChangelogOrVersion && chunk.pageUrl === "/docs/changelog/") {
+		surfaceBoost += isRootChunk ? 16 : 8;
+		if (chunkIdStr.startsWith("/docs/changelog/::releases-") && hasSymbols && symbolsLower.some((s) => /\d+\.\d+\.\d+/.test(s) && primaryTokenSet.has(s))) surfaceBoost += 16;
+		if (intent.wantsVscode && chunkIdStr.endsWith("releases-vscode")) surfaceBoost += 32;
+		else if (intent.wantsVisualStudio && chunkIdStr.endsWith("releases-visual-studio")) surfaceBoost += 32;
+		else if (intent.wantsCli && chunkIdStr.endsWith("releases-cli")) surfaceBoost += 22;
+		else if (intent.wantsSdk && chunkIdStr.endsWith("releases-sdk")) surfaceBoost += 22;
+		else if (intent.explicitAntigravityIde && chunkIdStr.endsWith("releases-ide")) surfaceBoost += 22;
+		else if ((intent.wants20 || qLower.includes("antigravity")) && chunkIdStr.endsWith("releases-hub")) surfaceBoost += 20;
+	}
+	if (wantsNamedModel && chunk.pageUrl === "/docs/models/") surfaceBoost += isRootChunk ? 16 : 10;
+	if (wantsOrchestrator && chunk.pageUrl === "/docs/models/") surfaceBoost += chunk.url === "/docs/models/#orchestrator" ? 20 : isRootChunk ? 14 : 8;
+	if (wantsKnowledgeWork && chunk.pageUrl === "/docs/learn/knowledge-work/") surfaceBoost += isRootChunk ? 24 : 12;
+	if (wantsPaygo && chunk.pageUrl === "/docs/gemini-api/") surfaceBoost += isRootChunk ? 20 : 10;
+	if (wantsWorkspacePaygo && chunk.pageUrl === "/docs/workspace/") surfaceBoost += isRootChunk ? 22 : 12;
+	if (wantsApiKey) {
+		if (wantsBusinessApiKey) {
+			if (chunk.pageUrl === "/docs/business/authentication/") surfaceBoost += chunk.url === "/docs/business/authentication/#authenticate-with-an-api-key-python-sdk-and-cli" ? 26 : isRootChunk ? 16 : 8;
+		} else if (!intent.wantsCli) {
+			if (chunk.pageUrl === "/docs/gemini-api/") {
+				const isCanonicalRoot = chunk.url === chunk.pageUrl;
+				surfaceBoost += isCanonicalRoot ? 34 : isRootChunk ? 24 : 14;
+			} else if (chunk.pageUrl === "/docs/marketplace/" && chunk.url.includes("configure-plugin-credentials")) surfaceBoost -= 10;
+		}
+	}
+	if (wantsLoginTroubleshoot) {
+		if (chunk.pageUrl === "/docs/troubleshooting/") {
+			const isSignInSection = chunk.parentHeading?.toLowerCase().includes("sign-in") || chunk.url === "/docs/troubleshooting/#symptom-3" || chunk.url === "/docs/troubleshooting/#resolution-3";
+			surfaceBoost += wantsBusinessTroubleshoot ? isRootChunk ? 8 : 4 : isRootChunk ? 24 : isSignInSection ? 16 : 8;
+		} else if (chunk.pageUrl === "/docs/business/troubleshooting/") {
+			const isSignInSection = chunk.url === "/docs/business/troubleshooting/#sign-in-and-plan-selection";
+			surfaceBoost += wantsBusinessTroubleshoot ? isSignInSection ? 26 : isRootChunk ? 24 : 10 : isRootChunk ? 15 : isSignInSection ? 14 : 6;
+		}
+	}
+	if (wantsVpc) {
+		if (chunk.pageUrl === "/docs/business/security/") {
+			const isVpcSection = chunk.url === "/docs/business/security/#cloud-audit-logs-and-vpc-service-controls";
+			surfaceBoost += wantsVpcNetworking ? isVpcSection ? 12 : 6 : isVpcSection ? 28 : isRootChunk ? 22 : 10;
+		} else if (chunk.pageUrl === "/docs/business/networking/") {
+			const isPscSection = chunk.url === "/docs/business/networking/#private-service-connect-psc-for-regional-endpoints";
+			surfaceBoost += wantsVpcNetworking ? isPscSection ? 28 : isRootChunk ? 22 : 10 : isPscSection ? 16 : isRootChunk ? 12 : 6;
+		}
+	}
+	if (isRulesVsSkillsComparison && (!requestedSurface || requestedSurface === "learn") && chunk.pageUrl === "/docs/learn/extending-antigravity/") surfaceBoost += isRootChunk ? 28 : 14;
+	if (chunk.pageUrl === "/docs/features/" && !isRootChunk && !wantsFeatureWord) surfaceBoost -= 4.5;
+	if (!mentionsExternalMigrationTool && chunk.pageUrl.startsWith("/docs/migration/") && chunk.pageUrl !== "/docs/migration/workflows-to-skills/") surfaceBoost -= 24;
+	if (wantsAgentsMd) {
+		if (chunk.pageUrl === "/docs/rules/") surfaceBoost += isRootChunk ? 24 : 18;
+		else if (chunk.pageUrl === "/docs/customization-discovery/") surfaceBoost += isRootChunk ? 12 : 8;
+	}
+	if (intent.isCursorMigrationQuery && chunk.pageUrl === "/docs/migration/cursor/") surfaceBoost += isRootChunk ? 16 : 8;
+	if (wantsGoogleAiPlan && (chunk.pageUrl === "/docs/plans/" || chunk.pageUrl === "/pricing/")) surfaceBoost += isRootChunk ? 22 : 12;
+	if (wantsBrowserAutomation && chunk.pageUrl === "/docs/browser/") {
+		const isCanonicalRoot = chunk.url === chunk.pageUrl;
+		surfaceBoost += isCanonicalRoot ? 30 : isRootChunk ? 18 : 10;
+	}
+	if (wantsSwarmCanonical && chunk.pageUrl === "/docs/swarm/") surfaceBoost += isRootChunk ? 22 : 10;
+	if (wantsParallelAgents) {
+		if (chunk.pageUrl === "/docs/swarm/") surfaceBoost += isRootChunk ? 18 : 10;
+		else if (chunk.pageUrl === "/docs/learn/choosing-an-agent-pattern/") surfaceBoost += 14;
+	}
+	if (isComplianceQuery) {
+		if (chunk.pageUrl === "/docs/business/security/") surfaceBoost += isRootChunk ? 24 : 14;
+		else if (chunk.url === "/docs/faq/#what-is-google-antigravitys-stance-on-data-collection" || chunk.pageUrl === "/privacy/") surfaceBoost += 16;
+	} else if (isPrivacyOrTrainingQuery) {
+		if (chunk.url === "/docs/faq/#what-is-google-antigravitys-stance-on-data-collection") surfaceBoost += 26;
+		else if (chunk.pageUrl === "/docs/business/security/") surfaceBoost += isRootChunk ? 24 : 14;
+		else if (chunk.pageUrl === "/privacy/") surfaceBoost += 18;
+	}
+	if (wantsLogsLocation && (chunk.pageUrl === "/docs/cli/troubleshooting/" || chunk.pageUrl === "/docs/troubleshooting/")) surfaceBoost += isRootChunk ? 16 : 10;
+	if (wantsUpdateCli && (chunk.pageUrl === "/docs/cli/reference/" || chunk.pageUrl === "/docs/getting-started/" && chunk.surface === "cli")) surfaceBoost += isRootChunk ? 22 : 12;
+	if (wantsUninstall && (chunk.pageUrl === "/docs/marketplace/" || chunk.pageUrl === "/docs/plugins/")) surfaceBoost += chunk.url === "/docs/marketplace/?tab=app#manage-installed-plugins" ? 20 : isRootChunk ? 14 : 10;
+	if (wantsMarketplaceTool && chunk.pageUrl === "/docs/marketplace/") surfaceBoost += isRootChunk ? 24 : 12;
+	if (wantsAdcAuth && chunk.pageUrl === "/docs/business/authentication/") surfaceBoost += chunk.url === "/docs/business/authentication/#authenticate-with-application-default-credentials-adc" ? 16 : isRootChunk ? 12 : 6;
+	if (isRemoteComparisonQuery) {
+		if (chunk.url === "/docs/remote-agents/#remote-agents-vs-remote-control") surfaceBoost += 28;
+		else if (chunk.pageUrl === "/docs/learn/working-remotely/") surfaceBoost += isRootChunk ? 18 : 8;
+	}
+	if (isGenericRemoteQuery) {
+		if (chunk.pageUrl === "/docs/remote-agents/") {
+			const isCanonicalRoot = chunk.url === chunk.pageUrl;
+			const isVsSection = chunk.url === "/docs/remote-agents/#remote-agents-vs-remote-control";
+			const preferDefaultUnfiltered = !requestedSurface && !intent.wantsMobile && !intent.wantsCli && Boolean(chunk.tab);
+			const mobileScopedBonus = requestedSurface === "mobile" ? 24 : 16;
+			surfaceBoost += isCanonicalRoot ? mobileScopedBonus + 6 : isVsSection ? 20 : isRootChunk ? preferDefaultUnfiltered ? 8 : mobileScopedBonus : 6;
+		} else if (chunk.pageUrl === "/docs/remote-control/") {
+			const isCanonicalRoot = chunk.url === chunk.pageUrl;
+			surfaceBoost += isCanonicalRoot ? 10 : isRootChunk ? 4 : 2;
+		}
+	}
+	if (isExactRemotePairQuery && chunk.url === chunk.pageUrl && (chunk.pageUrl === "/docs/remote-agents/" || chunk.pageUrl === "/docs/remote-control/")) surfaceBoost += 6;
+	if (wantsCloudRemoteAgents && chunk.pageUrl === "/docs/remote-agents/") {
+		const isCanonicalRoot = chunk.url === chunk.pageUrl;
+		const isNonDefaultUnfiltered = !requestedSurface && !intent.wantsMobile && !intent.wantsCli && Boolean(chunk.tab);
+		surfaceBoost += isCanonicalRoot ? 28 : isRootChunk ? isNonDefaultUnfiltered ? 12 : 22 : 8;
+	}
+	if (wantsQrRemoteControl && chunk.pageUrl === "/docs/remote-control/") surfaceBoost += isRootChunk ? 16 : 10;
+	if (wantsAgentView && chunk.pageUrl === "/docs/cli/agent-view/") surfaceBoost += isRootChunk ? 12 : 8;
+	if (wantsAntigravityLive && chunk.pageUrl === "/docs/voice-mode/") surfaceBoost += isRootChunk ? 18 : 10;
+	if (!requestedSurface) {
+		let matchingSlashCmdPage = false;
+		for (let sIdx = 0; sIdx < slashSymbolsUnfiltered.length; sIdx++) {
+			const sym = slashSymbolsUnfiltered[sIdx];
+			if (rawTitleLower === sym.strippedSymCmd || enRawTitleLower === sym.strippedSymCmd || enRawTitleLower === sym.hyphenSymCmd || chunk.pageUrl === sym.docUrl || chunk.pageUrl === sym.docUrlPlural || chunk.pageUrl === sym.cmdUrl || chunk.pageUrl === sym.cmdUrlPlural || chunk.pageUrl === sym.cliCmdUrl || chunk.pageUrl === sym.cliCmdUrlPlural) {
+				matchingSlashCmdPage = true;
+				break;
+			}
+		}
+		if (strippedCmdUnfiltered !== qLower && strippedCmdUnfiltered.length >= 3 && (rawTitleLower === strippedCmdUnfiltered || enRawTitleLower === strippedCmdUnfiltered || enRawTitleLower === hyphenCmdUnfiltered || chunk.pageUrl === unfilteredDocUrl || chunk.pageUrl === unfilteredDocUrlPlural || chunk.pageUrl === unfilteredCmdUrl || chunk.pageUrl === unfilteredCmdUrlPlural || chunk.pageUrl === unfilteredCliCmdUrl || chunk.pageUrl === unfilteredCliCmdUrlPlural) || matchingSlashCmdPage) {
+			surfaceBoost += 18;
+			if (chunk.pageUrl === unfilteredCmdUrl || chunk.pageUrl === unfilteredCmdUrlPlural || chunk.pageUrl === unfilteredCliCmdUrl || chunk.pageUrl === unfilteredCliCmdUrlPlural) surfaceBoost += isRootChunk ? isExplicitSlashQuery ? 20 : 16 : 8;
+		} else if (strippedCmdUnfiltered.length >= 3) {
+			if (chunk.pageUrl === unfilteredDocUrl || chunk.pageUrl === unfilteredDocUrlPlural) {
+				const isUnrequestedNonDefaultTab = Boolean(chunk.tab) && chunk.tab !== "app" && noExplicitSurfaceIntent;
+				surfaceBoost += isRootChunk ? isUnrequestedNonDefaultTab ? 26 : 30 : 10;
+			} else if (chunk.pageUrl === unfilteredCmdUrl || chunk.pageUrl === unfilteredCmdUrlPlural || chunk.pageUrl === unfilteredCliCmdUrl || chunk.pageUrl === unfilteredCliCmdUrlPlural) surfaceBoost += isRootChunk ? 14 : 6;
+			else if (singlePrimarySynDocUrls !== null && isRootChunk && chunk.surface !== "blog" && singlePrimarySynDocUrls.has(chunk.pageUrl)) surfaceBoost += 6;
+		}
+		if (intent.wantsSdk) {
+			if (chunk.surface === "sdk") surfaceBoost += 14;
+			else surfaceBoost -= 4;
+		} else if (chunk.surface === "sdk") surfaceBoost -= isSingleTechnicalIdentifier && exactScore >= 20 ? 2.5 : 10;
+		if (intent.wantsCli && !intent.wantsSdk) {
+			if (chunk.surface === "cli") surfaceBoost += 11;
+			else if (chunk.surface === "sdk") surfaceBoost -= 3;
+		}
+		if (intent.wantsMobile && !intent.wantsSdk && !intent.wantsCli) {
+			if (chunk.surface === "mobile") surfaceBoost += 12;
+			else if (Array.isArray(chunk.surfaces) && chunk.surfaces.includes("mobile")) surfaceBoost += 4;
+			else if (chunk.surface === "sdk" || chunk.surface === "cli") surfaceBoost -= 3;
+		}
+		if (intent.wants20 && !intent.wantsCli && !intent.wantsMobile && !intent.wantsAntigravityIde && !intent.wantsSdk) {
+			if (chunk.surface === "app") surfaceBoost += 12;
+			else surfaceBoost -= 4;
+		} else if (Boolean(chunk.tab) && chunk.tab !== "app" && chunk.tab !== "web" && !isSingleTechnicalIdentifier && noExplicitSurfaceIntent) surfaceBoost -= 3;
+		if (wantsFileAccess && chunk.pageUrl === "/docs/permissions/") surfaceBoost += isRootChunk ? 12 : 6;
+		if (intent.wantsAntigravityIde) {
+			if (chunk.surface === "antigravity-ide") {
+				surfaceBoost += 12;
+				if (intent.explicitAntigravityIde && chunk.tab === "ide" && !intent.isSurfaceOverview) surfaceBoost += 4.5;
+				else if (!intent.explicitAntigravityIde && (chunk.pageUrl || "").startsWith("/docs/ide/")) surfaceBoost += 5.5;
+			} else if (chunk.surface === "sdk" || chunk.surface === "cli") surfaceBoost -= 3;
+		}
+		if (wantsBlockCommand && (chunk.pageUrl === "/docs/hooks/" || chunk.pageUrl === "/docs/permissions/")) surfaceBoost += 8;
+		if (wantsAllowlist && chunk.pageUrl === "/docs/browser/") surfaceBoost += chunk.url === "/docs/browser/#allowlist-and-denylist" ? 22 : 14;
+		if (wantsStatusLine && chunk.pageUrl === "/docs/cli/statusline/") surfaceBoost += 8;
+		if (wantsTabAutocomplete && chunk.pageUrl === "/docs/ide/tab/") surfaceBoost += 6;
+		if (wantsClearOrContext && (chunk.pageUrl === "/docs/slash-commands/" || chunk.pageUrl === "/docs/cli/using/")) surfaceBoost += 5;
+		if (wantsContextUsage && chunk.pageUrl === "/docs/cli/commands/context/") surfaceBoost += isRootChunk ? 14 : 8;
+		if (wantsCliChangelog && chunk.pageUrl === "/docs/cli/commands/changelog/") surfaceBoost += isRootChunk ? 30 : 24;
+		if (wantsReasoningEffort && chunk.pageUrl === "/docs/cli/commands/effort/") surfaceBoost += isRootChunk ? 16 : 10;
+		if (wantsReusableSkills && chunk.pageUrl === "/docs/skills/") surfaceBoost += isRootChunk ? 10 : 6;
+		if (wantsBareSkillsBoost && chunk.pageUrl === "/docs/skills/" && isRootChunk) surfaceBoost += 10;
+		if (wantsSkillsAndRulesBoost && chunk.pageUrl === "/docs/skills/" && chunk.surface === "app") surfaceBoost += isRootChunk ? 16 : 6;
+		if (wantsSummarizeHistory && chunk.pageUrl === "/docs/slash-commands/") surfaceBoost += isRootChunk ? 8 : 4;
+		if (wantsDiagnosticLogs && chunk.pageUrl === "/docs/cli/troubleshooting/") surfaceBoost += 12;
+		if (wantsCiHeadless && (chunk.pageUrl === "/docs/cli/headless/" || chunk.pageUrl === "/docs/cli/prompting/")) surfaceBoost += 10;
+		if (intent.wantsBlog && chunk.surface === "blog") surfaceBoost += 8;
+		if (!intent.wantsBlog && chunk.surface === "blog") {
+			if (!wantsNanoBanana) exactScore = Math.min(exactScore, 8);
+			surfaceBoost -= 4.5;
+		}
+		if (chunk.pageUrl === "/docs/changelog/" && !wantsChangelogOrVersion) surfaceBoost -= 5;
+	}
+	if (wantsDangerSkip && (chunk.pageUrl === "/docs/permissions/" || chunk.pageUrl === "/docs/cli/reference/")) surfaceBoost += 8;
+	if (allowIdeExtensionBoosts) {
+		if (intent.wantsJetbrains && chunk.pageUrl === "/docs/ide/extensions/jetbrains/") surfaceBoost += 26;
+		if (intent.wantsZed && chunk.pageUrl === "/docs/ide/extensions/zed/") surfaceBoost += 26;
+		if (intent.wantsXcode && chunk.pageUrl === "/docs/ide/extensions/xcode/") surfaceBoost += 26;
+		if (intent.wantsVscode && chunk.pageUrl === "/docs/ide/extensions/vscode/") surfaceBoost += 26;
+		if (intent.wantsVisualStudio && chunk.pageUrl === "/docs/ide/extensions/visual-studio/") surfaceBoost += 26;
+		if (intent.wantsEclipse && chunk.pageUrl === "/docs/ide/extensions/eclipse/") surfaceBoost += 26;
+		if (intent.wantsIdeExtensions && chunk.surface === "ide") surfaceBoost += 8;
+	}
+	if (intent.wantsGettingStarted) {
+		if (intent.wantsCli || requestedSurface === "cli") {
+			if ((chunk.pageUrl === "/docs/overview/" || chunk.pageUrl === "/docs/install/" || chunk.pageUrl === "/docs/getting-started/") && chunk.surface === "cli") surfaceBoost += isRootChunk ? 16 : 8;
+		} else if (intent.wantsSdk || requestedSurface === "sdk") {
+			if (chunk.pageUrl === "/docs/sdk/overview/" || chunk.pageUrl === "/docs/sdk/quickstart/") surfaceBoost += isRootChunk ? 18 : 10;
+		} else if (intent.wantsMobile || requestedSurface === "mobile") {
+			if (chunk.pageUrl === "/docs/mobile/getting-started/") surfaceBoost += isRootChunk ? 24 : 12;
+			else if (chunk.pageUrl === "/docs/getting-started/" && (chunk.surface === "mobile" || Array.isArray(chunk.surfaces) && chunk.surfaces.includes("mobile"))) surfaceBoost += isRootChunk ? 10 : 5;
+		} else if (intent.wantsAntigravityIde || requestedSurface === "antigravity-ide") {
+			if ((chunk.pageUrl === "/docs/getting-started/" || chunk.pageUrl === "/docs/install/") && chunk.surface === "antigravity-ide") surfaceBoost += isRootChunk ? 20 : 10;
+		} else if (!hasSpecificEditorIntent && (chunk.pageUrl === "/docs/getting-started/" || chunk.pageUrl === "/docs/install/")) surfaceBoost += chunk.surface === "app" && isRootChunk ? 20 : isRootChunk ? 14 : 6;
+	}
+	if (wantsDownloadPage && chunk.pageUrl === "/download/") surfaceBoost += 20;
+	if (jaSettingTopic) {
+		if (rawTitleLower === jaSettingTopic || topLevelDocsSlug !== "" && (rawTitleLower.endsWith(jaSettingTopic) || jaSettingTopicBridge !== "" && (topLevelDocsSlug === jaSettingTopicBridge || topLevelSlugSingular === jaSettingTopicBridge))) surfaceBoost += isRootChunk ? 12 : 6;
+		else if (chunk.pageUrl === "/docs/settings/") surfaceBoost -= 6;
+	}
+	if (intent.isSurfaceOverview) {
+		if (intent.wantsIdeExtensions || requestedSurface === "ide" || requestedSurface === "ide-extensions") {
+			if (chunk.pageUrl === "/docs/ide/extensions/") surfaceBoost += isRootChunk ? 26 : 14;
+		} else if (intent.wantsMobile || requestedSurface === "mobile") {
+			if (chunk.pageUrl === "/docs/mobile/overview/") surfaceBoost += isRootChunk ? 26 : 14;
+		} else if (intent.wantsAntigravityIde || requestedSurface === "antigravity-ide") {
+			if (chunk.pageUrl === "/docs/overview/" && chunk.surface === "antigravity-ide") surfaceBoost += chunk.url === "/docs/overview/?tab=ide" ? 26 : 14;
+			else if (chunk.pageUrl === "/docs/getting-started/" && chunk.surface === "antigravity-ide") surfaceBoost += 6;
+		} else if (intent.wantsCli && !intent.wantsSdk || requestedSurface === "cli") {
+			if (chunk.pageUrl === "/docs/overview/" && chunk.surface === "cli") surfaceBoost += isRootChunk ? 24 : 14;
+		} else if (intent.wantsSdk || requestedSurface === "sdk") {
+			if (chunk.pageUrl === "/docs/sdk/overview/") surfaceBoost += isRootChunk ? 24 : 14;
+		} else if (chunk.pageUrl === "/docs/overview/") surfaceBoost += isRootChunk ? 27 : 12;
+		if (!wantsProductWord && chunk.pageUrl.startsWith("/product/")) surfaceBoost -= 8;
+	}
+	scoredItem.surfaceBoost = surfaceBoost;
+	scoredItem.exactScore = exactScore;
+}
 // src/search/modules/hybrid-ranking.js
 /**
 * @fileoverview 4-signal hybrid search (dense neural + BM25 lexical + exact symbol/phrase
@@ -6897,7 +9257,7 @@ function searchHybridIndex(index, query, options = {}) {
 	const releasesOnly = requestedSurface === "releases";
 	const includeReleases = normalizedOptions.includeReleases !== false;
 	const releaseLimit = normalizedOptions.releaseLimit ?? 2;
-	const candidateChunks = releasesOnly ? [] : index.chunks.filter((c) => {
+	const candidateChunks = releasesOnly ? [] : !requestedSurface && !excludedSet && index._docChunks ? index._docChunks : (index._docChunks || index.chunks).filter((c) => {
 		if (c.kind === "release") return false;
 		return chunkMatchesSurfaceFilter(c, requestedSurface, excludedSet);
 	});
@@ -7005,14 +9365,6 @@ function searchHybridIndex(index, query, options = {}) {
 		if (sBridgeStem) seenSynStems.add(sBridgeStem);
 		expandedTokens.push(item);
 	}
-	let maxPrimaryIdf = 0;
-	for (const tok of primaryTokens) {
-		if (!tok || multiCharPrimary.length > 0 && tok.length === 1) continue;
-		const tf = foldDiacritics(tok) || tok;
-		const bTok = isNonEnLocale ? getOwnString(conceptBridge, tok) || getOwnString(conceptBridge, tf) || getOwnString(conceptBridge, stemToken(tok)) || getOwnString(conceptBridge, stemToken(tf)) : void 0;
-		const idf = (bTok ? getOwnNumber(idfMap, bTok) : void 0) || getOwnNumber(idfMap, tok) || getOwnNumber(idfMap, tf) || (tok.length >= 6 ? 2.8 : 1.8);
-		if (idf > maxPrimaryIdf) maxPrimaryIdf = idf;
-	}
 	const has384 = normalizedOptions.queryVector384 && normalizedOptions.queryVector384.length === 384;
 	const queryVec64 = encodeQueryVec64(trimmedQuery, vocabSource, idfMap, synonymsDict, conceptBridge);
 	/**
@@ -7049,37 +9401,70 @@ function searchHybridIndex(index, query, options = {}) {
 	const qExactPhrase = hasConversationalFraming ? coreTopicFolded : qLower;
 	const qExactFolded = hasConversationalFraming ? coreTopicFolded : qFolded;
 	const strippedCmdOrFile = qExactPhrase.replace(/^\/|\.(json|md)$/g, "");
-	const primarySetForExact = new Set(multiCharPrimary.flatMap((t) => [t, foldDiacritics(t) || t]));
-	const multiCharPrimaryFolded = multiCharPrimary.map((t) => {
-		const tf = foldDiacritics(t) || t;
-		const syns = getOwnArray(synonymsDict, t) || getOwnArray(synonymsDict, tf);
-		const topSyns = Array.isArray(syns) ? syns.slice(0, 2).filter((s) => !primarySetForExact.has(s)) : [];
-		return {
-			t,
-			tf,
-			exactMasks: [
-				getTokenFieldMask(index, t),
-				...tf !== t ? [getTokenFieldMask(index, tf)] : [],
-				...topSyns.map((s) => getTokenFieldMask(index, s))
-			].filter(Boolean)
-		};
-	});
-	const wantsChangelogOrVersion = qLower.includes("changelog") || qLower.includes("release") || qLower.includes("what's new") || qLower.includes("whats new") || qLower.includes("what is new") || qFolded.includes("notas de la version") || qFolded.includes("novedades") || qFolded.includes("novidades") || qFolded.includes("nouveautes") || qFolded.includes("neuerungen") || qFolded.includes("quoi de neuf") || qFolded.includes("was ist neu") || qLower.includes("新機能") || qLower.includes("что нового") || qFolded.includes("registro de cambios") || qFolded.includes("historico de alteracoes") || qFolded.includes("journal des modifications") || qFolded.includes("registro delle modifiche") || qFolded.includes("historia zmian") || qFolded.includes("anderungsprotokoll") || qLower.includes("変更履歴") || qLower.includes("リリースノート") || qLower.includes("更新日志") || qLower.includes("變更記錄") || qLower.includes("변경 로그") || qLower.includes("릴리스 노트") || qLower.includes("บันทึกการเปลี่ยนแปลง") || qLower.includes("चेंजलॉग") || qLower.includes("log perubahan") || /\bv?\d+\.\d+\.\d+(?:\.\d+)?\b/.test(qLower);
-	const hasSandboxTerm = qLower.includes("sandbox") || qLower.includes("サンドボックス") || qLower.includes("沙盒") || qLower.includes("沙箱") || qLower.includes("샌드박스") || qLower.includes("แซนด์บ็อกซ์") || qLower.includes("सैंडबॉक्स") || qFolded.includes("piaskown") || qFolded.includes("bac a sable") || qFolded.includes("entorno aislado");
-	const hasPermissionTerm = qFolded.includes("permission") || qFolded.includes("permiso") || qFolded.includes("permiss") || qFolded.includes("berechtigung") || qFolded.includes("autorisation") || qFolded.includes("autorizzazion") || qFolded.includes("uprawnien") || qFolded.includes("izin") || qLower.includes("अनुमति") || qLower.includes("สิทธิ์") || qLower.includes("権限") || qLower.includes("권한") || qLower.includes("权限") || qLower.includes("權限");
+	const wantsChangelogOrVersion = qLower.includes("changelog") || qLower.includes("release") || qLower.includes("what's new") || qLower.includes("whats new") || qLower.includes("what is new") || qFolded.includes("notas de la version") || qFolded.includes("novedades") || qFolded.includes("novidades") || qFolded.includes("nouveautes") || qFolded.includes("neuerungen") || qFolded.includes("quoi de neuf") || qFolded.includes("was ist neu") || qLower.includes("新機能") || qLower.includes("что нового") || qLower.includes("журнал изменений") || qLower.includes("що нового") || qLower.includes("журнал змін") || qFolded.includes("yenilikler") || qFolded.includes("degisiklik gunlugu") || qFolded.includes("co gi moi") || qFolded.includes("nhat ky thay doi") || qFolded.includes("wat is er nieuw") || qFolded.includes("wijzigingslogboek") || qFolded.includes("vad ar nytt") || qFolded.includes("andringslogg") || qFolded.includes("co je noveho") || qFolded.includes("prehled zmen") || qFolded.includes("ce este nou") || qFolded.includes("jurnal de modificari") || qFolded.includes("registro de cambios") || qFolded.includes("historico de alteracoes") || qFolded.includes("journal des modifications") || qFolded.includes("registro delle modifiche") || qFolded.includes("historia zmian") || qFolded.includes("anderungsprotokoll") || qLower.includes("変更履歴") || qLower.includes("リリースノート") || qLower.includes("更新日志") || qLower.includes("變更記錄") || qLower.includes("변경 로그") || qLower.includes("릴리스 노트") || qLower.includes("บันทึกการเปลี่ยนแปลง") || qLower.includes("चेंजलॉग") || qLower.includes("log perubahan") || /\bv?\d+\.\d+\.\d+(?:\.\d+)?\b/.test(qLower);
+	const hasSandboxTerm = qLower.includes("sandbox") || qLower.includes("サンドボックス") || qLower.includes("沙盒") || qLower.includes("沙箱") || qLower.includes("샌드박스") || qLower.includes("แซนด์บ็อกซ์") || qLower.includes("सैंडबॉक्स") || qFolded.includes("piaskown") || qFolded.includes("bac a sable") || qFolded.includes("entorno aislado") || qLower.includes("песочниц") || qLower.includes("пісочниц") || qFolded.includes("korumali alan") || qFolded.includes("sandlad") || qFolded.includes("izolare terminal");
+	const hasPermissionTerm = qFolded.includes("permission") || qFolded.includes("permiso") || qFolded.includes("permiss") || qFolded.includes("berechtigung") || qFolded.includes("autorisation") || qFolded.includes("autorizzazion") || qFolded.includes("uprawnien") || /(?:\b|per)izin(?!g)/.test(qFolded) || qLower.includes("разрешен") || qLower.includes("дозвол") || qFolded.includes("machtig") || qFolded.includes("behorig") || qFolded.includes("opravnen") || qFolded.includes("permisiun") || qFolded.includes("quyen") || qLower.includes("अनुमति") || qLower.includes("สิทธิ์") || qLower.includes("権限") || qLower.includes("권한") || qLower.includes("权限") || qLower.includes("權限");
 	const scoredChunks = [];
 	const qExactDiff = qExactFolded !== qExactPhrase;
-	const preparedPrimary = [];
+	const existingMasks = index._tokenFieldMasks;
+	const warmCandidates = [];
+	const warmSeen = /* @__PURE__ */ new Set();
+	const enqueueWarm = (t) => {
+		if (!t || warmSeen.has(t)) return;
+		warmSeen.add(t);
+		if (!existingMasks || !existingMasks.has(t)) warmCandidates.push(t);
+	};
+	const primaryPreppedMeta = [];
 	for (const rawTok of primaryTokens) {
 		if (!rawTok) continue;
 		const tok = foldDiacritics(rawTok) || rawTok;
 		const isSingleCharSubToken = multiCharPrimary.length > 0 && rawTok.length === 1;
 		const bTok = isNonEnLocale ? getOwnString(conceptBridge, rawTok) || getOwnString(conceptBridge, tok) || getOwnString(conceptBridge, stemToken(rawTok)) || getOwnString(conceptBridge, stemToken(tok)) : void 0;
-		const idf = (bTok ? getOwnNumber(idfMap, bTok) : void 0) || getOwnNumber(idfMap, rawTok) || getOwnNumber(idfMap, tok) || (tok.length >= 6 ? 2.8 : 1.8);
+		const directSyns = !isSingleCharSubToken ? getOwnArray(synonymsDict, rawTok) || getOwnArray(synonymsDict, tok) : null;
+		enqueueWarm(rawTok);
+		if (tok !== rawTok) enqueueWarm(tok);
+		if (bTok) enqueueWarm(bTok);
+		if (Array.isArray(directSyns)) for (let i = 0; i < directSyns.length; i++) enqueueWarm(directSyns[i]);
+		primaryPreppedMeta.push({
+			rawTok,
+			tok,
+			isSingleCharSubToken,
+			bTok,
+			directSyns
+		});
+	}
+	for (let i = 0; i < expandedTokens.length; i++) enqueueWarm(expandedTokens[i].token);
+	let multiCharPrimaryMeta = null;
+	if (effectivePrimaryLen >= 2) {
+		const primarySetForExact = new Set(multiCharPrimary.flatMap((t) => [t, foldDiacritics(t) || t]));
+		multiCharPrimaryMeta = multiCharPrimary.map((t) => {
+			const tf = foldDiacritics(t) || t;
+			const syns = getOwnArray(synonymsDict, t) || getOwnArray(synonymsDict, tf);
+			const topSyns = Array.isArray(syns) ? syns.slice(0, 2).filter((s) => !primarySetForExact.has(s)) : [];
+			enqueueWarm(t);
+			if (tf !== t) enqueueWarm(tf);
+			for (let i = 0; i < topSyns.length; i++) enqueueWarm(topSyns[i]);
+			return {
+				t,
+				tf,
+				topSyns
+			};
+		});
+	}
+	if (warmCandidates.length > 1) warmCandidates.sort((a, b) => a.length - b.length);
+	for (let i = 0; i < warmCandidates.length; i++) getTokenFieldMask(index, warmCandidates[i]);
+	let maxPrimaryIdf = 0;
+	const preparedPrimary = [];
+	for (let i = 0; i < primaryPreppedMeta.length; i++) {
+		const { rawTok, tok, isSingleCharSubToken, bTok, directSyns } = primaryPreppedMeta[i];
 		const rawMask = getTokenFieldMask(index, rawTok);
 		const tokMask = tok !== rawTok ? getTokenFieldMask(index, tok) : rawMask;
 		const bMask = bTok ? getTokenFieldMask(index, bTok) : null;
-		const directSyns = !isSingleCharSubToken ? getOwnArray(synonymsDict, rawTok) || getOwnArray(synonymsDict, tok) : null;
+		const rawIsPlain = getTokenBoundaryRegex(rawTok) === null;
+		const tokIsPlain = tok === rawTok ? rawIsPlain : getTokenBoundaryRegex(tok) === null;
+		const bIsPlain = bTok ? getTokenBoundaryRegex(bTok) === null : false;
+		const idf = (bTok ? getOwnNumber(idfMap, bTok) : void 0) || getTokenIdf(index, rawTok) || getTokenIdf(index, tok) || (tok.length >= 6 ? 2.8 : 1.8);
+		if (!isSingleCharSubToken && idf > maxPrimaryIdf) maxPrimaryIdf = idf;
 		const directSynMasks = Array.isArray(directSyns) ? directSyns.map((s) => getTokenFieldMask(index, s)).filter(Boolean) : null;
 		preparedPrimary.push({
 			rawTok,
@@ -7090,301 +9475,252 @@ function searchHybridIndex(index, query, options = {}) {
 			rawMask,
 			tokMask,
 			bMask,
+			rawIsPlain,
+			tokIsPlain,
+			bIsPlain,
 			directSynMasks
 		});
 	}
+	const multiCharPrimaryFolded = multiCharPrimaryMeta ? multiCharPrimaryMeta.map(({ t, tf, topSyns }) => ({
+		t,
+		tf,
+		exactMasks: [
+			getTokenFieldMask(index, t),
+			...tf !== t ? [getTokenFieldMask(index, tf)] : [],
+			...topSyns.map((s) => getTokenFieldMask(index, s))
+		].filter(Boolean)
+	})) : null;
 	const preparedExpanded = expandedTokens.map(({ token: synTok, weight: synWeight }) => {
-		const idf = getOwnNumber(idfMap, synTok) || 2;
 		return {
 			synTok,
 			synMask: getTokenFieldMask(index, synTok),
-			idfWeightMult: idf * synWeight * 2
+			idfWeightMult: (getTokenIdf(index, synTok) || 2) * synWeight * 2
 		};
 	});
-	for (let idx = 0; idx < candidateChunks.length; idx++) {
-		const chunk = candidateChunks[idx];
-		const cIdx = chunk._idx ?? idx;
-		if (versionReleaseProducts.size > 0 && chunk.kind === "release-overview") continue;
-		let denseScore = 0;
-		const cVec64 = chunk.vec64 instanceof Int8Array ? chunk.vec64 : chunk.vec64 ? chunk.vec64 = decodeVec64(chunk.vec64) : void 0;
-		if (has384 && chunk.vec384) denseScore = Math.max(0, cosineSimilarityVec(normalizedOptions.queryVector384, chunk.vec384));
-		else if (queryVec64 && cVec64) denseScore = Math.max(0, cosineSimilarityVec(queryVec64, cVec64));
-		if (has384 && queryVec64 && cVec64) {
-			const svdSim = Math.max(0, cosineSimilarityVec(queryVec64, cVec64));
-			denseScore = .72 * denseScore + .28 * svdSim;
-		}
-		const { titleLower, rawTitleLower, rawTitleCompact, titleFolded, rawTitleFolded, enTitleLower, enRawTitleLower, titleSearchLower, headingLower, headingCleanLower, headingCleanCompact, headingFolded, headingCleanFolded, enHeadingLower, headingSearchLower, snippetLower, keywordsStr, symbolsLower, symbolsStrippedLower, symbolsStr, urlLower, chunkIdStr, isRootChunk, isBoilerplateHeading } = chunk._norm || (chunk._norm = computeChunkNorm(chunk));
-		let lexicalScore = 0;
-		let matchedPrimaryCount = 0;
-		let maxMatchedPrimaryIdf = 0;
+	let canonicalRawSet = null;
+	let canonicalTokSet = null;
+	let canonicalSlugSet = null;
+	if (effectivePrimaryLen >= 2 || hasConversationalFraming && effectivePrimaryLen === 1) {
+		canonicalRawSet = /* @__PURE__ */ new Set();
+		canonicalTokSet = /* @__PURE__ */ new Set();
+		canonicalSlugSet = /* @__PURE__ */ new Set();
 		for (let pIdx = 0; pIdx < preparedPrimary.length; pIdx++) {
-			const { rawTok, tok, isSingleCharSubToken, bTok, idf, rawMask, tokMask, bMask, directSynMasks } = preparedPrimary[pIdx];
-			const rb = rawMask[cIdx];
-			const tb = tokMask[cIdx];
-			const bb = bMask ? bMask[cIdx] : 0;
-			const anyBits = rb | tb | bb;
-			const tbOrBb = tb | bb;
-			let fieldWeight = 0;
-			if (enRawTitleLower === tok || enTitleLower === tok || bTok && (enRawTitleLower === bTok || enTitleLower === bTok) || !hasConversationalFraming && (rawTitleLower === rawTok || rawTitleFolded === tok || titleLower === rawTok || titleFolded === tok)) fieldWeight += 7.5;
-			else if (anyBits & 1) fieldWeight += 4.5;
-			if (enHeadingLower === tok || bTok && enHeadingLower === bTok || !hasConversationalFraming && (headingLower === rawTok || headingFolded === tok || headingCleanLower === rawTok || headingCleanFolded === tok)) fieldWeight += 6.5;
-			else if (anyBits & 2) fieldWeight += 4;
-			if (symbolsStr.includes(rawTok) || tok !== rawTok && symbolsStr.includes(tok) || bTok && symbolsStr.includes(bTok)) {
-				if (symbolsLower.includes(rawTok) || symbolsLower.includes(tok) || bTok && symbolsLower.includes(bTok)) fieldWeight += 7;
-				else if (tok.length >= 5 && (symbolsLower.some((s) => s.startsWith(tok)) || symbolsStrippedLower.some((s) => s.startsWith(tok))) || bTok && bTok.length >= 5 && (symbolsLower.some((s) => s.startsWith(bTok)) || symbolsStrippedLower.some((s) => s.startsWith(bTok)))) fieldWeight += 5.4;
-				else if (tbOrBb & 8) fieldWeight += 3.8;
+			const { rawTok, tok, bTok, isSingleCharSubToken } = preparedPrimary[pIdx];
+			if (isSingleCharSubToken || tok.length < 2) continue;
+			canonicalRawSet.add(rawTok);
+			canonicalTokSet.add(tok);
+			canonicalSlugSet.add(tok);
+			const tStem = stemToken(tok);
+			if (tStem) canonicalSlugSet.add(tStem);
+			if (bTok) {
+				canonicalTokSet.add(bTok);
+				canonicalSlugSet.add(bTok);
+				const bStem = stemToken(bTok);
+				if (bStem) canonicalSlugSet.add(bStem);
 			}
-			if (tbOrBb & 4) fieldWeight += 4.2;
-			if (tbOrBb & 16) fieldWeight += 3.2;
-			if (anyBits & 32) fieldWeight += 1.6;
-			if (fieldWeight > 0) {
-				if (isSingleCharSubToken) {
-					const tfNorm = fieldWeight * .25 / (fieldWeight * .25 + 2.2);
-					lexicalScore += idf * tfNorm * .6;
-				} else {
-					matchedPrimaryCount++;
-					if (idf > maxMatchedPrimaryIdf) maxMatchedPrimaryIdf = idf;
-					const tfNorm = fieldWeight / (fieldWeight + 2.2);
-					lexicalScore += idf * tfNorm * 2.5;
-				}
-			} else if (directSynMasks) {
-				for (let sIdx = 0; sIdx < directSynMasks.length; sIdx++) if (directSynMasks[sIdx][cIdx] & 35) {
-					matchedPrimaryCount++;
-					break;
+			if (isNonEnLocale || !/^[a-z0-9_-]+$/.test(rawTok)) {
+				const synHead = getOwnArray(synonymsDict, rawTok)?.[0] || getOwnArray(synonymsDict, tok)?.[0];
+				if (synHead) {
+					canonicalSlugSet.add(synHead);
+					const sStem = stemToken(synHead);
+					if (sStem) canonicalSlugSet.add(sStem);
 				}
 			}
 		}
-		if (effectivePrimaryLen > 1 && matchedPrimaryCount > 0) {
-			const coverage = Math.min(1, matchedPrimaryCount / effectivePrimaryLen);
-			lexicalScore *= 1 + .65 * coverage;
-		}
-		if (effectivePrimaryLen >= 2 && matchedPrimaryCount >= 2 && enRawTitleLower !== "settings" && enRawTitleLower !== "cli reference" && multiCharPrimaryFolded.some(({ t, tf }) => rawTitleLower === t || rawTitleFolded === tf || enRawTitleLower === t || enRawTitleLower === tf)) lexicalScore += isRootChunk ? 6.5 : 4.5;
-		if (matchedPrimaryCount > 0 && isRootChunk) {
-			lexicalScore += 5.5;
-			if (rawTitleLower === qLower || rawTitleFolded === qFolded || enRawTitleLower === qLower || rawTitleLower === intent.coreTopicQuery || enRawTitleLower === intent.coreTopicQuery || !hasConversationalFraming && (rawTitleLower === coreTopicFolded || rawTitleFolded === coreTopicFolded || enRawTitleLower === coreTopicFolded) || intent.coreTopicQuery && !hasConversationalFraming && intent.coreTopicQuery.length >= 3 && matchesTokenInText(titleSearchLower, intent.coreTopicQuery)) lexicalScore += 6.5;
-		}
-		if (isBoilerplateHeading && !qLower.includes("next step") && !qLower.includes("see also")) lexicalScore = Math.max(0, lexicalScore - 4.5);
-		let synonymScore = 0;
-		for (let eIdx = 0; eIdx < preparedExpanded.length; eIdx++) {
-			const expItem = preparedExpanded[eIdx];
-			const sb = expItem.synMask[cIdx];
-			if (sb === 0) continue;
-			let synField = 0;
-			if (sb & 128) synField += 8.5;
-			else {
-				if (sb & 1) synField += 4.5;
-				if (sb & 2) synField += 4.5;
-			}
-			if (sb & 4) synField += 3.8;
-			if (sb & 8) synField += 3.8;
-			if (sb & 16) synField += 3;
-			if (sb & 32) synField += 1.4;
-			if (synField > 0) synonymScore += expItem.idfWeightMult * (synField / (synField + 2.5));
-		}
-		lexicalScore += synonymScore;
-		let exactScore = 0;
-		if (!hasConversationalFraming && qExactPhrase.length >= 2) {
-			const matchesNoParticleTitle = qNoParticle.length >= 4 && qNoParticle !== qCompact && rawTitleCompact === qNoParticle;
-			const matchesNoParticleHeading = qNoParticle.length >= 4 && qNoParticle !== qCompact && headingCleanCompact === qNoParticle;
-			const hyphenCmd = strippedCmdOrFile.replace(/_/g, "-");
-			const altSlashPhrase = qExactPhrase.startsWith("/") && /[-_]/.test(qExactPhrase) ? qExactPhrase.includes("-") ? qExactPhrase.replace(/-/g, "_") : qExactPhrase.replace(/_/g, "-") : "";
-			if ((rawTitleLower === qExactPhrase || rawTitleFolded === qExactFolded || titleLower === qExactPhrase || titleFolded === qExactFolded || enRawTitleLower === qExactPhrase || enTitleLower === qExactPhrase || matchesNoParticleTitle) && (headingLower === qExactPhrase || headingFolded === qExactFolded || headingCleanLower === qExactPhrase || headingCleanFolded === qExactFolded || enHeadingLower === qExactPhrase || matchesNoParticleHeading)) exactScore += 21;
-			else if (rawTitleLower === qExactPhrase || rawTitleFolded === qExactFolded || titleLower === qExactPhrase || titleFolded === qExactFolded || enRawTitleLower === qExactPhrase || enTitleLower === qExactPhrase || headingLower === qExactPhrase || headingFolded === qExactFolded || headingCleanLower === qExactPhrase || headingCleanFolded === qExactFolded || enHeadingLower === qExactPhrase || matchesNoParticleTitle || matchesNoParticleHeading) exactScore += 18;
-			else if (strippedCmdOrFile !== qExactPhrase && strippedCmdOrFile.length >= 3 && (rawTitleLower === strippedCmdOrFile || enRawTitleLower === strippedCmdOrFile || chunk.pageUrl === `/docs/${hyphenCmd}/` || chunk.pageUrl === `/docs/commands/${hyphenCmd}/` || chunk.pageUrl === `/docs/cli/commands/${hyphenCmd}/`)) exactScore += isRootChunk ? 24 : 12;
-			else if ((chunk.pageUrl === `/docs/commands/${hyphenCmd}/` || chunk.pageUrl === `/docs/cli/commands/${hyphenCmd}/`) && strippedCmdOrFile.length >= 3 && strippedCmdOrFile !== "changelog") exactScore += isRootChunk ? 15 : 9;
-			else if (matchesExactPhrase(titleSearchLower, qExactPhrase) || qExactDiff && matchesExactPhrase(titleSearchLower, qExactFolded) || matchesExactPhrase(headingSearchLower, qExactPhrase) || qExactDiff && matchesExactPhrase(headingSearchLower, qExactFolded) || altSlashPhrase && (titleSearchLower.includes(altSlashPhrase) || headingSearchLower.includes(altSlashPhrase))) exactScore += 11;
-			if (symbolsStr.includes(qExactPhrase) || altSlashPhrase && symbolsStr.includes(altSlashPhrase)) {
-				if ((symbolsLower.includes(qExactPhrase) || altSlashPhrase && symbolsLower.includes(altSlashPhrase)) && (isSingleTechnicalIdentifier || chunk.surface !== "sdk" || intent.wantsSdk)) exactScore += 22;
-				else if (!qExactPhrase.includes(" ") && qExactPhrase.length >= 5 && (symbolsLower.some((s) => s.startsWith(qExactPhrase)) || symbolsStrippedLower.some((s) => s.startsWith(qExactPhrase)))) exactScore += 16;
-			}
-			if (!isBoilerplateHeading && (matchesExactPhrase(snippetLower, qExactPhrase) || qExactDiff && matchesExactPhrase(snippetLower, qExactFolded) || altSlashPhrase && snippetLower.includes(altSlashPhrase))) exactScore += 6.5;
-			if (qExactPhrase.includes("policy.") && chunk.pageUrl === "/docs/sdk/policies/") exactScore += isRootChunk ? 40 : 20;
-		}
-		if (intent.coreTopicQuery && intent.coreTopicQuery !== qLower && !intent.isSurfaceOverview && !hasConversationalFraming && intent.coreTopicQuery.length >= 3) {
-			const explicitSurfaces = Array.isArray(chunk.surfaces) && chunk.surfaces.length > 0 ? chunk.surfaces : [chunk.surface];
-			const surfaceMult = intent.wants20 && explicitSurfaces.includes("app") || intent.wantsCli && explicitSurfaces.includes("cli") || intent.wantsSdk && explicitSurfaces.includes("sdk") || intent.wantsAntigravityIde && explicitSurfaces.includes("antigravity-ide") || intent.wantsIdeExtensions && explicitSurfaces.includes("ide") ? 1 : .35;
-			if (rawTitleLower === intent.coreTopicQuery || enRawTitleLower === intent.coreTopicQuery || intent.coreTopicQuery === "features" && chunk.pageUrl === "/docs/features/") exactScore += (isRootChunk ? 26 : 14) * surfaceMult;
-			else if (headingCleanLower === intent.coreTopicQuery || enHeadingLower === intent.coreTopicQuery) exactScore += (isRootChunk ? 14 : 6) * surfaceMult;
-			else if (titleSearchLower.includes(intent.coreTopicQuery) || headingSearchLower.includes(intent.coreTopicQuery)) exactScore += (isRootChunk ? 10 : 5) * surfaceMult;
-		}
-		if (effectivePrimaryLen >= 2 && matchedPrimaryCount >= effectivePrimaryLen && (chunk.surface !== "blog" || intent.wantsBlog) && (isRootChunk && multiCharPrimaryFolded.every(({ exactMasks }) => exactMasks.some((m) => (m[cIdx] & 65) !== 0)) || multiCharPrimaryFolded.every(({ exactMasks }) => exactMasks.some((m) => (m[cIdx] & 64) !== 0)))) exactScore += 12;
-		else if (effectivePrimaryLen === 1 && multiCharPrimary.length === 1 && !hasConversationalFraming && (chunk.surface !== "blog" || intent.wantsBlog)) {
-			const t0 = multiCharPrimary[0];
-			const tf0 = foldDiacritics(t0) || t0;
-			const syns0 = getOwnArray(synonymsDict, t0) || getOwnArray(synonymsDict, tf0);
-			if (Array.isArray(syns0) && syns0.some((s) => headingCleanLower === s || enHeadingLower === s || rawTitleLower === s || enRawTitleLower === s)) exactScore += 12;
-		}
-		for (const sym of rawSymbols) {
-			const symLow = sym.toLowerCase();
-			const strippedSymCmd = symLow.startsWith("/") && !symLow.startsWith("//") ? symLow.slice(1) : "";
-			const hyphenSymCmd = strippedSymCmd.replace(/_/g, "-");
-			const altSymLow = strippedSymCmd && /[-_]/.test(strippedSymCmd) ? `/${strippedSymCmd.includes("-") ? strippedSymCmd.replace(/-/g, "_") : strippedSymCmd.replace(/_/g, "-")}` : "";
-			if (strippedSymCmd.length >= 3 && (chunk.pageUrl === `/docs/${hyphenSymCmd}/` || chunk.pageUrl === `/docs/commands/${hyphenSymCmd}/` || chunk.pageUrl === `/docs/cli/commands/${hyphenSymCmd}/` || enRawTitleLower === strippedSymCmd || enRawTitleLower === hyphenSymCmd)) {
-				exactScore += isRootChunk ? 24 : 18;
-				if ((chunk.pageUrl === `/docs/commands/${hyphenSymCmd}/` || chunk.pageUrl === `/docs/cli/commands/${hyphenSymCmd}/`) && (symbolsLower.includes(symLow) || altSymLow && symbolsLower.includes(altSymLow))) exactScore += isRootChunk ? 12 : 6;
-			} else if (symbolsLower.includes(symLow) || altSymLow && symbolsLower.includes(altSymLow)) exactScore += 20;
-			else if (symLow.startsWith("-") && symLow.length <= 3 ? matchesTokenInText(headingSearchLower, symLow) || matchesTokenInText(snippetLower, symLow) : headingSearchLower.includes(symLow) || titleSearchLower.includes(symLow) || snippetLower.includes(symLow) || altSymLow && (headingSearchLower.includes(altSymLow) || titleSearchLower.includes(altSymLow) || snippetLower.includes(altSymLow))) exactScore += 12;
-		}
-		if (qLower.length >= 3 && /^(?:\/[a-z0-9]|--[a-z0-9]|@[a-z0-9]|agy\s+[a-z0-9])/i.test(qLower)) {
-			if (symbolsLower.includes(qLower) || snippetLower.includes(qLower)) exactScore += 18;
-		}
-		let surfaceBoost = 0;
-		if (!intent.wantsSdk && chunk.pageUrl === "/docs/mcp/" && /\bmcp\b/i.test(qLower) && !qLower.includes("mcp_config") && !qLower.includes("import gemini")) surfaceBoost += isRootChunk ? 16 : 6;
-		if (chunk.pageUrl === "/docs/sandbox/" && hasSandboxTerm && !qLower.includes("agent-settings") && !qLower.includes("agent settings") && !qLower.includes("strict") && !qLower.includes("troubleshoot")) surfaceBoost += isRootChunk ? hasPermissionTerm ? 18 : 34 : 8;
-		if (chunk.pageUrl === "/docs/permissions/" && hasSandboxTerm && hasPermissionTerm) surfaceBoost += isRootChunk ? 34 : 8;
-		if (!intent.wantsSdk && chunk.pageUrl === "/docs/subagents/" && (qLower.includes("子代理") || qLower.includes("子智能体") || qLower.includes("子代理程式") || qLower.includes("サブエージェント") || qLower.includes("서브에이전트") || qLower.includes("ซับเอเจนต์") || qLower.includes("सब-एजेंट") || qLower.includes("सबएजेंट") || qFolded.includes("subagent") || qFolded.includes("sub-agent") || qFolded.includes("sous-agent") || qFolded.includes("podagen") || qFolded.includes("subagen"))) surfaceBoost += isRootChunk ? 18 : 8;
-		if (qLower.includes("approval-mode") && (chunk.pageUrl === "/docs/permissions/" || chunk.pageUrl === "/docs/agent-settings/")) surfaceBoost += isRootChunk ? 18 : 10;
-		if ((qLower.includes("ブラウザ") || qLower.includes("浏览器") || qLower.includes("瀏覽器") || qLower.includes("브라우저") || qLower.includes("เบราว์เซอร์") || qLower.includes("ब्राउज़र") || qLower.includes("browser")) && (qLower.includes("自動化") || qLower.includes("自动化") || qLower.includes("자동화") || qLower.includes("อัตโนมัติ") || qLower.includes("ऑटोमेशन") || qLower.includes("otomatisasi")) && (chunk.pageUrl === "/docs/browser/" || chunk.pageUrl === "/docs/ide/browser/" || chunk.pageUrl === "/docs/subagents/" || chunk.pageUrl === "/docs/ide/separate-chrome-profile/")) surfaceBoost += isRootChunk ? 18 : 10;
-		if ((qLower.includes("ショートカット") || qLower.includes("단축키") || qLower.includes("คีย์ลัด") || qLower.includes("शॉर्टकट") || qLower.includes("pintasan") || qLower.includes("快捷键") || qLower.includes("快速鍵")) && (chunk.pageUrl === "/docs/cli/using/" || chunk.pageUrl === "/docs/settings/")) surfaceBoost += isRootChunk ? 16 : 10;
-		if ((qLower.includes("补全") || qLower.includes("コード補完") || qLower.includes("코드 완성")) && chunk.pageUrl === "/docs/ide/tab/") surfaceBoost += isRootChunk ? 18 : 10;
-		if ((qLower.includes("安装") || qLower.includes("安裝") || qLower.includes("설치") || qLower.includes("การติดตั้ง") || qLower.includes("इंस्टॉलेशन") || qLower.includes("instalasi")) && (qLower.includes("验证") || qLower.includes("认证") || qLower.includes("驗證") || qLower.includes("인증") || qLower.includes("การยืนยันตัวตน") || qLower.includes("ऑथेंटिकेशन") || qLower.includes("प्रमाणीकरण") || qLower.includes("autentikasi")) && (chunk.pageUrl === "/docs/install/" || chunk.pageUrl === "/docs/getting-started/")) surfaceBoost += isRootChunk ? 18 : 10;
-		if (wantsChangelogOrVersion && chunk.pageUrl === "/docs/changelog/") {
-			surfaceBoost += isRootChunk ? 16 : 8;
-			if (chunkIdStr.startsWith("/docs/changelog/::releases-") && symbolsLower.some((s) => /\d+\.\d+\.\d+/.test(s) && primaryTokens.includes(s))) surfaceBoost += 16;
-			if (intent.wantsVscode && chunkIdStr.endsWith("releases-vscode")) surfaceBoost += 32;
-			else if (intent.wantsVisualStudio && chunkIdStr.endsWith("releases-visual-studio")) surfaceBoost += 32;
-			else if (intent.wantsCli && chunkIdStr.endsWith("releases-cli")) surfaceBoost += 22;
-			else if (intent.wantsSdk && chunkIdStr.endsWith("releases-sdk")) surfaceBoost += 22;
-			else if (intent.explicitAntigravityIde && chunkIdStr.endsWith("releases-ide")) surfaceBoost += 22;
-			else if ((intent.wants20 || qLower.includes("antigravity")) && chunkIdStr.endsWith("releases-hub")) surfaceBoost += 20;
-		}
-		if ((qLower.includes("claude 5.5") || qLower.includes("opus 5.5") || qLower.includes("sonnet 5.5")) && !qLower.includes("enterprise") && chunk.pageUrl === "/docs/models/") surfaceBoost += isRootChunk ? 16 : 10;
-		if (intent.isCursorMigrationQuery && chunk.pageUrl === "/docs/migration/cursor/") surfaceBoost += isRootChunk ? 16 : 8;
-		if (!intent.isCursorMigrationQuery && /\bbackground agents?\b/.test(qLower) && chunk.pageUrl === "/docs/remote-agents/") surfaceBoost += isRootChunk ? 8 : 3;
-		if ((qLower.includes("antigravity live") || qLower.includes("live chat")) && chunk.pageUrl === "/docs/voice-mode/") surfaceBoost += isRootChunk ? 18 : 10;
-		if (!requestedSurface) {
-			const strippedCmdOrFile = qLower.replace(/^\/|\.(json|md)$/g, "");
-			const hyphenCmd = strippedCmdOrFile.replace(/_/g, "-");
-			const isExplicitSlashQuery = qLower.startsWith("/") && !qLower.startsWith("//");
-			const matchingSlashCmdPage = rawSymbols.some((sym) => {
-				const sLow = sym.toLowerCase();
-				if (!sLow.startsWith("/") || sLow.startsWith("//")) return false;
-				const cmd = sLow.slice(1);
-				const cmdHyphen = cmd.replace(/_/g, "-");
-				return cmd.length >= 3 && (rawTitleLower === cmd || enRawTitleLower === cmd || enRawTitleLower === cmdHyphen || chunk.pageUrl === `/docs/${cmdHyphen}/` || chunk.pageUrl === `/docs/commands/${cmdHyphen}/` || chunk.pageUrl === `/docs/cli/commands/${cmdHyphen}/`);
-			});
-			if (strippedCmdOrFile !== qLower && strippedCmdOrFile.length >= 3 && (rawTitleLower === strippedCmdOrFile || enRawTitleLower === strippedCmdOrFile || enRawTitleLower === hyphenCmd || chunk.pageUrl === `/docs/${hyphenCmd}/` || chunk.pageUrl === `/docs/commands/${hyphenCmd}/` || chunk.pageUrl === `/docs/cli/commands/${hyphenCmd}/`) || matchingSlashCmdPage) {
-				surfaceBoost += 18;
-				if (chunk.pageUrl === `/docs/commands/${hyphenCmd}/` || chunk.pageUrl === `/docs/cli/commands/${hyphenCmd}/`) surfaceBoost += isRootChunk ? isExplicitSlashQuery ? 20 : 16 : 8;
-			} else if (strippedCmdOrFile.length >= 3) {
-				if (chunk.pageUrl === `/docs/${hyphenCmd}/`) {
-					const isUnrequestedNonDefaultTab = Boolean(chunk.tab) && chunk.tab !== "app" && !intent.wantsCli && !intent.wantsAntigravityIde && !intent.wantsSdk && !intent.wantsIdeExtensions;
-					surfaceBoost += isRootChunk ? isUnrequestedNonDefaultTab ? 26 : 30 : 10;
-				} else if (chunk.pageUrl === `/docs/commands/${hyphenCmd}/` || chunk.pageUrl === `/docs/cli/commands/${hyphenCmd}/`) surfaceBoost += isRootChunk ? 14 : 6;
-				else if (hasConversationalFraming && isRootChunk && effectivePrimaryLen === 1 && multiCharPrimary.length === 1 && chunk.surface !== "blog") {
-					const t0 = multiCharPrimary[0];
-					const tf0 = foldDiacritics(t0) || t0;
-					const syns0 = getOwnArray(synonymsDict, t0) || getOwnArray(synonymsDict, tf0);
-					if (Array.isArray(syns0) && syns0.some((s) => typeof s === "string" && s.length >= 3 && chunk.pageUrl === `/docs/${s}/`)) surfaceBoost += 6;
-				}
-			}
-			if (intent.wantsSdk) {
-				if (chunk.surface === "sdk") surfaceBoost += 14;
-				else surfaceBoost -= 4;
-			} else if (chunk.surface === "sdk") surfaceBoost -= isSingleTechnicalIdentifier && exactScore >= 20 ? 2.5 : 10;
-			if (intent.wantsCli && !intent.wantsSdk) {
-				if (chunk.surface === "cli") surfaceBoost += 11;
-				else if (chunk.surface === "sdk") surfaceBoost -= 3;
-			}
-			if (intent.wants20 && !intent.wantsCli && !intent.wantsAntigravityIde && !intent.wantsSdk) {
-				if (chunk.surface === "app") surfaceBoost += 12;
-				else surfaceBoost -= 4;
-			} else if (chunk.pageUrl === "/docs/skills/" && chunk.tab && chunk.tab !== "app" && !intent.wantsCli && !intent.wantsAntigravityIde && !intent.wantsSdk && !intent.wantsIdeExtensions) surfaceBoost -= 2.5;
-			if ((qLower.includes("file access") || qLower.includes("secret files") || qLower.includes("dotenv")) && chunk.pageUrl === "/docs/permissions/") surfaceBoost += isRootChunk ? 12 : 6;
-			if (intent.wantsAntigravityIde) {
-				if (chunk.surface === "antigravity-ide") {
-					surfaceBoost += 12;
-					if (intent.explicitAntigravityIde && chunk.tab === "ide" && !intent.isSurfaceOverview) surfaceBoost += 4.5;
-					else if (!intent.explicitAntigravityIde && (chunk.pageUrl || "").startsWith("/docs/ide/")) surfaceBoost += 5.5;
-				} else if (chunk.surface === "sdk" || chunk.surface === "cli") surfaceBoost -= 3;
-			}
-			if (qLower.includes("block") && (qLower.includes("command") || qLower.includes("terminal")) && (chunk.pageUrl === "/docs/hooks/" || chunk.pageUrl === "/docs/permissions/")) surfaceBoost += 8;
-			if ((qLower.includes("allowlist") || qLower.includes("denylist")) && chunk.pageUrl === "/docs/ide/allowlist-denylist/") surfaceBoost += 14;
-			if (qLower.includes("status line") && chunk.pageUrl === "/docs/cli/statusline/") surfaceBoost += 8;
-			if (qLower.includes("tab autocomplete") && chunk.pageUrl === "/docs/ide/tab/") surfaceBoost += 6;
-			if ((qLower.includes("clear conversation") || qLower.includes("context window")) && (chunk.pageUrl === "/docs/slash-commands/" || chunk.pageUrl === "/docs/cli/using/")) surfaceBoost += 5;
-			if ((qLower.includes("context usage") || qLower.includes("context") && (qLower.includes("panel") || qLower.includes("breakdown") || qLower.includes("capacity") || qLower.includes("grid"))) && chunk.pageUrl === "/docs/cli/commands/context/") surfaceBoost += isRootChunk ? 14 : 8;
-			if (wantsChangelogOrVersion && chunk.pageUrl === "/docs/cli/commands/changelog/" && (qLower.includes("terminal") || qLower.includes("tui") || qLower.includes("viewer") || qLower.includes("scrollable") || qLower.includes("command") || qLower.includes("/changelog") || qLower.includes("agy changelog"))) surfaceBoost += isRootChunk ? 30 : 24;
-			if ((qLower.includes("thinks") || qLower.includes("reasoning depth") || qLower.includes("thinking budget") || qLower.includes("thoroughness")) && chunk.pageUrl === "/docs/cli/commands/effort/") surfaceBoost += isRootChunk ? 16 : 10;
-			if ((qLower.includes("reusable") || qLower.includes("playbook") || qLower.includes("instruction folder")) && chunk.pageUrl === "/docs/skills/") surfaceBoost += isRootChunk ? 10 : 6;
-			if (chunk.pageUrl === "/docs/skills/" && isRootChunk && !intent.wantsAntigravityIde && !intent.wantsCli && !intent.wantsSdk && primaryTokens.length <= 2 && (primaryTokens.includes("skills") || primaryTokens.includes("skill") || bridgedEnglishStems.has("skills") || bridgedEnglishStems.has("skill")) && !qLower.includes("migrat") && !qLower.includes("workflow") && !qLower.includes("discover") && !qLower.includes("plugin") && !qLower.includes("slash") && !qLower.includes("command")) surfaceBoost += 6;
-			if (chunk.pageUrl === "/docs/skills/" && chunk.surface === "app" && !intent.wantsAntigravityIde && !intent.wantsCli && !intent.wantsSdk && (primaryTokens.includes("skills") || primaryTokens.includes("skill") || bridgedEnglishStems.has("skills") || bridgedEnglishStems.has("skill")) && (primaryTokens.includes("rules") || primaryTokens.includes("rule") || bridgedEnglishStems.has("rules") || bridgedEnglishStems.has("rule"))) surfaceBoost += isRootChunk ? 16 : 6;
-			if (qLower.includes("summarize") && qLower.includes("history") && chunk.pageUrl === "/docs/slash-commands/") surfaceBoost += isRootChunk ? 8 : 4;
-			if ((qLower.includes("diagnostic") || qLower.includes("cli.log")) && chunk.pageUrl === "/docs/cli/troubleshooting/") surfaceBoost += 12;
-			if ((qLower.includes("github actions") || /(?:^|[^\p{L}\p{M}\p{N}_-])ci(?:$|[^\p{L}\p{M}\p{N}_-])/u.test(qLower)) && (chunk.pageUrl === "/docs/cli/headless/" || chunk.pageUrl === "/docs/cli/prompting/")) surfaceBoost += 10;
-			if (intent.wantsBlog && chunk.surface === "blog") surfaceBoost += 8;
-			if (!intent.wantsBlog && chunk.surface === "blog") {
-				if (!qLower.includes("nano banana")) exactScore = Math.min(exactScore, 8);
-				surfaceBoost -= 4.5;
-			}
-			if (chunk.pageUrl === "/docs/changelog/" && !wantsChangelogOrVersion) surfaceBoost -= 5;
-		}
-		if ((!requestedSurface || requestedSurface === "cli") && (qLower.startsWith("danger") || qLower.includes("skip-permissions") || qLower.includes("skip permissions")) && (chunk.pageUrl === "/docs/permissions/" || chunk.pageUrl === "/docs/cli/reference/")) surfaceBoost += 8;
-		const hasSpecificEditorIntent = intent.wantsJetbrains || intent.wantsZed || intent.wantsXcode || intent.wantsVscode || intent.wantsVisualStudio || intent.wantsEclipse;
-		if (!requestedSurface || requestedSurface === "ide" || requestedSurface === "ide-extensions") {
-			if (intent.wantsJetbrains && chunk.pageUrl === "/docs/ide/extensions/jetbrains/") surfaceBoost += 26;
-			if (intent.wantsZed && chunk.pageUrl === "/docs/ide/extensions/zed/") surfaceBoost += 26;
-			if (intent.wantsXcode && chunk.pageUrl === "/docs/ide/extensions/xcode/") surfaceBoost += 26;
-			if (intent.wantsVscode && chunk.pageUrl === "/docs/ide/extensions/vscode/") surfaceBoost += 26;
-			if (intent.wantsVisualStudio && chunk.pageUrl === "/docs/ide/extensions/visual-studio/") surfaceBoost += 26;
-			if (intent.wantsEclipse && chunk.pageUrl === "/docs/ide/extensions/eclipse/") surfaceBoost += 26;
-			if (intent.wantsIdeExtensions && chunk.surface === "ide") surfaceBoost += 8;
-		}
-		if (intent.wantsGettingStarted) {
-			if (intent.wantsCli || requestedSurface === "cli") {
-				if ((chunk.pageUrl === "/docs/overview/" || chunk.pageUrl === "/docs/install/" || chunk.pageUrl === "/docs/getting-started/") && chunk.surface === "cli") surfaceBoost += isRootChunk ? 16 : 8;
-			} else if (intent.wantsSdk || requestedSurface === "sdk") {
-				if (chunk.pageUrl === "/docs/sdk/overview/" || chunk.pageUrl === "/docs/sdk/quickstart/") surfaceBoost += isRootChunk ? 18 : 10;
-			} else if (intent.wantsAntigravityIde || requestedSurface === "antigravity-ide") {
-				if ((chunk.pageUrl === "/docs/getting-started/" || chunk.pageUrl === "/docs/install/") && chunk.surface === "antigravity-ide") surfaceBoost += isRootChunk ? 20 : 10;
-			} else if (!hasSpecificEditorIntent && (chunk.pageUrl === "/docs/getting-started/" || chunk.pageUrl === "/docs/install/")) surfaceBoost += chunk.surface === "app" && isRootChunk ? 20 : isRootChunk ? 14 : 6;
-		}
-		if (chunk.pageUrl === "/download/" && !hasSpecificEditorIntent && !intent.wantsCli && !intent.wantsSdk && !intent.wantsAntigravityIde && !qLower.includes("release") && !qLower.includes("press") && !qLower.includes("logo") && /\bdownload\b/.test(qLower)) surfaceBoost += 20;
-		if (intent.isSurfaceOverview) {
-			if (intent.wantsIdeExtensions || requestedSurface === "ide" || requestedSurface === "ide-extensions") {
-				if (chunk.pageUrl === "/docs/ide/extensions/") surfaceBoost += isRootChunk ? 26 : 14;
-			} else if (intent.wantsAntigravityIde || requestedSurface === "antigravity-ide") {
-				if (chunk.pageUrl === "/docs/overview/" && chunk.surface === "antigravity-ide") surfaceBoost += chunk.url === "/docs/overview/?tab=ide" ? 26 : 14;
-				else if (chunk.pageUrl === "/docs/getting-started/" && chunk.surface === "antigravity-ide") surfaceBoost += 6;
-			} else if (intent.wantsCli && !intent.wantsSdk || requestedSurface === "cli") {
-				if (chunk.pageUrl === "/docs/overview/" && chunk.surface === "cli") surfaceBoost += isRootChunk ? 24 : 14;
-			} else if (intent.wantsSdk || requestedSurface === "sdk") {
-				if (chunk.pageUrl === "/docs/sdk/overview/") surfaceBoost += isRootChunk ? 24 : 14;
-			} else if (chunk.pageUrl === "/docs/overview/") surfaceBoost += isRootChunk ? 27 : 12;
-			if (chunk.pageUrl.startsWith("/product/") && !qLower.includes("product")) surfaceBoost -= 8;
-		}
-		if (requireExactForCompound && exactScore === 0) continue;
-		if (requestedSurface && exactScore === 0) {
-			if (qLower === "tab to jump" || qLower === "tab to import") {
-				const hyphenated = qLower.replace(/\s+/g, "-");
-				if (!snippetLower.includes(qLower) && !snippetLower.includes(hyphenated) && !symbolsStr.includes(hyphenated)) continue;
-			}
-			if (isSingleTechnicalIdentifier) {
-				if (!(symbolsStr.includes(qLower) || titleSearchLower.includes(qLower) || headingSearchLower.includes(qLower) || keywordsStr.includes(qLower) || snippetLower.includes(qLower))) continue;
-			}
-			if (matchedPrimaryCount === 0 && synonymScore < 5.5) continue;
-			if (distinctQueryWords.length >= 2) {
-				let matchedDistinctWords = 0;
-				for (const dw of distinctQueryWords) {
-					const dwStem = stemToken(dw);
-					if (matchesTokenInText(titleSearchLower, dw) || matchesTokenInText(headingSearchLower, dw) || matchesTokenInText(symbolsStr, dw) || matchesTokenInText(keywordsStr, dw) || matchesTokenInText(urlLower, dw) || matchesTokenInText(snippetLower, dw) || dwStem !== dw && (matchesTokenInText(titleSearchLower, dwStem) || matchesTokenInText(headingSearchLower, dwStem) || matchesTokenInText(keywordsStr, dwStem) || matchesTokenInText(snippetLower, dwStem))) matchedDistinctWords++;
-				}
-				const requiredWords = distinctQueryWords.length === 2 ? 2 : Math.ceil(distinctQueryWords.length * .65);
-				if (matchedDistinctWords < requiredWords) continue;
-				if (distinctQueryWords.length >= 3 && matchedDistinctWords < distinctQueryWords.length && maxPrimaryIdf >= 3.2 && maxMatchedPrimaryIdf < maxPrimaryIdf - 1 && synonymScore < 4.5) continue;
-			}
-		}
-		if (effectivePrimaryLen >= 2 && exactScore === 0 && matchedPrimaryCount <= 1 && synonymScore === 0 && (maxPrimaryIdf >= 3.4 && maxMatchedPrimaryIdf < maxPrimaryIdf - 1 || matchedPrimaryCount === 1 && maxPrimaryIdf >= 2.4 && maxMatchedPrimaryIdf < 2.2)) continue;
-		if (lexicalScore > 0 || exactScore > 0 || has384 && denseScore >= .72) scoredChunks.push({
-			chunk,
-			denseScore,
-			lexicalScore,
-			exactScore,
-			surfaceBoost,
-			synonymScore,
-			matchedPrimaryCount
-		});
 	}
+	const hasExplicitCommandCue = /\b(?:command|commands|comando|comandos|befehl|befehle)\b/i.test(qLower) || qLower.includes("команд") || qLower.includes("コマンド") || qLower.includes("명령") || qLower.includes("命令");
+	const canApplyCanonicalTitleBonus = !requestedSurface && !intent.wantsCli && !intent.wantsSdk && !intent.wantsAntigravityIde && !intent.wantsBlog && !hasExplicitCommandCue;
+	const isJaSettingHowTo = qLower.includes("設定方法") && !qLower.startsWith("設定");
+	const wantsNextStepOrSeeAlso = qLower.includes("next step") || qLower.includes("see also");
+	const checkExactPhrase = !hasConversationalFraming && qExactPhrase.length >= 2;
+	const checkNoParticle = checkExactPhrase && qNoParticle.length >= 4 && qNoParticle !== qCompact;
+	const hyphenCmdExact = strippedCmdOrFile.replace(/_/g, "-");
+	const exactDocUrl = `/docs/${hyphenCmdExact}/`;
+	const exactDocUrlPlural = `/docs/${hyphenCmdExact}s/`;
+	const exactCmdUrl = `/docs/commands/${hyphenCmdExact}/`;
+	const exactCmdUrlPlural = `/docs/commands/${hyphenCmdExact}s/`;
+	const exactCliCmdUrl = `/docs/cli/commands/${hyphenCmdExact}/`;
+	const exactCliCmdUrlPlural = `/docs/cli/commands/${hyphenCmdExact}s/`;
+	const exactStripUrlSet = checkExactPhrase && strippedCmdOrFile !== qExactPhrase && strippedCmdOrFile.length >= 3 ? /* @__PURE__ */ new Set([
+		exactDocUrl,
+		exactDocUrlPlural,
+		exactCmdUrl,
+		exactCmdUrlPlural,
+		exactCliCmdUrl,
+		exactCliCmdUrlPlural
+	]) : null;
+	const exactCmdUrlSet = checkExactPhrase && strippedCmdOrFile.length >= 3 && strippedCmdOrFile !== "changelog" ? /* @__PURE__ */ new Set([
+		exactCmdUrl,
+		exactCmdUrlPlural,
+		exactCliCmdUrl,
+		exactCliCmdUrlPlural
+	]) : null;
+	const altSlashPhrase = checkExactPhrase && qExactPhrase.startsWith("/") && /[-_]/.test(qExactPhrase) ? qExactPhrase.includes("-") ? qExactPhrase.replace(/-/g, "_") : qExactPhrase.replace(/_/g, "-") : "";
+	const qExactHasPolicyDot = checkExactPhrase && qExactPhrase.includes("policy.");
+	const qExactNoSpaceLong = checkExactPhrase && !qExactPhrase.includes(" ") && qExactPhrase.length >= 5;
+	const findPhraseHintMask = (ph) => {
+		let bestMask = null;
+		let bestDf = Infinity;
+		for (let i = 0; i < preparedPrimary.length; i++) {
+			const p = preparedPrimary[i];
+			if (!p.rawMask || p.rawTok.length >= ph.length) continue;
+			const pos = ph.indexOf(p.rawTok);
+			if (pos === -1) continue;
+			let valid = p.rawIsPlain;
+			if (!valid && !p.rawTok.startsWith("-")) {
+				const leftOk = pos > 0 && !/[a-z0-9]/.test(ph[pos - 1]);
+				const rightOk = pos + p.rawTok.length < ph.length && !/[a-z0-9]/.test(ph[pos + p.rawTok.length]);
+				valid = p.rawTok.length >= 5 ? leftOk : leftOk && rightOk;
+			}
+			if (valid) {
+				const df = index._tokenDocFreq?.get(p.rawTok) ?? Infinity;
+				if (df < bestDf) {
+					bestDf = df;
+					bestMask = p.rawMask;
+				}
+			}
+		}
+		return bestMask;
+	};
+	const qExactPrimaryMask = checkExactPhrase && !qExactDiff && !altSlashPhrase && qExactPhrase.length <= 5 && /^[a-z0-9]+$/.test(qExactPhrase) ? preparedPrimary.find((p) => p.rawTok === qExactPhrase)?.rawMask || null : null;
+	const qExactUsesBoundary = qExactPhrase.length <= 5 && /^[a-z0-9]+$/.test(qExactPhrase);
+	const qExactMask = checkExactPhrase ? getTokenBoundaryRegex(qExactPhrase) === null ? getTokenFieldMask(index, qExactPhrase, findPhraseHintMask(qExactPhrase)) : !qExactUsesBoundary ? getPlainPhraseMask(index, qExactPhrase) : null : null;
+	const qExactFoldedUsesBoundary = qExactFolded.length <= 5 && /^[a-z0-9]+$/.test(qExactFolded);
+	const qExactFoldedMask = checkExactPhrase && qExactDiff ? getTokenBoundaryRegex(qExactFolded) === null ? getTokenFieldMask(index, qExactFolded, findPhraseHintMask(qExactFolded)) : !qExactFoldedUsesBoundary ? getPlainPhraseMask(index, qExactFolded) : null : null;
+	const altSlashMask = altSlashPhrase ? getTokenFieldMask(index, altSlashPhrase) : null;
+	const checkCoreTopicExact = Boolean(intent.coreTopicQuery && intent.coreTopicQuery !== qLower && !intent.isSurfaceOverview && !hasConversationalFraming && intent.coreTopicQuery.length >= 3);
+	const checkSinglePrimarySynExact = effectivePrimaryLen === 1 && multiCharPrimary.length === 1 && !hasConversationalFraming;
+	let singlePrimarySynSet = null;
+	let singlePrimarySynDocUrls = null;
+	if (effectivePrimaryLen === 1 && multiCharPrimary.length === 1) {
+		const t0 = multiCharPrimary[0];
+		const tf0 = foldDiacritics(t0) || t0;
+		const syns0 = getOwnArray(synonymsDict, t0) || getOwnArray(synonymsDict, tf0);
+		if (Array.isArray(syns0) && syns0.length > 0) {
+			singlePrimarySynSet = new Set(syns0);
+			if (hasConversationalFraming) {
+				singlePrimarySynDocUrls = /* @__PURE__ */ new Set();
+				for (const s of syns0) if (typeof s === "string" && s.length >= 3) singlePrimarySynDocUrls.add(`/docs/${s}/`);
+			}
+		}
+	}
+	const preparedSymbols = rawSymbols.map((sym) => {
+		const symLow = sym.toLowerCase();
+		const strippedSymCmd = symLow.startsWith("/") && !symLow.startsWith("//") ? symLow.slice(1) : "";
+		const hyphenSymCmd = strippedSymCmd.replace(/_/g, "-");
+		const altSymLow = strippedSymCmd && /[-_]/.test(strippedSymCmd) ? `/${strippedSymCmd.includes("-") ? strippedSymCmd.replace(/-/g, "_") : strippedSymCmd.replace(/_/g, "-")}` : "";
+		const isShortFlag = symLow.startsWith("-") && symLow.length <= 3;
+		return {
+			symLow,
+			strippedSymCmd,
+			hyphenSymCmd,
+			altSymLow,
+			isShortFlag,
+			symMask: isShortFlag || getTokenBoundaryRegex(symLow) === null ? getTokenFieldMask(index, symLow) : null,
+			altSymMask: altSymLow ? getTokenFieldMask(index, altSymLow) : null,
+			hasCmdSlug: strippedSymCmd.length >= 3,
+			docUrl: `/docs/${hyphenSymCmd}/`,
+			docUrlPlural: `/docs/${hyphenSymCmd}s/`,
+			cmdUrl: `/docs/commands/${hyphenSymCmd}/`,
+			cmdUrlPlural: `/docs/commands/${hyphenSymCmd}s/`,
+			cliCmdUrl: `/docs/cli/commands/${hyphenSymCmd}/`,
+			cliCmdUrlPlural: `/docs/cli/commands/${hyphenSymCmd}s/`
+		};
+	});
+	const isMultiWordCliCmdQuery = qLower.length >= 3 && /^(?:\/[a-z0-9]|--[a-z0-9]|@[a-z0-9]|agy\s+[a-z0-9])/i.test(qLower);
+	const multiWordCliMask = isMultiWordCliCmdQuery && getTokenBoundaryRegex(qLower) === null ? qExactMask && qExactPhrase === qLower ? qExactMask : getTokenFieldMask(index, qLower, findPhraseHintMask(qLower)) : null;
+	const isTabToJumpOrImport = qLower === "tab to jump" || qLower === "tab to import";
+	const tabToHyphenated = isTabToJumpOrImport ? qLower.replace(/\s+/g, "-") : "";
+	const distinctQueryWordsPrepared = requestedSurface && distinctQueryWords.length >= 2 ? distinctQueryWords.map((dw) => {
+		const dwStem = stemToken(dw);
+		return {
+			dwMask: getTokenFieldMask(index, dw),
+			dwStemMask: dwStem !== dw ? getTokenFieldMask(index, dwStem) : null
+		};
+	}) : null;
+	const requiredDistinctWords = distinctQueryWordsPrepared ? distinctQueryWords.length === 2 ? 2 : Math.ceil(distinctQueryWords.length * .65) : 0;
+	const primaryTokenSet = new Set(primaryTokens);
+	const jaSettingTopicMatch = qLower.match(/^(.+?)の設定方法$/);
+	const jaSettingTopic = jaSettingTopicMatch && jaSettingTopicMatch[1] !== "設定" ? jaSettingTopicMatch[1] : "";
+	const jaSettingTopicBridge = jaSettingTopic ? getOwnString(conceptBridge, jaSettingTopic) || "" : "";
+	const surfaceBoostCtx = buildSurfaceBoostContext({
+		qLower,
+		qFolded,
+		intent,
+		requestedSurface,
+		primaryTokens,
+		primaryTokenSet,
+		bridgedEnglishStems,
+		wantsChangelogOrVersion,
+		hasSandboxTerm,
+		hasPermissionTerm,
+		preparedSymbols,
+		isSingleTechnicalIdentifier,
+		singlePrimarySynDocUrls,
+		jaSettingTopic,
+		jaSettingTopicBridge
+	});
+	const hasCoreTopicToken = Boolean(intent.coreTopicQuery && !hasConversationalFraming && intent.coreTopicQuery.length >= 3);
+	const coreTopicMask = hasCoreTopicToken ? getTokenFieldMask(index, intent.coreTopicQuery) : null;
+	const coreTopicIsPlain = hasCoreTopicToken && getTokenBoundaryRegex(intent.coreTopicQuery) === null;
+	scoreCandidateChunks(candidateChunks, scoredChunks, {
+		altSlashMask,
+		altSlashPhrase,
+		canApplyCanonicalTitleBonus,
+		canonicalRawSet,
+		canonicalSlugSet,
+		canonicalTokSet,
+		checkCoreTopicExact,
+		checkExactPhrase,
+		checkNoParticle,
+		checkSinglePrimarySynExact,
+		coreTopicFolded,
+		coreTopicIsPlain,
+		coreTopicMask,
+		distinctQueryWords,
+		distinctQueryWordsPrepared,
+		effectivePrimaryLen,
+		exactCmdUrlSet,
+		exactStripUrlSet,
+		has384,
+		hasConversationalFraming,
+		intent,
+		isJaSettingHowTo,
+		isMultiWordCliCmdQuery,
+		isSingleTechnicalIdentifier,
+		isTabToJumpOrImport,
+		maxPrimaryIdf,
+		multiCharPrimaryFolded,
+		multiWordCliMask,
+		normalizedOptions,
+		preparedExpanded,
+		preparedPrimary,
+		preparedSymbols,
+		qExactDiff,
+		qExactFolded,
+		qExactFoldedMask,
+		qExactHasPolicyDot,
+		qExactMask,
+		qExactNoSpaceLong,
+		qExactPhrase,
+		qExactPrimaryMask,
+		qFolded,
+		qLower,
+		qNoParticle,
+		queryVec64,
+		requestedSurface,
+		requireExactForCompound,
+		requiredDistinctWords,
+		singlePrimarySynSet,
+		strippedCmdOrFile,
+		surfaceBoostCtx,
+		tabToHyphenated,
+		versionReleaseProducts,
+		wantsNextStepOrSeeAlso
+	});
+	const isSinglePrefixCandidate = !requestedSurface && !normalizedOptions._isTypoRetry && !requireExactForCompound && !/\s/.test(qLower) && qLower.length >= 2 && qLower.length <= 7 && /^\/?[a-z\p{L}][a-z0-9\p{L}_-]*$/iu.test(qLower);
+	const hasStrongExactMatch = scoredChunks.some((item) => item.exactScore >= 11);
+	if (isSinglePrefixCandidate && (scoredChunks.length === 0 || qLower.length <= 4 && !hasStrongExactMatch)) applyPrefixFallback(candidateChunks, scoredChunks, qLower, versionReleaseProducts, intent, requestedSurface);
 	if (scoredChunks.length === 0) {
 		if (!normalizedOptions._isTypoRetry && !requireExactForCompound) {
 			const corrected = suggestTypoCorrectedQuery(index, trimmedQuery);
@@ -7396,17 +9732,23 @@ function searchHybridIndex(index, query, options = {}) {
 		return finishWithReleases([], null);
 	}
 	const byDense = [...scoredChunks].sort((a, b) => b.denseScore - a.denseScore);
-	const byLexical = [...scoredChunks].sort((a, b) => b.lexicalScore + b.exactScore - (a.lexicalScore + a.exactScore));
-	const denseRank = /* @__PURE__ */ new Map();
-	const lexicalRank = /* @__PURE__ */ new Map();
-	byDense.forEach((item, i) => denseRank.set(item.chunk.id, i + 1));
-	byLexical.forEach((item, i) => lexicalRank.set(item.chunk.id, i + 1));
-	const maxLex = Math.max(1, ...scoredChunks.map((s) => s.lexicalScore));
-	const maxDense = Math.max(.001, ...scoredChunks.map((s) => s.denseScore));
+	const byLexical = [...scoredChunks].sort((a, b) => b._lexExact - a._lexExact);
+	for (let i = 0; i < byDense.length; i++) {
+		byDense[i]._denseRank = i + 1;
+		byLexical[i]._lexRank = i + 1;
+	}
+	let maxLex = 1;
+	let maxDense = .001;
+	for (let i = 0; i < scoredChunks.length; i++) {
+		const s = scoredChunks[i];
+		if (s.lexicalScore > maxLex) maxLex = s.lexicalScore;
+		if (s.denseScore > maxDense) maxDense = s.denseScore;
+	}
 	const K_RRF = 30;
-	for (const item of scoredChunks) {
-		const rDense = denseRank.get(item.chunk.id) || 999;
-		const rLex = lexicalRank.get(item.chunk.id) || 999;
+	for (let i = 0; i < scoredChunks.length; i++) {
+		const item = scoredChunks[i];
+		const rDense = item._denseRank || 999;
+		const rLex = item._lexRank || 999;
 		const rrfScore = 18 * (1 / (K_RRF + rDense)) + 22 * (1 / (K_RRF + rLex));
 		const normDense = item.denseScore / maxDense;
 		const normLex = item.lexicalScore / maxLex;
@@ -7419,26 +9761,39 @@ function searchHybridIndex(index, query, options = {}) {
 	}
 	scoredChunks.sort((a, b) => b.totalScore - a.totalScore);
 	const pageGroups = /* @__PURE__ */ new Map();
-	for (const item of scoredChunks) {
+	let fullTopGroups = 0;
+	for (let i = 0; i < scoredChunks.length; i++) {
+		const item = scoredChunks[i];
 		const key = item.chunk.pageUrl || (item.chunk.url ? normalizePageUrl(item.chunk.url) : item.chunk.id);
-		if (!pageGroups.has(key)) pageGroups.set(key, {
-			best: item,
-			subResults: []
-		});
-		else {
-			const group = pageGroups.get(key);
-			if (group.subResults.length < 3 && item.chunk.surface === group.best.chunk.surface) {
-				const cleanSubTitle = stripSurfaceSuffix(item.chunk.heading || item.chunk.section || "");
-				const bestHeadingClean = stripSurfaceSuffix(group.best.chunk.heading || group.best.chunk.section || "").toLowerCase();
-				const bestTitleClean = stripSurfaceSuffix(group.best.chunk.title || "").toLowerCase();
-				const bestRawTitleClean = stripSurfaceSuffix(group.best.chunk.rawTitle || group.best.chunk.title || "").toLowerCase();
-				const subLower = cleanSubTitle.toLowerCase();
-				if (cleanSubTitle && subLower !== bestHeadingClean && subLower !== bestTitleClean && subLower !== bestRawTitleClean && !group.subResults.some((sr) => sr.title.toLowerCase() === subLower)) group.subResults.push({
+		const group = pageGroups.get(key);
+		if (!group) {
+			if (pageGroups.size >= topK) continue;
+			pageGroups.set(key, {
+				best: item,
+				subResults: [],
+				bestHeadingClean: null,
+				bestTitleClean: null,
+				bestRawTitleClean: null
+			});
+		} else if (group.subResults.length < 3 && item.chunk.surface === group.best.chunk.surface) {
+			if (group.bestHeadingClean === null) {
+				group.bestHeadingClean = stripSurfaceSuffix(group.best.chunk.heading || group.best.chunk.section || "").toLowerCase();
+				group.bestTitleClean = stripSurfaceSuffix(group.best.chunk.title || "").toLowerCase();
+				group.bestRawTitleClean = stripSurfaceSuffix(group.best.chunk.rawTitle || group.best.chunk.title || "").toLowerCase();
+			}
+			const cleanSubTitle = stripSurfaceSuffix(item.chunk.heading || item.chunk.section || "");
+			const subLower = cleanSubTitle.toLowerCase();
+			if (cleanSubTitle && subLower !== group.bestHeadingClean && subLower !== group.bestTitleClean && subLower !== group.bestRawTitleClean && !group.subResults.some((sr) => sr.title.toLowerCase() === subLower)) {
+				group.subResults.push({
 					title: cleanSubTitle,
 					url: item.chunk.url,
 					snippet: item.chunk.snippet ?? item.chunk.text ?? "",
 					headingLevel: item.chunk.headingLevel || 2
 				});
+				if (group.subResults.length === 3) {
+					fullTopGroups++;
+					if (fullTopGroups >= topK) break;
+				}
 			}
 		}
 	}
@@ -7476,6 +9831,272 @@ function searchHybridIndex(index, query, options = {}) {
 		if (finalResults.length >= topK) break;
 	}
 	return finishWithReleases(finalResults, scoredChunks[0] || null);
+}
+/**
+* Evaluates lexical, synonym, exact, dense, and surface-disambiguation scores
+* across `candidateChunks` into `scoredChunks`. Keeping this inner loop in a
+* focused helper lets V8 TurboFan compile it quickly on the first query instead
+* of compiling the entire `searchHybridIndex()` orchestration body.
+*/
+function scoreCandidateChunks(candidateChunks, scoredChunks, ctx) {
+	const { altSlashMask, altSlashPhrase, canApplyCanonicalTitleBonus, canonicalRawSet, canonicalSlugSet, canonicalTokSet, checkCoreTopicExact, checkExactPhrase, checkNoParticle, checkSinglePrimarySynExact, coreTopicFolded, coreTopicIsPlain, coreTopicMask, distinctQueryWords, distinctQueryWordsPrepared, effectivePrimaryLen, exactCmdUrlSet, exactStripUrlSet, has384, hasConversationalFraming, intent, isJaSettingHowTo, isMultiWordCliCmdQuery, isSingleTechnicalIdentifier, isTabToJumpOrImport, maxPrimaryIdf, multiCharPrimaryFolded, multiWordCliMask, normalizedOptions, preparedExpanded, preparedPrimary, preparedSymbols, qExactDiff, qExactFolded, qExactFoldedMask, qExactHasPolicyDot, qExactMask, qExactNoSpaceLong, qExactPhrase, qExactPrimaryMask, qFolded, qLower, qNoParticle, queryVec64, requestedSurface, requireExactForCompound, requiredDistinctWords, singlePrimarySynSet, strippedCmdOrFile, surfaceBoostCtx, tabToHyphenated, versionReleaseProducts, wantsNextStepOrSeeAlso } = ctx;
+	const hasVersionReleaseProducts = versionReleaseProducts.size > 0;
+	for (let idx = 0; idx < candidateChunks.length; idx++) {
+		const chunk = candidateChunks[idx];
+		const cIdx = chunk._idx ?? idx;
+		if (hasVersionReleaseProducts && chunk.kind === "release-overview") continue;
+		const norm = chunk._norm || (chunk._norm = computeChunkNorm(chunk));
+		const { titleLower, rawTitleLower, cleanRawTitleLower, rawTitleCompact, titleFolded, rawTitleFolded, enTitleLower, enRawTitleLower, cleanEnRawTitleLower, titleContainsRaw, isGenericMetaTitle, topLevelDocsSlug, topLevelSlugSingular, titleSearchLower, headingLower, headingCleanLower, headingCleanCompact, headingFolded, headingCleanFolded, enHeadingLower, headingSearchLower, snippetLower, keywordsStr, symbolsLower, symbolsLowerSet, symbolsStrippedLower, symbolsStr, hasSymbols, isRootChunk, isBoilerplateHeading } = norm;
+		let lexicalScore = 0;
+		let matchedPrimaryCount = 0;
+		let maxMatchedPrimaryIdf = 0;
+		for (let pIdx = 0; pIdx < preparedPrimary.length; pIdx++) {
+			const { rawTok, tok, isSingleCharSubToken, bTok, idf, rawMask, tokMask, bMask, directSynMasks } = preparedPrimary[pIdx];
+			const rb = rawMask[cIdx];
+			const tb = tokMask[cIdx];
+			const bb = bMask ? bMask[cIdx] : 0;
+			const anyBits = rb | tb | bb;
+			if (anyBits === 0 && titleContainsRaw) {
+				if (directSynMasks) {
+					for (let sIdx = 0; sIdx < directSynMasks.length; sIdx++) if (directSynMasks[sIdx][cIdx] & 35) {
+						matchedPrimaryCount++;
+						break;
+					}
+				}
+				continue;
+			}
+			const tbOrBb = tb | bb;
+			let fieldWeight = 0;
+			if ((anyBits & 1) !== 0 || !titleContainsRaw) {
+				if (enRawTitleLower === tok || enTitleLower === tok || bTok && (enRawTitleLower === bTok || enTitleLower === bTok) || !hasConversationalFraming && (rawTitleLower === rawTok || rawTitleFolded === tok || titleLower === rawTok || titleFolded === tok)) fieldWeight += 7.5;
+				else if (anyBits & 1) fieldWeight += 4.5;
+			}
+			if (anyBits & 66) {
+				if (enHeadingLower === tok || bTok && enHeadingLower === bTok || !hasConversationalFraming && (headingLower === rawTok || headingFolded === tok || headingCleanLower === rawTok || headingCleanFolded === tok)) fieldWeight += 6.5;
+				else if (anyBits & 2) fieldWeight += 4;
+			}
+			if (anyBits & 8) {
+				if (symbolsLowerSet.has(rawTok) || symbolsLowerSet.has(tok) || bTok && symbolsLowerSet.has(bTok)) fieldWeight += 7;
+				else if (tok.length >= 5 && (symbolsLower.some((s) => s.startsWith(tok)) || symbolsStrippedLower.some((s) => s.startsWith(tok))) || bTok && bTok.length >= 5 && (symbolsLower.some((s) => s.startsWith(bTok)) || symbolsStrippedLower.some((s) => s.startsWith(bTok)))) fieldWeight += 5.4;
+				else if (tbOrBb & 8) fieldWeight += 3.8;
+			}
+			if (tbOrBb & 4) fieldWeight += 4.2;
+			if (tbOrBb & 16) fieldWeight += 3.2;
+			if (anyBits & 32) fieldWeight += 1.6;
+			if (fieldWeight > 0) {
+				if (isSingleCharSubToken) {
+					const tfNorm = fieldWeight * .25 / (fieldWeight * .25 + 2.2);
+					lexicalScore += idf * tfNorm * .6;
+				} else {
+					matchedPrimaryCount++;
+					if (idf > maxMatchedPrimaryIdf) maxMatchedPrimaryIdf = idf;
+					const tfNorm = fieldWeight / (fieldWeight + 2.2);
+					lexicalScore += idf * tfNorm * 2.5;
+				}
+			} else if (directSynMasks) {
+				for (let sIdx = 0; sIdx < directSynMasks.length; sIdx++) if (directSynMasks[sIdx][cIdx] & 35) {
+					matchedPrimaryCount++;
+					break;
+				}
+			}
+		}
+		if (effectivePrimaryLen > 1 && matchedPrimaryCount > 0) {
+			const coverage = Math.min(1, matchedPrimaryCount / effectivePrimaryLen);
+			lexicalScore *= 1 + .65 * coverage;
+		}
+		let isCanonicalDocTitleMatchComputed = false;
+		let isCanonicalDocTitleMatch = false;
+		if (matchedPrimaryCount >= 1 && canApplyCanonicalTitleBonus && (isRootChunk || matchedPrimaryCount >= 2) && !isGenericMetaTitle && canonicalSlugSet !== null) {
+			isCanonicalDocTitleMatchComputed = true;
+			isCanonicalDocTitleMatch = canonicalRawSet.has(rawTitleLower) || canonicalRawSet.has(cleanRawTitleLower) || canonicalTokSet.has(rawTitleFolded) || canonicalTokSet.has(enRawTitleLower) || canonicalTokSet.has(cleanEnRawTitleLower) || topLevelDocsSlug !== "" && (canonicalSlugSet.has(topLevelDocsSlug) || canonicalSlugSet.has(topLevelSlugSingular));
+			if (isCanonicalDocTitleMatch) lexicalScore += isRootChunk ? topLevelDocsSlug ? 12 : 8 : 4.5;
+		}
+		if (isJaSettingHowTo && chunk.pageUrl === "/docs/settings/") lexicalScore = Math.max(0, lexicalScore - 8);
+		if (matchedPrimaryCount > 0 && isRootChunk) {
+			lexicalScore += 5.5;
+			if (rawTitleLower === qLower || cleanRawTitleLower === qLower || rawTitleFolded === qFolded || enRawTitleLower === qLower || cleanEnRawTitleLower === qLower || rawTitleLower === intent.coreTopicQuery || cleanRawTitleLower === intent.coreTopicQuery || enRawTitleLower === intent.coreTopicQuery || cleanEnRawTitleLower === intent.coreTopicQuery || !hasConversationalFraming && (rawTitleLower === coreTopicFolded || cleanRawTitleLower === coreTopicFolded || rawTitleFolded === coreTopicFolded || enRawTitleLower === coreTopicFolded || cleanEnRawTitleLower === coreTopicFolded) || coreTopicMask !== null && (coreTopicMask[cIdx] & 1) !== 0) lexicalScore += 6.5;
+		}
+		if (isBoilerplateHeading && !wantsNextStepOrSeeAlso) lexicalScore = Math.max(0, lexicalScore - 4.5);
+		let synonymScore = 0;
+		for (let eIdx = 0; eIdx < preparedExpanded.length; eIdx++) {
+			const expItem = preparedExpanded[eIdx];
+			const sb = expItem.synMask[cIdx];
+			if (sb === 0) continue;
+			let synField = 0;
+			if (sb & 128) synField += 8.5;
+			else {
+				if (sb & 1) synField += 4.5;
+				if (sb & 2) synField += 4.5;
+			}
+			if (sb & 4) synField += 3.8;
+			if (sb & 8) synField += 3.8;
+			if (sb & 16) synField += 3;
+			if (sb & 32) synField += 1.4;
+			if (synField > 0) synonymScore += expItem.idfWeightMult * (synField / (synField + 2.5));
+		}
+		lexicalScore += synonymScore;
+		let exactScore = 0;
+		if (checkExactPhrase) {
+			const qExactMaskBits = qExactPrimaryMask ? qExactPrimaryMask[cIdx] : 255;
+			const qExactCurBits = qExactMask ? qExactMask[cIdx] : 255;
+			const canMatchExactTitleHeading = !qExactMask || qExactDiff || checkNoParticle || !titleContainsRaw || (qExactCurBits & 3) !== 0;
+			const matchesNoParticleTitle = checkNoParticle && rawTitleCompact === qNoParticle;
+			const matchesNoParticleHeading = checkNoParticle && headingCleanCompact === qNoParticle;
+			if (canMatchExactTitleHeading && (rawTitleLower === qExactPhrase || cleanRawTitleLower === qExactPhrase || rawTitleFolded === qExactFolded || titleLower === qExactPhrase || titleFolded === qExactFolded || enRawTitleLower === qExactPhrase || cleanEnRawTitleLower === qExactPhrase || enTitleLower === qExactPhrase || matchesNoParticleTitle) && (headingLower === qExactPhrase || headingFolded === qExactFolded || headingCleanLower === qExactPhrase || headingCleanFolded === qExactFolded || enHeadingLower === qExactPhrase || matchesNoParticleHeading)) exactScore += 21;
+			else if (canMatchExactTitleHeading && (rawTitleLower === qExactPhrase || cleanRawTitleLower === qExactPhrase || rawTitleFolded === qExactFolded || titleLower === qExactPhrase || titleFolded === qExactFolded || enRawTitleLower === qExactPhrase || cleanEnRawTitleLower === qExactPhrase || enTitleLower === qExactPhrase || headingLower === qExactPhrase || headingFolded === qExactFolded || headingCleanLower === qExactPhrase || headingCleanFolded === qExactFolded || enHeadingLower === qExactPhrase || matchesNoParticleTitle || matchesNoParticleHeading)) exactScore += 18;
+			else if (exactStripUrlSet !== null && (rawTitleLower === strippedCmdOrFile || enRawTitleLower === strippedCmdOrFile || exactStripUrlSet.has(chunk.pageUrl))) exactScore += isRootChunk ? 24 : 12;
+			else if (exactCmdUrlSet !== null && exactCmdUrlSet.has(chunk.pageUrl)) exactScore += isRootChunk ? 15 : 9;
+			else if (qExactMask ? (qExactCurBits & 3) !== 0 || qExactDiff && (qExactFoldedMask ? (qExactFoldedMask[cIdx] & 3) !== 0 : matchesExactPhrase(titleSearchLower, qExactFolded) || matchesExactPhrase(headingSearchLower, qExactFolded)) || altSlashMask !== null && (altSlashMask[cIdx] & 3) !== 0 : (qExactMaskBits & 3) !== 0 && (matchesExactPhrase(titleSearchLower, qExactPhrase) || qExactDiff && (qExactFoldedMask ? (qExactFoldedMask[cIdx] & 3) !== 0 : matchesExactPhrase(titleSearchLower, qExactFolded) || matchesExactPhrase(headingSearchLower, qExactFolded)) || matchesExactPhrase(headingSearchLower, qExactPhrase) || altSlashMask !== null && (altSlashMask[cIdx] & 3) !== 0)) exactScore += 11;
+			if (hasSymbols && ((qExactMask ? (qExactCurBits & 8) !== 0 : symbolsStr.includes(qExactPhrase)) || altSlashMask !== null && (altSlashMask[cIdx] & 8) !== 0)) {
+				if ((symbolsLowerSet.has(qExactPhrase) || altSlashPhrase && symbolsLowerSet.has(altSlashPhrase)) && (isSingleTechnicalIdentifier || chunk.surface !== "sdk" || intent.wantsSdk)) exactScore += 22;
+				else if (qExactNoSpaceLong && (symbolsLower.some((s) => s.startsWith(qExactPhrase)) || symbolsStrippedLower.some((s) => s.startsWith(qExactPhrase)))) exactScore += 16;
+			}
+			if (!isBoilerplateHeading && (qExactMask ? (qExactCurBits & 32) !== 0 || qExactDiff && (qExactFoldedMask ? (qExactFoldedMask[cIdx] & 32) !== 0 : matchesExactPhrase(snippetLower, qExactFolded)) || altSlashMask !== null && (altSlashMask[cIdx] & 32) !== 0 : (qExactMaskBits & 32) !== 0 && (matchesExactPhrase(snippetLower, qExactPhrase) || qExactDiff && (qExactFoldedMask ? (qExactFoldedMask[cIdx] & 32) !== 0 : matchesExactPhrase(snippetLower, qExactFolded)) || altSlashMask !== null && (altSlashMask[cIdx] & 32) !== 0))) exactScore += 6.5;
+			if (qExactHasPolicyDot && chunk.pageUrl === "/docs/sdk/policies/") exactScore += isRootChunk ? 40 : 20;
+		}
+		if (checkCoreTopicExact) {
+			const explicitSurfaces = Array.isArray(chunk.surfaces) && chunk.surfaces.length > 0 ? chunk.surfaces : [chunk.surface];
+			const surfaceMult = intent.wants20 && explicitSurfaces.includes("app") || intent.wantsMobile && explicitSurfaces.includes("mobile") || intent.wantsCli && explicitSurfaces.includes("cli") || intent.wantsSdk && explicitSurfaces.includes("sdk") || intent.wantsAntigravityIde && explicitSurfaces.includes("antigravity-ide") || intent.wantsIdeExtensions && explicitSurfaces.includes("ide") ? 1 : .35;
+			if (rawTitleLower === intent.coreTopicQuery || cleanRawTitleLower === intent.coreTopicQuery || enRawTitleLower === intent.coreTopicQuery || cleanEnRawTitleLower === intent.coreTopicQuery || intent.coreTopicQuery === "features" && chunk.pageUrl === "/docs/features/") exactScore += (isRootChunk ? 26 : 14) * surfaceMult;
+			else if (headingCleanLower === intent.coreTopicQuery || enHeadingLower === intent.coreTopicQuery) exactScore += (isRootChunk ? 14 : 6) * surfaceMult;
+			else if (coreTopicIsPlain && coreTopicMask ? (coreTopicMask[cIdx] & 3) !== 0 : titleSearchLower.includes(intent.coreTopicQuery) || headingSearchLower.includes(intent.coreTopicQuery)) exactScore += (isRootChunk ? 10 : 5) * surfaceMult;
+		}
+		if (effectivePrimaryLen >= 2 && matchedPrimaryCount >= effectivePrimaryLen && (chunk.surface !== "blog" || intent.wantsBlog) && (isRootChunk && multiCharPrimaryFolded.every(({ exactMasks }) => exactMasks.some((m) => (m[cIdx] & 65) !== 0)) || multiCharPrimaryFolded.every(({ exactMasks }) => exactMasks.some((m) => (m[cIdx] & 64) !== 0)))) exactScore += 12;
+		else if (checkSinglePrimarySynExact && singlePrimarySynSet !== null && (chunk.surface !== "blog" || intent.wantsBlog) && (singlePrimarySynSet.has(headingCleanLower) || singlePrimarySynSet.has(enHeadingLower) || singlePrimarySynSet.has(rawTitleLower) || singlePrimarySynSet.has(enRawTitleLower))) exactScore += 12;
+		for (let sIdx = 0; sIdx < preparedSymbols.length; sIdx++) {
+			const sym = preparedSymbols[sIdx];
+			if (sym.hasCmdSlug && (chunk.pageUrl === sym.docUrl || chunk.pageUrl === sym.docUrlPlural || chunk.pageUrl === sym.cmdUrl || chunk.pageUrl === sym.cmdUrlPlural || chunk.pageUrl === sym.cliCmdUrl || chunk.pageUrl === sym.cliCmdUrlPlural || enRawTitleLower === sym.strippedSymCmd || enRawTitleLower === sym.hyphenSymCmd)) {
+				exactScore += isRootChunk ? 24 : 18;
+				if ((chunk.pageUrl === sym.cmdUrl || chunk.pageUrl === sym.cmdUrlPlural || chunk.pageUrl === sym.cliCmdUrl || chunk.pageUrl === sym.cliCmdUrlPlural) && hasSymbols && (symbolsLowerSet.has(sym.symLow) || sym.altSymLow && symbolsLowerSet.has(sym.altSymLow))) exactScore += isRootChunk ? 12 : 6;
+			} else if (hasSymbols && (symbolsLowerSet.has(sym.symLow) || sym.altSymLow && symbolsLowerSet.has(sym.altSymLow))) exactScore += 20;
+			else if (sym.isShortFlag ? (sym.symMask[cIdx] & 34) !== 0 : (sym.symMask ? (sym.symMask[cIdx] & 35) !== 0 : headingSearchLower.includes(sym.symLow) || titleSearchLower.includes(sym.symLow) || snippetLower.includes(sym.symLow)) || sym.altSymMask !== null && (sym.altSymMask[cIdx] & 35) !== 0) exactScore += 12;
+		}
+		if (isMultiWordCliCmdQuery && (hasSymbols && symbolsLowerSet.has(qLower) || (multiWordCliMask ? (multiWordCliMask[cIdx] & 32) !== 0 : snippetLower.includes(qLower)))) exactScore += 18;
+		if (requireExactForCompound && exactScore === 0) continue;
+		if (!has384 && lexicalScore === 0 && exactScore === 0) continue;
+		let denseScore = 0;
+		const cVec64 = chunk.vec64 instanceof Int8Array ? chunk.vec64 : chunk.vec64 ? chunk.vec64 = decodeVec64(chunk.vec64) : void 0;
+		if (has384 && chunk.vec384) denseScore = Math.max(0, cosineSimilarityVec(normalizedOptions.queryVector384, chunk.vec384));
+		else if (queryVec64 && cVec64) denseScore = Math.max(0, cosineSimilarityVec(queryVec64, cVec64));
+		if (has384 && queryVec64 && cVec64) {
+			const svdSim = Math.max(0, cosineSimilarityVec(queryVec64, cVec64));
+			denseScore = .72 * denseScore + .28 * svdSim;
+		}
+		if (lexicalScore <= 0 && exactScore <= 0 && !(has384 && denseScore >= .72)) continue;
+		if (requestedSurface && exactScore === 0) {
+			if (isTabToJumpOrImport) {
+				if (!snippetLower.includes(qLower) && !snippetLower.includes(tabToHyphenated) && (!hasSymbols || !symbolsStr.includes(tabToHyphenated))) continue;
+			}
+			if (isSingleTechnicalIdentifier) {
+				if (!(hasSymbols && symbolsStr.includes(qLower) || titleSearchLower.includes(qLower) || headingSearchLower.includes(qLower) || keywordsStr.includes(qLower) || snippetLower.includes(qLower))) continue;
+			}
+			if (matchedPrimaryCount === 0 && synonymScore < 5.5) continue;
+			if (distinctQueryWordsPrepared) {
+				let matchedDistinctWords = 0;
+				for (let dIdx = 0; dIdx < distinctQueryWordsPrepared.length; dIdx++) {
+					const { dwMask, dwStemMask } = distinctQueryWordsPrepared[dIdx];
+					if ((dwMask[cIdx] & 63) !== 0 || dwStemMask !== null && (dwStemMask[cIdx] & 39) !== 0) matchedDistinctWords++;
+				}
+				if (matchedDistinctWords < requiredDistinctWords) continue;
+				if (distinctQueryWords.length >= 3 && matchedDistinctWords < distinctQueryWords.length && maxPrimaryIdf >= 3.2 && maxMatchedPrimaryIdf < maxPrimaryIdf - 1 && synonymScore < 4.5) continue;
+			}
+		}
+		if (effectivePrimaryLen >= 2 && exactScore === 0 && matchedPrimaryCount <= 1 && synonymScore === 0 && (maxPrimaryIdf >= 3.4 && maxMatchedPrimaryIdf < maxPrimaryIdf - 1 || matchedPrimaryCount === 1 && maxPrimaryIdf >= 2.4 && maxMatchedPrimaryIdf < 2.2)) {
+			if (!isCanonicalDocTitleMatchComputed && !isGenericMetaTitle && canonicalSlugSet !== null) isCanonicalDocTitleMatch = canonicalRawSet.has(rawTitleLower) || canonicalRawSet.has(cleanRawTitleLower) || canonicalTokSet.has(rawTitleFolded) || canonicalTokSet.has(enRawTitleLower) || canonicalTokSet.has(cleanEnRawTitleLower) || topLevelDocsSlug !== "" && (canonicalSlugSet.has(topLevelDocsSlug) || canonicalSlugSet.has(topLevelSlugSingular));
+			if (!isCanonicalDocTitleMatch) continue;
+		}
+		const scoredItem = {
+			chunk,
+			denseScore,
+			lexicalScore,
+			exactScore,
+			surfaceBoost: 0,
+			synonymScore,
+			matchedPrimaryCount,
+			_denseRank: 0,
+			_lexRank: 0,
+			_lexExact: 0,
+			totalScore: 0,
+			matchType: ""
+		};
+		applyChunkSurfaceBoost(scoredItem, norm, surfaceBoostCtx);
+		scoredItem._lexExact = scoredItem.lexicalScore + scoredItem.exactScore;
+		scoredChunks.push(scoredItem);
+	}
+}
+/**
+* Word-start prefix matching helper for live type-ahead (`>= 2` chars).
+*/
+function applyPrefixFallback(candidateChunks, scoredChunks, qLower, versionReleaseProducts, intent, requestedSurface) {
+	const escapedPref = qLower.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+	const wordStartRe = /^\/?[a-z0-9_-]+$/.test(qLower) ? new RegExp(`(?<![a-z0-9])${escapedPref}`) : new RegExp(`(?:^|[\\s/("'-])${escapedPref}`);
+	const existingById = new Map(scoredChunks.map((item) => [item.chunk.id, item]));
+	const hadPreexistingHits = scoredChunks.length > 0;
+	for (let idx = 0; idx < candidateChunks.length; idx++) {
+		const chunk = candidateChunks[idx];
+		if (versionReleaseProducts.size > 0 && chunk.kind === "release-overview") continue;
+		const { rawTitleLower, enRawTitleLower, leafSlug, pathDepth, titleSearchLower, headingSearchLower, keywordsStr, symbolsStr, hasSymbols, isRootChunk } = chunk._norm || (chunk._norm = computeChunkNorm(chunk));
+		let prefixLex = 0;
+		let prefixBoost = 0;
+		const startsTitle = rawTitleLower.startsWith(qLower) || enRawTitleLower.startsWith(qLower);
+		const startsSlug = leafSlug.startsWith(qLower);
+		const matchesTitleWord = wordStartRe.test(titleSearchLower);
+		if (hadPreexistingHits) {
+			if (!isRootChunk || !startsTitle && !startsSlug && !matchesTitleWord) continue;
+		}
+		const matchesHeadingWord = wordStartRe.test(headingSearchLower);
+		const matchesSymbol = hasSymbols && wordStartRe.test(symbolsStr);
+		const matchesKeyword = wordStartRe.test(keywordsStr);
+		if (startsTitle) {
+			prefixLex += 14;
+			prefixBoost += isRootChunk ? 16 : 6;
+		} else if (matchesTitleWord) {
+			prefixLex += 11;
+			prefixBoost += isRootChunk ? 12 : 4;
+		}
+		if (startsSlug) {
+			prefixLex += 10;
+			prefixBoost += isRootChunk ? 10 : 3;
+		}
+		if (matchesHeadingWord) {
+			prefixLex += 8;
+			prefixBoost += isRootChunk ? 6 : 2;
+		}
+		if (matchesSymbol) prefixLex += 7;
+		if (matchesKeyword) prefixLex += 5;
+		if (prefixLex === 0) continue;
+		if (chunk.surface === "blog" && !intent.wantsBlog) prefixBoost -= 8;
+		if (chunk.surface === "sdk" && !intent.wantsSdk && !requestedSurface) prefixBoost -= 10;
+		if (chunk.pageUrl.startsWith("/docs/migration/")) prefixBoost -= 8;
+		if (chunk.pageUrl.startsWith("/use-cases/")) prefixBoost -= 6;
+		if (chunk.pageUrl.startsWith("/docs/") && pathDepth === 2 || chunk.pageUrl === "/pricing/" || chunk.pageUrl === "/download/") prefixBoost += 7;
+		if (chunk.url === chunk.pageUrl) prefixBoost += 4;
+		if (startsSlug && leafSlug.length > 0) prefixBoost += Math.max(0, 2.5 - leafSlug.length * .12);
+		if (qLower.startsWith("rem") && chunk.pageUrl === "/docs/remote-agents/" && chunk.url === chunk.pageUrl) prefixBoost += 8;
+		const prev = existingById.get(chunk.id);
+		if (prev) {
+			prev.lexicalScore += prefixLex;
+			prev._lexExact = prev.lexicalScore + prev.exactScore;
+			prev.surfaceBoost += prefixBoost;
+		} else {
+			const added = {
+				chunk,
+				denseScore: 0,
+				lexicalScore: prefixLex,
+				exactScore: 0,
+				surfaceBoost: prefixBoost,
+				synonymScore: 0,
+				matchedPrimaryCount: 0,
+				_denseRank: 0,
+				_lexRank: 0,
+				_lexExact: prefixLex,
+				totalScore: 0,
+				matchType: ""
+			};
+			scoredChunks.push(added);
+			existingById.set(chunk.id, added);
+		}
+	}
 }
 // src/search/modules/pagefind-fusion.js
 /**

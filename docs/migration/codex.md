@@ -156,6 +156,7 @@ Antigravity 原生探索並載入 `AGENTS.md` 來自您的工作區、上層目�
 - **[從 Claude Code 遷移](/docs/migration/claude-code)**：匯入 Claude Code MCP 伺服器、技能、指令、子代理、 `CLAUDE.md`，以及外掛程式。
 - **[從 Cursor 遷移](/docs/migration/cursor)**：轉換 Cursor `.mdc` 規則與 `mcp.json` 設定。
 - **[從 Gemini CLI 遷移](/docs/cli/gcli-migration)**：匯入 Gemini CLI 擴充功能、技能與 MCP 伺服器。
+- **[從 Jules 遷移](/docs/migration/jules)**：將 Jules 設定指令碼、記憶、環境變數與排程工作匯出至 Antigravity。
 - **[外掛程式](/docs/plugins)**, **[代理技能](/docs/skills)**，與 **[MCP](/docs/mcp)**：管理與擴充您的 Antigravity 設定。
 
 上一個

@@ -8,7 +8,7 @@ Antigravity 應用程式
 
 「選擇您的 Antigravity」章節
 
-Antigravity 透過專為各用途打造的產品介面提供原生代理式協助，具備動態推理控制、多代理協調與企業級安全性。它由 Agent Manager 演進為獨立的桌面指揮中心（Antigravity App）、原生 Android、iOS 與 iPadOS 應用程式（[Antigravity Mobile](/docs/mobile/overview/))，以及網頁 App ([Antigravity Web](https://antigravity.google.com)) 與終端機、編輯器和程式化 SDK 介面並列，Antigravity 同時支援同步的互動式結對程式設計，以及不依賴單一 IDE 的非同步雲端或背景代理工作流程。選取下方任一介面，探索即時介面預覽、核心工作流程和快速入門路徑：
+在以下範圍執行 Gemini 驅動的程式設計代理 **Antigravity 應用程式** （桌面版）， [Antigravity Mobile](/docs/mobile/overview/), [Antigravity Web](https://antigravity.google.com)、Antigravity CLI、IDE 擴充功能與 Python SDK。準備好開始建置了嗎？直接前往 [開始使用](/docs/getting-started/) 或 [驗證](/docs/install/)，或在下方預覽每個介面。
 
 ![Antigravity App 工作區，顯示左側專案側邊欄、附瀏覽器驗證的代理對話、含 Gemini 4 Neon Medium 的訊息框，以及右側顯示 antigravity.google 的內建瀏覽器](/assets/image/docs/getting-started-redesign/app-hero-browser-dark.png?v=41ffc0be)
 
@@ -24,7 +24,7 @@ Antigravity 透過專為各用途打造的產品介面提供原生代理式協�
 
 側邊面板文件
 
-![Antigravity App 工作區，訊息框中顯示 Gemini 4 Neon (Medium)，旁邊是右側 Overview 面板，含 Review、Files、Terminal、Plugins 與 Artifacts](/assets/image/docs/getting-started-redesign/app-side-panel.png?v=a2f33eb0)
+![Antigravity App 工作區，訊息框中顯示 Gemini Neon High，右側為 Overview 面板，含 Review、Files、Terminal、Browser、Plugins 與 Artifacts](/assets/image/docs/getting-started-redesign/app-side-panel.png?v=4efae760)
 
 在統一的 Overview 側邊面板中，檢視 Review 差異、Files、Terminal、Plugins，以及生成的 Walkthrough 或 Implementation Plan 產出物。
 
@@ -34,7 +34,7 @@ Antigravity 透過專為各用途打造的產品介面提供原生代理式協�
 
 產出物指南
 
-![Antigravity App，顯示 Implementation Plan 產出物與建議的程式碼差異，位於對話串旁，並有 Proceed 核准按鈕](/assets/image/docs/getting-started-redesign/app-implementation-plan.png?v=e2db9eff)
+![Antigravity App，顯示 Implementation Plan 產出物與建議的程式碼差異，位於對話串旁，並有 Proceed 核准按鈕](/assets/image/docs/getting-started-redesign/app-implementation-plan.png?v=e50ea2fe)
 
 在點擊 Proceed 前，於結構化實作計畫中審查提議的變更與行內程式碼差異。
 
@@ -123,7 +123,7 @@ Swarm 看板文件
 
 ![Antigravity Web 工作區，顯示左側導覽列、雲端專案選取器、Set up my environment 捷徑，以及訊息框中的 Gemini 4 Neon Medium](/assets/image/docs/getting-started-redesign/web-cloud-workspace.png?v=20bef171)
 
-從任何桌面或行動瀏覽器，在隔離的 Google 管理雲端工作區中啟動 Remote Agents，並具備 Automations、Plugins 與 Gemini 4 模型。
+從任何桌面或行動瀏覽器，在隔離的 Google 管理雲端工作區中啟動 Remote Agents，搭配 Automations、Plugins 與 Gemini 模型。
 
 檢視 UI 區域
 選取要醒目提示的功能
@@ -159,9 +159,9 @@ Swarm 看板文件
 
 開啟網頁應用程式
 
-![Antigravity CLI 工作階段，顯示完整的 Antigravity 像素標誌、即時工具串流、就地 /btw 側邊問題，以及 Gemini 4 Argon 狀態列](/assets/image/docs/getting-started-redesign/cli-interactive-session.png?v=8a0e25b6)
+![Antigravity CLI 工作階段，顯示完整的 Antigravity 像素標誌、即時工具串流、結構化的程式碼庫摘要，以及 Gemini Helium 狀態列](/assets/image/docs/getting-started-redesign/cli-interactive-session.png?v=f7d39b67)
 
-從你的終端機執行端對端任務，具備即時檔案探索、測試輸出，以及非阻擋式 /btw 旁支問題。
+從你的終端機執行端到端任務，具備即時檔案探索、結構化摘要與即時執行模式控制。
 
 檢視 UI 區域
 選取要醒目提示的功能
@@ -283,11 +283,11 @@ SDK 政策
 
 「代理核心功能」章節
 
-每個 Antigravity 介面都執行在共享且高度最佳化的代理框架上，該框架與 Gemini 模型共同訓練，結合了同步的逐回合程式碼編輯與工具執行，以及非同步背景子代理、排程 cron sidecar 與自動化驗證迴圈：
+每個介面都共用同一個與 Gemini 模型共同訓練的代理框架，支援互動式程式設計、背景子代理與自動化驗證：
 
 前沿 Gemini 模型
-Gemini 4
-與 Google DeepMind 共同訓練。以頂尖速度、可設定的推理等級與大型上下文容量，驅動所有本機代理，涵蓋 Gemini 4 Neon、Gemini 4 Carbon、Gemini 4 Argon 與 Gemini 4 Hydrogen。
+Gemini 模型
+與 Google DeepMind 共同訓練。以尖端速度、可設定的推理等級與大型上下文容量，驅動所有本機代理，涵蓋 Gemini Neon、Gemini Carbon、Gemini Helium 與 Gemini Hydrogen。
 
 模型規格
 
@@ -323,7 +323,7 @@ Google 平台整合
 
 「前沿模型與動態推理」章節
 
-Antigravity 運用 Google DeepMind 最前沿的 Gemini 模型，並提供動態推理控制。你可以逐輪調整推理強度，或將長時間執行的任務委派給自主 [代理群組](/docs/swarm):
+Antigravity 使用 Google DeepMind 的尖端 Gemini 模型，並提供動態推理控制。可依每一輪調整推理強度，或將長時間執行的工作委派給自主 [代理群組](/docs/swarm/):
 
 ### 互動式模型與思考層級選擇器
 
@@ -379,20 +379,27 @@ Category Filter Bar
 | [Web UI（agy --hub）](/docs/cli/hub/) |  |  |  |  |  |  |
 | [編輯器擴充功能（VS Code、JetBrains、Android Studio、VS、Zed、Xcode、Eclipse）](/docs/ide/extensions/) |  |  |  |  |  |  |
 | [程式化 Python SDK](/docs/sdk/overview/) |  |  |  |  |  |  |
-| [遠端控制 & 無頭執行](/docs/remote-control/) |  |  |  |  |  |  |
-| [工作區 & Git 工作樹隔離](/docs/projects/) |  |  |  |  |  |  |
+| [遠端控制與 headless 執行](/docs/remote-control/) |  |  |  |  |  |  |
+| [透過 SSH 連線](/docs/ssh/) |  |  |  |  |  |  |
+| [部署並託管 App](/docs/apps/) |  |  |  |  |  |  |
+| [工作區與 Git worktree 隔離](/docs/projects/) |  |  |  |  |  |  |
+| [語音模式與聽寫](/docs/voice-mode/) |  |  |  |  |  |  |
 | [代理群集 (/swarm)](/docs/swarm/) |  |  |  |  |  |  |
 | [團隊合作編排（/teamwork）](/docs/teamwork/) |  |  |  |  |  |  |
 | [深度推理模式（/boost）](/docs/boost/) |  |  |  |  |  |  |
-| [互動式視覺產出物 & 差異](/docs/artifacts/) |  |  |  |  |  |  |
-| [沙箱化 Chromium 瀏覽器自動化](/docs/browser/) |  |  |  |  |  |  |
-| [自訂技能（SKILL.md） & 規則檔案](/docs/skills/) |  |  |  |  |  |  |
+| [互動式視覺產出物與差異](/docs/artifacts/) |  |  |  |  |  |  |
+| [瀏覽器自動化（/browser 與內建瀏覽器）](/docs/browser/) |  |  |  |  |  |  |
+| [自訂技能 (SKILL.md) 與規則檔](/docs/skills/) |  |  |  |  |  |  |
 | [Model Context Protocol (MCP) 用戶端](/docs/mcp/) |  |  |  |  |  |  |
-| [排程任務 & cron 側車](/docs/sidecars/) |  |  |  |  |  |  |
-| [企業 SSO & BYOID（Workforce Identity）](/docs/enterprise/) |  |  |  |  |  |  |
-| [區域資料落地（US & EU）](/docs/enterprise/) |  |  |  |  |  |  |
-| [VPC Service Controls (VPC-SC)](/docs/enterprise/) |  |  |  |  |  |  |
-| [要求、回應 & 遙測記錄](/docs/enterprise/) |  |  |  |  |  |  |
+| [外掛程式與市集](/docs/plugins/) |  |  |  |  |  |  |
+| [MCP Apps（互動式 UI）](/docs/mcp-apps/) |  |  |  |  |  |  |
+| [生命週期掛鉤](/docs/hooks/) |  |  |  |  |  |  |
+| [排程自動化（/automation）](/docs/commands/automation/) |  |  |  |  |  |  |
+| [背景 Sidecar](/docs/sidecars/) |  |  |  |  |  |  |
+| [企業 SSO 與 BYOID（Workforce Identity）](/docs/business/authentication/) |  |  |  |  |  |  |
+| [區域資料駐留（US 與 EU）](/docs/business/networking/) |  |  |  |  |  |  |
+| [VPC Service Controls (VPC-SC)](/docs/business/security/) |  |  |  |  |  |  |
+| [請求、回應與遙測記錄](/docs/business/security/) |  |  |  |  |  |  |
 
 功能會依每個介面的執行目標量身打造。Remote Agents 與 Remote Control 適用於所有個人 Google 帳戶方案，以及在 Antigravity Web 與 Antigravity Mobile（Android、iOS 與 iPadOS）上、經管理員啟用（預設關閉）的符合資格 Gemini Team 方案與 Google Workspace 隨用隨付帳戶。Gemini Enterprise 不支援 Web 或 Mobile。兩者皆支援 /swarm、精選 Marketplace 外掛程式與雲端 Automations（App 與 Web 上的 /automation；需要 Google AI Pro、Google AI Ultra 或符合資格的工作方案），以及 Mobile 上透過 Remote Control 選取 Git worktree。本地 MCP 用戶端設定、本地 cron sidecar 與 /teamwork 適用於本地介面。IDE Ext. 下的 Enterprise 功能適用於 Antigravity IDE 擴充功能（VS Code、Visual Studio、JetBrains、Android Studio、Zed、Xcode 與 Eclipse）。
 功能指南
@@ -409,17 +416,17 @@ Category Filter Bar
 
 概念與指南學習建立 AI 工程基礎 （提示詞、上下文與代理），然後遵循逐步建置指南。
 
-可擴充性延伸撰寫自訂技能（`SKILL.md`），連接 MCP 伺服器，並定義生命週期掛鉤。
+可擴充性延伸撰寫自訂技能（`SKILL.md`），連接 MCP 伺服器與 MCP Apps、安裝外掛程式，並定義生命週期掛鉤。
 
-安全性企業版企業 SSO 與 BYOID、區域資料落地、VPC Service Controls 與 Cloud Logging。
+業務業務Gemini Team 方案、Google Workspace、Gemini Enterprise SSO 與 BYOID、資料落地、VPC Service Controls，以及 Cloud Logging。
 
 生態系與 Google 攜手建置Firebase、Chrome DevTools、Android CLI、Dart 與 Flutter、Science，以及 Data Agent Kit 技能。
 
-規格參考CLI 指令手冊、模型規格、設定結構描述與 API 參考資料。
+規格參考CLI 旗標與指令、斜線指令、模型規格、設定結構描述，以及 Python SDK 參考文件。
 
 ## 依使用案例探索
 
-從設定直接進入 Antigravity App、CLI、IDE 與 SDK 的端到端工程、研究與團隊工作流程。
+從設定直接進入跨 Antigravity App、Mobile、Web、CLI、IDE 與 SDK 的端到端工程、研究與團隊工作流程。
 
 全部 21 個使用案例→
 

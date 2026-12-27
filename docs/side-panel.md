@@ -1,14 +1,14 @@
-側邊面板與總覽面板
+App 面板與分割檢視
 應用程式
 Antigravity 應用程式
 功能
-側邊面板與總覽面板 Antigravity 應用程式功能
+App 面板與分割檢視 Antigravity App 功能
 Antigravity 應用程式
 適用於：
 Antigravity 應用程式
-# 側邊面板與總覽面板
+# App 面板與分割檢視
 
-標題為「側邊面板與總覽面板」的章節
+標題為「App 面板與分割檢視」的區段
 
 在 Antigravity App 中，側邊面板會在對話旁邊 顯示您的工作。產出物、檔案、差異、終端機、子代理對話與網頁各自在自己的分頁中開啟。 **總覽** 面板會列出對話 目前為止產生的內容，讓您一按即可開啟其中任何一項。
 
@@ -18,7 +18,7 @@ Antigravity 應用程式
 
 每個對話都有一個 **總覽** 面板的右上角。在此範例中， 代理規劃並新增了一個 API 端點，因此面板會顯示啟動器 列以及代理建立的兩個產出物：
 
-![Antigravity App 中的一則對話，代理在其中規劃並新增了 GET /v1/bookmarks/ 端點。右上方的總覽面板顯示「審查」、「檔案」、「終端機」與「外掛程式」列，以及列出「導覽」與「實作計畫」的「產出物」區段](/assets/image/docs/side-panel/overview-panel.png)
+![Antigravity App，含一段代理規劃並新增 GET /v1/bookmarks/ 端點的對話。右上方的 Overview 面板顯示 Review、Files、Terminal、Browser 與 Plugins 列，以及列出 Walkthrough 與 Implementation Plan 的 Artifacts 區段](/assets/image/docs/side-panel/overview-panel.png)
 
 如要顯示或隱藏面板，請按一下 **切換總覽面板** 位於對話 右上方，或按下 Cmd+Option+O 於 macOS 或 Ctrl+Alt+O 在 Windows 和 Linux 上。面板預設為 開啟狀態，Antigravity 會記住您每個對話的選擇。
 
@@ -81,7 +81,7 @@ Antigravity 應用程式
 - **審查**, **開啟檔案**, **終端機**，與 **瀏覽器**：開啟「審查」 分頁、搜尋要開啟的檔案、啟動終端機，或開啟瀏覽器分頁。 **開啟檔案** 開啟 **檔案** 以下項目的類別 [命令 選擇區](/docs/search#find-files).
 - 對話的「總覽」區段，例如 **產出物**.
 
-![Antigravity App 的側邊面板，開啟了「導覽」與 bookmarks.js 分頁以及「新分頁」頁面。頁面顯示「搜尋或輸入網址」方塊、「審查」、「開啟檔案」、「終端機」與「瀏覽器」項目，以及包含「導覽」與「實作計畫」的「產出物」區段，位於左側對話旁](/assets/image/docs/side-panel/side-panel-new-tab.png)
+![Antigravity App 的側邊面板，開啟了實作計畫分頁與新分頁頁面。該頁顯示「搜尋或輸入 URL」方塊、「審查」、「開啟檔案」、「終端機」與「瀏覽器」項目，以及含「導覽」與實作計畫的「產出物」區段，左側為對話](/assets/image/docs/side-panel/side-panel-new-tab.png)
 
 ### 管理分頁
 
@@ -113,18 +113,18 @@ Antigravity 應用程式
 
 「鍵盤快速鍵」章節
 
-| 動作 | macOS | Windows 與 Linux |
-| --- | --- | --- |
-| 顯示或隱藏總覽面板 | Cmd+Option+O | Ctrl+Alt+O |
-| 顯示或隱藏側邊面板 | Cmd+Shift+B | Ctrl+Shift+B |
-| 開啟新分頁 | Cmd+T | Ctrl+T |
-| 尋找並開啟檔案 | Cmd+P | Ctrl+P |
-| 關閉目前分頁 | Cmd+W | Ctrl+W |
-| 重新開啟上次關閉的分頁 | Cmd+Shift+T | Ctrl+Shift+T |
-| 下一個或上一個分頁 | Ctrl+Tab 或 Ctrl+Shift+Tab | Ctrl+Tab 或 Ctrl+Shift+Tab |
-| 最大化或還原側邊面板 | Cmd+Shift+M | Ctrl+Shift+M |
-| 向右分割 | Cmd+D | Ctrl+D |
-| 向下分割 | Cmd+Shift+D | Ctrl+Shift+D |
+| 動作 | 快速鍵 |
+| --- | --- |
+| 顯示或隱藏總覽面板 | Cmd + 選項 + OCtrl + Alt + O |
+| 顯示或隱藏側邊面板 | Cmd + Shift + BCtrl + Shift + B |
+| 開啟新分頁 | Cmd + TCtrl + T |
+| 尋找並開啟檔案 | Cmd + PCtrl + P |
+| 關閉目前分頁 | Cmd + WCtrl + W |
+| 重新開啟上次關閉的分頁 | Cmd + Shift + TCtrl + Shift + T |
+| 下一個或上一個分頁 | Ctrl+Tab 或 Ctrl+Shift+Tab |
+| 最大化或還原側邊面板 | Cmd + Shift + MCtrl + Shift + M |
+| 向右分割 | Cmd + DCtrl + D |
+| 向下分割 | Cmd + Shift + DCtrl + Shift + D |
 
 如要查看所有快速鍵，請前往 **設定** > **快速鍵**.
 
@@ -138,9 +138,9 @@ Antigravity 應用程式
 - [MCP Apps](/docs/mcp-apps)：從 MCP 伺服器新增互動式 HTML 檢視、側邊面板分頁與 自訂檔案檢視器。
 
 上一個
-搜尋與指令面板
+Jupyter 筆記本
 
 下一步
-Jupyter 筆記本
+搜尋與指令面板
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

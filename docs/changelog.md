@@ -10,6 +10,8 @@ Antigravity 應用程式
 
 追蹤 Google Antigravity 各介面的新功能、改善與錯誤修正，包括 Antigravity App、Antigravity CLI、Antigravity SDK 與 Antigravity IDE。
 
+/
+
 新版本會逐步推出，可能需要幾天才能送達所有使用者。
 
 ## Antigravity 應用程式

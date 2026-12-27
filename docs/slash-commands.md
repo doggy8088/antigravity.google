@@ -83,7 +83,6 @@ Antigravity IDE
 | 指令 | 其功能 | 適用於 |
 | --- | --- | --- |
 | [`/btw`](/docs/commands/btw) | 在對話的唯讀分支中回答附帶問題，不會打斷代理，也不會加入其記錄。 | App、CLI、IDE 擴充功能 |
-| [`/codesearch`](/docs/cli/commands/codesearch) | 已從 Antigravity CLI 移除；請改為讓代理搜尋你的工作區。 | CLI |
 | [`/voice`](/docs/cli/commands/voice) | 在語音模式中以語音與代理交談，或透過即時逐字稿口述提示詞。 | CLI |
 | [`/generative_ui`](/docs/commands/generative-ui) | 在側邊面板或對話內嵌位置建置互動式小工具，例如圖表、圖解或說明。 | 應用程式 |
 | [`/antigravity-guide`](/docs/commands/antigravity-guide) | 根據官方文件回答有關使用與設定 Antigravity 的問題。 | App、CLI |
@@ -203,7 +202,7 @@ App · CLI · IDE
 說明與工作階段
 
 情境
-`/btw`問一個快速的附帶問題`/codesearch`搜尋工作區程式碼`/voice`啟動語音模式或聽寫`/generative_ui`呈現互動式小工具`/antigravity-guide`詢問 Antigravity 文件`/diff`審查未提交的變更`/compact`摘要對話上下文`/context`檢視上下文視窗使用量`/resume`重新開啟過去的對話`/agents`管理背景代理
+`/btw`問一個快速的附帶問題`/voice`啟動語音模式或聽寫`/generative_ui`呈現互動式小工具`/antigravity-guide`詢問 Antigravity 文件`/diff`審查未提交的變更`/compact`摘要對話上下文`/context`檢視上下文視窗使用量`/resume`重新開啟過去的對話`/agents`管理背景代理
 
 自訂與 CLI
 
@@ -222,9 +221,6 @@ antigravity.google/docs/slash-commands
 - [實作計畫](/docs/implementation-plan)：審查並核准 …的計畫 `/plan` 建立。
 - [規則](/docs/rules) 和 [技能](/docs/skills)：在何處 `/learn` 儲存代理 學到的內容。
 - [外掛程式](/docs/plugins) 和 [市集](/docs/marketplace)：使用…尋找並 安裝擴充功能 `/plugin`.
-
-上一個
-IDE 工作流程
 
 下一步
 CLI 參考資料

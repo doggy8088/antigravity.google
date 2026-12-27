@@ -1,8 +1,8 @@
-計畫
+實作計畫
 應用程式
 Antigravity 應用程式
 功能
-計畫 Antigravity App 功能
+實作計畫 Antigravity App 功能
 Antigravity 應用程式
 IDE 擴充功能
 Antigravity IDE
@@ -20,7 +20,7 @@ Antigravity IDE
 
 ![Antigravity 應用程式，左側為 /plan 要求與代理的回覆，結尾是附有「Proceed」按鈕的實作計畫卡片；右側側邊面板中開啟了新增 GET /v1/bookmarks/ 端點的實作計畫，顯示其目標說明、提議的變更與差異](/assets/image/docs/artifacts/artifact-implementation-plan.png)
 
-代理會在進行完成工作所需的變更之前，請您檢閱實作計畫，無論您的 [產出物審查政策](/docs/artifact-review) 。按一下 **繼續** 在對話中計畫的卡片上，立即繼續執行代理的計畫。
+代理會在進行完成工作所需的變更之前，請您檢閱實作計畫，無論您的 [計畫審查政策](#plan-review-policy) 。按一下 **繼續** 在對話中計畫的卡片上，立即繼續執行代理的計畫。
 
 ![Antigravity 應用程式中代理的回覆，詢問計畫看起來是否合適，其後是附有藍色「Proceed」按鈕及其鍵盤快速鍵的「Implementation Plan」卡片](/assets/image/docs/artifacts/artifact-implementation-plan-proceed.png)
 
@@ -34,7 +34,36 @@ Antigravity IDE
 
 送出審查後，代理會繼續工作，不是迭代實作計畫並要求再次審查，就是開始實作。
 
-![在 Antigravity 應用程式中按一下「Proceed」後的對話，顯示「Proceeded with 2 Comments」、代理對其新增端點與測試的摘要、一張「Walkthrough」卡片，以及一列「3 files changed +38 -0」並附「Review」按鈕](/assets/image/docs/artifacts/artifact-implementation-plan-proceeded.png)
+![在 Antigravity App 中點按「繼續」後的對話，顯示「已依實作計畫繼續」、代理新增的端點與測試摘要，以及側邊面板中開啟的「導覽」卡片與實作計畫](/assets/image/docs/artifacts/artifact-implementation-plan-proceeded.png)
+
+## 計畫檢閱政策
+
+標題為「計畫檢閱政策」的區段
+
+使用下列方式自訂 Antigravity 在實作計畫上暫停的方式 **計畫審查政策** 於 **設定** > **一般** （在 Antigravity App 中）或 `artifactReviewPolicy` 於 `~/.gemini/antigravity-cli/settings.json` （在 Antigravity CLI 中）：
+
+### 要求審查（建議）
+
+「要求審查（建議）」章節
+
+顯示為 **一律詢問** 在「設定」中（`asks-for-review` 在 CLI 中）。代理會停止，並在繼續所提變更前要求你明確核准：
+
+- 當代理產生實作計畫時，它會暫停執行並通知你。
+- 檢閱提議的變更、新增內嵌留言，並在你的工作區中驗證計畫。
+- 核准計畫，讓代理繼續進行。
+
+![Antigravity App 對話中的實作計畫卡片，計畫核准後接著顯示「已依實作計畫執行」](/assets/image/docs/agent/settings-review-policy-manual.png)
+
+### 一律繼續
+
+「一律繼續」章節
+
+顯示為 **一律繼續** 在「設定」中（`always-proceed` 在 CLI 中）。即使有 **一律繼續**，叫用 [`/plan`](/docs/plan) 在修改檔案前一律停止並等待你的核准：
+
+- 如要讓代理在撰寫計畫後繼續執行，請在提示詞中說明。
+- 搭配 **一律繼續**，方案卡片可能不會顯示 **繼續** 按鈕。若要核准計畫，請在訊息框回覆（例如，使用 `proceed`).
+
+![「設定」>「一般」中「Agent Behavior」下的「Plan Review Policy」設定，設為「Always Proceed」](/assets/image/docs/agent/settings-review-policy-proceed.png)
 
 上一個
 總覽

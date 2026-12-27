@@ -18,7 +18,7 @@ Antigravity CLI
 
 將提示詞轉換成即時、可分享的 Web 應用程式——具備專屬 HTTPS 連結、已儲存 資料與 Google 登入——無需設定伺服器或開啟 Google Cloud 主控台。 **Antigravity Apps** 可直接從下列項目發佈網頁應用程式、網站與 API [遠端代理](/docs/remote-agents)，最多可達 **10 個免費即時應用程式** 且符合資格的個人帳戶在 Google AI Pro 或 Google AI Ultra 上無需信用卡。
 
-[預約入口網站](#tab-panel-283)[瀏覽器遊戲](#tab-panel-284)預約入口網站[標題為「預約入口網站」的章節](#sr-tab-1)![Kiln and Clay 陶藝工作室預約 App，顯示工作室主視覺照片、類別與日期篩選、兩張週二課程卡片（含即時剩餘名額），以及「使用 Google 登入」按鈕](/assets/image/docs/apps/apps-example-booking.jpg)*在 Remote Agents 中根據預約入口網站提示詞建置的範例 App，位於 [範例提示詞](#example-prompts).*瀏覽器遊戲[標題為「瀏覽器遊戲」的章節](#sr-tab-2)*在 Remote Agents 中根據軌道彈弓提示詞建置的範例遊戲，位於 [範例提示詞](#example-prompts).*
+[預約入口網站](#tab-panel-289)[瀏覽器遊戲](#tab-panel-290)預約入口網站[標題為「預約入口網站」的章節](#sr-tab-1)![Kiln and Clay 陶藝工作室預約 App，顯示工作室主視覺照片、類別與日期篩選、兩張週二課程卡片（含即時剩餘名額），以及「使用 Google 登入」按鈕](/assets/image/docs/apps/apps-example-booking.jpg)*在 Remote Agents 中根據預約入口網站提示詞建置的範例 App，位於 [範例提示詞](#example-prompts).*瀏覽器遊戲[標題為「瀏覽器遊戲」的章節](#sr-tab-2)*在 Remote Agents 中根據軌道彈弓提示詞建置的範例遊戲，位於 [範例提示詞](#example-prompts).*
 
 不要只停留在靜態預覽，你可以發佈多使用者 App，讓它 持續上線並在多次造訪間儲存變更：
 
@@ -58,7 +58,7 @@ Antigravity CLI
 
 選擇一個類別，並在新對話中從獨立提示詞開始。按一下 **在應用程式中開啟** (然後切換 **這部電腦** 至 **遠端** 傳送前），或 開啟下拉箭頭並選擇 **網頁應用程式** (在行動裝置上, 點按 **在網頁中開啟** 直接）以直接啟動 [遠端代理](/docs/remote-agents) 工作階段 在您的瀏覽器中。因為 `.cloud.run` 子網域在全域範圍內必須唯一， Antigravity 會要求您在對應前先選擇可用的名稱。
 
-[業務](#tab-panel-280)[團隊與群組](#tab-panel-281)[純屬娛樂](#tab-panel-282)業務[標題為「商務」的章節](#sr-tab-3)**小型企業預約入口網站**: 公開排程、Google Sign-In、已儲存的 預約，以及擁有者檢視（在以下位置預覽 **預約入口網站** 分頁）。`Build a class booking web app for a neighborhood ceramics studio with a weekly schedule, category filters, and live open-spot counts, and seed sample classes. Let visitors browse without signing in, sign in with Google to reserve or cancel spots, and give my Google Account as the studio owner a schedule view to manage bookings and class capacity, saving data in Cloud Firestore. Deploy it live to Google Cloud Run and suggest a custom .cloud.run domain to map.`**報價與發票產生器**: 無需登入或資料庫——發布第一個應用程式的最快方式。`Build an interactive quote and invoice builder for freelancers with editable line items, quantities, tax and discount controls, a live formatted preview, and a print-ready layout, with no sign-in or database required. Deploy it live to Google Cloud Run and share the HTTPS URL.`團隊與群組[標題為「團隊與群組」的章節](#sr-tab-4)**客戶意見回饋與產品藍圖看板**: 公開瀏覽、每位使用者一次投票， 以及擁有者管理的狀態欄。`Build a public customer feedback and roadmap board where visitors can browse and filter feature requests, sign in with Google to submit ideas and upvote items once per user, and let the board owner (my Google Account) move requests across Planned, In progress, and Shipped. Store data in Cloud Firestore, deploy it live to Google Cloud Run, and suggest a custom .cloud.run domain to map.`**共用群組旅行規劃器**: 以電子郵件邀請的成員、共用行程、 打包清單與分攤費用。`Build a collaborative group trip planner where I can create a trip and invite friends by Google Account email. After signing in with Google, invited trip members can join, add stops to a day-by-day itinerary, check off a shared packing list, and log and split expenses with calculated running balances. Save data in Cloud Firestore scoped to signed-in trip members, deploy it live to Google Cloud Run, and suggest a custom .cloud.run domain to map.`純屬娛樂[標題為「純屬好玩」的章節](#sr-tab-5)**動畫軌道彈弓遊戲**: 立即遊玩公開排行榜， 或使用 Google 登入以儲存您每關的最佳成績（在以下位置預覽 **瀏覽器遊戲** 分頁）。`Build an animated orbital slingshot puzzle game on HTML5 Canvas where players drag to aim and launch a probe around glowing planets, gravity wells, and drifting asteroids into a target beacon across six handcrafted levels, with a curved trajectory preview, particle trails, and star ratings. Let visitors play right away and view the public leaderboard without signing in, and sign in with Google to save their own best score per level (display name and score only, no email addresses) in Cloud Firestore. Deploy it live to Google Cloud Run and suggest a custom .cloud.run domain to map.`
+[業務](#tab-panel-286)[團隊與群組](#tab-panel-287)[純屬娛樂](#tab-panel-288)業務[標題為「商務」的章節](#sr-tab-3)**小型企業預約入口網站**: 公開排程、Google Sign-In、已儲存的 預約，以及擁有者檢視（在以下位置預覽 **預約入口網站** 分頁）。`Build a class booking web app for a neighborhood ceramics studio with a weekly schedule, category filters, and live open-spot counts, and seed sample classes. Let visitors browse without signing in, sign in with Google to reserve or cancel spots, and give my Google Account as the studio owner a schedule view to manage bookings and class capacity, saving data in Cloud Firestore. Deploy it live to Google Cloud Run and suggest a custom .cloud.run domain to map.`**報價與發票產生器**: 無需登入或資料庫——發布第一個應用程式的最快方式。`Build an interactive quote and invoice builder for freelancers with editable line items, quantities, tax and discount controls, a live formatted preview, and a print-ready layout, with no sign-in or database required. Deploy it live to Google Cloud Run and share the HTTPS URL.`團隊與群組[標題為「團隊與群組」的章節](#sr-tab-4)**客戶意見回饋與產品藍圖看板**: 公開瀏覽、每位使用者一次投票， 以及擁有者管理的狀態欄。`Build a public customer feedback and roadmap board where visitors can browse and filter feature requests, sign in with Google to submit ideas and upvote items once per user, and let the board owner (my Google Account) move requests across Planned, In progress, and Shipped. Store data in Cloud Firestore, deploy it live to Google Cloud Run, and suggest a custom .cloud.run domain to map.`**共用群組旅行規劃器**: 以電子郵件邀請的成員、共用行程、 打包清單與分攤費用。`Build a collaborative group trip planner where I can create a trip and invite friends by Google Account email. After signing in with Google, invited trip members can join, add stops to a day-by-day itinerary, check off a shared packing list, and log and split expenses with calculated running balances. Save data in Cloud Firestore scoped to signed-in trip members, deploy it live to Google Cloud Run, and suggest a custom .cloud.run domain to map.`純屬娛樂[標題為「純屬好玩」的章節](#sr-tab-5)**動畫軌道彈弓遊戲**: 立即遊玩公開排行榜， 或使用 Google 登入以儲存您每關的最佳成績（在以下位置預覽 **瀏覽器遊戲** 分頁）。`Build an animated orbital slingshot puzzle game on HTML5 Canvas where players drag to aim and launch a probe around glowing planets, gravity wells, and drifting asteroids into a target beacon across six handcrafted levels, with a curved trajectory preview, particle trails, and star ratings. Let visitors play right away and view the public leaderboard without signing in, and sign in with Google to save their own best score per level (display name and score only, no email addresses) in Cloud Firestore. Deploy it live to Google Cloud Run and suggest a custom .cloud.run domain to map.`
 
 ---
 
@@ -72,7 +72,7 @@ Antigravity Apps 端到端佈建並管理您的 Google Cloud Run 部署——涵
 
 標題為「層級限制」的章節
 
-符合資格的個人帳戶可獲得一個由 Google 管理的 **No-cost** Starter Tier 專案（跨支援的 Google 工具共用、無固定到期日且無須 信用卡），或者您可以部署至任何現有的付費 Google Cloud 專案：
+符合資格的個人帳戶可獲得一個由 Google 管理的 **免費** Starter Tier 專案（跨支援的 Google 工具共用、無固定到期日且無須 信用卡），或者您可以部署至任何現有的付費 Google Cloud 專案：
 
 | 功能 | 免費 Starter Tier | 標準 Google Cloud 計費 |
 | --- | --- | --- |
@@ -89,13 +89,13 @@ Antigravity Apps 端到端佈建並管理您的 Google Cloud Run 部署——涵
 
 標題為「在 sidecar 中管理即時應用程式」的章節
 
-該 **應用程式** sidecar 已在下列項目中啟用 **Antigravity 應用程式** (`2.38.0+`, 在 一個 **遠端** 對話）並在 [antigravity.google.com](https://antigravity.google.com), 開啟 **應用程式** 在 右側面板中管理部署，無需執行指令。在 **Antigravity Mobile**, **Antigravity CLI**, 或任何工作階段, 若沒有 **應用程式** sidecar，透過聊天管理部署。
+該 **應用程式** sidecar 已在下列項目中啟用 **Antigravity 應用程式** （在 **遠端** 對話）並在 [antigravity.google.com](https://antigravity.google.com), 開啟 **應用程式** 在 右側面板中管理部署，無需執行指令。在 **Antigravity Mobile**, **Antigravity CLI**, 或任何工作階段, 若沒有 **應用程式** sidecar，透過聊天管理部署。
 
 ![Apps sidecar 顯示免費 Starter Tier 專案，其中有三個已部署的 Cloud Run 應用程式、Cloud Run 與已對應的 .cloud.run URL、3/10 免費應用程式配額列，以及「升級」按鈕](/assets/image/docs/apps/apps-sidecar-live.png)
 
 The **應用程式** sidecar 包含下列控制項：
 
-- **專案切換器**: 在作用中的 Google Cloud 專案之間切換（Starter Tier 專案會顯示 **No-cost** 標籤）。
+- **專案切換器**: 在作用中的 Google Cloud 專案之間切換（Starter Tier 專案會顯示 **免費** 標籤）。
 - **服務清單**: 查看即時狀態、編輯顯示 **名稱** 或 `.cloud.run` **URL**, 複製或開啟 HTTPS URL, 並按一下服務的齒輪 圖示以查看 Cloud Run 詳細資料和指標.
 - **配額與主控台**: 追蹤您的 **10 個免費應用程式** 配額，請按一下 **升級** 在 Starter Tier 上（或 **連結帳單** 在未計費的標準專案上）以在 Google Cloud 主控台中完成，無需重新部署，或按一下 **主控台** 在頁尾開啟 Google Cloud 主控台。
 
@@ -154,9 +154,9 @@ The **應用程式** sidecar 包含下列控制項：
 - [Antigravity Mobile](/docs/mobile/overview): 從 Android、iOS 與 iPadOS 建置、監控並部署遠端 應用程式。
 
 上一個
-遠端代理
+視覺螢幕擷取畫面
 
 下一步
-自訂子代理
+Antigravity Mobile 工作流程
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

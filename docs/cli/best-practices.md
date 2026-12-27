@@ -161,7 +161,7 @@ agy -p "Review this git diff and draft a conventional commit message"
 - **[外掛程式與技能](/docs/plugins?tab=cli)**：建立您自己的自訂斜線指令。
 
 上一個
-視覺螢幕擷取畫面
+Agent View
 
 下一步
 提示與互動

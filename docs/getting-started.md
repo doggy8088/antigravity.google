@@ -23,7 +23,7 @@ echo "deb [signed-by=/etc/apt/keyrings/antigravity-repo-key.gpg] https://us-cent
   sudo tee /etc/apt/sources.list.d/antigravity-app.list > /dev/null
 sudo apt update && sudo apt install antigravity-app`[下載 .AppImage (x64)](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.43.1-4643048328658944/linux-x64/Antigravity.AppImage)[下載 .AppImage (ARM64)](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.43.1-4643048328658944/linux-arm/Antigravity.AppImage)具備內建自動更新的通用套件，適用於 Fedora、Arch 與其他 Linux 發行版。`chmod +x Antigravity.AppImage && ./Antigravity.AppImage`[下載 .tar.gz (x64)](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.43.1-4643048328658944/linux-x64/Antigravity.tar.gz)[下載 .tar.gz (ARM64)](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.43.1-4643048328658944/linux-arm/Antigravity.tar.gz)獨立封存檔，手動更新。`tar -xzf Antigravity.tar.gz && ./Antigravity-*/antigravity-app`**需求：** Linux（glibc >= 2.28、glibcxx >= 3.4.25）或 ChromeOS（[設定指南](/docs/getting-started/#chromeos))[在 Google Play 下載](https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity)**需求：** Googlebook OS（已預先安裝於 Googlebooks；請透過 Google Play 更新或重新安裝）Google Antigravity 已預先安裝於 Googlebooks。請開啟 Google Play 安裝更新或重新安裝應用程式。[開啟網頁應用程式](https://antigravity.google.com)[遠端代理指南](/docs/remote-agents/)**需求：** 任何現代桌面或行動瀏覽器 (任何方案的個人 Google 帳戶，或在管理員啟用時，符合資格的 Gemini Team 方案或 Google Workspace 隨用隨付帳戶，適用於雲端 Remote Agents)開啟 [antigravity.google.com](https://antigravity.google.com) 以開始雲端 [遠端代理](/docs/remote-agents/) 無需本機安裝，或連接你的桌面與 CLI 工作階段，透過 [遠端控制](/docs/remote-control/). 在 ChromeOS 上安裝（Chromebook）  開啟 [Linux 開發環境](https://support.google.com/chromebook/answer/9145439) 在 ChromeOS 中 **設定** > **關於 ChromeOS** > **開發人員**、然後開啟 **終端機**.   查看您的架構（`x86_64` 供 **x64**, `aarch64` 供 **ARM64**): `uname -m`   下載相符的 `.deb` 安裝程式（`x64` 或 `ARM64`) 從 [Linux 下載頁面](/download/?os=linux).   移動 `Antigravity.deb` 來自 **下載** 進入 **Linux 檔案** 在 ChromeOS 中 **檔案** 應用程式，然後在以下位置安裝它 **終端機**: `sudo apt install ./Antigravity.deb`   開啟 **Antigravity 應用程式** 來自 **Linux App** 在 ChromeOS 中 **啟動器** (或執行 `antigravity-app` 於 **終端機**).  安裝 `.deb` 處理所需的 Linux 相依性，並新增 `antigravity-app-debian` APT 存放區，讓未來更新隨以下項目送達 `sudo apt update && sudo apt upgrade`.**替代方案（無需本機設定）：** 開啟 [antigravity.google.com](https://antigravity.google.com) 在 Chrome 中——如果受管理的 Chromebook 已停用 Linux，這會很有用。 *(Google Play 應用程式不適用於 Chromebook.)*偏好終端機？請遵循 [CLI 安裝步驟](/docs/getting-started/?tab=cli). 遇到顯示錯誤？請參閱 [ChromeOS 顯示疑難排解](/docs/troubleshooting/#chromeos-display-errors). 從較舊的 Linux 安裝升級  **Debian 與 Ubuntu：** 下載 `.deb` 上方並安裝一次，以透過以下方式開啟自動 APT 更新 `antigravity-app-debian` (乾淨地取代較舊的 Antigravity App `.deb` 安裝並留下 **Antigravity IDE** (`antigravity`) 並排保持原樣; 刪除你舊的 `.tar.gz` 資料夾（如果您之前使用過）： `sudo apt install ./Antigravity.deb`   **Fedora、Arch 與其他 Linux：** 切換至自動更新的 `.AppImage`: `chmod +x Antigravity.AppImage && ./Antigravity.AppImage`
 2. 啟動 **Google Antigravity** 從您的應用程式啟動器或選單（在 Linux 上，尋找 **Antigravity 應用程式** 或執行 `antigravity-app` 在終端機中）。
-3. 登入並選擇您的工作區設定：  **個人 Google 帳戶** (`v2.30.0+`): 透過瀏覽器登入, 選取最能描述你工作的選項 (**軟體工程**, **知識工作**, **資料 & 分析**, **科學**, **設計**，或 **其他**——或按一下 **略過** 供 **軟體工程**), 並確認 **條款 & 資料使用**. **Business、Google Workspace 與 Gemini Enterprise**：按一下 **使用 Google 繼續** （或 **使用企業 SSO (Workforce Identity Federation)**) 在 [登入](/docs/install) 並在以下位置確認你的方案 **選取方案**，或選擇 **使用 Google Cloud 專案 ID**。請參閱 [Google Workspace 帳號](/docs/workspace).
+3. 登入並選擇您的工作區設定：  **個人 Google 帳戶**：透過瀏覽器登入，選取最能描述您工作的選項（**軟體工程**, **知識工作**, **資料 & 分析**, **科學**, **設計**，或 **其他**——或按一下 **略過** 供 **軟體工程**), 並確認 **條款 & 資料使用**. **Business、Google Workspace 與 Gemini Enterprise**：按一下 **使用 Google 繼續** （或 **使用企業 SSO (Workforce Identity Federation)**) 在 [登入](/docs/install) 並在以下位置確認你的方案 **選取方案**，或選擇 **使用 Google Cloud 專案 ID**。請參閱 [Google Workspace 帳號](/docs/workspace).
 
 ![Antigravity App 首次啟動時的角色選擇畫面，詢問「最能描述你工作的是什麼？」，並已選取「知識工作」與「繼續」按鈕](/assets/image/docs/onboarding-role-selection.png)
 
@@ -37,17 +37,17 @@ sudo apt update && sudo apt install antigravity-app`[下載 .AppImage (x64)](htt
 
 1. 安裝 **Google Antigravity** 在 Android 或 iOS 與 iPadOS 上（或在下列位置探索所有行動功能 [Antigravity Mobile](/docs/mobile/overview/)): [產品導覽](/product/antigravity-mobile/)[在 Google Play 下載](https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity)以您的手機掃描AndroidGoogle Play[行動設定指南](/docs/mobile/getting-started/)**需求：** Android 14 或更新版本（手機、摺疊式裝置與平板；個人 Google 帳戶或符合資格的 Google Workspace 帳戶）支援 Android 手機、摺疊裝置與平板（包括 600dp 以上展開的摺疊裝置與平板顯示器上的自適應雙窗格分割檢視）。Google Play 也從同一清單提供 Googlebook 桌面版。[在 App Store 下載](https://apps.apple.com/app/google-antigravity/id6825611661)以您的手機掃描iOS 與 iPadOSApp Store[行動設定指南](/docs/mobile/getting-started/?os=ios)**需求：** iOS 26 或更新版本 / iPadOS 26 或更新版本（iPhone、iPhone Duo 與 iPad；個人 Google 帳戶或符合資格的 Google Workspace 帳戶）適用於 iPhone、iPhone Duo 與 iPad 的原生 SwiftUI 體驗——具備 Face ID / Touch ID 保護的 Remote Control、私密的 Needs you 與 Finished runs 推播提醒，以及 iPad 與展開的 iPhone Duo 上的自適應雙窗格分割檢視。
 2. 開啟 **Google Antigravity**、使用您的個人 Google 帳戶或符合資格的帳戶登入 [Google Workspace](/docs/workspace) 帳戶，並開啟通知，以便分開的 **需要你** 和 **Finished runs** 頻道可以提醒你（預設在鎖定畫面上遮蔽敏感詳細資訊），同時執行在背景繼續： ![iPhone 與 Android Pixel 並排的 Google Antigravity 歡迎畫面，準備使用 Google 帳戶登入](/assets/image/docs/mobile-welcome-ios-android-dec6.jpg)
-3. 選擇您希望如何從行動裝置執行工作階段（或隨時切換）：  **遠端代理（雲端）**: 在隔離的 Google 管理雲端環境中執行，即使您鎖定手機或切換裝置也會持續進展。所有個人 Google 帳戶方案皆可使用（在以下位置享有更高限制與擴展模型 **Google AI Pro** 和 **Google AI Ultra**、含應用程式內 **管理訂閱** 升級），以及符合資格且具備下列項目的 Google Workspace 帳戶 **託管遠端代理** 已啟用（[可用性](/docs/remote-agents#availability)). **Remote Control（已連線機器）**: 與以下配對 **Antigravity 應用程式** `2.11.0+` (`2.40.0+` 工作）， **Antigravity CLI** `1.1.18+` (`1.5.28+` 工作），或 **Googlebook 上的 Antigravity** `2026.11.30+` 與 [遠端控制](/docs/remote-control/?tab=mobile) 已啟用。登入同一個個人帳戶或由管理員啟用的 Google Workspace 帳戶的機器會自動出現（或從以下位置配對 **所有裝置**, QR 掃描器, 或 **設定** > **已連接的機器** / **已連接的機器**), 預設受裝置生物辨識或螢幕鎖定保護.
+3. 選擇您希望如何從行動裝置執行工作階段（或隨時切換）：  **遠端代理（雲端）**: 在隔離的 Google 管理雲端環境中執行，即使您鎖定手機或切換裝置也會持續進展。所有個人 Google 帳戶方案皆可使用（在以下位置享有更高限制與擴展模型 **Google AI Pro** 和 **Google AI Ultra**、含應用程式內 **管理訂閱** 升級），以及符合資格且具備下列項目的 Google Workspace 帳戶 **託管遠端代理** 已啟用（[可用性](/docs/remote-agents#availability)). **Remote Control（已連線機器）**: 與以下配對 **Antigravity 應用程式** (`2.40.0+` 適用於工作帳戶）， **Antigravity CLI** (`1.5.28+` 適用於工作帳戶），或 **Googlebook 上的 Antigravity** 與 [遠端控制](/docs/remote-control/?tab=mobile) 已啟用。登入同一個個人帳戶或由管理員啟用的 Google Workspace 帳戶的機器會自動出現（或從以下位置配對 **所有裝置**, QR 掃描器, 或 **設定** > **已連接的機器** / **已連接的機器**), 預設受裝置生物辨識或螢幕鎖定保護.
 
 1. 開啟 **[antigravity.google.com](https://antigravity.google.com)** 在任何現代桌面或行動瀏覽器中——無需本機安裝： [開啟網頁應用程式](https://antigravity.google.com) **需求：** 任何現代桌面或行動瀏覽器。 [遠端代理](/docs/remote-agents#availability) 雲端工作階段適用於所有個人 Google 帳戶方案（包括 Free）與符合資格的 [Gemini Team 方案](/docs/teams) 或 [Google Workspace pay-as-you-go](/docs/workspace#pay-as-you-go-eligibility) 當管理員啟用時的帳戶（預設關閉）； [遠端控制](/docs/remote-control) 連接至任何本機 Antigravity App 或 CLI 工作階段。
 2. 使用你的 Google 帳戶登入以開啟 Antigravity Web 工作區： ![Antigravity Web 工作區，顯示左側導覽列、雲端專案選取器、Set up my environment 捷徑，以及訊息框中的 Gemini 4 Neon Medium](/assets/image/docs/getting-started-redesign/web-cloud-workspace.webp)
 3. 選擇你想如何從瀏覽器執行工作階段：  **遠端代理（雲端環境）**：立即開始提示詞或建立雲端專案——即使你關閉瀏覽器分頁或切換裝置，工作階段仍會在隔離、由 Google 管理的雲端環境中持續執行。 **Remote Control（已連線機器）**：如果你已經執行桌面版 **Antigravity 應用程式** 或 **Antigravity CLI**，使用執行個體切換器（位於以下項目下方 **設定** 在桌面側邊欄，或行動裝置的頂部列中），以切換 **遠端對話** 以及你已連接的本機機器。在行動裝置上，你也可以將 Web 應用程式安裝至主畫面，以接收推播通知。
 
-1. 安裝 Antigravity CLI（`agy`）二進位檔，使用適用於您作業系統的自動安裝程式： [macOS / Linux / ChromeOS / Googlebook](#tab-panel-366)[Windows (PowerShell)](#tab-panel-367)[Windows (CMD)](#tab-panel-368)`curl -fsSL https://antigravity.google/cli/install.sh | bash`預設二進位檔案位置： `~/.local/bin/agy`. 在 ChromeOS 上，啟用以下項目後，在 Linux Terminal 中執行此指令 [Linux 開發環境](https://support.google.com/chromebook/answer/9145439).`irm https://antigravity.google/cli/install.ps1 | iex`預設二進位檔案位置： `C:\Users\<username>\AppData\Local\agy\bin``curl -fsSL https://antigravity.google/cli/install.cmd -o install.cmd && install.cmd && del install.cmd`預設二進位檔案位置： `C:\Users\<username>\AppData\Local\agy\bin`
+1. 安裝 Antigravity CLI（`agy`）二進位檔，使用適用於您作業系統的自動安裝程式： [macOS / Linux / ChromeOS / Googlebook](#tab-panel-374)[Windows (PowerShell)](#tab-panel-375)[Windows (CMD)](#tab-panel-376)`curl -fsSL https://antigravity.google/cli/install.sh | bash`預設二進位檔案位置： `~/.local/bin/agy`. 在 ChromeOS 上，啟用以下項目後，在 Linux Terminal 中執行此指令 [Linux 開發環境](https://support.google.com/chromebook/answer/9145439).`irm https://antigravity.google/cli/install.ps1 | iex`預設二進位檔案位置： `C:\Users\<username>\AppData\Local\agy\bin``curl -fsSL https://antigravity.google/cli/install.cmd -o install.cmd && install.cmd && del install.cmd`預設二進位檔案位置： `C:\Users\<username>\AppData\Local\agy\bin`
 2. 開啟終端機視窗並驗證安裝： `agy --version`
 3. 在首次啟動時完成互動式終端機設定：  **色彩配置**：選取您的視覺偏好（Dark、Solarized Dark、Solarized Light 或終端機預設）。 **轉譯模式**：選擇 **Alt-Screen** 模式 (full-screen buffer) 或 **內嵌** 模式（終端機紀錄中的循序輸出）。 **工作區信任**：在代理開始檔案索引前，確認您信任該儲存庫目錄。
 
-1. 安裝您偏好編輯器的官方 Google Antigravity 擴充功能，或下載獨立 **Antigravity IDE**: [VS Code](#tab-panel-369)[JetBrains](#tab-panel-370)[Android Studio](#tab-panel-371)[Visual Studio](#tab-panel-372)[Zed](#tab-panel-373)[Xcode](#tab-panel-374)[Eclipse](#tab-panel-375)[Antigravity IDE](#tab-panel-376)[從 VS Code Marketplace 安裝](https://marketplace.visualstudio.com/items?itemName=Google.google-antigravity)**需求：** macOS、Linux 或 Windows 上的 Visual Studio Code 1.90 或更高版本。開啟擴充功能側邊欄（Cmd + Shift + X 於 macOS 或 Ctrl + Shift + X 於 Windows/Linux），搜尋 **Google Antigravity**，並按一下 **安裝**。請參閱 [VS Code 擴充功能指南](/docs/ide/extensions/vscode).**需求：** 任何 IntelliJ 系 IDE（IntelliJ IDEA、PyCharm、WebStorm、GoLand、CLion、Rider）2026.2.1 或更新版本。開啟 **JetBrains AI** > **設定** > **代理**，搜尋 **Antigravity**，並按一下 **安裝**。請參閱 [IntelliJ 架構 IDE 指南](/docs/ide/extensions/jetbrains).**需求：** 包含 [自備代理](https://developer.android.com/studio/releases#bring-your-own-agent) （ACP）支援。開啟 **代理** 工具視窗，按一下面板頂端的代理選取器，然後選擇 **Google Antigravity** （或從以下位置安裝： **設定** > **工具** > **AI** > **代理** 上的 **市集** 分頁）。請參閱 [Android Studio 指南](/docs/ide/extensions/android-studio).[從 Visual Studio Marketplace 下載](https://marketplace.visualstudio.com/items?itemName=Google.GoogleAntigravity)**需求：** Windows 10/11 上的 Visual Studio 2026（版本 17.8 或更高版本）。導覽至 **擴充功能** > **管理擴充功能**，搜尋 **Google Antigravity**，按一下 **下載**，並重新啟動 Visual Studio 以完成 VSIX 安裝。請參閱 [Visual Studio 指南](/docs/ide/extensions/visual-studio).**需求：** macOS 或 Linux 上的 Zed 0.140.0 或更新版本。開啟指令面板（Cmd + Shift + P / Ctrl + Shift + P），執行 `agent: open settings`，並導覽至 **外部代理** > **新增** > **從註冊表安裝** 安裝 **Antigravity**。請參閱 [Zed 指南](/docs/ide/extensions/zed).**需求：** macOS 上的 Xcode 27 beta 6 或更新版本。開啟 **Xcode** > **設定** (Cmd + ,），選取 **智慧** 面板，並按一下 **取得** 旁邊 **Antigravity**。請參閱 [Xcode 指南](/docs/ide/extensions/xcode).[從 Eclipse Marketplace 安裝](https://marketplace.eclipse.org/content/google-antigravity)**需求：** macOS、Linux 或 Windows 上的 Eclipse 2026-06 或更新版本。選取 **說明** > **Eclipse Marketplace…**，搜尋 **Google Antigravity**，按一下 **安裝**，並在提示時重新啟動 Eclipse。請查看 [Eclipse 指南](/docs/ide/extensions/eclipse).[下載 Antigravity IDE](/download#antigravity-ide)**需求：** macOS 12 (Monterey)+、Windows 10 (64 位元)+，或 Linux / ChromeOS（Linux 開發環境）/ Googlebook（glibc >= 2.28、glibcxx >= 3.4.25）。下載獨立版 **Antigravity IDE** 適用於您平台的安裝程式，來自 [antigravity.google/download](/download)。當 macOS 或 Windows 上有新版本時，Antigravity IDE 會在背景下載，並提示您按一下 **重新啟動以更新** （全系統 Windows 安裝會顯示 **安裝更新** ）。在 Linux 上， **有可用的更新** 按鈕會顯示在標題列中，徽章則會顯示在您的帳戶圖示上。請按一下 **有可用的更新** 相關說明：如果您是使用 apt 等套件管理員安裝 Antigravity IDE，請透過系統的更新程序進行更新；如果您是從 tarball 安裝，請自行下載新的 tarball：![Linux 上的 Antigravity IDE 標題列，帳戶圖示上有 1 個徽章，旁邊有「Update Available」按鈕](/assets/image/docs/ide-update-badge-linux.png)**基本導覽（編輯器 & 代理面板）：** 代理會在⋯執行 **代理** 編輯器右側的側邊面板。按下 Cmd + L (Ctrl + L 在 Windows/Linux 上）移至面板。在編輯器中，這也會將選取的行（或目前的行）新增至您的提示詞，作為內容脈絡。按下 Cmd + Shift + L (Ctrl + Shift + L）開始新的對話。若要顯示或隱藏面板，請按一下 **切換代理** 在標題列中：![Antigravity IDE 編輯器，右側開啟代理側邊面板，顯示新對話，模型選擇器中已選取 Gemini 4 Argon Medium](/assets/image/docs/editor-open-agent-manager.png)
+1. 安裝您偏好編輯器的官方 Google Antigravity 擴充功能，或下載獨立 **Antigravity IDE**: [VS Code](#tab-panel-377)[JetBrains](#tab-panel-378)[Android Studio](#tab-panel-379)[Visual Studio](#tab-panel-380)[Zed](#tab-panel-381)[Xcode](#tab-panel-382)[Eclipse](#tab-panel-383)[Antigravity IDE](#tab-panel-384)[從 VS Code Marketplace 安裝](https://marketplace.visualstudio.com/items?itemName=Google.google-antigravity)**需求：** macOS、Linux 或 Windows 上的 Visual Studio Code 1.90 或更高版本。開啟擴充功能側邊欄（Cmd + Shift + X 於 macOS 或 Ctrl + Shift + X 於 Windows/Linux），搜尋 **Google Antigravity**，並按一下 **安裝**。請參閱 [VS Code 擴充功能指南](/docs/ide/extensions/vscode).**需求：** 任何 IntelliJ 系 IDE（IntelliJ IDEA、PyCharm、WebStorm、GoLand、CLion、Rider）2026.2.1 或更新版本。開啟 **JetBrains AI** > **設定** > **代理**，搜尋 **Antigravity**，並按一下 **安裝**。請參閱 [IntelliJ 架構 IDE 指南](/docs/ide/extensions/jetbrains).**需求：** 包含 [自備代理](https://developer.android.com/studio/releases#bring-your-own-agent) （ACP）支援。開啟 **代理** 工具視窗，按一下面板頂端的代理選取器，然後選擇 **Google Antigravity** （或從以下位置安裝： **設定** > **工具** > **AI** > **代理** 上的 **市集** 分頁）。請參閱 [Android Studio 指南](/docs/ide/extensions/android-studio).[從 Visual Studio Marketplace 下載](https://marketplace.visualstudio.com/items?itemName=Google.GoogleAntigravity)**需求：** Windows 10/11 上的 Visual Studio 2026（版本 17.8 或更高版本）。導覽至 **擴充功能** > **管理擴充功能**，搜尋 **Google Antigravity**，按一下 **下載**，並重新啟動 Visual Studio 以完成 VSIX 安裝。請參閱 [Visual Studio 指南](/docs/ide/extensions/visual-studio).**需求：** macOS 或 Linux 上的 Zed 0.140.0 或更新版本。開啟指令面板（Cmd + Shift + P / Ctrl + Shift + P），執行 `agent: open settings`，並導覽至 **外部代理** > **新增** > **從註冊表安裝** 安裝 **Antigravity**。請參閱 [Zed 指南](/docs/ide/extensions/zed).**需求：** macOS 上的 Xcode 27 beta 6 或更新版本。開啟 **Xcode** > **設定** (Cmd + ,），選取 **智慧** 面板，並按一下 **取得** 旁邊 **Antigravity**。請參閱 [Xcode 指南](/docs/ide/extensions/xcode).[從 Eclipse Marketplace 安裝](https://marketplace.eclipse.org/content/google-antigravity)**需求：** macOS、Linux 或 Windows 上的 Eclipse 2026-06 或更新版本。選取 **說明** > **Eclipse Marketplace…**，搜尋 **Google Antigravity**，按一下 **安裝**，並在提示時重新啟動 Eclipse。請查看 [Eclipse 指南](/docs/ide/extensions/eclipse).[下載 Antigravity IDE](/download#antigravity-ide)**需求：** macOS 12 (Monterey)+、Windows 10 (64 位元)+，或 Linux / ChromeOS（Linux 開發環境）/ Googlebook（glibc >= 2.28、glibcxx >= 3.4.25）。下載獨立版 **Antigravity IDE** 適用於您平台的安裝程式，來自 [antigravity.google/download](/download)。當 macOS 或 Windows 上有新版本時，Antigravity IDE 會在背景下載，並提示您按一下 **重新啟動以更新** （全系統 Windows 安裝會顯示 **安裝更新** ）。在 Linux 上， **有可用的更新** 按鈕會顯示在標題列中，徽章則會顯示在您的帳戶圖示上。請按一下 **有可用的更新** 相關說明：如果您是使用 apt 等套件管理員安裝 Antigravity IDE，請透過系統的更新程序進行更新；如果您是從 tarball 安裝，請自行下載新的 tarball：![Linux 上的 Antigravity IDE 標題列，帳戶圖示上有 1 個徽章，旁邊有「Update Available」按鈕](/assets/image/docs/ide-update-badge-linux.png)**基本導覽（編輯器 & 代理面板）：** 代理會在⋯執行 **代理** 編輯器右側的側邊面板。按下 Cmd + L (Ctrl + L 在 Windows/Linux 上）移至面板。在編輯器中，這也會將選取的行（或目前的行）新增至您的提示詞，作為內容脈絡。按下 Cmd + Shift + L (Ctrl + Shift + L）開始新的對話。若要顯示或隱藏面板，請按一下 **切換代理** 在標題列中：![Antigravity IDE 編輯器，右側開啟代理側邊面板，顯示新對話，模型選擇器中已選取 Gemini 4 Argon Medium](/assets/image/docs/editor-open-agent-manager.png)
 2. 使用你的個人 Google 帳戶登入， [Google Workspace 帳戶](/docs/workspace#sign-in-with-a-workspace-account)，或 **Gemini 企業版** 憑證（商務與企業版登入可在 VS Code、Visual Studio、JetBrains、Android Studio、Zed、Xcode 與 Eclipse 的 IDE 擴充功能中使用），在 Antigravity 面板或設定中出現提示時提供。
 
 1. 安裝 `google-antigravity` 從 PyPI 於 Python 3.10 以上虛擬環境中安裝。請一律從 PyPI 安裝，而非直接複製存放區，因為適用於 macOS、Linux 與 Windows 的平台 wheel 已捆綁編譯後的本地執行階段二進位檔： `pip install google-antigravity` 若要使用 Poetry 或 uv，或納入選用的 OpenTelemetry 追蹤相依性： `# Poetry
@@ -86,7 +86,7 @@ Antigravity Web 中的專案會掛載外部 **資源** 直接進入你隔離的�
 2. 按一下 **＋ 新增資源** 連線 **GitHub** 存放區， **Google 雲端硬碟** 檔案，或 **上傳檔案** 從你的裝置（或點擊 **略過** 以空的雲端環境開始）： ![Antigravity Web Create Project 對話框，Add Resource 已開啟，顯示 Google Drive、Upload Files 與 GitHub 連線](/assets/image/docs/getting-started-redesign/web-create-project.webp)
 3. 輸入專案名稱並點擊 **建立**.
 4. *（選用）* 按一下 **設定我的環境** (或執行 `/env-setup`) 以自動設定專案套件、執行階段與 `.agents/environment.json`，或瀏覽 **外掛程式** 在左側邊欄中，以新增 Google Workspace 與 Build with Google 整合： ![Antigravity Web Customizations Marketplace，顯示 Featured Firebase，以及 Google Workspace 與 Build with Google 外掛程式](/assets/image/docs/getting-started-redesign/web-plugins-marketplace.webp)
-5. 在訊息框中輸入你的指令，確認你的模型（例如 **Gemini 4 Neon**) 與權限預設，然後按下 Enter.
+5. 在訊息框中輸入你的指令，確認你的模型（例如 **Gemini Neon**) 與權限預設，然後按下 Enter.
 
 在終端機中導覽至任何程式碼庫目錄並開始工作階段：
 
@@ -133,15 +133,15 @@ config = LocalAgentConfig(
 
 「導覽快速鍵」章節
 
-| 動作 | macOS | Windows / Linux | 描述 |
-| --- | --- | --- | --- |
-| **對話選擇器** | Cmd + K | Ctrl + K | 依標題或全文搜尋過去的對話並切換至其中一個 |
-| **檔案搜尋** | Cmd + P | Ctrl + P | 依名稱在目前專案中搜尋檔案並開啟其中一個 |
-| **指令** | Cmd + Shift + P | Ctrl + Shift + P | 搜尋並執行 App 指令 |
-| **尋找** | Cmd + F | Ctrl + F | 在目前的對話或開啟的檔案中尋找文字 |
-| **聚焦輸入** | Cmd + L | Ctrl + L | 將游標焦點直接移至訊息框 |
-| **新對話** | Cmd + N | Ctrl + N | 開始新的自主代理工作階段 |
-| **上一個或下一個對話** | Option + ↑ / ↓ | Alt + ↑ / ↓ | 移至側邊欄中的上一個或下一個對話 |
+| 動作 | 快速鍵 | 描述 |
+| --- | --- | --- |
+| **對話選擇器** | Cmd + KCtrl + K | 依標題或全文搜尋過去的對話並切換至其中一個 |
+| **檔案搜尋** | Cmd + PCtrl + P | 依名稱在目前專案中搜尋檔案並開啟其中一個 |
+| **指令** | Cmd + Shift + PCtrl + Shift + P | 搜尋並執行 App 指令 |
+| **尋找** | Cmd + FCtrl + F | 在目前的對話或開啟的檔案中尋找文字 |
+| **聚焦輸入** | Cmd + LCtrl + L | 將游標焦點直接移至訊息框 |
+| **新對話** | Cmd + NCtrl + N | 開始新的自主代理工作階段 |
+| **上一個或下一個對話** | 選項 + ↑ / ↓Alt + ↑ / ↓ | 移至側邊欄中的上一個或下一個對話 |
 
 如需搜尋對話、檔案與指令的更多資訊，請參閱 [搜尋與指令面板](/docs/search).
 
@@ -274,7 +274,7 @@ config = LocalAgentConfig(
 
 外掛程式外掛程式市集在 Antigravity Web 中加入 Google Workspace 與 Build with Google 整合。
 
-模型選擇模型比較 Gemini 4 模型、推理等級與方案可用性。
+模型選擇模型比較 Gemini 模型、推理等級與方案可用性。
 
 學習搭配 Antigravity 學習提示詞、脈絡管理，以及可在 CLI 中執行的實作建置指南。
 
@@ -290,7 +290,7 @@ VS CodeVisual Studio Code從 VS Code Marketplace 安裝並設定本機工作區�
 
 JetBrainsIntelliJ 架構 IDE在 IntelliJ IDEA、PyCharm、WebStorm、GoLand 與 Rider 中設定 Antigravity 代理。
 
-企業版企業版治理設定 Gemini Enterprise 登入、IAM 政策與 VPC Service Controls。
+業務商務與企業設定 Gemini Team 方案、Google Workspace、Gemini Enterprise 登入、IAM 政策與 VPC Service Controls。
 
 由此開始SDK 快速入門安裝 google-antigravity，並執行您的第一個單回合、串流或互動式代理。
 
@@ -302,7 +302,7 @@ JetBrainsIntelliJ 架構 IDE在 IntelliJ IDEA、PyCharm、WebStorm、GoLand 與 
 
 ## 依使用案例探索
 
-從設定直接進入 Antigravity App、CLI、IDE 與 SDK 的端到端工程、研究與團隊工作流程。
+從設定直接進入跨 Antigravity App、Mobile、Web、CLI、IDE 與 SDK 的端到端工程、研究與團隊工作流程。
 
 全部 21 個使用案例→
 

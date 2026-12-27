@@ -499,7 +499,7 @@ description: Terraform and infrastructure naming conventions
 | `PreInvocation` | 模型處理使用者回合前 | *（無 — 平坦處理常式陣列）* | 返回 `{"injectSteps": [...]}` 在模型產生之前附加動態上下文。 |
 | `PostInvocation` | 模型完成其回應回合後 | *（無 — 平坦處理常式陣列）* | 返回 `{"injectSteps": [...], "terminationBehavior": "force_continue"}` 用於回合後檢查。 |
 | `PreToolUse` | 工具執行前 | 工具名稱正規表示式 (`"run_command"`, `"edit_file|write_file"`, `"call_mcp_tool|mcp_.*"`) | 返回 `{"decision": "deny", "reason": "..."}` 封鎖， `"ask"` / `"force_ask"` 提示，或 `"overwrite": {...}` 重寫參數。 |
-| `PostToolUse` | 工具完成後 | 工具名稱正規表示式 | 接收工具呼叫與任何錯誤。在 Antigravity App `v2.38.0` 及更新版本與 Antigravity CLI `v1.5.22` 及更新版本中，它也會接收工具輸出（`result`）。回傳 `{}`，或回傳 `{"overwriteResult": "..."}` （App `v2.38.0+`，CLI `v1.5.21+`）以取代代理看到的輸出。 |
+| `PostToolUse` | 工具完成後 | 工具名稱正規表示式 | 接收工具呼叫、工具輸出（`result`），以及任何錯誤。傳回 `{}`，或回傳 `{"overwriteResult": "..."}` 以取代代理所看到的輸出。 |
 | `Stop` | 代理迴圈結束前 | *（無 — 平坦處理常式陣列）* | 返回 `{"decision": "continue", "reason": "..."}` 以防止完成並讓代理持續執行，直到檢查通過，或 `{}` 以允許停止。 |
 
 ### 邊車
@@ -518,8 +518,8 @@ description: Terraform and infrastructure naming conventions
 
 除了原生 Antigravity 外掛程式格式外，Antigravity 也支援 遵循開放 [Agent Plugins 規格](https://agent-plugins.org/specification) (`agent-plugins.org`）的可攜式外掛程式。當你想在多個相容的 AI 程式設計工具之間 散佈單一外掛程式套件，同時將 Antigravity 專屬設定隔離在 `com.google.antigravity` 命名空間中時，請使用此格式。
 
-- **Agent Plugins 1.0.0**：支援於 Antigravity App `v2.29.0` 及更新版本與 Antigravity CLI `v1.5.9` 及更新版本。
-- **Agent Plugins 1.1.0** （新增可攜式 `hooks.json`，包括 `UserPromptSubmit`）：支援於 Antigravity App `v2.39.0` 及更新版本。
+- **Agent Plugins 1.0.0**：支援 Antigravity App 與 Antigravity CLI。
+- **Agent Plugins 1.1.0** （新增可攜式 `hooks.json`，包括 `UserPromptSubmit`）：支援 Antigravity App。
 
 ### 規格 `$schema` URL
 
@@ -802,9 +802,9 @@ agy plugin install my-plugin
 - **[技能](/docs/skills)**, **[MCP](/docs/mcp)**, **[MCP Apps](/docs/mcp-apps)**, **[自訂子代理](/docs/subagents)**, **[規則](/docs/rules)**，與 **[生命週期掛鉤](/docs/hooks)**: 深入了解每個自訂元件.
 
 上一個
-建置 MCP 伺服器
+設定路徑與優先順序
 
 下一步
-權限
+建置 MCP 伺服器
 
 您的下載已開始您如何得知我們？請選一個。這有助於我們接觸更多像您一樣的人。感謝您讓我們知道！

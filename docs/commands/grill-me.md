@@ -32,7 +32,7 @@ The `/grill-me` 指令會要求代理在開始工作之前，先與您敲定這�
 
 類型 `/grill-me` 後面接著您想討論的工作。描述您想要 的成果；訪談會補齊細節。
 
-[Antigravity 應用程式應用程式](#tab-panel-316)[Antigravity CLICLI](#tab-panel-317)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在訊息框中輸入指令：`/grill-me Add per-user rate limiting to the bookmarks API`每個問題都會出現在訊息框上方的卡片中，並將代理的 建議答案列在第一位：![Antigravity App 中的 /grill-me 問題，以卡片形式顯示在訊息方塊上方，詢問要強制執行 API 指南中的哪一項方案上限，建議的答案列在最前面，另有「其他」欄位附「略過」和「提交」按鈕，以及右上角的關閉按鈕](/assets/image/docs/commands/grill-me-app-question.png)選取一個答案，或在以下位置輸入您自己的答案 **其他（請寫下您的答案）**，然後 點選 **提交**. 按一下 **略過** 跳過問題，或按一下關閉按鈕 （**X**）位於卡片右上方，用以取消問卷並停止 代理。訊息框在問題開啟期間仍可使用，因此您可以輸入 後續訊息並按下 Enter 將它排入佇列。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在互動式提示中輸入指令：`/grill-me Add per-user rate limiting to the bookmarks API`每個問題都會在終端機中開啟一個編號的答案清單，並將 代理的建議答案列在第一位：![Antigravity CLI 中的 /grill-me 問題，詢問速率限制應如何在使用者方案之間架構，建議答案列在最前，自填選項列在最後](/assets/image/docs/commands/grill-me-cli-question.png)若要回答問題： 按下 ↑/↓ 反白一個答案，並 Enter 選取它，或按下答案的編號。 選取 **填寫…** 輸入您自己的答案，然後按 Enter 提交它。 按下 Esc 跳過問題。
+[Antigravity 應用程式應用程式](#tab-panel-323)[Antigravity CLICLI](#tab-panel-324)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在訊息框中輸入指令：`/grill-me Add per-user rate limiting to the bookmarks API`每個問題都會出現在訊息框上方的卡片中，並將代理的 建議答案列在第一位：![Antigravity App 中的 /grill-me 問題，以卡片形式顯示在訊息方塊上方，詢問要強制執行 API 指南中的哪一項方案上限，建議的答案列在最前面，另有「其他」欄位附「略過」和「提交」按鈕，以及右上角的關閉按鈕](/assets/image/docs/commands/grill-me-app-question.png)選取一個答案，或在以下位置輸入您自己的答案 **其他（請寫下您的答案）**，然後 點選 **提交**. 按一下 **略過** 跳過問題，或按一下關閉按鈕 （**X**）位於卡片右上方，用以取消問卷並停止 代理。訊息框在問題開啟期間仍可使用，因此您可以輸入 後續訊息並按下 Enter 將它排入佇列。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在互動式提示中輸入指令：`/grill-me Add per-user rate limiting to the bookmarks API`每個問題都會在終端機中開啟一個編號的答案清單，並將 代理的建議答案列在第一位：![Antigravity CLI 中的 /grill-me 問題，詢問速率限制應如何在使用者方案之間架構，建議答案列在最前，自填選項列在最後](/assets/image/docs/commands/grill-me-cli-question.png)若要回答問題： 按下 ↑/↓ 反白一個答案，並 Enter 選取它，或按下答案的編號。 選取 **填寫…** 輸入您自己的答案，然後按 Enter 提交它。 按下 Esc 跳過問題。
 
 若您執行 `/grill-me` 在沒有任務的情況下，代理通常會先探索 工作區，並從詢問您想處理什麼開始。
 
@@ -55,7 +55,7 @@ The `/grill-me` 指令會要求代理在開始工作之前，先與您敲定這�
 /plan /grill-me Add per-user rate limiting to the bookmarks API
 ```
 
-代理會一次問您一個問題進行訪談，然後撰寫一份 [實作計畫](/docs/implementation-plan) 根據您的回答而定。接著，代理 會等待您審查並核准計畫，才會變更任何 程式碼，無論您的 [產出物審查政策](/docs/artifact-review) 。在 Antigravity 應用程式中，按一下 **繼續** 核准它。
+代理會一次問您一個問題進行訪談，然後撰寫一份 [實作計畫](/docs/implementation-plan) 根據您的回答而定。接著，代理 會等待您審查並核准計畫，才會變更任何 程式碼，無論您的 [計畫審查政策](/docs/implementation-plan#plan-review-policy) 。在 Antigravity 應用程式中，按一下 **繼續** 核准它。
 
 ## 何時使用 `/grill-me`
 

@@ -24,7 +24,7 @@ Antigravity SDK
 
 傳遞任何其他類型（包括已具現化的… `BaseModel` 物件，而非 類別）會引發 `ValueError`。原始 `dict` 和 `str` 結構描述必須定義一個 頂層 JSON 物件（`"type": "object"`），後端會於宣告時在 執行階段強制執行 `finish` 工具，而非在以下期間 `LocalAgentConfig` 驗證；將頂層清單或純量值包裝在具名物件 屬性內。
 
-[Pydantic 模型](#tab-panel-510)[JSON Schema 字典](#tab-panel-511)[JSON Schema 字串](#tab-panel-512)Pydantic 模型[標題為「Pydantic 模型」的章節](#sr-tab-1)`import pydantic
+[Pydantic 模型](#tab-panel-526)[JSON Schema 字典](#tab-panel-527)[JSON Schema 字串](#tab-panel-528)Pydantic 模型[標題為「Pydantic 模型」的章節](#sr-tab-1)`import pydantic
 from google.antigravity import Agent, LocalAgentConfig
 
 class ActionItem(pydantic.BaseModel):

@@ -37,7 +37,7 @@ Antigravity IDE
 
 - **任務完成後**：代理會在 `walkthrough.md` 完成實作與驗證任務後建立它。當你以 [`/plan`](/docs/plan)規劃時，在驗證後產生導覽是工作流程的一部分；你也可以在任何多步驟任務後要求代理撰寫一份。
 - **後續工作期間**：當你在同一對話中要求相關的後續編輯或額外檢查時，代理會更新現有的 `walkthrough.md` ，而不是建立第二個導覽檔案。
-- **在哪裡開啟**：點選對話中的 **導覽** 卡片，或選取 **導覽** 下方 **產出物** 於 [總覽面板](/docs/side-panel#the-overview-panel) ，在側邊面板分頁中開啟它。在 Antigravity CLI 中，執行 [`/artifact`](/docs/cli/artifacts) （或按下 Ctrl + R）開啟 `walkthrough.md` ，在終端機產出物檢視器中開啟。
+- **在哪裡開啟**：點選對話中的 **導覽** 卡片，或選取 **導覽** 下方 **產出物** 於 [總覽面板](/docs/side-panel#the-overview-panel) ，在側邊面板分頁中開啟它。在 Antigravity CLI 中，執行 [`/artifact`](/docs/artifacts?tab=cli) （或按下 Ctrl + R）開啟 `walkthrough.md` ，在終端機產出物檢視器中開啟。
 
 ## 螢幕截圖與錄影
 

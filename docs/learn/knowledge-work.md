@@ -22,7 +22,7 @@ Google Antigravity 的用途不只是寫程式。在桌面版 **Antigravity 應�
 
 請確認您使用的是桌面版 **Antigravity 應用程式**。如果您尚未 安裝，請從以下位置下載並登入 [開始使用](/docs/getting-started).
 
-在使用最新版 Antigravity App 的個人 Google 帳戶上（`v2.30.0+`）， 開啟 **知識工作** ，可在設定期間或隨時在「設定」中開啟：
+在 Antigravity App 的個人 Google 帳戶上， 開啟 **知識工作** ，可在設定期間或隨時在「設定」中開啟：
 
 - 首次啟動時，Antigravity 會詢問哪種描述最符合您的工作。選擇 **知識工作**, **科學**, **設計**，或 **其他** 開啟 **知識工作** 版面配置會自動套用。選擇 **知識工作** 還會 在首頁訊息框上方加入三個選用的入門提示詞（分別用於 Google Calendar、Google Drive 與 Google Slides）。點按其中一個會視需要安裝對應的 應用程式連接（在 Antigravity 中稱為 **外掛** ），並填入一則 可直接編輯、但尚未傳送的訊息。
 - 已經登入了嗎？開啟 **設定** ，位於左側邊欄底部（或 按下 Cmd + , 於 macOS， Ctrl + , ，Windows 與 Linux），選擇 **一般** > **介面版面配置**，然後選取 **知識工作**。已開啟與新的對話會立即更新，無須 重新啟動。您也可以在以下位置切換淺色與深色主題： **設定**  **外觀**.
@@ -248,6 +248,8 @@ Read this shared launch brief <paste Google Doc link>, including all open commen
 
 Knowledge Work 指南從雜亂檔案草擬上市簡報使用行內草稿註解與可分享的交接，將一組範例筆記與數字資料夾轉化為精美的執行簡報。
 
+Knowledge Work 指南建置互動式季度回顧中心連接 Google Drive、Sheets 與 Gmail 外掛程式，用 /generative_ui 打造可點按的 4 分頁檢視中心，並用 /learn 儲存團隊規則。
+
 工作流程擴充 Antigravity決定何時內建工具已足夠，何時需要加入技能、已連接應用程式或可分享的外掛程式。
 
 工作流程權限與無人值守執行調整核准層級，並設定對話內提醒（/schedule）或週期性背景工作（/automation）。
@@ -255,7 +257,7 @@ Knowledge Work 指南從雜亂檔案草擬上市簡報使用行內草稿註解�
 工作流程遠端工作透過 Remote Control 從手機查看您的桌面對話，或在 Remote Agents 中使用 Google Drive 執行雲端工作階段。
 
 上一個
-權限與無人值守執行
+溫馨的主街道
 
 下一步
 從雜亂檔案草擬上市簡報
