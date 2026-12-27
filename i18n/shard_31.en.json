@@ -1,0 +1,1370 @@
+[
+ {
+  "id": "s20261106_1400",
+  "en": "if remote agents are available to you):"
+ },
+ {
+  "id": "s20261106_1401",
+  "en": "if the"
+ },
+ {
+  "id": "s20261106_1402",
+  "en": "if the authorization server metadata includes"
+ },
+ {
+  "id": "s20261106_1403",
+  "en": "if the sandbox isn’t available)."
+ },
+ {
+  "id": "s20261106_1404",
+  "en": "if you do not add any resources yet)."
+ },
+ {
+  "id": "s20261106_1405",
+  "en": "in Settings. The agent always halts and requests your explicit approval before proceeding with proposed changes:"
+ },
+ {
+  "id": "s20261106_1406",
+  "en": "in Settings. This setting doesn’t make the agent continue past a plan. When you ask for a plan with"
+ },
+ {
+  "id": "s20261106_1407",
+  "en": "in a terminal on that machine, then retry. Alternatively, use a Gemini API key."
+ },
+ {
+  "id": "s20261106_1408",
+  "en": "in a terminal to confirm that your installed version includes ACP. If it works in the terminal but not in the editor, replace"
+ },
+ {
+  "id": "s20261106_1409",
+  "en": "in an empty message box to start a spoken conversation in which you can do the following:"
+ },
+ {
+  "id": "s20261106_1410",
+  "en": "in any browser."
+ },
+ {
+  "id": "s20261106_1411",
+  "en": "in files that use CRLF line endings, so edits now match whichever line endings the file uses and the lines they insert keep the file's line endings."
+ },
+ {
+  "id": "s20261106_1412",
+  "en": "in that pane’s"
+ },
+ {
+  "id": "s20261106_1413",
+  "en": "in the Agent panel to hand a task to the browser subagent. The subagent drives your own Google Chrome through the Chrome DevTools MCP server, which Antigravity IDE starts with"
+ },
+ {
+  "id": "s20261106_1414",
+  "en": "in the Agent panel. It drives your own Google Chrome through the Chrome DevTools MCP server, so Chrome must already be running with remote debugging turned on. For setup steps, refer to"
+ },
+ {
+  "id": "s20261106_1415",
+  "en": "in the Browser\nActuation Rules, and Antigravity still asks before opening them unless you add\nan allow rule. If your administrator disables the browser subagent, the"
+ },
+ {
+  "id": "s20261106_1416",
+  "en": "in the Command Palette and view title menu when running with older backend CLI builds ("
+ },
+ {
+  "id": "s20261106_1417",
+  "en": "in the browser subagent’s artifacts after the subagent finishes, and the agent lets you know it’s available."
+ },
+ {
+  "id": "s20261106_1418",
+  "en": "in the call bar, or"
+ },
+ {
+  "id": "s20261106_1419",
+  "en": "in the client’s"
+ },
+ {
+  "id": "s20261106_1420",
+  "en": "in the environment that launches your editor."
+ },
+ {
+  "id": "s20261106_1421",
+  "en": "in the floating dock."
+ },
+ {
+  "id": "s20261106_1422",
+  "en": "in the gutter, type your comment, and click"
+ },
+ {
+  "id": "s20261106_1423",
+  "en": "in the left sidebar and select the"
+ },
+ {
+  "id": "s20261106_1424",
+  "en": "in the left sidebar to\nconfigure a project with GitHub repositories, Google Drive files, or\nuploaded files."
+ },
+ {
+  "id": "s20261106_1425",
+  "en": "in the message box, select it from the menu, and describe the task. The subagent drives your own Google Chrome, which must already be running with remote debugging turned on. Chrome doesn’t need to be signed in. For setup steps, refer to the"
+ },
+ {
+  "id": "s20261106_1426",
+  "en": "in the message box."
+ },
+ {
+  "id": "s20261106_1427",
+  "en": "in the prompt box\nand press"
+ },
+ {
+  "id": "s20261106_1428",
+  "en": "in the section header."
+ },
+ {
+  "id": "s20261106_1429",
+  "en": "in the side panel header, choose"
+ },
+ {
+  "id": "s20261106_1430",
+  "en": "in the sidebar, and then click"
+ },
+ {
+  "id": "s20261106_1431",
+  "en": "in the sidebar."
+ },
+ {
+  "id": "s20261106_1432",
+  "en": "in the status bar and select"
+ },
+ {
+  "id": "s20261106_1433",
+  "en": "in the status bar,\nselect"
+ },
+ {
+  "id": "s20261106_1434",
+  "en": "in the status bar:"
+ },
+ {
+  "id": "s20261106_1435",
+  "en": "in the title bar:"
+ },
+ {
+  "id": "s20261106_1436",
+  "en": "in this conversation"
+ },
+ {
+  "id": "s20261106_1437",
+  "en": "in three areas:"
+ },
+ {
+  "id": "s20261106_1438",
+  "en": "in version 2.29.0 and earlier) is available in"
+ },
+ {
+  "id": "s20261106_1439",
+  "en": "in your authorization server metadata ("
+ },
+ {
+  "id": "s20261106_1440",
+  "en": "in your editor’s agent panel."
+ },
+ {
+  "id": "s20261106_1441",
+  "en": "in your terminal, or directly from any web\nbrowser at"
+ },
+ {
+  "id": "s20261106_1442",
+  "en": "in your workspace. Press"
+ },
+ {
+  "id": "s20261106_1443",
+  "en": "inside GNU screen, so copied text now reaches your clipboard and long selections no longer leave stray characters in the terminal."
+ },
+ {
+  "id": "s20261106_1444",
+  "en": "inside the prompt box if you want to switch between"
+ },
+ {
+  "id": "s20261106_1445",
+  "en": "instead of a raw"
+ },
+ {
+  "id": "s20261106_1446",
+  "en": "instead of leaving it hanging, cancelling a prompt no longer also stops the next prompt sent right after it,"
+ },
+ {
+  "id": "s20261106_1447",
+  "en": "instead of your local directory, the"
+ },
+ {
+  "id": "s20261106_1448",
+  "en": "instead). On Linux, an"
+ },
+ {
+  "id": "s20261106_1449",
+  "en": "instead, or export"
+ },
+ {
+  "id": "s20261106_1450",
+  "en": "interactively once to sign in, or pass credentials through the agent’s environment as shown in"
+ },
+ {
+  "id": "s20261106_1451",
+  "en": "is hidden from Shift+Tab and"
+ },
+ {
+  "id": "s20261106_1452",
+  "en": "is on your"
+ },
+ {
+  "id": "s20261106_1453",
+  "en": "is on."
+ },
+ {
+  "id": "s20261106_1454",
+  "en": "is selected by default ("
+ },
+ {
+  "id": "s20261106_1455",
+  "en": "is shown to you without being sent to the model, which also makes a"
+ },
+ {
+  "id": "s20261106_1456",
+  "en": "is. Click"
+ },
+ {
+  "id": "s20261106_1457",
+  "en": "is. In the\nAntigravity App, click"
+ },
+ {
+  "id": "s20261106_1458",
+  "en": "isn’t available)."
+ },
+ {
+  "id": "s20261106_1459",
+  "en": "jump to the previous or next shelf."
+ },
+ {
+  "id": "s20261106_1460",
+  "en": "label appears at the end of the line where Antigravity predicts your next edit, for example after you accept a suggestion."
+ },
+ {
+  "id": "s20261106_1461",
+  "en": "line\nwith the time, and a status row below the prompt shows"
+ },
+ {
+  "id": "s20261106_1462",
+  "en": "line endings and leaving the editor tab marked unsaved."
+ },
+ {
+  "id": "s20261106_1463",
+  "en": "line naming the tasks it terminated, and writes a"
+ },
+ {
+  "id": "s20261106_1464",
+  "en": "line to stderr."
+ },
+ {
+  "id": "s20261106_1465",
+  "en": "line with how long voice mode was on. Voice mode also\nends when you switch to another conversation or quit the CLI."
+ },
+ {
+  "id": "s20261106_1466",
+  "en": "link, the header shows"
+ },
+ {
+  "id": "s20261106_1467",
+  "en": "list to install it without opening its details."
+ },
+ {
+  "id": "s20261106_1468",
+  "en": "list, for example"
+ },
+ {
+  "id": "s20261106_1469",
+  "en": "list. The\ndefault is"
+ },
+ {
+  "id": "s20261106_1470",
+  "en": "main.py after math is renamed to math_lib on lines 1 and 4, with a Tab to Jump label at the end of line 9, where math.e still uses the old name"
+ },
+ {
+  "id": "s20261106_1471",
+  "en": "marker\nwith how long voice mode was on, and a"
+ },
+ {
+  "id": "s20261106_1472",
+  "en": "marker and a"
+ },
+ {
+  "id": "s20261106_1473",
+  "en": "marker with the time."
+ },
+ {
+  "id": "s20261106_1474",
+  "en": "means no limit)"
+ },
+ {
+  "id": "s20261106_1475",
+  "en": "menu no longer offers skills from this machine, and the Remote tab in"
+ },
+ {
+  "id": "s20261106_1476",
+  "en": "mode (and for"
+ },
+ {
+  "id": "s20261106_1477",
+  "en": "mode (default; select"
+ },
+ {
+  "id": "s20261106_1478",
+  "en": "mode and"
+ },
+ {
+  "id": "s20261106_1479",
+  "en": "mode default to"
+ },
+ {
+  "id": "s20261106_1480",
+  "en": "mode enables the terminal sandbox automatically. In other modes, including"
+ },
+ {
+  "id": "s20261106_1481",
+  "en": "mode is active, commands run inside the"
+ },
+ {
+  "id": "s20261106_1482",
+  "en": "mode is active, the terminal sandbox is enabled automatically and\nonly commands that need to run outside the sandbox are evaluated for automatic\napproval."
+ },
+ {
+  "id": "s20261106_1483",
+  "en": "mode is available in Antigravity CLI"
+ },
+ {
+  "id": "s20261106_1484",
+  "en": "mode isn’t available for your account or platform,"
+ },
+ {
+  "id": "s20261106_1485",
+  "en": "mode unless you set another mode with"
+ },
+ {
+  "id": "s20261106_1486",
+  "en": "mode), providing complete line-by-line transparency."
+ },
+ {
+  "id": "s20261106_1487",
+  "en": "mode, actions such as shell commands default to"
+ },
+ {
+  "id": "s20261106_1488",
+  "en": "mode, and does not stop execution on its own unless paired with"
+ },
+ {
+  "id": "s20261106_1489",
+  "en": "mode, enable the sandbox in"
+ },
+ {
+  "id": "s20261106_1490",
+  "en": "mode, prompts you before executing any write operations, Bash commands, or remote network calls."
+ },
+ {
+  "id": "s20261106_1491",
+  "en": "mode, restricts terminal executions to the sandbox containment ring so sandboxed commands run autonomously while commands outside the sandbox prompt for review."
+ },
+ {
+  "id": "s20261106_1492",
+  "en": "mode, setting this to"
+ },
+ {
+  "id": "s20261106_1493",
+  "en": "mode, the agent runs it inside the terminal sandbox automatically). Once finished, press"
+ },
+ {
+  "id": "s20261106_1494",
+  "en": "mode, workspace edits and sandboxed commands run automatically)."
+ },
+ {
+  "id": "s20261106_1495",
+  "en": "mode, workspace file edits and sandboxed or safe, reversible commands run automatically, while risky or irreversible actions still require approval. Any tool action that requires approval it can’t obtain in headless mode is soft-denied: the run continues, exits"
+ },
+ {
+  "id": "s20261106_1496",
+  "en": "mode;"
+ },
+ {
+  "id": "s20261106_1497",
+  "en": "model, click"
+ },
+ {
+  "id": "s20261106_1498",
+  "en": "model, you speak to\nAntigravity the way you’d talk to a teammate on a call: give it a task, steer\nthe work while it runs, and answer permission prompts without clicking."
+ },
+ {
+  "id": "s20261106_1499",
+  "en": "modes)."
+ },
+ {
+  "id": "s20261106_1500",
+  "en": "mount directories from your workstation\nunder"
+ },
+ {
+  "id": "s20261106_1501",
+  "en": "names a remote project by ID or name and otherwise conversations open in your default remote project; in these sessions"
+ },
+ {
+  "id": "s20261106_1502",
+  "en": "naming the tool and how to allow it."
+ },
+ {
+  "id": "s20261106_1503",
+  "en": "next to a plugin\nin the"
+ },
+ {
+  "id": "s20261106_1504",
+  "en": "next to a plugin to authorize your account with OAuth."
+ },
+ {
+  "id": "s20261106_1505",
+  "en": "next to it."
+ },
+ {
+  "id": "s20261106_1506",
+  "en": "notifications no longer arrive after the"
+ },
+ {
+  "id": "s20261106_1507",
+  "en": "on\nWindows and Linux. The shortcut works while you type in the message box, but\nnot while the cursor is in a terminal. While you’re muted, the Antigravity App\nsends silence instead of your microphone’s audio."
+ },
+ {
+  "id": "s20261106_1508",
+  "en": "on\nWindows and Linux. When you close the last tab, the side panel closes too."
+ },
+ {
+  "id": "s20261106_1509",
+  "en": "on Windows\nand Linux. The New Tab page shows the following:"
+ },
+ {
+  "id": "s20261106_1510",
+  "en": "on Windows and\nLinux. The tab reopens at its previous position and scroll point. Press the\nshortcut again to reopen the tab that you closed before it."
+ },
+ {
+  "id": "s20261106_1511",
+  "en": "on Windows and Linux when text is selected,"
+ },
+ {
+  "id": "s20261106_1512",
+  "en": "on Windows and Linux, or click"
+ },
+ {
+  "id": "s20261106_1513",
+  "en": "on Windows and Linux. The panel\nslides over the conversation. To return to the side-by-side view, click"
+ },
+ {
+  "id": "s20261106_1514",
+  "en": "on Windows and Linux. The panel is\nopen by default, and Antigravity remembers your choice for each conversation."
+ },
+ {
+  "id": "s20261106_1515",
+  "en": "on Windows when the sandbox is available. It isn’t currently available for business or enterprise accounts, including"
+ },
+ {
+  "id": "s20261106_1516",
+  "en": "on Windows when the terminal sandbox is available. It isn’t currently available for business or enterprise accounts, including"
+ },
+ {
+  "id": "s20261106_1517",
+  "en": "on Windows),\nor"
+ },
+ {
+  "id": "s20261106_1518",
+  "en": "on Windows), or"
+ },
+ {
+  "id": "s20261106_1519",
+  "en": "on Windows): Antigravity automatically checks commands that need to run outside the sandbox so safe, reversible commands run without prompting, while risky or irreversible commands still pause for your approval (unless covered by a"
+ },
+ {
+  "id": "s20261106_1520",
+  "en": "on Windows/Linux) or click"
+ },
+ {
+  "id": "s20261106_1521",
+  "en": "on Windows/Linux) to move to the panel. From the editor, this also adds the selected lines (or the current line) to your prompt as context. Press"
+ },
+ {
+  "id": "s20261106_1522",
+  "en": "on Windows; requires the terminal sandbox and a personal account."
+ },
+ {
+  "id": "s20261106_1523",
+  "en": "on Windows; requires the terminal sandbox; auto-approves edits, runs commands in the terminal sandbox by default, and automatically checks any command that needs to run outside the sandbox so safe, reversible commands run without prompting while irreversible actions still prompt; not available for business or enterprise accounts; if it isn’t available, the CLI runs in"
+ },
+ {
+  "id": "s20261106_1524",
+  "en": "on Windows; requires the terminal sandbox; not available for business or enterprise accounts; if it isn’t available, the CLI runs in"
+ },
+ {
+  "id": "s20261106_1525",
+  "en": "on a\nmodified"
+ },
+ {
+  "id": "s20261106_1526",
+  "en": "on a turn’s summary of changed files takes you to its changes in the editor."
+ },
+ {
+  "id": "s20261106_1527",
+  "en": "on desktop browsers, or in the top bar on mobile) to switch\nbetween"
+ },
+ {
+  "id": "s20261106_1528",
+  "en": "on in-place line replacements instead of actual line-level insertion and deletion counts."
+ },
+ {
+  "id": "s20261106_1529",
+  "en": "on its own starts, go to"
+ },
+ {
+  "id": "s20261106_1530",
+  "en": "on its own starts:"
+ },
+ {
+  "id": "s20261106_1531",
+  "en": "on macOS) to accept the focused change, or"
+ },
+ {
+  "id": "s20261106_1532",
+  "en": "on macOS) to reject it. In the"
+ },
+ {
+  "id": "s20261106_1533",
+  "en": "on macOS) with a dedicated bottom terminal context-menu group, clickable"
+ },
+ {
+  "id": "s20261106_1534",
+  "en": "on macOS),"
+ },
+ {
+  "id": "s20261106_1535",
+  "en": "on screen. You can\nstill deny it by voice."
+ },
+ {
+  "id": "s20261106_1536",
+  "en": "on the card. The"
+ },
+ {
+  "id": "s20261106_1537",
+  "en": "on the plan’s card in the conversation to immediately continue with the agent’s plan."
+ },
+ {
+  "id": "s20261106_1538",
+  "en": "on your\ndesktop, from the"
+ },
+ {
+  "id": "s20261106_1539",
+  "en": "on your own\ncomputer and set"
+ },
+ {
+  "id": "s20261106_1540",
+  "en": "on your own computer, and start the CLI with"
+ },
+ {
+  "id": "s20261106_1541",
+  "en": "once connected)."
+ },
+ {
+  "id": "s20261106_1542",
+  "en": "open a transcript"
+ },
+ {
+  "id": "s20261106_1543",
+  "en": "opens only remote agent conversations,\nand a session started without it opens only local conversations. To resume a\nlocal conversation, start the CLI without"
+ },
+ {
+  "id": "s20261106_1544",
+  "en": "option under"
+ },
+ {
+  "id": "s20261106_1545",
+  "en": "options. Your"
+ },
+ {
+  "id": "s20261106_1546",
+  "en": "or\na"
+ },
+ {
+  "id": "s20261106_1547",
+  "en": "or\nclick outside it to close it again."
+ },
+ {
+  "id": "s20261106_1548",
+  "en": "or disposable environment."
+ },
+ {
+  "id": "s20261106_1549",
+  "en": "or interactively using"
+ },
+ {
+  "id": "s20261106_1550",
+  "en": "or press"
+ },
+ {
+  "id": "s20261106_1551",
+  "en": "or press the shortcut again."
+ },
+ {
+  "id": "s20261106_1552",
+  "en": "or read your shell’s"
+ },
+ {
+  "id": "s20261106_1553",
+  "en": "overrides). Deny rules\nin your"
+ },
+ {
+  "id": "s20261106_1554",
+  "en": "overrides):"
+ },
+ {
+  "id": "s20261106_1555",
+  "en": "overview bar displaying"
+ },
+ {
+  "id": "s20261106_1556",
+  "en": "page of"
+ },
+ {
+  "id": "s20261106_1557",
+  "en": "pane opens next to the conversation. To copy the whole\ntranscript, click"
+ },
+ {
+  "id": "s20261106_1558",
+  "en": "pane or toggle"
+ },
+ {
+  "id": "s20261106_1559",
+  "en": "panel and select the"
+ },
+ {
+  "id": "s20261106_1560",
+  "en": "panel at its top right. In this example,\nthe agent planned and added an API endpoint, so the panel shows the line counts\nof the change and the two artifacts that the agent created:"
+ },
+ {
+  "id": "s20261106_1561",
+  "en": "panel at the top right of each conversation lists the changes, artifacts, subagents, and links that the conversation produced, so you can open any of them in one click. To work in two conversations at once, split the window."
+ },
+ {
+  "id": "s20261106_1562",
+  "en": "panel lists what the\nconversation has produced so far, so you can open any of it in one click."
+ },
+ {
+  "id": "s20261106_1563",
+  "en": "parameter in the authorization and token requests."
+ },
+ {
+  "id": "s20261106_1564",
+  "en": "pause the turn until you allow or deny the action."
+ },
+ {
+  "id": "s20261106_1565",
+  "en": "permission asks before the agent writes files, runs shell commands, or uses web tools, unless one of your allow rules matches. In"
+ },
+ {
+  "id": "s20261106_1566",
+  "en": "permission rules"
+ },
+ {
+  "id": "s20261106_1567",
+  "en": "pills on fresh terminals, and lossless clipboard preservation when"
+ },
+ {
+  "id": "s20261106_1568",
+  "en": "plots and figures."
+ },
+ {
+  "id": "s20261106_1569",
+  "en": "plugin. If AI Chat asks you to install the plugin, click"
+ },
+ {
+  "id": "s20261106_1570",
+  "en": "policy ("
+ },
+ {
+  "id": "s20261106_1571",
+  "en": "preset, commands outside the sandbox are evaluated automatically so safe, reversible commands proceed while risky or irreversible actions ask for your approval. With the"
+ },
+ {
+  "id": "s20261106_1572",
+  "en": "re-sending a prompt forever when the API's safety filter blocks it, which now ends the turn with a content-filter message, and the"
+ },
+ {
+  "id": "s20261106_1573",
+  "en": "records\naudio from your microphone and streams real-time transcripts directly into\nthe prompt box as you speak."
+ },
+ {
+  "id": "s20261106_1574",
+  "en": "reply for that prompt, and permission requests and question forms now close when they are answered elsewhere or their prompt ends, instead of blocking later prompts or receiving their answers."
+ },
+ {
+  "id": "s20261106_1575",
+  "en": "restoring a session without replaying its history, each session keeping its own model and thinking level, and Google sign-in from a terminal with"
+ },
+ {
+  "id": "s20261106_1576",
+  "en": "reuses the cached credentials."
+ },
+ {
+  "id": "s20261106_1577",
+  "en": "reuses the cached credentials. To authenticate from the editor instead, refer to"
+ },
+ {
+  "id": "s20261106_1578",
+  "en": "review each change"
+ },
+ {
+  "id": "s20261106_1579",
+  "en": "row for the plugin in the Installed tab, and the third-party developer tools notice for partner plugins at the end of the Discover list, in a plugin's details, and after"
+ },
+ {
+  "id": "s20261106_1580",
+  "en": "row,"
+ },
+ {
+  "id": "s20261106_1581",
+  "en": "run exit with a non-zero code."
+ },
+ {
+  "id": "s20261106_1582",
+  "en": "runs all commands without\nrestrictions."
+ },
+ {
+  "id": "s20261106_1583",
+  "en": "runs scripts without asking, and"
+ },
+ {
+  "id": "s20261106_1584",
+  "en": "runs that says why a turn ended early,"
+ },
+ {
+  "id": "s20261106_1585",
+  "en": "runs the CLI as an Agent Client Protocol (ACP) server over stdio, so editors can use it as their agent, with images and embedded file context in prompts, steering a running turn by sending another prompt,"
+ },
+ {
+  "id": "s20261106_1586",
+  "en": "runs the CLI in"
+ },
+ {
+  "id": "s20261106_1587",
+  "en": "runs without"
+ },
+ {
+  "id": "s20261106_1588",
+  "en": "save conflicts and dirty editor tab indicators when staging inline diff reviews with Auto Save ("
+ },
+ {
+  "id": "s20261106_1589",
+  "en": "screen for each server that opens its sign-in page ("
+ },
+ {
+  "id": "s20261106_1590",
+  "en": "script.js in the editor with the agent&#x27;s changes highlighted inline, each with Accept and Reject, and a comment for the agent being added to the AUTO_ADVANCE_MS line"
+ },
+ {
+  "id": "s20261106_1591",
+  "en": "search mode bringing back prompt text that"
+ },
+ {
+  "id": "s20261106_1592",
+  "en": "section for two more controls:"
+ },
+ {
+  "id": "s20261106_1593",
+  "en": "section of the"
+ },
+ {
+  "id": "s20261106_1594",
+  "en": "section of the conversation overview, to open its conversation in the side panel. Each screenshot is a step labeled with a short summary of what the subagent captured. Expand the step to see the tool’s arguments, its result, and a thumbnail of the screenshot."
+ },
+ {
+  "id": "s20261106_1595",
+  "en": "section of the settings shows a notice instead of the\nrules."
+ },
+ {
+  "id": "s20261106_1596",
+  "en": "section, click"
+ },
+ {
+  "id": "s20261106_1597",
+  "en": "section, do any of the following:"
+ },
+ {
+  "id": "s20261106_1598",
+  "en": "serves the following metadata:"
+ },
+ {
+  "id": "s20261106_1599",
+  "en": "session bugs: closing, reloading, or resuming a session while a prompt runs now ends that prompt as"
+ },
+ {
+  "id": "s20261106_1600",
+  "en": "session modes,"
+ },
+ {
+  "id": "s20261106_1601",
+  "en": "session, or run"
+ },
+ {
+  "id": "s20261106_1602",
+  "en": "session. If no credentials are available, requests fail with the error"
+ },
+ {
+  "id": "s20261106_1603",
+  "en": "sessions from"
+ },
+ {
+  "id": "s20261106_1604",
+  "en": "sessions or in conversations that run\nin the cloud."
+ },
+ {
+  "id": "s20261106_1605",
+  "en": "set. For details, see"
+ },
+ {
+  "id": "s20261106_1606",
+  "en": "sets the URLs the subagent is allowed or denied."
+ },
+ {
+  "id": "s20261106_1607",
+  "en": "setting (enabled by default) under"
+ },
+ {
+  "id": "s20261106_1608",
+  "en": "settings tab, and status bar until reload."
+ },
+ {
+  "id": "s20261106_1609",
+  "en": "setup:"
+ },
+ {
+  "id": "s20261106_1610",
+  "en": "shell or"
+ },
+ {
+  "id": "s20261106_1611",
+  "en": "shows the conversation's own permission preset when it has one."
+ },
+ {
+  "id": "s20261106_1612",
+  "en": "side panel in the editor to work directly with the agent. From the panel header, you can start a new conversation, open the sidebar to switch between your conversations, and search across conversations. In the prompt input, type"
+ },
+ {
+  "id": "s20261106_1613",
+  "en": "side panel on the right side of the editor. Press"
+ },
+ {
+  "id": "s20261106_1614",
+  "en": "side panel shows the agent’s work for each turn (expand"
+ },
+ {
+  "id": "s20261106_1615",
+  "en": "side questions to be able to call tools, such as reading files or searching, showing each call live in the"
+ },
+ {
+  "id": "s20261106_1616",
+  "en": "side questions, improves headless background task handling, and fixes several UI, API retry, and plugin upgrade issues."
+ },
+ {
+  "id": "s20261106_1617",
+  "en": "skips), a"
+ },
+ {
+  "id": "s20261106_1618",
+  "en": "slider to a speed from 0.75x to 2x. The button always shows a gauge; the current speed appears in its tooltip and next to the slider. Your choice applies right away and the next time you use voice mode."
+ },
+ {
+  "id": "s20261106_1619",
+  "en": "so that"
+ },
+ {
+  "id": "s20261106_1620",
+  "en": "splits your settings into two tabs. Press"
+ },
+ {
+  "id": "s20261106_1621",
+  "en": "starts an ACP server that talks JSON-RPC over"
+ },
+ {
+  "id": "s20261106_1622",
+  "en": "starts in"
+ },
+ {
+  "id": "s20261106_1623",
+  "en": "still apply: actions that your rules already allow or deny don’t prompt."
+ },
+ {
+  "id": "s20261106_1624",
+  "en": "still takes precedence."
+ },
+ {
+  "id": "s20261106_1625",
+  "en": "stops the turn before the model is called, for example to block a prompt that contains sensitive data, and hooks can now inject an"
+ },
+ {
+  "id": "s20261106_1626",
+  "en": "stream back as diffs, so you can review a change in the editor."
+ },
+ {
+  "id": "s20261106_1627",
+  "en": "stripping trailing newlines or mismatching"
+ },
+ {
+  "id": "s20261106_1628",
+  "en": "subagents on that connection running models two generations older instead of Gemini 4 Argon and Gemini 3.8 Flash."
+ },
+ {
+  "id": "s20261106_1629",
+  "en": "subscribers signed in with a personal Google Account."
+ },
+ {
+  "id": "s20261106_1630",
+  "en": "subscribers who sign in with a personal Google Account, and is rolling out gradually. It isn’t available on the free plan, on Google AI Plus, or for business accounts (Google Workspace or Google Cloud)."
+ },
+ {
+  "id": "s20261106_1631",
+  "en": "suggests files\nfrom the remote agent’s environment."
+ },
+ {
+  "id": "s20261106_1632",
+  "en": "suggests sending a message first"
+ },
+ {
+  "id": "s20261106_1633",
+  "en": "summary once the answer is done, while any tool call that would ask for permission is denied automatically; this fixes side questions failing with an empty-response error when the model wanted to use a tool."
+ },
+ {
+  "id": "s20261106_1634",
+  "en": "tab (under"
+ },
+ {
+  "id": "s20261106_1635",
+  "en": "tab and manage them in the"
+ },
+ {
+  "id": "s20261106_1636",
+  "en": "tab and on tabs that\nplugins add, you can also choose"
+ },
+ {
+  "id": "s20261106_1637",
+  "en": "tab with the changes in your project’s Git repository. The row shows the total lines added and deleted. For details, refer to"
+ },
+ {
+  "id": "s20261106_1638",
+  "en": "tab with your project’s file tree. Click a file to open it, or click"
+ },
+ {
+  "id": "s20261106_1639",
+  "en": "templates, so a sidecar can name paths under the user's home directory in"
+ },
+ {
+  "id": "s20261106_1640",
+  "en": "that Antigravity CLI supports appear in the client’s command menu."
+ },
+ {
+  "id": "s20261106_1641",
+  "en": "that connect your agent to\nexternal tools and services:"
+ },
+ {
+  "id": "s20261106_1642",
+  "en": "that the agent created, such as an implementation plan or a walkthrough. Click one to open it in a tab."
+ },
+ {
+  "id": "s20261106_1643",
+  "en": "that the agent started. Click one to follow its conversation in the side panel."
+ },
+ {
+  "id": "s20261106_1644",
+  "en": "to accept the changes, or press"
+ },
+ {
+  "id": "s20261106_1645",
+  "en": "to add files, folders, and other context, and select between"
+ },
+ {
+  "id": "s20261106_1646",
+  "en": "to attach GitHub repositories, Google\nDrive files, or uploaded files from your computer, and then click"
+ },
+ {
+  "id": "s20261106_1647",
+  "en": "to attach and remove resources. For\ndetails, see"
+ },
+ {
+  "id": "s20261106_1648",
+  "en": "to authorize access."
+ },
+ {
+  "id": "s20261106_1649",
+  "en": "to choose a different path."
+ },
+ {
+  "id": "s20261106_1650",
+  "en": "to choose from your remote\nagent conversations."
+ },
+ {
+  "id": "s20261106_1651",
+  "en": "to confirm and run"
+ },
+ {
+  "id": "s20261106_1652",
+  "en": "to connect\nplugins from the"
+ },
+ {
+  "id": "s20261106_1653",
+  "en": "to connect to local\nAntigravity App or Antigravity CLI instances, use the instance switcher on"
+ },
+ {
+  "id": "s20261106_1654",
+  "en": "to continue with the agent’s plan and your comments, or send a message to give feedback instead of proceeding directly."
+ },
+ {
+  "id": "s20261106_1655",
+  "en": "to create remote projects and attach resources."
+ },
+ {
+  "id": "s20261106_1656",
+  "en": "to create the project."
+ },
+ {
+  "id": "s20261106_1657",
+  "en": "to dismiss them."
+ },
+ {
+  "id": "s20261106_1658",
+  "en": "to display a block message)."
+ },
+ {
+  "id": "s20261106_1659",
+  "en": "to end voice mode."
+ },
+ {
+  "id": "s20261106_1660",
+  "en": "to install the plugin. You can also click"
+ },
+ {
+  "id": "s20261106_1661",
+  "en": "to list the sites that the\nsubagent can open without asking, or must never open. For details, refer to"
+ },
+ {
+  "id": "s20261106_1662",
+  "en": "to manage your global rules, then press"
+ },
+ {
+  "id": "s20261106_1663",
+  "en": "to mention files and other context, type"
+ },
+ {
+  "id": "s20261106_1664",
+  "en": "to offer every model available to your account to every ACP client, where previously only a fixed list of editors were offered models other than Gemini."
+ },
+ {
+  "id": "s20261106_1665",
+  "en": "to open a specific remote project, and run"
+ },
+ {
+  "id": "s20261106_1666",
+  "en": "to open it over the conversation, and press"
+ },
+ {
+  "id": "s20261106_1667",
+  "en": "to open the interactive diff viewer and inspect the changes made in each turn, or press"
+ },
+ {
+  "id": "s20261106_1668",
+  "en": "to resume it."
+ },
+ {
+  "id": "s20261106_1669",
+  "en": "to return to the prompt)."
+ },
+ {
+  "id": "s20261106_1670",
+  "en": "to review agent code changes inline with per-hunk and file-level"
+ },
+ {
+  "id": "s20261106_1671",
+  "en": "to review changes to"
+ },
+ {
+  "id": "s20261106_1672",
+  "en": "to run actions, click"
+ },
+ {
+  "id": "s20261106_1673",
+  "en": "to run as an Agent Client Protocol server for editors,"
+ },
+ {
+  "id": "s20261106_1674",
+  "en": "to search for one."
+ },
+ {
+  "id": "s20261106_1675",
+  "en": "to see the individual steps), its reply, and a summary of the files it changed with a"
+ },
+ {
+  "id": "s20261106_1676",
+  "en": "to see the names of your remote projects."
+ },
+ {
+  "id": "s20261106_1677",
+  "en": "to see the signed-in account."
+ },
+ {
+  "id": "s20261106_1678",
+  "en": "to show the rest. In"
+ },
+ {
+  "id": "s20261106_1679",
+  "en": "to start"
+ },
+ {
+  "id": "s20261106_1680",
+  "en": "to switch between them:"
+ },
+ {
+  "id": "s20261106_1681",
+  "en": "to the absolute path from"
+ },
+ {
+  "id": "s20261106_1682",
+  "en": "to the agent’s"
+ },
+ {
+  "id": "s20261106_1683",
+  "en": "to the installed plugin's directory, and list servers that can't be converted, such as ones using the legacy SSE transport, with a warning instead of reporting them as installed."
+ },
+ {
+  "id": "s20261106_1684",
+  "en": "to wait for background tasks to finish, where they previously stopped them after a hidden 30-minute limit and exited with success; when"
+ },
+ {
+  "id": "s20261106_1685",
+  "en": "toggle in the header to inspect the underlying JSON, or add inline comments on cells to send feedback to the agent."
+ },
+ {
+  "id": "s20261106_1686",
+  "en": "toggle in the side panel header to switch between\nthe rendered notebook cells and the underlying"
+ },
+ {
+  "id": "s20261106_1687",
+  "en": "tool window with"
+ },
+ {
+  "id": "s20261106_1688",
+  "en": "tool window, then pick"
+ },
+ {
+  "id": "s20261106_1689",
+  "en": "tool window, which comes with the"
+ },
+ {
+  "id": "s20261106_1690",
+  "en": "tool window."
+ },
+ {
+  "id": "s20261106_1691",
+  "en": "tools, non-workspace file access, and commands outside"
+ },
+ {
+  "id": "s20261106_1692",
+  "en": "unset or"
+ },
+ {
+  "id": "s20261106_1693",
+  "en": "until the mode indicator in the status bar clears, or set"
+ },
+ {
+  "id": "s20261106_1694",
+  "en": "until the orb is\nselected, and then press"
+ },
+ {
+  "id": "s20261106_1695",
+  "en": "up to 185×"
+ },
+ {
+  "id": "s20261106_1696",
+  "en": "update automatically as the session progresses."
+ },
+ {
+  "id": "s20261106_1697",
+  "en": "uses the credentials you cached with an interactive"
+ },
+ {
+  "id": "s20261106_1698",
+  "en": "v4 notebooks as well as legacy"
+ },
+ {
+  "id": "s20261106_1699",
+  "en": "value must match the MCP server URL) and the first entry in"
+ },
+ {
+  "id": "s20261106_1700",
+  "en": "value): Outside"
+ },
+ {
+  "id": "s20261106_1701",
+  "en": "value): Prompts for approval before running write, shell, or web tools."
+ },
+ {
+  "id": "s20261106_1702",
+  "en": "value): Prompts for your approval before running write,\nbash, web, or MCP tools, unless an allow rule covers the action."
+ },
+ {
+  "id": "s20261106_1703",
+  "en": "variable to plugin"
+ },
+ {
+  "id": "s20261106_1704",
+  "en": "view and disables the"
+ },
+ {
+  "id": "s20261106_1705",
+  "en": "view from the activity bar."
+ },
+ {
+  "id": "s20261106_1706",
+  "en": "voice mode"
+ },
+ {
+  "id": "s20261106_1707",
+  "en": "when no text is selected, and"
+ },
+ {
+  "id": "s20261106_1708",
+  "en": "when notified to review generated artifacts such as implementation plans (press"
+ },
+ {
+  "id": "s20261106_1709",
+  "en": "when prompted to approve the file creation (in"
+ },
+ {
+  "id": "s20261106_1710",
+  "en": "when the run was canceled such as with"
+ },
+ {
+  "id": "s20261106_1711",
+  "en": "when the terminal sandbox is available. It isn’t available for business or enterprise accounts."
+ },
+ {
+  "id": "s20261106_1712",
+  "en": "when unexecuted) next to syntax-highlighted code using the notebook’s language metadata (defaulting to Python)."
+ },
+ {
+  "id": "s20261106_1713",
+  "en": "while voice mode connects. When it’s ready, a chime plays. The\ncall bar at the top of the panel shows whose turn it is and how long voice mode\nhas been on, followed by the"
+ },
+ {
+  "id": "s20261106_1714",
+  "en": "while voice mode is on. You can also ask the agent in voice mode how to change\nyour voice settings."
+ },
+ {
+  "id": "s20261106_1715",
+  "en": "with\nthese steps. When the subagent connects, Chrome asks you to allow remote\ndebugging. Accept the prompt so the subagent can attach to the browser."
+ },
+ {
+  "id": "s20261106_1716",
+  "en": "with a microphone while you talk, and"
+ },
+ {
+  "id": "s20261106_1717",
+  "en": "with a value from 0 to 100."
+ },
+ {
+  "id": "s20261106_1718",
+  "en": "with a value from 0.5 to 3."
+ },
+ {
+  "id": "s20261106_1719",
+  "en": "with an empty prompt while the agent is idle"
+ },
+ {
+  "id": "s20261106_1720",
+  "en": "with an empty prompt while the agent is idle, press"
+ },
+ {
+  "id": "s20261106_1721",
+  "en": "with sound bars the rest of the time."
+ },
+ {
+  "id": "s20261106_1722",
+  "en": "with the absolute path from"
+ },
+ {
+  "id": "s20261106_1723",
+  "en": "with the argument"
+ },
+ {
+  "id": "s20261106_1724",
+  "en": "with the single argument"
+ },
+ {
+  "id": "s20261106_1725",
+  "en": "without prompting, and agents request your explicit permission before running terminal commands outside it. Under the"
+ },
+ {
+  "id": "s20261106_1726",
+  "en": "without prompting, and commands that need to run outside the sandbox are evaluated automatically so only risky or irreversible actions pause for approval."
+ },
+ {
+  "id": "s20261106_1727",
+  "en": "would then run as a command or search."
+ },
+ {
+  "id": "s20261106_1728",
+  "en": "wrapper, expand"
+ },
+ {
+  "id": "s20261106_1729",
+  "en": "yourself) and switching PowerShell's output encoding to UTF-8."
+ },
+ {
+  "id": "s20261106_1730",
+  "en": "zed: open settings file"
+ },
+ {
+  "id": "s20261106_1731",
+  "en": "’s water depth into index"
+ },
+ {
+  "id": "s20261106_1732",
+  "en": "“Couldn’t connect” or “Disconnected”"
+ },
+ {
+  "id": "s20261106_1733",
+  "en": "“Live mode isn’t available in this session.”"
+ },
+ {
+  "id": "s20261106_1734",
+  "en": "“Microphone blocked. Allow mic access.”"
+ },
+ {
+  "id": "s20261106_1735",
+  "en": "“This is an SSH session, so live mode needs your workstation’s mic and\nspeaker.”"
+ },
+ {
+  "id": "s20261106_1736",
+  "en": "“Usage limit reached”"
+ },
+ {
+  "id": "s20261106_1737",
+  "en": "”Keep me posted” or “Update me.”"
+ },
+ {
+  "id": "s20261106_1738",
+  "en": "”Update me less often” or “That’s a bit much.”"
+ },
+ {
+  "id": "s20261106_1739",
+  "en": "”Update me more often” or “Tell me every step.”"
+ },
+ {
+  "id": "s20261106_1740",
+  "en": "”Update me once a minute.”"
+ },
+ {
+  "id": "s20261106_1741",
+  "en": "”Work quietly” or “Just tell me when it’s done.”"
+ }
+]

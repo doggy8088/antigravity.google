@@ -1,0 +1,214 @@
+[
+ {
+  "id": "new_11_0000",
+  "en": "when the model returned a very large reasoning signature with the tool call."
+ },
+ {
+  "id": "new_11_0001",
+  "en": "when the model sent blank artifact details."
+ },
+ {
+  "id": "new_11_0002",
+  "en": "when there is nothing to attach and names the clipboard tool to install, such as"
+ },
+ {
+  "id": "new_11_0003",
+  "en": "when typed with uppercase letters, such as"
+ },
+ {
+  "id": "new_11_0004",
+  "en": "when using pay-as-you-go billing\nor Application Default Credentials)."
+ },
+ {
+  "id": "new_11_0005",
+  "en": "when you connect with a"
+ },
+ {
+  "id": "new_11_0006",
+  "en": "when you sign in.\nYour organization’s Google Cloud administrator must assign you a Gemini\nEnterprise license or the required IAM role. If no licenses appear when you\nsign in, contact your administrator."
+ },
+ {
+  "id": "new_11_0007",
+  "en": "when you use a"
+ },
+ {
+  "id": "new_11_0008",
+  "en": "where >1 TiB TCP KV and >20 TB shuffle baselines are infeasible)."
+ },
+ {
+  "id": "new_11_0009",
+  "en": "while continuing to honor existing"
+ },
+ {
+  "id": "new_11_0010",
+  "en": "while expanding XLA’s scoped"
+ },
+ {
+  "id": "new_11_0011",
+  "en": "while the buttons stay visible."
+ },
+ {
+  "id": "new_11_0012",
+  "en": "while the mode is active:"
+ },
+ {
+  "id": "new_11_0013",
+  "en": "while the terminal sandbox is on."
+ },
+ {
+  "id": "new_11_0014",
+  "en": "while untracked files load in the background, and"
+ },
+ {
+  "id": "new_11_0015",
+  "en": "wildcard certificate that does not match"
+ },
+ {
+  "id": "new_11_0016",
+  "en": "window panes ("
+ },
+ {
+  "id": "new_11_0017",
+  "en": "window right-click context menu (falling back to the trailing 8 KB of pane output when no text is selected) and"
+ },
+ {
+  "id": "new_11_0018",
+  "en": "window showing a non-functional"
+ },
+ {
+  "id": "new_11_0019",
+  "en": "window, adds a"
+ },
+ {
+  "id": "new_11_0020",
+  "en": "with a"
+ },
+ {
+  "id": "new_11_0021",
+  "en": "with a live countdown), instead of a generic working label."
+ },
+ {
+  "id": "new_11_0022",
+  "en": "with environment variable ("
+ },
+ {
+  "id": "new_11_0023",
+  "en": "with missing or invalid frontmatter and warns when"
+ },
+ {
+  "id": "new_11_0024",
+  "en": "with only an image copied, and by dragging image files into the prompt, which attaches them instead of inserting their paths; image paste now also works over SSH with X11 or Wayland forwarding, and the CLI's paste key now says"
+ },
+ {
+  "id": "new_11_0025",
+  "en": "with stricter checks across"
+ },
+ {
+  "id": "new_11_0026",
+  "en": "with the Review pane in the Antigravity App."
+ },
+ {
+  "id": "new_11_0027",
+  "en": "with unsent comments, the"
+ },
+ {
+  "id": "new_11_0028",
+  "en": "with workspace-scoped"
+ },
+ {
+  "id": "new_11_0029",
+  "en": "with your user name from the"
+ },
+ {
+  "id": "new_11_0030",
+  "en": "with ~10% transparent padding, such as"
+ },
+ {
+  "id": "new_11_0031",
+  "en": "without a"
+ },
+ {
+  "id": "new_11_0032",
+  "en": "without a task, the agent typically explores the\nworkspace and starts by asking what you want to work on."
+ },
+ {
+  "id": "new_11_0033",
+  "en": "without frontmatter), and warns on a"
+ },
+ {
+  "id": "new_11_0034",
+  "en": "without frontmatter, and"
+ },
+ {
+  "id": "new_11_0035",
+  "en": "work in both. Antigravity doesn’t expand"
+ },
+ {
+  "id": "new_11_0036",
+  "en": "wrap\nhandlers in"
+ },
+ {
+  "id": "new_11_0037",
+  "en": "wraps event arrays in a named hook object, uses relative script paths ("
+ },
+ {
+  "id": "new_11_0038",
+  "en": "writing color codes into piped or redirected output, ignoring"
+ },
+ {
+  "id": "new_11_0039",
+  "en": "zero floating-point activation residuals"
+ },
+ {
+  "id": "new_11_0040",
+  "en": "— discover, install, and configure Google and partner plugins in the App and CLI."
+ },
+ {
+  "id": "new_11_0041",
+  "en": "— follow the 3-step quickstart,"
+ },
+ {
+  "id": "new_11_0042",
+  "en": "— learn"
+ },
+ {
+  "id": "new_11_0043",
+  "en": "— leaving target host application CPUs idle while TCP key-value server CPUs saturate at 100%."
+ },
+ {
+  "id": "new_11_0044",
+  "en": "—controlling\nhow the agent runs shell commands, accesses files, and uses the"
+ },
+ {
+  "id": "new_11_0045",
+  "en": "—holding dense node feature and accumulator tables entirely on-chip."
+ },
+ {
+  "id": "new_11_0046",
+  "en": "—our structured multi-agent framework—to optimize datacenter memory and rewrite legacy C++ libraries into safe Rust. Today, we are sharing how Google’s Graph Mining and Graph Learning teams used Gemini 4 Argon with Teamwork to solve a different class of internal engineering bottleneck:"
+ },
+ {
+  "id": "new_11_0047",
+  "en": "—which resolves"
+ },
+ {
+  "id": "new_11_0048",
+  "en": "“Ask before sensitive operations.”"
+ },
+ {
+  "id": "new_11_0049",
+  "en": "“Automatically decide if commands run.”"
+ },
+ {
+  "id": "new_11_0050",
+  "en": "“Every command requires approval.”"
+ },
+ {
+  "id": "new_11_0051",
+  "en": "“Run all commands without restrictions.”"
+ },
+ {
+  "id": "new_11_0052",
+  "en": "“Zero-Facade”"
+ }
+]

@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 1,
+    "zh": "Antigravity 存取權會自動包含在每個已指派的 Gemini Enterprise Standard 或 Plus 授權中，並預設開啟——無需另外的 Antigravity 授權。"
+  },
+  {
+    "id": 2,
+    "zh": "Antigravity 會停用前綴比對——並要求"
+  },
+  {
+    "id": 3,
+    "zh": "Antigravity 面板：按一下"
+  },
+  {
+    "id": 4,
+    "zh": "Antigravity 會自動選取您的 Workspace 方案——無需任何操作。"
+  },
+  {
+    "id": 5,
+    "zh": "Antigravity 與 Gemini 共用每週用量配額池（以及在 Gemini Admin Console 中設定的任何單一使用者上限）。隨用隨付授權會依消耗量為每個請求計費。"
+  },
+  {
+    "id": 6,
+    "zh": "任何編輯器工作流程"
+  },
+  {
+    "id": 7,
+    "zh": "任何網頁瀏覽器"
+  },
+  {
+    "id": 8,
+    "zh": "App /"
+  },
+  {
+    "id": 9,
+    "zh": "App Store"
+  },
+  {
+    "id": 10,
+    "zh": "App、行動裝置、CLI 或瀏覽器"
+  },
+  {
+    "id": 11,
+    "zh": "外觀可控制對話步驟的詳細程度、顯示語言、主題、對比度、字體排印，以及內建或自訂主題預設。"
+  },
+  {
+    "id": 12,
+    "zh": "核准按鍵為固定："
+  },
+  {
+    "id": 13,
+    "zh": "核准"
+  },
+  {
+    "id": 14,
+    "zh": "核准或拒絕待處理的請求："
+  },
+  {
+    "id": 15,
+    "zh": "App 必須監聽"
+  },
+  {
+    "id": 16,
+    "zh": "封存或還原"
+  },
+  {
+    "id": 17,
+    "zh": "封存或還原對話"
+  },
+  {
+    "id": 18,
+    "zh": "已封存"
+  },
+  {
+    "id": 19,
+    "zh": "已封存的對話（預設隱藏；列於"
+  },
+  {
+    "id": 20,
+    "zh": "已封存的對話會從預設清單中隱藏；搜尋"
+  },
+  {
+    "id": 21,
+    "zh": "封存該對話（在本地 CLI 工作階段之間共用，或與 Antigravity App 及網頁版在"
+  },
+  {
+    "id": 22,
+    "zh": "請 Antigravity 建置並部署您的 App，或從一個"
+  },
+  {
+    "id": 23,
+    "zh": "請代理查詢或操作已連接的服務（例如 Firebase、Dart 與 Flutter、Stripe、Datadog、Figma 或 Jira）。內建工具的命名空間為"
+  },
+  {
+    "id": 24,
+    "zh": "連接到您的電腦前，會要求 Face ID、Touch ID 或密碼。"
+  },
+  {
+    "id": 25,
+    "zh": "在「設定」側邊欄底部："
+  },
+  {
+    "id": 26,
+    "zh": "附加到執行中的"
+  },
+  {
+    "id": 27,
+    "zh": "附加最多 10 個檔案或照片（每個最多 8 MiB；支援文字、程式碼、圖片，以及在啟用時的 PDF；不含音訊、影片與封存檔），然後點按"
+  },
+  {
+    "id": 28,
+    "zh": "附加到執行中的共用伺服器，或在沒有伺服器執行時於背景啟動一個。若啟動失敗，則以警告退回獨立模式（除非在一個"
+  },
+  {
+    "id": 29,
+    "zh": "附加到執行中的共用伺服器，或在未啟用時於背景啟動一個（發生錯誤時退回獨立模式）。"
+  },
+  {
+    "id": 30,
+    "zh": "附加到已在執行的共用伺服器。若沒有伺服器在執行，或伺服器無法連線或未通過驗證，則以錯誤結束。"
+  },
+  {
+    "id": 31,
+    "zh": "當共用伺服器已在執行時附加；否則以獨立模式啟動。"
+  },
+  {
+    "id": 32,
+    "zh": "附件"
+  },
+  {
+    "id": 33,
+    "zh": "授權碼"
+  },
+  {
+    "id": 34,
+    "zh": "自動可用性"
+  },
+  {
+    "id": 35,
+    "zh": "自動核准一般"
+  },
+  {
+    "id": 36,
+    "zh": "自動核准工作區編輯、工作區外讀取（"
+  },
+  {
+    "id": 37,
+    "zh": "自動核准工作區檔案編輯與建立；評估 shell 指令是否符合"
+  },
+  {
+    "id": 38,
+    "zh": "自動從下列位置啟動伺服器"
+  },
+  {
+    "id": 39,
+    "zh": "自動檢查更新"
+  },
+  {
+    "id": 40,
+    "zh": "自動語言通知"
+  },
+  {
+    "id": 41,
+    "zh": "遇到阻礙時自動重新規劃"
+  },
+  {
+    "id": 42,
+    "zh": "可用"
+  },
+  {
+    "id": 43,
+    "zh": "可在下列平台使用"
+  },
+  {
+    "id": 44,
+    "zh": "可用於"
+  },
+  {
+    "id": 45,
+    "zh": "可在 macOS、Windows 與 Linux 上使用，無需為下列項目進行任何外部瀏覽器設定"
+  },
+  {
+    "id": 46,
+    "zh": "適用於付費 Google AI Pro 與 Ultra 方案"
+  },
+  {
+    "id": 47,
+    "zh": "適用於符合資格的直接線上團隊與企業（無論是否使用 Google Workspace），位於"
+  },
+  {
+    "id": 48,
+    "zh": "BYOK 指南"
+  },
+  {
+    "id": 49,
+    "zh": "後端與 Google Cloud API"
+  },
+  {
+    "id": 50,
+    "zh": "即使本地機器離線也會執行的背景任務"
+  },
+  {
+    "id": 51,
+    "zh": "餘額與購買項目"
+  },
+  {
+    "id": 52,
+    "zh": "基本方案配額涵蓋"
+  },
+  {
+    "id": 53,
+    "zh": "由於 Remote Control 會管理該程序及其通道，"
+  },
+  {
+    "id": 54,
+    "zh": "由於全螢幕模式會擷取滑鼠事件以進行捲動、調整大小與"
+  },
+  {
+    "id": 55,
+    "zh": "由於版面配置動作會在提示詞\\n或清單看到該按鍵之前執行，CLI 會忽略綁定至一般可列印字元\\n或"
+  },
+  {
+    "id": 56,
+    "zh": "行為與規則"
+  },
+  {
+    "id": 57,
+    "zh": "行為與設定"
+  },
+  {
+    "id": 58,
+    "zh": "孟加拉語"
+  },
+  {
+    "id": 59,
+    "zh": "已封鎖"
+  },
+  {
+    "id": 60,
+    "zh": "預設封鎖"
+  },
+  {
+    "id": 61,
+    "zh": "封鎖超過"
+  },
+  {
+    "id": 62,
+    "zh": "預約入口網站"
+  },
+  {
+    "id": 63,
+    "zh": "Android 與 iOS/iPadOS 行動 App 均可在所有支援 Google Antigravity 的國家與地區使用，但歐洲經濟區（EEA——所有歐盟成員國、冰島、列支敦斯登與挪威）、英國（UK）與瑞士（包括相關地區）除外。在這些地區，Google Antigravity 仍支援桌面版（macOS、Windows、Linux 與 Googlebook）、網頁版、IDE 與 CLI。"
+  },
+  {
+    "id": 64,
+    "zh": "Bright Data 外部文件"
+  },
+  {
+    "id": 65,
+    "zh": "將 Antigravity 代理、計畫與內嵌差異帶入 Visual Studio Code、Visual Studio、JetBrains、Android Studio、Zed、Xcode 與 Eclipse。"
+  },
+  {
+    "id": 66,
+    "zh": "要帶入您自己的程式碼嗎？"
+  },
+  {
+    "id": 67,
+    "zh": "瀏覽"
+  },
+  {
+    "id": 68,
+    "zh": "瀏覽器 JavaScript 執行政策"
+  },
+  {
+    "id": 69,
+    "zh": "瀏覽器操作規則"
+  },
+  {
+    "id": 70,
+    "zh": "瀏覽器文件"
+  },
+  {
+    "id": 71,
+    "zh": "瀏覽器引擎與設定"
+  },
+  {
+    "id": 72,
+    "zh": "瀏覽器遊戲"
+  },
+  {
+    "id": 73,
+    "zh": "瀏覽器設定將內建連結、下載與瀏覽資料控制項，與 Browser Subagent 的 JavaScript 及 URL 操作規則分開。"
+  },
+  {
+    "id": 74,
+    "zh": "由 agy --hub 提供的瀏覽器工作區"
+  },
+  {
+    "id": 75,
+    "zh": "氣泡"
+  },
+  {
+    "id": 76,
+    "zh": "建置能自主讀取檔案、執行指令、編輯程式碼等的 AI 代理。Antigravity SDK 為您提供驅動 Google Antigravity 的相同工具、代理迴圈與上下文管理，並可使用 Python 程式化操作。"
+  },
+  {
+    "id": 77,
+    "zh": "將即時全端網頁 App 建置並發佈至 Google Cloud Run（每個 Google Cloud Starter Tier 專案最多 10 個免費 App，附"
+  },
+  {
+    "id": 78,
+    "zh": "使用 Gemini Interactions API、Decisions API、Live API、Embeddings 與 File Search RAG、Genie 4 互動世界，以及 Gemini API CLI 建置應用程式與 shell 工作流程，包括文字、ima…"
+  },
+  {
+    "id": 79,
+    "zh": "直接從下列位置建置、部署並託管即時全端網頁 App 至 Google Cloud Run"
+  },
+  {
+    "id": 80,
+    "zh": "內建瀏覽器（App，符合資格的帳戶）"
+  },
+  {
+    "id": 81,
+    "zh": "內建瀏覽器與瀏覽器代理"
+  },
+  {
+    "id": 82,
+    "zh": "Antigravity App 中的內建瀏覽器（符合資格的帳戶）"
+  },
+  {
+    "id": 83,
+    "zh": "符合資格 App 帳戶上的內建瀏覽器（個人、Workspace 隨用隨付、Gemini Team、Gemini Enterprise 與 Google Cloud 隨用隨付）。本地 Google Chrome"
+  },
+  {
+    "id": 84,
+    "zh": "內建側邊面板瀏覽器"
+  },
+  {
+    "id": 85,
+    "zh": "內建語音聽寫可在 Antigravity App 與下列平台使用"
+  },
+  {
+    "id": 86,
+    "zh": "Antigravity App 與 CLI 均包含內建語音聽寫。合規記錄會依客戶要求，透過 Google Cloud Support 或您的帳戶團隊逐一啟用。"
+  },
+  {
+    "id": 87,
+    "zh": "Business Orchestrator 詳細資訊"
+  },
+  {
+    "id": 88,
+    "zh": "Business 與 Enterprise"
+  },
+  {
+    "id": 89,
+    "zh": "Business、Google Workspace 與 Gemini Enterprise"
+  },
+  {
+    "id": 90,
+    "zh": "購買 Team Standard"
+  },
+  {
+    "id": 91,
+    "zh": "購買 Team Standard →"
+  },
+  {
+    "id": 92,
+    "zh": "預設情況下，一個裸的"
+  },
+  {
+    "id": 93,
+    "zh": "CLI API 金鑰指南"
+  },
+  {
+    "id": 94,
+    "zh": "CLI App 資料、對話與記錄"
+  },
+  {
+    "id": 95,
+    "zh": "CLI 指令參考"
+  },
+  {
+    "id": 96,
+    "zh": "CLI 指令與旗標"
+  },
+  {
+    "id": 97,
+    "zh": "CLI 安裝步驟"
+  },
+  {
+    "id": 98,
+    "zh": "CLI 安裝一開始為停用狀態，直到設定必要的變數為止。在下列位置開啟外掛程式"
+  },
+  {
+    "id": 99,
+    "zh": "CLI 或 Chrome"
+  },
+  {
+    "id": 100,
+    "zh": "CLI）會直接執行該模型，無需交接。"
+  },
+  {
+    "id": 101,
+    "zh": "CLI）。"
+  },
+  {
+    "id": 102,
+    "zh": "找不到 App 或無法連接 Google Cloud"
+  },
+  {
+    "id": 103,
+    "zh": "功能會依每個介面的執行目標量身打造。Remote Agents 與 Remote Control 適用於所有個人 Google 帳戶方案，以及在 Antigravity Web 與 Antigravity Mobile（Android、iOS 與 iPadOS）上、經管理員啟用（預設關閉）的符合資格 Gemini Team 方案與 Google Workspace 隨用隨付帳戶。Gemini Enterprise 不支援 Web 或 Mobile。兩者皆支援 /swarm、精選 Marketplace 外掛程式與雲端 Automations（App 與 Web 上的 /automation；需要 Google AI Pro、Google AI Ultra 或符合資格的工作方案），以及 Mobile 上透過 Remote Control 選取 Git worktree。本地 MCP 用戶端設定、本地 cron sidecar 與 /teamwork 適用於本地介面。IDE Ext. 下的 Enterprise 功能適用於 Antigravity IDE 擴充功能（VS Code、Visual Studio、JetBrains、Android Studio、Zed、Xcode 與 Eclipse）。"
+  },
+  {
+    "id": 104,
+    "zh": "在上下文中檢閱變更"
+  },
+  {
+    "id": 105,
+    "zh": "檢查版本、開啟「Remote Agents 運作方式」、傳送意見回饋、複製偵錯資訊，或檢視開放原始碼授權。"
+  },
+  {
+    "id": 106,
+    "zh": "在 Android、iOS 與 iPadOS 上隨時查看作用中的代理並進行建置。從手機、摺疊裝置、平板電腦、iPhone Duo 或 iPad 引導雲端代理與 Remote Control 工作階段。"
+  },
+  {
+    "id": 107,
+    "zh": "查看即時用量"
+  },
+  {
+    "id": 108,
+    "zh": "查看配額與用量"
+  },
+  {
+    "id": 109,
+    "zh": "檢查 Antigravity 版本、檢視「Remote Agents 運作方式」、傳送意見回饋、複製偵錯資訊，或登出。"
+  },
+  {
+    "id": 110,
+    "zh": "查看您目前使用的瀏覽器後端"
+  },
+  {
+    "id": 111,
+    "zh": "查看您的架構（"
+  },
+  {
+    "id": 112,
+    "zh": "查看您的用量與配額"
+  },
+  {
+    "id": 113,
+    "zh": "中文（簡體）"
+  },
+  {
+    "id": 114,
+    "zh": "中文（繁體）"
+  },
+  {
+    "id": 115,
+    "zh": "選擇 Request Review、Auto 或 Turbo 作為您的全域預設值。"
+  },
+  {
+    "id": 116,
+    "zh": "選擇已連接的 GitHub 存放庫與分支（個人 Google 帳戶；如有需要，透過 App 內 OAuth 授權 GitHub），或在沒有專案的情況下開始（"
+  },
+  {
+    "id": 117,
+    "zh": "選擇存取 Antigravity 的方式"
+  },
+  {
+    "id": 118,
+    "zh": "選擇您希望如何從行動裝置執行工作階段（或隨時切換）："
+  },
+  {
+    "id": 119,
+    "zh": "選擇點按的連結開啟位置、設定下載資料夾，並管理或清除瀏覽資料。"
+  },
+  {
+    "id": 120,
+    "zh": "選擇您的全域預設值（"
+  },
+  {
+    "id": 121,
+    "zh": "選擇您的介面主題、對比度、字型系列與 UI 字型大小（"
+  },
+  {
+    "id": 122,
+    "zh": "正在選擇"
+  },
+  {
+    "id": 123,
+    "zh": "Chrome DevTools MCP（CLI、IDE 與 App Chrome 備援）"
+  },
+  {
+    "id": 124,
+    "zh": "Chrome DevTools 備援"
+  },
+  {
+    "id": 125,
+    "zh": "Chrome DevTools 子代理"
+  },
+  {
+    "id": 126,
+    "zh": "ChromeOS 顯示錯誤"
+  },
+  {
+    "id": 127,
+    "zh": "ChromeOS 顯示疑難排解"
+  },
+  {
+    "id": 128,
+    "zh": "ChromeOS 設定指南"
+  },
+  {
+    "id": 129,
+    "zh": "Clarivate IPOne 外部文件"
+  },
+  {
+    "id": 130,
+    "zh": "Claude Opus 5.5 (Thinking)"
+  },
+  {
+    "id": 131,
+    "zh": "Claude Sonnet 5.5 (Thinking)"
+  },
+  {
+    "id": 132,
+    "zh": "Claude 模型"
+  },
+  {
+    "id": 133,
+    "zh": "清除搜尋，或返回對話"
+  },
+  {
+    "id": 134,
+    "zh": "清除搜尋："
+  },
+  {
+    "id": 135,
+    "zh": "按一下對話列以選取它並聚焦\\n清單。按兩下某列，在對話窗格中開啟它。"
+  },
+  {
+    "id": 136,
+    "zh": "按一下區段標題以摺疊或展開。"
+  },
+  {
+    "id": 137,
+    "zh": "按一下\\n摘要停駐區中的內嵌核准按鈕，或按一下"
+  },
+  {
+    "id": 138,
+    "zh": "按一下紅色"
+  },
+  {
+    "id": 139,
+    "zh": "關閉 QR 碼"
+  },
+  {
+    "id": 140,
+    "zh": "關閉展開的停駐區。"
+  },
+  {
+    "id": 141,
+    "zh": "Cloud Data Processing Addendum (CDPA)"
+  },
+  {
+    "id": 142,
+    "zh": "Cloud Firestore"
+  },
+  {
+    "id": 143,
+    "zh": "Cloud Firestore、Firebase Auth（Google 登入）與 Firebase SQL Connect（PostgreSQL）"
+  },
+  {
+    "id": 144,
+    "zh": "Cloud Firestore、Firebase Auth 與所有 Google Cloud API（標準配額）"
+  },
+  {
+    "id": 145,
+    "zh": "顯示全域 Network secrets 與 Environment variables 區段，以及 Add secret 與 Add variable 動作的雲端環境設定"
+  },
+  {
+    "id": 146,
+    "zh": "雲端環境與專案"
+  },
+  {
+    "id": 147,
+    "zh": "僅限雲端的清單："
+  },
+  {
+    "id": 148,
+    "zh": "程式碼"
+  },
+  {
+    "id": 149,
+    "zh": "結合自由文字詞彙、"
+  },
+  {
+    "id": 150,
+    "zh": "正在結合"
+  },
+  {
+    "id": 151,
+    "zh": "指令選擇區："
+  },
+  {
+    "id": 152,
+    "zh": "指令/程序替換（"
+  },
+  {
+    "id": 153,
+    "zh": "評論 / 引用所選文字"
+  },
+  {
+    "id": 154,
+    "zh": "評論"
+  },
+  {
+    "id": 155,
+    "zh": "常見設定"
+  },
+  {
+    "id": 156,
+    "zh": "比較"
+  },
+  {
+    "id": 157,
+    "zh": "相容與不相容的旗標"
+  },
+  {
+    "id": 158,
+    "zh": "相容的更新："
+  },
+  {
+    "id": 159,
+    "zh": "正在編譯"
+  },
+  {
+    "id": 160,
+    "zh": "完成重新導向回 Antigravity App。首次啟動時（"
+  },
+  {
+    "id": 161,
+    "zh": "Composer"
+  },
+  {
+    "id": 162,
+    "zh": "設定選項"
+  },
+  {
+    "id": 163,
+    "zh": "在下列位置設定 Agent View 與共用伺服器預設值"
+  },
+  {
+    "id": 164,
+    "zh": "設定面板最大寬度（包括"
+  },
+  {
+    "id": 165,
+    "zh": "設定權限預設（"
+  },
+  {
+    "id": 166,
+    "zh": "設定偏好設定、執行界限、指令權限，以及跨 Antigravity 介面的工具\\n遙測。選擇您的介面如下："
+  },
+  {
+    "id": 167,
+    "zh": "設定佇列訊息，並選擇 Enter 或 Cmd/Ctrl + Enter 傳送。"
+  },
+  {
+    "id": 168,
+    "zh": "設定遠端存取、共用環境憑證與本地執行階段\\n整合："
+  },
+  {
+    "id": 169,
+    "zh": "設定全域與每個專案的"
+  },
+  {
+    "id": 170,
+    "zh": "設定本地專案資料夾、Git worktree、WSL（Windows）與全域"
+  },
+  {
+    "id": 171,
+    "zh": "確認您位於一個"
+  },
+  {
+    "id": 172,
+    "zh": "將 Antigravity 連接到 Datasite，以探索交易室、搜尋獲准存取的內容、檢閱 Q"
+  },
+  {
+    "id": 173,
+    "zh": "連接 Google Cloud"
+  },
+  {
+    "id": 174,
+    "zh": "連接 Remote 或每台電腦的外掛程式，並挑選您的色彩配置與標誌外觀。"
+  },
+  {
+    "id": 175,
+    "zh": "從任何手機或桌面瀏覽器連接到作用中的 App 或 CLI 工作階段、檢閱工具呼叫，並在離開辦公桌時核准權限。"
+  },
+  {
+    "id": 176,
+    "zh": "連接到官方 Blender Lab MCP 伺服器，以在 Blender 中檢查、建立與編輯 3D 場景。"
+  },
+  {
+    "id": 177,
+    "zh": "啟用本地連接埠轉送，連接到您的遠端機器："
+  },
+  {
+    "id": 178,
+    "zh": "已連接"
+  },
+  {
+    "id": 179,
+    "zh": "Connected Machines 在 iOS 與 iPadOS 上會以專用子畫面開啟，包含 + QR 掃描器按鈕、Face ID / Touch ID 鎖定，以及內嵌的 Reconnect 或 Retry 動作。"
+  },
+  {
+    "id": 180,
+    "zh": "iOS「設定」中的 Connected Machines 子畫面，顯示右上角 + 配對按鈕、Face ID、Touch ID 或密碼的「要求驗證」切換開關，以及附有 Reconnect 與 Retry 按鈕的已配對電腦"
+  },
+  {
+    "id": 181,
+    "zh": "已連接的機器與 QR 掃描器"
+  },
+  {
+    "id": 182,
+    "zh": "已連接的機器會直接顯示在 Android「設定」中，讓您可以掃描配對 QR 碼、切換生物辨識鎖定，並管理已配對的電腦。"
+  },
+  {
+    "id": 183,
+    "zh": "Android「設定」內的已連接機器區段，顯示 QR 掃描器按鈕、「要求驗證」切換開關，以及附有 Retry 動作的已配對電腦"
+  },
+  {
+    "id": 184,
+    "zh": "已連接的服務"
+  },
+  {
+    "id": 185,
+    "zh": "僅連接到公開的 Gemini Developer API（"
+  },
+  {
+    "id": 186,
+    "zh": "主控台"
+  },
+  {
+    "id": 187,
+    "zh": "整合式預設值（"
+  },
+  {
+    "id": 188,
+    "zh": "上下文視窗指示器"
+  },
+  {
+    "id": 189,
+    "zh": "對比度"
+  },
+  {
+    "id": 190,
+    "zh": "控制 JavaScript 執行政策，以及允許或拒絕的操作 URL。"
+  },
+  {
+    "id": 191,
+    "zh": "控制預設附加至"
+  },
+  {
+    "id": 192,
+    "zh": "對話步驟"
+  },
+  {
+    "id": 193,
+    "zh": "超過 3 天的對話，在您捲動到底部或按下下列按鍵時，每次載入 20 則"
+  },
+  {
+    "id": 194,
+    "zh": "對話會在一個"
+  },
+  {
+    "id": 195,
+    "zh": "未在等待、執行或未讀狀態的對話。"
+  },
+  {
+    "id": 196,
+    "zh": "自您上次檢視後已完成，或您標記為未讀的對話。您已讀的列會留在原位（讓清單在您瀏覽時不會跳動），直到您聚焦聊天窗格、摺疊"
+  },
+  {
+    "id": 197,
+    "zh": "等待您核准、選擇或輸入的對話（包括來自其子代理的請求）。未回覆的請求會離開"
+  },
+  {
+    "id": 198,
+    "zh": "等待您核准、選擇或輸入的對話。"
+  },
+  {
+    "id": 199,
+    "zh": "標題符合下列條件的對話"
+  },
+  {
+    "id": 200,
+    "zh": "工作區路徑符合下列條件的對話"
+  },
+  {
+    "id": 201,
+    "zh": "有作用中回合正在執行的對話。"
+  },
+  {
+    "id": 202,
+    "zh": "您已釘選的對話，不論狀態或時間長短，依緊急程度排序。在本地 CLI 工作階段之間共用（並與 Antigravity App 及網頁版共用，適用於"
+  },
+  {
+    "id": 203,
+    "zh": "在全螢幕模式中，當您放開滑鼠拖曳時，將文字複製到剪貼簿。"
+  },
+  {
+    "id": 204,
+    "zh": "複製 CLI 安裝指令：agy plugin install blender"
+  },
+  {
+    "id": 205,
+    "zh": "複製 CLI 安裝指令：agy plugin install bright-data@antigravity-plugins-partners"
+  },
+  {
+    "id": 206,
+    "zh": "複製 CLI 安裝指令：agy plugin install datasite@antigravity-plugins-partners"
+  },
+  {
+    "id": 207,
+    "zh": "複製 CLI 安裝指令：agy plugin install deepjudge@antigravity-plugins-partners"
+  },
+  {
+    "id": 208,
+    "zh": "複製 CLI 安裝指令：agy plugin install github"
+  },
+  {
+    "id": 209,
+    "zh": "複製 CLI 安裝指令：agy plugin install ipone@antigravity-plugins-partners"
+  },
+  {
+    "id": 210,
+    "zh": "複製 CLI 安裝指令：agy plugin install juro-contracts@antigravity-plugins-partners"
+  },
+  {
+    "id": 211,
+    "zh": "複製 CLI 安裝指令：agy plugin install laurel@antigravity-plugins-partners"
+  },
+  {
+    "id": 212,
+    "zh": "複製 CLI 安裝指令：agy plugin install legalzoom@antigravity-plugins-partners"
+  },
+  {
+    "id": 213,
+    "zh": "複製 CLI 安裝指令：agy plugin install lloyd@antigravity-plugins-partners"
+  },
+  {
+    "id": 214,
+    "zh": "複製 CLI 安裝指令：agy plugin install perplexity@antigravity-plugins-partners"
+  },
+  {
+    "id": 215,
+    "zh": "複製：agy plugin install blender"
+  },
+  {
+    "id": 216,
+    "zh": "複製：agy plugin install bright-data@antigravity-plugins-partners"
+  },
+  {
+    "id": 217,
+    "zh": "複製：agy plugin install datasite@antigravity-plugins-partners"
+  },
+  {
+    "id": 218,
+    "zh": "複製：agy plugin install deepjudge@antigravity-plugins-partners"
+  },
+  {
+    "id": 219,
+    "zh": "複製：agy plugin install github"
+  },
+  {
+    "id": 220,
+    "zh": "複製：agy plugin install ipone@antigravity-plugins-partners"
+  },
+  {
+    "id": 221,
+    "zh": "複製：agy plugin install juro-contracts@antigravity-plugins-partners"
+  },
+  {
+    "id": 222,
+    "zh": "複製：agy plugin install laurel@antigravity-plugins-partners"
+  },
+  {
+    "id": 223,
+    "zh": "複製：agy plugin install legalzoom@antigravity-plugins-partners"
+  },
+  {
+    "id": 224,
+    "zh": "複製：agy plugin install lloyd@antigravity-plugins-partners"
+  },
+  {
+    "id": 225,
+    "zh": "複製：agy plugin install perplexity@antigravity-plugins-partners"
+  },
+  {
+    "id": 226,
+    "zh": "需要信用卡"
+  },
+  {
+    "id": 227,
+    "zh": "自訂 .cloud.run 網域"
+  },
+  {
+    "id": 228,
+    "zh": "託管環境不提供自訂 Orchestrator 選取"
+  },
+  {
+    "id": 229,
+    "zh": "本地 App 中的自訂規劃器與執行器選取（"
+  },
+  {
+    "id": 230,
+    "zh": "自訂選取版本"
+  },
+  {
+    "id": 231,
+    "zh": "客戶意見回饋與產品藍圖看板"
+  },
+  {
+    "id": 232,
+    "zh": "自訂角色"
+  },
+  {
+    "id": 233,
+    "zh": "捷克語"
+  },
+  {
+    "id": 234,
+    "zh": "Daemon 檔案："
+  },
+  {
+    "id": 235,
+    "zh": "Datasite 外部文件"
+  },
+  {
+    "id": 236,
+    "zh": "Debian / Ubuntu (.deb)"
+  },
+  {
+    "id": 237,
+    "zh": "Debian 與 Ubuntu："
+  },
+  {
+    "id": 238,
+    "zh": "2026年12月22日"
+  },
+  {
+    "id": 239,
+    "zh": "2026年12月24日"
+  },
+  {
+    "id": 240,
+    "zh": "預設行為"
+  },
+  {
+    "id": 241,
+    "zh": "預設按鍵"
+  },
+  {
+    "id": 242,
+    "zh": "本地互動式工作階段的預設共用伺服器行為："
+  },
+  {
+    "id": 243,
+    "zh": "預設值與相同模型行為"
+  },
+  {
+    "id": 244,
+    "zh": "刪除未使用的 Cloud Run 服務（以及任何附加的"
+  },
+  {
+    "id": 245,
+    "zh": "拒絕停駐的核准（可選擇填寫原因）"
+  },
+  {
+    "id": 246,
+    "zh": "部署並託管 App"
+  },
+  {
+    "id": 247,
+    "zh": "部署並託管 App Antigravity App 功能"
+  },
+  {
+    "id": 248,
+    "zh": "部署並託管 App | Google Antigravity 文件"
+  },
+  {
+    "id": 249,
+    "zh": "部署並託管即時網頁 App"
+  },
+  {
+    "id": 250,
+    "zh": "要部署您在本地建置的 App 嗎？"
+  },
+  {
+    "id": 251,
+    "zh": "描述您想建置的內容，Antigravity 會在聊天中處理 Google Cloud 設定\\n：託管（Google Cloud Run）、自訂"
+  },
+  {
+    "id": 252,
+    "zh": "桌面版 Antigravity App"
+  },
+  {
+    "id": 253,
+    "zh": "僅限桌面版的控制項"
+  },
+  {
+    "id": 254,
+    "zh": "中斷連接並重新附加"
+  },
+  {
+    "id": 255,
+    "zh": "從共用伺服器中斷連接"
+  },
+  {
+    "id": 256,
+    "zh": "從下列項目中斷連接"
+  },
+  {
+    "id": 257,
+    "zh": "執行巢狀指令的開發人員工具旗標，例如"
+  },
+  {
+    "id": 258,
+    "zh": "開發人員"
+  },
+  {
+    "id": 259,
+    "zh": "裝置名稱"
+  },
+  {
+    "id": 260,
+    "zh": "裝置名稱與連結"
+  },
+  {
+    "id": 261,
+    "zh": "裝置"
+  },
+  {
+    "id": 262,
+    "zh": "圖示顯示本地瀏覽器在 localhost 連接埠 4400 上，透過 SSH 本地連接埠轉送，連接到遠端 Linux 主機上綁定至 loopback 連接埠 4400 的 Antigravity CLI（--hub），且沒有雲端中繼"
+  },
+  {
+    "id": 263,
+    "zh": "聽寫支援個人帳戶與"
+  },
+  {
+    "id": 264,
+    "zh": "與桌面 App 的差異"
+  },
+  {
+    "id": 265,
+    "zh": "摘要重新整理速率："
+  },
+  {
+    "id": 266,
+    "zh": "直接私人網路"
+  },
+  {
+    "id": 267,
+    "zh": "不允許的完整子網域"
+  },
+  {
+    "id": 268,
+    "zh": "不允許的區段"
+  },
+  {
+    "id": 269,
+    "zh": "關閉共用伺服器更新通知"
+  },
+  {
+    "id": 270,
+    "zh": "顯示語言"
+  },
+  {
+    "id": 271,
+    "zh": "應用程式介面的顯示語言"
+  },
+  {
+    "id": 272,
+    "zh": "顯示即時計數（例如"
+  },
+  {
+    "id": 273,
+    "zh": "透過網域或電子郵件驗證"
+  },
+  {
+    "id": 274,
+    "zh": "請勿選取"
+  },
+  {
+    "id": 275,
+    "zh": "下載 .AppImage (ARM64)"
+  },
+  {
+    "id": 276,
+    "zh": "下載 .AppImage (x64)"
+  },
+  {
+    "id": 277,
+    "zh": "下載 .deb (ARM64)"
+  },
+  {
+    "id": 278,
+    "zh": "下載 .deb (x64)"
+  },
+  {
+    "id": 279,
+    "zh": "下載 .tar.gz (ARM64)"
+  },
+  {
+    "id": 280,
+    "zh": "下載 .tar.gz (x64)"
+  },
+  {
+    "id": 281,
+    "zh": "下載位置"
+  },
+  {
+    "id": 282,
+    "zh": "下載先前的 Google Antigravity 與 Antigravity IDE 版本。macOS、Windows、Linux"
+  },
+  {
+    "id": 283,
+    "zh": "下載"
+  },
+  {
+    "id": 284,
+    "zh": "下載相符的"
+  },
+  {
+    "id": 285,
+    "zh": "拖曳分割分隔線或摘要停駐區的頂端邊框以\\n調整其大小（在並排檢視中，清單寬度最小為 40 欄）。\\n按兩下任一邊框，將其重設為預設大小。"
+  },
+  {
+    "id": 286,
+    "zh": "在展開的摺疊裝置（可感知轉軸，例如 Pixel Fold）與 Android 平板電腦上可拖曳的雙窗格分割（"
+  },
+  {
+    "id": 287,
+    "zh": "荷蘭語"
+  },
+  {
+    "id": 288,
+    "zh": "每個授權席位均包含獨立的"
+  },
+  {
+    "id": 289,
+    "zh": "每次按下僅回覆停駐區中顯示的確切步驟與\\n請求，且僅回覆一次。若另一個已附加的終端機\\n已回覆，頁尾會顯示"
+  },
+  {
+    "id": 290,
+    "zh": "每個角色都會從管理員啟用的目錄中動態解析，預設為第一個啟用的模型，位於"
+  },
+  {
+    "id": 291,
+    "zh": "每列顯示狀態圖示、對話標題，以及任何等待中的提示詞標籤\\n（"
+  },
+  {
+    "id": 292,
+    "zh": "資格：轉售帳戶與淨額條款計費"
+  },
+  {
+    "id": 293,
+    "zh": "符合資格的帳戶"
+  },
+  {
+    "id": 294,
+    "zh": "符合資格的個人帳戶可獲得一個由 Google 管理的"
+  },
+  {
+    "id": 295,
+    "zh": "透過設定下列項目啟用 ADC"
+  },
+  {
+    "id": 296,
+    "zh": "使用環境變數或設定檔啟用 ADC："
+  },
+  {
+    "id": 297,
+    "zh": "在執行中的工作階段中啟用"
+  },
+  {
+    "id": 298,
+    "zh": "啟用從 Antigravity Mobile 或瀏覽器的遠端存取、為這台電腦命名，並開啟配對 QR 碼。"
+  },
+  {
+    "id": 299,
+    "zh": "啟用遙測"
+  },
+  {
+    "id": 300,
+    "zh": "啟用"
+  },
+  {
+    "id": 301,
+    "zh": "加密的 WebRTC / 雲端中繼"
+  },
+  {
+    "id": 302,
+    "zh": "端點與驗證"
+  },
+  {
+    "id": 303,
+    "zh": "所有個人方案均提供增強型檔案檢視器、自訂主題與 Remote Agents"
+  },
+  {
+    "id": 304,
+    "zh": "確保"
+  },
+  {
+    "id": 305,
+    "zh": "Enterprise Gateway"
+  },
+  {
+    "id": 306,
+    "zh": "Enterprise 與受管理帳戶"
+  },
+  {
+    "id": 307,
+    "zh": "環境"
+  },
+  {
+    "id": 308,
+    "zh": "歐洲經濟區 (EEA)"
+  },
+  {
+    "id": 309,
+    "zh": "即使您返回單一對話，\\nCLI 仍會讓您留意已封鎖的工作階段："
+  },
+  {
+    "id": 310,
+    "zh": "每個 App 都會獲得一個 HTTPS Cloud Run URL。若要對應自訂"
+  },
+  {
+    "id": 311,
+    "zh": "在 Remote Agents 中根據預約入口網站提示詞建置的範例 App，位於"
+  },
+  {
+    "id": 312,
+    "zh": "在 Remote Agents 中根據軌道彈弓提示詞建置的範例遊戲，位於"
+  },
+  {
+    "id": 313,
+    "zh": "執行劫持環境變數（POSIX）"
+  },
+  {
+    "id": 314,
+    "zh": "Executor 實作"
+  },
+  {
+    "id": 315,
+    "zh": "現有存放庫無法在 Starter Tier 上啟動"
+  },
+  {
+    "id": 316,
+    "zh": "將 Pixel 11 Pro Fold、600dp 以上 Android 摺疊裝置與 Android 平板電腦，展開為可拖曳的雙窗格版面配置，即時討論串位於互動式 HTML 預覽與差異旁。"
+  },
+  {
+    "id": 317,
+    "zh": "當摘要溢出且可以容納更多行時，展開停駐區（最多至清單\\n欄的一半）。若所有內容\\n已可容納，則改為關閉停駐區。"
+  },
+  {
+    "id": 318,
+    "zh": "說明反白選項的每個有效值，並追蹤您在清單中的位置。"
+  },
+  {
+    "id": 319,
+    "zh": "探索 IDE 功能"
+  },
+  {
+    "id": 320,
+    "zh": "在下列位置探索所有手勢、雙窗格摺疊裝置、平板電腦與 iPad 版面配置，以及通知控制項"
+  },
+  {
+    "id": 321,
+    "zh": "探索 App 功能"
+  },
+  {
+    "id": 322,
+    "zh": "探索相關的 Antigravity CLI 指南："
+  },
+  {
+    "id": 323,
+    "zh": "探索下列指南，以深入了解配額、指令與設定："
+  },
+  {
+    "id": 324,
+    "zh": "使用開放標準 SKILL.md 技能擴充代理，或安裝封裝了 MCP 伺服器、自訂代理、規則與生命週期掛鉤的市集外掛程式。"
+  },
+  {
+    "id": 325,
+    "zh": "額外"
+  },
+  {
+    "id": 326,
+    "zh": "額外目錄（"
+  },
+  {
+    "id": 327,
+    "zh": "快速"
+  },
+  {
+    "id": 328,
+    "zh": "Fedora、Arch 與其他 Linux (.AppImage)"
+  },
+  {
+    "id": 329,
+    "zh": "Fedora、Arch 與其他 Linux："
+  },
+  {
+    "id": 330,
+    "zh": "檔案下載（"
+  },
+  {
+    "id": 331,
+    "zh": "檔案編輯與問題會在聊天中開啟："
+  },
+  {
+    "id": 332,
+    "zh": "檔案編輯與寫入不會在停駐區顯示\\n差異，互動式問題或選擇需要您的完整\\n回覆。按下"
+  },
+  {
+    "id": 333,
+    "zh": "檔案上傳"
+  },
+  {
+    "id": 334,
+    "zh": "篩選語法："
+  },
+  {
+    "id": 335,
+    "zh": "在頁面中尋找"
+  },
+  {
+    "id": 336,
+    "zh": "芬蘭語"
+  },
+  {
+    "id": 337,
+    "zh": "Firebase Auth（Google 登入）"
+  },
+  {
+    "id": 338,
+    "zh": "Firebase SQL Connect"
+  },
+  {
+    "id": 339,
+    "zh": "第一次按下（開啟）："
+  },
+  {
+    "id": 340,
+    "zh": "五小時上限剩餘量"
+  },
+  {
+    "id": 341,
+    "zh": "旗標或引數"
+  },
+  {
+    "id": 342,
+    "zh": "摺疊 / 展開區段"
+  },
+  {
+    "id": 343,
+    "zh": "摺疊區段："
+  },
+  {
+    "id": 344,
+    "zh": "摺疊裝置與平板電腦分割檢視及編輯器輔助功能"
+  },
+  {
+    "id": 345,
+    "zh": "摺疊裝置、平板電腦、iPhone Duo 與 iPad 分割檢視"
+  },
+  {
+    "id": 346,
+    "zh": "在下列平台追蹤 Google Antigravity 社群頻道"
+  },
+  {
+    "id": 347,
+    "zh": "透過 System default 跟隨您的作業系統語言，或從 30 種支援語言中選擇。"
+  },
+  {
+    "id": 348,
+    "zh": "對於沒有每個模型配額可見性的 Google Cloud 與 Gemini Enterprise 帳戶，ACP"
+  },
+  {
+    "id": 349,
+    "zh": "對於自動化或無頭工作流程，請使用 Google Cloud 驗證 Antigravity App"
+  },
+  {
+    "id": 350,
+    "zh": "如需完整的 Chromebook 設定步驟（包括在 Chrome 中執行、無需本地安裝），請參閱"
+  }
+]

@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "en": "(Antigravity IDE,\nAntigravity CLI, and business/enterprise accounts in the Antigravity App)"
+ },
+ {
+  "id": 1,
+  "en": "(Chrome DevTools MCP only)"
+ },
+ {
+  "id": 2,
+  "en": "(Meta)."
+ },
+ {
+  "id": 3,
+  "en": "(Windows and Linux) to accept the focused\nchange and"
+ },
+ {
+  "id": 4,
+  "en": "(Windows and Linux) to open it in a new"
+ },
+ {
+  "id": 5,
+  "en": "(Windows and Linux) while\nclicking a link—or middle-click it—to open it in a"
+ },
+ {
+  "id": 6,
+  "en": "(Windows and Linux). To add code to your prompt, select it in the editor and\npress the same shortcut."
+ },
+ {
+  "id": 7,
+  "en": "(a workspace folder). Reference a value as"
+ },
+ {
+  "id": 8,
+  "en": "(all projects) or"
+ },
+ {
+  "id": 9,
+  "en": "(and every file upload requires one-time approval, even in"
+ },
+ {
+  "id": 10,
+  "en": "(array of objects): Optional. Inputs you provide when you turn the automation on. Each entry has a"
+ },
+ {
+  "id": 11,
+  "en": "(array of strings): Scoped, pre-approved permissions, such as"
+ },
+ {
+  "id": 12,
+  "en": "(array of strings): Workspace folders the agent can access."
+ },
+ {
+  "id": 13,
+  "en": "(built-in browser on personal accounts"
+ },
+ {
+  "id": 14,
+  "en": "(click"
+ },
+ {
+  "id": 15,
+  "en": "(default) or your"
+ },
+ {
+  "id": 16,
+  "en": "(hidden on narrow terminals), with the full model and effort in a subagent's detail view, and a"
+ },
+ {
+  "id": 17,
+  "en": "(in preview), pairing our strongest model for long-horizon software engineering, knowledge work, scientific discovery, and cybersecurity with native multi-agent team orchestration."
+ },
+ {
+  "id": 18,
+  "en": "(keeping"
+ },
+ {
+  "id": 19,
+  "en": "(object): Optional. What the unattended agent may do without asking:"
+ },
+ {
+  "id": 20,
+  "en": "(or click"
+ },
+ {
+  "id": 21,
+  "en": "(or edit the domain target before approving). Every\ncross-origin redirect hop is checked before the agent reads or interacts with\nthe destination:"
+ },
+ {
+  "id": 22,
+  "en": "(or run"
+ },
+ {
+  "id": 23,
+  "en": "(or type a URL or search query directly into"
+ },
+ {
+  "id": 24,
+  "en": "(per JS policy)"
+ },
+ {
+  "id": 25,
+  "en": "(press"
+ },
+ {
+  "id": 26,
+  "en": "(rebindable as"
+ },
+ {
+  "id": 27,
+  "en": "(shown when using Chrome DevTools\nMCP)"
+ },
+ {
+  "id": 28,
+  "en": "(sites\nthe subagent can open without asking or must never open) and"
+ },
+ {
+  "id": 29,
+  "en": "(sites\nthe subagent may download from). For matching rules and enterprise domain\nrestrictions, refer to"
+ },
+ {
+  "id": 30,
+  "en": "(sites the subagent may download from). For matching rules,"
+ },
+ {
+  "id": 31,
+  "en": "(sites the subagent may open) and"
+ },
+ {
+  "id": 32,
+  "en": "(text, with an optional"
+ },
+ {
+  "id": 33,
+  "en": "(the camera icon) in the Antigravity App’s built-in browser toolbar to attach a snapshot of the page you’re viewing directly to your prompt."
+ },
+ {
+  "id": 34,
+  "en": "(the camera icon) to attach a snapshot of the visible viewport\nto your prompt; or click"
+ },
+ {
+  "id": 35,
+  "en": "(the default for existing users)."
+ },
+ {
+  "id": 36,
+  "en": "(the default) asks for your approval first,"
+ },
+ {
+  "id": 37,
+  "en": "(the default)."
+ },
+ {
+  "id": 38,
+  "en": "(used to launch"
+ },
+ {
+  "id": 39,
+  "en": "(working)"
+ },
+ {
+  "id": 40,
+  "en": ")\nin the page."
+ },
+ {
+  "id": 41,
+  "en": ") and Google\nChrome ("
+ },
+ {
+  "id": 42,
+  "en": ") and a default 60-second timeout, and hooks with no equivalent are listed as warnings in the import summary."
+ },
+ {
+  "id": 43,
+  "en": ") and detailed permission rules directly."
+ },
+ {
+  "id": 44,
+  "en": ") and requiring explicit rules for sensitive Google subdomains (such as"
+ },
+ {
+  "id": 45,
+  "en": ") and surfaces up to three dismissible starter prompts above the Home message box after you confirm the"
+ },
+ {
+  "id": 46,
+  "en": ") and the Google Antigravity VS Code extension\n("
+ },
+ {
+  "id": 47,
+  "en": ") and the Google Antigravity VS Code extension ("
+ },
+ {
+  "id": 48,
+  "en": ") and walkthroughs open in Visual\nStudio document tabs."
+ },
+ {
+  "id": 49,
+  "en": ") are installed on the machine where"
+ },
+ {
+  "id": 50,
+  "en": ") are isolated by port—approving"
+ },
+ {
+  "id": 51,
+  "en": ") are matched per port—a rule for"
+ },
+ {
+  "id": 52,
+  "en": ") for local workspaces; refer to the"
+ },
+ {
+  "id": 53,
+  "en": ") in the page ("
+ },
+ {
+  "id": 54,
+  "en": ") in the side panel, and\nchoose"
+ },
+ {
+  "id": 55,
+  "en": ") lets you choose between two interface\nconfigurations for the Antigravity App:"
+ },
+ {
+  "id": 56,
+  "en": ") or in your"
+ },
+ {
+  "id": 57,
+  "en": ") through Chrome DevTools MCP in an isolated subagent context."
+ },
+ {
+  "id": 58,
+  "en": ") through Chrome DevTools MCP."
+ },
+ {
+  "id": 59,
+  "en": ") through the Chrome DevTools MCP server, which\nAntigravity starts automatically when"
+ },
+ {
+  "id": 60,
+  "en": ") to automatically tailor your starting interface layout, starter prompts, and recommended plugins right out of the box."
+ },
+ {
+  "id": 61,
+  "en": ") to dismiss it."
+ },
+ {
+  "id": 62,
+  "en": ") to insert the"
+ },
+ {
+  "id": 63,
+  "en": ") to leave anchored feedback, or"
+ },
+ {
+  "id": 64,
+  "en": ") via Chrome DevTools MCP ("
+ },
+ {
+  "id": 65,
+  "en": ") with a personal Google\nAccount, skip this section—"
+ },
+ {
+  "id": 66,
+  "en": ") with non-ASCII text are written with a UTF-8 byte order mark so Windows PowerShell 5.1 reads them correctly."
+ },
+ {
+  "id": 67,
+  "en": "), a\nmatching"
+ },
+ {
+  "id": 68,
+  "en": "), and business/enterprise\naccounts in the Antigravity App (Chrome DevTools MCP)"
+ },
+ {
+  "id": 69,
+  "en": "), and optional WebM\nsession recordings when interacting with a page. Chrome must already be\nrunning on the same machine with remote debugging enabled; refer to"
+ },
+ {
+  "id": 70,
+  "en": "), and then type the command in the interactive\nprompt:"
+ },
+ {
+  "id": 71,
+  "en": "), click"
+ },
+ {
+  "id": 72,
+  "en": "), it runs inside the App’s\nbuilt-in browser with zero Chrome setup (where plain-language prompts also\ninvoke"
+ },
+ {
+  "id": 73,
+  "en": "), new conversations run directly in your project’s folders without showing the worktree selector."
+ },
+ {
+  "id": 74,
+  "en": "), open"
+ },
+ {
+  "id": 75,
+  "en": "), or\nshare directory storage ("
+ },
+ {
+  "id": 76,
+  "en": "), or\nstarts in"
+ },
+ {
+  "id": 77,
+  "en": "), or blocks custom JavaScript ("
+ },
+ {
+  "id": 78,
+  "en": "), or blocks custom in-page scripts ("
+ },
+ {
+  "id": 79,
+  "en": "), or on a\nbusiness or enterprise account in the Antigravity App, the subagent attaches to\nGoogle Chrome (version 144 or later) that’s already running on the"
+ },
+ {
+  "id": 80,
+  "en": "), redirect external sites to"
+ },
+ {
+  "id": 81,
+  "en": "), run performance traces and Lighthouse audits, take heap snapshots, and emulate slow networks or CPU throttling."
+ },
+ {
+  "id": 82,
+  "en": "), select text and right-click to choose"
+ },
+ {
+  "id": 83,
+  "en": "), select what best describes your work (or click"
+ },
+ {
+  "id": 84,
+  "en": "), so Node.js must be on your"
+ },
+ {
+  "id": 85,
+  "en": "), so this step is required for the agent to reach\nGoogle services."
+ },
+ {
+  "id": 86,
+  "en": "), the agent can also drive the built-in browser directly across single or parallel tabs—ask in plain language or run"
+ },
+ {
+  "id": 87,
+  "en": "), the agent can open, read, and actuate a local Google Chrome browser through"
+ },
+ {
+  "id": 88,
+  "en": "), the browser subagent runs when you type"
+ },
+ {
+  "id": 89,
+  "en": "), the built-in browser opens a side-panel\ntab where you can watch the subagent live or click"
+ },
+ {
+  "id": 90,
+  "en": "), the download pauses on"
+ },
+ {
+  "id": 91,
+  "en": "), the main agent can launch single or parallel"
+ },
+ {
+  "id": 92,
+  "en": "), when it last posted, and which model it runs on; the"
+ },
+ {
+  "id": 93,
+  "en": "), which you choose with the"
+ },
+ {
+  "id": 94,
+  "en": "), with a"
+ },
+ {
+  "id": 95,
+  "en": "), work in an isolated Git worktree ("
+ },
+ {
+  "id": 96,
+  "en": "), you don’t need to\nset up Chrome or type a slash command first. Describe what you want verified,\ntested, or researched in the message box, and the main agent starts a"
+ },
+ {
+  "id": 97,
+  "en": "). Because"
+ },
+ {
+  "id": 98,
+  "en": "). Both interface layouts share the same agent, models, permissions, skills, MCP servers, and plugins."
+ },
+ {
+  "id": 99,
+  "en": "). For details, refer to"
+ },
+ {
+  "id": 100,
+  "en": "). For local HTTP servers, include"
+ },
+ {
+  "id": 101,
+  "en": "). Hold"
+ },
+ {
+  "id": 102,
+  "en": "). Leave at"
+ },
+ {
+  "id": 103,
+  "en": "). Review the evidence each agent gathers in\nits"
+ },
+ {
+  "id": 104,
+  "en": "). Stopping the main\nconversation also stops its active browser subagents."
+ },
+ {
+  "id": 105,
+  "en": "). That makes Carbon ideal for high-leverage coordinator, architecture, cybersecurity auditing, and adversarial verification roles while lighter, faster models handle the parallel file edits and routine implementation tasks."
+ },
+ {
+  "id": 106,
+  "en": "). The manual"
+ },
+ {
+  "id": 107,
+  "en": "). Uses the same domain,"
+ },
+ {
+  "id": 108,
+  "en": "). When\nthe built-in browser agent is active, arbitrary in-page JavaScript execution\nisn’t used, so this setting is hidden."
+ },
+ {
+  "id": 109,
+  "en": "). When the built-in browser\nsubagent triggers a file download ("
+ },
+ {
+  "id": 110,
+  "en": "): After signing in through your browser, Antigravity asks what best describes your work—"
+ },
+ {
+  "id": 111,
+  "en": "): Attaches feedback anchored to the\npassage and sends it with your next message."
+ },
+ {
+  "id": 112,
+  "en": "): Click"
+ },
+ {
+  "id": 113,
+  "en": "): Configure"
+ },
+ {
+  "id": 114,
+  "en": "): During manual browsing, sites that\nuse WebUSB, WebHID, or Web Serial display a device picker below the address\nbar so you can choose a device and click"
+ },
+ {
+  "id": 115,
+  "en": "): Sites from which the browser subagent may\ndownload files."
+ },
+ {
+  "id": 116,
+  "en": "): Sites that the browser subagent is allowed,\nasked about, or denied from opening and interacting with."
+ },
+ {
+  "id": 117,
+  "en": ");\nopen"
+ },
+ {
+  "id": 118,
+  "en": "); a remote gateway configured with a plain"
+ },
+ {
+  "id": 119,
+  "en": ")—even under\nthe"
+ },
+ {
+  "id": 120,
+  "en": ",\nand press"
+ },
+ {
+  "id": 121,
+  "en": ", Gemini 4 Carbon support, and plugin import fixes."
+ },
+ {
+  "id": 122,
+  "en": ", Google engineers ran swarms to tackle gnarly multi-package migrations, cross-subsystem root-cause investigations, and complex architectural redesigns. (As a fair warning, even with zero-token idle waits and dynamic model hot-swapping, parallel multi-agent systems consume quota much faster than a standard chat.)"
+ },
+ {
+  "id": 123,
+  "en": ", Microsoft, Apple, Okta,\nAuth0) and payment processors (such as Stripe, PayPal, Adyen, Braintree, and\nGoogle Pay) are blocked from agent actuation. Payment, sign-in, and\nunapproved cross-origin iframes are automatically masked out of screenshots\nand snapshots before reaching the model."
+ },
+ {
+  "id": 124,
+  "en": ", a full-screen live view of the current swarm that also opens with"
+ },
+ {
+  "id": 125,
+  "en": ", adds Gemini 4 Carbon models when using Application Default Credentials, enforces HTTPS for remote enterprise model gateways, and resolves issues with plugin imports, subagent worktrees, and headless run shutdowns."
+ },
+ {
+  "id": 126,
+  "en": ", and\nwhich one wins when two have the same name. For the full rules, refer to"
+ },
+ {
+  "id": 127,
+  "en": ", and centers on"
+ },
+ {
+  "id": 128,
+  "en": ", and detailed permission rules) under"
+ },
+ {
+  "id": 129,
+  "en": ", and either a"
+ },
+ {
+  "id": 130,
+  "en": ", and enter a site such as"
+ },
+ {
+  "id": 131,
+  "en": ", and focuses on"
+ },
+ {
+  "id": 132,
+  "en": ", and idle\nworkers wait without using tokens until someone mentions them."
+ },
+ {
+  "id": 133,
+  "en": ", and idle workers wait without using tokens until someone mentions\nthem. Learn more in the"
+ },
+ {
+  "id": 134,
+  "en": ", and press"
+ },
+ {
+  "id": 135,
+  "en": ", and refuse to write outside the plugins folder or through symbolic links, so an imported plugin can no longer overwrite other configuration files such as"
+ },
+ {
+  "id": 136,
+  "en": ", and scientists and researchers can"
+ },
+ {
+  "id": 137,
+  "en": ", and sensitive Google subdomain matching rules as"
+ },
+ {
+  "id": 138,
+  "en": ", and startup"
+ },
+ {
+  "id": 139,
+  "en": ", and the\nGoogle Antigravity VS Code extension"
+ },
+ {
+  "id": 140,
+  "en": ", and they’re listed in the"
+ },
+ {
+  "id": 141,
+  "en": ", and turn on"
+ },
+ {
+  "id": 142,
+  "en": ", and type in its message box. Your message goes\nto that worker only, not to the board."
+ },
+ {
+  "id": 143,
+  "en": ", and typing"
+ },
+ {
+  "id": 144,
+  "en": ", and uninstalling from"
+ },
+ {
+  "id": 145,
+  "en": ", and writes a self-contained prompt. It then saves the\nautomation to"
+ },
+ {
+  "id": 146,
+  "en": ", appear\nwith an"
+ },
+ {
+  "id": 147,
+  "en": ", ask in plain language):"
+ },
+ {
+  "id": 148,
+  "en": ", being indented as if it were part of that tool call in the expanded view ("
+ },
+ {
+  "id": 149,
+  "en": ", changes open in a side-by-side diff tab with"
+ },
+ {
+  "id": 150,
+  "en": ", conversations run directly in your project’s folders without prompting for a Git worktree—or you can start chatting directly from"
+ },
+ {
+  "id": 151,
+  "en": ", default), runs automatically ("
+ },
+ {
+  "id": 152,
+  "en": ", default), runs without asking\n("
+ },
+ {
+  "id": 153,
+  "en": ", enter"
+ },
+ {
+  "id": 154,
+  "en": ", even though the model list loaded; a trailing"
+ },
+ {
+  "id": 155,
+  "en": ", followed by a scoping interview"
+ },
+ {
+  "id": 156,
+  "en": ", for example when endpoint security software blocks it, so searches use a"
+ },
+ {
+  "id": 157,
+  "en": ", instead of turning on access to everything outside the workspace."
+ },
+ {
+  "id": 158,
+  "en": ", keep"
+ },
+ {
+  "id": 159,
+  "en": ", labels the"
+ },
+ {
+  "id": 160,
+  "en": ", managed in the"
+ },
+ {
+  "id": 161,
+  "en": ", on business and enterprise accounts in\nthe Antigravity App (unless disabled by your administrator), and in local\nworkspaces in the"
+ },
+ {
+  "id": 162,
+  "en": ", or Chrome DevTools MCP)."
+ },
+ {
+  "id": 163,
+  "en": ", or Google Chrome)."
+ },
+ {
+  "id": 164,
+  "en": ", or SSH workspace windows."
+ },
+ {
+  "id": 165,
+  "en": ", or over SSH; labels now show the path relative to your working directory, relative to"
+ },
+ {
+  "id": 166,
+  "en": ", or symbolic links are skipped."
+ },
+ {
+  "id": 167,
+  "en": ", or the Google Antigravity VS Code extension"
+ },
+ {
+  "id": 168,
+  "en": ", or the absolute path."
+ },
+ {
+  "id": 169,
+  "en": ", pending reviews stay open across turns."
+ },
+ {
+  "id": 170,
+  "en": ", personal Google Accounts), ask in plain language or type"
+ },
+ {
+  "id": 171,
+  "en": ", personal Google Accounts). Antigravity IDE doesn’t include a built-in browser and always runs browser tasks in your local Google Chrome when you invoke"
+ },
+ {
+  "id": 172,
+  "en": ", personal Google Accounts): Ask in plain language or run"
+ },
+ {
+  "id": 173,
+  "en": ", personal Google Accounts): Switch between\nthe"
+ },
+ {
+  "id": 174,
+  "en": ", personal accounts)"
+ },
+ {
+  "id": 175,
+  "en": ", rather than bare or wildcard grants. Review the\ngrants before you turn the automation on."
+ },
+ {
+  "id": 176,
+  "en": ", refer to the"
+ },
+ {
+  "id": 177,
+  "en": ", release\nboth keys, then press the second key combination."
+ },
+ {
+  "id": 178,
+  "en": ", renames the"
+ },
+ {
+  "id": 179,
+  "en": ", review its permissions, and turn it on. Once it’s turned on,\nyou can also start a run right away with"
+ },
+ {
+  "id": 180,
+  "en": ", show or hide the"
+ },
+ {
+  "id": 181,
+  "en": ", show or hide the selected member’s details."
+ },
+ {
+  "id": 182,
+  "en": ", showing the file name, origin, any\nredirect source, MIME type, and destination folder. You can allow downloads\nfrom that domain for the current run, for the conversation, or always ("
+ },
+ {
+  "id": 183,
+  "en": ", showing with a mangled"
+ },
+ {
+  "id": 184,
+  "en": ", so reads and writes outside the workspace now go through without a prompt, and headless"
+ },
+ {
+  "id": 185,
+  "en": ", so these visual changes make Antigravity more approachable and intuitive for professional knowledge work without giving up any underlying capability."
+ },
+ {
+  "id": 186,
+  "en": ", the agent might ask for approval\nbefore it reads"
+ },
+ {
+  "id": 187,
+  "en": ", turned\noff until you turn it on in the"
+ },
+ {
+  "id": 188,
+  "en": ", type"
+ },
+ {
+  "id": 189,
+  "en": ", using\nthe zone or city you mention, or your computer’s timezone."
+ },
+ {
+  "id": 190,
+  "en": ", where you can add"
+ },
+ {
+  "id": 191,
+  "en": ", which now indents the sign-in link like the surrounding text and sets it apart with a blank line, no longer underlines trailing blank space in wrapped links, and uses the plugin's display name from"
+ },
+ {
+  "id": 192,
+  "en": ", which now work out of the box without setting Option to act as Alt in your terminal, where previously pressing them did nothing or typed a character such as"
+ },
+ {
+  "id": 193,
+  "en": ", which opens a new conversation with the"
+ },
+ {
+  "id": 194,
+  "en": ", with each member’s state ("
+ },
+ {
+  "id": 195,
+  "en": ", with interactive download prompts in"
+ },
+ {
+  "id": 196,
+  "en": ", with removed workers in a collapsible"
+ },
+ {
+  "id": 197,
+  "en": ", working with Antigravity turns into orchestrating a coordinated system of specialized agents that plan, build, and verify in parallel."
+ },
+ {
+  "id": 198,
+  "en": ", your current conversation becomes the swarm’s"
+ },
+ {
+  "id": 199,
+  "en": ". Both layouts run the exact same Antigravity agent, with full access to frontier models, local files,"
+ },
+ {
+  "id": 200,
+  "en": ". Business and"
+ },
+ {
+  "id": 201,
+  "en": ". CLI only:"
+ },
+ {
+  "id": 202,
+  "en": ". Enter"
+ },
+ {
+  "id": 203,
+  "en": ". For Chrome setup and DevTools profiling tools,\nrefer to the"
+ },
+ {
+  "id": 204,
+  "en": ". For a pool of similar workers, it can add a\nnumbered group, such as"
+ },
+ {
+  "id": 205,
+  "en": ". For all manifest types and fields, refer to"
+ },
+ {
+  "id": 206,
+  "en": ". For how"
+ },
+ {
+  "id": 207,
+  "en": ". If you decline, you can review permissions\nand turn the automation on in the Automations tab."
+ },
+ {
+  "id": 208,
+  "en": ". If you have text selected,\nonly the selection is attached; otherwise, the terminal’s recent output is\nattached. On macOS, you can also press"
+ },
+ {
+  "id": 209,
+  "en": ". If you open the pane before the swarm starts, it shows"
+ },
+ {
+  "id": 210,
+  "en": ". It appears only when the agent has saved a link."
+ },
+ {
+  "id": 211,
+  "en": ". New automations\nstart under"
+ },
+ {
+  "id": 212,
+  "en": ". On business and enterprise accounts,"
+ },
+ {
+  "id": 213,
+  "en": ". Supported languages and frameworks include:"
+ },
+ {
+  "id": 214,
+  "en": ". The Antigravity IDE doesn’t\ninclude a built-in browser."
+ },
+ {
+  "id": 215,
+  "en": ". The diff tab’s title bar then shows"
+ },
+ {
+  "id": 216,
+  "en": ". To allow every port on"
+ },
+ {
+  "id": 217,
+  "en": ". To change or delete a rule, click"
+ },
+ {
+  "id": 218,
+  "en": ". To clear cookies and\nstorage for a specific site, click the connection security icon in the address\nbar and select"
+ },
+ {
+  "id": 219,
+  "en": ". When the built-in browser agent is\nactive on your account, it displays"
+ },
+ {
+  "id": 220,
+  "en": ". When using the Remote Agents feature, you will also be able to delete your data at any time by navigating to your settings. Note that such Interactions will be used in accordance with the terms of this Agreement unless and until you request deletion in accordance with the previous sentence."
+ },
+ {
+  "id": 221,
+  "en": ". You can also start the same\nflow by selecting"
+ },
+ {
+  "id": 222,
+  "en": ". Your message goes to that\nworker only, not to the board. For details, see"
+ },
+ {
+  "id": 223,
+  "en": "/ Node.js in CLI; bundled runtime in App)"
+ },
+ {
+  "id": 224,
+  "en": "/ Node.js; local workspaces)"
+ },
+ {
+  "id": 225,
+  "en": "/automation compared with /schedule"
+ },
+ {
+  "id": 226,
+  "en": "/swarm, Font size setting, split-view plugins, and browser download approvals"
+ },
+ {
+  "id": 227,
+  "en": "10 Nov 2026"
+ },
+ {
+  "id": 228,
+  "en": "9 Nov 2026"
+ },
+ {
+  "id": 229,
+  "en": ":\nAllow or block the agent from reading and editing files outside your\nworkspace."
+ },
+ {
+  "id": 230,
+  "en": ":\nAsk how to use or configure Antigravity and get answers from the official\ndocumentation."
+ },
+ {
+  "id": 231,
+  "en": ":\nAvailable in the"
+ },
+ {
+  "id": 232,
+  "en": ":\nChoose"
+ },
+ {
+  "id": 233,
+  "en": ":\nLoad the customization reference before building rules, skills, plugins,\nhooks, or MCP servers."
+ },
+ {
+  "id": 234,
+  "en": ":\nRuns directly inside the App’s built-in side-panel browser with zero external\nbrowser setup, parallel tabs across concurrent subagents, an animated live\ncursor, a one-click"
+ },
+ {
+  "id": 235,
+  "en": ":\nThe subagent doesn’t create a separate Chrome profile. Instead, it connects to\nthe Google Chrome that’s already running on your computer through Chrome’s\nremote debugging and works in that browser."
+ },
+ {
+  "id": 236,
+  "en": ": A browser subagent cannot attach\narbitrary files from disk. Only files staged for the task (up to 20 files, 50\nMiB each, 100 MiB total) can be selected, and every upload pauses with"
+ },
+ {
+  "id": 237,
+  "en": ": A diagram of who mentioned whom, with arrows weighted by post\ncount. Use the replay controls to step or play through the swarm’s posts from\nthe first to the latest, or click"
+ },
+ {
+  "id": 238,
+  "en": ": A rule matches the domain and its regular\nsubdomains. It doesn’t match paths, so a rule for"
+ },
+ {
+  "id": 239,
+  "en": ": A separate, dockable settings window\nthat keeps its state across restarts."
+ },
+ {
+  "id": 240,
+  "en": ": Add servers manually in"
+ },
+ {
+  "id": 241,
+  "en": ": Agent-controlled\npages cannot enter fullscreen, lock your mouse pointer or keyboard\n("
+ },
+ {
+  "id": 242,
+  "en": ": Antigravity uses the folder of the open solution (or your"
+ },
+ {
+  "id": 243,
+  "en": ": Apply multi-agent reasoning to\nhard problems."
+ },
+ {
+  "id": 244,
+  "en": ": Ask the coordinator what each worker is doing, what’s\nbeen posted to the board, or what’s blocking progress."
+ },
+ {
+  "id": 245,
+  "en": ": Because the Chrome DevTools MCP server runs alongside the workspace agent process,"
+ },
+ {
+  "id": 246,
+  "en": ": Browse and install"
+ },
+ {
+  "id": 247,
+  "en": ": Browser subagents run on a Gemini Flash model by default to\nkeep UI interactions fast and conserve higher-tier quota. To run the browser\nsubagent on a specific model from your model picker, ask for it in your\nprompt."
+ },
+ {
+  "id": 248,
+  "en": ": Browser subagents run without taking keyboard focus away\nfrom your conversation box or other tabs. Scrolling or clicking inside an\nagent-controlled tab doesn’t abort the run, and opening a manual tab of your\nown keeps working normally."
+ },
+ {
+  "id": 249,
+  "en": ": Build on Antigravity\nprogrammatically."
+ },
+ {
+  "id": 250,
+  "en": ": Capture screenshots, console and network logs, performance traces, Lighthouse audits, and optional WebM session recordings."
+ },
+ {
+  "id": 251,
+  "en": ": Changes are computed with Visual Studio’s hierarchical\ndiff engine, with word-level comparison and normalized line endings ("
+ },
+ {
+  "id": 252,
+  "en": ": Choose\nwhether the Chrome-based subagent can run custom JavaScript ("
+ },
+ {
+  "id": 253,
+  "en": ": Choose whether clicking web links in chat opens them in the"
+ },
+ {
+  "id": 254,
+  "en": ": Click a web link in an agent response to open it in the built-in browser ("
+ },
+ {
+  "id": 255,
+  "en": ": Click the red"
+ },
+ {
+  "id": 256,
+  "en": ": Configure the Antigravity App and CLI."
+ },
+ {
+  "id": 257,
+  "en": ": Connect the agent to external tools and services."
+ },
+ {
+  "id": 258,
+  "en": ": Controls whether the"
+ },
+ {
+  "id": 259,
+  "en": ": Controls whether the Chrome-based"
+ },
+ {
+  "id": 260,
+  "en": ": Controls your running\nlocal Google Chrome ("
+ },
+ {
+  "id": 261,
+  "en": ": Covers the"
+ },
+ {
+  "id": 262,
+  "en": ": Covers the built-in browser agent in the Antigravity App downloading files from a domain (configurable under"
+ },
+ {
+  "id": 263,
+  "en": ": Ensure"
+ },
+ {
+  "id": 264,
+  "en": ": Explore every slash command\nin Antigravity."
+ },
+ {
+  "id": 265,
+  "en": ": Flags, subcommands, and\nCLI slash commands."
+ },
+ {
+  "id": 266,
+  "en": ": Give the agent persistent guidelines and constraints."
+ },
+ {
+  "id": 267,
+  "en": ": Google properties that hold sensitive account\nor workspace data—such as"
+ },
+ {
+  "id": 268,
+  "en": ": Identity provider pages\n("
+ },
+ {
+  "id": 269,
+  "en": ": If Gemini Flash quota runs out or isn’t available, the\nagent stops and asks how you want to proceed instead of switching to another\nmodel automatically."
+ },
+ {
+  "id": 270,
+  "en": ": If your organization’s administrator disables the\nbrowser subagent, the"
+ },
+ {
+  "id": 271,
+  "en": ": If you’re actively reading a tab in the side\npanel when the agent starts browsing, new browser subagents open their own\ntabs in the background instead of navigating away from the page you’re\nviewing."
+ },
+ {
+  "id": 272,
+  "en": ": In the built-in browser, the\nsubagent acts through structured browser actions inside an isolated worker\nwith no workspace/shell tools and no arbitrary in-page JavaScript\nevaluation, and network diagnostics strip cookies,"
+ },
+ {
+  "id": 273,
+  "en": ": Install the root certificate in your\nsystem’s trust store (Keychain Access on macOS, the Windows certificate\nstore, or your distribution’s CA bundle on Linux). The background"
+ },
+ {
+  "id": 274,
+  "en": ": Learn how access grants work."
+ },
+ {
+  "id": 275,
+  "en": ": Learn how automations and other sidecars are\nconfigured, including"
+ },
+ {
+  "id": 276,
+  "en": ": Learn how automations and other sidecars are\nconfigured."
+ },
+ {
+  "id": 277,
+  "en": ": Learn how permission presets,"
+ },
+ {
+  "id": 278,
+  "en": ": Learn how subagents run and how to define\nyour own."
+ },
+ {
+  "id": 279,
+  "en": ": Loopback addresses ("
+ },
+ {
+  "id": 280,
+  "en": ": Manage browser, file,\nartifact, and review tabs side by side with your conversation."
+ },
+ {
+  "id": 281,
+  "en": ": Message subagents and workers\ndirectly."
+ },
+ {
+  "id": 282,
+  "en": ": Opens and interacts with web pages for UI playtesting, visual screenshots, and console or network inspection. On personal Google Accounts in the Antigravity App ("
+ },
+ {
+  "id": 283,
+  "en": ": Package customizations to share across projects\nand teams."
+ },
+ {
+  "id": 284,
+  "en": ": Point this variable at a PEM file that contains\nthe root certificate so the extension’s own requests, including the\ndownload of the background server, trust the certificate chain. Set it in\nyour environment before you launch VS Code."
+ },
+ {
+  "id": 285,
+  "en": ": Pre-configure"
+ },
+ {
+  "id": 286,
+  "en": ": Pre-configure site and\nfile-download rules in"
+ },
+ {
+  "id": 287,
+  "en": ": Rolling out on macOS,\nWindows, and Linux for"
+ },
+ {
+  "id": 288,
+  "en": ": Run commands at specific points in the agent\nloop."
+ },
+ {
+  "id": 289,
+  "en": ": Run long-horizon\nmulti-agent projects."
+ },
+ {
+  "id": 290,
+  "en": ": Run multiple"
+ },
+ {
+  "id": 291,
+  "en": ": Save browser screenshots as artifacts and\nleave region comments for the agent."
+ },
+ {
+  "id": 292,
+  "en": ": See where\nAntigravity looks for customizations and which one wins."
+ },
+ {
+  "id": 293,
+  "en": ": Select text on a page and right-click to\nchoose"
+ },
+ {
+  "id": 294,
+  "en": ": Sensitive Google properties—such as"
+ },
+ {
+  "id": 295,
+  "en": ": Set one-time\ntimers and recurring schedules within a conversation."
+ },
+ {
+  "id": 296,
+  "en": ": Set up Chrome remote\ndebugging and explore Chrome DevTools MCP capabilities and example prompts."
+ },
+ {
+  "id": 297,
+  "en": ": Set up a\npersistent background automation with the agent’s help."
+ },
+ {
+  "id": 298,
+  "en": ": Set up a\npersistent scheduled automation with the agent’s help."
+ },
+ {
+  "id": 299,
+  "en": ": Swarm is in preview. Every worker is its own agent, so a swarm uses\nquota much faster than a single conversation."
+ },
+ {
+  "id": 300,
+  "en": ": Tab completion, inline commands, the chat panel, and\neditor integrations."
+ },
+ {
+  "id": 301,
+  "en": ": Teach the agent procedures it can run on\ndemand or as slash commands."
+ },
+ {
+  "id": 302,
+  "en": ": The browser subagent runs directly inside the App’s built-in\nside-panel browser rather than Google Chrome. It keeps an isolated, persistent\ncookie profile per Antigravity account, separate from Chrome; refer to"
+ },
+ {
+  "id": 303,
+  "en": ": The built-in browser keeps an isolated, persistent\ncookie profile for each account you sign in with in Antigravity—separate from\nyour Chrome profile—so your site sessions stay signed in across tabs and app\nrestarts. When a browser task hits Google Sign-In, a third-party OAuth or SSO\nprovider (such as Microsoft, Apple, Okta, or Auth0), multi-factor\nauthentication, a passkey prompt, or a CAPTCHA:"
+ },
+ {
+  "id": 304,
+  "en": ": The built-in browser keeps its own cookies and sign-ins per Antigravity account, separate from your Chrome profile. Configure link behavior, download folder, browsing history, and actuation rules in"
+ },
+ {
+  "id": 305,
+  "en": ": The chat window where you converse with the\nagent. Dock it anywhere, like any other Visual Studio tool window.\nAntigravity restores your last active conversation for each solution when you\nrestart Visual Studio."
+ },
+ {
+  "id": 306,
+  "en": ": The coordinator, then the workers grouped into"
+ },
+ {
+  "id": 307,
+  "en": ": The live feed of posts, with each post’s sender, recipients,\nnumber, and time. Posts that the member you’re viewing hasn’t read yet appear\nbelow a"
+ },
+ {
+  "id": 308,
+  "en": ": The system protects three navigation actions, which you\ncan’t disable:"
+ },
+ {
+  "id": 309,
+  "en": ": These rules apply to the browser subagent. Web pages\nthat the main agent reads directly without opening a browser tab are\ncontrolled by"
+ },
+ {
+  "id": 310,
+  "en": ": Turn corrections from the\ncurrent session into rules and skills."
+ },
+ {
+  "id": 311,
+  "en": ": Turns agent browser tools on or off."
+ },
+ {
+  "id": 312,
+  "en": ": Use the"
+ },
+ {
+  "id": 313,
+  "en": ": View,"
+ },
+ {
+  "id": 314,
+  "en": ": Visual Studio 2022 (version 17.14 or later) or Visual Studio 2026 on Windows 10 or 11."
+ },
+ {
+  "id": 315,
+  "en": ": Watch live built-in browser workflows, parallel\nbrowser tabs, sign-in handoff, and browser settings in the Antigravity App."
+ },
+ {
+  "id": 316,
+  "en": ": When the browser subagent opens a page or triggers a file download, it checks your"
+ },
+ {
+  "id": 317,
+  "en": ": While an agent controls a tab, the tab’s icon\nchanges to an agent cursor arrow (with a spinning ring while a page loads). On\nthe page, an animated cursor moves between targets, adapts for scrolling and\ntyping, and displays a status pill describing the current step (or"
+ },
+ {
+  "id": 318,
+  "en": ": Workers run on the same model as your conversation. To use a\ndifferent model for one worker or for all of them, say so in your prompt, for\nexample, “run the verifier on a different model than the workers.” The model\nyou ask for must be one you can choose in the model picker. You can also ask\nthe coordinator to move a waiting worker to another model later; the worker\nkeeps its conversation and continues on the new model."
+ },
+ {
+  "id": 319,
+  "en": ": Workers share your workspace by default. When several workers\nedit or build at the same time, the coordinator can give each one its own\nworking copy of your repository. Removing a worker deletes its working copy,\nso the coordinator has the worker land its changes first."
+ },
+ {
+  "id": 320,
+  "en": ": allow the sites that the\nsubagent can open or download from without asking, and deny the ones that it\nmust never use."
+ },
+ {
+  "id": 321,
+  "en": ": hold"
+ },
+ {
+  "id": 322,
+  "en": ": if you choose now, it runs the task\nin the current conversation and records the exact permissions the run\nneeded."
+ },
+ {
+  "id": 323,
+  "en": ": installing the Python SDK, a quickstart with the"
+ },
+ {
+  "id": 324,
+  "en": ": it lists the schedule, task, and\npermissions, with an"
+ },
+ {
+  "id": 325,
+  "en": ": it refines what you want the task to do\ninto instructions that work without any earlier conversation."
+ },
+ {
+  "id": 326,
+  "en": ": it saves the automation to"
+ },
+ {
+  "id": 327,
+  "en": ": loading skills and plugins from other folders with"
+ },
+ {
+  "id": 328,
+  "en": ": progressive disclosure for skills and"
+ },
+ {
+  "id": 329,
+  "en": ": slash commands, flags, settings, and best practices."
+ },
+ {
+  "id": 330,
+  "en": ": the sidebar, chat canvas, and agent settings and\npermissions."
+ },
+ {
+  "id": 331,
+  "en": ": type"
+ },
+ {
+  "id": 332,
+  "en": ": what rules, skills, plugins, hooks, and MCP servers\nare for, and which file or folder defines each one."
+ },
+ {
+  "id": 333,
+  "en": ": where Antigravity looks for customizations,\nsuch as the"
+ },
+ {
+  "id": 334,
+  "en": ": you choose a cadence, day, and time. The agent\nalways pins the schedule to an IANA timezone with"
+ },
+ {
+  "id": 335,
+  "en": ";\nthe desktop Antigravity App includes its own bundled runtime)."
+ },
+ {
+  "id": 336,
+  "en": "; each command now becomes a skill named after its folder, including commands with no frontmatter or with Claude Code-style values such as"
+ },
+ {
+  "id": 337,
+  "en": "; forks can target a new worktree."
+ },
+ {
+  "id": 338,
+  "en": "; set"
+ },
+ {
+  "id": 339,
+  "en": "A layered hierarchy explores hypotheses and verifies solutions"
+ },
+ {
+  "id": 340,
+  "en": "A plugin's Accounts tab now appears sooner and shows why signing in failed, for example when you denied access in your browser. Plugin accounts aren't available for business and enterprise accounts."
+ },
+ {
+  "id": 341,
+  "en": "A verifier checks the work."
+ },
+ {
+  "id": 342,
+  "en": "A worker starts with a clean context in\nits own conversation. Its brief, which says what it owns, what it must not\ntouch, and what “done” looks like, is posted to the board so every member\ncan see who is doing what."
+ },
+ {
+  "id": 343,
+  "en": "A worker that has nothing to do, or a\ncoordinator waiting for reports, goes to sleep on the board without using\ntokens. It wakes automatically when another member mentions it."
+ },
+ {
+  "id": 344,
+  "en": "Accept\nAll"
+ },
+ {
+  "id": 345,
+  "en": "Accept the focused change, side-by-side diff, or pending agent step"
+ },
+ {
+  "id": 346,
+  "en": "Accurate diffs"
+ },
+ {
+  "id": 347,
+  "en": "Add Terminal Selection or Output to Chat"
+ },
+ {
+  "id": 348,
+  "en": "Add screenshot to\nconversation"
+ },
+ {
+  "id": 349,
+  "en": "Add screenshot to conversation"
+ }
+]

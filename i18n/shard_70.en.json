@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "is set)."
+ },
+ {
+  "id": 2,
+  "en": "is set). Required to opt into"
+ },
+ {
+  "id": 3,
+  "en": "is set, starting the agent fails\nwith"
+ },
+ {
+  "id": 4,
+  "en": "is set. See"
+ },
+ {
+  "id": 5,
+  "en": "is specified on"
+ },
+ {
+  "id": 6,
+  "en": "is specified."
+ },
+ {
+  "id": 7,
+  "en": "is supplied whenever MCP-scoped rules are present, raising"
+ },
+ {
+  "id": 8,
+  "en": "is supported and non-empty"
+ },
+ {
+  "id": 9,
+  "en": "is supported)"
+ },
+ {
+  "id": 10,
+  "en": "is the Layer 1 async context manager entry point. It deep-copies declarative configuration (preserving object identity for"
+ },
+ {
+  "id": 11,
+  "en": "is the MCP tool name and whose"
+ },
+ {
+  "id": 12,
+  "en": "is the sole policy)"
+ },
+ {
+  "id": 13,
+  "en": "is unset (also read from"
+ },
+ {
+  "id": 14,
+  "en": "is unset)."
+ },
+ {
+  "id": 15,
+  "en": "is unused on local configs). Pass"
+ },
+ {
+  "id": 16,
+  "en": "is upgraded to prompt with"
+ },
+ {
+  "id": 17,
+  "en": "is used, or"
+ },
+ {
+  "id": 18,
+  "en": "items"
+ },
+ {
+  "id": 19,
+  "en": "items):"
+ },
+ {
+  "id": 20,
+  "en": "items; inspect"
+ },
+ {
+  "id": 21,
+  "en": "itself and every tool invoked by spawned"
+ },
+ {
+  "id": 22,
+  "en": "itself runs with core dependencies only)"
+ },
+ {
+  "id": 23,
+  "en": "jitter range (capped at 4 minutes) for transient errors such as HTTP"
+ },
+ {
+  "id": 24,
+  "en": "jitter) and 4 output retries."
+ },
+ {
+  "id": 25,
+  "en": "keeps only gains that compose cleanly under true evaluation"
+ },
+ {
+  "id": 26,
+  "en": "keeps the default message."
+ },
+ {
+  "id": 27,
+  "en": "keyed by"
+ },
+ {
+  "id": 28,
+  "en": "knowledge transfer"
+ },
+ {
+  "id": 29,
+  "en": "layouts"
+ },
+ {
+  "id": 30,
+  "en": "lazily imports"
+ },
+ {
+  "id": 31,
+  "en": "legacy and codebase migrations"
+ },
+ {
+  "id": 32,
+  "en": "less CPU per placement, with zero infeasible placements."
+ },
+ {
+  "id": 33,
+  "en": "let the agent interact directly with\nexternal services—such as creating GitHub pull requests, searching Drive, or\nconnecting to partner tools."
+ },
+ {
+  "id": 34,
+  "en": "lifecycle, single-turn"
+ },
+ {
+  "id": 35,
+  "en": "light"
+ },
+ {
+  "id": 36,
+  "en": "limits,"
+ },
+ {
+  "id": 37,
+  "en": "links, or"
+ },
+ {
+  "id": 38,
+  "en": "list as long as each server has a distinct"
+ },
+ {
+  "id": 39,
+  "en": "list to extract typed records from\nunstructured files:"
+ },
+ {
+  "id": 40,
+  "en": "list to react to matching file updates:"
+ },
+ {
+  "id": 41,
+  "en": "list with highest merge priority across"
+ },
+ {
+  "id": 42,
+  "en": "list),"
+ },
+ {
+  "id": 43,
+  "en": "list, or config validation raises"
+ },
+ {
+  "id": 44,
+  "en": "list. Safety policies and tool lifecycle hooks ("
+ },
+ {
+  "id": 45,
+  "en": "list:"
+ },
+ {
+  "id": 46,
+  "en": "live in"
+ },
+ {
+  "id": 47,
+  "en": "load\nautomatically in remote conversations, alongside the built-in"
+ },
+ {
+  "id": 48,
+  "en": "loads your"
+ },
+ {
+  "id": 49,
+  "en": "logger hierarchy. Configure it directly or pass"
+ },
+ {
+  "id": 50,
+  "en": "logger level and backend tracing ("
+ },
+ {
+  "id": 51,
+  "en": "logger level immediately when the configuration is instantiated ("
+ },
+ {
+  "id": 52,
+  "en": "logger level, defaulting to"
+ },
+ {
+  "id": 53,
+  "en": "logs a warning)."
+ },
+ {
+  "id": 54,
+  "en": "long ("
+ },
+ {
+  "id": 55,
+  "en": "loops (including"
+ },
+ {
+  "id": 56,
+  "en": "loops,"
+ },
+ {
+  "id": 57,
+  "en": "macOS SSL certificate errors"
+ },
+ {
+  "id": 58,
+  "en": "maintain\nindependent positions over the same buffer, you can process them in parallel\nwith"
+ },
+ {
+  "id": 59,
+  "en": "maintains a shared internal chunk buffer. Every iterator on a"
+ },
+ {
+  "id": 60,
+  "en": "manages the LiteRT-LM engine lifecycle,\nvision translation, thought streaming, and multi-turn KV prefix caching\ndirectly."
+ },
+ {
+  "id": 61,
+  "en": "manages the strategy lifecycle and records\nhistory, usage, and compaction indices, while"
+ },
+ {
+  "id": 62,
+  "en": "manifest."
+ },
+ {
+  "id": 63,
+  "en": "mapping the root conversation trajectory ID and each spawned"
+ },
+ {
+  "id": 64,
+  "en": "marketers"
+ },
+ {
+  "id": 65,
+  "en": "matched or exceeded Carbon"
+ },
+ {
+  "id": 66,
+  "en": "matches the configured server"
+ },
+ {
+  "id": 67,
+  "en": "matching"
+ },
+ {
+  "id": 68,
+  "en": "matching your JSON\nSchema) rather than a Pydantic instance, call"
+ },
+ {
+  "id": 69,
+  "en": "max output minus"
+ },
+ {
+  "id": 70,
+  "en": "may be empty when the model submits its result directly\nthrough"
+ },
+ {
+  "id": 71,
+  "en": "measure net uncached input tokens)."
+ },
+ {
+  "id": 72,
+  "en": "media from custom tools."
+ },
+ {
+  "id": 73,
+  "en": "member"
+ },
+ {
+  "id": 74,
+  "en": "member and turns off when both"
+ },
+ {
+  "id": 75,
+  "en": "member to"
+ },
+ {
+  "id": 76,
+  "en": "members"
+ },
+ {
+  "id": 77,
+  "en": "members (including"
+ },
+ {
+  "id": 78,
+  "en": "merged by earlier hooks, the first"
+ },
+ {
+  "id": 79,
+  "en": "merged with"
+ },
+ {
+  "id": 80,
+  "en": "messages on"
+ },
+ {
+  "id": 81,
+  "en": "methodologies."
+ },
+ {
+  "id": 82,
+  "en": "methods (independent from"
+ },
+ {
+  "id": 83,
+  "en": "methods and properties"
+ },
+ {
+  "id": 84,
+  "en": "migrations"
+ },
+ {
+  "id": 85,
+  "en": "missed merges;"
+ },
+ {
+  "id": 86,
+  "en": "mode, invoking built-in slash\ncommands such as"
+ },
+ {
+  "id": 87,
+  "en": "model\nwhile inheriting your top-level authentication settings and keeping"
+ },
+ {
+  "id": 88,
+  "en": "model capturing a single trajectory event across the root agent or\na nested subagent:"
+ },
+ {
+  "id": 89,
+  "en": "model checkpoint file. Tilde ("
+ },
+ {
+  "id": 90,
+  "en": "model exposes:"
+ },
+ {
+  "id": 91,
+  "en": "model, or local OpenAI-compatible server (no API key)"
+ },
+ {
+  "id": 92,
+  "en": "model."
+ },
+ {
+  "id": 93,
+  "en": "models and configuration"
+ },
+ {
+  "id": 94,
+  "en": "more tasks placed per pass, and"
+ },
+ {
+  "id": 95,
+  "en": "mount folders from your workstation,\nprojects in Remote Agents attach external context under"
+ },
+ {
+  "id": 96,
+  "en": "ms default),"
+ },
+ {
+  "id": 97,
+  "en": "ms initial sleep,"
+ },
+ {
+  "id": 98,
+  "en": "multiplier,"
+ },
+ {
+  "id": 99,
+  "en": "musl)"
+ },
+ {
+  "id": 100,
+  "en": "must also allow"
+ },
+ {
+  "id": 101,
+  "en": "must be a JSON-serializable"
+ },
+ {
+  "id": 102,
+  "en": "must be a non-empty, non-whitespace string or Pydantic validation raises"
+ },
+ {
+  "id": 103,
+  "en": "must be an"
+ },
+ {
+  "id": 104,
+  "en": "must be non-empty, or validation raises"
+ },
+ {
+  "id": 105,
+  "en": "must be positive, or it raises"
+ },
+ {
+  "id": 106,
+  "en": "must be present (from arguments or environment\nvariables) unless"
+ },
+ {
+  "id": 107,
+  "en": "must exist on disk or startup raises"
+ },
+ {
+  "id": 108,
+  "en": "must match a"
+ },
+ {
+  "id": 109,
+  "en": "must specify a valid"
+ },
+ {
+  "id": 110,
+  "en": "namespace ("
+ },
+ {
+  "id": 111,
+  "en": "nearly 5× as many LLM calls"
+ },
+ {
+  "id": 112,
+  "en": "net uncached"
+ },
+ {
+  "id": 113,
+  "en": "noise spread"
+ },
+ {
+  "id": 114,
+  "en": "nor"
+ },
+ {
+  "id": 115,
+  "en": "normalizes common path keys ("
+ },
+ {
+  "id": 116,
+  "en": "object directly, plus an optional"
+ },
+ {
+  "id": 117,
+  "en": "object rather than\nthe class) raises"
+ },
+ {
+  "id": 118,
+  "en": "objects ("
+ },
+ {
+  "id": 119,
+  "en": "objects as they arrive, appends each to"
+ },
+ {
+  "id": 120,
+  "en": "objects attached to a"
+ },
+ {
+  "id": 121,
+  "en": "objects locally and expose them only to selected subagents, configure"
+ },
+ {
+  "id": 122,
+  "en": "of a"
+ },
+ {
+  "id": 123,
+  "en": "of completed"
+ },
+ {
+  "id": 124,
+  "en": "of completed ("
+ },
+ {
+  "id": 125,
+  "en": "of the most recent step with"
+ },
+ {
+  "id": 126,
+  "en": "omits"
+ },
+ {
+  "id": 127,
+  "en": "on PyPI"
+ },
+ {
+  "id": 128,
+  "en": "on Windows).\nCloning the"
+ },
+ {
+  "id": 129,
+  "en": "on a configuration instance (for example,"
+ },
+ {
+  "id": 130,
+  "en": "on a host without verified Metal or CUDA GPU acceleration."
+ },
+ {
+  "id": 131,
+  "en": "on a host without verified Metal or CUDA acceleration."
+ },
+ {
+  "id": 132,
+  "en": "on a machine, the CLI creates a default\nproject named"
+ },
+ {
+  "id": 133,
+  "en": "on an agent that calls a custom async tool."
+ },
+ {
+  "id": 134,
+  "en": "on any"
+ },
+ {
+  "id": 135,
+  "en": "on drain)."
+ },
+ {
+  "id": 136,
+  "en": "on each individual"
+ },
+ {
+  "id": 137,
+  "en": "on each intermediate subagent that delegates to the next tier."
+ },
+ {
+  "id": 138,
+  "en": "on failure or if the tool is unsupported or disabled."
+ },
+ {
+  "id": 139,
+  "en": "on invalid JSON"
+ },
+ {
+  "id": 140,
+  "en": "on it."
+ },
+ {
+  "id": 141,
+  "en": "on its own approves file access\noutside"
+ },
+ {
+  "id": 142,
+  "en": "on its own disables automatic workspace path containment for file tools in addition to permitting"
+ },
+ {
+  "id": 143,
+  "en": "on its own during"
+ },
+ {
+  "id": 144,
+  "en": "on local configs in"
+ },
+ {
+  "id": 145,
+  "en": "on local configs."
+ },
+ {
+  "id": 146,
+  "en": "on local or pre-configured targets."
+ },
+ {
+  "id": 147,
+  "en": "on local sessions, and"
+ },
+ {
+  "id": 148,
+  "en": "on non-retryable HTTP"
+ },
+ {
+  "id": 149,
+  "en": "on normal completion; see"
+ },
+ {
+  "id": 150,
+  "en": "on other terminal\nHTTP failures such as"
+ },
+ {
+  "id": 151,
+  "en": "on resumed sessions."
+ },
+ {
+  "id": 152,
+  "en": "on subagents that should not see them."
+ },
+ {
+  "id": 153,
+  "en": "on syntax errors or disallowed AST nodes."
+ },
+ {
+  "id": 154,
+  "en": "on text Gemini/Vertex models, preserving explicit caller fields (including"
+ },
+ {
+  "id": 155,
+  "en": "on the config object, but a\nnon-empty model name must be set before starting a session (omitting it fails\nconversation initialization with"
+ },
+ {
+  "id": 156,
+  "en": "on the root"
+ },
+ {
+  "id": 157,
+  "en": "on the root agent, where"
+ },
+ {
+  "id": 158,
+  "en": "on the same\nresponse without re-running the turn:"
+ },
+ {
+  "id": 159,
+  "en": "on the server configuration (setting both raises"
+ },
+ {
+  "id": 160,
+  "en": "on timeout); returns"
+ },
+ {
+  "id": 161,
+  "en": "on tool failures, and raised by"
+ },
+ {
+  "id": 162,
+  "en": "on tool failures."
+ },
+ {
+  "id": 163,
+  "en": "on wakeup,"
+ },
+ {
+  "id": 164,
+  "en": "onboarding"
+ },
+ {
+  "id": 165,
+  "en": "onboarding and knowledge transfer"
+ },
+ {
+  "id": 166,
+  "en": "once the side\npanel is open) to launch an interactive shell inside the cloud environment. You\ncan run commands, inspect files, or interact with background dev servers started\nby"
+ },
+ {
+  "id": 167,
+  "en": "only if adding"
+ },
+ {
+  "id": 168,
+  "en": "only when\nyou need to replace the entire default system prompt."
+ },
+ {
+  "id": 169,
+  "en": "opt-out tool."
+ },
+ {
+  "id": 170,
+  "en": "options"
+ },
+ {
+  "id": 171,
+  "en": "options work on"
+ },
+ {
+  "id": 172,
+  "en": "options, see"
+ },
+ {
+  "id": 173,
+  "en": "or Vertex credentials, a"
+ },
+ {
+  "id": 174,
+  "en": "or a custom"
+ },
+ {
+  "id": 175,
+  "en": "or a custom endpoint without building a full"
+ },
+ {
+  "id": 176,
+  "en": "or an explicit policy list (see"
+ },
+ {
+  "id": 177,
+  "en": "or annotate it with the exact"
+ },
+ {
+  "id": 178,
+  "en": "or any"
+ },
+ {
+  "id": 179,
+  "en": "or as standalone"
+ },
+ {
+  "id": 180,
+  "en": "or asynchronous"
+ },
+ {
+  "id": 181,
+  "en": "or attach a"
+ },
+ {
+  "id": 182,
+  "en": "or cancel with"
+ },
+ {
+  "id": 183,
+  "en": "or consume both cursors together with"
+ },
+ {
+  "id": 184,
+  "en": "or exhausted"
+ },
+ {
+  "id": 185,
+  "en": "or if the backend does not report sandbox status. Combine"
+ },
+ {
+  "id": 186,
+  "en": "or in\nyour project setup script. Use"
+ },
+ {
+  "id": 187,
+  "en": "or inline skills."
+ },
+ {
+  "id": 188,
+  "en": "or later ("
+ },
+ {
+  "id": 189,
+  "en": "or per-tool rules; general glob or regex patterns are not interpreted). Passing"
+ },
+ {
+  "id": 190,
+  "en": "or reactive loops)"
+ },
+ {
+  "id": 191,
+  "en": "or relative paths raise"
+ },
+ {
+  "id": 192,
+  "en": "or standalone with"
+ },
+ {
+  "id": 193,
+  "en": "or the class docstring."
+ },
+ {
+  "id": 194,
+  "en": "or to a parent directory containing multiple skill subdirectories:"
+ },
+ {
+  "id": 195,
+  "en": "or tool hooks). The default"
+ },
+ {
+  "id": 196,
+  "en": "or typed as"
+ },
+ {
+  "id": 197,
+  "en": "otherwise. Include"
+ },
+ {
+  "id": 198,
+  "en": "output\ntokens per step (including for"
+ },
+ {
+  "id": 199,
+  "en": "override."
+ },
+ {
+  "id": 200,
+  "en": "overrides (merged onto"
+ },
+ {
+  "id": 201,
+  "en": "overrides both. Does not apply to"
+ },
+ {
+  "id": 202,
+  "en": "overrides per-subagent"
+ },
+ {
+  "id": 203,
+  "en": "overrides the model name on the parent agent’s endpoint."
+ },
+ {
+  "id": 204,
+  "en": "overrides those defaults while keeping the remaining\nlightweight settings intact."
+ },
+ {
+  "id": 205,
+  "en": "owns a Layer 2"
+ },
+ {
+  "id": 206,
+  "en": "package (use"
+ },
+ {
+  "id": 207,
+  "en": "package from"
+ },
+ {
+  "id": 208,
+  "en": "pairing the worker’s yardstick scores against the confirmed true scores across distinct candidates. Pairs whose true scores fall within the benchmark’s measured noise floor are filtered out so timing jitter never creates spurious signal; on the remaining resolved pairs, the evaluator measures"
+ },
+ {
+  "id": 209,
+  "en": "pane ("
+ },
+ {
+  "id": 210,
+  "en": "panel on the right (and the"
+ },
+ {
+  "id": 211,
+  "en": "panel on the right (or click"
+ },
+ {
+  "id": 212,
+  "en": "panel) in the Antigravity App and on"
+ },
+ {
+  "id": 213,
+  "en": "panel. The panel reloads your configuration and lists servers grouped under"
+ },
+ {
+  "id": 214,
+  "en": "parameter on"
+ },
+ {
+  "id": 215,
+  "en": "parameters"
+ },
+ {
+  "id": 216,
+  "en": "part to a prompt sequence to\ntrigger built-in harness commands without relying on raw string parsing. Both"
+ },
+ {
+  "id": 217,
+  "en": "passes a hierarchical"
+ },
+ {
+  "id": 218,
+  "en": "paste support). Code and commands running in the environment can read these\nvalues."
+ },
+ {
+  "id": 219,
+  "en": "path checks)."
+ },
+ {
+  "id": 220,
+  "en": "path rejected for"
+ },
+ {
+  "id": 221,
+  "en": "path rewriting) and leaves\nauthentication checks to the gateway. Configure both"
+ },
+ {
+  "id": 222,
+  "en": "payload, or"
+ },
+ {
+  "id": 223,
+  "en": "per-turn maximum output limit and an"
+ },
+ {
+  "id": 224,
+  "en": "permission preset (and"
+ },
+ {
+  "id": 225,
+  "en": "permission preset yet."
+ },
+ {
+  "id": 226,
+  "en": "permissions separately from"
+ },
+ {
+  "id": 227,
+  "en": "permits workspace file operations and denies"
+ },
+ {
+  "id": 228,
+  "en": "persona."
+ },
+ {
+  "id": 229,
+  "en": "pick high-headroom bottleneck (Amdahl’s law / roofline)"
+ },
+ {
+  "id": 230,
+  "en": "picks an available port automatically)."
+ },
+ {
+  "id": 231,
+  "en": "picks it up automatically:"
+ },
+ {
+  "id": 232,
+  "en": "pip"
+ },
+ {
+  "id": 233,
+  "en": "pipeline,"
+ },
+ {
+  "id": 234,
+  "en": "pipeline."
+ },
+ {
+  "id": 235,
+  "en": "plus"
+ },
+ {
+  "id": 236,
+  "en": "plus any tools invoked by spawned workflow agents (direct"
+ },
+ {
+  "id": 237,
+  "en": "plus the 3 deprecated directory search tools."
+ },
+ {
+  "id": 238,
+  "en": "png"
+ },
+ {
+  "id": 239,
+  "en": "poetry"
+ },
+ {
+  "id": 240,
+  "en": "points to a trusted Google domain (such as"
+ },
+ {
+  "id": 241,
+  "en": "policies."
+ },
+ {
+  "id": 242,
+  "en": "policy allows"
+ },
+ {
+  "id": 243,
+  "en": "policy allows custom tools automatically, whereas a"
+ },
+ {
+  "id": 244,
+  "en": "predicate and not"
+ },
+ {
+  "id": 245,
+  "en": "predicate or"
+ },
+ {
+  "id": 246,
+  "en": "predicate to restrict a rule based on runtime call arguments. Predicates can be synchronous or"
+ },
+ {
+  "id": 247,
+  "en": "predicates (inspecting"
+ },
+ {
+  "id": 248,
+  "en": "predicates, and blocking custom tools."
+ },
+ {
+  "id": 249,
+  "en": "preserves the auto-applied"
+ },
+ {
+  "id": 250,
+  "en": "preserves the underlying function’s name, docstring, and remaining parameter annotations. If you register more than one"
+ },
+ {
+  "id": 251,
+  "en": "preset"
+ },
+ {
+  "id": 252,
+  "en": "preset methods and"
+ },
+ {
+  "id": 253,
+  "en": "preset on"
+ },
+ {
+  "id": 254,
+  "en": "presets with a derived"
+ },
+ {
+  "id": 255,
+  "en": "presets."
+ },
+ {
+  "id": 256,
+  "en": "primitive included in a prompt list alongside text or media attachments."
+ },
+ {
+  "id": 257,
+  "en": "processes and remote Streamable HTTP MCP servers. You can manage MCP servers interactively with"
+ },
+ {
+  "id": 258,
+  "en": "product management"
+ },
+ {
+  "id": 259,
+  "en": "product managers"
+ },
+ {
+  "id": 260,
+  "en": "productivity briefings"
+ },
+ {
+  "id": 261,
+  "en": "prompt, missing safety policy, or mutually exclusive fields."
+ },
+ {
+  "id": 262,
+  "en": "prompt, or continuing an idle turn."
+ },
+ {
+  "id": 263,
+  "en": "prompt. If a previous turn is still active, drains remaining steps into history (or awaits"
+ },
+ {
+  "id": 264,
+  "en": "prompts into a web UI, chat bot, desktop client, or automated test harness. Import the interaction models from"
+ },
+ {
+  "id": 265,
+  "en": "prompts."
+ },
+ {
+  "id": 266,
+  "en": "propagates into each trigger so"
+ },
+ {
+  "id": 267,
+  "en": "provides 8 classmethod helpers that return"
+ },
+ {
+  "id": 268,
+  "en": "provides development-time terminal helpers for human-in-the-loop workflows (with ANSI and control-character sanitization on displayed tool names and arguments):"
+ },
+ {
+  "id": 269,
+  "en": "proxies"
+ },
+ {
+  "id": 270,
+  "en": "proxy ("
+ },
+ {
+  "id": 271,
+  "en": "raise"
+ },
+ {
+  "id": 272,
+  "en": "raises"
+ },
+ {
+  "id": 273,
+  "en": "raises a"
+ },
+ {
+  "id": 274,
+  "en": "rate limits,"
+ },
+ {
+  "id": 275,
+  "en": "rather than disabling delegation; remove"
+ },
+ {
+  "id": 276,
+  "en": "receives a"
+ },
+ {
+  "id": 277,
+  "en": "records are emitted)."
+ },
+ {
+  "id": 278,
+  "en": "reference"
+ },
+ {
+  "id": 279,
+  "en": "registers the instance in every matching pipeline automatically."
+ },
+ {
+  "id": 280,
+  "en": "remains"
+ },
+ {
+  "id": 281,
+  "en": "removes all built-in harness scaffolding and dynamic\nenvironment context, including active workspace paths, application data storage\npaths, skill discovery instructions, subagent coordination rules, and default\nsafety and tool protocols. If your agent relies on any of that context, assemble\nand inject it into"
+ },
+ {
+  "id": 282,
+  "en": "removes them from the model’s prompt and tool declarations entirely, saving context tokens and preventing attempted calls. By contrast,"
+ },
+ {
+  "id": 283,
+  "en": "renders"
+ },
+ {
+  "id": 284,
+  "en": "repeatedly after each"
+ },
+ {
+  "id": 285,
+  "en": "repeatedly on a fixed interval ("
+ },
+ {
+  "id": 286,
+  "en": "replaces the default"
+ },
+ {
+  "id": 287,
+  "en": "replaces the default prompt:"
+ },
+ {
+  "id": 288,
+  "en": "replaces the error delivered to the model."
+ },
+ {
+  "id": 289,
+  "en": "replaces the subagent’s default"
+ },
+ {
+  "id": 290,
+  "en": "repositories,"
+ },
+ {
+  "id": 291,
+  "en": "repository): Multi-Head Latent Attention (MLA), Sliding-Window Attention MLA (MLA SWA), Masked Dense MLA, Sparse MLA, and Streamindex TopK."
+ },
+ {
+  "id": 292,
+  "en": "requests:"
+ },
+ {
+  "id": 293,
+  "en": "required on each turn)."
+ },
+ {
+  "id": 294,
+  "en": "required when"
+ },
+ {
+  "id": 295,
+  "en": "required)"
+ },
+ {
+  "id": 296,
+  "en": "required), or returns a reusable multi-turn"
+ },
+ {
+  "id": 297,
+  "en": "requires an already-expanded absolute path ("
+ },
+ {
+  "id": 298,
+  "en": "requires confirmation even though"
+ },
+ {
+  "id": 299,
+  "en": "requires filesystem"
+ },
+ {
+  "id": 300,
+  "en": "requires the\ndirectory to exist):"
+ },
+ {
+  "id": 301,
+  "en": "rescore"
+ },
+ {
+  "id": 302,
+  "en": "resolves its final target\nlist, it merges sources in strict priority order:"
+ },
+ {
+  "id": 303,
+  "en": "responses (respecting\nserver"
+ },
+ {
+  "id": 304,
+  "en": "responses, and"
+ },
+ {
+  "id": 305,
+  "en": "responses, and dropped connections. Supports"
+ },
+ {
+  "id": 306,
+  "en": "restores the saved session if present and creates\nit otherwise."
+ },
+ {
+  "id": 307,
+  "en": "restricts which subagents the root agent can call directly."
+ },
+ {
+  "id": 308,
+  "en": "resume"
+ },
+ {
+  "id": 309,
+  "en": "retries\nwhen the model emits a malformed tool call or violates a configured"
+ },
+ {
+  "id": 310,
+  "en": "retries ("
+ },
+ {
+  "id": 311,
+  "en": "retries (see"
+ },
+ {
+  "id": 312,
+  "en": "retries, or"
+ },
+ {
+  "id": 313,
+  "en": "return values is not extracted automatically. The SDK delivers\nreturned media to the model as supplemental content in the same turn, so the\nmodel can inspect tool-produced screenshots, charts, or audio without requiring\na follow-up user prompt:"
+ },
+ {
+  "id": 314,
+  "en": "returns"
+ },
+ {
+  "id": 315,
+  "en": "returns a"
+ },
+ {
+  "id": 316,
+  "en": "returns a copy of"
+ },
+ {
+  "id": 317,
+  "en": "returns a lazy"
+ },
+ {
+  "id": 318,
+  "en": "returns a modified copy of the configuration and preserves any fields you explicitly set on the base config:"
+ },
+ {
+  "id": 319,
+  "en": "returns an"
+ },
+ {
+  "id": 320,
+  "en": "returns an independent cursor over a shared buffer (safe to consume sequentially or concurrently with"
+ },
+ {
+  "id": 321,
+  "en": "returns structural directives to Orchestrator"
+ },
+ {
+  "id": 322,
+  "en": "returns the most recent turn’s delta (or"
+ },
+ {
+  "id": 323,
+  "en": "root cause analysis"
+ },
+ {
+  "id": 324,
+  "en": "roughly 3.5% per year"
+ },
+ {
+  "id": 325,
+  "en": "router):"
+ },
+ {
+  "id": 326,
+  "en": "routes image generation to"
+ },
+ {
+  "id": 327,
+  "en": "routes requests to the Gemini Developer API.\nCreate an API key in"
+ },
+ {
+  "id": 328,
+  "en": "routes to"
+ },
+ {
+  "id": 329,
+  "en": "rule for each custom tool name. Duplicate tool names in the same agent raise"
+ },
+ {
+  "id": 330,
+  "en": "rule has a non-"
+ },
+ {
+  "id": 331,
+  "en": "rule per configuration; passing multiple"
+ },
+ {
+  "id": 332,
+  "en": "rules (including the default"
+ },
+ {
+  "id": 333,
+  "en": "rules for a strict allowlist posture."
+ },
+ {
+  "id": 334,
+  "en": "rules raises a"
+ },
+ {
+  "id": 335,
+  "en": "rules rather than relying on"
+ },
+ {
+  "id": 336,
+  "en": "rules so unassessed tools do not fail closed."
+ },
+ {
+  "id": 337,
+  "en": "rules to prompt for"
+ },
+ {
+  "id": 338,
+  "en": "rules to use"
+ },
+ {
+  "id": 339,
+  "en": "rules, and does not enforce native"
+ },
+ {
+  "id": 340,
+  "en": "runs as a"
+ },
+ {
+  "id": 341,
+  "en": "runs one task and returns the parsed JSON value matching"
+ },
+ {
+  "id": 342,
+  "en": "runs symmetrically whenever a built-in tool, custom Python tool, or MCP server tool fails. On local sessions, the runtime passes a"
+ },
+ {
+  "id": 343,
+  "en": "runtime\nwith hardware acceleration ("
+ },
+ {
+  "id": 344,
+  "en": "runtime binary (also honored through"
+ },
+ {
+  "id": 345,
+  "en": "runtime fields"
+ },
+ {
+  "id": 346,
+  "en": "runtime safety policies"
+ },
+ {
+  "id": 347,
+  "en": "runtime still requires a non-empty"
+ },
+ {
+  "id": 348,
+  "en": "runtime),\nexport a Gemini API key, and start an"
+ },
+ {
+  "id": 349,
+  "en": "s Editor view offers tab autocompletion, natural language code commands, and a context-aware, configurable agent."
+ },
+ {
+  "id": 350,
+  "en": "s for connection/discovery and"
+ }
+]

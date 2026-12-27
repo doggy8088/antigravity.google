@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "en": "$0 seat fee"
+ },
+ {
+  "id": 1,
+  "en": "$0 seat fee and consumption-only billing"
+ },
+ {
+  "id": 2,
+  "en": "$0 seat fees"
+ },
+ {
+  "id": 3,
+  "en": "% less time taken across merged and in-review patches. Google DeepMind benchmarks on isolated hardware; results vary by workload, compiler, and hardware."
+ },
+ {
+  "id": 4,
+  "en": "(2025), ~45 major open-source simulation engines were cited in over 37,000 unique papers. Across all fields, open-source simulation software used ~30% of compute on the UK’s"
+ },
+ {
+  "id": 5,
+  "en": "(5x more usage) with per-user usage shared with Gemini agent (see"
+ },
+ {
+  "id": 6,
+  "en": "(5x more usage; see"
+ },
+ {
+  "id": 7,
+  "en": "(75 substitutions, 7 insertions; Fig. 7A). We applied the secondary assay to 37 designs spanning diverse bacterial Form II lineages; turnover rates were all within the natural range, with two matching or beating WT"
+ },
+ {
+  "id": 8,
+  "en": "(ADC or Cloud API key)."
+ },
+ {
+  "id": 9,
+  "en": "(AP Novo) pipeline for"
+ },
+ {
+  "id": 10,
+  "en": "(Antigravity App, for example"
+ },
+ {
+  "id": 11,
+  "en": "(Antigravity loads"
+ },
+ {
+  "id": 12,
+  "en": "(App and CLI), or inspect context usage with"
+ },
+ {
+  "id": 13,
+  "en": "(BYOID, DRZ, VPC-SC, Audit Logs, HIPAA)"
+ },
+ {
+  "id": 14,
+  "en": "(BYOID/WIF not supported today)"
+ },
+ {
+  "id": 15,
+  "en": "(CLI) and Undo (App)"
+ },
+ {
+  "id": 16,
+  "en": "(CLI) or model selector"
+ },
+ {
+  "id": 17,
+  "en": "(CLI), or (3) the GCE/Cloud Run metadata server (for service accounts)."
+ },
+ {
+  "id": 18,
+  "en": "(Carbon + Hydrogen)"
+ },
+ {
+  "id": 19,
+  "en": "(Claude managed via"
+ },
+ {
+  "id": 20,
+  "en": "(Claude via Google Cloud console"
+ },
+ {
+  "id": 21,
+  "en": "(Claude via pay-as-you-go prepaid credits; see"
+ },
+ {
+  "id": 22,
+  "en": "(Cloud Audit Logs; CMEK applies to Cloud Logging buckets in your project, not inference)"
+ },
+ {
+  "id": 23,
+  "en": "(Compliance logging for Gemini Enterprise in the Gemini Admin Console is enabled on request.)"
+ },
+ {
+  "id": 24,
+  "en": "(Enterprise and Gemini Platform API)."
+ },
+ {
+  "id": 25,
+  "en": "(Fig. 4D–F). Only one"
+ },
+ {
+  "id": 26,
+  "en": "(Fig. 6B). We worked with Gemini across three complementary approaches: targeted mutation, inverse-folding redesign, and pLM-driven leaps in sequence space. We measured CO"
+ },
+ {
+  "id": 27,
+  "en": "(Fig. 7B–C)."
+ },
+ {
+  "id": 28,
+  "en": "(Gemini Enterprise and Google Cloud project deployments only)"
+ },
+ {
+  "id": 29,
+  "en": "(Gemini Team plans and Workspace) or"
+ },
+ {
+  "id": 30,
+  "en": "(Gemini Team plans, Workspace, Google-hosted Enterprise)"
+ },
+ {
+  "id": 31,
+  "en": "(Google Workspace / Cloud Identity SSO)."
+ },
+ {
+  "id": 32,
+  "en": "(Google Workspace, Gemini Team plans, Gemini\nEnterprise, and Google Cloud), third-party partner models such as Claude aren’t\nincluded in the free tier or in"
+ },
+ {
+  "id": 33,
+  "en": "(Google-hosted, no customer-managed GCP project) and"
+ },
+ {
+  "id": 34,
+  "en": "(On earlier CLI versions, select"
+ },
+ {
+  "id": 35,
+  "en": "(Required for ACP-based IDE extensions such as JetBrains IDEs and Android Studio)."
+ },
+ {
+  "id": 36,
+  "en": "(Standard or Premium, up to 200 seats) or turn on"
+ },
+ {
+  "id": 37,
+  "en": "(Standard, Plus, or Pay-as-you-go)."
+ },
+ {
+  "id": 38,
+  "en": "(Starter, Standard, Plus) and"
+ },
+ {
+  "id": 39,
+  "en": "(Starter, Standard, Plus) subscriptions purchased directly online in"
+ },
+ {
+  "id": 40,
+  "en": "(Team Standard or Team\nPremium), enable pay-as-you-go with prepaid credits in the Gemini Admin Console,\nor deploy Gemini Enterprise. Refer to"
+ },
+ {
+  "id": 41,
+  "en": "(UniProt Q2RRP5), comparing targeted mutagenesis (blue; 1–25 edits) and pLM designs (orange; 83–174 edits from"
+ },
+ {
+  "id": 42,
+  "en": "(VS Code, Visual Studio, Eclipse, JetBrains IDEs, Android Studio, Zed, and Xcode), plus"
+ },
+ {
+  "id": 43,
+  "en": "(VS Code, Visual Studio, Eclipse, JetBrains IDEs, Android Studio, Zed, and Xcode)."
+ },
+ {
+  "id": 44,
+  "en": "(Workspace accounts: choose"
+ },
+ {
+  "id": 45,
+  "en": "(also enable the"
+ },
+ {
+  "id": 46,
+  "en": "(and Additional Google services, where applicable) is turned on for your users."
+ },
+ {
+  "id": 47,
+  "en": "(and CMEK on Cloud Logging buckets), and"
+ },
+ {
+  "id": 48,
+  "en": "(and choose"
+ },
+ {
+  "id": 49,
+  "en": "(any team or small business, with or without Workspace)"
+ },
+ {
+  "id": 50,
+  "en": "(as shown in the third remix) for\nrecurring background runs instead of"
+ },
+ {
+  "id": 51,
+  "en": "(available on personal Google Accounts;"
+ },
+ {
+  "id": 52,
+  "en": "(business plans\nsuch as Gemini Team plans and Google Workspace pay-as-you-go require a work account)"
+ },
+ {
+  "id": 53,
+  "en": "(check your signed-in\naccount and plan at startup or with"
+ },
+ {
+  "id": 54,
+  "en": "(clearing any negative balance) or raise the auto-reload limit under"
+ },
+ {
+  "id": 55,
+  "en": "(company data is not used to train AI models by default); prepaid credit purchases are governed by the"
+ },
+ {
+  "id": 56,
+  "en": "(company data not used for training by default)"
+ },
+ {
+  "id": 57,
+  "en": "(covers the"
+ },
+ {
+  "id": 58,
+  "en": "(developers, CI/CD, CLI"
+ },
+ {
+  "id": 59,
+  "en": "(disabled by default; see"
+ },
+ {
+  "id": 60,
+  "en": "(earlier session logs are in"
+ },
+ {
+  "id": 61,
+  "en": "(enabled by default unless an administrator has already turned it off)."
+ },
+ {
+  "id": 62,
+  "en": "(enabled by default unless an administrator has already turned it off). Security, feature, and model policies remain in the Gemini Admin Console. Don’t disable the"
+ },
+ {
+  "id": 63,
+  "en": "(existing Google Workspace orgs)"
+ },
+ {
+  "id": 64,
+  "en": "(exporting"
+ },
+ {
+  "id": 65,
+  "en": "(for business and enterprise options, refer to"
+ },
+ {
+  "id": 66,
+  "en": "(full GCP governance) before setting up:"
+ },
+ {
+  "id": 67,
+  "en": "(global endpoint only)"
+ },
+ {
+  "id": 68,
+  "en": "(if you’re already signed in, run"
+ },
+ {
+  "id": 69,
+  "en": "(interactive and"
+ },
+ {
+  "id": 70,
+  "en": "(it isn’t available on\norganization-managed"
+ },
+ {
+  "id": 71,
+  "en": "(it isn’t available on organization-managed"
+ },
+ {
+  "id": 72,
+  "en": "(labeled"
+ },
+ {
+  "id": 73,
+  "en": "(large organizations)"
+ },
+ {
+  "id": 74,
+  "en": "(legacy HTTP+SSE transport is not supported)"
+ },
+ {
+  "id": 75,
+  "en": "(no GCP setup)"
+ },
+ {
+  "id": 76,
+  "en": "(no Google Cloud project required) or in the"
+ },
+ {
+  "id": 77,
+  "en": "(no HIPAA BAA)"
+ },
+ {
+  "id": 78,
+  "en": "(no seat license required, no seat caps; requires a Google Workspace account)"
+ },
+ {
+  "id": 79,
+  "en": "(not available on Gemini Team plans or Workspace pay-as-you-go)"
+ },
+ {
+  "id": 80,
+  "en": "(not in"
+ },
+ {
+  "id": 81,
+  "en": "(not the Gemini Admin Console) under"
+ },
+ {
+  "id": 82,
+  "en": "(not the project display name)."
+ },
+ {
+  "id": 83,
+  "en": "(off by default; pay-as-you-go with prepaid credits under the"
+ },
+ {
+  "id": 84,
+  "en": "(on earlier CLI versions, select"
+ },
+ {
+  "id": 85,
+  "en": "(optional auto-reload)"
+ },
+ {
+  "id": 86,
+  "en": "(or CLI"
+ },
+ {
+  "id": 87,
+  "en": "(or a custom Gemini-compatible gateway):"
+ },
+ {
+  "id": 88,
+  "en": "(or close an attached terminal) to leave active tasks, subagents, or"
+ },
+ {
+  "id": 89,
+  "en": "(or edit"
+ },
+ {
+  "id": 90,
+  "en": "(or local clones)"
+ },
+ {
+  "id": 91,
+  "en": "(or switch the runtime selector in the"
+ },
+ {
+  "id": 92,
+  "en": "(or your extension’s permission settings)."
+ },
+ {
+  "id": 93,
+  "en": "(outside-workspace file access requires approval); developers can approve prompts or admins can adjust the preset (see"
+ },
+ {
+  "id": 94,
+  "en": "(per-seat subscriptions)"
+ },
+ {
+  "id": 95,
+  "en": "(permission preset, model)"
+ },
+ {
+  "id": 96,
+  "en": "(personal Google Accounts), and on"
+ },
+ {
+  "id": 97,
+  "en": "(phylum"
+ },
+ {
+  "id": 98,
+  "en": "(plus optional"
+ },
+ {
+  "id": 99,
+  "en": "(prompt/response compliance logging enabled on request; no CMEK)"
+ },
+ {
+  "id": 100,
+  "en": "(proxy-injected on allowed hosts only) and non-secret configuration in"
+ },
+ {
+  "id": 101,
+  "en": "(rolling out gradually)"
+ },
+ {
+  "id": 102,
+  "en": "(see the"
+ },
+ {
+  "id": 103,
+  "en": "(selecting it can route you to the wrong tenant). Click"
+ },
+ {
+  "id": 104,
+  "en": "(shared across App, CLI, and IDE);"
+ },
+ {
+  "id": 105,
+  "en": "(single-zone GCP regions such as"
+ },
+ {
+  "id": 106,
+  "en": "(skills already under"
+ },
+ {
+  "id": 107,
+  "en": "(standard Google Workspace subscriptions don’t bundle Antigravity usage automatically)"
+ },
+ {
+  "id": 108,
+  "en": "(subscription, free trial, or region error)"
+ },
+ {
+  "id": 109,
+  "en": "(such as PayPal or SEPA), is in a"
+ },
+ {
+  "id": 110,
+  "en": "(the CLI reads"
+ },
+ {
+  "id": 111,
+  "en": "(the Gemini Platform API)."
+ },
+ {
+  "id": 112,
+  "en": "(the exported HTML file does not include\nthe Antigravity App’s theme colors, so it can look different when opened in a\nbrowser)."
+ },
+ {
+  "id": 113,
+  "en": "(this provisions the Google-managed service agent and enables"
+ },
+ {
+  "id": 114,
+  "en": "(to pay per token with an API key or Google Cloud project in the CLI or Python SDK, refer to"
+ },
+ {
+  "id": 115,
+  "en": "(up to"
+ },
+ {
+  "id": 116,
+  "en": "(up to 200 seats,\navailable to any team or business with or without Google Workspace) and"
+ },
+ {
+  "id": 117,
+  "en": "(up to 200 seats, available to any team or business with or without Google Workspace)"
+ },
+ {
+  "id": 118,
+  "en": "(upgrade out of Google Cloud Free Trial)"
+ },
+ {
+  "id": 119,
+  "en": "(via pay-as-you-go prepaid credits in"
+ },
+ {
+  "id": 120,
+  "en": "(via the Google Cloud console, Google Cloud Sales, or an authorized reseller) or connect a"
+ },
+ {
+  "id": 121,
+  "en": "(when both Carbon and Hydrogen are allowed)"
+ },
+ {
+  "id": 122,
+  "en": "(which requires a Google Cloud Billing account). Existing"
+ },
+ {
+  "id": 123,
+  "en": "(which runs at"
+ },
+ {
+  "id": 124,
+  "en": "(with CMEK on Cloud Logging buckets), and"
+ },
+ {
+  "id": 125,
+  "en": "(with a reset time shown)"
+ },
+ {
+  "id": 126,
+  "en": "(with highest priority in CLI), but the Antigravity App does not scan those CLI-only directories."
+ },
+ {
+  "id": 127,
+  "en": "(without individual control) to be turned on in the Google Admin console."
+ },
+ {
+  "id": 128,
+  "en": "(you don’t need a Google Cloud Support account)"
+ },
+ {
+  "id": 129,
+  "en": "(your settings are preserved)"
+ },
+ {
+  "id": 130,
+  "en": "(~304,000 drug molecules at 8.2 Cascade/Sky Lake core-hours each, equivalent to ~2.5M physical CPU core-hours), our 44% average xTB speed-up, and standard on-demand cloud pricing (~USD 0.10 per physical CPU core-hour)."
+ },
+ {
+  "id": 131,
+  "en": "(“QHH”) and"
+ },
+ {
+  "id": 132,
+  "en": ") IAM role on the project, and confirm Cloud Billing and"
+ },
+ {
+  "id": 133,
+  "en": ") Rubisco."
+ },
+ {
+  "id": 134,
+  "en": ") across natural Rubiscos, showing the empirical Pareto frontier, unattained engineering zone, and our bacterial model scaffold ("
+ },
+ {
+  "id": 135,
+  "en": ") acts as a ceiling in the Antigravity App ("
+ },
+ {
+  "id": 136,
+  "en": ") and CLI ("
+ },
+ {
+  "id": 137,
+  "en": ") and dispersion ("
+ },
+ {
+  "id": 138,
+  "en": ") and global Private Service Connect (PSC) endpoints serve a single-level wildcard TLS certificate for"
+ },
+ {
+  "id": 139,
+  "en": ") and hooks ("
+ },
+ {
+  "id": 140,
+  "en": ") and pass"
+ },
+ {
+  "id": 141,
+  "en": ") and start"
+ },
+ {
+  "id": 142,
+  "en": ") and token billing with"
+ },
+ {
+  "id": 143,
+  "en": ") and tool hooks ("
+ },
+ {
+  "id": 144,
+  "en": ") and type"
+ },
+ {
+  "id": 145,
+  "en": ") and workspace"
+ },
+ {
+  "id": 146,
+  "en": ") appears automatically in the model picker (or run"
+ },
+ {
+  "id": 147,
+  "en": ") are also available when enabled by your administrator."
+ },
+ {
+  "id": 148,
+  "en": ") aren’t enabled first"
+ },
+ {
+  "id": 149,
+  "en": ") at the top of the artifact\npanel and select"
+ },
+ {
+  "id": 150,
+  "en": ") audit logs in Cloud Logging. For regional data residency, VPC Service Controls, or Cloud Audit Logs, use"
+ },
+ {
+  "id": 151,
+  "en": ") before cleavage on the cell surface, Gemini agents searched human gut metagenomes and genomic protein catalogs for intact full-length precursors spanning across the deleted D2 domain, locking in 53 exact one-to-one cognate SLPL:SLPH partner pairs. Finally, they balanced the single-chain alignments—keeping 68 unique SLPL-ΔD2 proteins and capping SLPH at 512—boosting accuracy from TM-score 0.39 to 0.97 (RMSD 2.2 Å) with zero PDB templates."
+ },
+ {
+  "id": 152,
+  "en": ") by 30–40% and catalytic efficiency ("
+ },
+ {
+  "id": 153,
+  "en": ") by 50% (Fig. 2C). The best variant had"
+ },
+ {
+  "id": 154,
+  "en": ") can choose the selected preset or a stricter one (wildcard allow rules are stripped below"
+ },
+ {
+  "id": 155,
+  "en": ") configures the SDK to route requests through the Gemini Platform API ("
+ },
+ {
+  "id": 156,
+  "en": ") doesn’t match multi-level"
+ },
+ {
+  "id": 157,
+  "en": ") during"
+ },
+ {
+  "id": 158,
+  "en": ") during sign-in to discover assigned licenses and load the model catalog before routing inference traffic to"
+ },
+ {
+  "id": 159,
+  "en": ") every day, you probably run multiple agents in parallel across repositories, branches, and SSH hosts. The bottleneck is rarely starting another session. It’s keeping track of them once they’re running: flipping across terminal tabs and tmux panes to find which agent is waiting on a permission prompt, and losing in-progress work when a terminal closes or an SSH connection drops."
+ },
+ {
+  "id": 160,
+  "en": ") for a self-assigned or project-scoped license, or choose"
+ },
+ {
+  "id": 161,
+  "en": ") for local CI or scripts"
+ },
+ {
+  "id": 162,
+  "en": ") if you want confirmation before sensitive commands."
+ },
+ {
+  "id": 163,
+  "en": ") in previous design rounds as well as a new round (Round 10) created by Gemini using the AP Novo pipeline. “Gemini predictor” denotes a subset of Round 10 with the top 13% values of the Gemini predictor."
+ },
+ {
+  "id": 164,
+  "en": ") in standard Markdown ("
+ },
+ {
+  "id": 165,
+  "en": ") in your project. Telemetry is off, your prompts and code aren’t used to train models, and partner models (Anthropic Claude) appear automatically once enabled in Model Garden."
+ },
+ {
+  "id": 166,
+  "en": ") inside your own CI runner with a"
+ },
+ {
+  "id": 167,
+  "en": ") is a tiny predatory bacterium that hunts and invades other Gram-negative bacteria. Its"
+ },
+ {
+  "id": 168,
+  "en": ") makes first-run force-field calculations on large proteins take up to 96% less time."
+ },
+ {
+  "id": 169,
+  "en": ") on Antigravity Web, or locally in Antigravity App"
+ },
+ {
+  "id": 170,
+  "en": ") or Google AI Studio"
+ },
+ {
+  "id": 171,
+  "en": ") or drive a local session remotely ("
+ },
+ {
+  "id": 172,
+  "en": ") or managed in the"
+ },
+ {
+  "id": 173,
+  "en": ") or pass a starting prompt ("
+ },
+ {
+  "id": 174,
+  "en": ") or reference upload"
+ },
+ {
+  "id": 175,
+  "en": ") pointing to a Streamable HTTP endpoint"
+ },
+ {
+  "id": 176,
+  "en": ") role on the project (or any custom role containing"
+ },
+ {
+  "id": 177,
+  "en": ") scopes ("
+ },
+ {
+  "id": 178,
+  "en": ") splitting strategy from Case 4 locked in 51 exact one-to-one SLPL:SLPH partner pairs, but pairing alone was not enough here. To prevent the weak SLPL signal from being drowned out, Gemini pruned far more aggressively than in Case 4: trimming most short fragments, focusing on closely related strains, keeping 29 unique SLPL proteins, and cutting SLPH over 120-fold to 86 unique full-span proteins—clearing out most look-alike cell-wall paralogs. Together, they lifted accuracy from TM-score 0.34 to 0.92 with zero PDB templates."
+ },
+ {
+  "id": 179,
+  "en": ") stay in single-conversation view."
+ },
+ {
+  "id": 180,
+  "en": ") terms. Removing this repeated work makes standard workflows take 44% less time on average. Factoring a matrix once instead of hundreds of times ("
+ },
+ {
+  "id": 181,
+  "en": ") to add supported cloud plugins such as Linear, Context7, and Supabase. See"
+ },
+ {
+  "id": 182,
+  "en": ") to configure permission presets, browser access, MCP servers, and model availability."
+ },
+ {
+  "id": 183,
+  "en": ") to configure settings and view metrics."
+ },
+ {
+  "id": 184,
+  "en": ") to control command confirmations"
+ },
+ {
+  "id": 185,
+  "en": ") to email your Workspace super administrator."
+ },
+ {
+  "id": 186,
+  "en": ") to embed the agent in Python scripts or CI jobs."
+ },
+ {
+  "id": 187,
+  "en": ") to inspect its Sheet cell, Drive update note, and Gmail reply in"
+ },
+ {
+  "id": 188,
+  "en": ") to keep the project in Restricted Mode."
+ },
+ {
+  "id": 189,
+  "en": ") to manage token usage."
+ },
+ {
+  "id": 190,
+  "en": ") to pay per token without a Gemini Enterprise license."
+ },
+ {
+  "id": 191,
+  "en": ") to set the reasoning level ("
+ },
+ {
+  "id": 192,
+  "en": ") versus CO"
+ },
+ {
+  "id": 193,
+  "en": ") versus hexadecameric plant Form IB (L"
+ },
+ {
+  "id": 194,
+  "en": ") when enabled by your administrator. The standalone Antigravity IDE is for personal Google Accounts only."
+ },
+ {
+  "id": 195,
+  "en": ") when the"
+ },
+ {
+  "id": 196,
+  "en": ") with an"
+ },
+ {
+  "id": 197,
+  "en": ") · WRF ("
+ },
+ {
+  "id": 198,
+  "en": "),\nAntigravity App"
+ },
+ {
+  "id": 199,
+  "en": "),\nthen enables third-party models under"
+ },
+ {
+  "id": 200,
+  "en": "), API keys, or pooled per-seat quotas can also connect a"
+ },
+ {
+  "id": 201,
+  "en": "), Antigravity selects it automatically."
+ },
+ {
+  "id": 202,
+  "en": "), Antigravity selects their plan automatically if only one business plan is available."
+ },
+ {
+  "id": 203,
+  "en": "), Discovery Engine API ("
+ },
+ {
+  "id": 204,
+  "en": "), Java, or Go."
+ },
+ {
+  "id": 205,
+  "en": "), Remote Control, Hosted remote agents, browser access, and MCP servers."
+ },
+ {
+  "id": 206,
+  "en": "), VPC Service Controls, self-serve Cloud Audit Logs (with CMEK for Cloud Logging buckets), or"
+ },
+ {
+  "id": 207,
+  "en": "), Workforce Identity Federation (BYOID), VPC Service Controls, self-serve Cloud Audit Logs (with CMEK on Cloud Logging buckets), and"
+ },
+ {
+  "id": 208,
+  "en": "), an optional"
+ },
+ {
+  "id": 209,
+  "en": "), and (3) your user has both an assigned seat (Standard/Plus) and"
+ },
+ {
+  "id": 210,
+  "en": "), and Antigravity IDE extensions:"
+ },
+ {
+  "id": 211,
+  "en": "), and CLI"
+ },
+ {
+  "id": 212,
+  "en": "), and Gemini Platform API ("
+ },
+ {
+  "id": 213,
+  "en": "), and Gmail straight from official plugins keeps\nevery headline figure tied to its original cell or message."
+ },
+ {
+  "id": 214,
+  "en": "), and bill separately from Google Workspace (see"
+ },
+ {
+  "id": 215,
+  "en": "), and leadership questions from\nGmail, flags off-track metrics with cell-level citations, lets teammates filter\ncustomer quotes live, and stages an unsent pre-read draft in Gmail."
+ },
+ {
+  "id": 216,
+  "en": "), and manage rules via"
+ },
+ {
+  "id": 217,
+  "en": "), and parallelizing the multigrid solver make runs take 54% less time on average, and up to 86% less on large assemblies like the ribosome, without sacrificing accuracy."
+ },
+ {
+  "id": 218,
+  "en": "), and recomputed reusable electrostatic ("
+ },
+ {
+  "id": 219,
+  "en": "), and recreate lifecycle hooks in"
+ },
+ {
+  "id": 220,
+  "en": "), browser use, MCP servers, and model availability under"
+ },
+ {
+  "id": 221,
+  "en": "), compared to 13% of previous designs that satisfy the baseline filters (Fig. 4B–C). That modest increase reflected conservative filtering: among Round 10 designs clearing a stricter cutoff on Gemini’s predictor, hit rates climbed as high as"
+ },
+ {
+  "id": 222,
+  "en": "), defaulting to"
+ },
+ {
+  "id": 223,
+  "en": "), exports"
+ },
+ {
+  "id": 224,
+  "en": "), isolate commands in the OS container ("
+ },
+ {
+  "id": 225,
+  "en": "), local CLI sessions attach to it automatically."
+ },
+ {
+  "id": 226,
+  "en": "), multiple terminals and Agent View attach to one persistent background server:"
+ },
+ {
+  "id": 227,
+  "en": "), or ask a Workspace super administrator to turn on"
+ },
+ {
+  "id": 228,
+  "en": "), or branch with"
+ },
+ {
+  "id": 229,
+  "en": "), or cloud ("
+ },
+ {
+  "id": 230,
+  "en": "), or enforce"
+ },
+ {
+  "id": 231,
+  "en": "), or let the starter prompt generate realistic sample files automatically."
+ },
+ {
+  "id": 232,
+  "en": "), or pass"
+ },
+ {
+  "id": 233,
+  "en": "), skipping grid points beyond the 14 Å cutoff ("
+ },
+ {
+  "id": 234,
+  "en": "), sorted by screening activity within each group (right bar: active, green; inactive, gray). Top curves show per-position substitution frequency, highlighting conservation across the active-site motif (Lys191) and catalytic Loop 6 (Lys329)."
+ },
+ {
+  "id": 235,
+  "en": "), telemetry off, and Model Garden partner models (Claude)."
+ },
+ {
+  "id": 236,
+  "en": "), then enter secrets directly in"
+ },
+ {
+  "id": 237,
+  "en": "), while Google Cloud console licenses appear as"
+ },
+ {
+  "id": 238,
+  "en": "), with more in maintainer review. Not every codebase had as much to give: GROMACS, already heavily hand-tuned, took 5% less time on average, and single-node gains can narrow at supercomputer scale (on a 1,792-core run of some of our CESM patches, maintainers measured 12–14% less time compared with 28% on our 32-core test node). We also applied the same approach to the open-source data pipeline code in"
+ },
+ {
+  "id": 239,
+  "en": ").\nUsage bills directly from your organization’s prepaid credit balance."
+ },
+ {
+  "id": 240,
+  "en": "). Because usage deducts asynchronously, a brief negative balance can occur and must be cleared before usage resumes."
+ },
+ {
+  "id": 241,
+  "en": "). Building on this data, we designed 180 new variants, of which"
+ },
+ {
+  "id": 242,
+  "en": "). Click the new-project button next to"
+ },
+ {
+  "id": 243,
+  "en": "). Compliance logging is enabled per customer on request via Google Cloud Support or your account team."
+ },
+ {
+  "id": 244,
+  "en": "). Define tool allowlists and denylists with unified"
+ },
+ {
+  "id": 245,
+  "en": "). Ending a free trial early prorates charges for the current month and can’t be undone. Quota typically updates within"
+ },
+ {
+  "id": 246,
+  "en": "). For Gemini Enterprise managed in the\nGemini Admin Console, administrators can enable third-party models and accept\nthe Google Cloud third-party model terms once available."
+ },
+ {
+  "id": 247,
+  "en": "). Higher levels allow deeper reasoning on complex tasks and consume more tokens."
+ },
+ {
+  "id": 248,
+  "en": "). In Antigravity CLI,"
+ },
+ {
+  "id": 249,
+  "en": "). Just those 9 rare sequences unlocked a confident first-round AF3 fold on their own (lifting confidence to pLDDT 92). To add further sequence diversity, the agents then took AF3’s own predicted 3D structures (primarily that first-round pLDDT 92 model, with no access to the experimental structure) and used Foldseek to search predicted-structure archives (AFDB50 and MGnify-ESM30), followed by a sequence search anchored on two metagenomic hits. This added over 500 distant relatives, fed back strictly as aligned amino-acid sequences inside the MSA—not as 3D folding templates. Together, this curated alignment lifted the final prediction to TM-score"
+ },
+ {
+  "id": 250,
+  "en": "). No terminal is required."
+ },
+ {
+  "id": 251,
+  "en": "). Pass"
+ },
+ {
+  "id": 252,
+  "en": "). Pay-as-you-go and third-party models\naren’t available during free trial periods."
+ },
+ {
+  "id": 253,
+  "en": "). Remote Agents loads"
+ },
+ {
+  "id": 254,
+  "en": "). Switch to"
+ },
+ {
+  "id": 255,
+  "en": "). The"
+ },
+ {
+  "id": 256,
+  "en": "). The Admin role alone doesn’t grant end-user access."
+ },
+ {
+  "id": 257,
+  "en": "). The workflow also works in the"
+ },
+ {
+  "id": 258,
+  "en": "). They include higher quota entitlements and additional frontier models that may not be included in free trials (refer to"
+ },
+ {
+  "id": 259,
+  "en": "). To connect a Google Cloud project instead, click"
+ },
+ {
+  "id": 260,
+  "en": "). When disabled by organization policy, reverse tunnels are blocked and remote handoff options appear disabled in the app and on"
+ },
+ {
+  "id": 261,
+  "en": "). When off, reverse tunnels and remote handoff options are disabled."
+ },
+ {
+  "id": 262,
+  "en": "). You can also run"
+ },
+ {
+  "id": 263,
+  "en": "). Your administrator must assign you a"
+ },
+ {
+  "id": 264,
+  "en": "); developers can pick that preset or a stricter one, and wildcard allow rules are stripped below"
+ },
+ {
+  "id": 265,
+  "en": "); domain verification isn’t required and doesn’t unlock full quota."
+ },
+ {
+  "id": 266,
+  "en": ")—and click"
+ },
+ {
+  "id": 267,
+  "en": ",\nwhereas accounts using"
+ },
+ {
+  "id": 268,
+  "en": ", Activity of natural DEHP-hydrolyzing esterases"
+ },
+ {
+  "id": 269,
+  "en": ", Antigravity CLI"
+ },
+ {
+  "id": 270,
+  "en": ", App"
+ },
+ {
+  "id": 271,
+  "en": ", Average precision enrichment over random (dotted line) for 4MU-Ac esterase designs with"
+ },
+ {
+  "id": 272,
+  "en": ", Carboxylation turnover ("
+ },
+ {
+  "id": 273,
+  "en": ", Distributions of"
+ },
+ {
+  "id": 274,
+  "en": ", Git worktrees,"
+ },
+ {
+  "id": 275,
+  "en": ", Google Antigravity Engineering"
+ },
+ {
+  "id": 276,
+  "en": ", Hit rate (fraction of designs with"
+ },
+ {
+  "id": 277,
+  "en": ", Initial carboxylation screen of all designs relative to matched"
+ },
+ {
+  "id": 278,
+  "en": ", Location of mutations in the"
+ },
+ {
+  "id": 279,
+  "en": ", Michaelis–Menten kinetics contrast active-site loop-stiffening variants (green, 1.4–1.6× efficiency) with exit-channel (purple, 0.43×) and ligand-binding pocket crowding (orange, 0.23×) hypotheses."
+ },
+ {
+  "id": 280,
+  "en": ", Michaelis–Menten kinetics curve for the most active Round 10 design."
+ },
+ {
+  "id": 281,
+  "en": ", Mutation map of 701 engineered Form II Rubiscos aligned to wild-type"
+ },
+ {
+  "id": 282,
+  "en": ", Nonprofit, Frontline, or Essentials editions."
+ },
+ {
+  "id": 283,
+  "en": ", Nonprofit, Frontline, or Essentials)."
+ },
+ {
+  "id": 284,
+  "en": ", Normalized initial screening assay hydrolysis rates across all 30 variants (30/30 active; dashed line, parent)."
+ },
+ {
+  "id": 285,
+  "en": ", Overall structure and"
+ },
+ {
+  "id": 286,
+  "en": ", Partnering with Gemini 4 across all three approaches (bottom bars show the scope of sequence changes)."
+ },
+ {
+  "id": 287,
+  "en": ", Ranked follow-up activity for 336 selected designs (top hit labeled per method; bottom ticks show design method by rank), confirmed by active-site titration with 2-carboxyarabinitol-1,5-bisphosphate (2-CABP). Because 2-CABP binds activated Rubisco catalytic sites tightly and stoichiometrically (1:1), titrating purified enzyme against the inhibitor quantifies functional active-site concentration directly, separating true catalytic rate from expression or folding artifacts."
+ },
+ {
+  "id": 288,
+  "en": ", Schematic of Gemini-suggested assay improvements. An initial protocol used single vials, 2% DMSO, and manual pipetting. The optimized assay used a multichannel liquid handler to simultaneously mix all samples in 96-well plates with 5% DMSO. This was proposed to disperse DEHP droplets and therefore reduce replicate variance, and indeed gave a 6-fold decrease in assay noise."
+ },
+ {
+  "id": 289,
+  "en": ", Sequence-space t-SNE of natural homologs from Family 1 (PF03629, gray) and Family 2 (PF13472, purple), overlaid with tested pLM designs across both rounds (orange; filled circles, active; open circles, inactive)."
+ },
+ {
+  "id": 290,
+  "en": ", Structural scale of homodimeric bacterial Form II (L"
+ },
+ {
+  "id": 291,
+  "en": ", Substituted positions (orange) across our fastest Family 2 pLM design (~61% natural identity), with the catalytic triad (green) preserved."
+ },
+ {
+  "id": 292,
+  "en": ", Three target enzymes of increasing size and complexity, shown to scale (50 Å bar): a model esterase (25 kDa), a toxic-pollutant-degrading DEHP esterase (34 kDa), and homodimeric bacterial Rubisco (103 kDa), a tractable model for the plant CO"
+ },
+ {
+  "id": 293,
+  "en": ", Three ways to design enzymes: climbing nearby peaks through local edits (green), leaping across sequence space with a protein language model (orange), or generating"
+ },
+ {
+  "id": 294,
+  "en": ", Turnover rates at 100 µM 4MU-Ac for screened natural representatives (gray, Family 1; purple, Family 2) versus pLM designs (orange; dashed lines, fastest screened natural per family; shaded band, not detected or not expressed). Overall, nearly all inactive designs failed at expression rather than catalysis. Top pLM designs outpace screened naturals in both families."
+ },
+ {
+  "id": 295,
+  "en": ", Workspace organizations can enable"
+ },
+ {
+  "id": 296,
+  "en": ", a highly active computationally designed 4MU-Ac esterase. To guide designs, we provided"
+ },
+ {
+  "id": 297,
+  "en": ", active-site close-up of the most active design by"
+ },
+ {
+  "id": 298,
+  "en": ", and (for"
+ },
+ {
+  "id": 299,
+  "en": ", and Google Cloud governance (currently in"
+ },
+ {
+  "id": 300,
+  "en": ", and K–12 or under-18 accounts aren’t eligible to use Antigravity."
+ },
+ {
+  "id": 301,
+  "en": ", and Markdown workflows"
+ },
+ {
+  "id": 302,
+  "en": ", and allow up to"
+ },
+ {
+  "id": 303,
+  "en": ", and applies a"
+ },
+ {
+  "id": 304,
+  "en": ", and certain"
+ },
+ {
+  "id": 305,
+  "en": ", and convert"
+ },
+ {
+  "id": 306,
+  "en": ", and detach without interrupting background work. Agent View brings the multi-agent visibility of the Antigravity App natively into your terminal without sacrificing CLI speed."
+ },
+ {
+  "id": 307,
+  "en": ", and developers can bill per token via the"
+ },
+ {
+  "id": 308,
+  "en": ", and end each continued line with a backtick instead of a backslash."
+ },
+ {
+  "id": 309,
+  "en": ", and found that it had a"
+ },
+ {
+  "id": 310,
+  "en": ", and inert rules and agent skills from repository plugins"
+ },
+ {
+  "id": 311,
+  "en": ", and manage Network secrets."
+ },
+ {
+  "id": 312,
+  "en": ", and multi-agent commands ("
+ },
+ {
+  "id": 313,
+  "en": ", and see"
+ },
+ {
+  "id": 314,
+  "en": ", and sign in with your"
+ },
+ {
+  "id": 315,
+  "en": ", and the CLI updates and installs from"
+ },
+ {
+  "id": 316,
+  "en": ", approve a pending command inline with"
+ },
+ {
+  "id": 317,
+  "en": ", ask your administrator to enable"
+ },
+ {
+  "id": 318,
+  "en": ", assembled 17-chain closed symmetric pore (pLDDT 87.7)."
+ },
+ {
+  "id": 319,
+  "en": ", authorize GitHub with OAuth, and attach your repository."
+ },
+ {
+  "id": 320,
+  "en": ", auto-reload monthly spend limits, and credit terms."
+ },
+ {
+  "id": 321,
+  "en": ", backed by a"
+ },
+ {
+  "id": 322,
+  "en": ", base plan quota covers Google Gemini models—third-party models require"
+ },
+ {
+  "id": 323,
+  "en": ", capped at the organization’s preset ceiling) use"
+ },
+ {
+  "id": 324,
+  "en": ", checking the previous blocking atom first instead of rescanning full neighbor lists ("
+ },
+ {
+  "id": 325,
+  "en": ", choose how your session is billed and click"
+ },
+ {
+  "id": 326,
+  "en": ", choose the plan your team uses under"
+ },
+ {
+  "id": 327,
+  "en": ", choose which models developers can access:"
+ },
+ {
+  "id": 328,
+  "en": ", choose your assigned license under"
+ },
+ {
+  "id": 329,
+  "en": ", choose your organization’s plan under"
+ },
+ {
+  "id": 330,
+  "en": ", configure explicit"
+ },
+ {
+  "id": 331,
+  "en": ", create an\nempty"
+ },
+ {
+  "id": 332,
+  "en": ", cutting catalytic efficiency to"
+ },
+ {
+  "id": 333,
+  "en": ", direct 17-chain fold (pLDDT 71.2);"
+ },
+ {
+  "id": 334,
+  "en": ", enter your"
+ },
+ {
+  "id": 335,
+  "en": ", folded 4-chain interior sector (ipTM 0.78);"
+ },
+ {
+  "id": 336,
+  "en": ", from 65% to 11%."
+ },
+ {
+  "id": 337,
+  "en": ", has higher"
+ },
+ {
+  "id": 338,
+  "en": ", here we benchmark performance against newly released CASP17 experimental structures to test true predictive power—ensuring Gemini cannot recall 3D structure files from training. We target two core challenges:"
+ },
+ {
+  "id": 339,
+  "en": ", if shown)."
+ },
+ {
+  "id": 340,
+  "en": ", if using pay-as-you-go overages or third-party models)"
+ },
+ {
+  "id": 341,
+  "en": ", illustrating the challenge of engineering active sites directly."
+ },
+ {
+  "id": 342,
+  "en": ", in the App ("
+ },
+ {
+  "id": 343,
+  "en": ", include the"
+ },
+ {
+  "id": 344,
+  "en": ", including one 47 mutations from its nearest natural homolog at"
+ },
+ {
+  "id": 345,
+  "en": ", is in an"
+ },
+ {
+  "id": 346,
+  "en": ", it creates a local automation saved under"
+ },
+ {
+  "id": 347,
+  "en": ", its initial default, and the corresponding feature guide:"
+ },
+ {
+  "id": 348,
+  "en": ", lets labs search larger chemical libraries or step up to higher-accuracy quantum methods."
+ },
+ {
+  "id": 349,
+  "en": ", managed through a"
+ }
+]

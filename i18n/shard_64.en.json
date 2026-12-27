@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "Interactive web app prototyping"
+ },
+ {
+  "id": 2,
+  "en": "Intercept session, turn, tool, interaction, compaction, and stop events, and push proactive messages from background triggers."
+ },
+ {
+  "id": 3,
+  "en": "Intercept turns, tool calls, errors, compactions, interactive prompts, and stop transitions with"
+ },
+ {
+  "id": 4,
+  "en": "Intercept, rewrite, and audit agent execution with the 10 lifecycle hooks in google.antigravity.hooks, and push proactive events with background triggers in google.antigravity.triggers."
+ },
+ {
+  "id": 5,
+  "en": "Interest form"
+ },
+ {
+  "id": 6,
+  "en": "Internal content and email tooling"
+ },
+ {
+  "id": 7,
+  "en": "Internal deal modeling web tool"
+ },
+ {
+  "id": 8,
+  "en": "Internal program operations portal"
+ },
+ {
+  "id": 9,
+  "en": "Introduces a"
+ },
+ {
+  "id": 10,
+  "en": "Introducing Antigravity IDE extensions"
+ },
+ {
+  "id": 11,
+  "en": "Invalid"
+ },
+ {
+  "id": 12,
+  "en": "Invalid config arguments, empty"
+ },
+ {
+  "id": 13,
+  "en": "Inventory and database performance analysis"
+ },
+ {
+  "id": 14,
+  "en": "Inverted pendulum controller"
+ },
+ {
+  "id": 15,
+  "en": "Invoke"
+ },
+ {
+  "id": 16,
+  "en": "Invoke a child subagent when"
+ },
+ {
+  "id": 17,
+  "en": "Invokes"
+ },
+ {
+  "id": 18,
+  "en": "Invokes a supported built-in tool ("
+ },
+ {
+  "id": 19,
+  "en": "Isolate application data with"
+ },
+ {
+  "id": 20,
+  "en": "Isolate application data with app_data_dir"
+ },
+ {
+  "id": 21,
+  "en": "Isolate subagent skills ("
+ },
+ {
+  "id": 22,
+  "en": "Isolate subagent skills (skills_config)"
+ },
+ {
+  "id": 23,
+  "en": "Isolated Baseline Branch"
+ },
+ {
+  "id": 24,
+  "en": "Isolated, Google-managed cloud environment"
+ },
+ {
+  "id": 25,
+  "en": "Iterate directly over"
+ },
+ {
+  "id": 26,
+  "en": "Iterating"
+ },
+ {
+  "id": 27,
+  "en": "Iterative test and fix loop"
+ },
+ {
+  "id": 28,
+  "en": "JSON Schema dict"
+ },
+ {
+  "id": 29,
+  "en": "JSON Schema string"
+ },
+ {
+  "id": 30,
+  "en": "KV cache minus"
+ },
+ {
+  "id": 31,
+  "en": "KV-cache allocation minus the"
+ },
+ {
+  "id": 32,
+  "en": "Keep gain / revert regression"
+ },
+ {
+  "id": 33,
+  "en": "Keep secrets out of source code"
+ },
+ {
+  "id": 34,
+  "en": "Keeps default"
+ },
+ {
+  "id": 35,
+  "en": "Kendall’s τ rank correlation"
+ },
+ {
+  "id": 36,
+  "en": "Kernel speedup comparisons"
+ },
+ {
+  "id": 37,
+  "en": "Key benefits:"
+ },
+ {
+  "id": 38,
+  "en": "Key classes"
+ },
+ {
+  "id": 39,
+  "en": "Key result with FarArray"
+ },
+ {
+  "id": 40,
+  "en": "Key validation and error behaviors:"
+ },
+ {
+  "id": 41,
+  "en": "Keyboard Navigation: Fixed an issue where pressing the Home or End keys in the chat input switched tool window tabs."
+ },
+ {
+  "id": 42,
+  "en": "KiB), the runtime writes the payload to a file on disk instead of inlining the entire response into the conversation context. Increase"
+ },
+ {
+  "id": 43,
+  "en": "Lab and CLI script execution"
+ },
+ {
+  "id": 44,
+  "en": "Label"
+ },
+ {
+  "id": 45,
+  "en": "Latest blogs"
+ },
+ {
+  "id": 46,
+  "en": "Launch the CLI with"
+ },
+ {
+  "id": 47,
+  "en": "Layer"
+ },
+ {
+  "id": 48,
+  "en": "Layer 1: Simplified"
+ },
+ {
+  "id": 49,
+  "en": "Layer 2: Session"
+ },
+ {
+  "id": 50,
+  "en": "Layer 3: Adapter"
+ },
+ {
+  "id": 51,
+  "en": "Lazy schema loading versus eager loading ("
+ },
+ {
+  "id": 52,
+  "en": "Lazy schema loading versus eager loading (force_all_tools_eager)"
+ },
+ {
+  "id": 53,
+  "en": "Leave comments and feedback on any artifact to better guide the agent."
+ },
+ {
+  "id": 54,
+  "en": "Ledger reconciliation scripts"
+ },
+ {
+  "id": 55,
+  "en": "Legacy and codebase"
+ },
+ {
+  "id": 56,
+  "en": "Legacy and codebase migrations"
+ },
+ {
+  "id": 57,
+  "en": "Legacy dependency decoupling"
+ },
+ {
+  "id": 58,
+  "en": "Legacy directory tools excluded from"
+ },
+ {
+  "id": 59,
+  "en": "License"
+ },
+ {
+  "id": 60,
+  "en": "Lifecycle hook base classes, 10 hook classes and decorators,"
+ },
+ {
+  "id": 61,
+  "en": "Lifecycle hooks and triggers"
+ },
+ {
+  "id": 62,
+  "en": "Lifecycle hooks and triggers - Antigravity SDK"
+ },
+ {
+  "id": 63,
+  "en": "Lifecycle hooks and triggers - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 64,
+  "en": "Lifecycle hooks and triggers - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 65,
+  "en": "Lifecycle hooks reference"
+ },
+ {
+  "id": 66,
+  "en": "Lifecycle shutdown and error isolation"
+ },
+ {
+  "id": 67,
+  "en": "Light reasoning for fast interactive turns."
+ },
+ {
+  "id": 68,
+  "en": "Linux, macOS, and Windows backends"
+ },
+ {
+  "id": 69,
+  "en": "List all configured MCP servers with their transport type, status, and command or URL."
+ },
+ {
+  "id": 70,
+  "en": "List directory contents. Legacy tool; enable explicitly through"
+ },
+ {
+  "id": 71,
+  "en": "LiteRT-LM"
+ },
+ {
+  "id": 72,
+  "en": "LiteRTAgentConfig and LiteRTBackend"
+ },
+ {
+  "id": 73,
+  "en": "LiteRTAgentConfig options"
+ },
+ {
+  "id": 74,
+  "en": "Live app previews"
+ },
+ {
+  "id": 75,
+  "en": "Live browser and SQL verification"
+ },
+ {
+  "id": 76,
+  "en": "Live browser recordings and screenshots"
+ },
+ {
+  "id": 77,
+  "en": "Live browser visual polish"
+ },
+ {
+  "id": 78,
+  "en": "Living architecture artifacts"
+ },
+ {
+  "id": 79,
+  "en": "Load SKILL.md directories (skills_paths)"
+ },
+ {
+  "id": 80,
+  "en": "Load media attachments"
+ },
+ {
+  "id": 81,
+  "en": "Load rules, skills, and plugins"
+ },
+ {
+  "id": 82,
+  "en": "Loading filesystem"
+ },
+ {
+  "id": 83,
+  "en": "Local and offline inference"
+ },
+ {
+  "id": 84,
+  "en": "Local and offline models"
+ },
+ {
+  "id": 85,
+  "en": "Local config default"
+ },
+ {
+  "id": 86,
+  "en": "Local loopback ("
+ },
+ {
+  "id": 87,
+  "en": "Local loopback server port ("
+ },
+ {
+  "id": 88,
+  "en": "Local on-device models ("
+ },
+ {
+  "id": 89,
+  "en": "Local score + quick correctness"
+ },
+ {
+  "id": 90,
+  "en": "Local stdio servers (McpStdioServer)"
+ },
+ {
+  "id": 91,
+  "en": "LocalAgentConfig fields reference"
+ },
+ {
+  "id": 92,
+  "en": "LocalAgentConfig parameters"
+ },
+ {
+  "id": 93,
+  "en": "LocalOpenAIAgentConfig options"
+ },
+ {
+  "id": 94,
+  "en": "LocalOpenAIAgentConfig parameters"
+ },
+ {
+  "id": 95,
+  "en": "Lockup - full color"
+ },
+ {
+  "id": 96,
+  "en": "Lockup - full color reverse"
+ },
+ {
+  "id": 97,
+  "en": "Log correlation and race condition fix"
+ },
+ {
+  "id": 98,
+  "en": "Logging and debug diagnostics"
+ },
+ {
+  "id": 99,
+  "en": "Long multi-turn and tool-heavy sessions accumulate large trajectories. Configure"
+ },
+ {
+  "id": 100,
+  "en": "Long-lived background async trigger callables started for the session."
+ },
+ {
+  "id": 101,
+  "en": "Look up exported classes, configuration types, tools, policies, hooks, triggers, and errors."
+ },
+ {
+  "id": 102,
+  "en": "Look up public exports, signatures, and runnable end-to-end sample scripts."
+ },
+ {
+  "id": 103,
+  "en": "Looking for the managed cloud API?"
+ },
+ {
+  "id": 104,
+  "en": "Low-level"
+ },
+ {
+  "id": 105,
+  "en": "Low-level enforce() hook factory"
+ },
+ {
+  "id": 106,
+  "en": "Low-level non-blocking prompt send."
+ },
+ {
+  "id": 107,
+  "en": "Lowest latency for straightforward lookups and routing."
+ },
+ {
+  "id": 108,
+  "en": "MCP Manager"
+ },
+ {
+  "id": 109,
+  "en": "MCP Server Search: Fixed MCP server search results showing stale matches from earlier queries while typing."
+ },
+ {
+  "id": 110,
+  "en": "MCP and diagnostic tool integration"
+ },
+ {
+  "id": 111,
+  "en": "MCP guide"
+ },
+ {
+  "id": 112,
+  "en": "MCP server policy overloads"
+ },
+ {
+  "id": 113,
+  "en": "MCP server prefix ("
+ },
+ {
+  "id": 114,
+  "en": "MCP servers, plugins, and agent skills installed only on your local machine\n(repository"
+ },
+ {
+  "id": 115,
+  "en": "MLA SWA: Gemini Carbon 1.85×, Gemini Hydrogen 1.82×"
+ },
+ {
+  "id": 116,
+  "en": "MLA: Gemini Carbon 2.11×, Gemini Hydrogen 2.05×"
+ },
+ {
+  "id": 117,
+  "en": "Macau"
+ },
+ {
+  "id": 118,
+  "en": "Maintain session state with"
+ },
+ {
+  "id": 119,
+  "en": "Maintain session state with ToolContext"
+ },
+ {
+  "id": 120,
+  "en": "Make sure you’re running Antigravity CLI"
+ },
+ {
+  "id": 121,
+  "en": "Manage MCP servers from the terminal ("
+ },
+ {
+  "id": 122,
+  "en": "Manage MCP servers from the terminal (agy mcp)"
+ },
+ {
+  "id": 123,
+  "en": "Manage multi-turn state across an agent’s lifecycle using the Layer 2"
+ },
+ {
+  "id": 124,
+  "en": "Managed on-device inference configuration ("
+ },
+ {
+  "id": 125,
+  "en": "Manager to editor handoffs"
+ },
+ {
+  "id": 126,
+  "en": "Manual"
+ },
+ {
+  "id": 127,
+  "en": "Manual in"
+ },
+ {
+  "id": 128,
+  "en": "Markdown or plain-text instructions delivered when the skill is activated."
+ },
+ {
+  "id": 129,
+  "en": "Marketplace plugins"
+ },
+ {
+  "id": 130,
+  "en": "Masked Dense MLA: Gemini Carbon 2.56×, Gemini Hydrogen 2.69×"
+ },
+ {
+  "id": 131,
+  "en": "Math Rendering: Fixed labeled equations failing to render, shell variables displaying as math, and equations in subagent replies showing raw."
+ },
+ {
+  "id": 132,
+  "en": "Maximum"
+ },
+ {
+  "id": 133,
+  "en": "Maximum command runtime in seconds ("
+ },
+ {
+  "id": 134,
+  "en": "Maximum cumulative output tokens ("
+ },
+ {
+  "id": 135,
+  "en": "Maximum cumulative total net tokens (net uncached input tokens plus output tokens) within"
+ },
+ {
+  "id": 136,
+  "en": "Maximum idle wait time in seconds for SSE response streams (not forwarded by local agent configs; set"
+ },
+ {
+  "id": 137,
+  "en": "Maximum model invocations (reasoning or generation calls) within"
+ },
+ {
+  "id": 138,
+  "en": "Maximum output tokens"
+ },
+ {
+  "id": 139,
+  "en": "Maximum output tokens per model step ("
+ },
+ {
+  "id": 140,
+  "en": "Maximum reasoning budget for the hardest tasks on supported models."
+ },
+ {
+  "id": 141,
+  "en": "Maximum tool invocations across built-in, custom, and MCP tools within"
+ },
+ {
+  "id": 142,
+  "en": "Measure per-turn and per-subagent token consumption, export distributed OpenTelemetry traces, configure standardized evaluation presets with"
+ },
+ {
+  "id": 143,
+  "en": "Measures baseline"
+ },
+ {
+  "id": 144,
+  "en": "Measures rank correlation (Kendall’s tau)"
+ },
+ {
+  "id": 145,
+  "en": "Mechanism"
+ },
+ {
+  "id": 146,
+  "en": "Media class"
+ },
+ {
+  "id": 147,
+  "en": "Member"
+ },
+ {
+  "id": 148,
+  "en": "Merged with any explicit"
+ },
+ {
+  "id": 149,
+  "en": "Merges complementary confirmed wins"
+ },
+ {
+  "id": 150,
+  "en": "Method / Configuration"
+ },
+ {
+  "id": 151,
+  "en": "Methods,"
+ },
+ {
+  "id": 152,
+  "en": "Methods, functools.partial, and callable classes"
+ },
+ {
+  "id": 153,
+  "en": "Metric-to-query forensics"
+ },
+ {
+  "id": 154,
+  "en": "Metrics analysis and cohort dashboard"
+ },
+ {
+  "id": 155,
+  "en": "Middle-Click Links: Fixed middle-clicking links and conversation pills in chat doing nothing."
+ },
+ {
+  "id": 156,
+  "en": "Migrate from Claude Code Antigravity App Get started"
+ },
+ {
+  "id": 157,
+  "en": "Migrate from Codex Antigravity App Get started"
+ },
+ {
+  "id": 158,
+  "en": "Migrate from Cursor Antigravity App Get started"
+ },
+ {
+  "id": 159,
+  "en": "Migrates"
+ },
+ {
+  "id": 160,
+  "en": "Migration - Antigravity CLI Antigravity CLI Get started"
+ },
+ {
+  "id": 161,
+  "en": "Minimal"
+ },
+ {
+  "id": 162,
+  "en": "Missing"
+ },
+ {
+  "id": 163,
+  "en": "Missing GPU warning or slow inference on"
+ },
+ {
+  "id": 164,
+  "en": "Missing credentials ("
+ },
+ {
+  "id": 165,
+  "en": "Missing runtime binary after cloning from GitHub"
+ },
+ {
+  "id": 166,
+  "en": "Mitigating this bottleneck requires fast evaluations, yet hand-crafting microbenchmarks ahead of time does not scale. Every bottleneck needs its own proxy, and static proxies quickly fall prey to"
+ },
+ {
+  "id": 167,
+  "en": "Mobile and systems engineering"
+ },
+ {
+  "id": 168,
+  "en": "Mobile developer tooling"
+ },
+ {
+  "id": 169,
+  "en": "Mobile platform engineering"
+ },
+ {
+  "id": 170,
+  "en": "Model Selection Persistence: Fixed the model selector showing"
+ },
+ {
+  "id": 171,
+  "en": "Model identifier served by the external endpoint (for example,"
+ },
+ {
+  "id": 172,
+  "en": "Model output retries ("
+ },
+ {
+  "id": 173,
+  "en": "Model purpose discriminator enum."
+ },
+ {
+  "id": 174,
+  "en": "Models and configuration"
+ },
+ {
+  "id": 175,
+  "en": "Models and configuration - Antigravity SDK"
+ },
+ {
+  "id": 176,
+  "en": "Models and configuration - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 177,
+  "en": "Models and configuration - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 178,
+  "en": "Models, endpoints, and retries"
+ },
+ {
+  "id": 179,
+  "en": "Modular stacked pull requests"
+ },
+ {
+  "id": 180,
+  "en": "Module"
+ },
+ {
+  "id": 181,
+  "en": "Module-by-module public API reference for the google-antigravity Python SDK, including Agent, configuration classes, models, streaming responses, types, policies, hooks, triggers, workflows, utilities, and environment variables."
+ },
+ {
+  "id": 182,
+  "en": "Module-by-module reference for the public classes, functions, enums, exceptions, and environment variables in the"
+ },
+ {
+  "id": 183,
+  "en": "Monitor token usage, export OpenTelemetry traces, enable debug logging, run standardized agent benchmarks, and handle exceptions in the Antigravity Python SDK."
+ },
+ {
+  "id": 184,
+  "en": "Most coding agents and discovery systems share a quiet assumption: evaluating a candidate solution is fast. On real production systems, this assumption breaks down. Benchmarking a TPU kernel suite routinely takes tens of minutes, measuring an LLM serving engine like vLLM takes nearly 1.5 hours per candidate, and simulating a CPU microarchitecture design across realistic workload traces can take more than a day. Under a practical wall-clock budget, a standard agent loop can afford only a handful of true evaluations before time runs out."
+ },
+ {
+  "id": 185,
+  "en": "Multi-agent workspace and desktop updates"
+ },
+ {
+  "id": 186,
+  "en": "Multi-document audit artifacts"
+ },
+ {
+  "id": 187,
+  "en": "Multi-file dependency tracking"
+ },
+ {
+  "id": 188,
+  "en": "Multi-level hierarchies"
+ },
+ {
+  "id": 189,
+  "en": "Multi-persona debates, separate endpoints or safety policies per agent, and long-running peer coordination (see"
+ },
+ {
+  "id": 190,
+  "en": "Multi-perspective subagent review"
+ },
+ {
+  "id": 191,
+  "en": "Multi-service RPC migration"
+ },
+ {
+  "id": 192,
+  "en": "Multi-source data and sheet synthesis"
+ },
+ {
+  "id": 193,
+  "en": "Multi-tier log correlation"
+ },
+ {
+  "id": 194,
+  "en": "Multi-turn KV prefix caching"
+ },
+ {
+  "id": 195,
+  "en": "Multi-turn conversation"
+ },
+ {
+  "id": 196,
+  "en": "Multiline chat pasting fixes, inline diff review updates, and keyboard navigation fixes."
+ },
+ {
+  "id": 197,
+  "en": "Multimodal content"
+ },
+ {
+  "id": 198,
+  "en": "Multimodal ingestion"
+ },
+ {
+  "id": 199,
+  "en": "Multiple stop hooks run sequentially and short-circuit on the first"
+ },
+ {
+  "id": 200,
+  "en": "Muted built-in browser tabs opened by an agent by default, and automatically muted user-opened tabs while an agent step is actively running on them."
+ },
+ {
+  "id": 201,
+  "en": "Named sections"
+ },
+ {
+  "id": 202,
+  "en": "Namespace helpers"
+ },
+ {
+  "id": 203,
+  "en": "Native Google Workspace integration"
+ },
+ {
+  "id": 204,
+  "en": "Navigate your entire workflow with standard terminal shortcuts: adjust permissions, themes, and preferences with /config and type /keybindings to customize every shortcut."
+ },
+ {
+  "id": 205,
+  "en": "Nested"
+ },
+ {
+  "id": 206,
+  "en": "Nesting depth (defaults to"
+ },
+ {
+  "id": 207,
+  "en": "Net uncached input tokens reached or exceeded"
+ },
+ {
+  "id": 208,
+  "en": "Network secrets"
+ },
+ {
+  "id": 209,
+  "en": "Network secrets and environment variables"
+ },
+ {
+  "id": 210,
+  "en": "Never edits source; guides bottom-up"
+ },
+ {
+  "id": 211,
+  "en": "Newly added plugins take effect in new conversations. Your OAuth credentials are\nencrypted at rest and supplied securely when the agent makes requests to\nauthorized services."
+ },
+ {
+  "id": 212,
+  "en": "No (removed from prompt)"
+ },
+ {
+  "id": 213,
+  "en": "No Model Selected"
+ },
+ {
+  "id": 214,
+  "en": "No-op platforms"
+ },
+ {
+  "id": 215,
+  "en": "Non-Workspace\nAccess"
+ },
+ {
+  "id": 216,
+  "en": "Non-empty"
+ },
+ {
+  "id": 217,
+  "en": "Non-empty base URL (for example,"
+ },
+ {
+  "id": 218,
+  "en": "Non-interactive execution. Directs the agent to resolve tasks end to end without waiting for human input."
+ },
+ {
+  "id": 219,
+  "en": "None"
+ },
+ {
+  "id": 220,
+  "en": "None ("
+ },
+ {
+  "id": 221,
+  "en": "None (local"
+ },
+ {
+  "id": 222,
+  "en": "Note that draining"
+ },
+ {
+  "id": 223,
+  "en": "Note that normal tool failures inside"
+ },
+ {
+  "id": 224,
+  "en": "Now available"
+ },
+ {
+  "id": 225,
+  "en": "Number of"
+ },
+ {
+  "id": 226,
+  "en": "OS command sandbox availability reported at handshake (see"
+ },
+ {
+  "id": 227,
+  "en": "OS command sandbox status reported at startup, or"
+ },
+ {
+  "id": 228,
+  "en": "OS-level command sandboxing"
+ },
+ {
+  "id": 229,
+  "en": "Observability  evals  and errors - Antigravity SDK"
+ },
+ {
+  "id": 230,
+  "en": "Observability, evals, and errors"
+ },
+ {
+  "id": 231,
+  "en": "Observability, evals, and errors - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 232,
+  "en": "Observability, evals, and errors - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 233,
+  "en": "Offline execution with"
+ },
+ {
+  "id": 234,
+  "en": "Offline replay and ranking prototype"
+ },
+ {
+  "id": 235,
+  "en": "Older Message Loading: Added loading and error indicators, with a retry option, when loading earlier messages in long conversations."
+ },
+ {
+  "id": 236,
+  "en": "Omit"
+ },
+ {
+  "id": 237,
+  "en": "Omitted if you explicitly set"
+ },
+ {
+  "id": 238,
+  "en": "Omitting"
+ },
+ {
+  "id": 239,
+  "en": "On Windows PowerShell, run"
+ },
+ {
+  "id": 240,
+  "en": "On direct Gemini Enterprise connections (when"
+ },
+ {
+  "id": 241,
+  "en": "On-Demand Analyst (Read-Only)"
+ },
+ {
+  "id": 242,
+  "en": "On-Demand Critic"
+ },
+ {
+  "id": 243,
+  "en": "On-Demand Critic (Read-Only)"
+ },
+ {
+  "id": 244,
+  "en": "On-demand review"
+ },
+ {
+  "id": 245,
+  "en": "On-device"
+ },
+ {
+  "id": 246,
+  "en": "On-device execution with LiteRT ("
+ },
+ {
+  "id": 247,
+  "en": "On-device execution with LiteRT (LiteRTAgentConfig)"
+ },
+ {
+  "id": 248,
+  "en": "On-device vision support"
+ },
+ {
+  "id": 249,
+  "en": "On-device, air-gapped, and zero-key inference with Gemma 4, Ollama, LM Studio, or vLLM."
+ },
+ {
+  "id": 250,
+  "en": "Once a remote conversation’s environment is running, click"
+ },
+ {
+  "id": 251,
+  "en": "Once a worker co-discovers a target and builds its yardstick, it operates across two nested feedback loops: a fast inner loop running in seconds and a slow outer loop running in minutes or hours."
+ },
+ {
+  "id": 252,
+  "en": "Once authenticated, the server reconnects automatically. In"
+ },
+ {
+  "id": 253,
+  "en": "One model backend"
+ },
+ {
+  "id": 254,
+  "en": "One of the takeaways from these runs is how multi-agent orchestration changes the economics of model selection."
+ },
+ {
+  "id": 255,
+  "en": "One per turn. Sets"
+ },
+ {
+  "id": 256,
+  "en": "Open PolicyMate in the Antigravity App"
+ },
+ {
+  "id": 257,
+  "en": "Open PolicyMate plugin in Antigravity"
+ },
+ {
+  "id": 258,
+  "en": "Open a specific project"
+ },
+ {
+  "id": 259,
+  "en": "Open in Antigravity button"
+ },
+ {
+  "id": 260,
+  "en": "Open in App"
+ },
+ {
+  "id": 261,
+  "en": "Open in Web"
+ },
+ {
+  "id": 262,
+  "en": "Open the project selector in the message box and click"
+ },
+ {
+  "id": 263,
+  "en": "Open your repository with a runnable test and benchmark command in Google Antigravity."
+ },
+ {
+  "id": 264,
+  "en": "Open-ended tasks where decomposition depends on what the agent discovers."
+ },
+ {
+  "id": 265,
+  "en": "OpenTelemetry tracing"
+ },
+ {
+  "id": 266,
+  "en": "OpenTelemetry tracing ("
+ },
+ {
+  "id": 267,
+  "en": "OpenTelemetry tracing and token auditing ("
+ },
+ {
+  "id": 268,
+  "en": "Opens in browser"
+ },
+ {
+  "id": 269,
+  "en": "Operational pipeline diagnostics"
+ },
+ {
+  "id": 270,
+  "en": "Opt in to"
+ },
+ {
+  "id": 271,
+  "en": "Opt in to interactive questions ("
+ },
+ {
+  "id": 272,
+  "en": "Opt in to interactive questions (ASK_QUESTION)"
+ },
+ {
+  "id": 273,
+  "en": "Opt-in only (include in"
+ },
+ {
+  "id": 274,
+  "en": "Optimizing Triton, CUDA, or Pallas kernels across production tensor shapes while preserving strict numerical tolerances."
+ },
+ {
+  "id": 275,
+  "en": "Opting into unattended"
+ },
+ {
+  "id": 276,
+  "en": "Optional HTTP headers sent with connection requests (such as"
+ },
+ {
+  "id": 277,
+  "en": "Optional list of other skill names that this skill depends on."
+ },
+ {
+  "id": 278,
+  "en": "Optional list of tool names loaded dynamically when the skill is looked up."
+ },
+ {
+  "id": 279,
+  "en": "Optional list of tool names permitted for this skill."
+ },
+ {
+  "id": 280,
+  "en": "Optional model name override (for example,"
+ },
+ {
+  "id": 281,
+  "en": "Optional packages"
+ },
+ {
+  "id": 282,
+  "en": "Optional per-subagent"
+ },
+ {
+  "id": 283,
+  "en": "Optional string key-value metadata (for example,"
+ },
+ {
+  "id": 284,
+  "en": "Optional subagent instructions ("
+ },
+ {
+  "id": 285,
+  "en": "Optional timeout in seconds for connecting to the server and listing its tools (defaults to"
+ },
+ {
+  "id": 286,
+  "en": "Or construct a"
+ },
+ {
+  "id": 287,
+  "en": "Or install it with the Context7 CLI:"
+ },
+ {
+  "id": 288,
+  "en": "Orchestrate deterministic multi-agent pipelines, parallel fan-out, and programmatic tool calls with beta.workflows."
+ },
+ {
+  "id": 289,
+  "en": "Orchestrate multi-agent fan-out, staged pipelines, programmatic tool calls, and multi-turn specialist conversations in Python using"
+ },
+ {
+  "id": 290,
+  "en": "Orchestrator:"
+ },
+ {
+  "id": 291,
+  "en": "Other editors (ACP) - IDE extensions"
+ },
+ {
+  "id": 292,
+  "en": "Other editors (ACP) - IDE extensions IDE extensions Get started"
+ },
+ {
+  "id": 293,
+  "en": "Other editors (ACP) - IDE extensions | Google Antigravity Docs"
+ },
+ {
+  "id": 294,
+  "en": "Other roles"
+ },
+ {
+  "id": 295,
+  "en": "Output tokens (thinking + response)"
+ },
+ {
+  "id": 296,
+  "en": "Overnight scheduled test agents"
+ },
+ {
+  "id": 297,
+  "en": "Override"
+ },
+ {
+  "id": 298,
+  "en": "Override a built-in tool"
+ },
+ {
+  "id": 299,
+  "en": "Override behavior"
+ },
+ {
+  "id": 300,
+  "en": "Override the model per subagent"
+ },
+ {
+  "id": 301,
+  "en": "Override the text model with"
+ },
+ {
+  "id": 302,
+  "en": "Override the text model with model"
+ },
+ {
+  "id": 303,
+  "en": "Override this limit with"
+ },
+ {
+  "id": 304,
+  "en": "Overrides API backoff retries ("
+ },
+ {
+  "id": 305,
+  "en": "Overrides automatic wheel discovery of the"
+ },
+ {
+  "id": 306,
+  "en": "Overrides the auto-derived compaction ceiling ("
+ },
+ {
+  "id": 307,
+  "en": "Overrides the on-disk compilation cache directory (defaults to alongside"
+ },
+ {
+  "id": 308,
+  "en": "PARALLEL WORKER FLEET (BRANCHED)"
+ },
+ {
+  "id": 309,
+  "en": "Package"
+ },
+ {
+  "id": 310,
+  "en": "Package overview and top-level exports"
+ },
+ {
+  "id": 311,
+  "en": "Pair"
+ },
+ {
+  "id": 312,
+  "en": "Pair allow_all() with workspace_only(workspaces)"
+ },
+ {
+  "id": 313,
+  "en": "Pairs yardstick vs. true candidate scores"
+ },
+ {
+  "id": 314,
+  "en": "Pallas TPU kernels (four of which are in the open-source"
+ },
+ {
+  "id": 315,
+  "en": "Parallel Workers:"
+ },
+ {
+  "id": 316,
+  "en": "Parallel agent execution"
+ },
+ {
+  "id": 317,
+  "en": "Parallel background agents"
+ },
+ {
+  "id": 318,
+  "en": "Parallel fleet"
+ },
+ {
+  "id": 319,
+  "en": "Parallel issue triage"
+ },
+ {
+  "id": 320,
+  "en": "Parallel subagent hypothesis testing"
+ },
+ {
+  "id": 321,
+  "en": "Parallel subagent investigation"
+ },
+ {
+  "id": 322,
+  "en": "Parallel subagent on-call triage"
+ },
+ {
+  "id": 323,
+  "en": "Parallel subagent orchestration"
+ },
+ {
+  "id": 324,
+  "en": "Parallel subagent program audits"
+ },
+ {
+  "id": 325,
+  "en": "Parallel subagent prototyping"
+ },
+ {
+  "id": 326,
+  "en": "Parallel subagent research"
+ },
+ {
+  "id": 327,
+  "en": "Parameterized RTL and testbench review"
+ },
+ {
+  "id": 328,
+  "en": "Parameters on"
+ },
+ {
+  "id": 329,
+  "en": "Parent"
+ },
+ {
+  "id": 330,
+  "en": "Parent trajectory identifier for subagent steps ("
+ },
+ {
+  "id": 331,
+  "en": "Parsed JSON payload extracted on"
+ },
+ {
+  "id": 332,
+  "en": "Parses with"
+ },
+ {
+  "id": 333,
+  "en": "Pass a"
+ },
+ {
+  "id": 334,
+  "en": "Pass a confirmation callback such as"
+ },
+ {
+  "id": 335,
+  "en": "Pass a list of paths to"
+ },
+ {
+  "id": 336,
+  "en": "Pass a model ID string to"
+ },
+ {
+  "id": 337,
+  "en": "Pass explicit"
+ },
+ {
+  "id": 338,
+  "en": "Pass plain, typed Python callables directly to"
+ },
+ {
+  "id": 339,
+  "en": "Pass single"
+ },
+ {
+  "id": 340,
+  "en": "Pass the path to your"
+ },
+ {
+  "id": 341,
+  "en": "Passing any other type (including an instantiated"
+ },
+ {
+  "id": 342,
+  "en": "Pasted Mention Links: Fixed the chat breaking when pasting prompts containing mention links escaped by external Markdown tools."
+ },
+ {
+  "id": 343,
+  "en": "Pay as you go"
+ },
+ {
+  "id": 344,
+  "en": "Pay as you go Antigravity App Get started"
+ },
+ {
+  "id": 345,
+  "en": "Pay as you go with a Google Cloud project"
+ },
+ {
+  "id": 346,
+  "en": "Pay as you go | Google Antigravity Docs"
+ },
+ {
+  "id": 347,
+  "en": "Payments and commerce infrastructure"
+ },
+ {
+  "id": 348,
+  "en": "Peer"
+ },
+ {
+  "id": 349,
+  "en": "Per trajectory ("
+ },
+ {
+  "id": 350,
+  "en": "Per turn ("
+ }
+]

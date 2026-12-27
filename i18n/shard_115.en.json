@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "en": "The Permission preset list open under Global Permissions in Settings > Permissions, with Request Review checked alongside Auto and Turbo"
+ },
+ {
+  "id": 1,
+  "en": "The Switch Model menu in the Antigravity CLI with a search field and Orchestrator highlighted among Gemini Neon, Gemini Carbon, Gemini Helium, Gemini Hydrogen, Claude Opus 5.5, and Claude Sonnet 5.5, above Planner and Executor selectors with effort sliders set to Gemini Carbon and Gemini Helium"
+ },
+ {
+  "id": 2,
+  "en": "The built-in browser keeps an isolated, persistent\ncookie profile per Antigravity account (separate from Chrome) so site sessions\nstay signed in across restarts. When a task hits Google Sign-In, third-party\nOAuth/SSO (Microsoft, Apple, Okta, Auth0), MFA, passkeys, or a CAPTCHA:"
+ },
+ {
+  "id": 3,
+  "en": "The cloud hosting feature inside"
+ },
+ {
+  "id": 4,
+  "en": "The conversation in the Antigravity App after clicking Proceed, showing Proceeded with Implementation Plan, the agent&#x27;s summary of the endpoint and tests it added, and a Walkthrough card alongside the Implementation Plan open in the side panel"
+ },
+ {
+  "id": 5,
+  "en": "The desktop app where you chat with agents and build projects (locally on"
+ },
+ {
+  "id": 6,
+  "en": "The examples below use the canonical"
+ },
+ {
+  "id": 7,
+  "en": "The following applies if the sandbox isn’t available on your machine (for example, on Windows 10, earlier Windows 11 builds, or Linux hosts and some containers that block unprivileged user namespaces):"
+ },
+ {
+  "id": 8,
+  "en": "The following table summarizes common everyday commands and shortcuts:"
+ },
+ {
+  "id": 9,
+  "en": "The message box in the Antigravity App with an empty prompt, the Gemini Neon High model and Request Review permission pickers, and the round Start Voice mode button with its tooltip"
+ },
+ {
+  "id": 10,
+  "en": "The native companion phone and tablet app (from Google Play or the Apple App Store) for starting, checking, and steering"
+ },
+ {
+  "id": 11,
+  "en": "The permissions picker open above the message box, with Request Review checked alongside Auto and Turbo"
+ },
+ {
+  "id": 12,
+  "en": "The plans on this page apply to personal Google Accounts only—standard Google Workspace subscriptions don’t include Antigravity usage or higher individual rate limits. For company accounts, compare"
+ },
+ {
+  "id": 13,
+  "en": "The side panel of the Antigravity App with the Implementation Plan tab and the New Tab page open. The page shows the Search or enter a URL box, the Review, Open File, Terminal, and Browser items, and an Artifacts section with Walkthrough and Implementation Plan, next to the conversation on the left"
+ },
+ {
+  "id": 14,
+  "en": "The subagent drives your local Google Chrome through the Chrome DevTools MCP\nserver, which Antigravity IDE starts with"
+ },
+ {
+  "id": 15,
+  "en": "These legacy commands were removed"
+ },
+ {
+  "id": 16,
+  "en": "These settings, commands, and status line indicators apply to"
+ },
+ {
+  "id": 17,
+  "en": "This differs from"
+ },
+ {
+  "id": 18,
+  "en": "This setting controls whether the agent can view and edit files outside your active project folders:"
+ },
+ {
+  "id": 19,
+  "en": "This setting restricts agent terminal commands to an isolated OS-level sandbox:"
+ },
+ {
+  "id": 20,
+  "en": "This signs your\ncloud workspace in; nothing is created until Step 3:"
+ },
+ {
+  "id": 21,
+  "en": "Three guardrails in the starter prompt keep the app fast, cozy, and reliable on\nStarter Tier:"
+ },
+ {
+  "id": 22,
+  "en": "Three “apps” explained"
+ },
+ {
+  "id": 23,
+  "en": "Three-panel showcase of Cozy Main Street: the Golden Autumn twilight street with drifting maple leaves and waving animal shopkeepers on the left, the Sugarplum Bakehouse visit modal with Shop Bell and doorstep treats on the top right, and the Snowy Holiday season mode on the bottom right"
+ },
+ {
+  "id": 24,
+  "en": "Timothy Jordan"
+ },
+ {
+  "id": 25,
+  "en": "Tip or command"
+ },
+ {
+  "id": 26,
+  "en": "To build, deploy, and customize Cozy Main Street from scratch, follow these\nsteps:"
+ },
+ {
+  "id": 27,
+  "en": "To disable it explicitly, run:"
+ },
+ {
+  "id": 28,
+  "en": "To enable it explicitly, run:"
+ },
+ {
+  "id": 29,
+  "en": "To let Antigravity CLI draw from your AI credits after baseline model quota runs out, turn on"
+ },
+ {
+  "id": 30,
+  "en": "To open the credits panel in an interactive CLI session:"
+ },
+ {
+  "id": 31,
+  "en": "To revert to account sign-in or troubleshoot CLI API keys, see"
+ },
+ {
+  "id": 32,
+  "en": "To route requests through a custom Gemini-compatible endpoint or proxy, also export"
+ },
+ {
+  "id": 33,
+  "en": "To switch projects or regions later, open"
+ },
+ {
+  "id": 34,
+  "en": "To switch projects or regions later, run"
+ },
+ {
+  "id": 35,
+  "en": "To toggle the feature on and off, run:"
+ },
+ {
+  "id": 36,
+  "en": "Toggle a 12-line inline file preview directly under the selected row."
+ },
+ {
+  "id": 37,
+  "en": "Toggle dynamic terminal window titles interactively with"
+ },
+ {
+  "id": 38,
+  "en": "Toggle dynamic terminal window titles with /title and write custom title scripts using live JSON session state in Antigravity CLI."
+ },
+ {
+  "id": 39,
+  "en": "Toggle focus between inline row actions ("
+ },
+ {
+  "id": 40,
+  "en": "Turn the automation on"
+ },
+ {
+  "id": 41,
+  "en": "Twinkling Lights"
+ },
+ {
+  "id": 42,
+  "en": "URL"
+ },
+ {
+  "id": 43,
+  "en": "URL, and cast it to your TV. No boilerplate and no cloud console clicking. Just creative direction and the adoration of your family."
+ },
+ {
+  "id": 44,
+  "en": "URL, unmute the audio, and test your controls. If you also want your fireplace on the living room TV, send this optional follow-up prompt in the same conversation:"
+ },
+ {
+  "id": 45,
+  "en": "Under the hood"
+ },
+ {
+  "id": 46,
+  "en": "Unlimited seats, pooled 7-day quotas or pay-as-you-go, and full Google Cloud security and compliance governance."
+ },
+ {
+  "id": 47,
+  "en": "Unpacks the 30-file Nano Banana 3 starter asset pack (with"
+ },
+ {
+  "id": 48,
+  "en": "Use AI credits"
+ },
+ {
+  "id": 49,
+  "en": "Use a personal Gemini API key from"
+ },
+ {
+  "id": 50,
+  "en": "Use the starter asset pack (recommended)"
+ },
+ {
+  "id": 51,
+  "en": "Use the top-bar season switcher to flip between"
+ },
+ {
+  "id": 52,
+  "en": "Using Request Review mode?"
+ },
+ {
+  "id": 53,
+  "en": "Using a work, team, or organization account?"
+ },
+ {
+  "id": 54,
+  "en": "Value to paste"
+ },
+ {
+  "id": 55,
+  "en": "Victorian library"
+ },
+ {
+  "id": 56,
+  "en": "View your remaining Google One AI credits and open billing actions interactively inside"
+ },
+ {
+  "id": 57,
+  "en": "Visitors can stroll the\nstreet, ring bells, leave treats, and download postcards without creating an\naccount. Clicking"
+ },
+ {
+  "id": 58,
+  "en": "Visual assets (PNG, JPG, WebP, SVG, MP4, and WebM) appear under a collapsible"
+ },
+ {
+  "id": 59,
+  "en": "Voice mode and dictation"
+ },
+ {
+  "id": 60,
+  "en": "WRF"
+ },
+ {
+  "id": 61,
+  "en": "WSL"
+ },
+ {
+  "id": 62,
+  "en": "Wait for your live link:"
+ },
+ {
+  "id": 63,
+  "en": "Want to bill per token without a subscription, bring your own Gemini API key, or deploy Antigravity across a company? Choose the guide that fits your setup:"
+ },
+ {
+  "id": 64,
+  "en": "Watch file reads, shell commands, and reasoning steps execute chronologically inside your terminal."
+ },
+ {
+  "id": 65,
+  "en": "Web and Mobile ("
+ },
+ {
+  "id": 66,
+  "en": "Web and desktop App:"
+ },
+ {
+  "id": 67,
+  "en": "Web, App, Mobile"
+ },
+ {
+  "id": 68,
+  "en": "WebP starter pack (with exact"
+ },
+ {
+  "id": 69,
+  "en": "Weekly rate limit"
+ },
+ {
+  "id": 70,
+  "en": "What it is"
+ },
+ {
+  "id": 71,
+  "en": "What you can do"
+ },
+ {
+  "id": 72,
+  "en": "When auto mode is the CLI default"
+ },
+ {
+  "id": 73,
+  "en": "When the agent generates an implementation plan, it pauses execution and notifies you."
+ },
+ {
+  "id": 74,
+  "en": "When the agent generates or modifies deliverables that require approval, a notification appears in your terminal status bar ("
+ },
+ {
+  "id": 75,
+  "en": "When the built-in browser agent triggers a file download, a matching"
+ },
+ {
+  "id": 76,
+  "en": "When you close the CLI, it prints the exact command needed to resume that session"
+ },
+ {
+  "id": 77,
+  "en": "When you want to author your own server or shareable bundle from scratch, see"
+ },
+ {
+  "id": 78,
+  "en": "Where you use it"
+ },
+ {
+  "id": 79,
+  "en": "Which option fits my team?"
+ },
+ {
+  "id": 80,
+  "en": "While turned on, view your"
+ },
+ {
+  "id": 81,
+  "en": "Why host on Google Cloud:"
+ },
+ {
+  "id": 82,
+  "en": "Window title command\n("
+ },
+ {
+  "id": 83,
+  "en": "Window title command ("
+ },
+ {
+  "id": 84,
+  "en": "Windows shells"
+ },
+ {
+  "id": 85,
+  "en": "With one click on"
+ },
+ {
+  "id": 86,
+  "en": "Workflow guides"
+ },
+ {
+  "id": 87,
+  "en": "Working in full-panel extensions"
+ },
+ {
+  "id": 88,
+  "en": "Workspace and Git worktree isolation"
+ },
+ {
+  "id": 89,
+  "en": "Workspace pay-as-you-go prepaid credits ($0 seat fee, no seat caps, no Google Cloud project) and Workspace compatibility."
+ },
+ {
+  "id": 90,
+  "en": "You can also choose a preset from the permissions picker in the message box:"
+ },
+ {
+  "id": 91,
+  "en": "You can ask for an implementation plan at any time by starting your prompt with the"
+ },
+ {
+  "id": 92,
+  "en": "You can edit shortcuts directly in"
+ },
+ {
+  "id": 93,
+  "en": "You can sort and filter the list. Click the\nfilter icon at the right of the search box, and then choose one of these\noptions:"
+ },
+ {
+  "id": 94,
+  "en": "You don’t have to build a stone cabin or an antigravity dial, though. Pick a starter theme below or swap a few lines in the prompt to build a mid-century A-frame ski chalet with northern lights, a starship observation lounge facing a nebula, or a Victorian library in a winter thunderstorm."
+ },
+ {
+  "id": 95,
+  "en": "You hit the 10-app Starter Tier cap:"
+ },
+ {
+  "id": 96,
+  "en": "Your API key bills"
+ },
+ {
+  "id": 97,
+  "en": "[default],"
+ },
+ {
+  "id": 98,
+  "en": "access."
+ },
+ {
+  "id": 99,
+  "en": "accounts (Express Mode)"
+ },
+ {
+  "id": 100,
+  "en": "accounts can use"
+ },
+ {
+  "id": 101,
+  "en": "accounts, where"
+ },
+ {
+  "id": 102,
+  "en": "accounts. Also supports"
+ },
+ {
+  "id": 103,
+  "en": "accounts. It displays your current credit balance and provides quick links to top up credits or inspect credit activity in your browser."
+ },
+ {
+  "id": 104,
+  "en": "accounts. Prompts for interactive diff review before editing/creating files; evaluates shell commands against"
+ },
+ {
+  "id": 105,
+  "en": "action"
+ },
+ {
+  "id": 106,
+  "en": "actions."
+ },
+ {
+  "id": 107,
+  "en": "address as an approved sign-in domain automatically."
+ },
+ {
+  "id": 108,
+  "en": "address to your live site and authorize\nGoogle Sign-In for it:"
+ },
+ {
+  "id": 109,
+  "en": "addresses at no additional cost directly in chat (or view your\nservices anytime in"
+ },
+ {
+  "id": 110,
+  "en": "after saving or changing a key."
+ },
+ {
+  "id": 111,
+  "en": "always stops and waits for your approval before modifying files:"
+ },
+ {
+  "id": 112,
+  "en": "always take precedence ("
+ },
+ {
+  "id": 113,
+  "en": "and ask Antigravity to unpack the starter asset pack into"
+ },
+ {
+  "id": 114,
+  "en": "and compare per-tier models on"
+ },
+ {
+  "id": 115,
+  "en": "and connect"
+ },
+ {
+  "id": 116,
+  "en": "and no subscription required—matching the"
+ },
+ {
+  "id": 117,
+  "en": "and one-click Google Sign-In, friends design and publish their own shop\nright beside yours so the street fills up into your group’s shared\nneighborhood."
+ },
+ {
+  "id": 118,
+  "en": "and open it in a second tab (or send it to a\nfriend) to confirm your shop loads live and invite friends to open a\nstorefront next door."
+ },
+ {
+  "id": 119,
+  "en": "and paste it into your\nRemote Agents chat."
+ },
+ {
+  "id": 120,
+  "en": "and sign in again."
+ },
+ {
+  "id": 121,
+  "en": "and sign in with your personal Google Account (every web chat runs in Remote\nAgents automatically). Antigravity prompts you to connect"
+ },
+ {
+  "id": 122,
+  "en": "and supports"
+ },
+ {
+  "id": 123,
+  "en": "and switch\nfrom"
+ },
+ {
+  "id": 124,
+  "en": "and switch the runtime selector\nunder the message box from"
+ },
+ {
+  "id": 125,
+  "en": "and watch the painted\nbackdrop and falling snow, rain, leaves, or petals shift live."
+ },
+ {
+  "id": 126,
+  "en": "apply only to the Antigravity App (they do not edit"
+ },
+ {
+  "id": 127,
+  "en": "approve\nthe tool call without prompting—it passes evaluation on to the next hook and\nyour normal permission policy. To approve a tool call without prompting when\nthe default policy would otherwise ask (while still honoring explicit user\nrules), return"
+ },
+ {
+  "id": 128,
+  "en": "approve matching tool calls without prompting. By contrast, returning"
+ },
+ {
+  "id": 129,
+  "en": "approves all tool calls, including file writes and command execution. Prefer scoped"
+ },
+ {
+  "id": 130,
+  "en": "are supported on local surfaces (Antigravity App, Antigravity CLI, and\nAntigravity IDE), but are not used by Remote Agents. For full\nOAuth discovery, PKCE, CIMD, and DCR details, see"
+ },
+ {
+  "id": 131,
+  "en": "aren’t supported on"
+ },
+ {
+  "id": 132,
+  "en": "art during the build (8 compact image calls\nsliced into 24 WebP files with preinstalled Python Pillow, plus storybook SVG\nholiday overlays):"
+ },
+ {
+  "id": 133,
+  "en": "as your\nworkspace, go to"
+ },
+ {
+  "id": 134,
+  "en": "at the bottom of the left sidebar"
+ },
+ {
+  "id": 135,
+  "en": "at the bottom of the left sidebar or press"
+ },
+ {
+  "id": 136,
+  "en": "attaches to your already running Google\nChrome instance rather than launching a separate profile, so it shares your\nexisting cookies and sign-ins. Run one browser session at a time per Chrome\ninstance, and allow only the sites you want the subagent to act on (refer to"
+ },
+ {
+  "id": 137,
+  "en": "attachments aren’t supported in the CLI)."
+ },
+ {
+  "id": 138,
+  "en": "automatically. Under"
+ },
+ {
+  "id": 139,
+  "en": "badge the\nbuilt-in line never displays."
+ },
+ {
+  "id": 140,
+  "en": "balance and use"
+ },
+ {
+  "id": 141,
+  "en": "before sending). Tweak the"
+ },
+ {
+  "id": 142,
+  "en": "below for included Gemini models and administrator-managed third-party models."
+ },
+ {
+  "id": 143,
+  "en": "below."
+ },
+ {
+  "id": 144,
+  "en": "brightleaf-q3-packet.zip"
+ },
+ {
+  "id": 145,
+  "en": "build custom MCP servers"
+ },
+ {
+  "id": 146,
+  "en": "building plugins"
+ },
+ {
+  "id": 147,
+  "en": "built-in\nbrowser tab. Hold"
+ },
+ {
+  "id": 148,
+  "en": "bundles or hooks and permissions from"
+ },
+ {
+  "id": 149,
+  "en": "business and Google Workspace"
+ },
+ {
+  "id": 150,
+  "en": "button at the bottom of any\nagent-controlled tab to halt that browser subagent and take manual control\n("
+ },
+ {
+  "id": 151,
+  "en": "button. To approve the plan, reply in the message box (for example, with"
+ },
+ {
+  "id": 152,
+  "en": "by default, or one shared tab per"
+ },
+ {
+  "id": 153,
+  "en": "by default; set"
+ },
+ {
+  "id": 154,
+  "en": "can\npublish your site."
+ },
+ {
+  "id": 155,
+  "en": "can’t be disabled)."
+ },
+ {
+  "id": 156,
+  "en": "category alongside matching project files and folders:"
+ },
+ {
+  "id": 157,
+  "en": "check eligibility"
+ },
+ {
+  "id": 158,
+  "en": "checks safe host commands automatically on eligible accounts. Switch\npresets in"
+ },
+ {
+  "id": 159,
+  "en": "clients). For operations not covered by an explicit rule, Antigravity CLI evaluates your active"
+ },
+ {
+  "id": 160,
+  "en": "command in"
+ },
+ {
+  "id": 161,
+  "en": "command is available only in the Antigravity App, not in the Antigravity CLI or the Antigravity IDE. To migrate without the Antigravity App, follow the"
+ },
+ {
+  "id": 162,
+  "en": "command, Antigravity CLI sets your terminal window title from the script’s output so you can track the active model, workspace, and agent state even when the terminal window is minimized or unfocused. Without a"
+ },
+ {
+  "id": 163,
+  "en": "command, which automates the migration, is available only in the Antigravity\nApp."
+ },
+ {
+  "id": 164,
+  "en": "configuration block to"
+ },
+ {
+  "id": 165,
+  "en": "controls how agent actions are approved in the desktop App. Your configured"
+ },
+ {
+  "id": 166,
+  "en": "conversation on"
+ },
+ {
+  "id": 167,
+  "en": "coordinator to assign lighter models to straightforward search or implementation workers while reserving heavier models for planning or verification."
+ },
+ {
+  "id": 168,
+  "en": "cozy-main-street-assets.zip"
+ },
+ {
+  "id": 169,
+  "en": "custom\nthemes ("
+ },
+ {
+  "id": 170,
+  "en": "custom themes ("
+ },
+ {
+  "id": 171,
+  "en": "decision contract."
+ },
+ {
+  "id": 172,
+  "en": "deploy and host apps guide"
+ },
+ {
+  "id": 173,
+  "en": "details. Refer to the"
+ },
+ {
+  "id": 174,
+  "en": "directly (full key reference in"
+ },
+ {
+  "id": 175,
+  "en": "directly against the Gemini API without signing in to a Google Account—ideal for headless runs and CI pipelines."
+ },
+ {
+  "id": 176,
+  "en": "directly from the limit prompt to turn overages on."
+ },
+ {
+  "id": 177,
+  "en": "directly) in the"
+ },
+ {
+  "id": 178,
+  "en": "domains, and no credit card required (or you can deploy to a standard billed Google Cloud project). See the"
+ },
+ {
+  "id": 179,
+  "en": "downloads always ask\nfor one-time approval, and executable or active-markup file types are\nautomatically blocked)."
+ },
+ {
+  "id": 180,
+  "en": "drawer. Highlight"
+ },
+ {
+  "id": 181,
+  "en": "embed Antigravity inside your existing editor (full agent panel in VS Code, Visual Studio, and Eclipse; native editor integration through"
+ },
+ {
+  "id": 182,
+  "en": "enabled), and connected Google Cloud\npay-as-you-go projects, the browser subagent runs inside the App’s built-in\nside-panel browser rather than Google Chrome. It keeps an isolated, persistent\ncookie profile per Antigravity account, separate from Chrome, persisting\nacross tabs and app restarts. Manage cookies or clear browsing data under"
+ },
+ {
+  "id": 183,
+  "en": "error instead of waiting indefinitely."
+ },
+ {
+  "id": 184,
+  "en": "event for the current prompt before writing the next one."
+ },
+ {
+  "id": 185,
+  "en": "executor) hands off normally; setting both to the same effort runs that model directly without a hand-off."
+ },
+ {
+  "id": 186,
+  "en": "features and compatibility"
+ },
+ {
+  "id": 187,
+  "en": "files, lifecycle hooks, and permission rules that\nrequire manual configuration."
+ },
+ {
+  "id": 188,
+  "en": "first if you’re already signed in)."
+ },
+ {
+  "id": 189,
+  "en": "first on large changes and name exact files, packages, and verification commands so the agent finishes cleanly instead of looping."
+ },
+ {
+  "id": 190,
+  "en": "followed by your\ntask in the Antigravity panel."
+ },
+ {
+  "id": 191,
+  "en": "for\nthe"
+ },
+ {
+  "id": 192,
+  "en": "for a\nread-only lookup above the prompt box that never enters main history."
+ },
+ {
+  "id": 193,
+  "en": "for eligible direct-online teams with or without Google Workspace; resold accounts and net-terms billing aren’t yet available). Google doesn’t use your company data to train AI models on these plans by default."
+ },
+ {
+  "id": 194,
+  "en": "for external identity providers), and see"
+ },
+ {
+  "id": 195,
+  "en": "for full setup details."
+ },
+ {
+  "id": 196,
+  "en": "for individual\naccounts and"
+ },
+ {
+  "id": 197,
+  "en": "for local surfaces (Antigravity App, Antigravity CLI, and Antigravity IDE) at the following URL (Remote Agents uses Dynamic Client Registration or a pre-registered OAuth client instead of CIMD):"
+ },
+ {
+  "id": 198,
+  "en": "for personal accounts and"
+ },
+ {
+  "id": 199,
+  "en": "for rule syntax and\nprecedence."
+ },
+ {
+  "id": 200,
+  "en": "for that site; open"
+ },
+ {
+  "id": 201,
+  "en": "for the full"
+ },
+ {
+  "id": 202,
+  "en": "for the full property list."
+ },
+ {
+  "id": 203,
+  "en": "for work accounts) host, your\npaired workstation connects over\nencrypted WebRTC and appears right inside"
+ },
+ {
+  "id": 204,
+  "en": "for work accounts), Googlebook, or"
+ },
+ {
+  "id": 205,
+  "en": "for work accounts), Googlebook, or CLI ("
+ },
+ {
+  "id": 206,
+  "en": "for work accounts), on Googlebook, or by running"
+ },
+ {
+  "id": 207,
+  "en": "for workspace"
+ },
+ {
+  "id": 208,
+  "en": "fragments so"
+ },
+ {
+  "id": 209,
+  "en": "from a"
+ },
+ {
+  "id": 210,
+  "en": "from a hook if you want it to skip the default prompt, or add a"
+ },
+ {
+  "id": 211,
+  "en": "from a hook if you want it to skip the default prompt, or add an Allow rule directly). See"
+ },
+ {
+  "id": 212,
+  "en": "from the\ncloud plugins panel (this opens Google sign-in in your browser; the CLI does\nnot render inline plugin connect cards in chat):"
+ },
+ {
+  "id": 213,
+  "en": "from the agent panel or command palette · local data in"
+ },
+ {
+  "id": 214,
+  "en": "from the same card."
+ },
+ {
+  "id": 215,
+  "en": "geographical availability"
+ },
+ {
+  "id": 216,
+  "en": "guides to get the most out of inline diffs and comments."
+ },
+ {
+  "id": 217,
+  "en": "has no iteration cap, open-ended\nobjectives can consume quota quickly. Combine clear scope and verifiable stop\nconditions with"
+ },
+ {
+  "id": 218,
+  "en": "hides it\nalong with"
+ },
+ {
+  "id": 219,
+  "en": "hook passes the tool call through to remaining hooks and normal permission checks (return"
+ },
+ {
+  "id": 220,
+  "en": "hook replaced the output, this is the replaced text."
+ },
+ {
+  "id": 221,
+  "en": "hooks match the same tool call, each one receives the current output and the last hook that sets this field wins."
+ },
+ {
+  "id": 222,
+  "en": "iOS"
+ },
+ {
+  "id": 223,
+  "en": "iPadOS"
+ },
+ {
+  "id": 224,
+  "en": "if downloading the pack) to\nglobal"
+ },
+ {
+  "id": 225,
+  "en": "if downloading the pack) to your allowlist\nunder"
+ },
+ {
+  "id": 226,
+  "en": "if needed, launch a cloud\nRemote Agents chat, and connect"
+ },
+ {
+  "id": 227,
+  "en": "if overages are turned off)"
+ },
+ {
+  "id": 228,
+  "en": "if you already turned it on in the desktop App."
+ },
+ {
+  "id": 229,
+  "en": "if you close app windows) under"
+ },
+ {
+  "id": 230,
+  "en": "illustrations in"
+ },
+ {
+  "id": 231,
+  "en": "implementation plans"
+ },
+ {
+  "id": 232,
+  "en": "imports your global MCP servers, skills,\nslash commands, custom subagents, and"
+ },
+ {
+  "id": 233,
+  "en": "in Antigravity CLI to switch schemes, import community terminal themes, and author native JSON color schemes."
+ },
+ {
+  "id": 234,
+  "en": "in App or CLI"
+ },
+ {
+  "id": 235,
+  "en": "in JetBrains IDEs, Android Studio, Zed, and Xcode), whereas the standalone"
+ },
+ {
+  "id": 236,
+  "en": "in Settings ("
+ },
+ {
+  "id": 237,
+  "en": "in a top-level conversation."
+ },
+ {
+  "id": 238,
+  "en": "in an empty prompt box to list active keyboard shortcuts and slash commands"
+ },
+ {
+  "id": 239,
+  "en": "in chat to scaffold theme plugins in Antigravity App (bundling color palettes and optional wallpapers), or use"
+ },
+ {
+  "id": 240,
+  "en": "in full-screen mode, or the chat-only rewind picker in inline mode"
+ },
+ {
+  "id": 241,
+  "en": "in full-screen mode, or the chat-only rewind picker in inline mode."
+ },
+ {
+  "id": 242,
+  "en": "in the\nAntigravity panel header >"
+ },
+ {
+  "id": 243,
+  "en": "in the Android and iOS apps)"
+ },
+ {
+  "id": 244,
+  "en": "in the Antigravity App if you step away, and verify that needed\nactions are covered by your"
+ },
+ {
+  "id": 245,
+  "en": "in the Antigravity App to confirm the new\nmigrated plugin is enabled and fill in any required MCP variables."
+ },
+ {
+  "id": 246,
+  "en": "in the Antigravity App, or by\nfollowing the"
+ },
+ {
+  "id": 247,
+  "en": "in the Antigravity CLI, in the Antigravity IDE or the\nGoogle Antigravity VS Code extension, on a free-tier or unmanaged Google\nWorkspace account in the Antigravity App, or on an older App build, the subagent\nattaches to Google Chrome (version 144 or later)\nthat’s already running on the"
+ },
+ {
+  "id": 248,
+  "en": "in the App UI, open the corresponding section ("
+ },
+ {
+  "id": 249,
+  "en": "in the App’s message box, Antigravity Mobile, or the CLI’s prompt box to launch structured and multi-agent workflows, including"
+ },
+ {
+  "id": 250,
+  "en": "in the CLI). Even with"
+ },
+ {
+  "id": 251,
+  "en": "in the CLI). The agent halts and requests your explicit approval before proceeding with proposed changes:"
+ },
+ {
+  "id": 252,
+  "en": "in the Commands tab."
+ },
+ {
+  "id": 253,
+  "en": "in the Google Cloud console)"
+ },
+ {
+  "id": 254,
+  "en": "in the Google Cloud console—and earlier Antigravity versions—show these individual file, terminal, and sandbox controls instead of a bundled"
+ },
+ {
+  "id": 255,
+  "en": "in the browser\nsubagent’s artifacts after the subagent finishes, and the agent lets you know\nit’s available."
+ },
+ {
+  "id": 256,
+  "en": "in the prompt box to open the full-screen overlay menu, change an option, and save it immediately to disk."
+ },
+ {
+  "id": 257,
+  "en": "in the prompt box) to open the full-screen"
+ },
+ {
+  "id": 258,
+  "en": "inline in chat or under your remote project’s"
+ },
+ {
+  "id": 259,
+  "en": "inline in chat when\nit prepares to deploy, or you can connect it ahead of time under"
+ },
+ {
+  "id": 260,
+  "en": "inline in chat when it prepares to\ndeploy, or you can connect it ahead of time under"
+ },
+ {
+  "id": 261,
+  "en": "inline in chat when it prepares to deploy, or you can\nconnect it ahead of time under"
+ },
+ {
+  "id": 262,
+  "en": "inline in chat, up to 8 MiB)."
+ },
+ {
+  "id": 263,
+  "en": "is\navailable."
+ },
+ {
+  "id": 264,
+  "en": "is\nselected below the message box before sending so"
+ },
+ {
+  "id": 265,
+  "en": "is\nset to"
+ },
+ {
+  "id": 266,
+  "en": "is a pass-through, not auto-approval"
+ },
+ {
+  "id": 267,
+  "en": "is a small, fast-loading web image format.)"
+ },
+ {
+  "id": 268,
+  "en": "is also supported in the Antigravity\nIDE and the Google Antigravity VS Code extension for\nlocal workspaces; refer to the"
+ },
+ {
+  "id": 269,
+  "en": "is an individual desktop editor that bundles the VS Code extension alongside built-in Tab completion."
+ },
+ {
+  "id": 270,
+  "en": "is available, and falls back to"
+ },
+ {
+  "id": 271,
+  "en": "is available. Auto-approves workspace edits, outside-workspace reads, safe edits in other VCS repos, and non-replacing additions on safe, non-hidden, non-system paths. Overwriting non-VCS files, touching hidden/protected paths ("
+ },
+ {
+  "id": 272,
+  "en": "is enabled and your balance is above"
+ },
+ {
+  "id": 273,
+  "en": "is enabled by\nan administrator, and connected Google Cloud pay-as-you-go projects).\nAntigravity IDE doesn’t include a built-in browser and always runs browser tasks\nin your local Google Chrome when you invoke"
+ },
+ {
+  "id": 274,
+  "en": "is focused)."
+ },
+ {
+  "id": 275,
+  "en": "is off, select"
+ },
+ {
+  "id": 276,
+  "en": "is on and your balance is above"
+ },
+ {
+  "id": 277,
+  "en": "is selected. Antigravity prompts you to\nconnect"
+ },
+ {
+  "id": 278,
+  "en": "is set in"
+ },
+ {
+  "id": 279,
+  "en": "is supported, and partner models (Anthropic Claude) appear automatically once enabled in Model Garden."
+ },
+ {
+  "id": 280,
+  "en": "is the default where\navailable and enables the sandbox automatically. Outside"
+ },
+ {
+  "id": 281,
+  "en": "is the one that controls modal editing\ninside the CLI prompt itself."
+ },
+ {
+  "id": 282,
+  "en": "isn’t editable on Mobile. Switch the\nrun to"
+ },
+ {
+  "id": 283,
+  "en": "isn’t shown in\nSettings, though every workflow in this guide still works the same way.)"
+ },
+ {
+  "id": 284,
+  "en": "isn’t taking effect"
+ },
+ {
+  "id": 285,
+  "en": "key, no"
+ },
+ {
+  "id": 286,
+  "en": "keys."
+ },
+ {
+  "id": 287,
+  "en": "label."
+ },
+ {
+  "id": 288,
+  "en": "layout is available on personal Google Accounts in the"
+ },
+ {
+  "id": 289,
+  "en": "layout is available on personal Google Accounts. Business and Gemini Enterprise accounts use the"
+ },
+ {
+  "id": 290,
+  "en": "layout too."
+ },
+ {
+  "id": 291,
+  "en": "layout, sign, and accessory anchors: 4 seasonal backdrops, 8 transparent storefront cutouts, 6 full-body waving animal shopkeepers, 6 circular window portraits, and 6 Snowy Holiday props and shopkeeper accessories) or generates and slices your own 24 Nano Banana WebP illustrations with storybook SVG holiday overlays."
+ },
+ {
+  "id": 292,
+  "en": "layout, sign, and shopkeeper accessory anchors) or generates\nand slices 24 compact WebP backdrops, storefronts, waving animal shopkeepers,\nand window portraits with crisp storybook SVG holiday overlays once during the\nbuild inside your app folder. After launch, each neighbor’s storefront,\nfestive decorations, animal shopkeeper pose and accessories, bell count, and\ndoorstep treats are saved in Cloud Firestore as small text records with no\nseparate media storage bucket needed."
+ },
+ {
+  "id": 293,
+  "en": "let you plan ahead with your projects by sending messages to your agents on a recurring schedule in the Antigravity App and Antigravity Web, even while you’re away. Open them from"
+ },
+ {
+  "id": 294,
+  "en": "lets you choose between two interface\nconfigurations for the Antigravity App:"
+ },
+ {
+  "id": 295,
+  "en": "lines to invent your own setting and hit send."
+ },
+ {
+  "id": 296,
+  "en": "link in any\ndesktop or phone browser and try four quick checks:"
+ },
+ {
+  "id": 297,
+  "en": "link in chat."
+ },
+ {
+  "id": 298,
+  "en": "link in your browser to verify it (or add your exact deployed\nhostname, such as"
+ },
+ {
+  "id": 299,
+  "en": "link or a photo of your setup. We’d love to see what you build! Have fun and happy holidays."
+ },
+ {
+  "id": 300,
+  "en": "link you can text to friends so they can open it in any phone or laptop\nbrowser."
+ },
+ {
+  "id": 301,
+  "en": "links, and a shop builder with"
+ },
+ {
+  "id": 302,
+  "en": "list can cause\nthe subagent process to stop responding during execution. Double-check exact\ntool names (such as"
+ },
+ {
+  "id": 303,
+  "en": "list. Both art paths need"
+ },
+ {
+  "id": 304,
+  "en": "lists (evaluated in strict precedence:"
+ },
+ {
+  "id": 305,
+  "en": "local conversations and commit message generation"
+ },
+ {
+  "id": 306,
+  "en": "login):"
+ },
+ {
+  "id": 307,
+  "en": "macOS, Linux, and Windows"
+ },
+ {
+  "id": 308,
+  "en": "macOS, Windows, and Linux"
+ },
+ {
+  "id": 309,
+  "en": "managing conversations"
+ },
+ {
+  "id": 310,
+  "en": "member hits a quota limit, it pauses rather than auto-resuming when quota refreshes—either ask the coordinator to move it to another available model, turn on"
+ },
+ {
+  "id": 311,
+  "en": "mid-session) to set the reasoning level ("
+ },
+ {
+  "id": 312,
+  "en": "mode by default when the terminal sandbox is available on"
+ },
+ {
+  "id": 313,
+  "en": "mode is available on"
+ },
+ {
+  "id": 314,
+  "en": "mode is available on macOS, Linux, and Windows when the terminal sandbox is available. It isn’t currently available for business or enterprise accounts, including"
+ },
+ {
+  "id": 315,
+  "en": "mode is available): Automatically approves\nworkspace file edits, allows reading files outside your workspace without\nprompting, automatically approves safe edits in other VCS\nrepositories and non-replacing additions on safe non-hidden, non-system\npaths (other outside-workspace writes still ask for approval), runs terminal\ncommands inside the"
+ },
+ {
+  "id": 316,
+  "en": "mode is the CLI default"
+ },
+ {
+  "id": 317,
+  "en": "mode isn’t available yet—the CLI starts in"
+ },
+ {
+  "id": 318,
+  "en": "mode on personal accounts and"
+ },
+ {
+  "id": 319,
+  "en": "mode), and commands outside"
+ },
+ {
+  "id": 320,
+  "en": "mode,\nreading outside-workspace files is already allowed by default,\nand safe edits in other VCS repositories as well as non-replacing additions on\nsafe non-hidden, non-system paths are automatically approved; other\noutside-workspace writes still ask unless this setting is enabled or a"
+ },
+ {
+  "id": 321,
+  "en": "mode, or add the required hosts to"
+ },
+ {
+  "id": 322,
+  "en": "mode, outbound network access is limited to connected\nplugin endpoints (such as"
+ },
+ {
+  "id": 323,
+  "en": "mode, reading outside-workspace files is already allowed by default, and safe edits in other VCS repositories as well as non-replacing additions on safe non-hidden, non-system paths are automatically approved; other outside-workspace writes still ask unless this setting is"
+ },
+ {
+  "id": 324,
+  "en": "mode, the agent can read files outside your workspace folders without prompting (subject to your"
+ },
+ {
+  "id": 325,
+  "en": "mode, which is the simplest option and\ndownloads packages and"
+ },
+ {
+  "id": 326,
+  "en": "mode, workspace file edits, outside-workspace file reads, and sandboxed or safe, reversible commands run automatically, while outside-workspace file writes and risky or irreversible actions still require approval. Any tool action that requires approval it can’t obtain in headless mode is soft-denied: the run continues, exits"
+ },
+ {
+  "id": 327,
+  "en": "mode.\nIf the sandbox isn’t available on your machine (for example, on Windows 10,\nearlier Windows 11 builds, or Linux hosts and some containers that block\nunprivileged user namespaces), Sandbox Mode has no effect,"
+ },
+ {
+  "id": 328,
+  "en": "model policies"
+ },
+ {
+  "id": 329,
+  "en": "no active or prior paid Cloud Billing account"
+ },
+ {
+  "id": 330,
+  "en": "objects."
+ },
+ {
+  "id": 331,
+  "en": "on Windows and Linux)\nand select"
+ },
+ {
+  "id": 332,
+  "en": "on a commented line to delete the comment."
+ },
+ {
+  "id": 333,
+  "en": "on a highlighted file) to launch the"
+ },
+ {
+  "id": 334,
+  "en": "on an unsupported signed-in account reports"
+ },
+ {
+  "id": 335,
+  "en": "on business and enterprise plans)."
+ },
+ {
+  "id": 336,
+  "en": "on desktop instead, switch the app’s composer from"
+ },
+ {
+  "id": 337,
+  "en": "on hosts without a sandbox or on organization-managed"
+ },
+ {
+  "id": 338,
+  "en": "on mobile) using the same personal Google Account."
+ },
+ {
+  "id": 339,
+  "en": "on mobile, or on desktop open the button’s dropdown and choose"
+ },
+ {
+  "id": 340,
+  "en": "on or off."
+ },
+ {
+  "id": 341,
+  "en": "on personal Google\nAccounts, and works in the"
+ },
+ {
+  "id": 342,
+  "en": "on the go. It is where you talk to Antigravity from your phone."
+ },
+ {
+  "id": 343,
+  "en": "on the web, desktop"
+ },
+ {
+  "id": 344,
+  "en": "on web or\ndesktop App first (you can still attach"
+ },
+ {
+  "id": 345,
+  "en": "once to confirm\nit finishes as expected."
+ },
+ {
+  "id": 346,
+  "en": "only the target value inside the parentheses"
+ },
+ {
+  "id": 347,
+  "en": "only. They aren’t available for Google Workspace,"
+ },
+ {
+  "id": 348,
+  "en": "only:"
+ },
+ {
+  "id": 349,
+  "en": "opens Vim in a separate window and\ndoes nothing to the prompt."
+ }
+]

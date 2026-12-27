@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 700,
+  "en": "Improved the plugin sign-in screen in"
+ },
+ {
+  "id": 701,
+  "en": "In Antigravity IDE ("
+ },
+ {
+  "id": 702,
+  "en": "In Antigravity IDE (v2.6.0+), the browser subagent runs when you type /browser in the Antigravity panel. It drives your own Google Chrome through the Chrome…"
+ },
+ {
+  "id": 703,
+  "en": "In Google Antigravity, open"
+ },
+ {
+  "id": 704,
+  "en": "In Google Antigravity, the agent can open web pages, interact with your running\napplication, inspect console errors and failed network requests, take\nscreenshots, and verify visual fixes before finishing a task."
+ },
+ {
+  "id": 705,
+  "en": "In the Antigravity App, the built-in browser lives in the"
+ },
+ {
+  "id": 706,
+  "en": "In the Antigravity CLI or IDE"
+ },
+ {
+  "id": 707,
+  "en": "In the Antigravity CLI, follow the swarm from the prompt or open the live board\nin your terminal."
+ },
+ {
+  "id": 708,
+  "en": "In the Antigravity IDE ("
+ },
+ {
+  "id": 709,
+  "en": "In the Antigravity IDE (v2.6.0+) and the Google Antigravity VS Code extension (v1.9.0+), the agent can open, read, and actuate a local Google Chrome browser…"
+ },
+ {
+  "id": 710,
+  "en": "In your"
+ },
+ {
+  "id": 711,
+  "en": "In your project directory, start the Antigravity CLI, type"
+ },
+ {
+  "id": 712,
+  "en": "Inside Google, in five weeks of internal dogfooding of"
+ },
+ {
+  "id": 713,
+  "en": "Installing a plugin or skill from a plugin card in the agent's latest reply now resumes the conversation automatically."
+ },
+ {
+  "id": 714,
+  "en": "Instead of brittle hierarchical chains where context degrades,"
+ },
+ {
+  "id": 715,
+  "en": "Interface\nLayout"
+ },
+ {
+  "id": 716,
+  "en": "Interface Layout"
+ },
+ {
+  "id": 717,
+  "en": "Interface layout"
+ },
+ {
+  "id": 718,
+  "en": "Interrupt the running agent"
+ },
+ {
+  "id": 719,
+  "en": "Interrupt the running agent (Antigravity panel focused)"
+ },
+ {
+  "id": 720,
+  "en": "Interrupts the agent’s current turn. When nothing is running, press it twice to exit the CLI."
+ },
+ {
+  "id": 721,
+  "en": "Introduces background update checks with instant backend startup, adds automatic port tunneling for remote sign-in and in-conversation search shortcuts, and resolves Windows notification routing and background recovery issues."
+ },
+ {
+  "id": 722,
+  "en": "Introduces terminal context referencing in chat conversations, external link navigation from extension views, a dedicated changelog viewer, and key stability fixes across theme switching and editor persistence."
+ },
+ {
+  "id": 723,
+  "en": "Introduces voice-to-text input support in Visual Studio and improves sign-in, update, and gateway reliability."
+ },
+ {
+  "id": 724,
+  "en": "Isolated browser actions and scrubbed logs"
+ },
+ {
+  "id": 725,
+  "en": "Isolated persistent profile per Antigravity account, with pause-and-resume login handoff"
+ },
+ {
+  "id": 726,
+  "en": "It names the swarm, divides the work\ninto pieces that don’t collide (for example, one worker per file or per\npackage), and adds a named worker for each piece, such as"
+ },
+ {
+  "id": 727,
+  "en": "Jump to the first or last item."
+ },
+ {
+  "id": 728,
+  "en": "Jump to waiting subagent"
+ },
+ {
+  "id": 729,
+  "en": "Just the start"
+ },
+ {
+  "id": 730,
+  "en": "Keep working with the coordinator at the prompt while the swarm runs. Ask it\nfor status at any time, or give it new instructions."
+ },
+ {
+  "id": 731,
+  "en": "Keep working with the coordinator in the main conversation while the swarm\nruns. Ask it for status at any time, or give it new instructions."
+ },
+ {
+  "id": 732,
+  "en": "Keeps expandable"
+ },
+ {
+  "id": 733,
+  "en": "Keeps focus on conversation, documents, artifacts, and folder outputs\nwhile hiding Git, terminal, and code-diff controls."
+ },
+ {
+  "id": 734,
+  "en": "Knowledge Work"
+ },
+ {
+  "id": 735,
+  "en": "Knowledge Work and interface layouts"
+ },
+ {
+  "id": 736,
+  "en": "Knowledge Work interface and a setup tailored to your work"
+ },
+ {
+  "id": 737,
+  "en": "Large task that splits across independent files or packages"
+ },
+ {
+  "id": 738,
+  "en": "Launch /automation"
+ },
+ {
+  "id": 739,
+  "en": "Launches a"
+ },
+ {
+  "id": 740,
+  "en": "Learn more about Knowledge Work and interface layouts"
+ },
+ {
+  "id": 741,
+  "en": "Learn more about browser use"
+ },
+ {
+  "id": 742,
+  "en": "Let browser subagents open, test, and inspect web pages live in the Google Antigravity App's built-in browser or across parallel tabs, pause and sign in when needed, configure site and download rules, and run Chrome DevTools browser tasks in the Antigravity CLI."
+ },
+ {
+  "id": 743,
+  "en": "Let the"
+ },
+ {
+  "id": 744,
+  "en": "List and open workers"
+ },
+ {
+  "id": 745,
+  "en": "Lists installed"
+ },
+ {
+  "id": 746,
+  "en": "Live Board, Roster, and Graph replay:"
+ },
+ {
+  "id": 747,
+  "en": "Live board"
+ },
+ {
+  "id": 748,
+  "en": "Live status line"
+ },
+ {
+  "id": 749,
+  "en": "Load the"
+ },
+ {
+  "id": 750,
+  "en": "Load the Antigravity customization reference into the agent’s context before\nyou ask it to create, change, or explain a"
+ },
+ {
+  "id": 751,
+  "en": "Loads the Antigravity Customization System Guide into the agent’s context for\nthe rest of the conversation, so the agent works from the documented formats,\ndiscovery locations, and precedence rules when it creates, fixes, or explains\nrules, skills, plugins, hooks, and MCP servers. Available in the Antigravity\nApp, the Antigravity CLI, and the Antigravity IDE."
+ },
+ {
+  "id": 752,
+  "en": "Loads the customization reference so the agent can create, fix, or explain rules, skills, plugins, hooks, and MCP servers."
+ },
+ {
+  "id": 753,
+  "en": "Loads the customization reference so the agent follows the documented formats and locations."
+ },
+ {
+  "id": 754,
+  "en": "Local Google Chrome ("
+ },
+ {
+  "id": 755,
+  "en": "Local workspaces only"
+ },
+ {
+  "id": 756,
+  "en": "Looking for zero-setup built-in browser automation? The built-in side-panel browser, plain-language auto-invocation, parallel browser tabs, live animated cursor, and pause-and-resume sign-in handoff are available exclusively in the"
+ },
+ {
+  "id": 757,
+  "en": "MCP Store"
+ },
+ {
+  "id": 758,
+  "en": "Make sure"
+ },
+ {
+  "id": 759,
+  "en": "Make sure Chrome remote debugging is enabled (refer to"
+ },
+ {
+  "id": 760,
+  "en": "Many development tasks end in a browser: confirming that a layout fix rendered,\nreproducing a console error, filling in a form end to end, or verifying a\nsigned-in flow. Typing"
+ },
+ {
+  "id": 761,
+  "en": "Member states"
+ },
+ {
+  "id": 762,
+  "en": "Monitor a swarm"
+ },
+ {
+  "id": 763,
+  "en": "More Actions…"
+ },
+ {
+  "id": 764,
+  "en": "Move between the"
+ },
+ {
+  "id": 765,
+  "en": "Move through posts or members, or scroll the"
+ },
+ {
+  "id": 766,
+  "en": "Multi-package test repair"
+ },
+ {
+  "id": 767,
+  "en": "Named workers and a verifier split a task and coordinate on a shared message board."
+ },
+ {
+  "id": 768,
+  "en": "Named workers and a verifier talk on one shared board"
+ },
+ {
+  "id": 769,
+  "en": "Navigate and capture"
+ },
+ {
+  "id": 770,
+  "en": "New worktree"
+ },
+ {
+  "id": 771,
+  "en": "Nightly test report"
+ },
+ {
+  "id": 772,
+  "en": "No Project"
+ },
+ {
+  "id": 773,
+  "en": "No credential, payment, or CAPTCHA entry"
+ },
+ {
+  "id": 774,
+  "en": "No focus theft"
+ },
+ {
+  "id": 775,
+  "en": "No fullscreen, pointer lock, or local-network hijacks"
+ },
+ {
+  "id": 776,
+  "en": "No plugins are installed when you pick a role—clicking a starter prompt installs its paired"
+ },
+ {
+  "id": 777,
+  "en": "No swarm in this conversation"
+ },
+ {
+  "id": 778,
+  "en": "Non-workspace file access"
+ },
+ {
+  "id": 779,
+  "en": "Notices that a background task finished or that a subagent sent a message now appear inside the turn's Worked for section, so conversations stay compact."
+ },
+ {
+  "id": 780,
+  "en": "Notification Window Routing: Fixed task completion notifications on Windows focusing the incorrect window across multi-window workspaces."
+ },
+ {
+  "id": 781,
+  "en": "Nov 10, 2026"
+ },
+ {
+  "id": 782,
+  "en": "Nov 9, 2026"
+ },
+ {
+  "id": 783,
+  "en": "November 10, 2026"
+ },
+ {
+  "id": 784,
+  "en": "November 7, 2026"
+ },
+ {
+  "id": 785,
+  "en": "November 9, 2026"
+ },
+ {
+  "id": 786,
+  "en": "On Windows, set it persistently from PowerShell or Command Prompt, then\nrestart VS Code:"
+ },
+ {
+  "id": 787,
+  "en": "On business and enterprise accounts—or if\nthe rollout hasn’t reached your personal account yet, or you’re on a version\nearlier than"
+ },
+ {
+  "id": 788,
+  "en": "On macOS and Linux:"
+ },
+ {
+  "id": 789,
+  "en": "On macOS,"
+ },
+ {
+  "id": 790,
+  "en": "On personal Google Accounts ("
+ },
+ {
+  "id": 791,
+  "en": "On-demand via"
+ },
+ {
+  "id": 792,
+  "en": "Once authenticated, the browser redirects back to Antigravity App. On first launch ("
+ },
+ {
+  "id": 793,
+  "en": "Once connected to Chrome, the"
+ },
+ {
+  "id": 794,
+  "en": "One Antigravity agent, tailored to how you work"
+ },
+ {
+  "id": 795,
+  "en": "One-time file upload confirmation"
+ },
+ {
+  "id": 796,
+  "en": "One-time timer or cron loop"
+ },
+ {
+  "id": 797,
+  "en": "Open\nSettings"
+ },
+ {
+  "id": 798,
+  "en": "Open Automations Dashboard"
+ },
+ {
+  "id": 799,
+  "en": "Open Google Chrome ("
+ },
+ {
+  "id": 800,
+  "en": "Open Google Chrome (version 144 or later) on the"
+ },
+ {
+  "id": 801,
+  "en": "Open Google Chrome (version 144 or later)."
+ },
+ {
+  "id": 802,
+  "en": "Open Google Chrome and go to"
+ },
+ {
+  "id": 803,
+  "en": "Open Links In"
+ },
+ {
+  "id": 804,
+  "en": "Open URLs, wait for pages, and run multiple"
+ },
+ {
+  "id": 805,
+  "en": "Open a URL, create or close pages, switch tabs, and wait for elements or text."
+ },
+ {
+  "id": 806,
+  "en": "Open a page or tab"
+ },
+ {
+  "id": 807,
+  "en": "Open in IDE"
+ },
+ {
+  "id": 808,
+  "en": "Open or close the Antigravity tool window, adding the active file or selection as context"
+ },
+ {
+  "id": 809,
+  "en": "Open the Antigravity chat by clicking the Antigravity icon in the Activity Bar,\nor press"
+ },
+ {
+  "id": 810,
+  "en": "Open the Artifact Review panel"
+ },
+ {
+  "id": 811,
+  "en": "Open the Swarm\nUI"
+ },
+ {
+  "id": 812,
+  "en": "Open the Swarm UI"
+ },
+ {
+  "id": 813,
+  "en": "Open the conversation of the selected member, or of the selected post’s author."
+ },
+ {
+  "id": 814,
+  "en": "Open the worker’s conversation from the"
+ },
+ {
+  "id": 815,
+  "en": "Open your prompt in your external editor (for example,"
+ },
+ {
+  "id": 816,
+  "en": "Opens files in the editor automatically when the agent proposes edits."
+ },
+ {
+  "id": 817,
+  "en": "Opens your prompt in your external editor (the"
+ },
+ {
+  "id": 818,
+  "en": "Operating system trust store"
+ },
+ {
+  "id": 819,
+  "en": "Organization controls"
+ },
+ {
+  "id": 820,
+  "en": "Other Windows"
+ },
+ {
+  "id": 821,
+  "en": "Output window"
+ },
+ {
+  "id": 822,
+  "en": "Outputs-focused Overview"
+ },
+ {
+  "id": 823,
+  "en": "Pages controlled by the browser agent can no longer lock your mouse pointer or keyboard."
+ },
+ {
+  "id": 824,
+  "en": "Parallel browser subagents"
+ },
+ {
+  "id": 825,
+  "en": "Parallel browser subagents in the Antigravity App: three browser subagents open Pricing, Docs, and Changelog tabs simultaneously to spot a quota mismatch while you type a follow-up prompt in the conversation without losing focus."
+ },
+ {
+  "id": 826,
+  "en": "Parallel codebase investigation"
+ },
+ {
+  "id": 827,
+  "en": "Parallel implementation across files"
+ },
+ {
+  "id": 828,
+  "en": "Parallel named workers and a verifier coordinating on a shared message board."
+ },
+ {
+  "id": 829,
+  "en": "Parallel tabs and live handoff"
+ },
+ {
+  "id": 830,
+  "en": "Paste text or media from your clipboard"
+ },
+ {
+  "id": 831,
+  "en": "Pause, take over, and sign in"
+ },
+ {
+  "id": 832,
+  "en": "Pay-As-You-Go setup and license switching in Settings now suggest your Google Cloud projects as you type instead of requiring you to enter the project ID by hand."
+ },
+ {
+  "id": 833,
+  "en": "Per-change review"
+ },
+ {
+  "id": 834,
+  "en": "Permissions and safety guardrails"
+ },
+ {
+  "id": 835,
+  "en": "Perplexity’s WANDR"
+ },
+ {
+  "id": 836,
+  "en": "Persistent scheduled background automation"
+ },
+ {
+  "id": 837,
+  "en": "Persists across sessions and restarts until you turn it off"
+ },
+ {
+  "id": 838,
+  "en": "Personal Google Accounts"
+ },
+ {
+  "id": 839,
+  "en": "Pinning an agent to Gemini 4 Carbon from the Members roster, alongside workers running on Gemini 4 Argon."
+ },
+ {
+  "id": 840,
+  "en": "Plain-language prompts (auto-invoked) or"
+ },
+ {
+  "id": 841,
+  "en": "Play video: Switching between Knowledge Work and Software Engineering in Google Antigravity."
+ },
+ {
+  "id": 842,
+  "en": "Plugins you mention with @ in a message now show their logo, and you can hover over one to see its description."
+ },
+ {
+  "id": 843,
+  "en": "Port for the Antigravity background server ("
+ },
+ {
+  "id": 844,
+  "en": "Preferences: Open Keyboard Shortcuts"
+ },
+ {
+  "id": 845,
+  "en": "Prerequisites and setup"
+ },
+ {
+  "id": 846,
+  "en": "Projects and folders"
+ },
+ {
+  "id": 847,
+  "en": "Prompts for"
+ },
+ {
+  "id": 848,
+  "en": "Proxy servers"
+ },
+ {
+  "id": 849,
+  "en": "Put Gemini 4 Carbon to work with"
+ },
+ {
+  "id": 850,
+  "en": "Question about how to use or configure Antigravity"
+ },
+ {
+  "id": 851,
+  "en": "Queued Messages"
+ },
+ {
+  "id": 852,
+  "en": "Quota fallback"
+ },
+ {
+  "id": 853,
+  "en": "Read the documentation"
+ },
+ {
+  "id": 854,
+  "en": "Read the full breakdown in the"
+ },
+ {
+  "id": 855,
+  "en": "Recovery Re-Download Prevention: Fixed an issue where transient recovery timeouts could wipe local metadata and trigger unnecessary binary re-downloads."
+ },
+ {
+  "id": 856,
+  "en": "Recurring jobs such as daily reports, nightly maintenance, and triage"
+ },
+ {
+  "id": 857,
+  "en": "Redo an inline diff decision"
+ },
+ {
+  "id": 858,
+  "en": "Reject a pending agent step"
+ },
+ {
+  "id": 859,
+  "en": "Reject the focused change, side-by-side diff, or pending agent step"
+ },
+ {
+  "id": 860,
+  "en": "Remote Workspace Sign-In: Added automatic port forwarding and authorization code fallback for sign-in across remote development environments."
+ },
+ {
+  "id": 861,
+  "en": "Remote agents have finished rolling out to Google AI Ultra subscribers and to Google AI Pro subscribers on a paid plan. The GitHub repository picker for cloud projects also has a new Configure on GitHub link for giving Antigravity access to more of your repositories."
+ },
+ {
+  "id": 862,
+  "en": "Removed from the swarm. A killed worker can’t be revived; the coordinator adds a new worker instead."
+ },
+ {
+  "id": 863,
+  "en": "Rename conversation"
+ },
+ {
+  "id": 864,
+  "en": "Rename the highlighted conversation in the conversation picker ("
+ },
+ {
+  "id": 865,
+  "en": "Reopen Visual Studio. The"
+ },
+ {
+  "id": 866,
+  "en": "Replaces expandable tool-call groups, inline code diffs (+/- line counts), and subagent cards with a live progress line that clears once the turn finishes, keeps focus on replies and artifacts, and presents plain-language summaries on"
+ },
+ {
+  "id": 867,
+  "en": "Reply in the conversation—for example,"
+ },
+ {
+  "id": 868,
+  "en": "Repository-scale migrations, long simulations, and research projects"
+ },
+ {
+  "id": 869,
+  "en": "Resize the viewport and verify live hot-reload changes without external setup."
+ },
+ {
+  "id": 870,
+  "en": "Review agent changes"
+ },
+ {
+  "id": 871,
+  "en": "Review artifacts"
+ },
+ {
+  "id": 872,
+  "en": "Review the summary and open the Automations tab"
+ },
+ {
+  "id": 873,
+  "en": "Right-sized multi-model teams with Gemini 4 Carbon:"
+ },
+ {
+  "id": 874,
+  "en": "Run /agy-customizations"
+ },
+ {
+  "id": 875,
+  "en": "Run /antigravity-guide"
+ },
+ {
+  "id": 876,
+  "en": "Run a"
+ },
+ {
+  "id": 877,
+  "en": "Run a swarm of named agents in Google Antigravity that split a task, work in parallel, and coordinate on a shared message board, with a verifier that checks their work."
+ },
+ {
+  "id": 878,
+  "en": "Run parallel browser tabs"
+ },
+ {
+  "id": 879,
+  "en": "Running a turn: thinking, running a tool, or waiting on the model."
+ },
+ {
+  "id": 880,
+  "en": "Running the browser subagent in the Antigravity App (via /browser or plain language on personal accounts v2.30.0+): watch the subagent open localhost:5174/checkout in a built-in browser tab, reproduce a calculation bug with the live animated cursor, and verify the updated total after applying a code fix."
+ },
+ {
+  "id": 881,
+  "en": "Runs directly in your project’s folders without worktree or Git branch prompts; hides GitHub and"
+ },
+ {
+  "id": 882,
+  "en": "SQL and database procedural languages, such as PL/SQL and T-SQL"
+ },
+ {
+  "id": 883,
+  "en": "Schedule command guide"
+ },
+ {
+  "id": 884,
+  "en": "Screen Reader Navigation: Added visually hidden semantic headings to conversation messages to improve turn-by-turn navigation for screen readers."
+ },
+ {
+  "id": 885,
+  "en": "Screenshots and optional"
+ },
+ {
+  "id": 886,
+  "en": "Screenshots in subagent steps and optional WebM session recordings"
+ },
+ {
+  "id": 887,
+  "en": "Scroll TUI half a page down"
+ },
+ {
+  "id": 888,
+  "en": "Scroll TUI half a page up"
+ },
+ {
+  "id": 889,
+  "en": "Scroll TUI one page down"
+ },
+ {
+  "id": 890,
+  "en": "Scroll TUI one page up"
+ },
+ {
+  "id": 891,
+  "en": "Search members"
+ },
+ {
+  "id": 892,
+  "en": "Search or\nenter a URL"
+ },
+ {
+  "id": 893,
+  "en": "Section titled “/agy-customizations”"
+ },
+ {
+  "id": 894,
+  "en": "Section titled “/antigravity-guide”"
+ },
+ {
+  "id": 895,
+  "en": "Section titled “/automation compared with /schedule”"
+ },
+ {
+  "id": 896,
+  "en": "Section titled “/automation”"
+ },
+ {
+  "id": 897,
+  "en": "Section titled “/swarm”"
+ },
+ {
+  "id": 898,
+  "en": "Section titled “Agents and agent settings”"
+ },
+ {
+  "id": 899,
+  "en": "Section titled “Antigravity guide command (/antigravity-guide)”"
+ },
+ {
+  "id": 900,
+  "en": "Section titled “Ask in plain language or run /browser”"
+ },
+ {
+  "id": 901,
+  "en": "Section titled “Attach terminal output (@terminal)”"
+ },
+ {
+  "id": 902,
+  "en": "Section titled “Automation command (/automation)”"
+ },
+ {
+  "id": 903,
+  "en": "Section titled “Browser Subagent”"
+ },
+ {
+  "id": 904,
+  "en": "Section titled “Browser use”"
+ },
+ {
+  "id": 905,
+  "en": "Section titled “Built-in Browser”"
+ },
+ {
+  "id": 906,
+  "en": "Section titled “Built-in browser profile in the Antigravity App”"
+ },
+ {
+  "id": 907,
+  "en": "Section titled “Capabilities and settings”"
+ },
+ {
+  "id": 908,
+  "en": "Section titled “Chat and context”"
+ },
+ {
+  "id": 909,
+  "en": "Section titled “Choose between Swarm, Teamwork, Boost, and subagents”"
+ },
+ {
+  "id": 910,
+  "en": "Section titled “Compare browser modes across surfaces”"
+ },
+ {
+  "id": 911,
+  "en": "Section titled “Configure browser settings”"
+ },
+ {
+  "id": 912,
+  "en": "Section titled “Connect Chrome and run /browser”"
+ },
+ {
+  "id": 913,
+  "en": "Section titled “Corporate networks”"
+ },
+ {
+  "id": 914,
+  "en": "Section titled “Course-correct early (Esc)”"
+ },
+ {
+  "id": 915,
+  "en": "Section titled “Cross-model coding and verification”"
+ },
+ {
+  "id": 916,
+  "en": "Section titled “Custom root CA certificates”"
+ },
+ {
+  "id": 917,
+  "en": "Section titled “Customizations command (/agy-customizations)”"
+ },
+ {
+  "id": 918,
+  "en": "Section titled “Example prompts”"
+ },
+ {
+  "id": 919,
+  "en": "Section titled “Extension settings”"
+ },
+ {
+  "id": 920,
+  "en": "Section titled “How /automation works”"
+ },
+ {
+  "id": 921,
+  "en": "Section titled “IDE browser overview”"
+ },
+ {
+  "id": 922,
+  "en": "Section titled “Interface layout”"
+ },
+ {
+  "id": 923,
+  "en": "Section titled “Knowledge Work and interface layouts”"
+ },
+ {
+  "id": 924,
+  "en": "Section titled “Launch /automation”"
+ },
+ {
+  "id": 925,
+  "en": "Section titled “Live board”"
+ },
+ {
+  "id": 926,
+  "en": "Section titled “Live status line”"
+ },
+ {
+  "id": 927,
+  "en": "Section titled “Member states”"
+ },
+ {
+  "id": 928,
+  "en": "Section titled “Model usage”"
+ },
+ {
+  "id": 929,
+  "en": "Section titled “Monitor a swarm”"
+ },
+ {
+  "id": 930,
+  "en": "Section titled “Multi-package test repair”"
+ },
+ {
+  "id": 931,
+  "en": "Section titled “Parallel codebase investigation”"
+ },
+ {
+  "id": 932,
+  "en": "Section titled “Parallel implementation across files”"
+ },
+ {
+  "id": 933,
+  "en": "Section titled “Pause, take over, and sign in”"
+ },
+ {
+  "id": 934,
+  "en": "Section titled “Permissions and safety guardrails”"
+ },
+ {
+  "id": 935,
+  "en": "Section titled “Prerequisites and setup”"
+ },
+ {
+  "id": 936,
+  "en": "Section titled “Proxy servers”"
+ },
+ {
+  "id": 937,
+  "en": "Section titled “Review agent changes”"
+ },
+ {
+  "id": 938,
+  "en": "Section titled “Run /agy-customizations”"
+ },
+ {
+  "id": 939,
+  "en": "Section titled “Run /antigravity-guide”"
+ },
+ {
+  "id": 940,
+  "en": "Section titled “Run parallel browser tabs”"
+ },
+ {
+  "id": 941,
+  "en": "Section titled “Start a browser task”"
+ },
+ {
+  "id": 942,
+  "en": "Section titled “Start a swarm”"
+ },
+ {
+  "id": 943,
+  "en": "Section titled “Steer a swarm”"
+ },
+ {
+  "id": 944,
+  "en": "Section titled “Swarm (/swarm)”"
+ },
+ {
+  "id": 945,
+  "en": "Section titled “Use the built-in browser manually”"
+ },
+ {
+  "id": 946,
+  "en": "Section titled “Watch, browse alongside, and take over”"
+ },
+ {
+  "id": 947,
+  "en": "Section titled “What programming languages and frameworks does Google Antigravity support?”"
+ },
+ {
+  "id": 948,
+  "en": "Section titled “When the subagent opens a site or downloads a file”"
+ },
+ {
+  "id": 949,
+  "en": "Section titled “Work with Antigravity in Visual Studio”"
+ },
+ {
+  "id": 950,
+  "en": "Section titled “Worker models and workspaces”"
+ },
+ {
+  "id": 951,
+  "en": "Section titled “Workers and approvals”"
+ },
+ {
+  "id": 952,
+  "en": "Send one message the opposite way from your"
+ },
+ {
+  "id": 953,
+  "en": "Sensitive Google subdomains"
+ },
+ {
+  "id": 954,
+  "en": "Set permissions now or later"
+ },
+ {
+  "id": 955,
+  "en": "Set up a scheduled background"
+ },
+ {
+  "id": 956,
+  "en": "Sets up permissions now or later"
+ },
+ {
+  "id": 957,
+  "en": "Settings:"
+ },
+ {
+  "id": 958,
+  "en": "Show in folder"
+ },
+ {
+  "id": 959,
+  "en": "Shows a live progress line while the agent works that clears once the response finishes, keeping focus on replies and artifacts; permission prompts present plain-language summaries."
+ },
+ {
+  "id": 960,
+  "en": "Shows agent changes as inline diffs with"
+ },
+ {
+  "id": 961,
+  "en": "Side Panel:"
+ },
+ {
+  "id": 962,
+  "en": "Side-by-side comparison of the same Q4 launch planning conversation in Google Antigravity: the Knowledge Work layout on the left focuses on clean replies, artifacts, and Folders, while the Software Engineering layout on the right displays tool calls, inline file diffs, Review, Terminal, and Files"
+ },
+ {
+  "id": 963,
+  "en": "Sign in and choose how you want to set up your workspace:"
+ },
+ {
+  "id": 964,
+  "en": "Sign in and resume"
+ },
+ {
+  "id": 965,
+  "en": "Sign in directly in that tab (or sign in ahead of time in any built-in\nbrowser tab)."
+ },
+ {
+  "id": 966,
+  "en": "Sign-In Flow: Fixed an issue where completing sign-in prompted to open an external application instead of returning to the editor."
+ },
+ {
+  "id": 967,
+  "en": "Simplified Customizations"
+ },
+ {
+  "id": 968,
+  "en": "Simplified interface for research, writing, and everyday\ntasks."
+ },
+ {
+  "id": 969,
+  "en": "Single active Chrome debugging connection per instance"
+ },
+ {
+  "id": 970,
+  "en": "Site navigation approvals ("
+ },
+ {
+  "id": 971,
+  "en": "Software\nEngineering"
+ },
+ {
+  "id": 972,
+  "en": "Software Engineering"
+ },
+ {
+  "id": 973,
+  "en": "Software development at the core, built with every role in mind"
+ },
+ {
+  "id": 974,
+  "en": "Solution sync"
+ },
+ {
+  "id": 975,
+  "en": "Specialized roles work through a milestone plan with audit gates"
+ },
+ {
+  "id": 976,
+  "en": "Standing by"
+ },
+ {
+  "id": 977,
+  "en": "Start a browser task"
+ },
+ {
+  "id": 978,
+  "en": "Start a conversation in your project, type"
+ },
+ {
+  "id": 979,
+  "en": "Start a new conversation"
+ },
+ {
+  "id": 980,
+  "en": "Start a swarm"
+ },
+ {
+  "id": 981,
+  "en": "Startup Readiness Budget: Increased the default backend startup readiness timeout from 30 to 60 seconds to improve startup reliability on Windows."
+ },
+ {
+  "id": 982,
+  "en": "Stays tucked away until a conversation produces output, removes"
+ },
+ {
+  "id": 983,
+  "en": "Steer a swarm"
+ },
+ {
+  "id": 984,
+  "en": "Stop and take over"
+ },
+ {
+  "id": 985,
+  "en": "Streamlined projects"
+ },
+ {
+  "id": 986,
+  "en": "Subagent model display, plugin hook env vars, non-UTF-8 file handling, and terminal security"
+ },
+ {
+  "id": 987,
+  "en": "Submit (alternate)"
+ },
+ {
+  "id": 988,
+  "en": "Summarizes the automation"
+ },
+ {
+  "id": 989,
+  "en": "Supporting knowledge work shouldn’t mean pointing non-developers to a watered-down experience, nor should it mean forcing everyone to navigate Git worktrees, terminal panes, and line-by-line code diffs just to collaborate with an agent. That’s why Antigravity is built with everyone doing knowledge work in mind, and why today we are launching"
+ },
+ {
+  "id": 990,
+  "en": "Surface availability"
+ },
+ {
+  "id": 991,
+  "en": "Swarm ("
+ },
+ {
+  "id": 992,
+  "en": "Swarm (/swarm)"
+ },
+ {
+  "id": 993,
+  "en": "Swarm (/swarm) Antigravity App Features"
+ },
+ {
+  "id": 994,
+  "en": "Swarm (/swarm) | Google Antigravity Docs"
+ },
+ {
+  "id": 995,
+  "en": "Swarm documentation"
+ },
+ {
+  "id": 996,
+  "en": "Swarm guide"
+ },
+ {
+  "id": 997,
+  "en": "Swarm in the Antigravity App: type /swarm, press Tab to insert the command, describe the task, open the Swarm pane from the coordinator&#x27;s reply, watch the workers and the verifier report on the board, and then view the Graph tab. Parts of the video are sped up; a speed badge shows when."
+ },
+ {
+  "id": 998,
+  "en": "Swarm in the Antigravity App: type /swarm, press Tab to insert the command, describe the task, open the Swarm pane from the coordinator's reply, watch the workers and the verifier report on the board, and then view the Graph tab. Parts of the video are sped up; a speed badge shows when."
+ },
+ {
+  "id": 999,
+  "en": "Swarm in the Antigravity CLI: type /swarm, press Tab to complete it, describe the task, follow the swarm&#x27;s status row, open the live board with /swarm board, and reopen it with Alt+S and from the status row. Parts of the video are sped up; a speed badge shows when."
+ },
+ {
+  "id": 1000,
+  "en": "Swarm in the Antigravity CLI: type /swarm, press Tab to complete it, describe the task, follow the swarm's status row, open the live board with /swarm board, and reopen it with Alt+S and from the status row. Parts of the video are sped up; a speed badge shows when."
+ },
+ {
+  "id": 1001,
+  "en": "Swift / Objective-C"
+ },
+ {
+  "id": 1002,
+  "en": "Switch to the next subagent awaiting confirmation"
+ },
+ {
+  "id": 1003,
+  "en": "Switching between Knowledge Work and Software Engineering in Google Antigravity."
+ },
+ {
+  "id": 1004,
+  "en": "Switching layouts updates open and new conversations immediately without\nrestarting the app. Both layouts run the exact same agent and support the same"
+ },
+ {
+  "id": 1005,
+  "en": "Switching takes effect immediately across open and new conversations with no restart needed."
+ },
+ {
+  "id": 1006,
+  "en": "Tab and cursor indicators"
+ },
+ {
+  "id": 1007,
+  "en": "Tables in responses now fit the width of the conversation instead of scrolling sideways."
+ },
+ {
+  "id": 1008,
+  "en": "Terminal Context: Added support for referencing terminal and console output in chat conversations."
+ },
+ {
+  "id": 1009,
+  "en": "Terminal context in chat, changelog viewer menu, external link handling, and editor persistence fixes"
+ },
+ {
+  "id": 1010,
+  "en": "The Antigravity App with a /swarm conversation on the left, whose prompt starts with the swarm command chip and whose reply lists the stats, dedupe, verifier, and monitor workers above the Open the Swarm UI link, and the Swarm pane on the right showing the Board tab with the coordinator&#x27;s briefs, the dedupe and stats workers&#x27; reports to the verifier, the verifier&#x27;s report to the coordinator, and the coordinator&#x27;s done post"
+ },
+ {
+  "id": 1011,
+  "en": "The Antigravity App’s built-in browser opens web pages in the side panel with\nits own cookies and sign-ins for each account that you use in Antigravity,\npersisting across tabs and app restarts. To clear visited URLs and autocomplete\nsuggestions, go to"
+ },
+ {
+  "id": 1012,
+  "en": "The Antigravity CLI after /swarm, with the coordinator&#x27;s reply listing its search, importer, verifier, and monitor workers and telling you to run /swarm board, and below the prompt box a Swarm status row with the latest post, the post count, and alt+s board and alt+x dismiss hints, above a row for each running worker, with Gemini 4 Carbon in the status bar"
+ },
+ {
+  "id": 1013,
+  "en": "The Antigravity CLI&#x27;s full-screen swarm board, showing the swarm title, post count, and follow mode, a Roster of five members all on Gemini 4 Carbon, the Posts feed with the coordinator&#x27;s briefs and two workers&#x27; reports to the verifier, and the Message pane with the selected report above the key hints"
+ },
+ {
+  "id": 1014,
+  "en": "The Auto permission preset is no longer marked Preview, and business accounts without admin controls now get it too, along with the updated permissions system that other accounts already use and a notice that explains the change. Accounts with admin controls keep their current permissions."
+ },
+ {
+  "id": 1015,
+  "en": "The Browser Actuation Permissions screen in Antigravity App Settings showing Execute URLs and Download files cards with Add buttons"
+ },
+ {
+  "id": 1016,
+  "en": "The Browser page in Antigravity App Settings showing Built-in Browser preferences for Open Links In, Download Location, and Browsing History above Browser Subagent with Browser Actuation Rules"
+ },
+ {
+  "id": 1017,
+  "en": "The General page in Antigravity App Settings showing Interface Layout with Knowledge Work selected next to Software Engineering, followed by Global Permissions and Execution"
+ },
+ {
+  "id": 1018,
+  "en": "The Swarm pane&#x27;s Graph tab in the Antigravity App, showing the coordinator, verifier, dedupe, and stats as nodes connected by @mention arrows with post counts, below the replay controls and the Live toggle"
+ },
+ {
+  "id": 1019,
+  "en": "The agent asks for the day and time, then confirms the schedule with its\ntimezone. It converts your answer into a five-field cron expression\nprefixed with"
+ },
+ {
+  "id": 1020,
+  "en": "The agent asks how often the automation should run:"
+ },
+ {
+  "id": 1021,
+  "en": "The agent asks what the automation should do and refines your answer into\na self-contained prompt that states the goal, where to look, and what to\nreport:"
+ },
+ {
+  "id": 1022,
+  "en": "The agent creates the automation through a short question-and-answer flow in\nthe conversation:"
+ },
+ {
+  "id": 1023,
+  "en": "The agent creates the automation. It then asks\nwhether to run a test now to configure the automation’s permissions. If you\nchoose the test run, the agent runs the task once in the current\nconversation and records the exact permissions the run needed in the\nautomation’s"
+ },
+ {
+  "id": 1024,
+  "en": "The agent delegates on its own"
+ },
+ {
+  "id": 1025,
+  "en": "The agent leaves the login page open in the built-in browser tab, pauses,\nand asks you to finish signing in."
+ },
+ {
+  "id": 1026,
+  "en": "The agent summarizes the automation: the name and ID, schedule, task, and\nany permissions granted. It also shows an"
+ },
+ {
+  "id": 1027,
+  "en": "The board shows the swarm’s title, the post count, and whether follow mode is\non, then three panes: the"
+ },
+ {
+  "id": 1028,
+  "en": "The built-in browser now warns you with a \"Your connection is not private\" page when a site's security certificate has a problem, and you can clear a site's cookies and data from the site information menu in the address bar."
+ },
+ {
+  "id": 1029,
+  "en": "The coordinator adds one worker per handler so no two workers edit the same\nfile, and a"
+ },
+ {
+  "id": 1030,
+  "en": "The coordinator adds the workers and ends its reply with an"
+ },
+ {
+  "id": 1031,
+  "en": "The coordinator adds the workers, briefs them, summarizes who owns what, and\nends its reply by telling you to run"
+ },
+ {
+  "id": 1032,
+  "en": "The coordinator adds three read-only investigators that post evidence to the\nboard and cross-check each other’s findings before it summarizes them for you."
+ },
+ {
+  "id": 1033,
+  "en": "The coordinator also adds a"
+ },
+ {
+  "id": 1034,
+  "en": "The coordinator doesn’t do the technical work itself. It hands out tasks,\njudges what comes back, and reports to you, so it stays free to respond while\nthe workers run."
+ },
+ {
+  "id": 1035,
+  "en": "The coordinator groups the failures, adds one worker per package, and wakes the\nverifier once every worker reports passing tests."
+ },
+ {
+  "id": 1036,
+  "en": "The coordinator is your main point of contact. Tell it about changes to scope,\npriorities, or the plan, and it posts the instructions to the right workers on\nthe board."
+ },
+ {
+  "id": 1037,
+  "en": "The coordinator pins the verifier to a second model so a different model audits\nthe changes, confirms that existing tests weren’t weakened, and runs the race\ndetector."
+ },
+ {
+  "id": 1038,
+  "en": "The coordinator splits the task."
+ },
+ {
+  "id": 1039,
+  "en": "The coordinator usually adds a"
+ },
+ {
+  "id": 1040,
+  "en": "The current conversation’s permissions"
+ },
+ {
+  "id": 1041,
+  "en": "The extension and its background server use the standard"
+ },
+ {
+  "id": 1042,
+  "en": "The extension integrates with Visual Studio’s native windows and solution\nmodel:"
+ },
+ {
+  "id": 1043,
+  "en": "The first argument is a standard five-field cron expression. The remaining arguments are the command and arguments to run on the specified schedule. To pin the schedule to a timezone, prefix the expression with"
+ },
+ {
+  "id": 1044,
+  "en": "The following example shows an automation that checks open pull requests every Monday at 9:00 AM Pacific time in a workspace you choose when you turn it on:"
+ },
+ {
+  "id": 1045,
+  "en": "The following prompts show common ways to use"
+ },
+ {
+  "id": 1046,
+  "en": "The header shows the swarm’s title and a"
+ },
+ {
+  "id": 1047,
+  "en": "The permission preset you pick in the message box now applies only to that conversation, so changing it no longer affects your other conversations. This doesn't apply to business and enterprise accounts."
+ },
+ {
+  "id": 1048,
+  "en": "The sidebar and title bar now share one background, and your conversation and side panel sit on it as a card with rounded corners, including in split view."
+ },
+ {
+  "id": 1049,
+  "en": "The terms you see when you first sign in have new wording and now let you sign up for news and tips by email. Business and enterprise accounts see the same terms as before."
+ }
+]

@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 350,
+  "en": "Add terminal selection or output to chat (terminal focused)"
+ },
+ {
+  "id": 351,
+  "en": "Added Auto mode to"
+ },
+ {
+  "id": 352,
+  "en": "Added Gemini 4 Carbon (Low, Medium, and High) to"
+ },
+ {
+  "id": 353,
+  "en": "Added agent swarms preview,"
+ },
+ {
+  "id": 354,
+  "en": "Added and removed lines in code changes use new colors that keep syntax highlighting readable, and fully added or removed lines now stand out from lines that changed only in part."
+ },
+ {
+  "id": 355,
+  "en": "Added each subagent's model next to its name in the subagent rows above the prompt and in"
+ },
+ {
+  "id": 356,
+  "en": "Added skills from the cloud plugins you connected with"
+ },
+ {
+  "id": 357,
+  "en": "Added swarms as a preview: start one with"
+ },
+ {
+  "id": 358,
+  "en": "Advanced Settings"
+ },
+ {
+  "id": 359,
+  "en": "Agents and agent settings"
+ },
+ {
+  "id": 360,
+  "en": "Allow\nthe browser agent to download a file?"
+ },
+ {
+  "id": 361,
+  "en": "Allow\nuploading"
+ },
+ {
+  "id": 362,
+  "en": "Allow executing actions on this URL?"
+ },
+ {
+  "id": 363,
+  "en": "Allow the browser agent to download a file?"
+ },
+ {
+  "id": 364,
+  "en": "Alongside interface layouts, we’ve rolled out an updated"
+ },
+ {
+  "id": 365,
+  "en": "Always-on protections"
+ },
+ {
+  "id": 366,
+  "en": "An automation combines the"
+ },
+ {
+  "id": 367,
+  "en": "Analytics, Science, or Design, and sets up a matching layout. Home then suggests ways to start, and selecting one adds any plugin it needs and fills in the prompt."
+ },
+ {
+  "id": 368,
+  "en": "Answer choices"
+ },
+ {
+  "id": 369,
+  "en": "Answers from the official documentation for every Antigravity surface."
+ },
+ {
+  "id": 370,
+  "en": "Answers questions about using Antigravity from the official documentation."
+ },
+ {
+  "id": 371,
+  "en": "Antigravity App (built-in browser, personal Google Accounts"
+ },
+ {
+  "id": 372,
+  "en": "Antigravity App (built-in browser, personal accounts"
+ },
+ {
+  "id": 373,
+  "en": "Antigravity App, Antigravity CLI, and Antigravity IDE"
+ },
+ {
+  "id": 374,
+  "en": "Antigravity CLI 1.5.2 brings cloud plugin skills to remote agent sessions, enables macOS Option-key shortcuts out of the box, tightens permission and plugin security boundaries, and resolves several issues with MCP OAuth, subagent permissions, and remote file uploads."
+ },
+ {
+  "id": 375,
+  "en": "Antigravity CLI 1.5.4 introduces Auto mode support for ACP editor sessions, expands hook JSON payloads with event metadata, speeds up Auto mode command reviews, and resolves stability issues across subagents, conversation paging, and authentication."
+ },
+ {
+  "id": 376,
+  "en": "Antigravity CLI 1.5.5 introduces a preview of agent swarms with"
+ },
+ {
+  "id": 377,
+  "en": "Antigravity CLI, Antigravity IDE ("
+ },
+ {
+  "id": 378,
+  "en": "Antigravity Customization System Guide"
+ },
+ {
+  "id": 379,
+  "en": "Antigravity Settings"
+ },
+ {
+  "id": 380,
+  "en": "Antigravity Settings tool window"
+ },
+ {
+  "id": 381,
+  "en": "Antigravity asks before the"
+ },
+ {
+  "id": 382,
+  "en": "Antigravity asks before the browser subagent opens a site or downloads a file from a domain that you haven't allowed. To decide ahead of time, add rules to…"
+ },
+ {
+  "id": 383,
+  "en": "Antigravity can now bring over your MCP servers, skills, custom commands, subagents, and instruction files from coding agents such as Claude Code, Codex, and Cursor into a plugin you own. Ask the agent to import your setup to get started."
+ },
+ {
+  "id": 384,
+  "en": "Antigravity guide command ("
+ },
+ {
+  "id": 385,
+  "en": "Antigravity guide command (/antigravity-guide)"
+ },
+ {
+  "id": 386,
+  "en": "Antigravity guide command (/antigravity-guide) Antigravity App Features"
+ },
+ {
+  "id": 387,
+  "en": "Antigravity guide command (/antigravity-guide) | Google Antigravity Docs"
+ },
+ {
+  "id": 388,
+  "en": "Antigravity guide command guide"
+ },
+ {
+  "id": 389,
+  "en": "Antigravity leverages Google DeepMind’s frontier Gemini models with dynamic reasoning controls. Adjust reasoning effort per conversation turn or delegate long-running tasks to autonomous"
+ },
+ {
+  "id": 390,
+  "en": "Antigravity offers several ways to put more than one agent on a task:"
+ },
+ {
+  "id": 391,
+  "en": "Antigravity provides advanced multi-agent orchestrators designed for different\ntask scales and execution horizons."
+ },
+ {
+  "id": 392,
+  "en": "Antigravity shortcuts in Visual Studio are chords that start with"
+ },
+ {
+  "id": 393,
+  "en": "Antigravity tool window"
+ },
+ {
+  "id": 394,
+  "en": "Antigravity: Open Settings"
+ },
+ {
+  "id": 395,
+  "en": "App business/enterprise ("
+ },
+ {
+  "id": 396,
+  "en": "App personal accounts) or Chrome DevTools MCP browser subagent for live page interactions."
+ },
+ {
+  "id": 397,
+  "en": "Approve a pending agent step"
+ },
+ {
+  "id": 398,
+  "en": "Approve subagent action"
+ },
+ {
+  "id": 399,
+  "en": "Approve the pending subagent action in the status alert"
+ },
+ {
+  "id": 400,
+  "en": "Approved downloads save to your configured"
+ },
+ {
+  "id": 401,
+  "en": "Artifact Tab Restoration: Fixed an issue where open artifact tabs could restore as empty tabs following an unexpected restart."
+ },
+ {
+  "id": 402,
+  "en": "As the adoption of Google Antigravity has scaled, we've seen people bring Antigravity far more than code. Alongside software engineering, more and more…"
+ },
+ {
+  "id": 403,
+  "en": "As the adoption of Google Antigravity has scaled, we’ve seen people bring Antigravity far more than code. Alongside software engineering, more and more daily sessions center on deep research, data analysis, drafting documents and presentations, prototyping designs, and automating everyday workflows. We’ve seen this exact same pull inside Google, where tens of thousands of Googlers outside software engineering (across sales, finance, legal, product, design, research, marketing, and operations) now rely on Antigravity every week alongside engineers to get their work done."
+ },
+ {
+  "id": 404,
+  "en": "Ask for a summary"
+ },
+ {
+  "id": 405,
+  "en": "Ask how to use or configure Antigravity and get an answer from the"
+ },
+ {
+  "id": 406,
+  "en": "Ask in plain language or run"
+ },
+ {
+  "id": 407,
+  "en": "Ask in plain language or run /browser"
+ },
+ {
+  "id": 408,
+  "en": "Ask the agent how to use Antigravity."
+ },
+ {
+  "id": 409,
+  "en": "Asks for a schedule"
+ },
+ {
+  "id": 410,
+  "en": "Asleep on the board, using no tokens until a post mentions it."
+ },
+ {
+  "id": 411,
+  "en": "Assignments, questions between workers,\ndiff summaries, and test results are posted to the shared board with"
+ },
+ {
+  "id": 412,
+  "en": "Attach terminal output ("
+ },
+ {
+  "id": 413,
+  "en": "Attach terminal output (@terminal)"
+ },
+ {
+  "id": 414,
+  "en": "Auto mode for ACP sessions, enriched hook JSON input, faster sandbox reviews, and stability fixes"
+ },
+ {
+  "id": 415,
+  "en": "Automation command ("
+ },
+ {
+  "id": 416,
+  "en": "Automation command (/automation)"
+ },
+ {
+  "id": 417,
+  "en": "Automation command (/automation) Antigravity App Features"
+ },
+ {
+  "id": 418,
+  "en": "Automation command (/automation) | Google Antigravity Docs"
+ },
+ {
+  "id": 419,
+  "en": "Automation command guide"
+ },
+ {
+  "id": 420,
+  "en": "Automations are scheduled sidecars that start a new agent conversation on each run. The"
+ },
+ {
+  "id": 421,
+  "en": "Automations run on Flash by default. You can choose Flash Lite, Flash, or Pro\nwhen you create or edit an automation in the"
+ },
+ {
+  "id": 422,
+  "en": "Availability across surfaces and accounts"
+ },
+ {
+  "id": 423,
+  "en": "Backend Binary Management: Fixed an issue where opening multiple editor windows on shared release channels could cause unintended backend binary downgrades."
+ },
+ {
+  "id": 424,
+  "en": "Background Update Checks: Added recurring background release checks and a notification prompt to restart when an update is ready."
+ },
+ {
+  "id": 425,
+  "en": "Background automations (formerly called Scheduled Tasks) run an agent prompt\non a recurring schedule, such as a daily digest, weekly pull request check, or\nnightly test report. Each run starts a fresh agent conversation with no memory\nof previous runs."
+ },
+ {
+  "id": 426,
+  "en": "Background update checks, instant startup, remote sign-in port forwarding, and Windows recovery fixes"
+ },
+ {
+  "id": 427,
+  "en": "Batch controls"
+ },
+ {
+  "id": 428,
+  "en": "Batch review"
+ },
+ {
+  "id": 429,
+  "en": "Because agents in a swarm can be pinned to different models, you can match model intelligence to each role. While Gemini 4 Argon remains an ideal choice for most advanced engineering and knowledge work tasks, Carbon is built to explore thoroughly, reason deeply, and run extended verification loops using more tokens (ranking #1 on"
+ },
+ {
+  "id": 430,
+  "en": "Because the Chrome-based"
+ },
+ {
+  "id": 431,
+  "en": "Both browser engines navigate pages, click, hover, drag, type, upload approved\nfiles, capture screenshots and page snapshots, resize viewports, and inspect\nconsole errors and network requests. When connected to Chrome through Chrome\nDevTools MCP, the subagent additionally exposes DevTools profiling and auditing\ntools:"
+ },
+ {
+  "id": 432,
+  "en": "Bring over my setup from other Agentic Developer Tools"
+ },
+ {
+  "id": 433,
+  "en": "Browser Actuation\nPermissions"
+ },
+ {
+  "id": 434,
+  "en": "Browser Actuation Permissions"
+ },
+ {
+  "id": 435,
+  "en": "Browser engine"
+ },
+ {
+  "id": 436,
+  "en": "Browser subagents combine your"
+ },
+ {
+  "id": 437,
+  "en": "Browser use"
+ },
+ {
+  "id": 438,
+  "en": "Browser use Antigravity App Features"
+ },
+ {
+  "id": 439,
+  "en": "Browser use in the Antigravity App: ask the agent to playtest a local checkout page, watch the browser subagent open localhost:5174/checkout in the built-in browser and reproduce a calculation error, inspect the Review diff after the code fix, and verify the updated total with zero console errors."
+ },
+ {
+  "id": 440,
+  "en": "Browser use permissions and safety guardrails"
+ },
+ {
+  "id": 441,
+  "en": "Browser use | Google Antigravity Docs"
+ },
+ {
+  "id": 442,
+  "en": "Browser: you took over"
+ },
+ {
+  "id": 443,
+  "en": "Built-in Browser"
+ },
+ {
+  "id": 444,
+  "en": "Built-in browser (App"
+ },
+ {
+  "id": 445,
+  "en": "Built-in browser agent (Antigravity App"
+ },
+ {
+  "id": 446,
+  "en": "Built-in browser automation"
+ },
+ {
+  "id": 447,
+  "en": "Built-in browser in the Antigravity App (personal Google Accounts,"
+ },
+ {
+  "id": 448,
+  "en": "Built-in browser profile in the Antigravity App"
+ },
+ {
+  "id": 449,
+  "en": "Built-in browser settings now have their own Browser page in Settings."
+ },
+ {
+  "id": 450,
+  "en": "Built-in side-panel browser (zero external browser or Node.js setup)"
+ },
+ {
+  "id": 451,
+  "en": "But actually"
+ },
+ {
+  "id": 452,
+  "en": "By default, sending a new chat message accepts pending changes in background\nfiles and keeps the active file’s inline diff open for review. To keep every\npending review open across turns, turn off"
+ },
+ {
+  "id": 453,
+  "en": "Capabilities and settings"
+ },
+ {
+  "id": 454,
+  "en": "Capture accessibility snapshots and screenshots, list console messages and network requests, and record optional WebM interaction videos."
+ },
+ {
+  "id": 455,
+  "en": "Capture page snapshots and screenshots, and read console messages and sanitized network requests."
+ },
+ {
+  "id": 456,
+  "en": "Changed enterprise model gateway URLs to require"
+ },
+ {
+  "id": 457,
+  "en": "Changed the default for macOS Option-key shortcuts such as"
+ },
+ {
+  "id": 458,
+  "en": "Changed the error shown when Vertex AI reports that the selected model does not exist or that your Google Cloud project cannot use it, which now reads"
+ },
+ {
+  "id": 459,
+  "en": "Changed the prompt shown when the agent asks for access to a file outside the workspace, which now reads"
+ },
+ {
+  "id": 460,
+  "en": "Changelog Navigation: Added a View Changelog option to the Antigravity menu to view extension release notes."
+ },
+ {
+  "id": 461,
+  "en": "Change…"
+ },
+ {
+  "id": 462,
+  "en": "Chat and context"
+ },
+ {
+  "id": 463,
+  "en": "Check which browser backend is active"
+ },
+ {
+  "id": 464,
+  "en": "Choose a cadence"
+ },
+ {
+  "id": 465,
+  "en": "Choose between Swarm, Teamwork, Boost, and subagents"
+ },
+ {
+  "id": 466,
+  "en": "Choose the day and time"
+ },
+ {
+  "id": 467,
+  "en": "Chrome DevTools MCP (CLI, IDE, and App business/enterprise)"
+ },
+ {
+  "id": 468,
+  "en": "Chrome DevTools browser subagent ("
+ },
+ {
+  "id": 469,
+  "en": "Chrome DevTools on business and enterprise accounts"
+ },
+ {
+  "id": 470,
+  "en": "Cleaner conversation thread"
+ },
+ {
+  "id": 471,
+  "en": "Click a link in an agent response or artifact to open it in the built-in\nbrowser."
+ },
+ {
+  "id": 472,
+  "en": "Click, double-click, right-click, hover, drag, scroll, press keys, type text, select options, and upload or download approved files, with live cursor visualization and"
+ },
+ {
+  "id": 473,
+  "en": "Click, hover, drag, press keys, type text, fill fields or forms, upload files, and handle dialogs."
+ },
+ {
+  "id": 474,
+  "en": "Clicking through the Board feed, Members roster, and interactive Graph timeline in the Swarm side pane."
+ },
+ {
+  "id": 475,
+  "en": "Close the board and return to the prompt."
+ },
+ {
+  "id": 476,
+  "en": "Cloud plugin skills in remote sessions, native macOS Option shortcuts, and security hardening."
+ },
+ {
+  "id": 477,
+  "en": "Co-trained with Google DeepMind. Powering all local agents with frontier speed, configurable reasoning levels, and large context capacity across Gemini 4 Carbon, Gemini 4 Argon, Gemini 3.8 Flash, and Gemini 3.1 Pro."
+ },
+ {
+  "id": 478,
+  "en": "CodeLens actions above\neach change, or press"
+ },
+ {
+  "id": 479,
+  "en": "CodeLens actions. When"
+ },
+ {
+  "id": 480,
+  "en": "Comment and Quote for text you select in the built-in browser are now in the page's right-click menu, so a button no longer pops up over the page each time you select text. They also work on more websites."
+ },
+ {
+  "id": 481,
+  "en": "Comment or quote selected text"
+ },
+ {
+  "id": 482,
+  "en": "Compare browser modes across surfaces"
+ },
+ {
+  "id": 483,
+  "en": "Configure Gemini 4 Carbon, Gemini 4 Argon, Gemini 3.1 Pro, Gemini 3.8 Flash, Claude, and reasoning effort."
+ },
+ {
+  "id": 484,
+  "en": "Configure browser settings"
+ },
+ {
+  "id": 485,
+  "en": "Configure the extension in VS Code’s"
+ },
+ {
+  "id": 486,
+  "en": "Connect Chrome and run"
+ },
+ {
+  "id": 487,
+  "en": "Connect Chrome and run /browser"
+ },
+ {
+  "id": 488,
+  "en": "Connect hardware devices"
+ },
+ {
+  "id": 489,
+  "en": "Connect the agent to databases such as BigQuery, Spanner, AlloyDB, and Cloud SQL\nfor SQL Server, and to tools such as GitHub, Atlassian, Linear, and Notion,\nthrough"
+ },
+ {
+  "id": 490,
+  "en": "Console errors and sanitized failed/recent network requests"
+ },
+ {
+  "id": 491,
+  "en": "Conversation Search Shortcuts: Added keyboard shortcuts to search within conversations when the Antigravity chat panel is focused."
+ },
+ {
+  "id": 492,
+  "en": "Conversation Steps"
+ },
+ {
+  "id": 493,
+  "en": "Conversation and approvals"
+ },
+ {
+  "id": 494,
+  "en": "Cookie and sign-in profile"
+ },
+ {
+  "id": 495,
+  "en": "Corporate networks"
+ },
+ {
+  "id": 496,
+  "en": "Course-correct early (Esc)"
+ },
+ {
+  "id": 497,
+  "en": "Create\nwith Prompt"
+ },
+ {
+  "id": 498,
+  "en": "Create or debug a rule, skill, plugin, hook, or MCP server"
+ },
+ {
+  "id": 499,
+  "en": "Create with\nPrompt"
+ },
+ {
+  "id": 500,
+  "en": "Creates a scheduled automation managed in the Automations tab. Antigravity App only."
+ },
+ {
+  "id": 501,
+  "en": "Creates folder-backed"
+ },
+ {
+  "id": 502,
+  "en": "Creates the automation"
+ },
+ {
+  "id": 503,
+  "en": "Credentials for MCP servers stay on your machine, and the agent asks for your\napproval before it calls an MCP tool, unless you change that in your"
+ },
+ {
+  "id": 504,
+  "en": "Cron expression pinned with"
+ },
+ {
+  "id": 505,
+  "en": "Cross-model coding and verification"
+ },
+ {
+  "id": 506,
+  "en": "CursorBench 4.0"
+ },
+ {
+  "id": 507,
+  "en": "Custom cron schedule"
+ },
+ {
+  "id": 508,
+  "en": "Custom root CA certificates"
+ },
+ {
+  "id": 509,
+  "en": "Customization types"
+ },
+ {
+  "id": 510,
+  "en": "Customizations ("
+ },
+ {
+  "id": 511,
+  "en": "Customizations command ("
+ },
+ {
+  "id": 512,
+  "en": "Customizations command (/agy-customizations)"
+ },
+ {
+  "id": 513,
+  "en": "Customizations command (/agy-customizations) Antigravity App Features"
+ },
+ {
+  "id": 514,
+  "en": "Customizations command (/agy-customizations) | Google Antigravity Docs"
+ },
+ {
+  "id": 515,
+  "en": "Customizations command guide"
+ },
+ {
+  "id": 516,
+  "en": "Cycle between execution modes ("
+ },
+ {
+  "id": 517,
+  "en": "Cycle mode"
+ },
+ {
+  "id": 518,
+  "en": "Data Use"
+ },
+ {
+  "id": 519,
+  "en": "Debug, profile, and emulate"
+ },
+ {
+  "id": 520,
+  "en": "Default model"
+ },
+ {
+  "id": 521,
+  "en": "Delegates a task directly to the"
+ },
+ {
+  "id": 522,
+  "en": "Delegates live UI testing, screenshots, and web inspection to the"
+ },
+ {
+  "id": 523,
+  "en": "Delegating a single side task, such as research or a test run"
+ },
+ {
+  "id": 524,
+  "en": "Delete conversation"
+ },
+ {
+  "id": 525,
+  "en": "Delete cookies\nand site data"
+ },
+ {
+  "id": 526,
+  "en": "Delete cookies and site data"
+ },
+ {
+  "id": 527,
+  "en": "Delete the highlighted conversation in the conversation picker ("
+ },
+ {
+  "id": 528,
+  "en": "Deny takes precedence"
+ },
+ {
+  "id": 529,
+  "en": "Describe the task"
+ },
+ {
+  "id": 530,
+  "en": "Describe what you want built or answered and how to check it. The coordinator\ndecides how many workers to add, which files each one owns, and when to bring in\nthe verifier."
+ },
+ {
+  "id": 531,
+  "en": "Detailed “teleport” navigation (Alt+J)"
+ },
+ {
+  "id": 532,
+  "en": "DevTools profiling"
+ },
+ {
+  "id": 533,
+  "en": "DevTools profiling and recordings"
+ },
+ {
+  "id": 534,
+  "en": "Direct URL reads"
+ },
+ {
+  "id": 535,
+  "en": "Discovery and precedence"
+ },
+ {
+  "id": 536,
+  "en": "Dismisses a finished swarm’s"
+ },
+ {
+  "id": 537,
+  "en": "Displays developer subsections ("
+ },
+ {
+  "id": 538,
+  "en": "Domain and subdomains"
+ },
+ {
+  "id": 539,
+  "en": "Download Location"
+ },
+ {
+  "id": 540,
+  "en": "Download files"
+ },
+ {
+  "id": 541,
+  "en": "Each customization type links to a detailed guide that the agent reads on demand, so the\nreference adds little to the context window until a request needs it."
+ },
+ {
+  "id": 542,
+  "en": "Each member of a swarm is in one of these states:"
+ },
+ {
+  "id": 543,
+  "en": "Each subagent reports back to the agent that started it"
+ },
+ {
+  "id": 544,
+  "en": "Each worker gets a public brief."
+ },
+ {
+  "id": 545,
+  "en": "Enable Browser Tools"
+ },
+ {
+  "id": 546,
+  "en": "Enterprise Proxy Authentication: Added support for custom root certificate authorities and proxy configurations during extension sign-in."
+ },
+ {
+  "id": 547,
+  "en": "Evaluate JavaScript ("
+ },
+ {
+  "id": 548,
+  "en": "Everyone talks on the board."
+ },
+ {
+  "id": 549,
+  "en": "Example prompts"
+ },
+ {
+  "id": 550,
+  "en": "Example: the agent asks for the automation&#x27;s cadence"
+ },
+ {
+  "id": 551,
+  "en": "Example: the agent asks whether to set permissions now or later"
+ },
+ {
+  "id": 552,
+  "en": "Example: the agent confirms the schedule and asks what the task should do"
+ },
+ {
+  "id": 553,
+  "en": "Example: the agent summarizes the new automation"
+ },
+ {
+  "id": 554,
+  "en": "Executable, installer, script, and active markup downloads—including"
+ },
+ {
+  "id": 555,
+  "en": "Expand or collapse detailed tool reasoning outputs"
+ },
+ {
+  "id": 556,
+  "en": "Expand or collapse the selected post in place."
+ },
+ {
+  "id": 557,
+  "en": "Exposes Git worktrees and branch controls, inline diffs and\nchange review, integrated terminals, subagent cards, and full customization\nlists."
+ },
+ {
+  "id": 558,
+  "en": "Extension settings"
+ },
+ {
+  "id": 559,
+  "en": "External Browser"
+ },
+ {
+  "id": 560,
+  "en": "External Link Handling: Added support for opening web links and email addresses from extension views in the system browser."
+ },
+ {
+  "id": 561,
+  "en": "Fast Background Startup: Enabled immediate startup on installed backend binaries without blocking editor activation on release checks."
+ },
+ {
+  "id": 562,
+  "en": "Feedback Options: Fixed an issue where the feedback menu option was incorrectly displayed."
+ },
+ {
+  "id": 563,
+  "en": "File download approvals ("
+ },
+ {
+  "id": 564,
+  "en": "Files, artifacts, and folders open in the side panel now have a Refresh button that reloads their latest contents."
+ },
+ {
+  "id": 565,
+  "en": "Filter the feed to the selected member, or to the selected post’s author. Press"
+ },
+ {
+  "id": 566,
+  "en": "First-launch role selection screen in Antigravity App asking What best describes your work? with Knowledge Work selected and a Continue button"
+ },
+ {
+  "id": 567,
+  "en": "First-launch role selection screen in the Antigravity App asking What best describes your work? with Knowledge Work selected"
+ },
+ {
+  "id": 568,
+  "en": "Fixed MCP tools that declare their own"
+ },
+ {
+  "id": 569,
+  "en": "Fixed a message sent during a turn with the"
+ },
+ {
+  "id": 570,
+  "en": "Fixed a security issue where a command run in the terminal sandbox could change environment state later loaded by persistent terminal commands run outside the sandbox, and hardened persistent terminal IDs against path traversal."
+ },
+ {
+  "id": 571,
+  "en": "Fixed a thought that follows a tool's result line, such as"
+ },
+ {
+  "id": 572,
+  "en": "Fixed adding PDFs, other binary files, or files larger than about 8 MB to a remote project from"
+ },
+ {
+  "id": 573,
+  "en": "Fixed agent turns failing with"
+ },
+ {
+  "id": 574,
+  "en": "Fixed an issue where Python and PowerShell commands that the agent ran on Windows could fail or show garbled text when their output contained emoji or non-English characters."
+ },
+ {
+  "id": 575,
+  "en": "Fixed an issue where View > Reset Zoom in the menu bar did nothing on Windows and Linux."
+ },
+ {
+  "id": 576,
+  "en": "Fixed an issue where Voice mode looked unresponsive while your microphone started, and replayed its start sound each time a call reconnected."
+ },
+ {
+  "id": 577,
+  "en": "Fixed an issue where a built-in browser tab that failed to load while in the background showed a blank page instead of an error page when you switched back to it."
+ },
+ {
+  "id": 578,
+  "en": "Fixed an issue where a custom model gateway failed when its base URL ended in /v1beta, or reported an empty response when a thinking model returned only reasoning before its answer."
+ },
+ {
+  "id": 579,
+  "en": "Fixed an issue where a model your Google Cloud project cannot access returned a raw error instead of a message explaining the access problem."
+ },
+ {
+  "id": 580,
+  "en": "Fixed an issue where a plugin that declared extra fields in its manifest lost all of its context providers."
+ },
+ {
+  "id": 581,
+  "en": "Fixed an issue where a plugin's context providers were missing after you added it from its full-page details screen."
+ },
+ {
+  "id": 582,
+  "en": "Fixed an issue where a project in the sidebar said \"No conversations yet\" when all of its conversations were pinned."
+ },
+ {
+  "id": 583,
+  "en": "Fixed an issue where a queued follow-up message was sent right away, starting a new turn, while subagents or background tasks were still running."
+ },
+ {
+  "id": 584,
+  "en": "Fixed an issue where asking a side question with /btw in a subagent's conversation could fail with an error."
+ },
+ {
+  "id": 585,
+  "en": "Fixed an issue where automatic updates sometimes left a Marketplace plugin on its old version, and where MCP servers on Windows left helper processes running that could make plugin updates fail."
+ },
+ {
+  "id": 586,
+  "en": "Fixed an issue where built-in browser tabs showed a generic globe instead of the site's icon for some sites, such as python.org, and for pages on your local network."
+ },
+ {
+  "id": 587,
+  "en": "Fixed an issue where business and enterprise accounts that reached a usage limit saw personal plan upgrade prompts, and where accounts with AI credits were told to upgrade instead of being offered AI credit overages."
+ },
+ {
+  "id": 588,
+  "en": "Fixed an issue where business and enterprise accounts with an invalid cloud project ID couldn't see or change it in Settings > Account."
+ },
+ {
+  "id": 589,
+  "en": "Fixed an issue where content loading above the visible area made your reading position jump while you were scrolled up in a conversation."
+ },
+ {
+  "id": 590,
+  "en": "Fixed an issue where conversation titles sometimes guessed what an abbreviation in your first message stood for instead of keeping it as written."
+ },
+ {
+  "id": 591,
+  "en": "Fixed an issue where conversations from a project whose settings file was missing disappeared from the sidebar when it was grouped by project."
+ },
+ {
+  "id": 592,
+  "en": "Fixed an issue where file and artifact previews in the side panel could show stale contents after the file changed."
+ },
+ {
+  "id": 593,
+  "en": "Fixed an issue where messages displayed as chat bubbles were cut off sharply at the top of the conversation instead of fading out."
+ },
+ {
+  "id": 594,
+  "en": "Fixed an issue where network error messages showed an internal service address instead of a plain explanation."
+ },
+ {
+  "id": 595,
+  "en": "Fixed an issue where opening a PDF larger than the display limit showed a second, raw error under the message saying the file is too large."
+ },
+ {
+  "id": 596,
+  "en": "Fixed an issue where plugin panels could not play sound until you interacted with them."
+ },
+ {
+  "id": 597,
+  "en": "Fixed an issue where plugin panels showed blank in pinned side panel tabs, covered the edges of the side panel, or stayed on screen over a maximized side panel."
+ },
+ {
+  "id": 598,
+  "en": "Fixed an issue where requests failed when a thinking model took more than a minute to start responding."
+ },
+ {
+  "id": 599,
+  "en": "Fixed an issue where screen readers didn't announce the names of some switches in Settings, such as Enable Sandbox Mode."
+ },
+ {
+  "id": 600,
+  "en": "Fixed an issue where selecting Sign in on a plugin's card in a conversation showed \"No plugin found\" for a plugin you added yourself."
+ },
+ {
+  "id": 601,
+  "en": "Fixed an issue where sign-in could get stuck on Signing in... for some personal accounts."
+ },
+ {
+  "id": 602,
+  "en": "Fixed an issue where sign-in stayed on the account eligibility screen for several minutes after you verified your account in the browser."
+ },
+ {
+  "id": 603,
+  "en": "Fixed an issue where signing in to a Google account in the built-in browser with a passkey on your phone, by scanning a QR code, failed with a message about Bluetooth."
+ },
+ {
+  "id": 604,
+  "en": "Fixed an issue where signing in to an MCP server could fail if a new conversation turn started before you finished."
+ },
+ {
+  "id": 605,
+  "en": "Fixed an issue where some SVG files showed up blank when opened in the file viewer, and where selected text in the file viewer was nearly invisible in dark mode."
+ },
+ {
+  "id": 606,
+  "en": "Fixed an issue where switching tabs in the side panel lost each tab's scroll position."
+ },
+ {
+  "id": 607,
+  "en": "Fixed an issue where the Legacy Light and Legacy Dark themes didn't use their original colors."
+ },
+ {
+  "id": 608,
+  "en": "Fixed an issue where the Review tab showed \"Diff contents are no longer available\" for changes made by subagents."
+ },
+ {
+  "id": 609,
+  "en": "Fixed an issue where the agent sometimes put a stray backslash before dollar amounts, and where code in a response could gain extra angle brackets when square brackets were followed by parentheses."
+ },
+ {
+  "id": 610,
+  "en": "Fixed an issue where the built-in browser's Download Location setting didn't show your computer's actual Downloads folder, for example on Windows, when you hadn't picked one."
+ },
+ {
+  "id": 611,
+  "en": "Fixed an issue where the conversation navigator highlighted the wrong turn near the end of a conversation, or disappeared when Conversation Width was set to Fill."
+ },
+ {
+  "id": 612,
+  "en": "Fixed an issue where voice dictation could drop the last words you said when you stopped recording, and where Chinese and Japanese dictation briefly showed spaces between characters."
+ },
+ {
+  "id": 613,
+  "en": "Fixed an issue where voice mode kept failing for up to two minutes after one failed connection attempt."
+ },
+ {
+  "id": 614,
+  "en": "Fixed an issue where zooming in or using a narrow window could push the side panel or its tabs past the edge of the window, and where the find bar slid under the Overview panel in wide windows."
+ },
+ {
+  "id": 615,
+  "en": "Fixed an issue where, in cloud conversations, scrolling up in a long conversation stopped before the first message, and the first message of a new conversation briefly disappeared."
+ },
+ {
+  "id": 616,
+  "en": "Fixed an issue where, with Always Proceed set for artifact reviews, an artifact that asked for feedback hid its Proceed button and left the agent waiting."
+ },
+ {
+  "id": 617,
+  "en": "Fixed crashes and freezes with subagents: the CLI no longer crashes when a subagent's question or approval prompt is drawn in a very narrow terminal or before the terminal size is known, a subagent's question no longer closes by itself while you are answering it, and opening a subagent's view no longer occasionally freezes the CLI."
+ },
+ {
+  "id": 618,
+  "en": "Fixed enterprise model gateways that validate the request format rejecting every request, because the CLI sent a non-standard"
+ },
+ {
+  "id": 619,
+  "en": "Fixed every model request failing with a 404 error when an enterprise model gateway URL ended in"
+ },
+ {
+  "id": 620,
+  "en": "Fixed files larger than the remote read limit being silently cut off in"
+ },
+ {
+  "id": 621,
+  "en": "Fixed garbled characters in tool-call summaries when the CLI shortens file paths that contain non-ASCII characters."
+ },
+ {
+  "id": 622,
+  "en": "Fixed hooks receiving a placeholder or empty model name when the session uses a custom model, so hooks now get the name of the model actually in use."
+ },
+ {
+  "id": 623,
+  "en": "Fixed links to files in agent responses showing only the file name, which made the file's location impossible to tell in terminals that cannot open clickable links, such as Terminal.app,"
+ },
+ {
+  "id": 624,
+  "en": "Fixed long lines and file paths containing CJK or other multi-byte text turning into replacement characters in"
+ },
+ {
+  "id": 625,
+  "en": "Fixed paths that share a prefix with your home directory, such as"
+ },
+ {
+  "id": 626,
+  "en": "Fixed signing in to an MCP server that uses OAuth failing with"
+ },
+ {
+  "id": 627,
+  "en": "Fixed subagents and swarm workers that get their own copy of a Git repository starting from the last commit and losing your uncommitted work; their worktree now includes your staged, unstaged, and untracked changes, and agents outside version control can give a subagent or worker an isolated copy of the workspace folder, for folders up to 100,000 entries and 4 GiB."
+ },
+ {
+  "id": 628,
+  "en": "Fixed subagents stalling for about 60 seconds on file permissions under"
+ },
+ {
+  "id": 629,
+  "en": "Fixed the agent re-running a failed turn in a rapid loop when messages were queued at the moment it hit an error, so queued messages now wait for your next message."
+ },
+ {
+  "id": 630,
+  "en": "Fixed the agent's file tools mishandling text that is not UTF-8, mostly on Windows: reading a UTF-16 or legacy code-page file now returns its text instead of treating it as binary, edits keep a file's UTF-8 byte order mark or UTF-16 encoding, and PowerShell scripts ("
+ },
+ {
+  "id": 631,
+  "en": "Fixed the agent's requests to sign in to a plugin being dropped from the conversation, so when a plugin needs a sign-in the CLI now shows a line such as"
+ },
+ {
+  "id": 632,
+  "en": "Fixed the selected Gemini Enterprise plan being lost, and requests failing with permission errors, when the stored sign-in grew too large for the Windows Credential Manager or macOS Keychain; sign-ins that were already affected are repaired automatically the next time they load."
+ },
+ {
+  "id": 633,
+  "en": "Fixed voice dictation in Chinese and Japanese showing a space between every character in the live draft before the final transcript arrived, and fullwidth Latin words losing the spaces between them."
+ },
+ {
+  "id": 634,
+  "en": "For built-in browser workflows, parallel tabs, and sign-in handoff, refer to"
+ },
+ {
+  "id": 635,
+  "en": "For how to monitor the board, message workers, and choose between multi-agent\ncommands, refer to the"
+ },
+ {
+  "id": 636,
+  "en": "For multi-page audits, environment comparisons, or broad documentation sweeps,\nthe agent can launch multiple"
+ },
+ {
+  "id": 637,
+  "en": "For questions the quick references don’t cover, such as recent changes or\nadvanced integrations, the agent fetches the relevant page from"
+ },
+ {
+  "id": 638,
+  "en": "For quick questions answered by static documentation text, the agent reads pages\ndirectly without opening a browser tab. It delegates to the"
+ },
+ {
+  "id": 639,
+  "en": "For the"
+ },
+ {
+  "id": 640,
+  "en": "For the full flow and how"
+ },
+ {
+  "id": 641,
+  "en": "For the full list of DevTools profiling, Lighthouse, and emulation capabilities\nin Chrome, refer to the"
+ },
+ {
+  "id": 642,
+  "en": "For timer and cron parameters and managing active schedules, refer to the"
+ },
+ {
+  "id": 643,
+  "en": "For what the reference covers and more examples, refer to the"
+ },
+ {
+  "id": 644,
+  "en": "Foreground tab protection"
+ },
+ {
+  "id": 645,
+  "en": "Fork conversation in this folder"
+ },
+ {
+  "id": 646,
+  "en": "Full DevTools performance traces, Lighthouse audits, console/network logs, throttling, and"
+ },
+ {
+  "id": 647,
+  "en": "Full DevTools performance traces, Lighthouse audits, heap snapshots, network/CPU throttling, and"
+ },
+ {
+  "id": 648,
+  "en": "Full interface for coding, developer tools, and\nmanaging agents."
+ },
+ {
+  "id": 649,
+  "en": "Full-page plugin views can now share a split view with a conversation, so opening a conversation from a plugin no longer navigates away from it. The window title bar, including the update button, now stays visible on full-page plugin views."
+ },
+ {
+  "id": 650,
+  "en": "Gateway Error Handling: Fixed an issue where reasoning responses from custom gateways could trigger an unexpected empty output error."
+ },
+ {
+  "id": 651,
+  "en": "Gemini 4 Carbon"
+ },
+ {
+  "id": 652,
+  "en": "Gemini 4 Carbon and /swarm"
+ },
+ {
+  "id": 653,
+  "en": "Gemini 4 Carbon and /swarm (preview) now in Google Antigravity"
+ },
+ {
+  "id": 654,
+  "en": "Gemini 4 Carbon and /swarm - Blog"
+ },
+ {
+  "id": 655,
+  "en": "Gemini 4 Carbon and /swarm | Google Antigravity Blog"
+ },
+ {
+  "id": 656,
+  "en": "Gemini 4 Carbon is our strongest model for long-horizon software engineering, knowledge work, scientific discovery, and cybersecurity."
+ },
+ {
+  "id": 657,
+  "en": "Gemini 4 Carbon:"
+ },
+ {
+  "id": 658,
+  "en": "Gemini for business"
+ },
+ {
+  "id": 659,
+  "en": "Gives the agent the official Antigravity documentation, with a quick reference\nfor the Antigravity App, the Antigravity CLI, the Antigravity IDE, and the\nAntigravity SDK, so it can answer questions about using and configuring\nAntigravity. Available in the Antigravity App and the Antigravity CLI."
+ },
+ {
+  "id": 660,
+  "en": "Go back one step: restore a zoomed pane, leave the"
+ },
+ {
+  "id": 661,
+  "en": "Google AI Pro and Ultra"
+ },
+ {
+  "id": 662,
+  "en": "Google AI Ultra subscribers"
+ },
+ {
+  "id": 663,
+  "en": "Google Antigravity App"
+ },
+ {
+  "id": 664,
+  "en": "Google Antigravity for Knowledge Work"
+ },
+ {
+  "id": 665,
+  "en": "Google Antigravity for Knowledge Work - Blog"
+ },
+ {
+  "id": 666,
+  "en": "Google Antigravity for Knowledge Work | Google Antigravity Blog"
+ },
+ {
+  "id": 667,
+  "en": "Google Antigravity supports any public text-based programming language or framework across the Antigravity App, Antigravity CLI, Antigravity IDE, and"
+ },
+ {
+  "id": 668,
+  "en": "Google Chrome via"
+ },
+ {
+  "id": 669,
+  "en": "Google Cloud accounts"
+ },
+ {
+  "id": 670,
+  "en": "Half page down"
+ },
+ {
+  "id": 671,
+  "en": "Half page up"
+ },
+ {
+  "id": 672,
+  "en": "Hand a web task directly to the"
+ },
+ {
+  "id": 673,
+  "en": "Hard bugs, algorithms, and tricky refactors that need deep reasoning"
+ },
+ {
+  "id": 674,
+  "en": "Has the agent set up a scheduled background automation (formerly called a\nScheduled Task) in the"
+ },
+ {
+  "id": 675,
+  "en": "Has the agent set up a scheduled background automation managed in the"
+ },
+ {
+  "id": 676,
+  "en": "Highlights installed"
+ },
+ {
+  "id": 677,
+  "en": "Home message box in Antigravity App with three starter prompts for Google Calendar, Google Drive, and Google Slides"
+ },
+ {
+  "id": 678,
+  "en": "How /automation works"
+ },
+ {
+  "id": 679,
+  "en": "How agents coordinate"
+ },
+ {
+  "id": 680,
+  "en": "How customizations are applied"
+ },
+ {
+  "id": 681,
+  "en": "How to switch"
+ },
+ {
+  "id": 682,
+  "en": "How you start"
+ },
+ {
+  "id": 683,
+  "en": "IDE browser"
+ },
+ {
+  "id": 684,
+  "en": "Idle members wait for free."
+ },
+ {
+  "id": 685,
+  "en": "If a TLS inspection proxy (such as Zscaler) re-signs traffic with your\norganization’s root certificate, trust that certificate in two places:"
+ },
+ {
+  "id": 686,
+  "en": "If a member runs out of quota, it pauses instead of retrying: you see the quota\nerror once, and the member stays paused until there’s a new post on the board,\nits model is switched, or you message it. It doesn’t restart on its own when\nyour quota refreshes."
+ },
+ {
+  "id": 687,
+  "en": "If a worker is waiting for a tool approval or an answer while the board is\nopen, the footer shows how many requests are waiting. Press"
+ },
+ {
+  "id": 688,
+  "en": "If an MCP server can't start because its command isn't installed, Antigravity now tells you which command is missing and how to fix it."
+ },
+ {
+  "id": 689,
+  "en": "If remote debugging is off, Antigravity displays"
+ },
+ {
+  "id": 690,
+  "en": "If you use remote agents, creating a project now offers a This Computer or Remote choice in one wizard instead of a separate New Remote Project item."
+ },
+ {
+  "id": 691,
+  "en": "If your organization routes traffic through a proxy or inspects TLS traffic,\nconfigure the following before you start VS Code."
+ },
+ {
+  "id": 692,
+  "en": "If your organization’s administrator has disabled the browser subagent, the\nsection displays a notice instead of these settings. In the Antigravity IDE\n("
+ },
+ {
+  "id": 693,
+  "en": "If you’re signed in to the Antigravity App ("
+ },
+ {
+  "id": 694,
+  "en": "Improved Auto mode's review of commands that would leave the terminal sandbox so it decides faster and times out less often, by using a lighter-thinking Gemini Flash model for the review."
+ },
+ {
+  "id": 695,
+  "en": "Improved Remote Control connections, which now retry a brief network or server error while setting up a new connection instead of dropping it."
+ },
+ {
+  "id": 696,
+  "en": "Improved auto-generated conversation titles, which now keep abbreviations and acronyms from your request as written instead of guessing what they stand for."
+ },
+ {
+  "id": 697,
+  "en": "Improved performance of the conversation sidebar and of the app when you have many conversations. Switching to a conversation with many artifacts is faster, and Antigravity finishes starting up sooner."
+ },
+ {
+  "id": 698,
+  "en": "Improved protection against malicious plugins:"
+ },
+ {
+  "id": 699,
+  "en": "Improved protection against untrusted repositories: plugins and skills listed in a workspace's"
+ }
+]

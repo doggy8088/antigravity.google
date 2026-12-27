@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "For general CLI keyring, proxy, and PATH issues, see"
+ },
+ {
+  "id": 2,
+  "en": "For pairing steps and mobile-specific workflows, refer to"
+ },
+ {
+  "id": 3,
+  "en": "For pay-as-you-go overages or third-party models, also enable"
+ },
+ {
+  "id": 4,
+  "en": "For setup steps for each editor, sessions, MCP servers, permissions, authentication methods, flags, and troubleshooting, refer to the full guide:"
+ },
+ {
+  "id": 5,
+  "en": "For supported Google Accounts (personal accounts and eligible admin-enabled Google Workspace accounts on Android, iOS, and iPadOS; Gemini Enterprise not supported), plan limits, host version requirements, and regional availability, see"
+ },
+ {
+  "id": 6,
+  "en": "For the full list of CLI configuration keys, see"
+ },
+ {
+  "id": 7,
+  "en": "Forces a standalone session without attaching to or starting a shared server. Cannot be combined with"
+ },
+ {
+  "id": 8,
+  "en": "Free, Google AI Plus, Google AI Pro, and Google AI Ultra"
+ },
+ {
+  "id": 9,
+  "en": "Free-tier or unmanaged Google Workspace accounts"
+ },
+ {
+  "id": 10,
+  "en": "Free-tier or unmanaged Google Workspace accounts (without Workspace pay-as-you-go, Gemini Team, Gemini Enterprise, or a connected Google Cloud project) or older App builds show"
+ },
+ {
+  "id": 11,
+  "en": "French"
+ },
+ {
+  "id": 12,
+  "en": "Frontier models, thinking levels ("
+ },
+ {
+  "id": 13,
+  "en": "Full desktop experience (built-in browser, sidecars, Connect over SSH)"
+ },
+ {
+  "id": 14,
+  "en": "Full quota and credits view"
+ },
+ {
+  "id": 15,
+  "en": "Full request required:"
+ },
+ {
+  "id": 16,
+  "en": "Full-screen mode"
+ },
+ {
+  "id": 17,
+  "en": "Gemini Admin Console (Gemini Team plans, Workspace pay-as-you-go, and Gemini Admin Console–managed Gemini Enterprise)"
+ },
+ {
+  "id": 18,
+  "en": "Gemini Enterprise >\nSettings > AI developer tools"
+ },
+ {
+  "id": 19,
+  "en": "Gemini Enterprise and Google Cloud accounts"
+ },
+ {
+  "id": 20,
+  "en": "Gemini Enterprise plans\nmanaged in the Gemini Admin Console"
+ },
+ {
+  "id": 21,
+  "en": "Gemini Enterprise setup workflow"
+ },
+ {
+  "id": 22,
+  "en": "Gemini Helium on Enterprise and Google Cloud pay-as-you-go"
+ },
+ {
+  "id": 23,
+  "en": "Gemini Models"
+ },
+ {
+  "id": 24,
+  "en": "Gemini Team Standard"
+ },
+ {
+  "id": 25,
+  "en": "Gemini Team plans and Google Workspace pay-as-you-go"
+ },
+ {
+  "id": 26,
+  "en": "Gemini Team plans eligibility: resold accounts and net-terms billing"
+ },
+ {
+  "id": 27,
+  "en": "Gemini message box"
+ },
+ {
+  "id": 28,
+  "en": "Gemini quotas shared between Antigravity and Gemini agent. Both windows start on your first prompt and reset to 0% used (100% remaining in Antigravity) when they expire."
+ },
+ {
+  "id": 29,
+  "en": "General settings cover Search settings in the sidebar, Knowledge Work vs. Software Engineering interface layouts, composer send shortcuts, and desktop application controls."
+ },
+ {
+  "id": 30,
+  "en": "Generate interactive HTML diagrams, charts, and explainers inline in chat or as standalone side-panel artifacts with /generative_ui."
+ },
+ {
+  "id": 31,
+  "en": "German"
+ },
+ {
+  "id": 32,
+  "en": "GitHub repos"
+ },
+ {
+  "id": 33,
+  "en": "Global flags such as"
+ },
+ {
+  "id": 34,
+  "en": "Global key-value pairs made directly readable to code running inside your cloud environment."
+ },
+ {
+  "id": 35,
+  "en": "Global permissions set the default autonomy preset and open granular tool and network allow/deny lists."
+ },
+ {
+  "id": 36,
+  "en": "Global settings in the Antigravity App are grouped into three sidebar\nsections—"
+ },
+ {
+  "id": 37,
+  "en": "Glyph"
+ },
+ {
+  "id": 38,
+  "en": "Google\nMaps Platform"
+ },
+ {
+  "id": 39,
+  "en": "Google AI Pro (Paid)"
+ },
+ {
+  "id": 40,
+  "en": "Google AI Pro (Trial)"
+ },
+ {
+  "id": 41,
+  "en": "Google AI Pro, Google AI Ultra, eligible Gemini Team, or Workspace pay-as-you-go"
+ },
+ {
+  "id": 42,
+  "en": "Google Account and sign out"
+ },
+ {
+  "id": 43,
+  "en": "Google Antigravity app with the conversation sidebar, composer, and Swarm board"
+ },
+ {
+  "id": 44,
+  "en": "Google Antigravity on desktop (macOS, Windows, Linux, and Googlebook), the web, the IDE, and the CLI is supported across all European countries and territories listed below."
+ },
+ {
+  "id": 45,
+  "en": "Google Chrome with"
+ },
+ {
+  "id": 46,
+  "en": "Google Cloud\npay-as-you-go"
+ },
+ {
+  "id": 47,
+  "en": "Google Cloud Billing"
+ },
+ {
+  "id": 48,
+  "en": "Google Cloud Sales"
+ },
+ {
+  "id": 49,
+  "en": "Google Cloud Starter Tier"
+ },
+ {
+  "id": 50,
+  "en": "Google Cloud Starter Tier eligibility"
+ },
+ {
+  "id": 51,
+  "en": "Google Cloud Starter Tier overview"
+ },
+ {
+  "id": 52,
+  "en": "Google Cloud console–managed"
+ },
+ {
+  "id": 53,
+  "en": "Google Maps Platform (Maps Demo Keys) and select Google Workspace APIs (not Starter Tier services; governed only by their own Terms of Service, with separate usage tiers for Google Workspace APIs)"
+ },
+ {
+  "id": 54,
+  "en": "Google Play"
+ },
+ {
+  "id": 55,
+  "en": "Google Play serves both Android mobile devices (phones, foldables, and tablets) and Googlebook desktop from the same listing ("
+ },
+ {
+  "id": 56,
+  "en": "Google Sign-In fails after changing a"
+ },
+ {
+  "id": 57,
+  "en": "Google Workspace APIs"
+ },
+ {
+  "id": 58,
+  "en": "Google Workspace, Google Cloud, or Cloud Identity"
+ },
+ {
+  "id": 59,
+  "en": "Google-managed cloud"
+ },
+ {
+  "id": 60,
+  "en": "Guardrail"
+ },
+ {
+  "id": 61,
+  "en": "HTTPS URLs and"
+ },
+ {
+  "id": 62,
+  "en": "Headless Linux, WSL, and containers"
+ },
+ {
+  "id": 63,
+  "en": "Helios Arc orbital slingshot puzzle game showing drag-to-aim curved trajectory previews, a probe launching around glowing planets and a gravity well into a target beacon across three sectors, and a public leaderboard"
+ },
+ {
+  "id": 64,
+  "en": "High"
+ },
+ {
+  "id": 65,
+  "en": "Highlight a row in"
+ },
+ {
+  "id": 66,
+  "en": "Hijack blocks"
+ },
+ {
+  "id": 67,
+  "en": "Hindi"
+ },
+ {
+  "id": 68,
+  "en": "Hosted Remote Agents"
+ },
+ {
+  "id": 69,
+  "en": "How Remote Agents work"
+ },
+ {
+  "id": 70,
+  "en": "How a session chooses between standalone and shared mode depends on how you\nlaunch it:"
+ },
+ {
+  "id": 71,
+  "en": "How the two sandboxed presets behave when an action reaches outside the sandbox:"
+ },
+ {
+  "id": 72,
+  "en": "How to check usage"
+ },
+ {
+  "id": 73,
+  "en": "How to open"
+ },
+ {
+  "id": 74,
+  "en": "ID belongs to a local conversation. Launch"
+ },
+ {
+  "id": 75,
+  "en": "IDE options"
+ },
+ {
+  "id": 76,
+  "en": "Idle and already read."
+ },
+ {
+  "id": 77,
+  "en": "If a local"
+ },
+ {
+  "id": 78,
+  "en": "If display errors persist, right-click"
+ },
+ {
+  "id": 79,
+  "en": "If launching an extracted"
+ },
+ {
+  "id": 80,
+  "en": "If port"
+ },
+ {
+  "id": 81,
+  "en": "If prompted, accept the Terms of Service and confirm your project in chat\n(eligible accounts get a no-cost Starter Tier project automatically)."
+ },
+ {
+  "id": 82,
+  "en": "If the agent doesn’t continue automatically, send a follow-up message in the\nsame conversation."
+ },
+ {
+  "id": 83,
+  "en": "If the request is truncated, press"
+ },
+ {
+  "id": 84,
+  "en": "If you already run the always-on"
+ },
+ {
+  "id": 85,
+  "en": "If you have an active project open, clicking"
+ },
+ {
+  "id": 86,
+  "en": "If you pressed"
+ },
+ {
+  "id": 87,
+  "en": "If your account has multiple business plans, choose how your session is billed on"
+ },
+ {
+  "id": 88,
+  "en": "If your account isn’t eligible for Starter Tier—or when you need more than 10\napps, autoscaling, third-party domains, or additional Google Cloud APIs—use a\nstandard Google Cloud project, or ask Antigravity in chat to upgrade your\nproject (or click"
+ },
+ {
+  "id": 89,
+  "en": "If you’re signed in to the Antigravity App with a personal Google Account, a\nGoogle Workspace pay-as-you-go, Gemini Team, or Gemini Enterprise plan (with"
+ },
+ {
+  "id": 90,
+  "en": "Immediately stops the selected running or waiting conversation without a confirmation prompt, including its subagents and background tasks."
+ },
+ {
+  "id": 91,
+  "en": "Import setup"
+ },
+ {
+  "id": 92,
+  "en": "In Gemini Enterprise, Google Cloud project pay-as-you-go, ADC, Gemini Team plans, and Google Workspace pay-as-you-go, Orchestrator resolves planner and executor models dynamically from your administrator-enabled catalog (defaulting to Gemini Neon (High) and Gemini Helium (High), or Gemini Hydrogen (High) where Gemini Helium isn"
+ },
+ {
+  "id": 93,
+  "en": "In Google Cloud–managed"
+ },
+ {
+  "id": 94,
+  "en": "In addition to servers configured in"
+ },
+ {
+  "id": 95,
+  "en": "In editors connected via the"
+ },
+ {
+  "id": 96,
+  "en": "In local App and CLI sessions on supported builds, customize planner and executor models and effort levels under"
+ },
+ {
+  "id": 97,
+  "en": "In the Antigravity App on personal Google Accounts, Google Workspace pay-as-you-go, Gemini Team, and Gemini Enterprise plans (when"
+ },
+ {
+  "id": 98,
+  "en": "Included"
+ },
+ {
+  "id": 99,
+  "en": "Included (plus third-party custom domains)"
+ },
+ {
+  "id": 100,
+  "en": "Includes full desktop"
+ },
+ {
+  "id": 101,
+  "en": "Includes the"
+ },
+ {
+  "id": 102,
+  "en": "Incompatible protocol version:"
+ },
+ {
+  "id": 103,
+  "en": "Independently cap the most permissive preset allowed for cloud-hosted remote agents ("
+ },
+ {
+  "id": 104,
+  "en": "Indonesian"
+ },
+ {
+  "id": 105,
+  "en": "Initial layout"
+ },
+ {
+  "id": 106,
+  "en": "Injected by the proxy on requests to allowed hosts without exposing secret values inside the container."
+ },
+ {
+  "id": 107,
+  "en": "Inline approvals include built-in safety guards:"
+ },
+ {
+  "id": 108,
+  "en": "Inline context and quota ring"
+ },
+ {
+  "id": 109,
+  "en": "Inline diff review"
+ },
+ {
+  "id": 110,
+  "en": "Input box"
+ },
+ {
+  "id": 111,
+  "en": "Inspect Direct, Relayed, or Offline status, tap any computer to manage authorized devices, or tap Reconnect / Retry."
+ },
+ {
+  "id": 112,
+  "en": "Inspect diffs on phones, foldables, tablets, iPhone Duo, and iPad"
+ },
+ {
+  "id": 113,
+  "en": "Inspect live multi-file diffs, leave inline review comments, and commit changes over localhost or ssh -L without a cloud relay."
+ },
+ {
+  "id": 114,
+  "en": "Inspect pending edits inline with Accept and Reject controls or comment on highlighted lines to steer the agent before saving."
+ },
+ {
+  "id": 115,
+  "en": "Inspect structured implementation plans, code diffs, diagrams, and interactive HTML widgets in the review panel before the agent proceeds."
+ },
+ {
+  "id": 116,
+  "en": "Install Antigravity IDE extensions for VS Code, JetBrains IDEs, Android Studio, Visual Studio, Xcode, Eclipse, and Zed, sharing skills, MCP servers, and sign-in with the App and CLI."
+ },
+ {
+  "id": 117,
+  "en": "Install Antigravity Mobile on an Android phone, foldable, or tablet, iPhone, iPhone Duo, or iPad to check in on active agents, start new Cloud or Remote Control runs, and approve steps from anywhere."
+ },
+ {
+  "id": 118,
+  "en": "Install or update"
+ },
+ {
+  "id": 119,
+  "en": "Install the Linux"
+ },
+ {
+  "id": 120,
+  "en": "Installing on ChromeOS"
+ },
+ {
+  "id": 121,
+  "en": "Installing on ChromeOS (Chromebooks)"
+ },
+ {
+  "id": 122,
+  "en": "Installing the"
+ },
+ {
+  "id": 123,
+  "en": "Installs"
+ },
+ {
+  "id": 124,
+  "en": "Instead of stopping at a static preview, you can publish multi-user apps that\nstay online and save changes across visits:"
+ },
+ {
+  "id": 125,
+  "en": "Interact with it in the owning terminal, or close that session and launch both terminals against the shared server ("
+ },
+ {
+  "id": 126,
+  "en": "Interactive TUI and session flags"
+ },
+ {
+  "id": 127,
+  "en": "Interface vs. conversation language"
+ },
+ {
+  "id": 128,
+  "en": "Isolated"
+ },
+ {
+  "id": 129,
+  "en": "Isolated worker"
+ },
+ {
+  "id": 130,
+  "en": "It opens in split view with the conversation list focused on the left and a\nchat pane on the right. It also attaches to the shared local CLI server, or\nstarts one in the background if none is running."
+ },
+ {
+  "id": 131,
+  "en": "Italian"
+ },
+ {
+  "id": 132,
+  "en": "Japanese"
+ },
+ {
+  "id": 133,
+  "en": "JetBrains IDEs, Android Studio, Zed, and Xcode (ACP)"
+ },
+ {
+  "id": 134,
+  "en": "Jump straight to conversation-only layout"
+ },
+ {
+  "id": 135,
+  "en": "Jump straight to list-only layout"
+ },
+ {
+  "id": 136,
+  "en": "Jump to first row"
+ },
+ {
+  "id": 137,
+  "en": "Jump to last row"
+ },
+ {
+  "id": 138,
+  "en": "Juro contracts external documentation"
+ },
+ {
+  "id": 139,
+  "en": "Just for fun"
+ },
+ {
+  "id": 140,
+  "en": "Kazakh"
+ },
+ {
+  "id": 141,
+  "en": "Keep in menu bar"
+ },
+ {
+  "id": 142,
+  "en": "Keep these differences in mind for cloud sessions:"
+ },
+ {
+  "id": 143,
+  "en": "Keep these rules in mind when customizing Agent View keys:"
+ },
+ {
+  "id": 144,
+  "en": "Keep these server details in mind:"
+ },
+ {
+  "id": 145,
+  "en": "Keep two additional interactions in mind:"
+ },
+ {
+  "id": 146,
+  "en": "Keep your computer awake while the app runs and keep Antigravity accessible from the menu bar when all windows are closed."
+ },
+ {
+  "id": 147,
+  "en": "Keyboard controls"
+ },
+ {
+  "id": 148,
+  "en": "Keyboard shortcut:"
+ },
+ {
+  "id": 149,
+  "en": "Keyboard-first terminal workflows and"
+ },
+ {
+  "id": 150,
+  "en": "Kiln and Clay ceramics studio booking app showing a studio hero photo, category and day filters, two Tuesday class cards with live open-spot counts, and a Sign in with Google button"
+ },
+ {
+  "id": 151,
+  "en": "Korean"
+ },
+ {
+  "id": 152,
+  "en": "Language"
+ },
+ {
+  "id": 153,
+  "en": "Launch Agent View from a project directory:"
+ },
+ {
+  "id": 154,
+  "en": "Launch Antigravity CLI with agy --hub in checkout-api, open the printed http://localhost:4400 URL in Chrome, add Idempotency-Key support with unit tests, and inspect the multi-file diff in the Review panel."
+ },
+ {
+  "id": 155,
+  "en": "Launch Antigravity with Wayland/X11 auto-detection from the Linux"
+ },
+ {
+  "id": 156,
+  "en": "Launch Antigravity's visual workspace in any browser directly from Antigravity CLI with agy --hub—locally, in WSL, or over ssh -L without a cloud relay."
+ },
+ {
+  "id": 157,
+  "en": "Launch command or setting"
+ },
+ {
+  "id": 158,
+  "en": "Launch options"
+ },
+ {
+  "id": 159,
+  "en": "Launcher"
+ },
+ {
+  "id": 160,
+  "en": "Launching Antigravity on ChromeOS fails with a"
+ },
+ {
+  "id": 161,
+  "en": "Laurel external documentation"
+ },
+ {
+  "id": 162,
+  "en": "Layout keys can’t type text:"
+ },
+ {
+  "id": 163,
+  "en": "Layout shortcuts"
+ },
+ {
+  "id": 164,
+  "en": "Layouts and display"
+ },
+ {
+  "id": 165,
+  "en": "Lazy tool loading"
+ },
+ {
+  "id": 166,
+  "en": "Learn more about Agent View"
+ },
+ {
+  "id": 167,
+  "en": "Learn more about Web UI ("
+ },
+ {
+  "id": 168,
+  "en": "Learn more about deploying and hosting apps"
+ },
+ {
+  "id": 169,
+  "en": "Legal AI for in-house counsel: answers and Word redlines that start from your positions and add what L Suite peers do, with linked sources."
+ },
+ {
+  "id": 170,
+  "en": "LegalZoom external documentation"
+ },
+ {
+  "id": 171,
+  "en": "Length and characters"
+ },
+ {
+  "id": 172,
+  "en": "Let the agent pause with the login page open in the built-in browser tab."
+ },
+ {
+  "id": 173,
+  "en": "Like any other model, Orchestrator stays selected for the rest of the\nconversation until you choose a different model. Custom orchestrator and\nexecutor model selection applies to local conversations and to personal Google\nAccounts on hosted"
+ },
+ {
+  "id": 174,
+  "en": "Limitation"
+ },
+ {
+  "id": 175,
+  "en": "Limits for newly onboarded organizations start conservatively and increase automatically as billing history grows."
+ },
+ {
+  "id": 176,
+  "en": "Link Billing"
+ },
+ {
+  "id": 177,
+  "en": "Linux (glibc >= 2.28, glibcxx >= 3.4.25) or ChromeOS ("
+ },
+ {
+  "id": 178,
+  "en": "Linux ARM64 (.tar.gz)"
+ },
+ {
+  "id": 179,
+  "en": "Linux apps"
+ },
+ {
+  "id": 180,
+  "en": "Linux development environment"
+ },
+ {
+  "id": 181,
+  "en": "Linux download page"
+ },
+ {
+  "id": 182,
+  "en": "Linux files"
+ },
+ {
+  "id": 183,
+  "en": "Linux package format"
+ },
+ {
+  "id": 184,
+  "en": "Linux upgrade guide"
+ },
+ {
+  "id": 185,
+  "en": "Linux x64 (.tar.gz)"
+ },
+ {
+  "id": 186,
+  "en": "List keys stay scoped to the list:"
+ },
+ {
+  "id": 187,
+  "en": "List shortcuts"
+ },
+ {
+  "id": 188,
+  "en": "Live apps (Cloud Run services)"
+ },
+ {
+  "id": 189,
+  "en": "Live cloud hosting"
+ },
+ {
+  "id": 190,
+  "en": "Live value description"
+ },
+ {
+  "id": 191,
+  "en": "Lloyd by The L Suite external documentation"
+ },
+ {
+  "id": 192,
+  "en": "Load workspace or global plugins bundling skills, rules, hooks, and MCP servers, and inspect active customizations from the agent panel."
+ },
+ {
+  "id": 193,
+  "en": "Local Gemini models only"
+ },
+ {
+  "id": 194,
+  "en": "Local and remote ports don’t match, or you connected through a reverse proxy that changed the"
+ },
+ {
+  "id": 195,
+  "en": "Local machine"
+ },
+ {
+  "id": 196,
+  "en": "Local machine, WSL, or remote host"
+ },
+ {
+  "id": 197,
+  "en": "Local models (offline, no key)"
+ },
+ {
+  "id": 198,
+  "en": "Local or SSH"
+ },
+ {
+  "id": 199,
+  "en": "Local or SSH (shared local server)"
+ },
+ {
+  "id": 200,
+  "en": "Local or SSH shell"
+ },
+ {
+  "id": 201,
+  "en": "Locked"
+ },
+ {
+  "id": 202,
+  "en": "Looking for how to check quota in the"
+ },
+ {
+  "id": 203,
+  "en": "Low"
+ },
+ {
+  "id": 204,
+  "en": "MCP tools, the built-in browser, or"
+ },
+ {
+  "id": 205,
+  "en": "Malay"
+ },
+ {
+  "id": 206,
+  "en": "Manage a match:"
+ },
+ {
+  "id": 207,
+  "en": "Manage allow and deny rules for file, terminal, and MCP tools."
+ },
+ {
+  "id": 208,
+  "en": "Manage conversations"
+ },
+ {
+  "id": 209,
+  "en": "Manage plugins"
+ },
+ {
+  "id": 210,
+  "en": "Manage plugins and Appearance"
+ },
+ {
+  "id": 211,
+  "en": "Manage service access in the"
+ },
+ {
+  "id": 212,
+  "en": "Manage the server"
+ },
+ {
+  "id": 213,
+  "en": "Managed OpenSSH tunnel"
+ },
+ {
+  "id": 214,
+  "en": "Manages"
+ },
+ {
+  "id": 215,
+  "en": "Managing live apps in the sidecar"
+ },
+ {
+  "id": 216,
+  "en": "Mapping or changing a"
+ },
+ {
+  "id": 217,
+  "en": "Mark idle conversation unread or read"
+ },
+ {
+  "id": 218,
+  "en": "Mark unread or read"
+ },
+ {
+  "id": 219,
+  "en": "Match"
+ },
+ {
+  "id": 220,
+  "en": "Match the local and remote ports"
+ },
+ {
+  "id": 221,
+  "en": "Matches"
+ },
+ {
+  "id": 222,
+  "en": "Max"
+ },
+ {
+  "id": 223,
+  "en": "Medium"
+ },
+ {
+  "id": 224,
+  "en": "Missing shared libraries ("
+ },
+ {
+  "id": 225,
+  "en": "Mobile settings"
+ },
+ {
+  "id": 226,
+  "en": "Mode or setting"
+ },
+ {
+  "id": 227,
+  "en": "Model Credits"
+ },
+ {
+  "id": 228,
+  "en": "Model quotas ("
+ },
+ {
+  "id": 229,
+  "en": "Model selector"
+ },
+ {
+  "id": 230,
+  "en": "Models and sessions"
+ },
+ {
+  "id": 231,
+  "en": "Monitor and triage remote conversations"
+ },
+ {
+  "id": 232,
+  "en": "Monitor parallel sessions"
+ },
+ {
+  "id": 233,
+  "en": "Monitor your remaining model quota and AI credit overages directly inside VS Code:"
+ },
+ {
+  "id": 234,
+  "en": "Monitor your remaining model quota, reset countdowns, and AI credit balance from whichever surface you use:"
+ },
+ {
+  "id": 235,
+  "en": "Monitor, search, and triage parallel CLI conversations in a split terminal workspace."
+ },
+ {
+  "id": 236,
+  "en": "Monitoring or driving your own machine from a phone, tablet, or other laptop"
+ },
+ {
+  "id": 237,
+  "en": "Monitoring parallel conversations side by side, answering approvals inline, and searching full conversation text"
+ },
+ {
+  "id": 238,
+  "en": "Monitoring, searching, and triaging parallel CLI conversations without leaving the terminal"
+ },
+ {
+  "id": 239,
+  "en": "Mouse controls:"
+ },
+ {
+  "id": 240,
+  "en": "Move cursor down"
+ },
+ {
+  "id": 241,
+  "en": "Move cursor up"
+ },
+ {
+  "id": 242,
+  "en": "Move faster through repetitive refactors with Supercomplete suggestions and Tab-to-Jump cursor prediction built into your editor."
+ },
+ {
+  "id": 243,
+  "en": "Move from compact single-hand workflows on Android phones (and folded cover displays) to a two-pane Material 3 workspace with a draggable divider on unfolded Android foldables ("
+ },
+ {
+  "id": 244,
+  "en": "Move the cursor:"
+ },
+ {
+  "id": 245,
+  "en": "Move up / down by a page"
+ },
+ {
+  "id": 246,
+  "en": "Move up / down by half a page"
+ },
+ {
+  "id": 247,
+  "en": "Move with arrows, cycle values with Left/Right, press Enter to choose, or Esc to clear and exit."
+ },
+ {
+  "id": 248,
+  "en": "Moves the conversation into or out of"
+ },
+ {
+  "id": 249,
+  "en": "Multi-region, full autoscaling, custom CPU/memory, and server-side container builds"
+ },
+ {
+  "id": 250,
+  "en": "Multiple plans"
+ },
+ {
+  "id": 251,
+  "en": "Name this workstation and copy a direct Remote Control URL."
+ },
+ {
+  "id": 252,
+  "en": "Navigate, capture, and manage cookies"
+ },
+ {
+  "id": 253,
+  "en": "Need Google Cloud governance, resold or invoiced billing, or more than 200 seats?"
+ },
+ {
+  "id": 254,
+  "en": "Network access rules"
+ },
+ {
+  "id": 255,
+  "en": "Network path"
+ },
+ {
+  "id": 256,
+  "en": "Network rules"
+ },
+ {
+  "id": 257,
+  "en": "New CLI sessions still attach and print a warning\n(also shown by"
+ },
+ {
+  "id": 258,
+  "en": "New blank browser tab"
+ },
+ {
+  "id": 259,
+  "en": "Next section"
+ },
+ {
+  "id": 260,
+  "en": "No (no-cost Starter Tier, no billing account needed)"
+ },
+ {
+  "id": 261,
+  "en": "No idle auto-stop:"
+ },
+ {
+  "id": 262,
+  "en": "No manual plugin install is required. When you ask Antigravity to build and\npublish a web app in a Remote Agents conversation, the agent prompts you to\nconnect Google Cloud before writing code."
+ },
+ {
+  "id": 263,
+  "en": "No project matches"
+ },
+ {
+  "id": 264,
+  "en": "No shared server attached"
+ },
+ {
+  "id": 265,
+  "en": "No toggle or automatic fallback"
+ },
+ {
+  "id": 266,
+  "en": "No valid OAuth session is stored, or your credentials expired."
+ },
+ {
+  "id": 267,
+  "en": "No-cost Starter Tier"
+ },
+ {
+  "id": 268,
+  "en": "Non-interactive or remote modes:"
+ },
+ {
+  "id": 269,
+  "en": "Not included on Free or Google AI Plus."
+ },
+ {
+  "id": 270,
+  "en": "Notifications:"
+ },
+ {
+  "id": 271,
+  "en": "OAuth 2.0 plugins without required variables install enabled and prompt for browser sign-in on first tool use. Open any"
+ },
+ {
+  "id": 272,
+  "en": "OAuth callback fails ("
+ },
+ {
+  "id": 273,
+  "en": "OS visibility"
+ },
+ {
+  "id": 274,
+  "en": "Offline"
+ },
+ {
+  "id": 275,
+  "en": "Omits local OS controls ("
+ },
+ {
+  "id": 276,
+  "en": "On macOS terminals without Kitty keyboard protocol support (such as default\nTerminal.app), pressing"
+ },
+ {
+  "id": 277,
+  "en": "On personal Google Accounts, Google Workspace pay-as-you-go, Gemini Team, and Gemini Enterprise plans (when"
+ },
+ {
+  "id": 278,
+  "en": "On terminals that are at least"
+ },
+ {
+  "id": 279,
+  "en": "On the remote host, start"
+ },
+ {
+  "id": 280,
+  "en": "On your first sign-in from a remote host, standalone"
+ },
+ {
+  "id": 281,
+  "en": "On your workstation, turn on"
+ },
+ {
+  "id": 282,
+  "en": "One workspace for parallel agents"
+ },
+ {
+  "id": 283,
+  "en": "Open Agent View on your"
+ },
+ {
+  "id": 284,
+  "en": "Open Blender in the Antigravity App"
+ },
+ {
+  "id": 285,
+  "en": "Open Blender plugin in Antigravity"
+ },
+ {
+  "id": 286,
+  "en": "Open Bright Data in the Antigravity App"
+ },
+ {
+  "id": 287,
+  "en": "Open Bright Data plugin in Antigravity"
+ },
+ {
+  "id": 288,
+  "en": "Open Clarivate IPOne in the Antigravity App"
+ },
+ {
+  "id": 289,
+  "en": "Open Clarivate IPOne plugin in Antigravity"
+ },
+ {
+  "id": 290,
+  "en": "Open Datasite in the Antigravity App"
+ },
+ {
+  "id": 291,
+  "en": "Open Datasite plugin in Antigravity"
+ },
+ {
+  "id": 292,
+  "en": "Open DeepJudge in the Antigravity App"
+ },
+ {
+  "id": 293,
+  "en": "Open DeepJudge plugin in Antigravity"
+ },
+ {
+  "id": 294,
+  "en": "Open GitHub in the Antigravity App"
+ },
+ {
+  "id": 295,
+  "en": "Open GitHub plugin in Antigravity"
+ },
+ {
+  "id": 296,
+  "en": "Open Juro contracts in the Antigravity App"
+ },
+ {
+  "id": 297,
+  "en": "Open Juro contracts plugin in Antigravity"
+ },
+ {
+  "id": 298,
+  "en": "Open Laurel in the Antigravity App"
+ },
+ {
+  "id": 299,
+  "en": "Open Laurel plugin in Antigravity"
+ },
+ {
+  "id": 300,
+  "en": "Open LegalZoom in the Antigravity App"
+ },
+ {
+  "id": 301,
+  "en": "Open LegalZoom plugin in Antigravity"
+ },
+ {
+  "id": 302,
+  "en": "Open Lloyd by The L Suite in the Antigravity App"
+ },
+ {
+  "id": 303,
+  "en": "Open Lloyd by The L Suite plugin in Antigravity"
+ },
+ {
+  "id": 304,
+  "en": "Open Perplexity API in the Antigravity App"
+ },
+ {
+  "id": 305,
+  "en": "Open Perplexity API plugin in Antigravity"
+ },
+ {
+  "id": 306,
+  "en": "Open a match:"
+ },
+ {
+  "id": 307,
+  "en": "Open link in background tab"
+ },
+ {
+  "id": 308,
+  "en": "Open link in external browser"
+ },
+ {
+  "id": 309,
+  "en": "Open link in foreground tab"
+ },
+ {
+  "id": 310,
+  "en": "Open links in"
+ },
+ {
+  "id": 311,
+  "en": "Open or step Agent View"
+ },
+ {
+  "id": 312,
+  "en": "Open pages and links"
+ },
+ {
+  "id": 313,
+  "en": "Open per-model quota, connect plugins, pick light/dark mode and logo finish, and toggle Needs you or Finished runs alerts."
+ },
+ {
+  "id": 314,
+  "en": "Open row, toggle header, toggle"
+ },
+ {
+  "id": 315,
+  "en": "Open search bar"
+ },
+ {
+  "id": 316,
+  "en": "Open source licenses"
+ },
+ {
+  "id": 317,
+  "en": "Open the interactive CLI in"
+ },
+ {
+  "id": 318,
+  "en": "Open the printed"
+ },
+ {
+  "id": 319,
+  "en": "Open the printed URL (including the"
+ },
+ {
+  "id": 320,
+  "en": "Open the returned HTTPS URL to view your live app."
+ },
+ {
+  "id": 321,
+  "en": "Open the session URL on any browser or phone to send prompts, approve tool runs, and track outputs in sync with your terminal."
+ },
+ {
+  "id": 322,
+  "en": "Open, grow, or close digest dock"
+ },
+ {
+  "id": 323,
+  "en": "Opens"
+ },
+ {
+  "id": 324,
+  "en": "Opens a new conversation in your current workspace (like"
+ },
+ {
+  "id": 325,
+  "en": "Opens an inline rename prompt in the footer. Press"
+ },
+ {
+  "id": 326,
+  "en": "Opens bare interactive"
+ },
+ {
+  "id": 327,
+  "en": "Opens bare interactive sessions directly in"
+ },
+ {
+  "id": 328,
+  "en": "Opens the dock at its default height."
+ },
+ {
+  "id": 329,
+  "en": "Option as Alt"
+ },
+ {
+  "id": 330,
+  "en": "Optional initial"
+ },
+ {
+  "id": 331,
+  "en": "Or install via APT repository in terminal"
+ },
+ {
+  "id": 332,
+  "en": "Or set"
+ },
+ {
+  "id": 333,
+  "en": "Orchestrator Settings under Settings > Models in the Antigravity App, showing Orchestrator Model and Executor Model selectors."
+ },
+ {
+  "id": 334,
+  "en": "Orchestrator support"
+ },
+ {
+  "id": 335,
+  "en": "Organizations with reseller-managed (resold) accounts, net-terms (invoiced) billing, more than 200 seats, pooled quotas, or Google Cloud compliance controls should deploy"
+ },
+ {
+  "id": 336,
+  "en": "Organize work into multi-folder Projects with isolated settings, permissions, and optional Git worktrees so parallel runs never collide."
+ },
+ {
+  "id": 337,
+  "en": "Other authentication options"
+ },
+ {
+  "id": 338,
+  "en": "Other conversations active within the last 3 days. Shows the top 10 rows with a"
+ },
+ {
+  "id": 339,
+  "en": "Outside"
+ },
+ {
+  "id": 340,
+  "en": "Paid Pro"
+ },
+ {
+  "id": 341,
+  "en": "Pair a computer (+)"
+ },
+ {
+  "id": 342,
+  "en": "Pair a new\ndevice"
+ },
+ {
+  "id": 343,
+  "en": "Pair a new device"
+ },
+ {
+  "id": 344,
+  "en": "Pair directly by scanning the QR code shown under"
+ },
+ {
+  "id": 345,
+  "en": "Paired computers"
+ },
+ {
+  "id": 346,
+  "en": "Pairing QR code"
+ },
+ {
+  "id": 347,
+  "en": "Parallel dynamic subagents"
+ },
+ {
+  "id": 348,
+  "en": "Pass flags or an initial query to open Agent View directly in a filtered view:"
+ },
+ {
+  "id": 349,
+  "en": "Pass these flags to launch and configure"
+ },
+ {
+  "id": 350,
+  "en": "Pay-as-you-go overages"
+ }
+]

@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "Signs in with a personal Google Account by pasting a code in a terminal. Works over SSH. Only offered to clients that support ACP terminal authentication"
+ },
+ {
+  "id": 2,
+  "en": "Simulated preview"
+ },
+ {
+  "id": 3,
+  "en": "Simulated preview of the chat, diff review, artifacts, browser, and terminal panes."
+ },
+ {
+  "id": 4,
+  "en": "Simulator views"
+ },
+ {
+  "id": 5,
+  "en": "Sinch external documentation"
+ },
+ {
+  "id": 6,
+  "en": "Single"
+ },
+ {
+  "id": 7,
+  "en": "Single starter prompt +"
+ },
+ {
+  "id": 8,
+  "en": "Single thread"
+ },
+ {
+  "id": 9,
+  "en": "Single thread (one agent, one model)"
+ },
+ {
+  "id": 10,
+  "en": "Single thread diagram showing one assistant and one model moving step by step from prompt through read, plan, edit, and check to done in one conversation"
+ },
+ {
+  "id": 11,
+  "en": "Situation"
+ },
+ {
+  "id": 12,
+  "en": "Skill vs. external connection (MCP)"
+ },
+ {
+  "id": 13,
+  "en": "Skills also get better every time you refine them. The next time you catch a new\nedge case or tweak how you want the job done, run"
+ },
+ {
+  "id": 14,
+  "en": "Skills are plain text files built on the"
+ },
+ {
+  "id": 15,
+  "en": "Skip this section if you installed Antigravity from the ACP Registry (JetBrains IDEs, Android Studio, or Zed)—your editor installs and updates"
+ },
+ {
+  "id": 16,
+  "en": "Skipped by default"
+ },
+ {
+  "id": 17,
+  "en": "Slower; higher usage"
+ },
+ {
+  "id": 18,
+  "en": "Small, bounded task:"
+ },
+ {
+  "id": 19,
+  "en": "Smooth 3D mouse tilt,"
+ },
+ {
+  "id": 20,
+  "en": "Software Engineering:"
+ },
+ {
+  "id": 21,
+  "en": "Solve Intelligence (EU) external documentation"
+ },
+ {
+  "id": 22,
+  "en": "Speed and quota"
+ },
+ {
+  "id": 23,
+  "en": "Split Live"
+ },
+ {
+  "id": 24,
+  "en": "Split conversation right"
+ },
+ {
+  "id": 25,
+  "en": "Splits a complex task across a coordinated team of parallel agents on a shared message board in the cloud environment."
+ },
+ {
+  "id": 26,
+  "en": "Spread 3D Layers"
+ },
+ {
+  "id": 27,
+  "en": "Start / stop voice input"
+ },
+ {
+  "id": 28,
+  "en": "Start a new session or re-trigger sign-in in your editor’s ACP panel to open the authentication prompt. For local CLI configs, you can also run"
+ },
+ {
+  "id": 29,
+  "en": "Start here: which one should you pick?"
+ },
+ {
+  "id": 30,
+  "en": "Start in a single thread on a lighter model like"
+ },
+ {
+  "id": 31,
+  "en": "Start in one project folder. When you’re ready to share your setup on GitHub or\nthe"
+ },
+ {
+  "id": 32,
+  "en": "Start near the top and move down only when a simpler option isn’t enough."
+ },
+ {
+  "id": 33,
+  "en": "Start new cloud conversations, manage scheduled Automations, and browse Plugins directly in your browser."
+ },
+ {
+  "id": 34,
+  "en": "Start with"
+ },
+ {
+  "id": 35,
+  "en": "Start with built-in tools, then add only what you need: skills, external connections (MCP), interactive panels, background helpers, or plugins."
+ },
+ {
+  "id": 36,
+  "en": "Starting /swarm in the Antigravity CLI and browsing the live board (members, posts, and selected message) with /swarm board."
+ },
+ {
+  "id": 37,
+  "en": "Starting preset or mode:"
+ },
+ {
+  "id": 38,
+  "en": "Stay inside your current code editor while editing and debugging"
+ },
+ {
+  "id": 39,
+  "en": "Steady error (red)"
+ },
+ {
+  "id": 40,
+  "en": "Steady warning (yellow)"
+ },
+ {
+  "id": 41,
+  "en": "Stretch your quota"
+ },
+ {
+  "id": 42,
+  "en": "Strict config validation"
+ },
+ {
+  "id": 43,
+  "en": "Studio Print"
+ },
+ {
+  "id": 44,
+  "en": "Studio module"
+ },
+ {
+  "id": 45,
+  "en": "Submit a plugin to the Marketplace"
+ },
+ {
+  "id": 46,
+  "en": "Surfaces only set where you type and view work. See"
+ },
+ {
+  "id": 47,
+  "en": "Survives App restarts; fresh chat each run"
+ },
+ {
+  "id": 48,
+  "en": "Swarm (/swarm, breadth across parts)"
+ },
+ {
+  "id": 49,
+  "en": "Swarm TUI"
+ },
+ {
+  "id": 50,
+  "en": "Swarm board"
+ },
+ {
+  "id": 51,
+  "en": "Swarm board docs"
+ },
+ {
+  "id": 52,
+  "en": "Swarm diagram showing a coordinator, a shared task board, three parallel helpers working on separate slices, and a checker reviewing results"
+ },
+ {
+  "id": 53,
+  "en": "Switch between Review, Files, Terminal, Plugins, and generated Artifacts in one right-hand rail."
+ },
+ {
+  "id": 54,
+  "en": "Switch between accept-edits, auto, plan, and default modes alongside Gemini 4 reasoning effort."
+ },
+ {
+  "id": 55,
+  "en": "Switch between cloud"
+ },
+ {
+  "id": 56,
+  "en": "Switch custom agents"
+ },
+ {
+  "id": 57,
+  "en": "Switch repositories, start parallel threads, and manage Automations or Customizations."
+ },
+ {
+  "id": 58,
+  "en": "Syntheia external documentation"
+ },
+ {
+  "id": 59,
+  "en": "Targets"
+ },
+ {
+  "id": 60,
+  "en": "Teamwork orchestration (/teamwork)"
+ },
+ {
+  "id": 61,
+  "en": "TensorRT-RTX and MTP use the unified"
+ },
+ {
+  "id": 62,
+  "en": "Terminal preferences, keyboard shortcuts, and extra\nCLI skill folders stay in the CLI."
+ },
+ {
+  "id": 63,
+  "en": "Terminal progress bar\n(OSC 9;4)"
+ },
+ {
+  "id": 64,
+  "en": "Terminal progress bar ("
+ },
+ {
+  "id": 65,
+  "en": "Terminal progress bar (OSC 9;4)"
+ },
+ {
+  "id": 66,
+  "en": "Terminal support and override"
+ },
+ {
+  "id": 67,
+  "en": "Terminal worker roster"
+ },
+ {
+  "id": 68,
+  "en": "The Antigravity App in the popout-poster-studio project on Gemini 4 Hydrogen Medium showing the Confirm Undo modal opened on the neon CRT scanline glitch turn with Revert file changes checked, listed file diffs for studio.test.mjs, app.js, and index.html, and the blue Confirm button"
+ },
+ {
+  "id": 69,
+  "en": "The Antigravity CLI on Gemini 4 Hydrogen medium showing the Rewind Conversation picker with the neon CRT scanline glitch prompt highlighted (6 files changed, +392 -5) below the 7 passing npm test verification summary and keyboard navigation shortcuts"
+ },
+ {
+  "id": 70,
+  "en": "The CLI ("
+ },
+ {
+  "id": 71,
+  "en": "The Usage Indicators multi-select menu in Antigravity CLI Settings showing Context window, Model quota, and Quota reset time checked"
+ },
+ {
+  "id": 72,
+  "en": "The fastest keyboard shortcuts and slash commands across the App and CLI"
+ },
+ {
+  "id": 73,
+  "en": "The five patterns"
+ },
+ {
+  "id": 74,
+  "en": "The progress bar clears automatically when you quit, suspend ("
+ },
+ {
+  "id": 75,
+  "en": "The remote App window is App-only. From a terminal (command-line window),\ninstall the CLI on the server, connect with"
+ },
+ {
+  "id": 76,
+  "en": "The server exposes three session options that clients show as pickers:"
+ },
+ {
+  "id": 77,
+  "en": "The server supports loading, resuming, listing, forking, and closing sessions. Clients that support these ACP features can reopen a previous Antigravity conversation instead of starting a new one. Resuming a session reopens the conversation without replaying its history. Editors with multi-root workspaces, such as Zed, can also send extra workspace folders."
+ },
+ {
+  "id": 78,
+  "en": "The session list shows conversations saved by Antigravity CLI, along with un-imported conversations from earlier ACP extension releases, which are imported automatically under the same session ID when you load, resume, or fork them. Conversations saved by other Antigravity surfaces, such as the Antigravity App or Antigravity IDE, aren’t listed, and loading, resuming, or forking one fails with error code"
+ },
+ {
+  "id": 79,
+  "en": "The standalone desktop window gives you space to guide tasks visually and run\nseveral chats at once, with files, web pages, PDFs, notebooks, and change\npreviews in a side panel. App-only extras include scheduled"
+ },
+ {
+  "id": 80,
+  "en": "These flags apply to custom agent configurations using a local"
+ },
+ {
+  "id": 81,
+  "en": "They pair well too: MCP opens the door to an app (see an"
+ },
+ {
+  "id": 82,
+  "en": "This release adds a mute toggle for built-in browser tabs, a scroll to top button for long conversations, and seven new partner plugins in the Marketplace. It also adds expanded enterprise admin controls and automatic remote SSH server upgrades, and includes 10 improvements and 24 fixes."
+ },
+ {
+  "id": 83,
+  "en": "This video demo shows how to configure a custom local"
+ },
+ {
+  "id": 84,
+  "en": "Three companions also work alongside the stack:"
+ },
+ {
+  "id": 85,
+  "en": "Three controls stack from broadest to strictest:"
+ },
+ {
+  "id": 86,
+  "en": "Three guardrails in the starter prompt keep the build reliable from turn one:"
+ },
+ {
+  "id": 87,
+  "en": "Tilt Strength"
+ },
+ {
+  "id": 88,
+  "en": "To build and customize the 3D Pop-Out Poster Studio from scratch, do the\nfollowing:"
+ },
+ {
+  "id": 89,
+  "en": "To check on a live chat from another device, use"
+ },
+ {
+  "id": 90,
+  "en": "To configure allow/deny rules or restrict access to sensitive files, see"
+ },
+ {
+  "id": 91,
+  "en": "To isolate each session in its own worker process (matching the ACP Registry configuration), pass"
+ },
+ {
+  "id": 92,
+  "en": "To keep live context window usage (for example,"
+ },
+ {
+  "id": 93,
+  "en": "To keep the essentials handy, download or print the one-page cheat sheet for\nmacOS or for Windows and Linux. It follows the site’s dark or light theme:"
+ },
+ {
+  "id": 94,
+  "en": "To keep your active model’s remaining quota and reset countdown visible in the built-in status line while you work, turn on"
+ },
+ {
+  "id": 95,
+  "en": "To override auto-detection, set the"
+ },
+ {
+  "id": 96,
+  "en": "To skip prompts entirely in a custom local configuration, add"
+ },
+ {
+  "id": 97,
+  "en": "Toggle inline bash mode"
+ },
+ {
+  "id": 98,
+  "en": "Toggle side panel"
+ },
+ {
+  "id": 99,
+  "en": "Toolbar Theme Contrast: Fixed an issue where the chat toggle toolbar icon displayed low contrast in dark workbench themes."
+ },
+ {
+  "id": 100,
+  "en": "Track waiting and active workers directly inside SSH, tmux, or cloud shells."
+ },
+ {
+  "id": 101,
+  "en": "Translating a decades-old Fortran scientific codebase to Rust with full verification using Gemini 4 Argon in Google Antigravity."
+ },
+ {
+  "id": 102,
+  "en": "Trusted, isolated spaces only"
+ },
+ {
+  "id": 103,
+  "en": "Try a"
+ },
+ {
+  "id": 104,
+  "en": "Try a bold visual experiment and roll it back cleanly."
+ },
+ {
+  "id": 105,
+  "en": "Try capturing a skill right after a task you want to repeat:"
+ },
+ {
+  "id": 106,
+  "en": "Try the Antigravity App UI simulator."
+ },
+ {
+  "id": 107,
+  "en": "Try these workflows end to end in the Antigravity App or CLI."
+ },
+ {
+  "id": 108,
+  "en": "Turn fixes into rules or skills"
+ },
+ {
+  "id": 109,
+  "en": "Turning on Remote Control in the Antigravity CLI and continuing in a browser."
+ },
+ {
+  "id": 110,
+  "en": "Turns off the sandbox and skips most approval prompts; explicit"
+ },
+ {
+  "id": 111,
+  "en": "Type your instruction in the message box, confirm your model (such as"
+ },
+ {
+  "id": 112,
+  "en": "Typed response streaming"
+ },
+ {
+  "id": 113,
+  "en": "Ultra"
+ },
+ {
+  "id": 114,
+  "en": "Unapproved actions"
+ },
+ {
+  "id": 115,
+  "en": "Unseen turn failure (clears on your next keypress), settings file error, or sign-in failure (remains until resolved)."
+ },
+ {
+  "id": 116,
+  "en": "Until Antigravity verifies the goal is done"
+ },
+ {
+  "id": 117,
+  "en": "Updated Marketplace plugin upgrades to keep installed plugins enabled automatically when their hooks, MCP variables, and sidecar permissions have not changed, and only pause for review when new permissions are declared."
+ },
+ {
+  "id": 118,
+  "en": "Updated plugin entries in the sidebar to appear inline under the Plugins item with a hover collapse toggle beside its options menu."
+ },
+ {
+  "id": 119,
+  "en": "Upgrading from an earlier ACP extension release?"
+ },
+ {
+  "id": 120,
+  "en": "Usage Indicators"
+ },
+ {
+  "id": 121,
+  "en": "Usage Indicators ("
+ },
+ {
+  "id": 122,
+  "en": "Use a clean Python 3.11+ environment"
+ },
+ {
+  "id": 123,
+  "en": "Use built-in"
+ },
+ {
+  "id": 124,
+  "en": "Uses"
+ },
+ {
+  "id": 125,
+  "en": "Uses your computer’s browser setup."
+ },
+ {
+  "id": 126,
+  "en": "Using JetBrains IDEs, Android Studio, or Zed?"
+ },
+ {
+  "id": 127,
+  "en": "VS Code extension"
+ },
+ {
+  "id": 128,
+  "en": "Vasara external documentation"
+ },
+ {
+  "id": 129,
+  "en": "Verify and launch the studio locally:"
+ },
+ {
+  "id": 130,
+  "en": "View all in Marketplace"
+ },
+ {
+  "id": 131,
+  "en": "View release 2.40.0"
+ },
+ {
+  "id": 132,
+  "en": "View your awake computer from any browser."
+ },
+ {
+  "id": 133,
+  "en": "Violations may result in suspension of your Antigravity access with an appeal path for re-enablement, and have no impact on your broader Google account."
+ },
+ {
+  "id": 134,
+  "en": "Visual Studio Code showing green inline edit previews in src/format.js on the left beside the Google Antigravity extension side panel explaining the changes on the right"
+ },
+ {
+  "id": 135,
+  "en": "Visual review panel (MCP App)."
+ },
+ {
+  "id": 136,
+  "en": "Voice capture"
+ },
+ {
+  "id": 137,
+  "en": "Voice dictation / live call"
+ },
+ {
+  "id": 138,
+  "en": "Vs. one fast model:"
+ },
+ {
+  "id": 139,
+  "en": "Vs. one top model:"
+ },
+ {
+  "id": 140,
+  "en": "Waiting on tool approval, a clarifying question, sign-in, workspace trust, or plan review."
+ },
+ {
+  "id": 141,
+  "en": "Wales authority. A Res Ipsa account is required."
+ },
+ {
+  "id": 142,
+  "en": "Want guided help writing your own? Run"
+ },
+ {
+  "id": 143,
+  "en": "Want to publish a plugin for other Antigravity users? Follow the"
+ },
+ {
+  "id": 144,
+  "en": "Warm Lantern"
+ },
+ {
+  "id": 145,
+  "en": "Watch file reads, git history checks, and test runs execute chronologically inside your terminal."
+ },
+ {
+  "id": 146,
+  "en": "Watching events or custom schedules."
+ },
+ {
+  "id": 147,
+  "en": "Way to extend"
+ },
+ {
+  "id": 148,
+  "en": "Ways to extend Antigravity"
+ },
+ {
+  "id": 149,
+  "en": "Web application (antigravity.google.com)"
+ },
+ {
+  "id": 150,
+  "en": "Web workspace rail"
+ },
+ {
+  "id": 151,
+  "en": "What Antigravity builds"
+ },
+ {
+  "id": 152,
+  "en": "What carries over when you switch"
+ },
+ {
+  "id": 153,
+  "en": "What it does in plain English"
+ },
+ {
+  "id": 154,
+  "en": "What stays CLI-only:"
+ },
+ {
+  "id": 155,
+  "en": "What to check"
+ },
+ {
+  "id": 156,
+  "en": "What’s shared:"
+ },
+ {
+  "id": 157,
+  "en": "When Iteration 2 overpowers your poster, roll straight back to clean\nIteration 1 so the rejected visual edit leaves both your files and active\ncontext:"
+ },
+ {
+  "id": 158,
+  "en": "When signed in with a personal Google Account, you can enable an opt-in live\nusage indicator in the conversation composer to monitor context window usage and\nmodel quota without leaving your conversation:"
+ },
+ {
+  "id": 159,
+  "en": "When to reach for it"
+ },
+ {
+  "id": 160,
+  "en": "When your editor starts an ACP session without cached credentials (including after upgrading from an earlier ACP extension release), requests return"
+ },
+ {
+  "id": 161,
+  "en": "Where you type vs. where the work runs"
+ },
+ {
+  "id": 162,
+  "en": "Which one should you pick?"
+ },
+ {
+  "id": 163,
+  "en": "While you chat"
+ },
+ {
+  "id": 164,
+  "en": "Who can use it"
+ },
+ {
+  "id": 165,
+  "en": "Why /rewind and /copy fit this build"
+ },
+ {
+  "id": 166,
+  "en": "Why choose Google Antigravity"
+ },
+ {
+  "id": 167,
+  "en": "Why it fits"
+ },
+ {
+  "id": 168,
+  "en": "Will you be watching while it runs?"
+ },
+ {
+  "id": 169,
+  "en": "Windows Terminal"
+ },
+ {
+  "id": 170,
+  "en": "Without writing a custom script, you can opt in to live usage indicators around the prompt using the"
+ },
+ {
+  "id": 171,
+  "en": "Work"
+ },
+ {
+  "id": 172,
+  "en": "Work in a terminal, use remote servers, or automate steps in scripts"
+ },
+ {
+  "id": 173,
+  "en": "Work until verified done"
+ },
+ {
+  "id": 174,
+  "en": "Work when your files or device are somewhere else."
+ },
+ {
+  "id": 175,
+  "en": "Work with local Obsidian vaults using the Obsidian CLI and skills for Markdown, Bases, Canvas, Sync and Publish, web extraction, and templates."
+ },
+ {
+  "id": 176,
+  "en": "Work with molecules, properties, and cheminformatics workflows powered by RDKit, ChEMBL, PubChem, and interactive molecular viewers."
+ },
+ {
+  "id": 177,
+  "en": "Working remotely"
+ },
+ {
+  "id": 178,
+  "en": "Working remotely Antigravity App Learn"
+ },
+ {
+  "id": 179,
+  "en": "Working remotely | Google Antigravity Docs"
+ },
+ {
+  "id": 180,
+  "en": "Workspace bookmarks"
+ },
+ {
+  "id": 181,
+  "en": "Workspace navigation"
+ },
+ {
+  "id": 182,
+  "en": "Writing checklist (skill)."
+ },
+ {
+  "id": 183,
+  "en": "Xcode Intelligence"
+ },
+ {
+  "id": 184,
+  "en": "You can install Antigravity directly from the ACP Registry without manual CLI configuration—see the dedicated editor guides under"
+ },
+ {
+  "id": 185,
+  "en": "You describe the steps in plain English, and Antigravity writes and runs a short\nPython script (using its built-in Python, so you don’t need to install Python or\nwrite code). The script runs agents in parallel or one stage at a time, collects\na consistent answer from each one (such as a one-line pass/fail note per file),\nand summarizes the results in your main chat. Unlike"
+ },
+ {
+  "id": 186,
+  "en": "You don’t need to write skills by hand. Walk Antigravity through a task once, or\ncorrect a mistake along the way, and run"
+ },
+ {
+  "id": 187,
+  "en": "You live in the terminal, work over SSH, or want single-command\nruns in scripts. Go deeper in"
+ },
+ {
+  "id": 188,
+  "en": "You want a visual workspace for writing, research, coding, or\nrunning parallel tasks. Go deeper in"
+ },
+ {
+  "id": 189,
+  "en": "Your code sets its own instructions,\ntools, permissions, and API key (or local model), with optional reuse of\nshared skills."
+ },
+ {
+  "id": 190,
+  "en": "Your computer’s files, unsaved edits, and local tools."
+ },
+ {
+  "id": 191,
+  "en": "Your own software calls the assistant, enforces approval rules in\ncode, or runs offline. Go deeper in"
+ },
+ {
+  "id": 192,
+  "en": "Your sign-in carries across the App, CLI, and IDE\nextensions. All three also read the same project instructions and\ncustomization folders ("
+ },
+ {
+  "id": 193,
+  "en": "Your tailored layer-swap prompt is now on your clipboard, ready to paste\nstraight into the studio’s"
+ },
+ {
+  "id": 194,
+  "en": "You’re actively editing or debugging and want help right beside\nyour code. Go deeper in"
+ },
+ {
+  "id": 195,
+  "en": "Zed now runs on the Antigravity CLI ACP server ("
+ },
+ {
+  "id": 196,
+  "en": "Zero-key bundled sample and unit tests"
+ },
+ {
+  "id": 197,
+  "en": "a concrete check, like a test or checklist."
+ },
+ {
+  "id": 198,
+  "en": "accounts."
+ },
+ {
+  "id": 199,
+  "en": "across all plans (Free, Google AI Plus,\nGoogle AI Pro, Google AI Ultra, and Gemini Enterprise) or"
+ },
+ {
+  "id": 200,
+  "en": "add chat and inline edit previews to\nVisual Studio Code, Visual Studio, JetBrains IDEs, Zed, Xcode, Eclipse, and\nAndroid Studio (Gemini Enterprise preview). Other code editors can also connect\nthrough the open"
+ },
+ {
+  "id": 201,
+  "en": "again whenever you catch a new edge case."
+ },
+ {
+  "id": 202,
+  "en": "again. Instead of\ncreating a duplicate file,"
+ },
+ {
+  "id": 203,
+  "en": "agent in the Zed editor:"
+ },
+ {
+  "id": 204,
+  "en": "agent pattern"
+ },
+ {
+  "id": 205,
+  "en": "agy"
+ },
+ {
+  "id": 206,
+  "en": "alias, pass"
+ },
+ {
+  "id": 207,
+  "en": "alongside quota, or"
+ },
+ {
+  "id": 208,
+  "en": "also asks before file edits)."
+ },
+ {
+  "id": 209,
+  "en": "and Antigravity CLI share the same cached credentials. Existing conversations are imported automatically when you reopen them."
+ },
+ {
+  "id": 210,
+  "en": "and Google Cloud governance:"
+ },
+ {
+  "id": 211,
+  "en": "and an"
+ },
+ {
+  "id": 212,
+  "en": "and connected local desktop App or CLI machines via"
+ },
+ {
+  "id": 213,
+  "en": "and expand"
+ },
+ {
+  "id": 214,
+  "en": "and sign\nin. Personal accounts can switch layouts in"
+ },
+ {
+  "id": 215,
+  "en": "and terminal"
+ },
+ {
+  "id": 216,
+  "en": "and your connected local machines. On mobile devices, you can also install the web app to your home screen for push notifications."
+ },
+ {
+  "id": 217,
+  "en": "answer straight to your\nsystem clipboard as raw Markdown."
+ },
+ {
+  "id": 218,
+  "en": "are omitted when a custom"
+ },
+ {
+  "id": 219,
+  "en": "are specialist roles with their own\ninstructions and allowed tools\n("
+ },
+ {
+  "id": 220,
+  "en": "are three\nfront doors to the"
+ },
+ {
+  "id": 221,
+  "en": "as\nseparate steps. Start with"
+ },
+ {
+  "id": 222,
+  "en": "astronomy"
+ },
+ {
+  "id": 223,
+  "en": "at any time under"
+ },
+ {
+  "id": 224,
+  "en": "at edits in the same file; use"
+ },
+ {
+  "id": 225,
+  "en": "at the prompt, approve the generated script if\nprompted, and press"
+ },
+ {
+  "id": 226,
+  "en": "at the prompt. See"
+ },
+ {
+  "id": 227,
+  "en": "automatically, with no local Antigravity CLI install required. Jump straight to"
+ },
+ {
+  "id": 228,
+  "en": "automatically. Add flags after"
+ },
+ {
+  "id": 229,
+  "en": "automatically. Complete these steps only if you are configuring another ACP client or overriding"
+ },
+ {
+  "id": 230,
+  "en": "automatically. Use the custom agent configurations below if you want to run a local"
+ },
+ {
+  "id": 231,
+  "en": "before\nlaunching if you want live Nano Banana 3 splits and layer edits)."
+ },
+ {
+  "id": 232,
+  "en": "before adding extra\nhelpers."
+ },
+ {
+  "id": 233,
+  "en": "before installing the nightly packages,\nto avoid package collisions."
+ },
+ {
+  "id": 234,
+  "en": "before saving anything."
+ },
+ {
+  "id": 235,
+  "en": "before scripting, and check error output\nfor blocked actions ("
+ },
+ {
+  "id": 236,
+  "en": "before vision support was added, run"
+ },
+ {
+  "id": 237,
+  "en": "binary directly or customize"
+ },
+ {
+  "id": 238,
+  "en": "binary instead, JetBrains IDEs (IntelliJ IDEA, PyCharm, GoLand, WebStorm, and others) run custom ACP agents in the"
+ },
+ {
+  "id": 239,
+  "en": "binary instead, add Antigravity as a custom agent server in your Zed"
+ },
+ {
+  "id": 240,
+  "en": "binary manually instead:"
+ },
+ {
+  "id": 241,
+  "en": "blocks edits to\narchived folders, and a"
+ },
+ {
+  "id": 242,
+  "en": "bouncemarket"
+ },
+ {
+  "id": 243,
+  "en": "box."
+ },
+ {
+  "id": 244,
+  "en": "builds a one-off chart,\ndiagram, or prototype for a single chat in the Antigravity App, with no MCP\nconnection."
+ },
+ {
+  "id": 245,
+  "en": "calls the assistant\nbehind the scenes instead of you chatting directly."
+ },
+ {
+  "id": 246,
+  "en": "can attach to Chrome on the server)."
+ },
+ {
+  "id": 247,
+  "en": "capacity. If the conversation was compacted\nsince the last response, the popover notes that token counts will refresh\nafter the next response."
+ },
+ {
+  "id": 248,
+  "en": "card."
+ },
+ {
+  "id": 249,
+  "en": "catalysis"
+ },
+ {
+  "id": 250,
+  "en": "chat and open the printed link in your\nbrowser ("
+ },
+ {
+  "id": 251,
+  "en": "checked to roll both your chat history and workspace\nfiles back to clean Iteration 1 (or uncheck"
+ },
+ {
+  "id": 252,
+  "en": "checkpoint (supporting text, vision, and MTP) and require the LiteRT-LM nightly\nbuilds on Python 3.11 or later."
+ },
+ {
+  "id": 253,
+  "en": "checkpoint from the"
+ },
+ {
+  "id": 254,
+  "en": "checkpoint."
+ },
+ {
+  "id": 255,
+  "en": "checkpoint:"
+ },
+ {
+  "id": 256,
+  "en": "checks the result."
+ },
+ {
+  "id": 257,
+  "en": "checks."
+ },
+ {
+  "id": 258,
+  "en": "cheminformatics"
+ },
+ {
+  "id": 259,
+  "en": "choose"
+ },
+ {
+  "id": 260,
+  "en": "clients) use the same hook locations and execution model; see"
+ },
+ {
+  "id": 261,
+  "en": "clients). Every sensitive operation the agent performs is represented as a"
+ },
+ {
+  "id": 262,
+  "en": "climate modeling"
+ },
+ {
+  "id": 263,
+  "en": "cloud sessions require a personal Google Account on"
+ },
+ {
+  "id": 264,
+  "en": "command is configured."
+ },
+ {
+  "id": 265,
+  "en": "command replaces\nthe built-in status line unless"
+ },
+ {
+  "id": 266,
+  "en": "command replaces it, unless you set"
+ },
+ {
+  "id": 267,
+  "en": "comment viewer"
+ },
+ {
+  "id": 268,
+  "en": "connects to any local Antigravity App or CLI session."
+ },
+ {
+  "id": 269,
+  "en": "context and quota indicator"
+ },
+ {
+  "id": 270,
+  "en": "conversation, or click"
+ },
+ {
+  "id": 271,
+  "en": "copies the latest"
+ },
+ {
+  "id": 272,
+  "en": "coverage\nlets Antigravity verify API request builders, layer extraction, HTML-escaped\ncard export, and local routing immediately before you spend any API calls."
+ },
+ {
+  "id": 273,
+  "en": "coverage before spending API\ncalls."
+ },
+ {
+  "id": 274,
+  "en": "coverage."
+ },
+ {
+  "id": 275,
+  "en": "covers\neveryday safety habits. Once you’ve picked a"
+ },
+ {
+  "id": 276,
+  "en": "credentials (Enterprise support is available across IDE extensions—VS Code, Visual Studio, JetBrains, Android Studio, Zed, Xcode, and Eclipse) when prompted in the Antigravity panel or settings."
+ },
+ {
+  "id": 277,
+  "en": "credentials."
+ },
+ {
+  "id": 278,
+  "en": "credentials. For editor-specific setup and enterprise sign-in steps, see"
+ },
+ {
+  "id": 279,
+  "en": "crowded chat memory"
+ },
+ {
+  "id": 280,
+  "en": "current\nchat"
+ },
+ {
+  "id": 281,
+  "en": "custom\nrules always win ("
+ },
+ {
+  "id": 282,
+  "en": "custom agent"
+ },
+ {
+  "id": 283,
+  "en": "depth vs. breadth. Pick"
+ },
+ {
+  "id": 284,
+  "en": "directly into your isolated cloud workspace:"
+ },
+ {
+  "id": 285,
+  "en": "directly), so extra skills don’t slow things down or clutter the\nchat."
+ },
+ {
+  "id": 286,
+  "en": "directly, ask Antigravity in your conversation to\nrestart the studio on another port, or run"
+ },
+ {
+  "id": 287,
+  "en": "directly—to run the agent in their own chat panel. Available features depend on the editor."
+ },
+ {
+  "id": 288,
+  "en": "disconnects). For an always-on computer, run"
+ },
+ {
+  "id": 289,
+  "en": "drug discovery"
+ },
+ {
+  "id": 290,
+  "en": "during an open chat, or trigger"
+ },
+ {
+  "id": 291,
+  "en": "electrical CAD, PCB layout, FEA, CFD, thermal, and circuit simulation with an interactive 3D STEP/STL/GLB viewer."
+ },
+ {
+  "id": 292,
+  "en": "end to end in a hands-on build guide."
+ },
+ {
+  "id": 293,
+  "en": "environment). New automations start under"
+ },
+ {
+  "id": 294,
+  "en": "example"
+ },
+ {
+  "id": 295,
+  "en": "example MCP walkthrough"
+ },
+ {
+  "id": 296,
+  "en": "example plugin layout"
+ },
+ {
+  "id": 297,
+  "en": "example prompts"
+ },
+ {
+  "id": 298,
+  "en": "example sidecar config"
+ },
+ {
+  "id": 299,
+  "en": "explicitly as shown\nabove (or choose a separate local alias) so you don’t reuse the GPU-only\ncheckpoint."
+ },
+ {
+  "id": 300,
+  "en": "fans all four transparent poster layers apart\nin 3D space, and"
+ },
+ {
+  "id": 301,
+  "en": "field of the JSON payload on"
+ },
+ {
+  "id": 302,
+  "en": "file (for example,"
+ },
+ {
+  "id": 303,
+  "en": "files are not used by the Antigravity agent’s built-in tools. Use"
+ },
+ {
+  "id": 304,
+  "en": "files are rejected instead of partially loaded."
+ },
+ {
+  "id": 305,
+  "en": "files, or"
+ },
+ {
+  "id": 306,
+  "en": "first when you just need repeatable steps. Antigravity only\nreads a skill’s short summary until your prompt matches it (or you run"
+ },
+ {
+  "id": 307,
+  "en": "fixed script vs. peer collaboration. Pick"
+ },
+ {
+  "id": 308,
+  "en": "flags"
+ },
+ {
+  "id": 309,
+  "en": "flags with a local Antigravity CLI install:"
+ },
+ {
+  "id": 310,
+  "en": "flips back to the flat poster"
+ },
+ {
+  "id": 311,
+  "en": "flips that around:"
+ },
+ {
+  "id": 312,
+  "en": "folder using Finder, File Explorer, or\nthe folder picker, then open it as a new project in the"
+ },
+ {
+  "id": 313,
+  "en": "for\nmulti-agent work."
+ },
+ {
+  "id": 314,
+  "en": "for\noptions."
+ },
+ {
+  "id": 315,
+  "en": "for\nshortcuts and saving scripts."
+ },
+ {
+  "id": 316,
+  "en": "for ADC). In Xcode, select"
+ },
+ {
+  "id": 317,
+  "en": "for Google-maintained picks."
+ },
+ {
+  "id": 318,
+  "en": "for IDE extensions."
+ },
+ {
+  "id": 319,
+  "en": "for a personal Google Account)."
+ },
+ {
+  "id": 320,
+  "en": "for a timer inside your"
+ },
+ {
+  "id": 321,
+  "en": "for approval\nshortcuts."
+ },
+ {
+  "id": 322,
+  "en": "for custom event-driven background code. Check"
+ },
+ {
+  "id": 323,
+  "en": "for details or"
+ },
+ {
+  "id": 324,
+  "en": "for diagrams,\nside-by-side tie-breakers, and walkthroughs:"
+ },
+ {
+  "id": 325,
+  "en": "for everyday writing or quick edits where there’s no test to\nrun."
+ },
+ {
+  "id": 326,
+  "en": "for faster decode and optional Multi-Token Prediction (MTP) speculative\ndecoding."
+ },
+ {
+  "id": 327,
+  "en": "for folder paths\nand"
+ },
+ {
+  "id": 328,
+  "en": "for full benchmarks."
+ },
+ {
+  "id": 329,
+  "en": "for how permissions work across surfaces."
+ },
+ {
+  "id": 330,
+  "en": "for limits and\nplugins."
+ },
+ {
+  "id": 331,
+  "en": "for model options and saving\nreusable scripts."
+ },
+ {
+  "id": 332,
+  "en": "for one run, or edit\nrules with"
+ },
+ {
+  "id": 333,
+  "en": "for output formats and scripting\noptions."
+ },
+ {
+  "id": 334,
+  "en": "for plan rules, or"
+ },
+ {
+  "id": 335,
+  "en": "for repeatable steps or running the same check across many\nitems without agents messaging each other; pick"
+ },
+ {
+  "id": 336,
+  "en": "for setup help."
+ },
+ {
+  "id": 337,
+  "en": "for setup."
+ },
+ {
+  "id": 338,
+  "en": "for shortcuts\nand options."
+ },
+ {
+  "id": 339,
+  "en": "for shortcuts."
+ },
+ {
+  "id": 340,
+  "en": "for sign-in and mic tips."
+ },
+ {
+  "id": 341,
+  "en": "for standard GPU and vision workflows, or see"
+ },
+ {
+  "id": 342,
+  "en": "for startup errors. For custom local CLI configs, run"
+ },
+ {
+  "id": 343,
+  "en": "for steady multi-file\nwork in one chat; pick"
+ },
+ {
+  "id": 344,
+  "en": "for the full\nstate mapping."
+ },
+ {
+  "id": 345,
+  "en": "for the unified"
+ },
+ {
+  "id": 346,
+  "en": "for troubleshooting."
+ },
+ {
+  "id": 347,
+  "en": "for versions and unsupported\ncommands."
+ },
+ {
+  "id": 348,
+  "en": "for your plan’s models, or\nchange them in"
+ },
+ {
+  "id": 349,
+  "en": "from\nthe terminal."
+ },
+ {
+  "id": 350,
+  "en": "from Google AI Studio (with API billing enabled) if you want live"
+ }
+]

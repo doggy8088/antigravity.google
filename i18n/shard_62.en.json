@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "Content of the most recent step with"
+ },
+ {
+  "id": 2,
+  "en": "Contents"
+ },
+ {
+  "id": 3,
+  "en": "Context compaction ("
+ },
+ {
+  "id": 4,
+  "en": "Context compaction token ceiling ("
+ },
+ {
+  "id": 5,
+  "en": "Context manager that enters a"
+ },
+ {
+  "id": 6,
+  "en": "Context-aware codebase indexing"
+ },
+ {
+  "id": 7,
+  "en": "Context-aware data lineage"
+ },
+ {
+  "id": 8,
+  "en": "Continue execution at idle ("
+ },
+ {
+  "id": 9,
+  "en": "Continue execution at idle (@hooks.stop)"
+ },
+ {
+  "id": 10,
+  "en": "Continue with the"
+ },
+ {
+  "id": 11,
+  "en": "Continue your most recent remote conversation"
+ },
+ {
+  "id": 12,
+  "en": "Continuing automations, account privacy toggle, and context quota indicator"
+ },
+ {
+  "id": 13,
+  "en": "Continuous test verification"
+ },
+ {
+  "id": 14,
+  "en": "Contributors to the DuoDiscover research, TPU kernel, Borg scheduling, and Teamwork integration work featured in this post include Mike Heddes, Nanyun (Violet) Peng, Chun-Liang Li, Vahab Mirrokni, Burak Gokturk, Parthasarathy Ranganathan, Tomas Pfister, Shubham Agarwal, Akshat Gupta, Dilara Soylu, Rui Meng, Patrick Tser Jern Kon, Zhenwen Liang, Jiefeng Chen, Mert Cemri, Shu Liu, Abe Gonzalez, Akanksha Jain, Bhavana Dalvi Mishra, Linfeng Song, Vilobh Meshram, Xiangru Tang, Jinsung Yoon, Aditya Parameswaran, Ion Stoica, Song Zuo, Yuan Deng, Vishnu Veeramachaneni, Guangxiang Du, Jacob Platin, Qiliang Cui, Patrick Heisel, Yinan Li, and Jordan Firnbach."
+ },
+ {
+  "id": 15,
+  "en": "Control interaction style with"
+ },
+ {
+  "id": 16,
+  "en": "Control interaction style with AgentBehavior"
+ },
+ {
+  "id": 17,
+  "en": "Control large MCP output spillover ("
+ },
+ {
+  "id": 18,
+  "en": "Control large MCP output spillover (mcp_max_output_bytes)"
+ },
+ {
+  "id": 19,
+  "en": "Control reconnection with"
+ },
+ {
+  "id": 20,
+  "en": "Control reconnection with SessionContinuationMode"
+ },
+ {
+  "id": 21,
+  "en": "Control tool execution in the Antigravity Python SDK with declarative safety policies, automated safety assessment, interactive approvals, and OS-level command sandboxing."
+ },
+ {
+  "id": 22,
+  "en": "Control tool execution with allow, deny, ask_user, workspace_only, and auto policies plus OS-level command sandboxing."
+ },
+ {
+  "id": 23,
+  "en": "Control which tools an agent can run, require human confirmation for sensitive actions, and confine shell commands with OS-level sandboxing. Use declarative policies for runtime guardrails across built-in tools, custom Python tools,"
+ },
+ {
+  "id": 24,
+  "en": "Controls how the subagent inherits, overrides, or disables skills. When"
+ },
+ {
+  "id": 25,
+  "en": "Controls visible built-in tools ("
+ },
+ {
+  "id": 26,
+  "en": "Conversation (google.antigravity.conversation.conversation)"
+ },
+ {
+  "id": 27,
+  "en": "Conversation Scrolling: Fixed the conversation bouncing back down when scrolling up past the start of a long agent response."
+ },
+ {
+  "id": 28,
+  "en": "Conversation methods and properties"
+ },
+ {
+  "id": 29,
+  "en": "Converts"
+ },
+ {
+  "id": 30,
+  "en": "Coordinates the fleet without ever editing source files itself. It deduplicates redundant searches, briefs workers with fleet discoveries, cross-seeds confirmed wins onto peer branches so workers start from the latest verified best solution rather than the baseline, spawns Combiner workers to merge complementary confirmed gains into a single unified patch, and retires stalled or redundant slots while protecting workers mid-rewrite or mid-evaluation."
+ },
+ {
+  "id": 31,
+  "en": "Coordination"
+ },
+ {
+  "id": 32,
+  "en": "Copies"
+ },
+ {
+  "id": 33,
+  "en": "Copy CLI install command: agy plugin install policymate@antigravity-plugins-partners"
+ },
+ {
+  "id": 34,
+  "en": "Copy logo as SVG"
+ },
+ {
+  "id": 35,
+  "en": "Copy of recorded steps across all turns (up to"
+ },
+ {
+  "id": 36,
+  "en": "Copy: agy plugin install policymate@antigravity-plugins-partners"
+ },
+ {
+  "id": 37,
+  "en": "Core foundations, authentication, and models"
+ },
+ {
+  "id": 38,
+  "en": "Core host scheduler throughput:"
+ },
+ {
+  "id": 39,
+  "en": "Core infrastructure"
+ },
+ {
+  "id": 40,
+  "en": "Core platform engineering"
+ },
+ {
+  "id": 41,
+  "en": "Core software engineering toolset used by"
+ },
+ {
+  "id": 42,
+  "en": "Corporate SSO and BYOID, regional data residency, VPC Service Controls, and Cloud Logging."
+ },
+ {
+  "id": 43,
+  "en": "Covers the full"
+ },
+ {
+  "id": 44,
+  "en": "Crash log and stack-trace analysis"
+ },
+ {
+  "id": 45,
+  "en": "Create a Python 3.10+ virtual environment, install"
+ },
+ {
+  "id": 46,
+  "en": "Create a project named after your current folder"
+ },
+ {
+  "id": 47,
+  "en": "Create and activate a Python 3.10+ virtual environment:"
+ },
+ {
+  "id": 48,
+  "en": "Created when"
+ },
+ {
+  "id": 49,
+  "en": "Creates a brand-new session and fails if a session with the same"
+ },
+ {
+  "id": 50,
+  "en": "Cross-config review verification"
+ },
+ {
+  "id": 51,
+  "en": "Cross-functional workflow automation"
+ },
+ {
+  "id": 52,
+  "en": "Cross-language control software port"
+ },
+ {
+  "id": 53,
+  "en": "Cross-phase spec verification"
+ },
+ {
+  "id": 54,
+  "en": "Cross-repo component documentation"
+ },
+ {
+  "id": 55,
+  "en": "Cross-repo feature flag and code cleanup"
+ },
+ {
+  "id": 56,
+  "en": "Cross-seed wins"
+ },
+ {
+  "id": 57,
+  "en": "Cross-system workflow automation"
+ },
+ {
+  "id": 58,
+  "en": "Cross-tier extension development"
+ },
+ {
+  "id": 59,
+  "en": "Cumulative net tokens (uncached input plus output) reached or exceeded"
+ },
+ {
+  "id": 60,
+  "en": "Cumulative output tokens (candidates plus thoughts) reached or exceeded"
+ },
+ {
+  "id": 61,
+  "en": "Cumulative session ("
+ },
+ {
+  "id": 62,
+  "en": "Cumulative session usage, last-turn delta, and per-trajectory cumulative usage map."
+ },
+ {
+  "id": 63,
+  "en": "Cumulative token usage across all turns in the session."
+ },
+ {
+  "id": 64,
+  "en": "Cumulative token usage keyed by"
+ },
+ {
+  "id": 65,
+  "en": "Current limitations"
+ },
+ {
+  "id": 66,
+  "en": "Cursor"
+ },
+ {
+  "id": 67,
+  "en": "Custom O(N)-memory TPU kernels for sparse GNNs"
+ },
+ {
+  "id": 68,
+  "en": "Custom PoCs and enablement tools"
+ },
+ {
+  "id": 69,
+  "en": "Custom Python callables (sync, async,"
+ },
+ {
+  "id": 70,
+  "en": "Custom Python tool callables or registered tool names exposed to this subagent."
+ },
+ {
+  "id": 71,
+  "en": "Custom Python tools"
+ },
+ {
+  "id": 72,
+  "en": "Custom Python tools can return"
+ },
+ {
+  "id": 73,
+  "en": "Custom Python tools passed to"
+ },
+ {
+  "id": 74,
+  "en": "Custom conversation IDs"
+ },
+ {
+  "id": 75,
+  "en": "Custom data skills and connectors"
+ },
+ {
+  "id": 76,
+  "en": "Custom long-lived triggers ("
+ },
+ {
+  "id": 77,
+  "en": "Custom long-lived triggers (@triggers.trigger)"
+ },
+ {
+  "id": 78,
+  "en": "Custom sync or async Python functions, callables, or"
+ },
+ {
+  "id": 79,
+  "en": "Custom tools can return strings, JSON-serializable primitives, dicts, lists, Pydantic"
+ },
+ {
+  "id": 80,
+  "en": "Custom tools go through the same policy pipeline as built-in tools. The default"
+ },
+ {
+  "id": 81,
+  "en": "Customer communications"
+ },
+ {
+  "id": 82,
+  "en": "Customize system instructions with templated or replacement prompts, select AgentBehavior modes, and invoke slash commands."
+ },
+ {
+  "id": 83,
+  "en": "Customize your agent's identity, system instructions, interaction mode, built-in slash commands, and human-in-the-loop question prompts."
+ },
+ {
+  "id": 84,
+  "en": "Customizing identity and prompt sections with"
+ },
+ {
+  "id": 85,
+  "en": "Daily operations and code reviews"
+ },
+ {
+  "id": 86,
+  "en": "Daily operations, code reviews, and"
+ },
+ {
+  "id": 87,
+  "en": "Daily operations, code reviews, and productivity briefings"
+ },
+ {
+  "id": 88,
+  "en": "Data and evaluation infrastructure"
+ },
+ {
+  "id": 89,
+  "en": "Data and knowledge systems"
+ },
+ {
+  "id": 90,
+  "en": "Data center engineering"
+ },
+ {
+  "id": 91,
+  "en": "Data center scheduling optimization results"
+ },
+ {
+  "id": 92,
+  "en": "Data pipelines and SQL engineering"
+ },
+ {
+  "id": 93,
+  "en": "Data pipelines, analytics, and"
+ },
+ {
+  "id": 94,
+  "en": "Data pipelines, analytics, and SQL engineering"
+ },
+ {
+  "id": 95,
+  "en": "Data platform and analytics"
+ },
+ {
+  "id": 96,
+  "en": "Data, SQL, and analytics"
+ },
+ {
+  "id": 97,
+  "en": "Data-grounded PRDs"
+ },
+ {
+  "id": 98,
+  "en": "Database and mobile client engineering"
+ },
+ {
+  "id": 99,
+  "en": "Database replication lag diagnosis"
+ },
+ {
+  "id": 100,
+  "en": "Dead code and flag cleanup"
+ },
+ {
+  "id": 101,
+  "en": "Deal tracker and briefing automation"
+ },
+ {
+  "id": 102,
+  "en": "Debugging and reliability"
+ },
+ {
+  "id": 103,
+  "en": "Dec 3, 2026"
+ },
+ {
+  "id": 104,
+  "en": "December 1, 2026"
+ },
+ {
+  "id": 105,
+  "en": "December 3, 2026"
+ },
+ {
+  "id": 106,
+  "en": "December 4, 2026"
+ },
+ {
+  "id": 107,
+  "en": "Decision"
+ },
+ {
+  "id": 108,
+  "en": "Declarative subagents"
+ },
+ {
+  "id": 109,
+  "en": "Declarative tool execution policies (nested lists are flattened automatically). Allows standard tools and denies"
+ },
+ {
+  "id": 110,
+  "en": "Declarative tool policies. Nested lists are flattened automatically."
+ },
+ {
+  "id": 111,
+  "en": "Declare in-memory skills ("
+ },
+ {
+  "id": 112,
+  "en": "Declare in-memory skills (InlineSkill)"
+ },
+ {
+  "id": 113,
+  "en": "Decorate a zero-argument"
+ },
+ {
+  "id": 114,
+  "en": "Decorated Python functions ("
+ },
+ {
+  "id": 115,
+  "en": "Decorated Python functions (@workflows.define)"
+ },
+ {
+  "id": 116,
+  "en": "Decorated functions or"
+ },
+ {
+  "id": 117,
+  "en": "Decorator"
+ },
+ {
+  "id": 118,
+  "en": "Decorator-based registration for session, turn, built-in/custom/subagent tool, compaction, and interaction hooks with detailed step and event payload logging."
+ },
+ {
+  "id": 119,
+  "en": "Dedup targets"
+ },
+ {
+  "id": 120,
+  "en": "Deep multi-repo context"
+ },
+ {
+  "id": 121,
+  "en": "Deep multi-step planning, debugging, and"
+ },
+ {
+  "id": 122,
+  "en": "Deep-dive examples ("
+ },
+ {
+  "id": 123,
+  "en": "Deep-dive examples (examples/deep_dives/)"
+ },
+ {
+  "id": 124,
+  "en": "DeepSeek-V4 TPU Kernel Speedups with Teamwork"
+ },
+ {
+  "id": 125,
+  "en": "Default API key for the Gemini Developer API when"
+ },
+ {
+  "id": 126,
+  "en": "Default Google Cloud project ID for Standard Mode (ignored when"
+ },
+ {
+  "id": 127,
+  "en": "Default Google Cloud region for Standard Mode (ignored when"
+ },
+ {
+  "id": 128,
+  "en": "Default image generation model on"
+ },
+ {
+  "id": 129,
+  "en": "Default model ID"
+ },
+ {
+  "id": 130,
+  "en": "Default models and merge precedence"
+ },
+ {
+  "id": 131,
+  "en": "Default on local agent configs. Allows all tools with"
+ },
+ {
+  "id": 132,
+  "en": "Default scaffolding"
+ },
+ {
+  "id": 133,
+  "en": "Default security posture"
+ },
+ {
+  "id": 134,
+  "en": "Default status"
+ },
+ {
+  "id": 135,
+  "en": "Default text + image targets"
+ },
+ {
+  "id": 136,
+  "en": "Default text generation model on"
+ },
+ {
+  "id": 137,
+  "en": "Default value indicating normal turn completion without a budget or quota halt."
+ },
+ {
+  "id": 138,
+  "en": "Default-enabled ("
+ },
+ {
+  "id": 139,
+  "en": "Defaults per missing"
+ },
+ {
+  "id": 140,
+  "en": "Define global or workspace-specific skills, MCPs, and JSON hooks to encourage custom agent behavior."
+ },
+ {
+  "id": 141,
+  "en": "Define purpose-built subagents with"
+ },
+ {
+  "id": 142,
+  "en": "Define the skill metadata and step-by-step instructions in"
+ },
+ {
+  "id": 143,
+  "en": "Defined in"
+ },
+ {
+  "id": 144,
+  "en": "Definition / Fields"
+ },
+ {
+  "id": 145,
+  "en": "Delegate focused subtasks to child agents that run in their own context windows and return distilled results to the parent agent. You can rely on built-in dynamic self-delegation, register static specialist subagents with"
+ },
+ {
+  "id": 146,
+  "en": "Delegate subtasks with dynamic self-cloning or static SubagentConfig definitions with isolated tools, models, and skills."
+ },
+ {
+  "id": 147,
+  "en": "Delegate work to dynamic self-cloning or static specialist subagents with scoped tools, model overrides, skill isolation, and nested hierarchies in the Antigravity SDK."
+ },
+ {
+  "id": 148,
+  "en": "Delegates to"
+ },
+ {
+  "id": 149,
+  "en": "Deliverables from the agent that communicate its progress with you."
+ },
+ {
+  "id": 150,
+  "en": "Delivered to"
+ },
+ {
+  "id": 151,
+  "en": "Demonstrates"
+ },
+ {
+  "id": 152,
+  "en": "Deny-by-default rules,"
+ },
+ {
+  "id": 153,
+  "en": "Dependency-ordered PR stacks"
+ },
+ {
+  "id": 154,
+  "en": "Derives"
+ },
+ {
+  "id": 155,
+  "en": "Design and UX"
+ },
+ {
+  "id": 156,
+  "en": "Design document technical review"
+ },
+ {
+  "id": 157,
+  "en": "Designing and tuning microarchitectural components such as data prefetchers, branch predictors, or cache policies on cycle-level simulators across large workload trace suites."
+ },
+ {
+  "id": 158,
+  "en": "Deterministic multi-agent workflows with"
+ },
+ {
+  "id": 159,
+  "en": "Developer and engineering"
+ },
+ {
+  "id": 160,
+  "en": "Developer onboarding and architecture"
+ },
+ {
+  "id": 161,
+  "en": "Developer onboarding, architecture, and"
+ },
+ {
+  "id": 162,
+  "en": "Developer onboarding, architecture, and knowledge transfer"
+ },
+ {
+  "id": 163,
+  "en": "Developer platforms and ecosystems"
+ },
+ {
+  "id": 164,
+  "en": "Developer tooling and platforms"
+ },
+ {
+  "id": 165,
+  "en": "Developer use cases"
+ },
+ {
+  "id": 166,
+  "en": "Diagnostic stack and benchmark suite"
+ },
+ {
+  "id": 167,
+  "en": "Dictionary of JSON-serializable runtime arguments passed through"
+ },
+ {
+  "id": 168,
+  "en": "Diff Review: Fixed an issue where rejecting suggested edits could fail to revert changes in the editor."
+ },
+ {
+  "id": 169,
+  "en": "Direct constructor"
+ },
+ {
+  "id": 170,
+  "en": "Direct schema and dry-run verification"
+ },
+ {
+  "id": 171,
+  "en": "Direct tool calls and"
+ },
+ {
+  "id": 172,
+  "en": "Direct tool calls and ToolError handling"
+ },
+ {
+  "id": 173,
+  "en": "Directories containing"
+ },
+ {
+  "id": 174,
+  "en": "Directory for persisted session trajectories (auto-creates a temporary"
+ },
+ {
+  "id": 175,
+  "en": "Directory used to persist conversation trajectories across runs. When"
+ },
+ {
+  "id": 176,
+  "en": "Directory-scoped code pre-reviews"
+ },
+ {
+  "id": 177,
+  "en": "Directory-scoped rules and skills"
+ },
+ {
+  "id": 178,
+  "en": "Disable an MCP server (including plugin-provided servers) without deleting its entry."
+ },
+ {
+  "id": 179,
+  "en": "Disable subagent delegation"
+ },
+ {
+  "id": 180,
+  "en": "Disabled (deprecated)"
+ },
+ {
+  "id": 181,
+  "en": "Disabled (opt-in)"
+ },
+ {
+  "id": 182,
+  "en": "Distinct section titles help organize domain rules, output conventions, and\nguidance for specific"
+ },
+ {
+  "id": 183,
+  "en": "Distributed analytics infrastructure"
+ },
+ {
+  "id": 184,
+  "en": "Distributed batch systems"
+ },
+ {
+  "id": 185,
+  "en": "Distributed cloud infrastructure"
+ },
+ {
+  "id": 186,
+  "en": "Distributed cloud platform"
+ },
+ {
+  "id": 187,
+  "en": "Distributed databases"
+ },
+ {
+  "id": 188,
+  "en": "Distributed databases and storage"
+ },
+ {
+  "id": 189,
+  "en": "Distributed services and reliability"
+ },
+ {
+  "id": 190,
+  "en": "Diverse regions"
+ },
+ {
+  "id": 191,
+  "en": "Do not point"
+ },
+ {
+  "id": 192,
+  "en": "Do not point LocalOpenAIAgentConfig at litert-lm serve"
+ },
+ {
+  "id": 193,
+  "en": "Documentation updates and PR validation"
+ },
+ {
+  "id": 194,
+  "en": "Don’t hardcode secrets, API keys, or tokens in"
+ },
+ {
+  "id": 195,
+  "en": "Download Icon - full color (PNG)"
+ },
+ {
+  "id": 196,
+  "en": "Download Icon - full color (SVG)"
+ },
+ {
+  "id": 197,
+  "en": "Download Icon - one color (PNG)"
+ },
+ {
+  "id": 198,
+  "en": "Download Icon - one color (SVG)"
+ },
+ {
+  "id": 199,
+  "en": "Download Icon - white (PNG)"
+ },
+ {
+  "id": 200,
+  "en": "Download Icon - white (SVG)"
+ },
+ {
+  "id": 201,
+  "en": "Download Lockup - full color (PNG)"
+ },
+ {
+  "id": 202,
+  "en": "Download Lockup - full color (SVG)"
+ },
+ {
+  "id": 203,
+  "en": "Download Lockup - full color reverse (PNG)"
+ },
+ {
+  "id": 204,
+  "en": "Download Lockup - full color reverse (SVG)"
+ },
+ {
+  "id": 205,
+  "en": "Download Logs for Support"
+ },
+ {
+  "id": 206,
+  "en": "Download Logs for Support, chat link detection, Ctrl+Enter send option, subagent grouping, and conversation scrolling fixes"
+ },
+ {
+  "id": 207,
+  "en": "Download Logs for Support: Added an"
+ },
+ {
+  "id": 208,
+  "en": "Download Wordmark - full color white text (PNG)"
+ },
+ {
+  "id": 209,
+  "en": "Download Wordmark - full color white text (SVG)"
+ },
+ {
+  "id": 210,
+  "en": "Download app"
+ },
+ {
+  "id": 211,
+  "en": "Drains the stream (re-raising any stream error) and returns the parsed root-turn"
+ },
+ {
+  "id": 212,
+  "en": "Drains the stream and returns all buffered items."
+ },
+ {
+  "id": 213,
+  "en": "Drains the stream and returns concatenated response text."
+ },
+ {
+  "id": 214,
+  "en": "Drains the stream and returns every chunk yielded during the turn as a list."
+ },
+ {
+  "id": 215,
+  "en": "Drains the stream and returns the parsed payload when"
+ },
+ {
+  "id": 216,
+  "en": "Drains the turn and returns the concatenated response text."
+ },
+ {
+  "id": 217,
+  "en": "Drift recovery"
+ },
+ {
+  "id": 218,
+  "en": "Drifted (lying yardstick):"
+ },
+ {
+  "id": 219,
+  "en": "Drifted → rebuild yardstick in place"
+ },
+ {
+  "id": 220,
+  "en": "Drive desktop and CLI sessions from any browser"
+ },
+ {
+  "id": 221,
+  "en": "DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck"
+ },
+ {
+  "id": 222,
+  "en": "Dynamic self-delegation"
+ },
+ {
+  "id": 223,
+  "en": "Dynamic self-delegation, static"
+ },
+ {
+  "id": 224,
+  "en": "Dynamic tool updates"
+ },
+ {
+  "id": 225,
+  "en": "Dynamic workflows are part of the preview"
+ },
+ {
+  "id": 226,
+  "en": "Each entry in"
+ },
+ {
+  "id": 227,
+  "en": "Each filesystem skill is a directory containing a"
+ },
+ {
+  "id": 228,
+  "en": "Each new remote conversation starts in a fresh environment. To install your\nproject’s packages, runtimes, and build tools automatically in every new\nconversation, configure a setup script in one of two ways:"
+ },
+ {
+  "id": 229,
+  "en": "Each script isolates a single SDK capability and can be run directly with"
+ },
+ {
+  "id": 230,
+  "en": "Each worker hill-climbs a fast, target-specific yardstick while clean-room true evaluations confirm gains and detect proxy drift"
+ },
+ {
+  "id": 231,
+  "en": "Eclipse - IDE extensions"
+ },
+ {
+  "id": 232,
+  "en": "Eclipse - IDE extensions IDE extensions Get started"
+ },
+ {
+  "id": 233,
+  "en": "Eclipse - IDE extensions | Google Antigravity Docs"
+ },
+ {
+  "id": 234,
+  "en": "Edge-case and mock generation"
+ },
+ {
+  "id": 235,
+  "en": "Edit code on isolated branch"
+ },
+ {
+  "id": 236,
+  "en": "Editor Comment Delivery: Fixed editor comments for the agent being dropped when the chat panel was opened after creating them."
+ },
+ {
+  "id": 237,
+  "en": "Editor and agent manager handoffs"
+ },
+ {
+  "id": 238,
+  "en": "Effective description used for the workflow run."
+ },
+ {
+  "id": 239,
+  "en": "Effective inference tier ("
+ },
+ {
+  "id": 240,
+  "en": "Empirical prototype benchmarking"
+ },
+ {
+  "id": 241,
+  "en": "Empty function body (or docstring-only body)"
+ },
+ {
+  "id": 242,
+  "en": "Enable a disabled MCP server."
+ },
+ {
+  "id": 243,
+  "en": "Enabled (denied by default policy)"
+ },
+ {
+  "id": 244,
+  "en": "Enabled scheduled automations on your computer to continue in the same conversation across runs instead of starting a new one each time. Choose Same conversation each run or New conversation each run in the Runs in dropdown when creating or editing an automation."
+ },
+ {
+  "id": 245,
+  "en": "Enabled the updated permissions interface in Antigravity for Gemini Enterprise organizations configured with an administrator permission preset, capped at the administrator's configured preset ceiling."
+ },
+ {
+  "id": 246,
+  "en": "Enables"
+ },
+ {
+  "id": 247,
+  "en": "Enables multi-token prediction (speculative decoding) for faster token generation on supported checkpoints."
+ },
+ {
+  "id": 248,
+  "en": "Enables multi-token prediction speculative decoding."
+ },
+ {
+  "id": 249,
+  "en": "Enabling"
+ },
+ {
+  "id": 250,
+  "en": "Enabling and calling"
+ },
+ {
+  "id": 251,
+  "en": "End-to-end execution tracing"
+ },
+ {
+  "id": 252,
+  "en": "End-to-end interactive terminal agent with custom tools, a local stdio MCP server,"
+ },
+ {
+  "id": 253,
+  "en": "End-to-end pipeline automation"
+ },
+ {
+  "id": 254,
+  "en": "Enforce a response schema"
+ },
+ {
+  "id": 255,
+  "en": "Enforce deterministic runtime boundaries, trace agent execution with\nOpenTelemetry, run reproducible evaluations, and handle errors."
+ },
+ {
+  "id": 256,
+  "en": "Enforce execution budgets and handle stop reasons"
+ },
+ {
+  "id": 257,
+  "en": "Enforce safety policies on MCP tools"
+ },
+ {
+  "id": 258,
+  "en": "Enforce validated JSON responses from your agent using Pydantic models or JSON Schema, tune validation retries, and combine schemas with streaming and multimodal inputs."
+ },
+ {
+  "id": 259,
+  "en": "Enforces ceilings on model calls, tool calls, and input, output, or total tokens ("
+ },
+ {
+  "id": 260,
+  "en": "Enforcing Pydantic V2 output schemas with"
+ },
+ {
+  "id": 261,
+  "en": "Enter a project name, then press"
+ },
+ {
+  "id": 262,
+  "en": "Enter a prompt in the message box to start a quick remote conversation\nwithout a project, or click the new-project button next to"
+ },
+ {
+  "id": 263,
+  "en": "Enter a prompt to start a remote conversation. The status line shows"
+ },
+ {
+  "id": 264,
+  "en": "Enterprise Antigravity App Get started"
+ },
+ {
+  "id": 265,
+  "en": "Enterprise analytics and reporting"
+ },
+ {
+  "id": 266,
+  "en": "Enterprise and public sector GTM"
+ },
+ {
+  "id": 267,
+  "en": "Enterprise architecture and"
+ },
+ {
+  "id": 268,
+  "en": "Enterprise architecture and competitive strategy"
+ },
+ {
+  "id": 269,
+  "en": "Enterprise architecture and strategy"
+ },
+ {
+  "id": 270,
+  "en": "Enterprise cloud and collaboration platforms"
+ },
+ {
+  "id": 271,
+  "en": "Enterprise cloud professional services"
+ },
+ {
+  "id": 272,
+  "en": "Enterprise cloud solutions"
+ },
+ {
+  "id": 273,
+  "en": "Enterprise engineering and governance"
+ },
+ {
+  "id": 274,
+  "en": "Enterprise operations"
+ },
+ {
+  "id": 275,
+  "en": "Enterprise search and AI systems"
+ },
+ {
+  "id": 276,
+  "en": "Enterprise setup guide"
+ },
+ {
+  "id": 277,
+  "en": "Entry point and configs"
+ },
+ {
+  "id": 278,
+  "en": "Enum member"
+ },
+ {
+  "id": 279,
+  "en": "Environment"
+ },
+ {
+  "id": 280,
+  "en": "Environment and credentials"
+ },
+ {
+  "id": 281,
+  "en": "Environment variable overrides for the local runtime subprocess and"
+ },
+ {
+  "id": 282,
+  "en": "Environment variable overrides merged onto"
+ },
+ {
+  "id": 283,
+  "en": "Environment variables"
+ },
+ {
+  "id": 284,
+  "en": "Environment variables merged into the spawned subprocess environment."
+ },
+ {
+  "id": 285,
+  "en": "Environment variables reference"
+ },
+ {
+  "id": 286,
+  "en": "Equivalent to"
+ },
+ {
+  "id": 287,
+  "en": "Error handling"
+ },
+ {
+  "id": 288,
+  "en": "Error message when"
+ },
+ {
+  "id": 289,
+  "en": "Estimated API cost"
+ },
+ {
+  "id": 290,
+  "en": "Evaluation pipeline batching and tuning"
+ },
+ {
+  "id": 291,
+  "en": "Evaluations and benchmarks"
+ },
+ {
+  "id": 292,
+  "en": "Evaluator"
+ },
+ {
+  "id": 293,
+  "en": "Even though Hydrogen is a faster, lower-cost model than Carbon, at a comparable overall cost across the five kernels (with realized spend also shaped by prompt cache hit rates, as noted in Table 1), the agents ran"
+ },
+ {
+  "id": 294,
+  "en": "Events"
+ },
+ {
+  "id": 295,
+  "en": "Every call to"
+ },
+ {
+  "id": 296,
+  "en": "Every hook in"
+ },
+ {
+  "id": 297,
+  "en": "Every name listed in"
+ },
+ {
+  "id": 298,
+  "en": "Every role in the team has a clean separation of authority:"
+ },
+ {
+  "id": 299,
+  "en": "Every rule produces a frozen"
+ },
+ {
+  "id": 300,
+  "en": "Every started"
+ },
+ {
+  "id": 301,
+  "en": "Every streaming iterator on"
+ },
+ {
+  "id": 302,
+  "en": "Every time a true evaluation lands, the system automatically runs a"
+ },
+ {
+  "id": 303,
+  "en": "Every update across Antigravity App, CLI, IDE extensions, and SDK"
+ },
+ {
+  "id": 304,
+  "en": "Evidence-backed hypothesis testing"
+ },
+ {
+  "id": 305,
+  "en": "Examples - Antigravity SDK"
+ },
+ {
+  "id": 306,
+  "en": "Examples - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 307,
+  "en": "Examples - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 308,
+  "en": "Exception"
+ },
+ {
+  "id": 309,
+  "en": "Exception (subclass of"
+ },
+ {
+  "id": 310,
+  "en": "Exception hierarchy"
+ },
+ {
+  "id": 311,
+  "en": "Exceptions:"
+ },
+ {
+  "id": 312,
+  "en": "Exclude IDE extensions from results"
+ },
+ {
+  "id": 313,
+  "en": "Executable path or command name used to launch the subprocess."
+ },
+ {
+  "id": 314,
+  "en": "Execute a multi-agent Python workflow script when"
+ },
+ {
+  "id": 315,
+  "en": "Execute a shell command. Denied at runtime until you update"
+ },
+ {
+  "id": 316,
+  "en": "Execute workflows and inspect results"
+ },
+ {
+  "id": 317,
+  "en": "Executes"
+ },
+ {
+  "id": 318,
+  "en": "Executes either a"
+ },
+ {
+  "id": 319,
+  "en": "Executing a workflow requires two capabilities on"
+ },
+ {
+  "id": 320,
+  "en": "Execution mode for the subagent ("
+ },
+ {
+  "id": 321,
+  "en": "Executive deck and artifact generation"
+ },
+ {
+  "id": 322,
+  "en": "Executor"
+ },
+ {
+  "id": 323,
+  "en": "Expand ~ in model_path"
+ },
+ {
+  "id": 324,
+  "en": "Expanded"
+ },
+ {
+  "id": 325,
+  "en": "Expanding the Antigravity plugin ecosystem"
+ },
+ {
+  "id": 326,
+  "en": "Expanding the Antigravity plugin ecosystem - Blog"
+ },
+ {
+  "id": 327,
+  "en": "Expanding the Antigravity plugin ecosystem | Google Antigravity Blog"
+ },
+ {
+  "id": 328,
+  "en": "Experimental APIs live under"
+ },
+ {
+  "id": 329,
+  "en": "Explicit"
+ },
+ {
+  "id": 330,
+  "en": "Explicit allowlist of built-in tools. Mutually exclusive with"
+ },
+ {
+  "id": 331,
+  "en": "Explicit allowlist of tool names to expose from this server. Mutually exclusive with"
+ },
+ {
+  "id": 332,
+  "en": "Explicit denylist of tool names to hide from this server. Mutually exclusive with"
+ },
+ {
+  "id": 333,
+  "en": "Explicit denylist subtracted from"
+ },
+ {
+  "id": 334,
+  "en": "Explicit keyword arguments on"
+ },
+ {
+  "id": 335,
+  "en": "Explicit model target list. Merge precedence:"
+ },
+ {
+  "id": 336,
+  "en": "Explore IDE extensions"
+ },
+ {
+  "id": 337,
+  "en": "Explore IDE extensions docs"
+ },
+ {
+  "id": 338,
+  "en": "Explore artifact documentation"
+ },
+ {
+  "id": 339,
+  "en": "Explore independent targets"
+ },
+ {
+  "id": 340,
+  "en": "Explore runnable scripts in the SDK repository on GitHub:"
+ },
+ {
+  "id": 341,
+  "en": "Explore the SDK documentation"
+ },
+ {
+  "id": 342,
+  "en": "Explore the runnable example in the SDK repository on GitHub:"
+ },
+ {
+  "id": 343,
+  "en": "Exponential backoff settings for transient API errors (non-negative)."
+ },
+ {
+  "id": 344,
+  "en": "Export OpenTelemetry spans ("
+ },
+ {
+  "id": 345,
+  "en": "Export your Gemini API key so"
+ },
+ {
+  "id": 346,
+  "en": "Exposes"
+ },
+ {
+  "id": 347,
+  "en": "Extend customization"
+ },
+ {
+  "id": 348,
+  "en": "External"
+ },
+ {
+  "id": 349,
+  "en": "External .py workflow scripts (script_path)"
+ },
+ {
+  "id": 350,
+  "en": "External OpenAI-compatible servers ("
+ }
+]

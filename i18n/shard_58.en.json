@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "($4.00 / $0.20 / $20.00). Because Hydrogen is substantially cheaper per token and faster per call, a comparable overall budget buys far more autonomous search volume. Table 1 compares the total token usage and cost over all five DeepSeek-V4 kernel optimization campaigns."
+ },
+ {
+  "id": 2,
+  "en": "(0-based within the current turn) and"
+ },
+ {
+  "id": 3,
+  "en": "(163,797 vs. 33,195) and"
+ },
+ {
+  "id": 4,
+  "en": "(202.1M vs. 59.6M). Guided by fast local yardsticks, statistical fidelity checks, and clean-room verification, Hydrogen converted that extra search volume into results that"
+ },
+ {
+  "id": 5,
+  "en": "(3.10 through 3.13 classifiers are published on\nPyPI). Use a dedicated virtual environment."
+ },
+ {
+  "id": 6,
+  "en": "(8 API / 4 output retries)"
+ },
+ {
+  "id": 7,
+  "en": "(App and web)"
+ },
+ {
+  "id": 8,
+  "en": "(Apple Silicon) and"
+ },
+ {
+  "id": 9,
+  "en": "(Beta)"
+ },
+ {
+  "id": 10,
+  "en": "(Express Mode) or"
+ },
+ {
+  "id": 11,
+  "en": "(Gemma 4 26B, auto-lightweight) and"
+ },
+ {
+  "id": 12,
+  "en": "(GitHub\nrepositories, Google Drive files, and uploaded files) instead of local\nfolders, and support repeatable environment setup with"
+ },
+ {
+  "id": 13,
+  "en": "(Metal on Apple Silicon, CUDA on Linux and Windows), and you\ncan switch to"
+ },
+ {
+  "id": 14,
+  "en": "(OS sandbox support on host to block probe)"
+ },
+ {
+  "id": 15,
+  "en": "(Ollama, LM Studio), including"
+ },
+ {
+  "id": 16,
+  "en": "(Ollama, LM Studio, or vLLM). See"
+ },
+ {
+  "id": 17,
+  "en": "(OpenTelemetry hooks),"
+ },
+ {
+  "id": 18,
+  "en": "(Source control UI, interactive terminal tabs, previews, and live browser view\naren’t displayed in the Antigravity CLI.)"
+ },
+ {
+  "id": 19,
+  "en": "(Standard Mode with ADC)."
+ },
+ {
+  "id": 20,
+  "en": "(Standard Mode)"
+ },
+ {
+  "id": 21,
+  "en": "(a local sample MCP server used by"
+ },
+ {
+  "id": 22,
+  "en": "(a thread-safe subclass of"
+ },
+ {
+  "id": 23,
+  "en": "(accepting"
+ },
+ {
+  "id": 24,
+  "en": "(accessing it before entering"
+ },
+ {
+  "id": 25,
+  "en": "(add"
+ },
+ {
+  "id": 26,
+  "en": "(all limits"
+ },
+ {
+  "id": 27,
+  "en": "(all non-deprecated except"
+ },
+ {
+  "id": 28,
+  "en": "(also"
+ },
+ {
+  "id": 29,
+  "en": "(also stored on"
+ },
+ {
+  "id": 30,
+  "en": "(and"
+ },
+ {
+  "id": 31,
+  "en": "(and similarly set"
+ },
+ {
+  "id": 32,
+  "en": "(and the"
+ },
+ {
+  "id": 33,
+  "en": "(and the local model configs"
+ },
+ {
+  "id": 34,
+  "en": "(any"
+ },
+ {
+  "id": 35,
+  "en": "(appended as a templated section),"
+ },
+ {
+  "id": 36,
+  "en": "(applied\nacross all projects) or per project under"
+ },
+ {
+  "id": 37,
+  "en": "(applies to both"
+ },
+ {
+  "id": 38,
+  "en": "(at least one non-empty; on"
+ },
+ {
+  "id": 39,
+  "en": "(at most one set),"
+ },
+ {
+  "id": 40,
+  "en": "(available in\nCLI"
+ },
+ {
+  "id": 41,
+  "en": "(await directly for single-turn, or bind and call"
+ },
+ {
+  "id": 42,
+  "en": "(backend default)"
+ },
+ {
+  "id": 43,
+  "en": "(below"
+ },
+ {
+  "id": 44,
+  "en": "(billed at\nstandard rates) rather than failing with HTTP"
+ },
+ {
+  "id": 45,
+  "en": "(by name or ID)"
+ },
+ {
+  "id": 46,
+  "en": "(case-insensitive)"
+ },
+ {
+  "id": 47,
+  "en": "(case-insensitive) to enable Gemini Enterprise ("
+ },
+ {
+  "id": 48,
+  "en": "(cloning the parent agent). Set"
+ },
+ {
+  "id": 49,
+  "en": "(combining both raises"
+ },
+ {
+  "id": 50,
+  "en": "(connecting GitHub with OAuth if prompted),\nand pick a repository to select or auto-create a project for it. To copy a\nGitHub-backed project setup between your computer and Remote Agents, choose"
+ },
+ {
+  "id": 51,
+  "en": "(constants"
+ },
+ {
+  "id": 52,
+  "en": "(constructor"
+ },
+ {
+  "id": 53,
+  "en": "(covering the root trajectory and each subagent trajectory), while"
+ },
+ {
+  "id": 54,
+  "en": "(create a fresh list per"
+ },
+ {
+  "id": 55,
+  "en": "(default timeout"
+ },
+ {
+  "id": 56,
+  "en": "(default): Runs directly in the parent agent’s existing workspace directory. Best for read-only analysis or sequential edits."
+ },
+ {
+  "id": 57,
+  "en": "(defaults to"
+ },
+ {
+  "id": 58,
+  "en": "(defined as subclasses of"
+ },
+ {
+  "id": 59,
+  "en": "(delegate to"
+ },
+ {
+  "id": 60,
+  "en": "(denied unless you pass an approval handler). Use"
+ },
+ {
+  "id": 61,
+  "en": "(deprecated)"
+ },
+ {
+  "id": 62,
+  "en": "(deprecated; use"
+ },
+ {
+  "id": 63,
+  "en": "(desktop web)"
+ },
+ {
+  "id": 64,
+  "en": "(development CLI helpers):"
+ },
+ {
+  "id": 65,
+  "en": "(do not use"
+ },
+ {
+  "id": 66,
+  "en": "(draining any unconsumed prior turn first) and returns a"
+ },
+ {
+  "id": 67,
+  "en": "(each with"
+ },
+ {
+  "id": 68,
+  "en": "(empty list inherits all parent skills) and extended with extra"
+ },
+ {
+  "id": 69,
+  "en": "(empty list)"
+ },
+ {
+  "id": 70,
+  "en": "(enabling"
+ },
+ {
+  "id": 71,
+  "en": "(even if all built-in tools are read-only or disabled). Keep a policy list such as"
+ },
+ {
+  "id": 72,
+  "en": "(expands"
+ },
+ {
+  "id": 73,
+  "en": "(exported from both"
+ },
+ {
+  "id": 74,
+  "en": "(falling back to the raw value if coercion fails) before invoking the function."
+ },
+ {
+  "id": 75,
+  "en": "(for example with"
+ },
+ {
+  "id": 76,
+  "en": "(for example, a"
+ },
+ {
+  "id": 77,
+  "en": "(frozen Pydantic models with"
+ },
+ {
+  "id": 78,
+  "en": "(frozen base),"
+ },
+ {
+  "id": 79,
+  "en": "(frozen) and"
+ },
+ {
+  "id": 80,
+  "en": "(full replacement)."
+ },
+ {
+  "id": 81,
+  "en": "(in the environment or in"
+ },
+ {
+  "id": 82,
+  "en": "(include"
+ },
+ {
+  "id": 83,
+  "en": "(including"
+ },
+ {
+  "id": 84,
+  "en": "(including\nnested combinations) alongside text; media nested inside Pydantic"
+ },
+ {
+  "id": 85,
+  "en": "(including thinking tokens)."
+ },
+ {
+  "id": 86,
+  "en": "(including turns where the model calls"
+ },
+ {
+  "id": 87,
+  "en": "(increasing scheduling throughput and cutting CPU usage). All results below come from offline simulations and replays of production cluster traces; they represent promising candidate changes that are currently under review with the Borg team and have not yet been validated or deployed in production."
+ },
+ {
+  "id": 88,
+  "en": "(inherited from"
+ },
+ {
+  "id": 89,
+  "en": "(install separately)."
+ },
+ {
+  "id": 90,
+  "en": "(letters, digits, and hyphens only; underscores raise a validation error)."
+ },
+ {
+  "id": 91,
+  "en": "(letters, digits, underscores, and hyphens only)."
+ },
+ {
+  "id": 92,
+  "en": "(local agent configs honor"
+ },
+ {
+  "id": 93,
+  "en": "(macOS 11.0+)"
+ },
+ {
+  "id": 94,
+  "en": "(max"
+ },
+ {
+  "id": 95,
+  "en": "(merged with your"
+ },
+ {
+  "id": 96,
+  "en": "(model default)"
+ },
+ {
+  "id": 97,
+  "en": "(must be"
+ },
+ {
+  "id": 98,
+  "en": "(mutually exclusive),"
+ },
+ {
+  "id": 99,
+  "en": "(non-empty"
+ },
+ {
+  "id": 100,
+  "en": "(non-empty for subagent steps),"
+ },
+ {
+  "id": 101,
+  "en": "(non-mappings raise"
+ },
+ {
+  "id": 102,
+  "en": "(omitted in decorator)"
+ },
+ {
+  "id": 103,
+  "en": "(omitting it raises"
+ },
+ {
+  "id": 104,
+  "en": "(on local agent configs,"
+ },
+ {
+  "id": 105,
+  "en": "(on local configs,"
+ },
+ {
+  "id": 106,
+  "en": "(on local configs, also check"
+ },
+ {
+  "id": 107,
+  "en": "(opening a pull request) or\nyour project setup script interactively."
+ },
+ {
+  "id": 108,
+  "en": "(optional outer"
+ },
+ {
+  "id": 109,
+  "en": "(or\nclick the new-project button next to"
+ },
+ {
+  "id": 110,
+  "en": "(or JSON string), such as"
+ },
+ {
+  "id": 111,
+  "en": "(or a default policy message) to the model."
+ },
+ {
+  "id": 112,
+  "en": "(or a multi-interface hook class) for input validation and structured audit trails:"
+ },
+ {
+  "id": 113,
+  "en": "(or access"
+ },
+ {
+  "id": 114,
+  "en": "(or another"
+ },
+ {
+  "id": 115,
+  "en": "(or another level) to customize."
+ },
+ {
+  "id": 116,
+  "en": "(or any"
+ },
+ {
+  "id": 117,
+  "en": "(or calling"
+ },
+ {
+  "id": 118,
+  "en": "(or configure"
+ },
+ {
+  "id": 119,
+  "en": "(or omit it from"
+ },
+ {
+  "id": 120,
+  "en": "(or on"
+ },
+ {
+  "id": 121,
+  "en": "(or other"
+ },
+ {
+  "id": 122,
+  "en": "(or pass"
+ },
+ {
+  "id": 123,
+  "en": "(or pass a non-negative"
+ },
+ {
+  "id": 124,
+  "en": "(or pass them to"
+ },
+ {
+  "id": 125,
+  "en": "(or provide valid top-level shorthand\ncredentials): if you override"
+ },
+ {
+  "id": 126,
+  "en": "(or return"
+ },
+ {
+  "id": 127,
+  "en": "(or the local model configs"
+ },
+ {
+  "id": 128,
+  "en": "(or yielded by"
+ },
+ {
+  "id": 129,
+  "en": "(original Python exception subclasses like"
+ },
+ {
+  "id": 130,
+  "en": "(our fast, lower-cost execution model)."
+ },
+ {
+  "id": 131,
+  "en": "(our strongest long-horizon reasoning model) and"
+ },
+ {
+  "id": 132,
+  "en": "(pair with"
+ },
+ {
+  "id": 133,
+  "en": "(pass"
+ },
+ {
+  "id": 134,
+  "en": "(passing"
+ },
+ {
+  "id": 135,
+  "en": "(pattern"
+ },
+ {
+  "id": 136,
+  "en": "(platform wheels exist for macOS"
+ },
+ {
+  "id": 137,
+  "en": "(plus"
+ },
+ {
+  "id": 138,
+  "en": "(populated from"
+ },
+ {
+  "id": 139,
+  "en": "(positive integer up to"
+ },
+ {
+  "id": 140,
+  "en": "(property)"
+ },
+ {
+  "id": 141,
+  "en": "(provide a non-"
+ },
+ {
+  "id": 142,
+  "en": "(raises"
+ },
+ {
+  "id": 143,
+  "en": "(reducing workload interruptions) and"
+ },
+ {
+  "id": 144,
+  "en": "(referencing files in the cloud\nenvironment with"
+ },
+ {
+  "id": 145,
+  "en": "(register a"
+ },
+ {
+  "id": 146,
+  "en": "(relative paths and"
+ },
+ {
+  "id": 147,
+  "en": "(remains"
+ },
+ {
+  "id": 148,
+  "en": "(required on every entry in"
+ },
+ {
+  "id": 149,
+  "en": "(required)"
+ },
+ {
+  "id": 150,
+  "en": "(requires"
+ },
+ {
+  "id": 151,
+  "en": "(resolved automatically when"
+ },
+ {
+  "id": 152,
+  "en": "(root conversation plus each subagent trajectory)."
+ },
+ {
+  "id": 153,
+  "en": "(root,"
+ },
+ {
+  "id": 154,
+  "en": "(runs after specific and server-prefix rules; unassessed tools continue to global wildcards, or allow when"
+ },
+ {
+  "id": 155,
+  "en": "(set"
+ },
+ {
+  "id": 156,
+  "en": "(set to"
+ },
+ {
+  "id": 157,
+  "en": "(short-circuit evaluation), and any call that matches no rule when explicit rules are present is denied (fail-closed):"
+ },
+ {
+  "id": 158,
+  "en": "(shown below)."
+ },
+ {
+  "id": 159,
+  "en": "(skipped if you set"
+ },
+ {
+  "id": 160,
+  "en": "(subagents inherit"
+ },
+ {
+  "id": 161,
+  "en": "(subclasses"
+ },
+ {
+  "id": 162,
+  "en": "(such as color scheme, verbosity, and editor mode), except\nfor permissions and execution mode, which come from your remote settings."
+ },
+ {
+  "id": 163,
+  "en": "(supports"
+ },
+ {
+  "id": 164,
+  "en": "(temporary dir)"
+ },
+ {
+  "id": 165,
+  "en": "(terminal REPL and approval hooks),"
+ },
+ {
+  "id": 166,
+  "en": "(the"
+ },
+ {
+  "id": 167,
+  "en": "(the SDK does not read"
+ },
+ {
+  "id": 168,
+  "en": "(the built-in"
+ },
+ {
+  "id": 169,
+  "en": "(tilde"
+ },
+ {
+  "id": 170,
+  "en": "(top-level or nested)"
+ },
+ {
+  "id": 171,
+  "en": "(trimmed prompt scaffolding)"
+ },
+ {
+  "id": 172,
+  "en": "(trimmed, case-insensitive validation),"
+ },
+ {
+  "id": 173,
+  "en": "(under"
+ },
+ {
+  "id": 174,
+  "en": "(unless"
+ },
+ {
+  "id": 175,
+  "en": "(unlimited) and\nmust be"
+ },
+ {
+  "id": 176,
+  "en": "(used by built-in"
+ },
+ {
+  "id": 177,
+  "en": "(when"
+ },
+ {
+  "id": 178,
+  "en": "(when provided)."
+ },
+ {
+  "id": 179,
+  "en": "(when subagents are active on local sessions, also check"
+ },
+ {
+  "id": 180,
+  "en": "(when subagents are enabled), and"
+ },
+ {
+  "id": 181,
+  "en": "(which have no Gemini/Vertex"
+ },
+ {
+  "id": 182,
+  "en": "(which inherits global entries and lets you override them for a specific\nproject):"
+ },
+ {
+  "id": 183,
+  "en": "(which must be an absolute\npath; see"
+ },
+ {
+  "id": 184,
+  "en": "(which policies and hooks still see unwrapped as"
+ },
+ {
+  "id": 185,
+  "en": "(which receives the"
+ },
+ {
+  "id": 186,
+  "en": "(which use distinct internal runtime declaration names), also add the"
+ },
+ {
+  "id": 187,
+  "en": "(wire name"
+ },
+ {
+  "id": 188,
+  "en": "(with both"
+ },
+ {
+  "id": 189,
+  "en": "(zero-argument function; bans top-level"
+ },
+ {
+  "id": 190,
+  "en": ")\nand handler-less"
+ },
+ {
+  "id": 191,
+  "en": ")\nsnapshotted for that turn, or"
+ },
+ {
+  "id": 192,
+  "en": ")\nwith API references and runnable patterns that AI coding agents (including the\nAntigravity App and Antigravity CLI) can load while helping you write SDK code:"
+ },
+ {
+  "id": 193,
+  "en": ") accumulated across model calls within"
+ },
+ {
+  "id": 194,
+  "en": ") after entering the session to verify how the host enforces command sandboxing:"
+ },
+ {
+  "id": 195,
+  "en": ") alone does not enable"
+ },
+ {
+  "id": 196,
+  "en": ") also cover child trajectories; see"
+ },
+ {
+  "id": 197,
+  "en": ") and Standard Mode ("
+ },
+ {
+  "id": 198,
+  "en": ") and a Markdown instruction body, alongside optional helper scripts or reference docs:"
+ },
+ {
+  "id": 199,
+  "en": ") and an optional"
+ },
+ {
+  "id": 200,
+  "en": ") and budget\nenforcement, see"
+ },
+ {
+  "id": 201,
+  "en": ") and catching"
+ },
+ {
+  "id": 202,
+  "en": ") and check"
+ },
+ {
+  "id": 203,
+  "en": ") and directory/command arguments when gating built-in reads."
+ },
+ {
+  "id": 204,
+  "en": ") and exposes:"
+ },
+ {
+  "id": 205,
+  "en": ") and image\ngeneration ("
+ },
+ {
+  "id": 206,
+  "en": ") and output validation retries ("
+ },
+ {
+  "id": 207,
+  "en": ") and prompts"
+ },
+ {
+  "id": 208,
+  "en": ") and reasoning delta streaming ("
+ },
+ {
+  "id": 209,
+  "en": ") and remote Streamable HTTP servers ("
+ },
+ {
+  "id": 210,
+  "en": ") and returns"
+ },
+ {
+  "id": 211,
+  "en": ") and sample inputs ("
+ },
+ {
+  "id": 212,
+  "en": ") and then groups rules by target specificity and safety outcome. Within the same precedence tier, rules evaluate in declaration order, the"
+ },
+ {
+  "id": 213,
+  "en": ") and voice dictation ("
+ },
+ {
+  "id": 214,
+  "en": ") and voice mode ("
+ },
+ {
+  "id": 215,
+  "en": ") and workspace directories (defaults to the current directory)."
+ },
+ {
+  "id": 216,
+  "en": ") and writes generated assets under"
+ },
+ {
+  "id": 217,
+  "en": ") are long-lived"
+ },
+ {
+  "id": 218,
+  "en": ") aren’t available in remote CLI sessions yet."
+ },
+ {
+  "id": 219,
+  "en": ") as a frozen Pydantic model with validated"
+ },
+ {
+  "id": 220,
+  "en": ") as tools are dispatched."
+ },
+ {
+  "id": 221,
+  "en": ") at three granularities:"
+ },
+ {
+  "id": 222,
+  "en": ") automatically and raises"
+ },
+ {
+  "id": 223,
+  "en": ") backed by attached service accounts or Workload\nIdentity Federation rather than long-lived API keys."
+ },
+ {
+  "id": 224,
+  "en": ") before execution. Approves when"
+ },
+ {
+  "id": 225,
+  "en": ") before initializing"
+ },
+ {
+  "id": 226,
+  "en": ") button. Uploaded personal skills\nare stored with your account and available across your remote conversations."
+ },
+ {
+  "id": 227,
+  "en": ") by default."
+ },
+ {
+  "id": 228,
+  "en": ") can also be imported with"
+ },
+ {
+  "id": 229,
+  "en": ") defaults the subagent to"
+ },
+ {
+  "id": 230,
+  "en": ") directly from Python without a model turn and returns its output string. Raises"
+ },
+ {
+  "id": 231,
+  "en": ") enables"
+ },
+ {
+  "id": 232,
+  "en": ") evaluate directly inside the local runtime with zero IPC round-trips. Dynamic rules (those with"
+ },
+ {
+  "id": 233,
+  "en": ") extends one of three generic base classes:"
+ },
+ {
+  "id": 234,
+  "en": ") files. For configuration options, tool filtering, and policy rules, see the"
+ },
+ {
+  "id": 235,
+  "en": ") first."
+ },
+ {
+  "id": 236,
+  "en": ") for\nthe duration of the"
+ },
+ {
+  "id": 237,
+  "en": ") for dev servers or watchers\nthat should start automatically in background terminals after install—in"
+ },
+ {
+  "id": 238,
+  "en": ") for logging, metrics, and tracing."
+ },
+ {
+  "id": 239,
+  "en": ") for malformed tool calls or"
+ },
+ {
+  "id": 240,
+  "en": ") for multi-key critical sections."
+ },
+ {
+  "id": 241,
+  "en": ") for session, turn, tool, error, interaction, compaction, and stop interception. See"
+ },
+ {
+  "id": 242,
+  "en": ") for transient 429/503 errors while keeping default model output validation retries."
+ },
+ {
+  "id": 243,
+  "en": ") from\nanother coroutine to abort an active turn on the backend. If the turn has\nalready finished,"
+ },
+ {
+  "id": 244,
+  "en": ") function with"
+ },
+ {
+  "id": 245,
+  "en": ") halts the turn cleanly instead of raising\nan exception. Drain the"
+ },
+ {
+  "id": 246,
+  "en": ") in the OS temp directory (not\nautomatically deleted when the session exits). To preserve conversation\ntrajectories across process restarts, set"
+ },
+ {
+  "id": 247,
+  "en": ") in the same tool execution pipeline as built-in tools and custom Python functions, and does not automatically load user ("
+ },
+ {
+  "id": 248,
+  "en": ") instead of"
+ },
+ {
+  "id": 249,
+  "en": ") instead of the default generic"
+ },
+ {
+  "id": 250,
+  "en": ") is a"
+ },
+ {
+  "id": 251,
+  "en": ") is a deprecated alias that resolves to"
+ },
+ {
+  "id": 252,
+  "en": ") is an open-source Python\nlibrary for embedding the Antigravity agent loop directly in your applications,\ndeveloper tools, and evaluation pipelines. It pairs an async Python API with a\nstateful runtime harness that manages tool execution, workspace access, context\ncompaction, safety policies, and multi-agent delegation across Gemini and local\nmodels."
+ },
+ {
+  "id": 253,
+  "en": ") is ignored on local agent configs ("
+ },
+ {
+  "id": 254,
+  "en": ") is included in"
+ },
+ {
+  "id": 255,
+  "en": ") is not expanded automatically; use"
+ },
+ {
+  "id": 256,
+  "en": ") is permitted for gateways that require project/location\nrouting. When"
+ },
+ {
+  "id": 257,
+  "en": ") keyed by"
+ },
+ {
+  "id": 258,
+  "en": ") leave the tool visible to the model and evaluate each call at execution time. Prefer"
+ },
+ {
+  "id": 259,
+  "en": ") next to a plugin. OAuth plugins open sign-in\nautomatically; skills, keyless, and API-key plugins install directly."
+ },
+ {
+  "id": 260,
+  "en": ") or Gemini Enterprise Express Mode ("
+ },
+ {
+  "id": 261,
+  "en": ") or explicit"
+ },
+ {
+  "id": 262,
+  "en": ") or export"
+ },
+ {
+  "id": 263,
+  "en": ") or only new spend after configuring or resuming ("
+ },
+ {
+  "id": 264,
+  "en": ") or prompting"
+ },
+ {
+  "id": 265,
+  "en": ") or use a small wrapper function so duplicate-tool validation does not collide on"
+ },
+ {
+  "id": 266,
+  "en": ") or workspace ("
+ },
+ {
+  "id": 267,
+  "en": ") overrides the built-in implementation automatically without adding it to"
+ },
+ {
+  "id": 268,
+  "en": ") parameter to share state across events."
+ },
+ {
+  "id": 269,
+  "en": ") port for the managed LiteRT server ("
+ },
+ {
+  "id": 270,
+  "en": ") raise"
+ },
+ {
+  "id": 271,
+  "en": ") raised inside a workflow when"
+ },
+ {
+  "id": 272,
+  "en": ") references into standalone workflow script primitives, validates the syntax rules, and returns a frozen"
+ },
+ {
+  "id": 273,
+  "en": ") registered on the root"
+ },
+ {
+  "id": 274,
+  "en": ") renders incoming\nquestions in the terminal and returns the user’s selections to the active turn:"
+ },
+ {
+  "id": 275,
+  "en": ") require absolute"
+ },
+ {
+  "id": 276,
+  "en": ") require confirmation (automatically denied under the default"
+ },
+ {
+  "id": 277,
+  "en": ") returns a copy that automatically sets"
+ },
+ {
+  "id": 278,
+  "en": ") returns a copy that sets"
+ },
+ {
+  "id": 279,
+  "en": ") rule for"
+ },
+ {
+  "id": 280,
+  "en": ") so child subagent steps parent under it. Sets"
+ },
+ {
+  "id": 281,
+  "en": ") so large tool catalogs do not bloat every turn. Set"
+ },
+ {
+  "id": 282,
+  "en": ") so specialists cannot modify files or execute commands by accident. Provide a"
+ },
+ {
+  "id": 283,
+  "en": ") so the built-in tool is not exposed alongside your custom tool."
+ },
+ {
+  "id": 284,
+  "en": ") so transient"
+ },
+ {
+  "id": 285,
+  "en": ") supports the following authentication methods for Python 3.10+ applications. For endpoint precedence,"
+ },
+ {
+  "id": 286,
+  "en": ") that allows or denies an action and, on"
+ },
+ {
+  "id": 287,
+  "en": ") that send proactive prompts during the session. See"
+ },
+ {
+  "id": 288,
+  "en": ") that shapes or produces a value, such as replacing a tool error message, answering an"
+ },
+ {
+  "id": 289,
+  "en": ") to any custom tool (including"
+ },
+ {
+  "id": 290,
+  "en": ") to authenticate without setting a Google Cloud project, location, or Application Default Credentials:"
+ },
+ {
+  "id": 291,
+  "en": ") to benchmark coding and agentic tasks under a standardized, autonomous configuration:"
+ },
+ {
+  "id": 292,
+  "en": ") to disable all built-in tools."
+ },
+ {
+  "id": 293,
+  "en": ") to end the\nsession."
+ },
+ {
+  "id": 294,
+  "en": ") to enforce strict create or resume semantics:"
+ },
+ {
+  "id": 295,
+  "en": ") to every hook invocation:"
+ },
+ {
+  "id": 296,
+  "en": ") to leave questions unanswered."
+ },
+ {
+  "id": 297,
+  "en": ") to lower\nper-step output ceilings or to allow decodes above 64k tokens on models that\nsupport larger output limits."
+ },
+ {
+  "id": 298,
+  "en": ") to open"
+ },
+ {
+  "id": 299,
+  "en": ") to route requests to a regional endpoint using Application Default Credentials:"
+ },
+ {
+  "id": 300,
+  "en": ") to scope where and how the agent runs:"
+ },
+ {
+  "id": 301,
+  "en": ") when an MCP server returns larger structured responses that should stay inline, especially if you have disabled"
+ },
+ {
+  "id": 302,
+  "en": ") when its stream completes so later turns do not overwrite retained response objects."
+ },
+ {
+  "id": 303,
+  "en": ") when running intentionally on CPU, or\nexport"
+ },
+ {
+  "id": 304,
+  "en": ") while adding"
+ },
+ {
+  "id": 305,
+  "en": ") with a"
+ },
+ {
+  "id": 306,
+  "en": ") with optional JSON-serializable"
+ },
+ {
+  "id": 307,
+  "en": ") with structured correlation attributes:"
+ },
+ {
+  "id": 308,
+  "en": ") within"
+ },
+ {
+  "id": 309,
+  "en": ") work with the same"
+ },
+ {
+  "id": 310,
+  "en": "),\nand"
+ },
+ {
+  "id": 311,
+  "en": "),\nautomatic context compaction ("
+ },
+ {
+  "id": 312,
+  "en": "),\ngenerate images, and cancel active turns cleanly."
+ },
+ {
+  "id": 313,
+  "en": "), LM Studio\n("
+ },
+ {
+  "id": 314,
+  "en": "), Standard Mode ("
+ },
+ {
+  "id": 315,
+  "en": "), also include a wildcard fallback such as"
+ },
+ {
+  "id": 316,
+  "en": "), an exact custom Python tool function name,"
+ },
+ {
+  "id": 317,
+  "en": "), and enabled tools."
+ },
+ {
+  "id": 318,
+  "en": "), and every"
+ },
+ {
+  "id": 319,
+  "en": "), and execution budgets\n("
+ },
+ {
+  "id": 320,
+  "en": "), and jointly choose two things:"
+ },
+ {
+  "id": 321,
+  "en": "), and legacy"
+ },
+ {
+  "id": 322,
+  "en": "), and performs best-effort coercion of incoming JSON arguments with Pydantic"
+ },
+ {
+  "id": 323,
+  "en": "), and redirect artifacts and scratch storage with an absolute"
+ },
+ {
+  "id": 324,
+  "en": "), and returns the error message to the model so it can adjust and retry. Return a custom guidance string directly from your tool or register"
+ },
+ {
+  "id": 325,
+  "en": "), and shuts the session down cleanly on exit:"
+ },
+ {
+  "id": 326,
+  "en": "), and the prior"
+ },
+ {
+  "id": 327,
+  "en": "), applies"
+ },
+ {
+  "id": 328,
+  "en": "), connect MCP servers, and define lifecycle hooks."
+ },
+ {
+  "id": 329,
+  "en": "), displaying each server’s connection status ("
+ },
+ {
+  "id": 330,
+  "en": "), do not pass"
+ },
+ {
+  "id": 331,
+  "en": "), every subagent inherits all skills configured on the parent agent. Set"
+ },
+ {
+  "id": 332,
+  "en": "), filtering tools with"
+ },
+ {
+  "id": 333,
+  "en": "), import from"
+ },
+ {
+  "id": 334,
+  "en": "), including code-driven multi-agent orchestration with"
+ },
+ {
+  "id": 335,
+  "en": "), isolated application data directories ("
+ },
+ {
+  "id": 336,
+  "en": "), keeping recent turns verbatim while staying\nwithin your context and latency target."
+ },
+ {
+  "id": 337,
+  "en": "), native workspace path containment stays active automatically and unassessed tools are allowed; if you combine"
+ },
+ {
+  "id": 338,
+  "en": "), non-negative finite scalar multiplication ("
+ },
+ {
+  "id": 339,
+  "en": "), on-device vision, thought streaming, and automatic KV\nprefix caching."
+ },
+ {
+  "id": 340,
+  "en": "), only filesystem"
+ },
+ {
+  "id": 341,
+  "en": "), or accessing"
+ },
+ {
+  "id": 342,
+  "en": "), or if a text"
+ },
+ {
+  "id": 343,
+  "en": "), or remove it with"
+ },
+ {
+  "id": 344,
+  "en": "), or switch to"
+ },
+ {
+  "id": 345,
+  "en": "), or vLLM ("
+ },
+ {
+  "id": 346,
+  "en": "), passing the pending"
+ },
+ {
+  "id": 347,
+  "en": "), preserving caller overrides."
+ },
+ {
+  "id": 348,
+  "en": "), so you do not need to chain"
+ },
+ {
+  "id": 349,
+  "en": "), starting the session raises"
+ },
+ {
+  "id": 350,
+  "en": "), store global or per-project"
+ }
+]

@@ -1,0 +1,1174 @@
+[
+ {
+  "id": 1,
+  "en": "Getting started with Knowledge Work | Google Antigravity Docs"
+ },
+ {
+  "id": 2,
+  "en": "Getting started with Knowledge Work"
+ },
+ {
+  "id": 3,
+  "en": "Set up the Knowledge Work workspace in Google Antigravity, connect your files and Google Workspace tools, review drafts with inline comments, and share polished outputs safely with your team."
+ },
+ {
+  "id": 4,
+  "en": "Raw Markdown"
+ },
+ {
+  "id": 5,
+  "en": "Google Antigravity Documentation (llms.txt)"
+ },
+ {
+  "id": 6,
+  "en": "Knowledge Work guides"
+ },
+ {
+  "id": 7,
+  "en": "Draft a launch brief from messy files"
+ },
+ {
+  "id": 8,
+  "en": "Set up the Knowledge Work workspace"
+ },
+ {
+  "id": 9,
+  "en": "Same assistant, calmer workspace"
+ },
+ {
+  "id": 10,
+  "en": "Bring in your files and tools"
+ },
+ {
+  "id": 11,
+  "en": "Start without a project or open a local folder"
+ },
+ {
+  "id": 12,
+  "en": "Bring PDFs, documents, and spreadsheets into chat"
+ },
+ {
+  "id": 13,
+  "en": "Connect Google Workspace and partner tools"
+ },
+ {
+  "id": 14,
+  "en": "Your everyday draft and review loop"
+ },
+ {
+  "id": 15,
+  "en": "Start with an outline and ask for an artifact"
+ },
+ {
+  "id": 16,
+  "en": "Leave inline comments instead of rewriting prompts"
+ },
+ {
+  "id": 17,
+  "en": "Know what approvals cover and protect your originals"
+ },
+ {
+  "id": 18,
+  "en": "Helpful slash commands for knowledge work"
+ },
+ {
+  "id": 19,
+  "en": "Save your standards once with /learn"
+ },
+ {
+  "id": 20,
+  "en": "Review a step-by-step plan first with /plan"
+ },
+ {
+  "id": 21,
+  "en": "Sharpen a fuzzy brief with /grill-me"
+ },
+ {
+  "id": 22,
+  "en": "More everyday shortcuts"
+ },
+ {
+  "id": 23,
+  "en": "Collaborate and share your work for review"
+ },
+ {
+  "id": 24,
+  "en": "Share a brief, article, or deliverable from Antigravity"
+ },
+ {
+  "id": 25,
+  "en": "Edit shared Google Docs safely with teammates"
+ },
+ {
+  "id": 26,
+  "en": "Share a repeatable workflow with your team"
+ },
+ {
+  "id": 27,
+  "en": "What to try next"
+ },
+ {
+  "id": 28,
+  "en": "Getting started with Knowledge Work Antigravity App Learn"
+ },
+ {
+  "id": 29,
+  "en": "Section titled “Getting started with Knowledge Work”"
+ },
+ {
+  "id": 30,
+  "en": "Google Antigravity is built for more than writing code. In the desktop"
+ },
+ {
+  "id": 31,
+  "en": ", you can synthesize research notes, draft briefs and memos,\nwork across Google Workspace, and review finished documents beside your chat\nwithout touching code or developer tools."
+ },
+ {
+  "id": 32,
+  "en": "This guide walks through your first day: setting up the calmer"
+ },
+ {
+  "id": 33,
+  "en": "Knowledge\nWork"
+ },
+ {
+  "id": 34,
+  "en": "workspace, bringing in your files and apps, reviewing drafts like a\ndocument, and sharing finished work safely with your team. Want to see how the\ndesktop App compares with other surfaces? See"
+ },
+ {
+  "id": 35,
+  "en": "Section titled “Set up the Knowledge Work workspace”"
+ },
+ {
+  "id": 36,
+  "en": "Make sure you are using the desktop"
+ },
+ {
+  "id": 37,
+  "en": ". If you have not\ninstalled it yet, download it and sign in from"
+ },
+ {
+  "id": 38,
+  "en": "On a personal Google Account with an up-to-date Antigravity App ("
+ },
+ {
+  "id": 39,
+  "en": "),\nturn on"
+ },
+ {
+  "id": 40,
+  "en": "during setup or anytime in Settings:"
+ },
+ {
+  "id": 41,
+  "en": "At first launch, Antigravity asks what best describes your work. Picking"
+ },
+ {
+  "id": 42,
+  "en": "layout automatically. Selecting"
+ },
+ {
+  "id": 43,
+  "en": "also\nadds three optional starter prompts above the Home message box (for Google\nCalendar, Google Drive, and Google Slides). Clicking one installs its matching\napp connection (called a"
+ },
+ {
+  "id": 44,
+  "en": "in Antigravity) if needed and fills in a\nready-to-edit message without sending it."
+ },
+ {
+  "id": 45,
+  "en": "Already signed in? Open"
+ },
+ {
+  "id": 46,
+  "en": "at the bottom of the left sidebar (or\npress"
+ },
+ {
+  "id": 47,
+  "en": "on Windows and Linux), choose"
+ },
+ {
+  "id": 48,
+  "en": ", and select"
+ },
+ {
+  "id": 49,
+  "en": ". Open and new conversations update right away with no\nrestart. You can also switch between light and dark themes under"
+ },
+ {
+  "id": 50,
+  "en": "Two ways to turn on Knowledge Work in the Antigravity App: selecting Knowledge Work in the first-launch role picker (Flow 1), or switching later under Settings > General > Interface Layout (Flow 2)."
+ },
+ {
+  "id": 51,
+  "en": "Two ways to turn on Knowledge Work in the Antigravity App: selecting Knowledge Work in the first-launch role picker (Flow 1), or switching later under Settings"
+ },
+ {
+  "id": 52,
+  "en": "Interface Layout (Flow 2)."
+ },
+ {
+  "id": 53,
+  "en": "Using a business or enterprise account?"
+ },
+ {
+  "id": 54,
+  "en": "The role picker and"
+ },
+ {
+  "id": 55,
+  "en": "layout are available on personal Google\nAccounts (Free, Google AI Plus, Google AI Pro, and Google AI Ultra). Business\nand"
+ },
+ {
+  "id": 56,
+  "en": "layout, so"
+ },
+ {
+  "id": 57,
+  "en": "does not appear in Settings. For\nGoogle Workspace account details, see"
+ },
+ {
+  "id": 58,
+  "en": "Even on the default layout, every habit in this guide works the same way (the\nside-panel file tree simply says"
+ },
+ {
+  "id": 59,
+  "en": "Section titled “Same assistant, calmer workspace”"
+ },
+ {
+  "id": 60,
+  "en": "runs the exact same Antigravity assistant, privacy controls,\nsaved preferences, and connected apps as"
+ },
+ {
+  "id": 61,
+  "en": ". Switching\nlayouts simply hides developer panels so your screen stays focused on writing,\nresearch, and finished outputs:"
+ },
+ {
+  "id": 62,
+  "en": "What you see in Knowledge Work"
+ },
+ {
+  "id": 63,
+  "en": "Projects and sidebar"
+ },
+ {
+  "id": 64,
+  "en": "Works directly in your local folders without code-tracking menus or IDE handoff buttons."
+ },
+ {
+  "id": 65,
+  "en": "Conversation thread"
+ },
+ {
+  "id": 66,
+  "en": "Shows a short live progress line while Antigravity works and clears it once your reply is ready. Permission prompts use plain-language summaries."
+ },
+ {
+  "id": 67,
+  "en": "Overview and side panel"
+ },
+ {
+  "id": 68,
+  "en": "Stays hidden until a chat produces output, then groups your work into"
+ },
+ {
+  "id": 69,
+  "en": "(drafts Antigravity creates for you),"
+ },
+ {
+  "id": 70,
+  "en": "link that opens your project’s"
+ },
+ {
+  "id": 71,
+  "en": "tree."
+ },
+ {
+  "id": 72,
+  "en": "Settings and Plugins"
+ },
+ {
+  "id": 73,
+  "en": "while saved preferences and instructions run quietly in the background, and tucks developer options under"
+ },
+ {
+  "id": 74,
+  "en": "Side-by-side comparison of the same Q4 launch planning conversation in Google Antigravity: the Knowledge Work layout on the left focuses on clean replies, artifacts, and a simplified Overview panel, while the Software Engineering layout on the right displays tool calls, inline file diffs, Review, Terminal, and Files"
+ },
+ {
+  "id": 75,
+  "en": "for the full panel breakdown."
+ },
+ {
+  "id": 76,
+  "en": "Section titled “Bring in your files and tools”"
+ },
+ {
+  "id": 77,
+  "en": "Antigravity gives much sharper answers when it reads your real files instead of\na short summary pasted into chat."
+ },
+ {
+  "id": 78,
+  "en": "Section titled “Start without a project or open a local folder”"
+ },
+ {
+  "id": 79,
+  "en": "Quick standalone questions, brainstorming, or summarizing a few small files you drop into chat."
+ },
+ {
+  "id": 80,
+  "en": "Start typing right from the Home screen."
+ },
+ {
+  "id": 81,
+  "en": "Folder project"
+ },
+ {
+  "id": 82,
+  "en": "Ongoing work, large ZIP archives, or batches of many files that belong together, such as a launch packet, research folder, or quarterly review."
+ },
+ {
+  "id": 83,
+  "en": "Open the project menu at the bottom of the Home message box and choose"
+ },
+ {
+  "id": 84,
+  "en": ", pick one or more regular folders on your computer, and click"
+ },
+ {
+  "id": 85,
+  "en": "A project is simply a group of regular folders on your computer with its own\nsaved chats and permissions. Chat attachments have size and file-count limits\n(such as ZIP archives over 20 MB), so unzip bigger packets into a regular folder\nand open a"
+ },
+ {
+  "id": 86,
+  "en": "instead. On Windows, keep project folders in a\nshort path such as"
+ },
+ {
+  "id": 87,
+  "en": "to avoid Windows filename-length\nlimits. Go deeper in"
+ },
+ {
+  "id": 88,
+  "en": "Section titled “Bring PDFs, documents, and spreadsheets into chat”"
+ },
+ {
+  "id": 89,
+  "en": "Drag and drop PDFs, documents, spreadsheets, or images into the message box,\nor click"
+ },
+ {
+  "id": 90,
+  "en": ") (or type"
+ },
+ {
+  "id": 91,
+  "en": ") to pick files inside your\nproject folder."
+ },
+ {
+  "id": 92,
+  "en": "PDFs open in a built-in"
+ },
+ {
+  "id": 93,
+  "en": "in the side panel, where you can search\ntext, highlight a passage, and click"
+ },
+ {
+  "id": 94,
+  "en": "to ask about\nspecific numbers or paragraphs."
+ },
+ {
+  "id": 95,
+  "en": "To leave original notes and templates untouched, ask Antigravity to put its\ndraft in an"
+ },
+ {
+  "id": 96,
+  "en": "(a clean draft pane beside your chat) or save a new\nversioned copy."
+ },
+ {
+  "id": 97,
+  "en": "for all attachment shortcuts."
+ },
+ {
+  "id": 98,
+  "en": "Section titled “Connect Google Workspace and partner tools”"
+ },
+ {
+  "id": 99,
+  "en": "in the left sidebar (labeled"
+ },
+ {
+  "id": 100,
+  "en": "in the Software\nEngineering layout) and browse"
+ },
+ {
+  "id": 101,
+  "en": "(or preview the"
+ },
+ {
+  "id": 102,
+  "en": "on the web) to connect the tools you already use:"
+ },
+ {
+  "id": 103,
+  "en": "Official Google Workspace plugins connect"
+ },
+ {
+  "id": 104,
+  "en": "Partner plugins connect everyday tools such as"
+ },
+ {
+  "id": 105,
+  "en": "explore partner plugins in the Marketplace"
+ },
+ {
+  "id": 106,
+  "en": "Each Google Workspace app connects separately in your browser the first time\nyou use its plugin (check status anytime under"
+ },
+ {
+  "id": 107,
+  "en": ").\nIf browser sign-in stalls or a workplace policy blocks a connection, skip\nplugins and export a PDF or local file instead."
+ },
+ {
+  "id": 108,
+  "en": "Once"
+ },
+ {
+  "id": 109,
+  "en": "is connected, click"
+ },
+ {
+  "id": 110,
+  "en": ") to search Drive files from the message box, or paste a\nDocs, Sheets, Slides, or Drive link into chat."
+ },
+ {
+  "id": 111,
+  "en": "Antigravity App Customizations view on the Marketplace tab showing Notion and Google Workspace plugins"
+ },
+ {
+  "id": 112,
+  "en": "Browse the full catalog in"
+ },
+ {
+  "id": 113,
+  "en": "Section titled “Your everyday draft and review loop”"
+ },
+ {
+  "id": 114,
+  "en": "Instead of reviewing long documents inside a scrolling chat thread, treat\nAntigravity like a teammate sharing a draft in a review panel."
+ },
+ {
+  "id": 115,
+  "en": "Section titled “Start with an outline and ask for an artifact”"
+ },
+ {
+  "id": 116,
+  "en": "Ask Antigravity to put briefs, memos, outlines, or summaries in an"
+ },
+ {
+  "id": 117,
+  "en": "so the draft opens in a clean pane beside your chat\nwhile your original files stay untouched."
+ },
+ {
+  "id": 118,
+  "en": "For larger multi-file jobs, ask for a short outline, file citations, and a list\nof assumptions first so you catch misunderstandings in seconds instead of\nwaiting through a long run. If a long run heads in the wrong direction, click\nthe red square stop button ("
+ },
+ {
+  "id": 119,
+  "en": ") in the message box to pause and redirect\nin smaller steps. Saving progress to artifacts also protects your work: if a run\nstops with an error, your last saved draft stays under"
+ },
+ {
+  "id": 120,
+  "en": "(or in your project folder) so you can continue cleanly."
+ },
+ {
+  "id": 121,
+  "en": "Section titled “Leave inline comments instead of rewriting prompts”"
+ },
+ {
+  "id": 122,
+  "en": "To mark up specific lines directly on a draft, do the following:"
+ },
+ {
+  "id": 123,
+  "en": "Highlight any sentence, heading, or table row in a text artifact such as a\nbrief, outline, or plan (commenting also works on a PDF in the side panel)."
+ },
+ {
+  "id": 124,
+  "en": ", type your note, and click"
+ },
+ {
+  "id": 125,
+  "en": "Queue as many comments as you like, then send a short message such as"
+ },
+ {
+  "id": 126,
+  "en": "so Antigravity revises every flagged spot in one pass."
+ },
+ {
+  "id": 127,
+  "en": "For a quick follow-up on a regular chat reply, highlight the phrase and click"
+ },
+ {
+  "id": 128,
+  "en": "in the selection popup."
+ },
+ {
+  "id": 129,
+  "en": "Q3 Launch Readiness Brief artifact open in the Knowledge Work side panel with the over-budget channel risk highlighted and an inline Comment box open ready to click Add Comment"
+ },
+ {
+  "id": 130,
+  "en": "Section titled “Know what approvals cover and protect your originals”"
+ },
+ {
+  "id": 131,
+  "en": "Antigravity starts in"
+ },
+ {
+  "id": 132,
+  "en": "(adjustable in"
+ },
+ {
+  "id": 133,
+  "en": ", or in the\npermissions picker beside the message box). Under"
+ },
+ {
+  "id": 134,
+  "en": ",\nAntigravity can read and edit files inside your open project folder without\npausing, while stopping with a plain-language summary before touching files\noutside that folder, running sensitive commands, or creating, editing, sharing,\nsending, or deleting in connected apps. Read-only Google Workspace lookups run\nautomatically on personal Google Accounts, while changes ask separately."
+ },
+ {
+  "id": 135,
+  "en": "Because Antigravity can edit files inside your active folder directly when\nasked, protect original templates and earlier drafts by asking for an"
+ },
+ {
+  "id": 136,
+  "en": "first or a new versioned filename."
+ },
+ {
+  "id": 137,
+  "en": "When an approval card appears above the message box, check what it asks before\nallowing it. Connected third-party apps can still show technical tool names or\nfilenames. If a prompt looks unfamiliar or asks to read a sensitive\nconfiguration or password file that you did not expect, decline it and ask\nAntigravity to explain what it needs first. Messages sent while an approval card\nis open wait under"
+ },
+ {
+  "id": 138,
+  "en": "until you answer the card."
+ },
+ {
+  "id": 139,
+  "en": "Go deeper in"
+ },
+ {
+  "id": 140,
+  "en": "Section titled “Helpful slash commands for knowledge work”"
+ },
+ {
+  "id": 141,
+  "en": "Slash commands are built-in shortcuts that start with a forward slash ("
+ },
+ {
+  "id": 142,
+  "en": ").\nType them straight into the message box like a normal message, or type"
+ },
+ {
+  "id": 143,
+  "en": "anytime to open a searchable menu so you never have to memorize command names."
+ },
+ {
+  "id": 144,
+  "en": "Save your standards once with"
+ },
+ {
+  "id": 145,
+  "en": "Section titled “Save your standards once with /learn”"
+ },
+ {
+  "id": 146,
+  "en": "Instead of repeating your writing standards and file-safety habits in every new\nchat, save them once with"
+ },
+ {
+  "id": 147,
+  "en": "to pre-fill the message box in Antigravity, then press"
+ },
+ {
+  "id": 148,
+  "en": "to\nsend):"
+ },
+ {
+  "id": 149,
+  "en": "never changes your setup silently: it writes a short proposal in the\nartifact panel so you can review, comment on, and approve it first. Preferences\nand instructions saved with"
+ },
+ {
+  "id": 150,
+  "en": "run automatically in the background across\nfuture chats even though"
+ },
+ {
+  "id": 151,
+  "en": "lists plugins only."
+ },
+ {
+  "id": 152,
+  "en": "Review a step-by-step plan first with"
+ },
+ {
+  "id": 153,
+  "en": "Section titled “Review a step-by-step plan first with /plan”"
+ },
+ {
+  "id": 154,
+  "en": "Before Antigravity builds a large deliverable, synthesizes a big folder, or\nreorganizes files, start with"
+ },
+ {
+  "id": 155,
+  "en": ", then replace the bracketed placeholders before sending):"
+ },
+ {
+  "id": 156,
+  "en": "Antigravity reads your files without editing them, opens a structured plan in\nthe artifact panel, and waits for you to add inline comments or click"
+ },
+ {
+  "id": 157,
+  "en": "Sharpen a fuzzy brief with"
+ },
+ {
+  "id": 158,
+  "en": "Section titled “Sharpen a fuzzy brief with /grill-me”"
+ },
+ {
+  "id": 159,
+  "en": "When you have a rough idea for a strategy memo, launch brief, or leadership\nrecommendation and want help spotting missing decisions before drafting, start\nwith"
+ },
+ {
+  "id": 160,
+  "en": "Antigravity reads your workspace files first, then interviews you one question\nat a time in a card above the message box (with a recommended answer first plus\nan"
+ },
+ {
+  "id": 161,
+  "en": "option). Combine"
+ },
+ {
+  "id": 162,
+  "en": "in one\nmessage to turn your answers into a written plan you approve before drafting."
+ },
+ {
+  "id": 163,
+  "en": "Section titled “More everyday shortcuts”"
+ },
+ {
+  "id": 164,
+  "en": "Good for"
+ },
+ {
+  "id": 165,
+  "en": "Sets up a recurring background task managed in the"
+ },
+ {
+  "id": 166,
+  "en": "Weekly folder roundups or morning briefs saved as an artifact or Gmail draft (never sends email automatically)."
+ },
+ {
+  "id": 167,
+  "en": "Wakes Antigravity later inside your current open conversation, once or on a schedule."
+ },
+ {
+  "id": 168,
+  "en": "Setting an in-chat reminder or follow-up while keeping your current conversation history."
+ },
+ {
+  "id": 169,
+  "en": "Opens a quick"
+ },
+ {
+  "id": 170,
+  "en": "tab in the side panel without interrupting active work or cluttering your main chat."
+ },
+ {
+  "id": 171,
+  "en": "Checking a number, date, or source file while Antigravity finishes a longer draft."
+ },
+ {
+  "id": 172,
+  "en": "Have a question about an Antigravity setting or feature while you work? Ask"
+ },
+ {
+  "id": 173,
+  "en": "in chat for answers\nfrom the official documentation, or browse every shortcut in"
+ },
+ {
+  "id": 174,
+  "en": "Section titled “Collaborate and share your work for review”"
+ },
+ {
+  "id": 175,
+  "en": "Your Antigravity conversations and artifacts stay private to your workspace\n(there is no public “share this chat” link). When a draft is ready for feedback,\nhand it off in the format or shared tool your reviewers already use."
+ },
+ {
+  "id": 176,
+  "en": "Section titled “Share a brief, article, or deliverable from Antigravity”"
+ },
+ {
+  "id": 177,
+  "en": "How your team reviews"
+ },
+ {
+  "id": 178,
+  "en": "Fastest handoff from Antigravity"
+ },
+ {
+  "id": 179,
+  "en": "What to know"
+ },
+ {
+  "id": 180,
+  "en": "Google Docs comments"
+ },
+ {
+  "id": 181,
+  "en": "and ask Antigravity in chat to create a new Google Doc from your draft."
+ },
+ {
+  "id": 182,
+  "en": "Converts headings, lists, links, tables, and images into a ready-to-share Google Doc (pageless by default; switch under"
+ },
+ {
+  "id": 183,
+  "en": "Page setup"
+ },
+ {
+  "id": 184,
+  "en": "in Docs to print). Asking in chat is the direct path because there is no one-click “Open in Google Docs” button in the artifact menu."
+ },
+ {
+  "id": 185,
+  "en": "Notion workspace"
+ },
+ {
+  "id": 186,
+  "en": "plugin from Marketplace and ask Antigravity to publish the draft to a Notion page."
+ },
+ {
+  "id": 187,
+  "en": "Places your finished brief directly inside your team’s existing workspace."
+ },
+ {
+  "id": 188,
+  "en": "PDF or local file (no plugins)"
+ },
+ {
+  "id": 189,
+  "en": ") at the top right of the artifact panel and choose"
+ },
+ {
+  "id": 190,
+  "en": "Export as PDF"
+ },
+ {
+  "id": 191,
+  "en": "(on text artifacts) opens the print dialog ready to save a formatted PDF."
+ },
+ {
+  "id": 192,
+  "en": "saves a local copy, and"
+ },
+ {
+  "id": 193,
+  "en": "copies plain Markdown text to paste elsewhere."
+ },
+ {
+  "id": 194,
+  "en": "Stakeholder email"
+ },
+ {
+  "id": 195,
+  "en": "plugin and ask Antigravity to save a review summary as a"
+ },
+ {
+  "id": 196,
+  "en": "Gmail draft"
+ },
+ {
+  "id": 197,
+  "en": "Drafts never send automatically, including from scheduled automations. Check wording and recipients in Gmail, then send it yourself."
+ },
+ {
+  "id": 198,
+  "en": "Text artifacts ("
+ },
+ {
+  "id": 199,
+  "en": "give the cleanest\nformatted handoffs. If you ask Antigravity to create a local Word ("
+ },
+ {
+  "id": 200,
+  "en": ") or\nExcel ("
+ },
+ {
+  "id": 201,
+  "en": ") file instead, open it yourself from"
+ },
+ {
+  "id": 202,
+  "en": "to verify layout and numbers before sharing."
+ },
+ {
+  "id": 203,
+  "en": "Artifact header More actions menu open on the Q3 Launch Readiness Brief showing Copy, Export Artifact, and Export as PDF"
+ },
+ {
+  "id": 204,
+  "en": "Section titled “Edit shared Google Docs safely with teammates”"
+ },
+ {
+  "id": 205,
+  "en": "Updates made through the Google Docs plugin write straight to the live document\n(it does not insert Google Docs Suggesting-mode tracked changes), and rewriting\na full doc in place can orphan open comments or break smart chips."
+ },
+ {
+  "id": 206,
+  "en": "Use four habits to protect everyone’s work:"
+ },
+ {
+  "id": 207,
+  "en": "Read the document and its open discussion first. Paste the Google Doc link\ninto chat (or attach it with"
+ },
+ {
+  "id": 208,
+  "en": ") and ask\nAntigravity to summarize open comments and colleagues’ suggestions before\nproposing edits."
+ },
+ {
+  "id": 209,
+  "en": "Draft revisions privately in an artifact. Ask Antigravity to write the\nproposed update as a local"
+ },
+ {
+  "id": 210,
+  "en": "so you can refine it before touching\nthe shared file."
+ },
+ {
+  "id": 211,
+  "en": "Put bigger rewrites in a new tab inside the Doc. Ask Antigravity to add a"
+ },
+ {
+  "id": 212,
+  "en": "new tab"
+ },
+ {
+  "id": 213,
+  "en": "(a separate page tab inside that same Google Doc, such as"
+ },
+ {
+  "id": 214,
+  "en": "“Proposed Q3 update”"
+ },
+ {
+  "id": 215,
+  "en": ") so teammates can compare changes without disturbing\nlive text or comments."
+ },
+ {
+  "id": 216,
+  "en": "Keep direct live edits small, or use comments. Limit direct edits to\ncomment-free sections. Where teammates are debating text, ask Antigravity to\nadd or reply to a"
+ },
+ {
+  "id": 217,
+  "en": "comment"
+ },
+ {
+  "id": 218,
+  "en": "instead. (When a Doc has unresolved comments or\nsuggestions, the Google Docs plugin pauses to confirm first.)"
+ },
+ {
+  "id": 219,
+  "en": "Try this review-first prompt on a shared doc (replace"
+ },
+ {
+  "id": 220,
+  "en": "before sending):"
+ },
+ {
+  "id": 221,
+  "en": "Save this habit once with"
+ },
+ {
+  "id": 222,
+  "en": "so Antigravity always drafts shared-doc edits\nin an artifact or new tab and confirms before changing sharing settings."
+ },
+ {
+  "id": 223,
+  "en": "Section titled “Share a repeatable workflow with your team”"
+ },
+ {
+  "id": 224,
+  "en": "When a brief template, checklist, or review habit starts saving you time every\nweek, run"
+ },
+ {
+  "id": 225,
+  "en": "to save it as a reusable"
+ },
+ {
+  "id": 226,
+  "en": "inside a shared project folder so teammates who open that folder get\nthe same guidance automatically. To bundle workflows and connected apps so\nteammates can install them in one step, see"
+ },
+ {
+  "id": 227,
+  "en": "Section titled “What to try next”"
+ },
+ {
+  "id": 228,
+  "en": "Ready to run through the full draft, inline-comment, and share loop without\ntouching real company files? Try the 10 to 15 minute walkthrough below using a\ndownloadable sample folder."
+ },
+ {
+  "id": 229,
+  "en": "Knowledge Work guide"
+ },
+ {
+  "id": 230,
+  "en": "Turn a sample folder of notes and numbers into a polished executive brief using inline draft comments and a share-ready handoff."
+ },
+ {
+  "id": 231,
+  "en": "Decide when built-in tools are enough and when to add skills, connected apps, or shareable plugins."
+ },
+ {
+  "id": 232,
+  "en": "Adjust approval levels and set up in-chat reminders (/schedule) or recurring background tasks (/automation)."
+ },
+ {
+  "id": 233,
+  "en": "Check in on your desktop chats from your phone with Remote Control, or run cloud sessions with Google Drive in Remote Agents."
+ },
+ {
+  "id": 234,
+  "en": "Draft a launch brief from messy files | Google Antigravity Docs"
+ },
+ {
+  "id": 235,
+  "en": "Turn four messy launch files into a polished one-page brief in the Antigravity App using side-by-side drafts, inline comments, and team-ready sharing."
+ },
+ {
+  "id": 236,
+  "en": "What you’ll make"
+ },
+ {
+  "id": 237,
+  "en": "Walk through it step by step"
+ },
+ {
+  "id": 238,
+  "en": "Step 1: Open the sample folder in Knowledge Work layout"
+ },
+ {
+  "id": 239,
+  "en": "Step 2: Turn messy notes and numbers into a first draft"
+ },
+ {
+  "id": 240,
+  "en": "Step 3: Review and tighten with inline artifact comments"
+ },
+ {
+  "id": 241,
+  "en": "Step 4: Package and share for team review"
+ },
+ {
+  "id": 242,
+  "en": "Step 5: Save your preferences or set a weekly check-in (optional)"
+ },
+ {
+  "id": 243,
+  "en": "Why this workflow works"
+ },
+ {
+  "id": 244,
+  "en": "Turn the brief into a slide deck outline (quick tweak)"
+ },
+ {
+  "id": 245,
+  "en": "Stress-test risks and stakeholder questions (quick tweak)"
+ },
+ {
+  "id": 246,
+  "en": "Run the same workflow on your own project folder (your own files)"
+ },
+ {
+  "id": 247,
+  "en": "Draft a launch brief from messy files Antigravity App Learn"
+ },
+ {
+  "id": 248,
+  "en": "Section titled “Draft a launch brief from messy files”"
+ },
+ {
+  "id": 249,
+  "en": "Turn a messy folder of interview notes, support numbers, a draft PDF agenda, and\na leadership checklist into a clean one-page"
+ },
+ {
+  "id": 250,
+  "en": "Q3 Launch Readiness Brief"
+ },
+ {
+  "id": 251,
+  "en": "in\nabout 10 to 15 minutes. Everything happens inside the desktop"
+ },
+ {
+  "id": 252,
+  "en": "using ordinary folders and plain English, with a safe fictional practice\nfolder so you never have to test on confidential work files."
+ },
+ {
+  "id": 253,
+  "en": "Brightleaf Q3 Launch Readiness Brief walkthrough: open the downloadable sample folder in Knowledge Work layout, draft a cited one-page brief from four messy files, apply inline comments, export and inspect the finished PDF for team review, and save your standing rules with /learn. The video has sound."
+ },
+ {
+  "id": 254,
+  "en": "layout is available on personal Google Accounts in an\nup-to-date"
+ },
+ {
+  "id": 255,
+  "en": "). Business and Gemini Enterprise\naccounts use the"
+ },
+ {
+  "id": 256,
+  "en": "layout and run the exact same\nassistant, so every step below works there too. Need help setting up the layout\nfirst? Start with"
+ },
+ {
+  "id": 257,
+  "en": "Step 4 covers both a connected"
+ },
+ {
+  "id": 258,
+  "en": "path ("
+ },
+ {
+  "id": 259,
+  "en": "plugins) and a built-in export path that needs no plugins."
+ },
+ {
+  "id": 260,
+  "en": "Downloadable ZIP practice folder + 4 guided steps (plus 1 optional step)"
+ },
+ {
+  "id": 261,
+  "en": "Time"
+ },
+ {
+  "id": 262,
+  "en": "10 to 15 minutes"
+ },
+ {
+  "id": 263,
+  "en": "(latest version recommended)"
+ },
+ {
+  "id": 264,
+  "en": "Practice files"
+ },
+ {
+  "id": 265,
+  "en": "(45 KB, 4 fictional files for a sample launch review, nothing confidential)"
+ },
+ {
+  "id": 266,
+  "en": "Optional:"
+ },
+ {
+  "id": 267,
+  "en": "Option A (Google Workspace)"
+ },
+ {
+  "id": 268,
+  "en": ": Add the"
+ },
+ {
+  "id": 269,
+  "en": "plugins from"
+ },
+ {
+  "id": 270,
+  "en": "in the Software Engineering layout)."
+ },
+ {
+  "id": 271,
+  "en": "Option B (No plugins)"
+ },
+ {
+  "id": 272,
+  "en": ": Use built-in PDF export in Step 4."
+ },
+ {
+  "id": 273,
+  "en": "Section titled “What you’ll make”"
+ },
+ {
+  "id": 274,
+  "en": "By the end of this walkthrough, you will have:"
+ },
+ {
+  "id": 275,
+  "en": "A one-page"
+ },
+ {
+  "id": 276,
+  "en": "synthesized from four mismatched\nsource files in an"
+ },
+ {
+  "id": 277,
+  "en": "(a clean draft pane beside your\nchat) while your originals stay untouched."
+ },
+ {
+  "id": 278,
+  "en": "Targeted revisions applied with inline artifact comments instead of rewriting\nprompts from scratch."
+ },
+ {
+  "id": 279,
+  "en": "A review-ready handoff for teammates, either as a formatted Google Doc paired\nwith a Gmail draft or as a print-ready PDF paired with a copy-ready review\nemail."
+ },
+ {
+  "id": 280,
+  "en": "An optional saved writing rule ("
+ },
+ {
+  "id": 281,
+  "en": ") or recurring weekly check-in\n("
+ },
+ {
+  "id": 282,
+  "en": ") you can reuse on future projects."
+ },
+ {
+  "id": 283,
+  "en": "Here is what sits inside"
+ },
+ {
+  "id": 284,
+  "en": "What’s inside"
+ },
+ {
+  "id": 285,
+  "en": "Messy notes from five customer calls with rough shorthand and two conflicting onboarding quotes."
+ },
+ {
+  "id": 286,
+  "en": "(spreadsheet)"
+ },
+ {
+  "id": 287,
+  "en": "Support ticket counts by theme (354 total tickets), fix effort estimates, and Q3 channel budgets (including Paid Social $13,000 over cap)."
+ },
+ {
+  "id": 288,
+  "en": "A one-page draft operations agenda with tentative dates, two missing"
+ },
+ {
+  "id": 289,
+  "en": "owners, and three open questions."
+ },
+ {
+  "id": 290,
+  "en": "Leadership’s four-part template for quarterly readouts."
+ },
+ {
+  "id": 291,
+  "en": "Section titled “Walk through it step by step”"
+ },
+ {
+  "id": 292,
+  "en": "Section titled “Step 1: Open the sample folder in Knowledge Work layout”"
+ },
+ {
+  "id": 293,
+  "en": "and\nunpack it into a regular folder (on macOS, double-click the ZIP; on Windows,\nright-click and choose"
+ }
+]

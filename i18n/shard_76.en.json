@@ -1,0 +1,778 @@
+[
+ {
+  "id": 1,
+  "en": "banner to open the original conversation directly.\nIf the original conversation was deleted, the banner displays"
+ },
+ {
+  "id": 2,
+  "en": "binding, play-money\nsettlement rules, and a single-screen layout) upfront."
+ },
+ {
+  "id": 3,
+  "en": "branches the conversation history, not your local Git\nworking tree. If you plan to make conflicting file edits across branches, create\na separate Git branch or worktree, or stash uncommitted changes first."
+ },
+ {
+  "id": 4,
+  "en": "built-ins + HTML5 Canvas)"
+ },
+ {
+  "id": 5,
+  "en": "but leaves your files as they are, and only opens when the conversation has\nprompts to rewind to."
+ },
+ {
+  "id": 6,
+  "en": "button\nappears only on completed agent responses. To fork while a turn is running,\nuse"
+ },
+ {
+  "id": 7,
+  "en": "category also displays the\nshortcut next to each command that has one."
+ },
+ {
+  "id": 8,
+  "en": "category selected:"
+ },
+ {
+  "id": 9,
+  "en": "check on real user clicks and live SSE updates."
+ },
+ {
+  "id": 10,
+  "en": "column above shows which slash commands your editor supports; keyboard\nshortcuts follow each host editor’s keymap (see"
+ },
+ {
+  "id": 11,
+  "en": "command cheat sheet"
+ },
+ {
+  "id": 12,
+  "en": "command for the original conversation:"
+ },
+ {
+  "id": 13,
+  "en": "command isn’t available when you sign in with a Gemini API key. Check your key’s usage in"
+ },
+ {
+  "id": 14,
+  "en": "command palette"
+ },
+ {
+  "id": 15,
+  "en": "command printed by"
+ },
+ {
+  "id": 16,
+  "en": "command so you can jump back to the original thread at any time. For a full\nwalkthrough covering both the Antigravity App and the Antigravity CLI, see"
+ },
+ {
+  "id": 17,
+  "en": "connects to local"
+ },
+ {
+  "id": 18,
+  "en": "conversations. In\nthe CLI,"
+ },
+ {
+  "id": 19,
+  "en": "customization building blocks"
+ },
+ {
+  "id": 20,
+  "en": "directly with"
+ },
+ {
+  "id": 21,
+  "en": "directly, ask Antigravity in your\nconversation to restart Skycrest Archipelago on another port, or run"
+ },
+ {
+  "id": 22,
+  "en": "directly, ask Antigravity in your conversation to\nrestart BounceOdds on another port, or run"
+ },
+ {
+  "id": 23,
+  "en": "doesn’t appear in the command menu, and Chrome DevTools MCP tools,\nincluding the Chrome DevTools plugin, fail with a permission error even if you\nhaven’t set any deny rules."
+ },
+ {
+  "id": 24,
+  "en": "doesn’t match a valid project configuration file,"
+ },
+ {
+  "id": 25,
+  "en": "dropdown ("
+ },
+ {
+  "id": 26,
+  "en": "exact hex\ncodes"
+ },
+ {
+  "id": 27,
+  "en": "fails with a connection error, and the App stops updating\nwithout showing an error."
+ },
+ {
+  "id": 28,
+  "en": "field, then click"
+ },
+ {
+  "id": 29,
+  "en": "field, then press"
+ },
+ {
+  "id": 30,
+  "en": "finishes in the"
+ },
+ {
+  "id": 31,
+  "en": "first if over the limit), updating conversation ID references in text artifacts. For earlier-turn forks, copied artifacts reflect the current state rather than the earlier turn."
+ },
+ {
+  "id": 32,
+  "en": "folder using Finder, File Explorer,\nor the folder picker, then open it as a new project in the"
+ },
+ {
+  "id": 33,
+  "en": "folder using Finder, File Explorer, or the\nfolder picker, then open it as a new project in the"
+ },
+ {
+  "id": 34,
+  "en": "folder:"
+ },
+ {
+  "id": 35,
+  "en": "for JSON)."
+ },
+ {
+  "id": 36,
+  "en": "for design, review, or research branches that\nread the same files without making conflicting edits. Choose"
+ },
+ {
+  "id": 37,
+  "en": "for full loading\npriority."
+ },
+ {
+  "id": 38,
+  "en": "for setup steps and limitations."
+ },
+ {
+  "id": 39,
+  "en": "for supported local features. Antigravity doesn’t consume your plan quota first, and it doesn’t automatically fall back to your plan if your API key hits a rate limit, runs out of quota, or returns an authentication error—requests fail until you fix or replace the key, or delete it and relaunch."
+ },
+ {
+  "id": 40,
+  "en": "for the built-in browser) or Antigravity CLI ("
+ },
+ {
+  "id": 41,
+  "en": "from the\nterminal."
+ },
+ {
+  "id": 42,
+  "en": "from your shell to start an interactive session, resume work, or run a\none-off prompt non-interactively:"
+ },
+ {
+  "id": 43,
+  "en": "has no default\nshortcut, but you can assign one in"
+ },
+ {
+  "id": 44,
+  "en": "icon in the left sidebar, click"
+ },
+ {
+  "id": 45,
+  "en": "if your terminal doesn’t send"
+ },
+ {
+  "id": 46,
+  "en": "in Terminal\nor the"
+ },
+ {
+  "id": 47,
+  "en": "in an empty prompt box.\nThe"
+ },
+ {
+  "id": 48,
+  "en": "in full-screen mode, or the chat-only rewind picker in inline mode ("
+ },
+ {
+  "id": 49,
+  "en": "in the\nCLI aren’t available in"
+ },
+ {
+  "id": 50,
+  "en": "in the Google Cloud console,"
+ },
+ {
+  "id": 51,
+  "en": "in the Knowledge Work layout."
+ },
+ {
+  "id": 52,
+  "en": "in the conversation header or"
+ },
+ {
+  "id": 53,
+  "en": "in the desktop"
+ },
+ {
+  "id": 54,
+  "en": "in the fork if needed."
+ },
+ {
+  "id": 55,
+  "en": "in the header to add arcade bumpers and five\nbottom payout buckets (for example"
+ },
+ {
+  "id": 56,
+  "en": "in the message box or prompt box to filter available"
+ },
+ {
+  "id": 57,
+  "en": "in the prompt or message box"
+ },
+ {
+  "id": 58,
+  "en": "in the tab header. If your project is a\nGit repository, choose"
+ },
+ {
+  "id": 59,
+  "en": "in the tab header. If you’re asked\nwhere to create the conversation, such as the current folder or a new worktree,\nchoose one. Antigravity opens the new conversation and closes the side question\ntab. You can’t promote a side question that’s still running or one that you\nasked in a subagent’s conversation."
+ },
+ {
+  "id": 60,
+  "en": "in your browser (or the built-in browser in the\nAntigravity App) and explore:"
+ },
+ {
+  "id": 61,
+  "en": "in your browser (or the built-in browser in the\nAntigravity App) and play a few rounds:"
+ },
+ {
+  "id": 62,
+  "en": "in your editor. For the file format\nand remappable actions, refer to"
+ },
+ {
+  "id": 63,
+  "en": "in your prompt so every hero banner, onboarding\ncard, or product illustration matches your design system."
+ },
+ {
+  "id": 64,
+  "en": "in your shell to return."
+ },
+ {
+  "id": 65,
+  "en": "inside it:"
+ },
+ {
+  "id": 66,
+  "en": "into a new parallel session, optionally in another project."
+ },
+ {
+  "id": 67,
+  "en": "is an interactive TUI command (usable with both Google\nsign-in and a Gemini API key) and isn’t available in headless mode ("
+ },
+ {
+  "id": 68,
+  "en": "is available ("
+ },
+ {
+  "id": 69,
+  "en": "is available under the"
+ },
+ {
+  "id": 70,
+  "en": "is rolling out in Google Antigravity. Nano\nBanana 3 is Google’s best and most precise image model yet, and just like with"
+ },
+ {
+  "id": 71,
+  "en": "is the panel at the\ntop right of a conversation that links to views such as"
+ },
+ {
+  "id": 72,
+  "en": "is your active project\nfirst. Click"
+ },
+ {
+  "id": 73,
+  "en": "jump between turns when focus is outside a text\ninput. The split shortcuts open a second conversation next to or below the\ncurrent one."
+ },
+ {
+  "id": 74,
+  "en": "list reflects the keys currently bound, including any\nthat you changed, except for basic navigation keys such as arrow keys. Press"
+ },
+ {
+  "id": 75,
+  "en": "list), and confirmation prompts:"
+ },
+ {
+  "id": 76,
+  "en": "locks down that contract\nin a short reviewable artifact before a single file is created, so every module\nbuilds in sync on the first pass."
+ },
+ {
+  "id": 77,
+  "en": "macOS and Windows"
+ },
+ {
+  "id": 78,
+  "en": "macOS users can now execute agent terminal commands within"
+ },
+ {
+  "id": 79,
+  "en": "mention context"
+ },
+ {
+  "id": 80,
+  "en": "middle-slot payout rules or starting play-money balance), then click"
+ },
+ {
+  "id": 81,
+  "en": "model quota"
+ },
+ {
+  "id": 82,
+  "en": "named fonts"
+ },
+ {
+  "id": 83,
+  "en": "next to the"
+ },
+ {
+  "id": 84,
+  "en": "next to the selection."
+ },
+ {
+  "id": 85,
+  "en": "notes when a\ncommand also works in IDE extensions. For commands shared with the Antigravity\nApp, refer to"
+ },
+ {
+  "id": 86,
+  "en": "notice (or restart Antigravity App manually). After relaunching, the status changes to"
+ },
+ {
+  "id": 87,
+  "en": "notice at the branch point."
+ },
+ {
+  "id": 88,
+  "en": "on\nWindows and Linux) and select"
+ },
+ {
+  "id": 89,
+  "en": "on Windows and Linux) focuses the Settings\nsearch box and selects any existing query."
+ },
+ {
+  "id": 90,
+  "en": "on Windows and Linux) to start building."
+ },
+ {
+  "id": 91,
+  "en": "on Windows and Linux). In the"
+ },
+ {
+  "id": 92,
+  "en": "on a personal Google Account. In the"
+ },
+ {
+  "id": 93,
+  "en": "on an earlier prompt (App) or"
+ },
+ {
+  "id": 94,
+  "en": "on each bounce."
+ },
+ {
+  "id": 95,
+  "en": "on launch."
+ },
+ {
+  "id": 96,
+  "en": "on macOS\n("
+ },
+ {
+  "id": 97,
+  "en": "on paid Google AI Pro, Google AI Ultra, and Gemini Enterprise\nplans."
+ },
+ {
+  "id": 98,
+  "en": "once to highlight the prompt to rewind to (the\nlatest prompt, or the nearest one at or above the top of the view if you\nscrolled up), then\npress"
+ },
+ {
+  "id": 99,
+  "en": "only)"
+ },
+ {
+  "id": 100,
+  "en": "opens a"
+ },
+ {
+  "id": 101,
+  "en": "option)."
+ },
+ {
+  "id": 102,
+  "en": "or click outside the field to save it automatically. Press"
+ },
+ {
+  "id": 103,
+  "en": "or let the agent load automatically"
+ },
+ {
+  "id": 104,
+  "en": "or manage with"
+ },
+ {
+  "id": 105,
+  "en": "or replace or delete it under"
+ },
+ {
+  "id": 106,
+  "en": "or see"
+ },
+ {
+  "id": 107,
+  "en": "or select"
+ },
+ {
+  "id": 108,
+  "en": "page where you pick both."
+ },
+ {
+  "id": 109,
+  "en": "panel prior to CLI"
+ },
+ {
+  "id": 110,
+  "en": "panel, inspect"
+ },
+ {
+  "id": 111,
+  "en": "pass at the end confirms live SSE streaming,\nCanvas animation, real trade clicks, and zero console errors without spending\nextra turns on visual debugging loops."
+ },
+ {
+  "id": 112,
+  "en": "per share, exact buy/sell play-money settlement, and distinct rules for"
+ },
+ {
+  "id": 113,
+  "en": "preset ("
+ },
+ {
+  "id": 114,
+  "en": "preset in"
+ },
+ {
+  "id": 115,
+  "en": "preset starting in"
+ },
+ {
+  "id": 116,
+  "en": "preset, commands run without prompting inside the sandbox when available and require approval to run outside it (or require approval for every command if the sandbox isn’t available). Under"
+ },
+ {
+  "id": 117,
+  "en": "presets are consolidated into"
+ },
+ {
+  "id": 118,
+  "en": "presets, the agent runs terminal commands inside an isolated sandbox, which by default has access only to your workspace and system temp directories, and no network access. Commands can run without manual approval in the sandbox, and your permission grants can further shape what the sandbox can reach:"
+ },
+ {
+  "id": 119,
+  "en": "prompt lets\nyou review and approve the server physics, live odds stream, rival bots, and\nCanvas UI before Antigravity writes any code. Antigravity then builds the app\nand verifies it with unit tests and a single"
+ },
+ {
+  "id": 120,
+  "en": "proves deterministic physics, normalized odds, and play-money accounting in\nmilliseconds. A single"
+ },
+ {
+  "id": 121,
+  "en": "quota profile"
+ },
+ {
+  "id": 122,
+  "en": "reference images"
+ },
+ {
+  "id": 123,
+  "en": "reports an error and keeps you in the current conversation."
+ },
+ {
+  "id": 124,
+  "en": "requires a\nsingle-folder workspace whose Git repository has at least one commit. For\nmulti-folder workspaces or repositories with no commits yet, use"
+ },
+ {
+  "id": 125,
+  "en": "rewinds right away. The CLI puts that prompt\nback in the input box so you can edit and resend it, and your workspace files\nstay as they are."
+ },
+ {
+  "id": 126,
+  "en": "rival bots"
+ },
+ {
+  "id": 127,
+  "en": "row was consolidated into"
+ },
+ {
+  "id": 128,
+  "en": "row)."
+ },
+ {
+  "id": 129,
+  "en": "rule. On hosts without a terminal sandbox, every command requires approval."
+ },
+ {
+  "id": 130,
+  "en": "runs commands in the sandbox when available and asks outside (or asks\nbefore every command if the sandbox isn’t available)."
+ },
+ {
+  "id": 131,
+  "en": "s approved precedents in Smarter Drafter."
+ },
+ {
+  "id": 132,
+  "en": "s conversation."
+ },
+ {
+  "id": 133,
+  "en": "script.js open in the Antigravity IDE with green inline diff highlights, Accept and Reject controls above each change, an inline comment box reading Can you make this 7 seconds instead with an Add Comment to Chat button, and the Agent side panel on the right"
+ },
+ {
+  "id": 134,
+  "en": "section above"
+ },
+ {
+  "id": 135,
+  "en": "setting for the Option key in iTerm2."
+ },
+ {
+  "id": 136,
+  "en": "setting isn’t available on Antigravity Web, Android, IDE extensions, or CLI-launched web sessions. For CLI usage, set"
+ },
+ {
+  "id": 137,
+  "en": "setting sends messages immediately, and sent\nimmediately if the setting queues them."
+ },
+ {
+  "id": 138,
+  "en": "share prices update on every ricochet"
+ },
+ {
+  "id": 139,
+  "en": "shortcut back to"
+ },
+ {
+  "id": 140,
+  "en": "shows a hint\nbelow the prompt, and the second one opens the view:"
+ },
+ {
+  "id": 141,
+  "en": "side question"
+ },
+ {
+  "id": 142,
+  "en": "side question as a conversation"
+ },
+ {
+  "id": 143,
+  "en": "slash commands overview"
+ },
+ {
+  "id": 144,
+  "en": "smoke check"
+ },
+ {
+  "id": 145,
+  "en": "smoke check after unit tests"
+ },
+ {
+  "id": 146,
+  "en": "smoke check."
+ },
+ {
+  "id": 147,
+  "en": "so the two terminals don’t write to the same conversation."
+ },
+ {
+  "id": 148,
+  "en": "so you can check the design before any\nsource files are written:"
+ },
+ {
+  "id": 149,
+  "en": "starter prompt + review + targeted"
+ },
+ {
+  "id": 150,
+  "en": "starts a fresh\nagent process without carrying over in-memory process state."
+ },
+ {
+  "id": 151,
+  "en": "there resolves to the same sandboxed preset."
+ },
+ {
+  "id": 152,
+  "en": "to\nclose it."
+ },
+ {
+  "id": 153,
+  "en": "to\nrewind only the conversation."
+ },
+ {
+  "id": 154,
+  "en": "to\nselect"
+ },
+ {
+  "id": 155,
+  "en": "to align\non multi-file architecture and edge cases before any files are created."
+ },
+ {
+  "id": 156,
+  "en": "to approve. You\ncan also reply directly in the prompt with any tweaks before code is written."
+ },
+ {
+  "id": 157,
+  "en": "to ask a\nread-only side question without interrupting the active turn. When you have text\nselected in an agent response, an artifact, a file, or a diff,"
+ },
+ {
+  "id": 158,
+  "en": "to bill local conversation model usage directly at Gemini Developer API pricing instead of using your Antigravity plan quota:"
+ },
+ {
+  "id": 159,
+  "en": "to bill local conversations to your Gemini Developer API account instead of your Antigravity plan quota. This option is for personal Google Accounts only and isn’t available for Google Workspace or Gemini Enterprise accounts. Refer to"
+ },
+ {
+  "id": 160,
+  "en": "to branch that conversation from its latest step."
+ },
+ {
+  "id": 161,
+  "en": "to check your quota without starting an interactive session. It prints one row per quota limit, showing the model group, the limit, how much is left (a percentage or a count), and when it resets:"
+ },
+ {
+  "id": 162,
+  "en": "to discard an unsaved draft."
+ },
+ {
+  "id": 163,
+  "en": "to go to the next or previous match."
+ },
+ {
+  "id": 164,
+  "en": "to leave bash mode. Use"
+ },
+ {
+  "id": 165,
+  "en": "to lock down server\nphysics, live odds streaming, and rival bots before building, then verifies\nthe app with"
+ },
+ {
+  "id": 166,
+  "en": "to move a branched copy of your conversation into another\nconfigured"
+ },
+ {
+  "id": 167,
+  "en": "to rewind only\nthe conversation history while keeping your workspace file edits intact. In the\nCLI, use"
+ },
+ {
+  "id": 168,
+  "en": "to rewind the conversation history and your files, or press"
+ },
+ {
+  "id": 169,
+  "en": "to run Gemini models directly against the Gemini Developer API. Use this option when you want local conversation model usage billed directly to your Gemini API account instead of drawing from your Antigravity plan quota."
+ },
+ {
+  "id": 170,
+  "en": "to run a"
+ },
+ {
+  "id": 171,
+  "en": "to scroll the list, and press"
+ },
+ {
+  "id": 172,
+  "en": "to trade play money against"
+ },
+ {
+  "id": 173,
+  "en": "toggle, Node unit tests, and one"
+ },
+ {
+  "id": 174,
+  "en": "toggles mute only)."
+ },
+ {
+  "id": 175,
+  "en": "transcript mode"
+ },
+ {
+  "id": 176,
+  "en": "transparent backgrounds"
+ },
+ {
+  "id": 177,
+  "en": "twice on an empty\nprompt while the agent is idle to look back through the conversation, or to\nrewind it without touching your files. The first"
+ },
+ {
+  "id": 178,
+  "en": "twice on an empty prompt and pick a prompt to rewind only the conversation"
+ },
+ {
+  "id": 179,
+  "en": "twice to clear your prompt box (when no streaming is active). On an empty prompt while the agent is idle, this opens"
+ },
+ {
+  "id": 180,
+  "en": "until remote dropdown labels finish syncing, and selecting"
+ },
+ {
+  "id": 181,
+  "en": "uses on a dark terminal background:"
+ },
+ {
+  "id": 182,
+  "en": "uses on a light terminal background:"
+ },
+ {
+  "id": 183,
+  "en": "was consolidated to"
+ },
+ {
+  "id": 184,
+  "en": "when available and require approval to run outside it (under"
+ },
+ {
+  "id": 185,
+  "en": "when you want two conversations to edit, build, and\ntest different implementations at the same time."
+ },
+ {
+  "id": 186,
+  "en": "when your terminal’s background changes between light and dark)."
+ },
+ {
+  "id": 187,
+  "en": "while that\nproject is active:"
+ },
+ {
+  "id": 188,
+  "en": "with no arguments (aliases"
+ },
+ {
+  "id": 189,
+  "en": "with seeded randomness, anti-stall nudges on peg tops, and live Server-Sent Events streaming."
+ },
+ {
+  "id": 190,
+  "en": "without starting the TUI ("
+ },
+ {
+  "id": 191,
+  "en": "work only when your terminal sends"
+ },
+ {
+  "id": 192,
+  "en": "your API key always takes precedence over your Antigravity plan"
+ },
+ {
+  "id": 193,
+  "en": "’s Hacker News\nproject"
+ },
+ {
+  "id": 194,
+  "en": "“Run commands in sandbox; ask before sensitive operations.”"
+ }
+]

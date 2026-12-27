@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "Both use the same assistant, models, skills, and permissions. Business and\nGemini Enterprise accounts always use"
+ },
+ {
+  "id": 2,
+  "en": "BounceOdds"
+ },
+ {
+  "id": 3,
+  "en": "Bounded scope; no hand-offs needed."
+ },
+ {
+  "id": 4,
+  "en": "Bring Claude, GPT, Kimi"
+ },
+ {
+  "id": 5,
+  "en": "Browse and add Google Workspace and Build with Google plugins directly in Antigravity Web for immediate use in new cloud conversations."
+ },
+ {
+  "id": 6,
+  "en": "Browse and add curated Google Workspace and Build with Google integrations directly from the left sidebar."
+ },
+ {
+  "id": 7,
+  "en": "Browse and discover skills"
+ },
+ {
+  "id": 8,
+  "en": "Browse and install curated Google and partner plugins."
+ },
+ {
+  "id": 9,
+  "en": "Browser gallery UI"
+ },
+ {
+  "id": 10,
+  "en": "Browser guide"
+ },
+ {
+  "id": 11,
+  "en": "Build a"
+ },
+ {
+  "id": 12,
+  "en": "Build a 3D pop-out poster studio"
+ },
+ {
+  "id": 13,
+  "en": "Build a 3D pop-out poster studio Antigravity App Learn"
+ },
+ {
+  "id": 14,
+  "en": "Build a 3D pop-out poster studio | Google Antigravity Docs"
+ },
+ {
+  "id": 15,
+  "en": "Build a zero-dependency Node.js and browser 3D Pop-Out Poster Studio powered by Nano Banana 3 layer splitting, using /rewind to snap visual experiments back cleanly and /copy btw to paste tailored layer-swap prompts."
+ },
+ {
+  "id": 16,
+  "en": "Build a zero-dependency Node.js studio powered by Nano Banana 3 that splits flat posters into editable floating 3D layers, using /rewind to snap bold visual experiments back cleanly and /copy btw to paste tailored layer-swap prompts."
+ },
+ {
+  "id": 17,
+  "en": "Build code, review drafts, PDFs, or web pages visually, multitask, or schedule jobs"
+ },
+ {
+  "id": 18,
+  "en": "Build skills that improve over time with"
+ },
+ {
+  "id": 19,
+  "en": "Build skills that improve over time with /learn"
+ },
+ {
+  "id": 20,
+  "en": "Build three interacting parts of a feature"
+ },
+ {
+  "id": 21,
+  "en": "Build, challenge, check in turns"
+ },
+ {
+  "id": 22,
+  "en": "Built for science workflows"
+ },
+ {
+  "id": 23,
+  "en": "Built-in browser and side panel"
+ },
+ {
+  "id": 24,
+  "en": "Built-in browser tab mute toggle, scroll to top, and new partner plugins"
+ },
+ {
+  "id": 25,
+  "en": "Built-in panel extensions"
+ },
+ {
+  "id": 26,
+  "en": "Built-in sign-in prompts instead of manual login or API-key setup."
+ },
+ {
+  "id": 27,
+  "en": "Built-in status line after the active model (for example,"
+ },
+ {
+  "id": 28,
+  "en": "Built-in tools edit the files, a"
+ },
+ {
+  "id": 29,
+  "en": "Built-in usage indicators"
+ },
+ {
+  "id": 30,
+  "en": "By default, Ghostty and iTerm2 auto-hide an unchanged progress bar after about 15 seconds. Windows Terminal and ConEmu keep the bar visible until the CLI clears it."
+ },
+ {
+  "id": 31,
+  "en": "CLI Quickstart"
+ },
+ {
+  "id": 32,
+  "en": "CLI agents"
+ },
+ {
+  "id": 33,
+  "en": "CLI automation"
+ },
+ {
+  "id": 34,
+  "en": "CLI guide"
+ },
+ {
+  "id": 35,
+  "en": "CLI permission rules"
+ },
+ {
+  "id": 36,
+  "en": "Can I use third-party software (such as Hermes, OpenClaw, OpenCode, or Claude Code) with my Antigravity account?"
+ },
+ {
+  "id": 37,
+  "en": "Canada only."
+ },
+ {
+  "id": 38,
+  "en": "Capabilities are tailored to each surface's execution target. Remote Agents on Antigravity Web requires a personal Google Account on Google AI Pro or Google AI Ultra and supports cloud Automations (/automation), /swarm, and curated Marketplace plugins (local MCP client configs, local cron sidecars, and /teamwork apply to local surfaces). Enterprise features under IDE Ext. apply to Antigravity IDE extensions (GA in VS Code, Visual Studio, JetBrains, Zed, Xcode, and Eclipse; Preview in Android Studio)."
+ },
+ {
+  "id": 39,
+  "en": "Capped the height of large square and portrait images embedded in chat responses so they fit cleanly inside the conversation view."
+ },
+ {
+  "id": 40,
+  "en": "Capture or refine a skill with"
+ },
+ {
+  "id": 41,
+  "en": "Change permission levels quickly"
+ },
+ {
+  "id": 42,
+  "en": "Chat Layout"
+ },
+ {
+  "id": 43,
+  "en": "Chat beside your code with active repository, Git branch, and Gemini 4 model controls."
+ },
+ {
+  "id": 44,
+  "en": "Chat with workspace context in the docked right Agent panel while keeping active source tabs open on the left."
+ },
+ {
+  "id": 45,
+  "en": "Cheat sheet operating system"
+ },
+ {
+  "id": 46,
+  "en": "Check each linked guide above for full operating system requirements, minimum\nversions, voice support, and unsupported CLI (terminal app) commands."
+ },
+ {
+  "id": 47,
+  "en": "Check three causes of slow startup"
+ },
+ {
+  "id": 48,
+  "en": "Choose Gemini 4 models and permission presets per conversation directly from the browser message box."
+ },
+ {
+  "id": 49,
+  "en": "Choose between Connect over SSH, Remote Control, and Remote Agents based on where you type and where Antigravity works."
+ },
+ {
+  "id": 50,
+  "en": "Choose between skills, external connections (MCP), interactive panels, background helpers, and plugins."
+ },
+ {
+  "id": 51,
+  "en": "Choose how much Antigravity can do without asking, and pick between live chat, /schedule, /automation, and one-shot agy -p terminal runs when you step away."
+ },
+ {
+  "id": 52,
+  "en": "Choose how you want to run sessions from the browser:"
+ },
+ {
+  "id": 53,
+  "en": "Choose the lightest way to extend Antigravity across built-in tools, skills, external connections (MCP), interactive panels, background helpers, and plugins."
+ },
+ {
+  "id": 54,
+  "en": "Choosing a surface"
+ },
+ {
+  "id": 55,
+  "en": "Choosing a surface  Learn"
+ },
+ {
+  "id": 56,
+  "en": "Choosing a surface | Google Antigravity Docs"
+ },
+ {
+  "id": 57,
+  "en": "Choosing an agent pattern"
+ },
+ {
+  "id": 58,
+  "en": "Choosing an agent pattern  Learn"
+ },
+ {
+  "id": 59,
+  "en": "Choosing an agent pattern | Google Antigravity Docs"
+ },
+ {
+  "id": 60,
+  "en": "Choosing between similar options"
+ },
+ {
+  "id": 61,
+  "en": "Choosing your workflow"
+ },
+ {
+  "id": 62,
+  "en": "Clear up vague requests with"
+ },
+ {
+  "id": 63,
+  "en": "Click the ring to open the usage popover:"
+ },
+ {
+  "id": 64,
+  "en": "Clicking"
+ },
+ {
+  "id": 65,
+  "en": "Close UI simulator"
+ },
+ {
+  "id": 66,
+  "en": "Cloud project and message box"
+ },
+ {
+  "id": 67,
+  "en": "Cloud projects"
+ },
+ {
+  "id": 68,
+  "en": "Cloud workspace"
+ },
+ {
+  "id": 69,
+  "en": "Cloud-hosted"
+ },
+ {
+  "id": 70,
+  "en": "Co-trained with Google DeepMind. Powering all local agents with frontier speed, configurable reasoning levels, and large context capacity across Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon, and Gemini 4 Hydrogen."
+ },
+ {
+  "id": 71,
+  "en": "Code diff"
+ },
+ {
+  "id": 72,
+  "en": "Code walkthrough"
+ },
+ {
+  "id": 73,
+  "en": "Combine AlphaGenome and major genetics databases to analyze DNA variants, gene regulation, and links between genes and disease."
+ },
+ {
+  "id": 74,
+  "en": "Combine policy.deny_all() with policy.allow("
+ },
+ {
+  "id": 75,
+  "en": "Coming from another AI tool?"
+ },
+ {
+  "id": 76,
+  "en": "Common pitfalls"
+ },
+ {
+  "id": 77,
+  "en": "Compare Connect over SSH, Remote Control, and Remote Agents by where you type, where Antigravity works, and what happens if your computer sleeps."
+ },
+ {
+  "id": 78,
+  "en": "Compare Gemini 4 models, reasoning levels, and plan availability."
+ },
+ {
+  "id": 79,
+  "en": "Compare at a glance"
+ },
+ {
+  "id": 80,
+  "en": "Compare models, reasoning depth, and Orchestrator pairings."
+ },
+ {
+  "id": 81,
+  "en": "Compare permission levels in the desktop"
+ },
+ {
+  "id": 82,
+  "en": "Compare shared App and CLI features alongside surface-specific extras."
+ },
+ {
+  "id": 83,
+  "en": "Compare the Antigravity App, Antigravity CLI, IDE extensions, and Python SDK for your workflow."
+ },
+ {
+  "id": 84,
+  "en": "Compare the Antigravity App, Antigravity CLI, IDE extensions, and Python SDK so you can pick the right place to work and see what carries over when you switch."
+ },
+ {
+  "id": 85,
+  "en": "Compare the desktop App, terminal CLI, code-editor extensions, and Python library (SDK), and see what carries over when you switch."
+ },
+ {
+  "id": 86,
+  "en": "ConEmu"
+ },
+ {
+  "id": 87,
+  "en": "Configures a recurring scheduled automation that runs in the cloud under"
+ },
+ {
+  "id": 88,
+  "en": "Connect Antigravity as an ACP agent inside Android Studio and JetBrains with explicit tool approvals."
+ },
+ {
+  "id": 89,
+  "en": "Connect Docs, Sheets, Slides, Drive, Calendar, Gmail, Gemini API, Firebase, and Android CLI directly inside Remote Agents."
+ },
+ {
+  "id": 90,
+  "en": "Connect GitHub repositories, Google Drive files, or uploaded files that persist across conversations in your cloud project."
+ },
+ {
+  "id": 91,
+  "en": "Connect JetBrains IDEs, Android Studio, Zed, and other ACP clients to Antigravity CLI."
+ },
+ {
+  "id": 92,
+  "en": "Connect from desktop or mobile browsers to active local App and CLI sessions."
+ },
+ {
+  "id": 93,
+  "en": "Connected change across several files:"
+ },
+ {
+  "id": 94,
+  "en": "Context Window"
+ },
+ {
+  "id": 95,
+  "en": "Context and output panel"
+ },
+ {
+  "id": 96,
+  "en": "Context and quota indicator"
+ },
+ {
+  "id": 97,
+  "en": "Contrarian"
+ },
+ {
+  "id": 98,
+  "en": "Conversing with antiquity"
+ },
+ {
+  "id": 99,
+  "en": "Coordinate specialist workers on a shared board while reviewing their workspace edits in real time."
+ },
+ {
+  "id": 100,
+  "en": "Coordinator and task stream"
+ },
+ {
+  "id": 101,
+  "en": "Copy CLI install command: agy plugin install aiven@antigravity-plugins-partners"
+ },
+ {
+  "id": 102,
+  "en": "Copy CLI install command: agy plugin install boardwise@antigravity-plugins-partners"
+ },
+ {
+  "id": 103,
+  "en": "Copy CLI install command: agy plugin install cad"
+ },
+ {
+  "id": 104,
+  "en": "Copy CLI install command: agy plugin install cortex-appsec@antigravity-plugins-partners"
+ },
+ {
+  "id": 105,
+  "en": "Copy CLI install command: agy plugin install directcase-legal-search@antigravity-plugins-partners"
+ },
+ {
+  "id": 106,
+  "en": "Copy CLI install command: agy plugin install expo@antigravity-plugins-partners"
+ },
+ {
+  "id": 107,
+  "en": "Copy CLI install command: agy plugin install firecrawl@antigravity-plugins-partners"
+ },
+ {
+  "id": 108,
+  "en": "Copy CLI install command: agy plugin install obsidian@antigravity-plugins-partners"
+ },
+ {
+  "id": 109,
+  "en": "Copy CLI install command: agy plugin install res-ipsa@antigravity-plugins-partners"
+ },
+ {
+  "id": 110,
+  "en": "Copy CLI install command: agy plugin install sinch@antigravity-plugins-partners"
+ },
+ {
+  "id": 111,
+  "en": "Copy CLI install command: agy plugin install solve-eu@antigravity-plugins-partners"
+ },
+ {
+  "id": 112,
+  "en": "Copy CLI install command: agy plugin install syntheia@antigravity-plugins-partners"
+ },
+ {
+  "id": 113,
+  "en": "Copy CLI install command: agy plugin install vasara@antigravity-plugins-partners"
+ },
+ {
+  "id": 114,
+  "en": "Copy: agy plugin install aiven@antigravity-plugins-partners"
+ },
+ {
+  "id": 115,
+  "en": "Copy: agy plugin install boardwise@antigravity-plugins-partners"
+ },
+ {
+  "id": 116,
+  "en": "Copy: agy plugin install cad"
+ },
+ {
+  "id": 117,
+  "en": "Copy: agy plugin install cortex-appsec@antigravity-plugins-partners"
+ },
+ {
+  "id": 118,
+  "en": "Copy: agy plugin install directcase-legal-search@antigravity-plugins-partners"
+ },
+ {
+  "id": 119,
+  "en": "Copy: agy plugin install expo@antigravity-plugins-partners"
+ },
+ {
+  "id": 120,
+  "en": "Copy: agy plugin install firecrawl@antigravity-plugins-partners"
+ },
+ {
+  "id": 121,
+  "en": "Copy: agy plugin install obsidian@antigravity-plugins-partners"
+ },
+ {
+  "id": 122,
+  "en": "Copy: agy plugin install res-ipsa@antigravity-plugins-partners"
+ },
+ {
+  "id": 123,
+  "en": "Copy: agy plugin install sinch@antigravity-plugins-partners"
+ },
+ {
+  "id": 124,
+  "en": "Copy: agy plugin install solve-eu@antigravity-plugins-partners"
+ },
+ {
+  "id": 125,
+  "en": "Copy: agy plugin install syntheia@antigravity-plugins-partners"
+ },
+ {
+  "id": 126,
+  "en": "Copy: agy plugin install vasara@antigravity-plugins-partners"
+ },
+ {
+  "id": 127,
+  "en": "Core web commands and controls"
+ },
+ {
+  "id": 128,
+  "en": "Cortex AppSec external documentation"
+ },
+ {
+  "id": 129,
+  "en": "Create New\nProject"
+ },
+ {
+  "id": 130,
+  "en": "Create Project dialog in the Antigravity App with the Remote tab selected and the Add Resource button"
+ },
+ {
+  "id": 131,
+  "en": "Creative apps invite bold visual swings, and half of them miss."
+ },
+ {
+  "id": 132,
+  "en": "Curated Marketplace plugins"
+ },
+ {
+  "id": 133,
+  "en": "Current chat rules"
+ },
+ {
+  "id": 134,
+  "en": "Custom background code running beside the App (off until enabled)."
+ },
+ {
+  "id": 135,
+  "en": "Cycle execution modes"
+ },
+ {
+  "id": 136,
+  "en": "Daily digests and weekly reports."
+ },
+ {
+  "id": 137,
+  "en": "Dec 1, 2026"
+ },
+ {
+  "id": 138,
+  "en": "December 10, 2026"
+ },
+ {
+  "id": 139,
+  "en": "December 11, 2026"
+ },
+ {
+  "id": 140,
+  "en": "Decide between one chat and Orchestrator, /boost, /swarm, or /run-workflow."
+ },
+ {
+  "id": 141,
+  "en": "Delegate web tasks to browser"
+ },
+ {
+  "id": 142,
+  "en": "Desktop app"
+ },
+ {
+  "id": 143,
+  "en": "Desktop workspace, no command line needed, plus a"
+ },
+ {
+  "id": 144,
+  "en": "Develop, verify, deploy, and monitor mobile apps with Expo and React Native, from Expo docs to EAS builds, TestFlight, and app stores."
+ },
+ {
+  "id": 145,
+  "en": "Diagram comparing Connect over SSH, Remote Control, and Remote Agents by where you type, where Antigravity works, and what happens if your computer sleeps"
+ },
+ {
+  "id": 146,
+  "en": "Diagram comparing what carries over automatically across the Antigravity App, CLI, and IDE extensions versus what stays CLI-only or is configured separately in Python SDK code"
+ },
+ {
+  "id": 147,
+  "en": "Diagram showing ways to extend Antigravity: built-in tools at the top, above an optional plugin bundle holding skills, external connections via MCP, interactive panels via MCP Apps, and local background helpers via sidecars, with a footer noting that rules, hooks, and custom agents can also be bundled in plugins"
+ },
+ {
+  "id": 148,
+  "en": "DirectCase Legal Search external documentation"
+ },
+ {
+  "id": 149,
+  "en": "Docked agent panel and prompt box"
+ },
+ {
+  "id": 150,
+  "en": "Docked change summary"
+ },
+ {
+  "id": 151,
+  "en": "Don’t aim"
+ },
+ {
+  "id": 152,
+  "en": "Download PNG: macOS, dark"
+ },
+ {
+  "id": 153,
+  "en": "Draft a layer-swap prompt on the side."
+ },
+ {
+  "id": 154,
+  "en": "Dragging\na mouse across wrapped terminal lines breaks multi-line prompts and Markdown.\nAsking"
+ },
+ {
+  "id": 155,
+  "en": "Dynamic Workflows (/run-workflow, repeatable multi-step scripts)"
+ },
+ {
+  "id": 156,
+  "en": "Dynamic Workflows diagram showing your prompt generating a Python script that runs agents in parallel or stages without a shared board, then collects consistent outputs into one combined result"
+ },
+ {
+  "id": 157,
+  "en": "Dynamic toolbar theme contrast synchronization, improved navigation handling for web content"
+ },
+ {
+  "id": 158,
+  "en": "Easily deploy managed PostgreSQL (pg), Kafka, OpenSearch, Clickhouse and other databases, streaming and apps. Free tier available, up and running in minutes."
+ },
+ {
+  "id": 159,
+  "en": "Edit Any Layer"
+ },
+ {
+  "id": 160,
+  "en": "Edit Layer\nPrompt"
+ },
+ {
+  "id": 161,
+  "en": "Edit Layer Live"
+ },
+ {
+  "id": 162,
+  "en": "Edit Layer Prompt"
+ },
+ {
+  "id": 163,
+  "en": "Edit a doc or fix a small typo"
+ },
+ {
+  "id": 164,
+  "en": "Edit prompt in $EDITOR"
+ },
+ {
+  "id": 165,
+  "en": "Editor diff review"
+ },
+ {
+  "id": 166,
+  "en": "Editor extensions (VS Code, JetBrains, Android Studio, VS, Zed, Xcode, Eclipse)"
+ },
+ {
+  "id": 167,
+  "en": "Editor settings files are stored in plain text and are often synced or shared. Don’t commit a settings file that contains an API key. Where possible, sign in through the editor or with"
+ },
+ {
+  "id": 168,
+  "en": "Eligible Pro, Ultra, Enterprise; App, CLI"
+ },
+ {
+  "id": 169,
+  "en": "Eligible researchers can apply for 6 months of our highest usage tier in Google Antigravity and our most advanced Gemini models, free of charge."
+ },
+ {
+  "id": 170,
+  "en": "Enables Multi-Token Prediction (MTP) speculative decoding for faster token generation on supported checkpoints (such as"
+ },
+ {
+  "id": 171,
+  "en": "Endpoint response"
+ },
+ {
+  "id": 172,
+  "en": "Enforced enterprise organization policies and MDM settings that disable browser access so they immediately disable the built-in browser and browser agent."
+ },
+ {
+  "id": 173,
+  "en": "Enforced organization admin policies for Remote Control, remote agents, remote permission presets, and allowed models in Antigravity."
+ },
+ {
+  "id": 174,
+  "en": "Enter a project name and click"
+ },
+ {
+  "id": 175,
+  "en": "Equip your agents with focused plugins from the Science shelf—including Mass Spectrometry, Scientific Literature, Chemistry, Genomics, and Structural Biology—for instant fluency across more than 30 major life-science databases such as AlphaGenome Atlas, UniProt, PubChem, ChEMBL, and GNPS."
+ },
+ {
+  "id": 176,
+  "en": "Esc+"
+ },
+ {
+  "id": 177,
+  "en": "Essentials"
+ },
+ {
+  "id": 178,
+  "en": "Every ACP client receives the models available to your account. The"
+ },
+ {
+  "id": 179,
+  "en": "Everyday work"
+ },
+ {
+  "id": 180,
+  "en": "Everyday work."
+ },
+ {
+  "id": 181,
+  "en": "Everyday writing, coding, questions."
+ },
+ {
+  "id": 182,
+  "en": "Execution mode and model"
+ },
+ {
+  "id": 183,
+  "en": "Expand / collapse steps"
+ },
+ {
+  "id": 184,
+  "en": "Explicit policy guardrails"
+ },
+ {
+  "id": 185,
+  "en": "Explore AlphaGenome Atlas, a catalogue predicting the molecular effects and AVI scores for 9 billion single-nucleotide variants across the human genome."
+ },
+ {
+  "id": 186,
+  "en": "Explore Science plugins"
+ },
+ {
+  "id": 187,
+  "en": "Expo external documentation"
+ },
+ {
+  "id": 188,
+  "en": "Extending Antigravity"
+ },
+ {
+  "id": 189,
+  "en": "Extending Antigravity  Learn"
+ },
+ {
+  "id": 190,
+  "en": "Extending Antigravity | Google Antigravity Docs"
+ },
+ {
+  "id": 191,
+  "en": "External connections (MCP)"
+ },
+ {
+  "id": 192,
+  "en": "Fan out isolated package slices across specialist subagents and verifiers."
+ },
+ {
+  "id": 193,
+  "en": "Fast batch runs; can use lighter models per step"
+ },
+ {
+  "id": 194,
+  "en": "Faster overall; idle helpers cost nothing"
+ },
+ {
+  "id": 195,
+  "en": "Faster supervised work"
+ },
+ {
+  "id": 196,
+  "en": "Faster than a top model alone"
+ },
+ {
+  "id": 197,
+  "en": "Fastest way to start"
+ },
+ {
+  "id": 198,
+  "en": "Fastest way to try one"
+ },
+ {
+  "id": 199,
+  "en": "Feature / Command"
+ },
+ {
+  "id": 200,
+  "en": "Files and local tools"
+ },
+ {
+  "id": 201,
+  "en": "Firecrawl external documentation"
+ },
+ {
+  "id": 202,
+  "en": "First-use walkthrough of Google Antigravity for science showing Science onboarding, the Science shelf, and installing Scientific Literature"
+ },
+ {
+  "id": 203,
+  "en": "Fixed an issue where # comment lines inside fenced code blocks in custom Markdown agents were mistakenly treated as top-level section headings."
+ },
+ {
+  "id": 204,
+  "en": "Fixed an issue where a Gemini API key loaded at startup could still be used for requests after switching off a personal plan until Antigravity was relaunched."
+ },
+ {
+  "id": 205,
+  "en": "Fixed an issue where a failed account disconnect on a plugin detail page could silently close the page and authentication errors stayed hidden on the Overview tab."
+ },
+ {
+  "id": 206,
+  "en": "Fixed an issue where an agent's final reply could fold into the collapsed Worked for section when a hook notice appeared before a trailing MCP App or queued wakeup."
+ },
+ {
+  "id": 207,
+  "en": "Fixed an issue where an unexpected error in a single background request could crash the desktop background service and disconnect all open streams."
+ },
+ {
+  "id": 208,
+  "en": "Fixed an issue where dictated text flipped between dimmed and normal text during pauses while the microphone was still open instead of staying dimmed until dictation ended."
+ },
+ {
+  "id": 209,
+  "en": "Fixed an issue where diff comment snippets in the Comments dialog displayed line numbers off by one."
+ },
+ {
+  "id": 210,
+  "en": "Fixed an issue where inline MCP Apps repeatedly re-fetched their resources on remount during streaming or when toggling collapsible sections."
+ },
+ {
+  "id": 211,
+  "en": "Fixed an issue where local Antigravity windows could fail with a certificate error after the browser network service restarted."
+ },
+ {
+  "id": 212,
+  "en": "Fixed an issue where long autonomous or swarm sessions and very large tool outputs could accumulate in memory in the conversation view."
+ },
+ {
+  "id": 213,
+  "en": "Fixed an issue where newly created or deleted local automations did not update in the Automations list for several seconds, causing immediate Run now or Delete actions to fail."
+ },
+ {
+  "id": 214,
+  "en": "Fixed an issue where opening a command palette while a dialog such as Settings was open placed the palette behind the dialog where it could not be seen."
+ },
+ {
+  "id": 215,
+  "en": "Fixed an issue where opening antigravity:// deep links inside the built-in browser did not route in-app or focus the originating window."
+ },
+ {
+  "id": 216,
+  "en": "Fixed an issue where project paths on Windows using two-slash file:// drive URIs were treated as network shares, causing command execution to fail with a missing directory error."
+ },
+ {
+  "id": 217,
+  "en": "Fixed an issue where resizing the window or collapsing content could stop conversations from auto-scrolling to the bottom as new output streamed in."
+ },
+ {
+  "id": 218,
+  "en": "Fixed an issue where resuming or waking a conversation whose previous model was no longer available failed with an unknown-model error instead of falling back to an available default model."
+ },
+ {
+  "id": 219,
+  "en": "Fixed an issue where running out of disk space could block cleanup terminal commands from running and silently drop background task or subagent wakeups."
+ },
+ {
+  "id": 220,
+  "en": "Fixed an issue where scheduled automations with invalid schedule flags or timezone prefixes could panic, silently default to UTC, or try to run the schedule expression as a command when choosing Run now."
+ },
+ {
+  "id": 221,
+  "en": "Fixed an issue where screen readers did not announce pending follow-up messages or provide contextual cancel labels when messages were queued mid-run, and where auxiliary prompt inputs shared the same generic accessible label."
+ },
+ {
+  "id": 222,
+  "en": "Fixed an issue where scrolling down with a mouse wheel over the side panel tab strip or file path breadcrumbs scrolled in the opposite direction of Shift+scroll."
+ },
+ {
+  "id": 223,
+  "en": "Fixed an issue where starting voice dictation on macOS could freeze the app for up to 10 seconds while checking audio output devices."
+ },
+ {
+  "id": 224,
+  "en": "Fixed an issue where switching accounts could retain the email or other metadata from a previous account."
+ },
+ {
+  "id": 225,
+  "en": "Fixed an issue where the bottom Working indicator could flicker or appear prematurely when parallel tool calls finished out of order while an earlier tool was still running or awaiting approval."
+ },
+ {
+  "id": 226,
+  "en": "Fixed an issue where transient network or rate-limit errors could trigger unnecessary MCP OAuth token refreshes and concurrent refreshes could invalidate each other's tokens."
+ },
+ {
+  "id": 227,
+  "en": "Flat 2D Original"
+ },
+ {
+  "id": 228,
+  "en": "Flip Queued Messages mode"
+ },
+ {
+  "id": 229,
+  "en": "Floating shadow-box paper theater (quick tweak)"
+ },
+ {
+  "id": 230,
+  "en": "Focus box / quote selection"
+ },
+ {
+  "id": 231,
+  "en": "Follow file edits, test runs, and live /browser verification results chronologically in one stream."
+ },
+ {
+  "id": 232,
+  "en": "Following /swarm updates across the Board and Graph tabs in the Antigravity App (sped up)."
+ },
+ {
+  "id": 233,
+  "en": "For ACP Registry installs, update or reinstall Antigravity in your editor’s ACP Registry or agent settings and check"
+ },
+ {
+  "id": 234,
+  "en": "For IntelliJ-based IDEs, Android Studio, Zed, or Xcode, refer to"
+ },
+ {
+  "id": 235,
+  "en": "For a filterable feature matrix, see"
+ },
+ {
+  "id": 236,
+  "en": "For a single focused side task (like quick research, browsing, or a custom role\nin"
+ },
+ {
+  "id": 237,
+  "en": "For built-in installation through Xcode Intelligence, refer to the dedicated"
+ },
+ {
+  "id": 238,
+  "en": "For clear, longer work that shouldn’t stop early, add"
+ },
+ {
+  "id": 239,
+  "en": "For enterprise SSO (single sign-on) or API key setup, see"
+ },
+ {
+  "id": 240,
+  "en": "For exact file paths or troubleshooting, see"
+ },
+ {
+  "id": 241,
+  "en": "For one-click installation from the ACP Registry, refer to the dedicated"
+ },
+ {
+  "id": 242,
+  "en": "For step-by-step sign-in instructions for your editor, see"
+ },
+ {
+  "id": 243,
+  "en": "Forking a session ("
+ },
+ {
+  "id": 244,
+  "en": "From spectrum to structure: Identifying molecules with mass spec skills for Google Antigravity"
+ },
+ {
+  "id": 245,
+  "en": "Full allow/ask/deny rules, priority order, and App and CLI settings."
+ },
+ {
+  "id": 246,
+  "en": "Full reference:"
+ },
+ {
+  "id": 247,
+  "en": "Full setup details for connections, sign-in, and troubleshooting."
+ },
+ {
+  "id": 248,
+  "en": "Full-screen diff"
+ },
+ {
+  "id": 249,
+  "en": "Gemini API Antigravity Agent docs"
+ },
+ {
+  "id": 250,
+  "en": "Gemini API image generation guide"
+ },
+ {
+  "id": 251,
+  "en": "General guidance for licensed professionals facing licensing-board complaints, investigations, CE audits, deadlines and next steps. Not legal advice."
+ },
+ {
+  "id": 252,
+  "en": "Get started with Antigravity Web"
+ },
+ {
+  "id": 253,
+  "en": "Get started with Google Antigravity for science highlights and a guided overview of the official Science shelf plugins."
+ },
+ {
+  "id": 254,
+  "en": "Ghostty"
+ },
+ {
+  "id": 255,
+  "en": "GitHub repositories, Google Drive, or uploads, plus repository or uploaded rules and skills. No local-only folders or tools."
+ },
+ {
+  "id": 256,
+  "en": "Give"
+ },
+ {
+  "id": 257,
+  "en": "Google Antigravity cheat sheet"
+ },
+ {
+  "id": 258,
+  "en": "Google Antigravity in Gemini for business (except Team plans or with no base plan using pay-as-you-go credits):"
+ },
+ {
+  "id": 259,
+  "en": "Google Antigravity in Team plans in Gemini for business or with no base plan using pay-as-you-go credits:"
+ },
+ {
+  "id": 260,
+  "en": "Google DeepMind"
+ },
+ {
+  "id": 261,
+  "en": "Google DeepMind launch"
+ },
+ {
+  "id": 262,
+  "en": "Google Docs connection (MCP)."
+ },
+ {
+  "id": 263,
+  "en": "Google Docs plugin"
+ },
+ {
+  "id": 264,
+  "en": "Google Workspace and Build with Google"
+ },
+ {
+  "id": 265,
+  "en": "Google’s Agent Skills on GitHub"
+ },
+ {
+  "id": 266,
+  "en": "Handing a tricky bug to a specialist helper with /boost and re-checking the fix in the Antigravity App."
+ },
+ {
+  "id": 267,
+  "en": "Hardware backend used for primary model inference (case-insensitive when passed as a string). Use"
+ },
+ {
+  "id": 268,
+  "en": "Helpers coordinate on a shared board and"
+ },
+ {
+  "id": 269,
+  "en": "Hides coding controls to focus on chats, documents, and\nfolders."
+ },
+ {
+  "id": 270,
+  "en": "Hover"
+ },
+ {
+  "id": 271,
+  "en": "How long it lasts"
+ },
+ {
+  "id": 272,
+  "en": "How much can Antigravity do without asking?"
+ },
+ {
+  "id": 273,
+  "en": "How multi-agent workflows in Google Antigravity help researchers explore hypotheses, cross-check analyses, and accelerate scientific discovery."
+ },
+ {
+  "id": 274,
+  "en": "How the Python SDK is different:"
+ },
+ {
+  "id": 275,
+  "en": "How the surfaces fit together"
+ },
+ {
+  "id": 276,
+  "en": "Hugging Face model card"
+ },
+ {
+  "id": 277,
+  "en": "Hunt down a rare, tricky bug"
+ },
+ {
+  "id": 278,
+  "en": "IDE extensions (and other editors)"
+ },
+ {
+  "id": 279,
+  "en": "IDE extensions and other editors:"
+ },
+ {
+  "id": 280,
+  "en": "Idle or working"
+ },
+ {
+  "id": 281,
+  "en": "If you are accessing the Service through Gemini for business or Google Cloud Platform, then you are subject to the terms of use accepted or signed by your administrator applicable to such service. Your use of Antigravity Marketplace remains subject to the terms below."
+ },
+ {
+  "id": 282,
+  "en": "If you previously imported"
+ },
+ {
+  "id": 283,
+  "en": "If you want to…"
+ },
+ {
+  "id": 284,
+  "en": "If your computer doesn’t support the sandbox, both the App and CLI play it safe\nand ask before commands ("
+ },
+ {
+  "id": 285,
+  "en": "If your computer sleeps"
+ },
+ {
+  "id": 286,
+  "en": "Implementation plans and walkthroughs"
+ },
+ {
+  "id": 287,
+  "en": "Import an existing setup from"
+ },
+ {
+  "id": 288,
+  "en": "Import the unified"
+ },
+ {
+  "id": 289,
+  "en": "Improved diff tab loading so heavily rewritten files open significantly faster."
+ },
+ {
+  "id": 290,
+  "en": "In Android Studio, Antigravity is available directly from the ACP Registry."
+ },
+ {
+  "id": 291,
+  "en": "In Android Studio, Antigravity is available through the ACP Registry. For installation, setup, and permissions guidance, refer to the dedicated"
+ },
+ {
+  "id": 292,
+  "en": "In the Antigravity App, open a clickable\nchecklist right beside the draft\n("
+ },
+ {
+  "id": 293,
+  "en": "In the message box project menu, click"
+ },
+ {
+  "id": 294,
+  "en": "In the sidebar (requires"
+ },
+ {
+  "id": 295,
+  "en": "In your terminal (command-line window), run"
+ },
+ {
+  "id": 296,
+  "en": "In-chat check-in ("
+ },
+ {
+  "id": 297,
+  "en": "Indeterminate"
+ },
+ {
+  "id": 298,
+  "en": "Inline change and comment thread"
+ },
+ {
+  "id": 299,
+  "en": "Inline diff and review"
+ },
+ {
+  "id": 300,
+  "en": "Inside an interactive"
+ },
+ {
+  "id": 301,
+  "en": "Inspect Review diffs, Files, Terminal, Plugins, and generated Walkthrough or Implementation Plan artifacts in the unified Overview side panel."
+ },
+ {
+  "id": 302,
+  "en": "Inspect UI regions"
+ },
+ {
+  "id": 303,
+  "en": "Inspect branch commits, exported APIs, and verifier sign-offs in the TUI."
+ },
+ {
+  "id": 304,
+  "en": "Inspect exact route, test, and documentation changes side by side in the artifact viewer."
+ },
+ {
+  "id": 305,
+  "en": "Inspects attached repositories or files and configures"
+ },
+ {
+  "id": 306,
+  "en": "Install Antigravity in one click from the"
+ },
+ {
+  "id": 307,
+  "en": "Install Google Antigravity directly from Tools"
+ },
+ {
+  "id": 308,
+  "en": "Install and configure Google Antigravity in Android Studio from the ACP Registry."
+ },
+ {
+  "id": 309,
+  "en": "Install curated integrations with one click and switch between Marketplace and Installed customizations in the browser."
+ },
+ {
+  "id": 310,
+  "en": "Install focused scientific plugins directly from the dedicated Science shelf in Google Antigravity—now featuring Mass Spectrometry and Scientific Literature alongside Chemistry, Genomics, Structural Biology, and Science Overview."
+ },
+ {
+  "id": 311,
+  "en": "Install the Python library and run your first agent in code."
+ },
+ {
+  "id": 312,
+  "en": "Install the SDK along with the LiteRT-LM and NVIDIA nightly packages in a\nfresh Python 3.11+ virtual environment:"
+ },
+ {
+  "id": 313,
+  "en": "Instance switcher"
+ },
+ {
+  "id": 314,
+  "en": "Instructions and tools"
+ },
+ {
+  "id": 315,
+  "en": "Interactions are collected and used in accordance with this Agreement and the Privacy Policy. Google employees and contractors may access, view, review and use Interactions. Please don’t submit confidential information or any data you wouldn’t want a reviewer to see or Google to use to improve our products, services and machine-learning technologies. If you don’t want your Interactions used in this way, navigate to settings to change your preference on how such data is used. For clarity, if you are accessing the Service via Team plans in Gemini for business, we will not use your Interactions to evaluate, develop, and improve Google and Alphabet research, products, services and machine learning technologies by default. Even when your Telemetry is toggled off, Google still uses your data to provide the service, process any feedback and help keep Antigravity safe."
+ },
+ {
+  "id": 316,
+  "en": "Interactive panel (MCP App) vs. one-off visual vs. background helper"
+ },
+ {
+  "id": 317,
+  "en": "Interactive panels (MCP Apps)"
+ },
+ {
+  "id": 318,
+  "en": "Interactive session"
+ },
+ {
+  "id": 319,
+  "en": "Interface layout settings"
+ },
+ {
+  "id": 320,
+  "en": "Interface layouts"
+ },
+ {
+  "id": 321,
+  "en": "Interpret tandem mass spectra (MS/MS) with spectrum preprocessing, GNPS and MoNA library search, SIRIUS formula prediction, and MetFrag and MAGMa fragment annotation."
+ },
+ {
+  "id": 322,
+  "en": "Interview you on edge cases"
+ },
+ {
+  "id": 323,
+  "en": "Introduces dynamic toolbar icon theme synchronization and resolves an issue where opening links in chat content could improperly navigate views."
+ },
+ {
+  "id": 324,
+  "en": "Introducing the dedicated Science shelf with focused plugins for Chemistry, Genomics, Scientific Literature, Structural Biology, and Science Overview."
+ },
+ {
+  "id": 325,
+  "en": "Investigators share clues on the board so they don’t chase the same dead end."
+ },
+ {
+  "id": 326,
+  "en": "It usually adds a"
+ },
+ {
+  "id": 327,
+  "en": "Item"
+ },
+ {
+  "id": 328,
+  "en": "JetBrains IDEs now run on the Antigravity CLI ACP server ("
+ },
+ {
+  "id": 329,
+  "en": "JetBrains IDEs, Android Studio, and Zed now run on the Antigravity CLI ACP server ("
+ },
+ {
+  "id": 330,
+  "en": "JetBrains IDEs, Android Studio, and Zed offer one-click installation from the"
+ },
+ {
+  "id": 331,
+  "en": "Join the waitlist"
+ },
+ {
+  "id": 332,
+  "en": "Join the waitlist for free access"
+ },
+ {
+  "id": 333,
+  "en": "Jul 8, 2026"
+ },
+ {
+  "id": 334,
+  "en": "Keep the sandbox on so commands stay inside your project folder without\nunapproved internet access."
+ },
+ {
+  "id": 335,
+  "en": "Keep unattended runs safe"
+ },
+ {
+  "id": 336,
+  "en": "Keeps running in the cloud while you’re offline."
+ },
+ {
+  "id": 337,
+  "en": "Keeps running on the server and reconnects automatically."
+ },
+ {
+  "id": 338,
+  "en": "Key limits to check"
+ },
+ {
+  "id": 339,
+  "en": "Keyboard-friendly and easy to run as a single command."
+ },
+ {
+  "id": 340,
+  "en": "Knowledge Work:"
+ },
+ {
+  "id": 341,
+  "en": "Kyoto Twilight poster centered on an Ambient Dark backdrop under a frosted dark-glass 1 flat poster to 3D pop-out title pill, showing a vermilion Torii gate, stone steps, lantern, and calico cat."
+ },
+ {
+  "id": 342,
+  "en": "Latest from the blog"
+ },
+ {
+  "id": 343,
+  "en": "Launch Remote Agents in an isolated, Google-managed cloud workspace from any desktop or mobile browser with Automations, Plugins, and Gemini 4 models."
+ },
+ {
+  "id": 344,
+  "en": "Launching /run-workflow in the Antigravity App, approving the generated script, and following the Discover and Review phases (sped up)."
+ },
+ {
+  "id": 345,
+  "en": "Launching /run-workflow in the Antigravity CLI, approving the script, and pressing Ctrl+O to expand phases and agents (sped up)."
+ },
+ {
+  "id": 346,
+  "en": "Layer Spacing"
+ },
+ {
+  "id": 347,
+  "en": "Learn how /rewind, /fork, and /resume keep long sessions clean across files and chat history."
+ },
+ {
+  "id": 348,
+  "en": "Learn how Google Antigravity"
+ },
+ {
+  "id": 349,
+  "en": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles."
+ },
+ {
+  "id": 350,
+  "en": "Learn how Google Antigravity provides an agentic science workbench to discover, structurally evaluate, and prioritize novel antimicrobial peptides in hours."
+ }
+]

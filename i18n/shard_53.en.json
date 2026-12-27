@@ -1,0 +1,686 @@
+[
+ {
+  "id": 1,
+  "en": "overrides a resumed conversation's saved mode."
+ },
+ {
+  "id": 2,
+  "en": "pairs a\nreasoning model with tools: reading files, editing code, running terminal\ncommands, and inspecting a live browser. That lets the agent observe real\nfeedback and iterate until the task passes."
+ },
+ {
+  "id": 3,
+  "en": "pass the file or folder"
+ },
+ {
+  "id": 4,
+  "en": "path"
+ },
+ {
+  "id": 5,
+  "en": "permission rules and organization policies still apply."
+ },
+ {
+  "id": 6,
+  "en": "permission rules, protected configuration files such as"
+ },
+ {
+  "id": 7,
+  "en": "picker ahead of the project picker to filter projects by environment, remember your last-used project in each one, and open local GitHub projects remotely from"
+ },
+ {
+  "id": 8,
+  "en": "pill at the top of long conversations in the Remote Control browser view clipping against the mobile title bar, scrolling back to the bottom of the chat when focused or clicked, and letting"
+ },
+ {
+  "id": 9,
+  "en": "plugin catalog"
+ },
+ {
+  "id": 10,
+  "en": "plugin directly in the Antigravity App, install it from the MCP Store as described in"
+ },
+ {
+  "id": 11,
+  "en": "post progress, test runs, and\nscreenshots on the shared board:"
+ },
+ {
+  "id": 12,
+  "en": "prompt you can\ntry in any repository:"
+ },
+ {
+  "id": 13,
+  "en": "rather than long chat intros."
+ },
+ {
+  "id": 14,
+  "en": "rendering mode to keep the prompt bar anchored at the bottom of the terminal on new, short, or"
+ },
+ {
+  "id": 15,
+  "en": "rendering warnings, and"
+ },
+ {
+  "id": 16,
+  "en": "replying to"
+ },
+ {
+  "id": 17,
+  "en": "response into an interactive"
+ },
+ {
+  "id": 18,
+  "en": "resume alias,"
+ },
+ {
+  "id": 19,
+  "en": "right after submitting a follow-up message in the Remote Control browser view, before the message finished sending, dropping your message; it is now put back in the message box with its"
+ },
+ {
+  "id": 20,
+  "en": "right after submitting a message, while the CLI already showed"
+ },
+ {
+  "id": 21,
+  "en": "roles in"
+ },
+ {
+  "id": 22,
+  "en": "row ("
+ },
+ {
+  "id": 23,
+  "en": "row's"
+ },
+ {
+  "id": 24,
+  "en": "rules, and"
+ },
+ {
+  "id": 25,
+  "en": "run fast"
+ },
+ {
+  "id": 26,
+  "en": "run modern apps that users love with Firebase"
+ },
+ {
+  "id": 27,
+  "en": "running"
+ },
+ {
+  "id": 28,
+  "en": "runs"
+ },
+ {
+  "id": 29,
+  "en": "runs commands in the sandbox and asks outside."
+ },
+ {
+  "id": 30,
+  "en": "s AI workflows, right from Antigravity."
+ },
+ {
+  "id": 31,
+  "en": "s AI-native video editor. It trims, grades and mixes on a real timeline while you watch every change land."
+ },
+ {
+  "id": 32,
+  "en": "s MCP server."
+ },
+ {
+  "id": 33,
+  "en": "s agent skill and hosted MCP server."
+ },
+ {
+  "id": 34,
+  "en": "s agent-first interface to your entire work context: Jira issues, Confluence pages, Bitbucket PRs, along with your connected third-party data sources."
+ },
+ {
+  "id": 35,
+  "en": "s backend, AI, and operational infrastructure."
+ },
+ {
+  "id": 36,
+  "en": "s context."
+ },
+ {
+  "id": 37,
+  "en": "s environment and schemas to generate grounded configurations and rules."
+ },
+ {
+  "id": 38,
+  "en": "s hosted MCP server and skills."
+ },
+ {
+  "id": 39,
+  "en": "s hosted MCP server. Free access with no Parallel account, API key, or Parallel CLI required."
+ },
+ {
+  "id": 40,
+  "en": "s official plugin for Antigravity, with curated skills for game development, monetization, and performance optimization."
+ },
+ {
+  "id": 41,
+  "en": "s on call, and query logs, metrics, traces, errors and RUM in Better Stack. Build dashboards and manage uptime monitors."
+ },
+ {
+  "id": 42,
+  "en": "s video game built on Googlebook"
+ },
+ {
+  "id": 43,
+  "en": "screenshots."
+ },
+ {
+  "id": 44,
+  "en": "section in"
+ },
+ {
+  "id": 45,
+  "en": "section to"
+ },
+ {
+  "id": 46,
+  "en": "secure custom agents:"
+ },
+ {
+  "id": 47,
+  "en": "sessions offering local-only and custom models that remote agents cannot run, and showing an unexplained error when a model is unavailable remotely:"
+ },
+ {
+  "id": 48,
+  "en": "sessions, and configurable"
+ },
+ {
+  "id": 49,
+  "en": "sessions, so a remote agent can research and write a plan for your review before editing files or running commands: switch to it with"
+ },
+ {
+  "id": 50,
+  "en": "sessions: choosing a mode saves it as your default for new remote sessions and updates the current conversation, while"
+ },
+ {
+  "id": 51,
+  "en": "setting ("
+ },
+ {
+  "id": 52,
+  "en": "share a"
+ },
+ {
+  "id": 53,
+  "en": "shelf (or run"
+ },
+ {
+  "id": 54,
+  "en": "shorthand ("
+ },
+ {
+  "id": 55,
+  "en": "showing a false"
+ },
+ {
+  "id": 56,
+  "en": "side pane. Switch between"
+ },
+ {
+  "id": 57,
+  "en": "side questions in conversations using"
+ },
+ {
+  "id": 58,
+  "en": "side questions."
+ },
+ {
+  "id": 59,
+  "en": "sign-in session):"
+ },
+ {
+  "id": 60,
+  "en": "skill that scaffolds a complete plugin with a single-file HTML frontend, MCP server, and"
+ },
+ {
+  "id": 61,
+  "en": "skipping leading slash commands or skills (such as"
+ },
+ {
+  "id": 62,
+  "en": "sliders, use"
+ },
+ {
+  "id": 63,
+  "en": "so developers and agents can test the storefront at desktop and mobile widths side by side."
+ },
+ {
+  "id": 64,
+  "en": "so signed-in users can jump directly to your plugin’s detail page in\nthe Antigravity App:"
+ },
+ {
+  "id": 65,
+  "en": "so the agent catches and fixes its own mistakes before reporting\nback."
+ },
+ {
+  "id": 66,
+  "en": "so you can resume a specific conversation by ID with"
+ },
+ {
+  "id": 67,
+  "en": "stalling for 60 seconds when a subagent or workflow agent requested tool approval or asked a question in"
+ },
+ {
+  "id": 68,
+  "en": "statement; a trailing"
+ },
+ {
+  "id": 69,
+  "en": "status hint and rejecting an immediate follow-up message with"
+ },
+ {
+  "id": 70,
+  "en": "stay limited to the exact file, and editing the target path in the prompt overrides the suggestion."
+ },
+ {
+  "id": 71,
+  "en": "still sends right away."
+ },
+ {
+  "id": 72,
+  "en": "subagent prompts, and Remote Control voice dictation."
+ },
+ {
+  "id": 73,
+  "en": "summary cutting off subagent names at a"
+ },
+ {
+  "id": 74,
+  "en": "switches modes for the session without changing your saved default and"
+ },
+ {
+  "id": 75,
+  "en": "t open?"
+ },
+ {
+  "id": 76,
+  "en": "tab of"
+ },
+ {
+  "id": 77,
+  "en": "tab, and browse the"
+ },
+ {
+  "id": 78,
+  "en": "tab. Its lookups stay out of your\nmain thread."
+ },
+ {
+  "id": 79,
+  "en": "taking precedence on name collisions."
+ },
+ {
+  "id": 80,
+  "en": "that explains the work completed as well as instructions for you to play the game right on your computer."
+ },
+ {
+  "id": 81,
+  "en": "to a\ndifferent model. A second model helps ensure existing assertions stayed intact."
+ },
+ {
+  "id": 82,
+  "en": "to approve from the prompt."
+ },
+ {
+  "id": 83,
+  "en": "to block\ndestructive commands and protect sensitive paths regardless of preset:"
+ },
+ {
+  "id": 84,
+  "en": "to boost"
+ },
+ {
+  "id": 85,
+  "en": "to branch an experiment, or"
+ },
+ {
+  "id": 86,
+  "en": "to build practical AI engineering\nfundamentals. Then apply them in step-by-step build guides you can launch\ndirectly in Google Antigravity."
+ },
+ {
+  "id": 87,
+  "en": "to cancel a turn while it is still tearing down clearing the"
+ },
+ {
+  "id": 88,
+  "en": "to change the focused choice, and see the active planner next to"
+ },
+ {
+  "id": 89,
+  "en": "to click through flows and inspect screenshots."
+ },
+ {
+  "id": 90,
+  "en": "to copy its"
+ },
+ {
+  "id": 91,
+  "en": "to cycle between"
+ },
+ {
+  "id": 92,
+  "en": "to enable, disable, configure, or uninstall plugins at any time."
+ },
+ {
+  "id": 93,
+  "en": "to fuzzy-search workspace files and directories\nwithout pasting their contents."
+ },
+ {
+  "id": 94,
+  "en": "to glide"
+ },
+ {
+  "id": 95,
+  "en": "to inspect"
+ },
+ {
+  "id": 96,
+  "en": "to inspect\nlive messages and active workers."
+ },
+ {
+  "id": 97,
+  "en": "to jump to pending\napprovals, or"
+ },
+ {
+  "id": 98,
+  "en": "to jump, and hold"
+ },
+ {
+  "id": 99,
+  "en": "to move"
+ },
+ {
+  "id": 100,
+  "en": "to move between"
+ },
+ {
+  "id": 101,
+  "en": "to open\nthe visual"
+ },
+ {
+  "id": 102,
+  "en": "to open the live\nboard full screen. Press"
+ },
+ {
+  "id": 103,
+  "en": "to reference files, folders, rules, or past\nconversations. Select text in a response, diff, or artifact and click"
+ },
+ {
+  "id": 104,
+  "en": "to resolve design questions one by one. Run"
+ },
+ {
+  "id": 105,
+  "en": "to review a\nwritten plan before edits begin. You can also stack"
+ },
+ {
+  "id": 106,
+  "en": "to run shell scripts on"
+ },
+ {
+  "id": 107,
+  "en": "to send exact selected lines ("
+ },
+ {
+  "id": 108,
+  "en": "to shrink context and view the token savings summary."
+ },
+ {
+  "id": 109,
+  "en": "to summarize and continue\nin one turn."
+ },
+ {
+  "id": 110,
+  "en": "to support all eligible models: pass a token count ("
+ },
+ {
+  "id": 111,
+  "en": "to switch between"
+ },
+ {
+  "id": 112,
+  "en": "to test another approach in a new thread."
+ },
+ {
+  "id": 113,
+  "en": "to toggle between"
+ },
+ {
+  "id": 114,
+  "en": "to trace where renewal dates shift."
+ },
+ {
+  "id": 115,
+  "en": "to verify console output and screenshots."
+ },
+ {
+  "id": 116,
+  "en": "tokens"
+ },
+ {
+  "id": 117,
+  "en": "tool today, the response normally comes back as text or raw JSON. Built on the open"
+ },
+ {
+  "id": 118,
+  "en": "tools are"
+ },
+ {
+  "id": 119,
+  "en": "troubleshooting:"
+ },
+ {
+  "id": 120,
+  "en": "turn as soon as the agent's initial reply finished while non-daemon background tasks or subagents were still running; the turn now stays open across background wake-ups until that work finishes and reports the combined token usage, while daemon tasks such as dev servers still let the turn end right away."
+ },
+ {
+  "id": 121,
+  "en": "turned on for CLI and business or enterprise accounts."
+ },
+ {
+  "id": 122,
+  "en": "use YAML frontmatter with a"
+ },
+ {
+  "id": 123,
+  "en": "uses\nlocal"
+ },
+ {
+  "id": 124,
+  "en": "verbosity,"
+ },
+ {
+  "id": 125,
+  "en": "verbosity: expanding a group with"
+ },
+ {
+  "id": 126,
+  "en": "verification across all 3 sky presets."
+ },
+ {
+  "id": 127,
+  "en": "verification as\npart of the prompt"
+ },
+ {
+  "id": 128,
+  "en": "verification."
+ },
+ {
+  "id": 129,
+  "en": "verifies\nfinite heightmap math and crystal placement."
+ },
+ {
+  "id": 130,
+  "en": "views. Press"
+ },
+ {
+  "id": 131,
+  "en": "visual and\nconsole checks."
+ },
+ {
+  "id": 132,
+  "en": "warning under"
+ },
+ {
+  "id": 133,
+  "en": "warning when AI credits are enabled and your credit balance is"
+ },
+ {
+  "id": 134,
+  "en": "warnings (such as"
+ },
+ {
+  "id": 135,
+  "en": "was turned on in"
+ },
+ {
+  "id": 136,
+  "en": "when a Python workflow script ends with a top-level"
+ },
+ {
+  "id": 137,
+  "en": "when a session ID does not exist."
+ },
+ {
+  "id": 138,
+  "en": "when available (falling back to the model family's highest offered level otherwise); previously unset roles and newly selected model families defaulted to the family's highest level, such as"
+ },
+ {
+  "id": 139,
+  "en": "when the terminal name is unavailable, and cutting off multi-line setting descriptions past three lines."
+ },
+ {
+  "id": 140,
+  "en": "where available and enables the sandbox automatically. Outside"
+ },
+ {
+  "id": 141,
+  "en": "while launching) that you can expand to see and open each subagent."
+ },
+ {
+  "id": 142,
+  "en": "while that project is active:"
+ },
+ {
+  "id": 143,
+  "en": "with\ntools) to open a read-only"
+ },
+ {
+  "id": 144,
+  "en": "with a raw marketplace catalog ID even when the plugin was not installed; they now say"
+ },
+ {
+  "id": 145,
+  "en": "with clear prompts,"
+ },
+ {
+  "id": 146,
+  "en": "with local Chrome ("
+ },
+ {
+  "id": 147,
+  "en": "with that project active):"
+ },
+ {
+  "id": 148,
+  "en": "with the"
+ },
+ {
+  "id": 149,
+  "en": "with the active subagent count and up to two non-daemon background task or timer titles, while daemon tasks such as dev servers don't hold the queue and"
+ },
+ {
+  "id": 150,
+  "en": "within 60\nseconds when prompted."
+ },
+ {
+  "id": 151,
+  "en": "workers sleep on the board without using tokens. Active\nparallel workers still consume model quota faster than a single conversation."
+ },
+ {
+  "id": 152,
+  "en": "workers with"
+ },
+ {
+  "id": 153,
+  "en": "Šimon Let"
+ },
+ {
+  "id": 154,
+  "en": "“After shipping a change, a developer can ask Antigravity why checkout latency spiked and get a live Datadog graph inline instead of a text paragraph describing one. They can see the regression, ask a follow-up to narrow it to one service, and view updates in the same place they’re working.”"
+ },
+ {
+  "id": 155,
+  "en": "“Audit this project for modern web best practices and modernization opportunities”"
+ },
+ {
+  "id": 156,
+  "en": "“Build a responsive Flutter layout that adapts across mobile, tablet, and desktop form factors”"
+ },
+ {
+  "id": 157,
+  "en": "“Create a PySpark notebook to train a distributed Random Forest model on the BigQuery table my_transactions”"
+ },
+ {
+  "id": 158,
+  "en": "“Create a new Android project called MyFirstApp using the empty-activity template”"
+ },
+ {
+  "id": 159,
+  "en": "“Create a real-time voice agent using the Gemini Live API and non-blocking function calling”"
+ },
+ {
+  "id": 160,
+  "en": "“Google Antigravity’s support for MCP Apps gives Qodo a way to bring interactive code review into the coding agent’s workflow. We’re using the open standard to let developers go from a summary of an agent’s work to the code and review findings behind it, all in the same conversation.”"
+ },
+ {
+  "id": 161,
+  "en": "“Help me set up a new Google Cloud project, link billing, and configure local authentication.”"
+ },
+ {
+  "id": 162,
+  "en": "“How do I commission a Matter device and read its OnOff trait using the Google Home APIs on Android?”"
+ },
+ {
+  "id": 163,
+  "en": "“List available Looker models and explores in my instance”"
+ },
+ {
+  "id": 164,
+  "en": "“Plan a collision-free joint trajectory in MuJoCo”"
+ },
+ {
+  "id": 165,
+  "en": "“Search official Google documentation for how to implement structured outputs with the Gemini API”"
+ },
+ {
+  "id": 166,
+  "en": "“The future of AI-powered development isn’t just about writing code faster; it’s about building the right things together. With monday.com in Google Antigravity, users connect to their priorities while bringing development progress back into view, keeping technical and business stakeholders aligned and collaborating.”"
+ },
+ {
+  "id": 167,
+  "en": "“We’re excited to see Antigravity support MCP Apps. Developers can spin up a Vercel Sandbox and control a live desktop right in the editor, then follow their deployment with live status and build logs on a Vercel deployment card, all without leaving Antigravity.”"
+ },
+ {
+  "id": 168,
+  "en": "“Which OAuth scopes does the Google Health API use, and which data types map to each scope?”"
+ },
+ {
+  "id": 169,
+  "en": "“With CodeRabbit in Antigravity, you can review and secure your code right where you write it. MCP gives your agent that same review workflow. If you can do it with CodeRabbit, now your agent can too.”"
+ },
+ {
+  "id": 170,
+  "en": "“With MCP Apps in Antigravity, Better Stack shows your logs and metrics as charts right in the chat. You ask why checkout got slow and see the latency spike next to the answer, without leaving your editor.”"
+ },
+ {
+  "id": 171,
+  "en": "“Write and audit Firestore security rules for my data model”"
+ }
+]

@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 0,
+    "zh": "複製： agy plugin install mint@antigravity-plugins-partners"
+  },
+  {
+    "id": 1,
+    "zh": "複製： agy plugin install mozark@antigravity-plugins-partners"
+  },
+  {
+    "id": 2,
+    "zh": "複製： agy plugin install robotics-hardware-design"
+  },
+  {
+    "id": 3,
+    "zh": "複製： agy plugin install robotics-overview"
+  },
+  {
+    "id": 4,
+    "zh": "複製： agy plugin install robotics-planning-and-control"
+  },
+  {
+    "id": 5,
+    "zh": "複製： agy plugin install robotics-simulation"
+  },
+  {
+    "id": 6,
+    "zh": "複製： agy plugin install tiiny-host@antigravity-plugins-partners"
+  },
+  {
+    "id": 7,
+    "zh": "通訊聯絡："
+  },
+  {
+    "id": 8,
+    "zh": "從 Antigravity 建立 3D 模型、世界、材質與資產包。檢視您的 Mint 專案並擷取完成的資產，包括 GLB 模型。"
+  },
+  {
+    "id": 9,
+    "zh": "建立 Gemini API 金鑰"
+  },
+  {
+    "id": 10,
+    "zh": "建立一個新的資料夾並執行入門提示詞。"
+  },
+  {
+    "id": 11,
+    "zh": "建立遠端專案並連接 GitHub"
+  },
+  {
+    "id": 12,
+    "zh": "建立 Agent Platform API 金鑰"
+  },
+  {
+    "id": 13,
+    "zh": "建立並使用 API 金鑰 →"
+  },
+  {
+    "id": 14,
+    "zh": "使用 Designkit 建立產品圖片、行銷視覺、影片與簡報。修訂現有設計並匯出簡報檔案。"
+  },
+  {
+    "id": 15,
+    "zh": "額度條款"
+  },
+  {
+    "id": 16,
+    "zh": "Cursor 技能（"
+  },
+  {
+    "id": 17,
+    "zh": "Cursor 子代理（"
+  },
+  {
+    "id": 18,
+    "zh": "Cursor 工作流程"
+  },
+  {
+    "id": 19,
+    "zh": "自訂按鍵綁定："
+  },
+  {
+    "id": 20,
+    "zh": "自訂子代理（"
+  },
+  {
+    "id": 21,
+    "zh": "客戶心聲"
+  },
+  {
+    "id": 22,
+    "zh": "自訂類型"
+  },
+  {
+    "id": 23,
+    "zh": "由儲存庫控制的自訂項目會在\\n讀取或啟動之前被捨棄。"
+  },
+  {
+    "id": 24,
+    "zh": "使用鍵盤在僅清單、分割檢視（聚焦清單或聊天）與單一對話檢視之間循環切換，或用滑鼠拖曳分割分隔線（按兩下可重設）。"
+  },
+  {
+    "id": 25,
+    "zh": "DEHP 酯酶工程活性比較，以及 Gemini 建議的檢測改良示意圖，可將變異降低六倍"
+  },
+  {
+    "id": 26,
+    "zh": "第一天的工作區設定、Google Workspace 連接、文件內嵌檢閱、安全團隊分享，以及附範例檔案的逐步導覽。"
+  },
+  {
+    "id": 27,
+    "zh": "2026年12月15日"
+  },
+  {
+    "id": 28,
+    "zh": "2026年12月17日"
+  },
+  {
+    "id": 29,
+    "zh": "2026年12月17日"
+  },
+  {
+    "id": 30,
+    "zh": "委派雲端託管的工作階段，搭配"
+  },
+  {
+    "id": 31,
+    "zh": "刪除純文字匯出檔"
+  },
+  {
+    "id": 32,
+    "zh": "倫敦大學學院化學系"
+  },
+  {
+    "id": 33,
+    "zh": "部署 Gemini Enterprise，享有共用配額與無限席位——在 Gemini Admin Console 或 Google Cloud 主控台中。"
+  },
+  {
+    "id": 34,
+    "zh": "部署 Gemini Enterprise，享有無限席位、共用配額與 Google Cloud 合規控制。"
+  },
+  {
+    "id": 35,
+    "zh": "在 Gemini Admin Console 中為任何團隊部署 Gemini Team Standard 或 Team Premium（最多 200 個席位），無需任何 Google Cloud 設定。"
+  },
+  {
+    "id": 36,
+    "zh": "使用 Gemini Team 方案、預付額度的 Pay as you go、Gemini Enterprise 或 Google Cloud API 金鑰，在您的團隊或組織中部署 Google Antigravity。"
+  },
+  {
+    "id": 37,
+    "zh": "在您的團隊或組織中部署 Google Antigravity，支援"
+  },
+  {
+    "id": 38,
+    "zh": "使用以下方式部署 Google Antigravity"
+  },
+  {
+    "id": 39,
+    "zh": "使用 Gemini Enterprise Standard、Plus 或 Pay-as-you-go 授權部署 Google Antigravity——可在 Gemini Admin Console（無需 GCP 設定）或 Google Cloud 主控台中進行，以獲得完整的 Cloud 治理。"
+  },
+  {
+    "id": 40,
+    "zh": "使用 Firebase CLI 或內建 IDE 整合功能，部署並管理您的 App Hosting URL。"
+  },
+  {
+    "id": 41,
+    "zh": "部署範圍"
+  },
+  {
+    "id": 42,
+    "zh": "Derecho and Casper"
+  },
+  {
+    "id": 43,
+    "zh": "使用 Framer 設計、更新並發佈網站"
+  },
+  {
+    "id": 44,
+    "zh": "在 MuJoCo 中設計、驗證並打造可 3D 列印的機器人工具、治具、場景與關節式桌面機器人，具備及早失敗檢查與業餘愛好者建置包。"
+  },
+  {
+    "id": 45,
+    "zh": "使用微調的蛋白質語言模型，設計遠離自然界的活性酯酶，顯示序列空間 t-SNE、周轉率與取代位置"
+  },
+  {
+    "id": 46,
+    "zh": "Designkit 外部文件"
+  },
+  {
+    "id": 47,
+    "zh": "不停止工作即分離："
+  },
+  {
+    "id": 48,
+    "zh": "詳細資料"
+  },
+  {
+    "id": 49,
+    "zh": "開發人員工具 > Antigravity"
+  },
+  {
+    "id": 50,
+    "zh": "開發人員工具 > Antigravity > 遠端控制"
+  },
+  {
+    "id": 51,
+    "zh": "開發人員工具 > Antigravity > 安全性"
+  },
+  {
+    "id": 52,
+    "zh": "開發人員端的權限與人機協作控制"
+  },
+  {
+    "id": 53,
+    "zh": "開發人員與終端使用者"
+  },
+  {
+    "id": 54,
+    "zh": "開發人員可選取任何預設，包括"
+  },
+  {
+    "id": 55,
+    "zh": "Antigravity App 中的開發人員（"
+  },
+  {
+    "id": 56,
+    "zh": "開發人員會看到個別檔案存取、終端機自動執行與沙箱控制，皆受管理員限制約束（而非綑綁式的"
+  },
+  {
+    "id": 57,
+    "zh": "深色背景上的圖表，顯示試算表、更新文件與電子郵件串流流入 Q4 Review Hub 卡片，其中列出關鍵數字、客戶回饋與電子郵件草稿，並標示 Built with Antigravity #04 與 No code required。"
+  },
+  {
+    "id": 58,
+    "zh": "Dictyopteris undulata"
+  },
+  {
+    "id": 59,
+    "zh": "Dictyota dichotoma"
+  },
+  {
+    "id": 60,
+    "zh": "直接生命週期控制："
+  },
+  {
+    "id": 61,
+    "zh": "Discovery Engine API"
+  },
+  {
+    "id": 62,
+    "zh": "Discovery Engine API（"
+  },
+  {
+    "id": 63,
+    "zh": "請勿為 Gemini Team 方案或 Workspace pay-as-you-go 封鎖這些網域"
+  },
+  {
+    "id": 64,
+    "zh": "Antigravity 會讀取工作區"
+  },
+  {
+    "id": 65,
+    "zh": "Antigravity 會自動讀取工作區的 CLAUDE.md 檔案嗎？"
+  },
+  {
+    "id": 66,
+    "zh": "當我的筆記型電腦闔上時，Antigravity 會在雲端執行工作嗎？"
+  },
+  {
+    "id": 67,
+    "zh": "Antigravity 支援"
+  },
+  {
+    "id": 68,
+    "zh": "Antigravity 支援 AGENTS.md 與 AGENTS.override.md 嗎？"
+  },
+  {
+    "id": 69,
+    "zh": "受限模式會封鎖我自己安裝的外掛程式嗎？"
+  },
+  {
+    "id": 70,
+    "zh": "不支援 BYOID / Workforce Identity Federation、區域資料駐留（DRZ）、VPC Service Controls、自助式 Cloud Audit Logs（或 Cloud Logging 值區上的 CMEK），或"
+  },
+  {
+    "id": 71,
+    "zh": "安裝或更新期間下載失敗，或 App 停止更新"
+  },
+  {
+    "id": 72,
+    "zh": "下載或更新失敗"
+  },
+  {
+    "id": 73,
+    "zh": "下載 Antigravity App、安裝 Antigravity CLI，或新增 IDE 擴充功能"
+  },
+  {
+    "id": 74,
+    "zh": "直接從以下位置下載最新安裝程式："
+  },
+  {
+    "id": 75,
+    "zh": "草稿"
+  },
+  {
+    "id": 76,
+    "zh": "使用 /plan 在編輯前草擬計畫、使用 /browser 測試網路應用程式，或協調多代理 /swarm 執行。"
+  },
+  {
+    "id": 77,
+    "zh": "在編輯前草擬可檢閱的計畫，使用"
+  },
+  {
+    "id": 78,
+    "zh": "草稿"
+  },
+  {
+    "id": 79,
+    "zh": "在編輯檔案前草擬可檢閱的實作計畫（"
+  },
+  {
+    "id": 80,
+    "zh": "E. coli"
+  },
+  {
+    "id": 81,
+    "zh": "中的每個管理員控制項"
+  },
+  {
+    "id": 82,
+    "zh": "中的每個檔案"
+  },
+  {
+    "id": 83,
+    "zh": "每個新的遠端對話都會在全新的雲端環境中開始。移動您的"
+  },
+  {
+    "id": 84,
+    "zh": "版本"
+  },
+  {
+    "id": 85,
+    "zh": "版本> -"
+  },
+  {
+    "id": 86,
+    "zh": "教育"
+  },
+  {
+    "id": 87,
+    "zh": "符合資格"
+  },
+  {
+    "id": 88,
+    "zh": "在您的用戶端啟用 ADC"
+  },
+  {
+    "id": 89,
+    "zh": "啟用 Workspace pay-as-you-go 預付額度、檢查版本資格，並讓開發人員完成導入。"
+  },
+  {
+    "id": 90,
+    "zh": "在 Gemini Admin Console 中啟用具共用預付額度的 Workspace pay-as-you-go——無需 Google Cloud 專案。"
+  },
+  {
+    "id": 91,
+    "zh": "啟用代理外掛程式"
+  },
+  {
+    "id": 92,
+    "zh": "當背景工作階段完成或等待輸入、而您的終端機未聚焦時，啟用鈴聲與桌面通知。"
+  },
+  {
+    "id": 93,
+    "zh": "啟用外掛程式市集"
+  },
+  {
+    "id": 94,
+    "zh": "在 Google Cloud 主控台的 AI 開發人員工具下，啟用第三方合作夥伴模型。"
+  },
+  {
+    "id": 95,
+    "zh": "啟用或停用 Antigravity 存取權"
+  },
+  {
+    "id": 96,
+    "zh": "輸入您的"
+  },
+  {
+    "id": 97,
+    "zh": "輸入您的 Workforce Identity Federation URL"
+  },
+  {
+    "id": 98,
+    "zh": "輸入您的專案與區域"
+  },
+  {
+    "id": 99,
+    "zh": "企業驗證"
+  },
+  {
+    "id": 100,
+    "zh": "企業驗證 Antigravity App Business"
+  },
+  {
+    "id": 101,
+    "zh": "企業驗證 | Google Antigravity 文件"
+  },
+  {
+    "id": 102,
+    "zh": "企業疑難排解"
+  },
+  {
+    "id": 103,
+    "zh": "僅限企業版的模型"
+  },
+  {
+    "id": 104,
+    "zh": "在儲存庫中定義的環境變數"
+  },
+  {
+    "id": 105,
+    "zh": "酵素，大自然"
+  },
+  {
+    "id": 106,
+    "zh": "酵素是大自然的催化劑，能促成維持生物體所需的各種轉化。"
+  },
+  {
+    "id": 107,
+    "zh": "酵素是大自然的催化劑，能促成維持生物體所需的各種轉化。數千年來，人類利用酵素反應製作麵包、起司與葡萄酒；如今，酵素的應用遍及洗衣精到藥品製造。儘管 AlphaFold 等進展已能預測蛋白質結構，設計新酵素並最佳化其活性仍是一大挑戰。若催化原子的對齊偏差僅達一埃的幾分之一，酵素便無法運作，這使酵素設計成為檢驗我們對蛋白質序列、結構與功能理解的終極考驗。"
+  },
+  {
+    "id": 108,
+    "zh": "流行性 C. difficile R20291 表面外被"
+  },
+  {
+    "id": 109,
+    "zh": "同等貢獻"
+  },
+  {
+    "id": 110,
+    "zh": "錯誤 ID"
+  },
+  {
+    "id": 111,
+    "zh": "錯誤訊息"
+  },
+  {
+    "id": 112,
+    "zh": "錯誤訊息"
+  },
+  {
+    "id": 113,
+    "zh": "聊天中的錯誤"
+  },
+  {
+    "id": 114,
+    "zh": "Europe PMC"
+  },
+  {
+    "id": 115,
+    "zh": "即使您收合回單一對話，狀態列仍會即時計數等待您處理的工作階段，讓受阻的工作不會被忽略。"
+  },
+  {
+    "id": 116,
+    "zh": "演化瓶頸（第 1 部分目標）："
+  },
+  {
+    "id": 117,
+    "zh": "範例 1 / 5：儲存並重複使用重複計算"
+  },
+  {
+    "id": 118,
+    "zh": "範例 2 / 5：略過沒有貢獻的遠距離點"
+  },
+  {
+    "id": 119,
+    "zh": "範例 3 / 5：計算對稱矩陣的一半，再鏡像"
+  },
+  {
+    "id": 120,
+    "zh": "範例 4 / 5：將小型傳輸打包成一批"
+  },
+  {
+    "id": 121,
+    "zh": "範例 5 / 5：以廣度優先搜尋，而非測試每一條路徑"
+  },
+  {
+    "id": 122,
+    "zh": "Gemini 發現的最佳化範例"
+  },
+  {
+    "id": 123,
+    "zh": "迄今我們看到改善的案例包括：分類學在序列目錄中取樣不足，或序列快速分歧、使同源物擷取變得困難的情況。其他案例涉及片段造成的 MSA 稀釋、缺乏寡聚體介面的單結構域同源物，以及不交互作用的旁系同源物。對齊深度差異極大的交互作用夥伴也是一項挑戰。最後，我們發現 Gemini 能透過六框基因體轉譯找回未註解的開放閱讀框，或克服基因體內共演化缺失的情況。"
+  },
+  {
+    "id": 124,
+    "zh": "儲存庫綑綁或未安裝外掛程式的可執行元件（MCP 伺服器、掛鉤、代理、工作流程與 sidecar）"
+  },
+  {
+    "id": 125,
+    "zh": "可執行的儲存庫程式碼會被略過："
+  },
+  {
+    "id": 126,
+    "zh": "執行摘要"
+  },
+  {
+    "id": 127,
+    "zh": "現有"
+  },
+  {
+    "id": 128,
+    "zh": "現有的 Cloud Billing 帳戶"
+  },
+  {
+    "id": 129,
+    "zh": "出口通道編輯同時損害速度與結合："
+  },
+  {
+    "id": 130,
+    "zh": "從您的 Antigravity 工作區探索 Braintrust 追蹤、調查代理失敗、管理提示詞與資料集，並執行評估。"
+  },
+  {
+    "id": 131,
+    "zh": "探索所有模型"
+  },
+  {
+    "id": 132,
+    "zh": "探索功能、技能與 MCP"
+  },
+  {
+    "id": 133,
+    "zh": "探索更多科學文章"
+  },
+  {
+    "id": 134,
+    "zh": "在 Google Antigravity 上探索科學"
+  },
+  {
+    "id": 135,
+    "zh": "在側邊面板中探索互動式中心。"
+  },
+  {
+    "id": 136,
+    "zh": "使用 Gemini 4 探索酵素序列—結構空間"
+  },
+  {
+    "id": 137,
+    "zh": "使用 Gemini 4 探索酵素序列—結構空間 - 部落格"
+  },
+  {
+    "id": 138,
+    "zh": "使用 Gemini 4 探索酵素序列—結構空間 | Google Antigravity 部落格"
+  },
+  {
+    "id": 139,
+    "zh": "匯出該中心的離線副本。"
+  },
+  {
+    "id": 140,
+    "zh": "在 2026 年 12 月 31 日前匯出您的 Jules 資料"
+  },
+  {
+    "id": 141,
+    "zh": "在 2026 年 12 月 31 日前匯出您的 Jules 設定、記憶、設定指令碼與排程工作，並將您的專案移至 Google Antigravity。"
+  },
+  {
+    "id": 142,
+    "zh": "匯出的檔案（"
+  },
+  {
+    "id": 143,
+    "zh": "Express Mode"
+  },
+  {
+    "id": 144,
+    "zh": "延伸至塑化劑降解"
+  },
+  {
+    "id": 145,
+    "zh": "擴充功能轉換為原生"
+  },
+  {
+    "id": 146,
+    "zh": "用於藥物的快速量子化學"
+  },
+  {
+    "id": 147,
+    "zh": "更快的模擬軟體不只是加速個別執行：它能加速 AI 所提想法的驗證，以及研究人員用來訓練更快領域模型的開放資料集。從這個意義上說，協助維護與改善開放原始碼模擬軟體，是對未來十年探索所仰賴的共享基礎設施的投資。"
+  },
+  {
+    "id": 148,
+    "zh": "更快的方法"
+  },
+  {
+    "id": 149,
+    "zh": "偏好小型、隔離的修補與簡潔的溝通。"
+  },
+  {
+    "id": 150,
+    "zh": "精選模型"
+  },
+  {
+    "id": 151,
+    "zh": "圖 1 | 15 個 CASP17 目標的全球結構準確度。"
+  },
+  {
+    "id": 152,
+    "zh": "圖 1 | 使用 Gemini 4 探索酵素序列–結構空間。"
+  },
+  {
+    "id": 153,
+    "zh": "圖 2 | 對以下項目的局部編輯："
+  },
+  {
+    "id": 154,
+    "zh": "圖 2 | 4,471 個殘基、T2404 17 鏈寡聚體的對稱組裝。"
+  },
+  {
+    "id": 155,
+    "zh": "圖 3 | 自主多代理建模工作流程。"
+  },
+  {
+    "id": 156,
+    "zh": "圖 3 | 使用微調的蛋白質語言模型，設計遠離自然界的活性酯酶。"
+  },
+  {
+    "id": 157,
+    "zh": "圖 4 | 代理式"
+  },
+  {
+    "id": 158,
+    "zh": "圖 5 | DEHP 酯酶工程與檢測最佳化。"
+  },
+  {
+    "id": 159,
+    "zh": "圖 6 | Rubisco 的動力學權衡與結構複雜性。"
+  },
+  {
+    "id": 160,
+    "zh": "圖 7 | 大規模探測細菌 Rubisco 中的序列–功能關係。"
+  },
+  {
+    "id": 161,
+    "zh": "可篩選的 Accelerate、Keep 與 Pause 看板，加上可收合的未寄出 Gmail 預讀草稿預覽。"
+  },
+  {
+    "id": 162,
+    "zh": "Firebase CLI 支援"
+  },
+  {
+    "id": 163,
+    "zh": "第一方 Gemini"
+  },
+  {
+    "id": 164,
+    "zh": "第一方 Gemini 4 模型加上"
+  },
+  {
+    "id": 165,
+    "zh": "第一方 Gemini 模型（"
+  },
+  {
+    "id": 166,
+    "zh": "第一方 Gemini 模型在 Gemini Enterprise 中預設啟用，並從共用的版本席位額度或 pay-as-you-go 計費中扣除。"
+  },
+  {
+    "id": 167,
+    "zh": "修復常見的 Antigravity App 啟動、更新、登入、proxy 與聊天錯誤。"
+  },
+  {
+    "id": 168,
+    "zh": "修復啟動 Antigravity App、登入的常見問題，以及您可能在聊天中看到的錯誤。"
+  },
+  {
+    "id": 169,
+    "zh": "修復缺少的授權、服務代理錯誤、區域 PSC 憑證不相符，並收集支援記錄。"
+  },
+  {
+    "id": 170,
+    "zh": "立即修復"
+  },
+  {
+    "id": 171,
+    "zh": "修復可能導致意外登出的問題"
+  },
+  {
+    "id": 172,
+    "zh": "彈性方案"
+  },
+  {
+    "id": 173,
+    "zh": "資料夾路徑會正規化為其標準、\\n已解析 symlink 的路徑。例如，"
+  },
+  {
+    "id": 174,
+    "zh": "儲存在 Antigravity App\\n資料目錄內的資料夾（例如受管理的 worktree）不會從您的家目錄或 App 資料目錄本身繼承信任。它們僅透過\\n自身項目或經驗證的主要儲存庫獲得信任。"
+  },
+  {
+    "id": 175,
+    "zh": "遵循以下位置的官方匯出指示："
+  },
+  {
+    "id": 176,
+    "zh": "遵循專案目前的慣例與檔案配置，並使用其現有的型別與封裝器，而不是讓代理將邏輯拆成單次使用的輔助函式，或重複其他地方已存在的公用程式。"
+  },
+  {
+    "id": 177,
+    "zh": "適用於沒有瀏覽器登入的 CI/CD 管線、指令碼與 SDK 應用程式："
+  },
+  {
+    "id": 178,
+    "zh": "如需 Workspace 專屬常見問題（包括資格、管理員設定與\\n方案管理），請造訪"
+  },
+  {
+    "id": 179,
+    "zh": "為確保匯出順利，請在執行指令碼前後遵循這些檢查："
+  },
+  {
+    "id": 180,
+    "zh": "如需驗證選項或工作帳戶，請參閱"
+  },
+  {
+    "id": 181,
+    "zh": "對於自動化伺服器、容器或 Python SDK，請使用以下方式驗證："
+  },
+  {
+    "id": 182,
+    "zh": "適用於企業"
+  },
+  {
+    "id": 183,
+    "zh": "如需完整的 CLI 疑難排解（例如還原為帳戶登入），請參閱"
+  },
+  {
+    "id": 184,
+    "zh": "適用於需要更嚴格企業控制的大型組織"
+  },
+  {
+    "id": 185,
+    "zh": "對於效能變更，請對真實工作流程進行基準測試。"
+  },
+  {
+    "id": 186,
+    "zh": "對於不屬於 Git 的個人設定指令，請將它們貼在以下位置下方："
+  },
+  {
+    "id": 187,
+    "zh": "對於遠端伺服器、容器與無頭工作流程，請使用 Google\\nCloud 進行驗證"
+  },
+  {
+    "id": 188,
+    "zh": "適用於擴大使用 Antigravity 的團隊"
+  },
+  {
+    "id": 189,
+    "zh": "Framer 外部文件"
+  },
+  {
+    "id": 190,
+    "zh": "免費層級"
+  },
+  {
+    "id": 191,
+    "zh": "免費試用配額"
+  },
+  {
+    "id": 192,
+    "zh": "釋放磁碟空間。2.39.0 版修復了 App 寫入記錄時磁碟已滿導致的當機，2.40.0 版修復了更多由磁碟已滿造成的問題。"
+  },
+  {
+    "id": 193,
+    "zh": "從專案設定"
+  },
+  {
+    "id": 194,
+    "zh": "從 Antigravity CLI 執行"
+  },
+  {
+    "id": 195,
+    "zh": "從受限模式橫幅"
+  },
+  {
+    "id": 196,
+    "zh": "完整的 Google Cloud 先決條件、自訂 IAM 角色與計費設定。"
+  },
+  {
+    "id": 197,
+    "zh": "完整 URL："
+  },
+  {
+    "id": 198,
+    "zh": "App 與 CLI 中 allow、ask 與 deny 存取清單的完整語法與優先順序規則。"
+  },
+  {
+    "id": 199,
+    "zh": "全螢幕模式："
+  },
+  {
+    "id": 200,
+    "zh": "全文搜尋與篩選"
+  },
+  {
+    "id": 201,
+    "zh": "GC AI 外部文件"
+  },
+  {
+    "id": 202,
+    "zh": "GEOM 論文"
+  },
+  {
+    "id": 203,
+    "zh": "GPAW 開發人員，丹麥技術大學"
+  },
+  {
+    "id": 204,
+    "zh": "GROMACS（用於蛋白質摺疊與結合的分子動力學）：平均節省 5% 時間，單一工作流程最多節省 30%（4 個已合併 · 2 個審閱中）"
+  },
+  {
+    "id": 205,
+    "zh": "Gemini 4 Carbon（"
+  },
+  {
+    "id": 206,
+    "zh": "Gemini 4 Carbon 公告"
+  },
+  {
+    "id": 207,
+    "zh": "Gemini 4 Neon（"
+  },
+  {
+    "id": 208,
+    "zh": "Gemini API（Google AI Studio）"
+  },
+  {
+    "id": 209,
+    "zh": "Gemini API Antigravity App Business"
+  },
+  {
+    "id": 210,
+    "zh": "Gemini API Antigravity 代理"
+  },
+  {
+    "id": 211,
+    "zh": "Gemini API 文件"
+  },
+  {
+    "id": 212,
+    "zh": "Gemini API 金鑰（Antigravity CLI"
+  },
+  {
+    "id": 213,
+    "zh": "Gemini API 金鑰（CLI"
+  },
+  {
+    "id": 214,
+    "zh": "Gemini API 疑難排解"
+  },
+  {
+    "id": 215,
+    "zh": "Gemini API | Google Antigravity 文件"
+  },
+  {
+    "id": 216,
+    "zh": "Gemini Admin Console"
+  },
+  {
+    "id": 217,
+    "zh": "Gemini Admin Console（"
+  },
+  {
+    "id": 218,
+    "zh": "Gemini Admin Console（Gemini Team 方案與 Workspace）"
+  },
+  {
+    "id": 219,
+    "zh": "Gemini Admin Console 與 Google Workspace"
+  },
+  {
+    "id": 220,
+    "zh": "Gemini Admin Console 計費、開立發票的 Cloud Billing 帳戶（或子帳戶），或已升級的自助式 Cloud Billing 帳戶，具備"
+  },
+  {
+    "id": 221,
+    "zh": "Gemini Admin Console 指南"
+  },
+  {
+    "id": 222,
+    "zh": "Gemini Admin Console pay-as-you-go 不適用於"
+  },
+  {
+    "id": 223,
+    "zh": "Gemini CLI 工作流程"
+  },
+  {
+    "id": 224,
+    "zh": "Gemini Enterprise（Gemini Admin Console）"
+  },
+  {
+    "id": 225,
+    "zh": "Gemini Enterprise 管理員"
+  },
+  {
+    "id": 226,
+    "zh": "Gemini Enterprise Plus - acme-cloud-prod"
+  },
+  {
+    "id": 227,
+    "zh": "適用於 acme.com 的 Gemini Enterprise Standard"
+  },
+  {
+    "id": 228,
+    "zh": "Gemini Enterprise 使用者"
+  },
+  {
+    "id": 229,
+    "zh": "Gemini Enterprise 帳戶"
+  },
+  {
+    "id": 230,
+    "zh": "Gemini Enterprise 與 Google Cloud IAM"
+  },
+  {
+    "id": 231,
+    "zh": "Gemini Enterprise 與 Google Cloud 管理員"
+  },
+  {
+    "id": 232,
+    "zh": "Gemini Enterprise 授權"
+  },
+  {
+    "id": 233,
+    "zh": "Gemini Enterprise 位置"
+  },
+  {
+    "id": 234,
+    "zh": "Gemini Enterprise 模型清單"
+  },
+  {
+    "id": 235,
+    "zh": "僅限 Gemini Enterprise"
+  },
+  {
+    "id": 236,
+    "zh": "Gemini Enterprise 方案"
+  },
+  {
+    "id": 237,
+    "zh": "Gemini Enterprise 方案 Antigravity App Business"
+  },
+  {
+    "id": 238,
+    "zh": "Gemini Enterprise 方案 | Google Antigravity 文件"
+  },
+  {
+    "id": 239,
+    "zh": "Gemini Enterprise 設定"
+  },
+  {
+    "id": 240,
+    "zh": "Gemini Enterprise：使用以下方式登入"
+  },
+  {
+    "id": 241,
+    "zh": "Gemini Platform API"
+  },
+  {
+    "id": 242,
+    "zh": "Gemini Platform API（"
+  },
+  {
+    "id": 243,
+    "zh": "Gemini Platform API（Express Mode）"
+  },
+  {
+    "id": 244,
+    "zh": "Gemini Platform API（Google Cloud）"
+  },
+  {
+    "id": 245,
+    "zh": "Gemini Platform API（具 ADC 的 Standard Mode）"
+  },
+  {
+    "id": 246,
+    "zh": "Gemini Platform API 與本機模型"
+  },
+  {
+    "id": 247,
+    "zh": "Gemini Platform API — Global、US、EU"
+  },
+  {
+    "id": 248,
+    "zh": "Gemini Platform 模型花園"
+  },
+  {
+    "id": 249,
+    "zh": "Gemini Team"
+  },
+  {
+    "id": 250,
+    "zh": "Gemini Team 管理員指南"
+  },
+  {
+    "id": 251,
+    "zh": "Gemini Team 方案"
+  },
+  {
+    "id": 252,
+    "zh": "Gemini Team 方案"
+  },
+  {
+    "id": 253,
+    "zh": "Gemini Team 方案 Antigravity App Business"
+  },
+  {
+    "id": 254,
+    "zh": "Gemini Team 方案與 Google Workspace pay-as-you-go 的可用性"
+  },
+  {
+    "id": 255,
+    "zh": "Gemini Team 方案與 Workspace pay-as-you-go"
+  },
+  {
+    "id": 256,
+    "zh": "Gemini Team 方案 | Google Antigravity 文件"
+  },
+  {
+    "id": 257,
+    "zh": "Gemini Team 方案、Workspace 與 Google 託管的 Gemini Enterprise"
+  },
+  {
+    "id": 258,
+    "zh": "Gemini 在配體結合口袋中加入龐大的側鏈，以重新定位氧陰離子洞氫鍵。然而，這使周轉減慢至"
+  },
+  {
+    "id": 259,
+    "zh": "Gemini 管理員主控台"
+  },
+  {
+    "id": 260,
+    "zh": "Gemini 管理員主控台 Antigravity App Business"
+  },
+  {
+    "id": 261,
+    "zh": "Gemini 管理員主控台 | Google Antigravity 文件"
+  },
+  {
+    "id": 262,
+    "zh": "Gemini 擴展蛋白質結構預測的觸及範圍"
+  },
+  {
+    "id": 263,
+    "zh": "Gemini 擴展蛋白質結構預測的觸及範圍 - 部落格"
+  },
+  {
+    "id": 264,
+    "zh": "Gemini 擴展蛋白質結構預測的觸及範圍 | Google Antigravity 部落格"
+  },
+  {
+    "id": 265,
+    "zh": "Gemini Platform API"
+  },
+  {
+    "id": 266,
+    "zh": "Gemini 發現四個柔性的甘胺酸位於催化組胺酸兩側，研究了 3D 主鏈角度，並引入突變以增加活性位點剛性——這是已知的催化促成因素。在三個變體中，這提升了周轉率（"
+  },
+  {
+    "id": 267,
+    "zh": "Gemini 協助排除 DEHP 水解檢測問題的能力，對於測量低活性酵素至關重要。我們的初步結果再現性不佳，可能是因為水中形成不溶性的 DEHP 液滴。利用我們的資料與筆記作為輸入，Gemini 協助將檢測從使用含 2% 二甲基亞碸（DMSO，一種幫助 DEHP 溶於水的添加劑）的手動小瓶，重新設計為含 5% DMSO、具更深層混合的 96 孔玻璃內插板（圖 5B）。這項變更降低了重複測量變異係數（CV）的中位數"
+  },
+  {
+    "id": 268,
+    "zh": "為您的專案產生本機憑證"
+  },
+  {
+    "id": 269,
+    "zh": "在真實 Android 與 iOS 裝置上產生、執行與偵錯 App 測試，管理測試案例，並在失敗時取得 AI 根本原因分析。"
+  },
+  {
+    "id": 270,
+    "zh": "Generative UI（/generative_ui）"
+  },
+  {
+    "id": 271,
+    "zh": "慷慨的每位使用者用量限制"
+  },
+  {
+    "id": 272,
+    "zh": "取得 Google Cloud API 金鑰"
+  },
+  {
+    "id": 273,
+    "zh": "透過我的組織取得存取權"
+  },
+  {
+    "id": 274,
+    "zh": "取得 API 金鑰"
+  },
+  {
+    "id": 275,
+    "zh": "讓您的團隊開始使用 Antigravity"
+  },
+  {
+    "id": 276,
+    "zh": "GitHub App 安裝"
+  },
+  {
+    "id": 277,
+    "zh": "GitHub App 直到您的"
+  },
+  {
+    "id": 278,
+    "zh": "GitHub issue 標籤觸發器、PR 留言回覆 webhook、CI Fixer、建議工作，或 Render 部署修復整合。若要自動化事件驅動工作流程，請選擇以下模式之一："
+  },
+  {
+    "id": 279,
+    "zh": "使用您現有的 Google Workspace 帳戶讓團隊存取 Antigravity，無需 Google Cloud 設定。管理席位或 pay-as-you-go 計費。"
+  },
+  {
+    "id": 280,
+    "zh": "用於數十年執行期的全球氣候模型"
+  },
+  {
+    "id": 281,
+    "zh": "全球結構準確度（TM-score 與實驗真實值比較），比較 Baseline AF3 與代理產生的 MSA + AF3，涵蓋 15 個 CASP17 目標"
+  },
+  {
+    "id": 282,
+    "zh": "Google AI\\nUltra"
+  },
+  {
+    "id": 283,
+    "zh": "Google AI Expanded Access"
+  },
+  {
+    "id": 284,
+    "zh": "適用於 acme.com 的 Google AI Expanded Access"
+  },
+  {
+    "id": 285,
+    "zh": "Google Admin 主控台"
+  },
+  {
+    "id": 286,
+    "zh": "Google Admin 主控台（"
+  },
+  {
+    "id": 287,
+    "zh": "Google Antigravity 適用於個人帳戶，條款衍生自 Google 的服務條款。"
+  },
+  {
+    "id": 288,
+    "zh": "Google Antigravity 對企業帳戶使用單一登入（SSO）流程，涵蓋 Google Workspace pay-as-you-go、Gemini Enterprise 與 Google Cloud 專案："
+  },
+  {
+    "id": 289,
+    "zh": "Google Cloud Platform"
+  },
+  {
+    "id": 290,
+    "zh": "Google Cloud 專案 ID"
+  },
+  {
+    "id": 291,
+    "zh": "Google Cloud 條款"
+  },
+  {
+    "id": 292,
+    "zh": "Google Cloud 管理員指南"
+  },
+  {
+    "id": 293,
+    "zh": "Google Cloud 與 Gemini Enterprise"
+  },
+  {
+    "id": 294,
+    "zh": "Google Cloud 合規性"
+  },
+  {
+    "id": 295,
+    "zh": "Google Cloud 合規方案"
+  },
+  {
+    "id": 296,
+    "zh": "Google Cloud 主控台（"
+  },
+  {
+    "id": 297,
+    "zh": "Google Cloud 主控台（Gemini Enterprise）"
+  },
+  {
+    "id": 298,
+    "zh": "Google Cloud 主控台 Antigravity App Business"
+  },
+  {
+    "id": 299,
+    "zh": "Google Cloud 主控台設定"
+  },
+  {
+    "id": 300,
+    "zh": "Google Cloud 主控台 | Google Antigravity 文件"
+  },
+  {
+    "id": 301,
+    "zh": "Google Cloud 合約實體"
+  },
+  {
+    "id": 302,
+    "zh": "Google Cloud 部署端點文件"
+  },
+  {
+    "id": 303,
+    "zh": "Google Cloud pay-as-you-go"
+  },
+  {
+    "id": 304,
+    "zh": "Google Cloud 專案"
+  },
+  {
+    "id": 305,
+    "zh": "Google Cloud 專案 Pay As You Go"
+  },
+  {
+    "id": 306,
+    "zh": "Google Cloud 專案計費"
+  },
+  {
+    "id": 307,
+    "zh": "Google Cloud 專案或 API 金鑰"
+  },
+  {
+    "id": 308,
+    "zh": "Google Cloud 專案 pay-as-you-go"
+  },
+  {
+    "id": 309,
+    "zh": "透過 Gemini API 的 Google Cloud 專案"
+  },
+  {
+    "id": 310,
+    "zh": "Google Cloud 專案"
+  },
+  {
+    "id": 311,
+    "zh": "Google Cloud 設定參考"
+  },
+  {
+    "id": 312,
+    "zh": "Google Cloud、Google Workspace 或 Cloud Identity 帳戶"
+  },
+  {
+    "id": 313,
+    "zh": "Google Cloud 管理"
+  },
+  {
+    "id": 314,
+    "zh": "僅限 Google Cloud 的治理"
+  },
+  {
+    "id": 315,
+    "zh": "找不到 Google Drive 資料夾或 Gmail 討論串"
+  },
+  {
+    "id": 316,
+    "zh": "Google SSO（Google Workspace 或 Cloud Identity）"
+  },
+  {
+    "id": 317,
+    "zh": "Google Workspace（無論是否具備 Gemini Team 方案）"
+  },
+  {
+    "id": 318,
+    "zh": "適用於 acme.com 的 Google Workspace Business Standard"
+  },
+  {
+    "id": 319,
+    "zh": "Google Workspace 說明中心"
+  },
+  {
+    "id": 320,
+    "zh": "Google Workspace 存取權"
+  },
+  {
+    "id": 321,
+    "zh": "Google Workspace 帳戶："
+  },
+  {
+    "id": 322,
+    "zh": "Google Workspace 帳戶 Antigravity App Business"
+  },
+  {
+    "id": 323,
+    "zh": "Google Workspace 管理員"
+  },
+  {
+    "id": 324,
+    "zh": "Google Workspace 與 Google Cloud 方案"
+  },
+  {
+    "id": 325,
+    "zh": "Google Workspace for Education"
+  },
+  {
+    "id": 326,
+    "zh": "Google Workspace for Education 使用者可透過三種方式存取 Antigravity："
+  },
+  {
+    "id": 327,
+    "zh": "Google Workspace 導入"
+  },
+  {
+    "id": 328,
+    "zh": "Google Workspace 或 Gemini Admin Console"
+  },
+  {
+    "id": 329,
+    "zh": "Google Workspace 或 Gemini Team 方案"
+  },
+  {
+    "id": 330,
+    "zh": "Google Workspace 或 Gemini Team 方案帳戶"
+  },
+  {
+    "id": 331,
+    "zh": "Google Workspace 或現有的 Google Cloud 帳戶"
+  },
+  {
+    "id": 332,
+    "zh": "Google Workspace 或工作帳戶？請參閱"
+  },
+  {
+    "id": 333,
+    "zh": "Google Workspace pay-as-you-go"
+  },
+  {
+    "id": 334,
+    "zh": "Google Workspace pay-as-you-go 方案"
+  },
+  {
+    "id": 335,
+    "zh": "Google Workspace 訂閱"
+  },
+  {
+    "id": 336,
+    "zh": "Google Workspace 使用者導入"
+  },
+  {
+    "id": 337,
+    "zh": "Google Workspace、Google Cloud 或 Cloud Identity 帳戶"
+  },
+  {
+    "id": 338,
+    "zh": "Google 的隱私權聲明"
+  },
+  {
+    "id": 339,
+    "zh": "管理"
+  },
+  {
+    "id": 340,
+    "zh": "Grace Margand"
+  },
+  {
+    "id": 341,
+    "zh": "授予 IAM 存取權"
+  },
+  {
+    "id": 342,
+    "zh": "授予所需的 IAM 角色"
+  },
+  {
+    "id": 343,
+    "zh": "Graphify 外部文件"
+  },
+  {
+    "id": 344,
+    "zh": "受先前最佳命中與天然酯酶的序列富集引導，Gemini 中和了一個負電荷，並縮小鄰近殘基以拓寬活性位點出口通道。這將催化速率降低至"
+  },
+  {
+    "id": 345,
+    "zh": "Halorubrum sodomense"
+  },
+  {
+    "id": 346,
+    "zh": "Harshnira Patani"
+  },
+  {
+    "id": 347,
+    "zh": "登入遇到問題嗎？"
+  },
+  {
+    "id": 348,
+    "zh": "無頭（ADC）"
+  },
+  {
+    "id": 349,
+    "zh": "以下是您可以從工作區執行的操作："
+  }
+]

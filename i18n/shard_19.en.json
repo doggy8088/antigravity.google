@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "new_04_0000",
+  "en": "Fixed an issue where plugins that list their skills as a single folder path failed to load."
+ },
+ {
+  "id": "new_04_0001",
+  "en": "Fixed an issue where pressing Cmd+W with no open tabs or panels did not pass the shortcut through to close the window."
+ },
+ {
+  "id": "new_04_0002",
+  "en": "Fixed an issue where returning to a conversation could reopen a file tab you had already closed in the side panel."
+ },
+ {
+  "id": "new_04_0003",
+  "en": "Fixed an issue where selecting See more on a Marketplace plugin shelf revealed only six items at a time and displayed fluctuating remaining counts."
+ },
+ {
+  "id": "new_04_0004",
+  "en": "Fixed an issue where selecting files in the composer did not reset the file input, preventing re-selection of the same file."
+ },
+ {
+  "id": "new_04_0005",
+  "en": "Fixed an issue where signing out of an Application Default Credentials session and signing in with Google continued using the ADC credentials until the app restarted."
+ },
+ {
+  "id": "new_04_0006",
+  "en": "Fixed an issue where single-line and multi-line LaTeX display math blocks inside list items and paragraphs failed to render as block equations or broke list numbering."
+ },
+ {
+  "id": "new_04_0007",
+  "en": "Fixed an issue where single-line unquoted description fields containing colons caused YAML frontmatter parsing errors in skills and rules."
+ },
+ {
+  "id": "new_04_0008",
+  "en": "Fixed an issue where socket disconnect errors after waking from sleep or changing Wi-Fi networks stopped the agent instead of retrying automatically."
+ },
+ {
+  "id": "new_04_0009",
+  "en": "Fixed an issue where some enterprise accounts on macOS and Windows were not kept signed in after a restart, because the saved sign-in was too large for the system keychain."
+ },
+ {
+  "id": "new_04_0010",
+  "en": "Fixed an issue where some plugin MCP servers whose command starts with ./ failed to start when they set a working folder other than the plugin's own folder."
+ },
+ {
+  "id": "new_04_0011",
+  "en": "Fixed an issue where subagents and custom agents in Auto mode asked you to approve every command that ran outside the sandbox, instead of only the risky ones."
+ },
+ {
+  "id": "new_04_0012",
+  "en": "Fixed an issue where subagents asked again about a command or website you had already approved with Always allow or for the conversation, and where choosing to always allow something when not in a project was not saved."
+ },
+ {
+  "id": "new_04_0013",
+  "en": "Fixed an issue where text between two shell variables, such as $HOME, was displayed as a math formula."
+ },
+ {
+  "id": "new_04_0014",
+  "en": "Fixed an issue where the Antigravity chat panel could hang indefinitely in a \"Working...\" state when sending a prompt by multiplexing all background and interactive chat streams over a WebSocket connection instead of exhausting the browser's per-origin HTTP/1.1 connection pool."
+ },
+ {
+  "id": "new_04_0015",
+  "en": "Fixed an issue where the Settings dialog scrollbar could render beneath modal content."
+ },
+ {
+  "id": "new_04_0016",
+  "en": "Fixed an issue where the built-in browser showed an error screen instead of pages that returned an error code but still had content, such as security checks and custom 404 pages, or kept showing an old error after you switched tabs."
+ },
+ {
+  "id": "new_04_0017",
+  "en": "Fixed an issue where the chat or sign-in screen briefly flashed at startup while Antigravity checked for a saved session."
+ },
+ {
+  "id": "new_04_0018",
+  "en": "Fixed an issue where the conversation jumped to the bottom when you quoted an earlier passage or when a queued message was sent, so you lost your place."
+ },
+ {
+  "id": "new_04_0019",
+  "en": "Fixed an issue where the copy button on terminal and command steps was missing an accessible label for screen readers."
+ },
+ {
+  "id": "new_04_0020",
+  "en": "Fixed an issue where the list in the model selector's View Usage panel jumped while your quota refreshed."
+ },
+ {
+  "id": "new_04_0021",
+  "en": "Fixed an issue where the media viewer's copy, download, and close buttons and zoom control looked like dark gray blobs in light mode."
+ },
+ {
+  "id": "new_04_0022",
+  "en": "Fixed an issue where the scrollbar overlapped the search icon in the Add MCP Server dialog on macOS."
+ },
+ {
+  "id": "new_04_0023",
+  "en": "Fixed an issue where the send button changed size and shifted when the message box finished loading."
+ },
+ {
+  "id": "new_04_0024",
+  "en": "Fixed an issue where the side panel Overview labelled plugin views as Plugins instead of Extensions."
+ },
+ {
+  "id": "new_04_0025",
+  "en": "Fixed an issue where user-configured variables were not substituted into HTTP request headers for plugin MCP servers."
+ },
+ {
+  "id": "new_04_0026",
+  "en": "Fixed an issue where viewing Git diffs for files in subdirectories failed on Windows because of backslash path separators."
+ },
+ {
+  "id": "new_04_0027",
+  "en": "Fixed an issue where you could send a message from the new-conversation screen into a project that had been deleted."
+ },
+ {
+  "id": "new_04_0028",
+  "en": "Fixed changing model or session mode options after"
+ },
+ {
+  "id": "new_04_0029",
+  "en": "Fixed chat input caret navigation after sending selections to chat,"
+ },
+ {
+  "id": "new_04_0030",
+  "en": "Fixed clickable links in agent responses whose URL contains"
+ },
+ {
+  "id": "new_04_0031",
+  "en": "Fixed clicking file pills for binary files (such as images and PDFs) failing with a binary file error by opening them with VS Code's default viewer, fixed symlinked directory pills so they reveal in the Explorer view, and removed duplicate trailing spaces when inserting context pills or terminal snippets."
+ },
+ {
+  "id": "new_04_0032",
+  "en": "Fixed closing the browser tab during Gemini Enterprise license selection leaving the editor stuck in"
+ },
+ {
+  "id": "new_04_0033",
+  "en": "Fixed conversation history not showing in Remote Control in daemon mode."
+ },
+ {
+  "id": "new_04_0034",
+  "en": "Fixed conversations compacting over and over when a single message, tool output, or attached document was too large to fit in the context."
+ },
+ {
+  "id": "new_04_0035",
+  "en": "Fixed conversations failing every later model request with"
+ },
+ {
+  "id": "new_04_0036",
+  "en": "Fixed conversations forked from one with an active"
+ },
+ {
+  "id": "new_04_0037",
+  "en": "Fixed conversations getting stuck failing on every turn after a tool result was left without its matching tool call, such as after older history was trimmed; unmatched tool calls and results are now left out of the request."
+ },
+ {
+  "id": "new_04_0038",
+  "en": "Fixed conversations with certain models on a Google Cloud project failing for the rest of the conversation once the system prompt, tools, or an earlier message changed after a thinking block; outdated thinking blocks are now dropped instead of rejected."
+ },
+ {
+  "id": "new_04_0039",
+  "en": "Fixed conversations with many or large images, such as screenshots or pasted images, being rejected for exceeding the model's request size limit: images are now capped at 2000 pixels per side and large PNGs are sent as JPEGs when that is much smaller, and an image saved as JPEG but labeled PNG, such as a pasted image or browser screenshot, is no longer rejected for a mismatched type."
+ },
+ {
+  "id": "new_04_0040",
+  "en": "Fixed copying a long command that wraps across rows in a code block or inline code, which now copies as a single line instead of with a line break at each wrap point; wrapped code-block lines also now break between words and keep the block's indentation."
+ },
+ {
+  "id": "new_04_0041",
+  "en": "Fixed custom LLM gateway"
+ },
+ {
+  "id": "new_04_0042",
+  "en": "Fixed deleting a conversation leaving its running subagents, their saved history, and their shared or branched workspaces behind; they are now stopped and cleaned up with it."
+ },
+ {
+  "id": "new_04_0043",
+  "en": "Fixed diagnostic feedback reports to record the Antigravity extension version and the Visual Studio IDE version separately instead of reporting the IDE version for both fields."
+ },
+ {
+  "id": "new_04_0044",
+  "en": "Fixed duplicate or spurious permission prompts on file edits and"
+ },
+ {
+  "id": "new_04_0045",
+  "en": "Fixed duplicated titles, repeated ellipses during language server installation progress, and ambiguous headings in VS Code notification toasts."
+ },
+ {
+  "id": "new_04_0046",
+  "en": "Fixed failed tool calls, including calls to a tool that doesn't exist and canceled or interrupted calls, being passed back to the agent as ordinary results; the agent now sees them as errors and can recover on its next step."
+ },
+ {
+  "id": "new_04_0047",
+  "en": "Fixed file drops onto the chat panel failing or getting dropped on macOS and Linux."
+ },
+ {
+  "id": "new_04_0048",
+  "en": "Fixed follow-up or revert agent edits that result in zero diff hunks leaving editor tabs marked dirty or keeping stale file entries in the"
+ },
+ {
+  "id": "new_04_0049",
+  "en": "Fixed invisible U+FFF9 and U+FFFA characters reaching the terminal around wrapped code in agent replies, which made some terminals and multiplexers draw boxes or leave stale characters on screen."
+ },
+ {
+  "id": "new_04_0050",
+  "en": "Fixed large structured tool outputs (such as JSON results from MCP tools) bypassing the per-step token limit while still being counted as truncated, which could push long conversations past the model's context window before automatic compaction ran."
+ },
+ {
+  "id": "new_04_0051",
+  "en": "Fixed light-theme color mismatches when the Eclipse UI thread is busy during startup and prevented serif font fallback in the Antigravity view on macOS."
+ },
+ {
+  "id": "new_04_0052",
+  "en": "Fixed lines containing combining marks or other zero-width characters wrapping too early or leaving blank rows in"
+ },
+ {
+  "id": "new_04_0053",
+  "en": "Fixed local backend WebSocket connections failing when"
+ },
+ {
+  "id": "new_04_0054",
+  "en": "Fixed long links that wrap inside a Markdown table cell being linked only on their first line, to a truncated URL, so the whole link can now be clicked or copied. Tables in the default"
+ },
+ {
+  "id": "new_04_0055",
+  "en": "Fixed long rows wrapping instead of truncating at the terminal width in"
+ },
+ {
+  "id": "new_04_0056",
+  "en": "Fixed marketplace plugin installs and automatic updates failing with a checksum mismatch or network error when a download was briefly stale or interrupted; the CLI now retries the download once."
+ },
+ {
+  "id": "new_04_0057",
+  "en": "Fixed multi-window startup failures when a fixed"
+ },
+ {
+  "id": "new_04_0058",
+  "en": "Fixed onboarding screens being cut off in small terminals and hiding their buttons: text and links now wrap to the terminal width, the color preview is cropped or hidden in very narrow terminals, the banner only shows when the whole step fits, and a step that is still too tall scrolls with"
+ },
+ {
+  "id": "new_04_0059",
+  "en": "Fixed orphaned empty Settings tabs after unexpected IDE exits and ensured open Antigravity views and editors close cleanly when uninstalling the plugin."
+ },
+ {
+  "id": "new_04_0060",
+  "en": "Fixed pasting images on Windows when they were copied from a browser, Snipping Tool, or another app that puts PNG or V5 bitmap data on the clipboard, and pasting now retries when another app briefly holds the clipboard."
+ },
+ {
+  "id": "new_04_0061",
+  "en": "Fixed plugin MCP servers that sign in with OAuth being able to use a token saved by another user of the same computer account, or keeping the previous user's connection after you switch accounts or sign out. Their tokens now belong to the signed-in user and these servers reconnect when the user changes, so you may need to sign in to them again."
+ },
+ {
+  "id": "new_04_0062",
+  "en": "Fixed plugin and MCP server sign-ins not being saved on macOS and Windows when the token was too large for the system keychain; such tokens are now stored in the CLI's private secrets file."
+ },
+ {
+  "id": "new_04_0063",
+  "en": "Fixed plugins failing to load when"
+ },
+ {
+  "id": "new_04_0064",
+  "en": "Fixed reconnecting after a connection interruption clearing the active conversation and opening a blank chat prompt instead of resuming the current conversation unless"
+ },
+ {
+  "id": "new_04_0065",
+  "en": "Fixed rejecting agent file edits so both open editor buffers and on-disk files revert cleanly without re-displaying resolved changes."
+ },
+ {
+  "id": "new_04_0066",
+  "en": "Fixed rendering and export bugs in Remote Control, including broken nested code blocks,"
+ },
+ {
+  "id": "new_04_0067",
+  "en": "Fixed rules and"
+ },
+ {
+  "id": "new_04_0068",
+  "en": "Fixed selecting"
+ },
+ {
+  "id": "new_04_0069",
+  "en": "Fixed session reliability and workspace hygiene by storing conversation artifacts under"
+ },
+ {
+  "id": "new_04_0070",
+  "en": "Fixed several UI issues in Remote Control, including clipped headers and dialogs on phones, iOS Safari zoom on input focus,"
+ },
+ {
+  "id": "new_04_0071",
+  "en": "Fixed sign-in card clipping and scrolling in narrow Eclipse side panes and prevented chat input height collapse when opening an untrusted project."
+ },
+ {
+  "id": "new_04_0072",
+  "en": "Fixed sign-in not persisting across restarts on macOS and Windows for enterprise accounts, because the saved credential exceeded the system keychain's size limit."
+ },
+ {
+  "id": "new_04_0073",
+  "en": "Fixed sign-in, sign-out, and preference updates in the Antigravity Settings tab so open chat and artifact views update immediately without reopening the view."
+ },
+ {
+  "id": "new_04_0074",
+  "en": "Fixed skills, rules, custom agents, plugins, plugin MCP servers, and hooks not loading when you sign in with Application Default Credentials ("
+ },
+ {
+  "id": "new_04_0075",
+  "en": "Fixed socket disconnect errors such as"
+ },
+ {
+  "id": "new_04_0076",
+  "en": "Fixed subagents and custom agents in Auto mode asking you to approve every command that would leave the terminal sandbox; like the main agent's, their commands are now first reviewed by a separate agent, so safe commands run without asking and risky ones still prompt you."
+ },
+ {
+  "id": "new_04_0077",
+  "en": "Fixed subagents failing to run when their custom agent's"
+ },
+ {
+  "id": "new_04_0078",
+  "en": "Fixed subagents losing plugins inherited from the parent session, and fixed plugin-bundled subagents with"
+ },
+ {
+  "id": "new_04_0079",
+  "en": "Fixed subagents losing the task their parent agent gave them, and the parent's ID, after their context was compacted, including with"
+ },
+ {
+  "id": "new_04_0080",
+  "en": "Fixed supported media attachments with parameterized MIME types such as"
+ },
+ {
+  "id": "new_04_0081",
+  "en": "Fixed switching conversations, starting a new conversation, or reloading the chat webview unexpectedly auto-accepting open inline diff reviews, preserving pending diff decisions so they are restored when returning to the conversation."
+ },
+ {
+  "id": "new_04_0082",
+  "en": "Fixed terminal commands occasionally failing to start with"
+ },
+ {
+  "id": "new_04_0083",
+  "en": "Fixed text cursors drifting away from the insertion point after wide characters (CJK, emoji), tabs, other Unicode spaces, and on soft-wrapped lines, including"
+ },
+ {
+  "id": "new_04_0084",
+  "en": "Fixed the Antigravity panel rendering blank in VS Code Web ("
+ },
+ {
+  "id": "new_04_0085",
+  "en": "Fixed the CLI offering options that need the terminal sandbox on systems where it can't run, such as Linux systems that block unprivileged user namespaces and Windows before Windows 11 24H2."
+ },
+ {
+  "id": "new_04_0086",
+  "en": "Fixed the Gemini Enterprise browser subagent failing on outdated npm packages by pinning"
+ },
+ {
+  "id": "new_04_0087",
+  "en": "Fixed the Gemini Enterprise license auto-assign form showing the"
+ },
+ {
+  "id": "new_04_0088",
+  "en": "Fixed the Gemini Enterprise license picker highlighting two license cards simultaneously when switching selections."
+ },
+ {
+  "id": "new_04_0089",
+  "en": "Fixed the Windows ACP Server executable ("
+ },
+ {
+  "id": "new_04_0090",
+  "en": "Fixed the agent failing to create empty files such as"
+ },
+ {
+  "id": "new_04_0091",
+  "en": "Fixed the agent losing track of its most recently started subagents after a conversation was compacted, because the summary included each subagent's full initial prompt and was cut off before their conversation IDs; the summary now keeps only each subagent's type, role, and result, which also leaves more room in the context window."
+ },
+ {
+  "id": "new_04_0092",
+  "en": "Fixed the agent silently retrying, potentially without end, when a model response was blocked by content safety filters."
+ },
+ {
+  "id": "new_04_0093",
+  "en": "Fixed the cursor drifting and lines wrapping too early under Japanese, Chinese, or Korean locales such as"
+ },
+ {
+  "id": "new_04_0094",
+  "en": "Fixed the cursor drifting on lines with emoji such as 👩‍💻, 👍🏽, or ⚠️ inside tmux 3.6 and later, and after returning from your external editor ("
+ },
+ {
+  "id": "new_04_0095",
+  "en": "Fixed the interactive"
+ },
+ {
+  "id": "new_04_0096",
+  "en": "Fixed the model picker listing models marked disabled or unavailable for the user's subscription tier, which previously failed with"
+ },
+ {
+  "id": "new_04_0097",
+  "en": "Fixed the prompt box staying mid-screen after closing panels, dropdowns, or inline prompts, and blank gaps appearing above the prompt in"
+ },
+ {
+  "id": "new_04_0098",
+  "en": "Fixed the prompt cursor appearing in the wrong place after resizing the terminal (sometimes on the"
+ },
+ {
+  "id": "new_04_0099",
+  "en": "Fixed the standalone"
+ },
+ {
+  "id": "new_04_0100",
+  "en": "Fixed the system prompt's user rules wording so"
+ },
+ {
+  "id": "new_04_0101",
+  "en": "Fixed updating or reinstalling a marketplace plugin on Windows leaving it half-deleted when another"
+ },
+ {
+  "id": "new_04_0102",
+  "en": "Fixes an issue where conversation history did not appear in Remote Control when running in daemon mode."
+ },
+ {
+  "id": "new_04_0103",
+  "en": "Fixes an issue where the Antigravity chat panel could hang in a Working... state when sending a prompt"
+ },
+ {
+  "id": "new_04_0104",
+  "en": "Fixes an issue where the Antigravity chat panel could hang indefinitely in a \"Working...\" state when sending a prompt."
+ },
+ {
+  "id": "new_04_0105",
+  "en": "Flag overrides apply only to the current session and aren’t saved to"
+ },
+ {
+  "id": "new_04_0106",
+  "en": "Folders to scan, or single customizations to load."
+ },
+ {
+  "id": "new_04_0107",
+  "en": "Folders you chose to trust when the CLI asked. The CLI adds entries for you."
+ },
+ {
+  "id": "new_04_0108",
+  "en": "Follow the instructions below to install, configure, enable, disable, or\nuninstall plugins on your preferred surface:"
+ },
+ {
+  "id": "new_04_0109",
+  "en": "For Gemini Enterprise setup steps and more troubleshooting, refer to"
+ },
+ {
+  "id": "new_04_0110",
+  "en": "For Turn"
+ },
+ {
+  "id": "new_04_0111",
+  "en": "For a complete step-by-step walkthrough with screenshots, refer to the"
+ },
+ {
+  "id": "new_04_0112",
+  "en": "For a single project"
+ },
+ {
+  "id": "new_04_0113",
+  "en": "For a timer or recurring check inside a single conversation, in either the App or the CLI, use the"
+ },
+ {
+  "id": "new_04_0114",
+  "en": "For all projects"
+ },
+ {
+  "id": "new_04_0115",
+  "en": "For all supported MCP server properties, refer to"
+ },
+ {
+  "id": "new_04_0116",
+  "en": "For business and enterprise accounts, when the agent asks to bypass the sandbox, the prompt calls it out explicitly so you can judge the risk:"
+ },
+ {
+  "id": "new_04_0117",
+  "en": "For every key, see"
+ },
+ {
+  "id": "new_04_0118",
+  "en": "For example, an unrecognized"
+ },
+ {
+  "id": "new_04_0119",
+  "en": "For example, pressing"
+ },
+ {
+  "id": "new_04_0120",
+  "en": "For example, to visualize a data model:"
+ },
+ {
+  "id": "new_04_0121",
+  "en": "For more about searching conversations, files, and commands, see"
+ },
+ {
+  "id": "new_04_0122",
+  "en": "For other accounts, these requests use the standard command prompt, and “always allow” records a"
+ },
+ {
+  "id": "new_04_0123",
+  "en": "For placement, sizing, and sandbox details, refer to the"
+ },
+ {
+  "id": "new_04_0124",
+  "en": "For screenshots of the Settings selector and the message box picker, refer to"
+ },
+ {
+  "id": "new_04_0125",
+  "en": "For the keys that take an object, such as"
+ },
+ {
+  "id": "new_04_0126",
+  "en": "Fork a conversation"
+ },
+ {
+  "id": "new_04_0127",
+  "en": "Forwarding"
+ },
+ {
+  "id": "new_04_0128",
+  "en": "Friend or colleague"
+ },
+ {
+  "id": "new_04_0129",
+  "en": "From the message box"
+ },
+ {
+  "id": "new_04_0130",
+  "en": "From your shell"
+ },
+ {
+  "id": "new_04_0131",
+  "en": "Frontend &amp; UI"
+ },
+ {
+  "id": "new_04_0132",
+  "en": "Frontmatter"
+ },
+ {
+  "id": "new_04_0133",
+  "en": "Frontmatter field"
+ },
+ {
+  "id": "new_04_0134",
+  "en": "Gemini 3.1 Pro reasons more deeply about complex coding problems. It plans a complete architecture before it edits code and handles long-horizon tasks across whole codebases."
+ },
+ {
+  "id": "new_04_0135",
+  "en": "Gemini 3.1 Pro:"
+ },
+ {
+  "id": "new_04_0136",
+  "en": "Gemini 3.5 Flash launched at Google I/O 2026 as the default Gemini Flash model in Antigravity, built for agentic coding and long-horizon tasks."
+ },
+ {
+  "id": "new_04_0137",
+  "en": "Gemini 3.5 Flash:"
+ },
+ {
+  "id": "new_04_0138",
+  "en": "Gemini 3.6 Flash improves coding, knowledge work, and multimodal tasks over 3.5 Flash while using up to 17% fewer tokens at a lower cost per token."
+ },
+ {
+  "id": "new_04_0139",
+  "en": "Gemini 3.6 Flash:"
+ },
+ {
+  "id": "new_04_0140",
+  "en": "Gemini 3.7 Flash plans multi-step work and tool calls more carefully than 3.6 Flash, with gains in first-pass code accuracy and web development."
+ },
+ {
+  "id": "new_04_0141",
+  "en": "Gemini 3.7 Flash:"
+ },
+ {
+  "id": "new_04_0142",
+  "en": "Gemini 3.8 Flash builds on 3.7 Flash as an everyday model for agentic development, with thinking levels that trade reasoning depth for lower latency."
+ },
+ {
+  "id": "new_04_0143",
+  "en": "Gemini 3.8 Flash:"
+ },
+ {
+  "id": "new_04_0144",
+  "en": "Gemini 4 Argon is built for the most complex software engineering and knowledge work."
+ },
+ {
+  "id": "new_04_0145",
+  "en": "Gemini 4 Argon is now available in the IDE, alongside a refreshed agent interface and architecture, keyboard shortcuts for inline diffs, inline editor comments, and faster multi-window startup."
+ },
+ {
+  "id": "new_04_0146",
+  "en": "Gemini 4 Argon, Refreshed Agent Interface, and Inline Diff Shortcuts"
+ },
+ {
+  "id": "new_04_0147",
+  "en": "Gemini 4 Argon:"
+ },
+ {
+  "id": "new_04_0148",
+  "en": "Gemini API\nkey"
+ },
+ {
+  "id": "new_04_0149",
+  "en": "Gemini API (AI &amp; Models)"
+ },
+ {
+  "id": "new_04_0150",
+  "en": "Gemini API logo"
+ },
+ {
+  "id": "new_04_0151",
+  "en": "Gemini Enterprise Setup Guide"
+ },
+ {
+  "id": "new_04_0152",
+  "en": "Gemini Enterprise source citations, grounded web search summaries, and license sign-in reliability fixes"
+ },
+ {
+  "id": "new_04_0153",
+  "en": "Generate new visual designs from text prompts, review existing layouts, automatically resize assets across social and presentation formats, and validate designs against organizational Brand Kits using the Canva MCP server and design skills."
+ },
+ {
+  "id": "new_04_0154",
+  "en": "Generating commit message…"
+ },
+ {
+  "id": "new_04_0155",
+  "en": "Generative UI command ("
+ },
+ {
+  "id": "new_04_0156",
+  "en": "Generative UI command (/generative_ui)"
+ },
+ {
+  "id": "new_04_0157",
+  "en": "Generative UI command (/generative_ui) Antigravity App Features"
+ },
+ {
+  "id": "new_04_0158",
+  "en": "Generative UI command (/generative_ui) | Google Antigravity Docs"
+ },
+ {
+  "id": "new_04_0159",
+  "en": "Generative UI command guide"
+ },
+ {
+  "id": "new_04_0160",
+  "en": "Generative UI is available in the Antigravity App. The Antigravity CLI doesn’t\ninclude"
+ },
+ {
+  "id": "new_04_0161",
+  "en": "Generative UI works well for anything that’s clearer when you can see it and\ninteract with it:"
+ },
+ {
+  "id": "new_04_0162",
+  "en": "Get notified"
+ },
+ {
+  "id": "new_04_0163",
+  "en": "Global (all workspaces, shared with the Antigravity App)"
+ },
+ {
+  "id": "new_04_0164",
+  "en": "Global Permissions"
+ },
+ {
+  "id": "new_04_0165",
+  "en": "Global Private Google Access VIPs ("
+ },
+ {
+  "id": "new_04_0166",
+  "en": "Global configuration"
+ },
+ {
+  "id": "new_04_0167",
+  "en": "Global endpoints required across all regions"
+ },
+ {
+  "id": "new_04_0168",
+  "en": "Go to Eclipse"
+ },
+ {
+  "id": "new_04_0169",
+  "en": "Go to a URL or search"
+ },
+ {
+  "id": "new_04_0170",
+  "en": "Google Antigravity - Use Case: Automated Testing, Mocking &amp; QA Verification"
+ },
+ {
+  "id": "new_04_0171",
+  "en": "Google Antigravity - Use Case: Daily Operations, Code Reviews &amp; Productivity Briefings"
+ },
+ {
+  "id": "new_04_0172",
+  "en": "Google Antigravity - Use Case: Data Pipelines, Analytics &amp; SQL Engineering"
+ },
+ {
+  "id": "new_04_0173",
+  "en": "Google Antigravity - Use Case: Developer Onboarding, Architecture &amp; Knowledge Transfer"
+ },
+ {
+  "id": "new_04_0174",
+  "en": "Google Antigravity - Use Case: Enterprise Architecture &amp; Competitive Strategy"
+ },
+ {
+  "id": "new_04_0175",
+  "en": "Google Antigravity - Use Case: Full-Stack Prototyping &amp; Greenfield Development"
+ },
+ {
+  "id": "new_04_0176",
+  "en": "Google Antigravity - Use Case: Google Antigravity for Business &amp; Operations"
+ },
+ {
+  "id": "new_04_0177",
+  "en": "Google Antigravity - Use Case: Google Antigravity for Design &amp; UX"
+ },
+ {
+  "id": "new_04_0178",
+  "en": "Google Antigravity - Use Case: Google Antigravity for Sales &amp; GTM"
+ },
+ {
+  "id": "new_04_0179",
+  "en": "Google Antigravity - Use Case: Incident Triage, Debugging &amp; Root Cause Analysis"
+ },
+ {
+  "id": "new_04_0180",
+  "en": "Google Antigravity - Use Case: Legacy &amp; Codebase Migrations"
+ },
+ {
+  "id": "new_04_0181",
+  "en": "Google Antigravity - Use Case: Specialized Engineering &amp; Complex Infrastructure"
+ },
+ {
+  "id": "new_04_0182",
+  "en": "Google Antigravity - Use Case: Technical Debt &amp; Backlog Burndown"
+ },
+ {
+  "id": "new_04_0183",
+  "en": "Google Antigravity Python SDK v0.1.23 expands dynamic workflow orchestration with programmatic tool execution, reusable multi-turn workflow agents, and structured workflow input arguments, while adding multi-turn conversation caching for local LiteRT models and custom section titles for replacement system instructions. This release also improves OpenAPI/JSON Schema metadata preservation, deterministic tool path normalization, media home-directory expansion, and workflow JSON-RPC stream resilience."
+ },
+ {
+  "id": "new_04_0184",
+  "en": "Google Calendar (Google Workspace)"
+ },
+ {
+  "id": "new_04_0185",
+  "en": "Google Calendar logo"
+ },
+ {
+  "id": "new_04_0186",
+  "en": "Google Cloud\nProject"
+ },
+ {
+  "id": "new_04_0187",
+  "en": "Google Cloud (Cloud Infrastructure)"
+ },
+ {
+  "id": "new_04_0188",
+  "en": "Google Cloud Developer"
+ },
+ {
+  "id": "new_04_0189",
+  "en": "Google Cloud TPUs"
+ },
+ {
+  "id": "new_04_0190",
+  "en": "Google Cloud administrator setup guide"
+ },
+ {
+  "id": "new_04_0191",
+  "en": "Google Cloud customers can now access the Antigravity app, CLI, and through IDEs via"
+ },
+ {
+  "id": "new_04_0192",
+  "en": "Google Cloud logo"
+ },
+ {
+  "id": "new_04_0193",
+  "en": "Google Developer Knowledge"
+ },
+ {
+  "id": "new_04_0194",
+  "en": "Google Developer Knowledge (Developer Docs)"
+ },
+ {
+  "id": "new_04_0195",
+  "en": "Google Developer Knowledge MCP server"
+ },
+ {
+  "id": "new_04_0196",
+  "en": "Google Developer Knowledge logo"
+ },
+ {
+  "id": "new_04_0197",
+  "en": "Google Docs (Google Workspace)"
+ },
+ {
+  "id": "new_04_0198",
+  "en": "Google Docs logo"
+ },
+ {
+  "id": "new_04_0199",
+  "en": "Google Drive (Google Workspace)"
+ },
+ {
+  "id": "new_04_0200",
+  "en": "Google Drive logo"
+ },
+ {
+  "id": "new_04_0201",
+  "en": "Google Maps Platform (Location &amp; Maps)"
+ },
+ {
+  "id": "new_04_0202",
+  "en": "Google Maps Platform logo"
+ },
+ {
+  "id": "new_04_0203",
+  "en": "Google Research Team"
+ },
+ {
+  "id": "new_04_0204",
+  "en": "Google Sheets (Google Workspace)"
+ },
+ {
+  "id": "new_04_0205",
+  "en": "Google Sheets logo"
+ },
+ {
+  "id": "new_04_0206",
+  "en": "Google Slides (Google Workspace)"
+ },
+ {
+  "id": "new_04_0207",
+  "en": "Google Slides logo"
+ },
+ {
+  "id": "new_04_0208",
+  "en": "Google Workspace accounts"
+ },
+ {
+  "id": "new_04_0209",
+  "en": "Graph Based Benchmark Suite (GBBS)"
+ },
+ {
+  "id": "new_04_0210",
+  "en": "Graph Scale"
+ },
+ {
+  "id": "new_04_0211",
+  "en": "Grill me command (/grill-me)"
+ },
+ {
+  "id": "new_04_0212",
+  "en": "Grill me command (/grill-me) Antigravity App Features"
+ },
+ {
+  "id": "new_04_0213",
+  "en": "Grill me command (/grill-me) | Google Antigravity Docs"
+ },
+ {
+  "id": "new_04_0214",
+  "en": "Grill me command guide"
+ },
+ {
+  "id": "new_04_0215",
+  "en": "Grouped Claude thinking-level variants, Android Studio third-party model support, and model availability filtering fixes"
+ },
+ {
+  "id": "new_04_0216",
+  "en": "Grouped multi-effort Claude model variants under the"
+ },
+ {
+  "id": "new_04_0217",
+  "en": "Groups multi-effort Claude model variants under the"
+ },
+ {
+  "id": "new_04_0218",
+  "en": "Guide"
+ },
+ {
+  "id": "new_04_0219",
+  "en": "HLO temporary HBM usage across 214K to 20.97M edges (50K nodes, 256D features on TPU v6e): native JAX scales linearly to 20.2 GiB, while the Teamwork-authored Pallas SpMM kernel remains flat at 111.5 MiB—a 185.78× HBM reduction at 20.97M edges."
+ },
+ {
+  "id": "new_04_0220",
+  "en": "HTTP proxy for sandboxed terminal commands. Refer to"
+ },
+ {
+  "id": "new_04_0221",
+  "en": "Hacker News"
+ },
+ {
+  "id": "new_04_0222",
+  "en": "Hand a web task to the"
+ },
+ {
+  "id": "new_04_0223",
+  "en": "Hardware-Aligned 3D VREG Tiling"
+ },
+ {
+  "id": "new_04_0224",
+  "en": "Harness (Developer Tools)"
+ },
+ {
+  "id": "new_04_0225",
+  "en": "Harness logo"
+ },
+ {
+  "id": "new_04_0226",
+  "en": "Has the agent build an interactive widget, such as a diagram, chart, or\nstep-by-step explainer, as an HTML artifact that you open in the side panel.\nCompact widgets can also appear inline in the conversation. Available in the\nAntigravity App only."
+ },
+ {
+  "id": "new_04_0227",
+  "en": "Has the agent interview you about a task before it starts work. The agent asks\none question at a time and recommends an answer for each. It explores the\ncodebase instead of asking you anything the code can answer, and keeps going\nuntil you share the same understanding of the task."
+ },
+ {
+  "id": "new_04_0228",
+  "en": "Have the agent"
+ },
+ {
+  "id": "new_04_0229",
+  "en": "Have the agent interview you about a task before it starts work. With"
+ },
+ {
+  "id": "new_04_0230",
+  "en": "Have the agent show you an answer instead of only describing it. With"
+ },
+ {
+  "id": "new_04_0231",
+  "en": "Help > Antigravity Changelog"
+ },
+ {
+  "id": "new_04_0232",
+  "en": "Help text explaining what value to provide and any required token scopes."
+ },
+ {
+  "id": "new_04_0233",
+  "en": "Here’s the"
+ },
+ {
+  "id": "new_04_0234",
+  "en": "Hide Whitespace Changes"
+ },
+ {
+  "id": "new_04_0235",
+  "en": "Hides changes that only affect whitespace. Choose"
+ },
+ {
+  "id": "new_04_0236",
+  "en": "Hides the list of active subagents and background tasks below the prompt box ("
+ },
+ {
+  "id": "new_04_0237",
+  "en": "Highlight"
+ },
+ {
+  "id": "new_04_0238",
+  "en": "Highlight a mode and press"
+ },
+ {
+  "id": "new_04_0239",
+  "en": "Hook stdin lastUserInput field, seasonal Halloween theme, 10 KB on-demand MCP tool outputs, and ADC customization loading fix"
+ },
+ {
+  "id": "new_04_0240",
+  "en": "Hooks structure"
+ },
+ {
+  "id": "new_04_0241",
+  "en": "Hooks you define now receive the current user message, so a hook can check a prompt before the agent acts on it."
+ },
+ {
+  "id": "new_04_0242",
+  "en": "Hover over a line and click"
+ },
+ {
+  "id": "new_04_0243",
+  "en": "How Gemini 4 Argon Upleveled Agents on Antigravity: Trillion-Edge Graphs and Custom TPU Kernels"
+ },
+ {
+  "id": "new_04_0244",
+  "en": "How Gemini 4 Argon Upleveled Agents on Antigravity: Trillion-Edge Graphs and Custom TPU Kernels - Blog"
+ },
+ {
+  "id": "new_04_0245",
+  "en": "How Gemini 4 Argon Upleveled Agents on Antigravity: Trillion-Edge Graphs and Custom TPU Kernels | Google Antigravity Blog"
+ },
+ {
+  "id": "new_04_0246",
+  "en": "How Gemini 4 Argon Upleveled Teamwork for Low-Level Systems Co-Design"
+ },
+ {
+  "id": "new_04_0247",
+  "en": "How an interview works"
+ },
+ {
+  "id": "new_04_0248",
+  "en": "How did you hear about us?"
+ },
+ {
+  "id": "new_04_0249",
+  "en": "How it extends Antigravity"
+ },
+ {
+  "id": "new_04_0250",
+  "en": "How the"
+ },
+ {
+  "id": "new_04_0251",
+  "en": "How the CLI reads and saves settings.json"
+ },
+ {
+  "id": "new_04_0252",
+  "en": "How to use /teamwork"
+ },
+ {
+  "id": "new_04_0253",
+  "en": "How to use it in your workflow"
+ },
+ {
+  "id": "new_04_0254",
+  "en": "How widgets work"
+ },
+ {
+  "id": "new_04_0255",
+  "en": "However, generic key-value stores surround each vertex state with heavy per-key metadata, hash table structures, and serialization framing. For billion-scale graphs, this multiplies cluster memory requirements and saturates server CPUs with kernel network interrupts and RPC overhead. Achieving single-machine efficiency across a cluster requires executing atomic operations directly in remote physical memory at wire speed—bypassing the OS kernel so host CPUs remain dedicated to graph computation."
+ },
+ {
+  "id": "new_04_0256",
+  "en": "Human in Control: A New Cadence for Systems and ML Research"
+ },
+ {
+  "id": "new_04_0257",
+  "en": "Human-readable label shown in the credential setup prompt (defaults to"
+ },
+ {
+  "id": "new_04_0258",
+  "en": "Human-readable product or brand title shown in Marketplace cards and plugin lists instead of"
+ },
+ {
+  "id": "new_04_0259",
+  "en": "HyperLink 2012)"
+ },
+ {
+  "id": "new_04_0260",
+  "en": "ID of the active conversation (empty before the first one starts)."
+ },
+ {
+  "id": "new_04_0261",
+  "en": "Identity"
+ },
+ {
+  "id": "new_04_0262",
+  "en": "If a customization doesn’t load"
+ },
+ {
+  "id": "new_04_0263",
+  "en": "If a file has both staged and unstaged changes, it’s listed in both groups."
+ },
+ {
+  "id": "new_04_0264",
+  "en": "If a key has the wrong\ntype or an unrecognized value, or the file isn’t valid JSON, the CLI opens a"
+ },
+ {
+  "id": "new_04_0265",
+  "en": "If a server’s tools need more time, set"
+ },
+ {
+  "id": "new_04_0266",
+  "en": "If the file is outside your workspace, the panel also shows"
+ },
+ {
+  "id": "new_04_0267",
+  "en": "If the sandbox isn’t available"
+ },
+ {
+  "id": "new_04_0268",
+  "en": "If you are a technology partner interested in publishing an official integration in the Plugin Marketplace in Antigravity, validate your plugin bundle and submit your details through the"
+ },
+ {
+  "id": "new_04_0269",
+  "en": "If you have staged changes, only those are committed. To commit your\nunstaged changes too, select"
+ },
+ {
+  "id": "new_04_0270",
+  "en": "If you run"
+ },
+ {
+  "id": "new_04_0271",
+  "en": "If you type more than one word, every word must appear in the same part of\nthe conversation: all in the title, all in the project name, all in the\nfolder name, all in your prompts, or all in the agent’s responses. The words\ncan be in any order and don’t need to be next to each other, but a\nconversation doesn’t match if, for example, one word appears only in your\nprompt and another only in the agent’s response. In long conversations, the\nwords also need to appear within roughly the same few messages."
+ },
+ {
+  "id": "new_04_0272",
+  "en": "If you want a written plan to review and approve before any code changes, use"
+ },
+ {
+  "id": "new_04_0273",
+  "en": "Implementation Plan"
+ },
+ {
+  "id": "new_04_0274",
+  "en": "Import extensions from Gemini CLI or Claude Code"
+ },
+ {
+  "id": "new_04_0275",
+  "en": "Improved Auto mode to ask for approval less often on routine commands, such as cleaning up temporary files, stopping a local process, or running a code formatter."
+ },
+ {
+  "id": "new_04_0276",
+  "en": "Improved Auto mode's review of commands that leave the terminal sandbox to include the assistant's preceding question on short replies like"
+ },
+ {
+  "id": "new_04_0277",
+  "en": "Improved Auto mode's review of commands that would leave the terminal sandbox: it now has more time to decide and stops any single slow check after 10 seconds, so it times out less often and asks you to approve safe commands less often."
+ },
+ {
+  "id": "new_04_0278",
+  "en": "Improved Auto mode's review of commands that would leave the terminal sandbox: the reviewer now knows whether the working directory is inside a Git or other repository, so it no longer spends its time budget running"
+ },
+ {
+  "id": "new_04_0279",
+  "en": "Improved CPU and memory usage while streaming responses by caching streamed code-block syntax tokens, rendered Markdown blocks, and inline file-edit confirmation diffs across frames."
+ },
+ {
+  "id": "new_04_0280",
+  "en": "Improved CPU usage while a response streams by skipping redundant screen updates and refreshing the credit balance less often."
+ },
+ {
+  "id": "new_04_0281",
+  "en": "Improved CPU usage while typing and while the agent is working by rendering the prompt area once per frame, reusing measured line widths for unchanged rows across frames, and rendering the animated status line in styled runs instead of one character at a time."
+ },
+ {
+  "id": "new_04_0282",
+  "en": "Improved Gemini Enterprise sign-in to pre-select and confirm the configured license on interactive browser login, reuse cached credentials silently on subsequent sessions, and fall back to the interactive license picker when a configured project has no valid license."
+ },
+ {
+  "id": "new_04_0283",
+  "en": "Improved MCP tools that are loaded on demand to return results of up to 10 KB directly to the agent; previously anything over 4 KB was saved to a file that the agent had to read in an extra step."
+ },
+ {
+  "id": "new_04_0284",
+  "en": "Improved Remote Control on tablets and foldables to use the multi-pane layout with touch-sized controls instead of collapsing to the phone view, and kept popovers open while dragging scrollbars."
+ },
+ {
+  "id": "new_04_0285",
+  "en": "Improved backend API execution error messages to strip internal RPC debug metadata and surface actionable account verification or appeal links when an account check is required."
+ },
+ {
+  "id": "new_04_0286",
+  "en": "Improved context compaction, including"
+ },
+ {
+  "id": "new_04_0287",
+  "en": "Improved how agent responses read: a blank line now separates the collapsed thought block from the response, and once the response starts, the collapsed thought shows only its"
+ },
+ {
+  "id": "new_04_0288",
+  "en": "Improved how quickly"
+ },
+ {
+  "id": "new_04_0289",
+  "en": "Improved idle CPU usage by pausing screen refreshes while nothing on screen changes, roughly halving the CLI's CPU use when it is idle."
+ },
+ {
+  "id": "new_04_0290",
+  "en": "Improved memory usage by allocating storage for the prompt and other text inputs as you type instead of reserving it up front."
+ },
+ {
+  "id": "new_04_0291",
+  "en": "Improved memory use shortly after startup: the CLI now returns about 100 MB of memory left over from startup to the operating system 15 seconds after the interactive UI opens; print and headless modes are unaffected."
+ },
+ {
+  "id": "new_04_0292",
+  "en": "Improved multi-window startup performance and reduced background network traffic."
+ },
+ {
+  "id": "new_04_0293",
+  "en": "Improved performance when opening and working in long conversations."
+ },
+ {
+  "id": "new_04_0294",
+  "en": "Improved performance while responses stream in and when switching between conversations."
+ },
+ {
+  "id": "new_04_0295",
+  "en": "Improved permission prompts so that allowing an action for the conversation, in the main agent or in a subagent, applies across the main conversation and all of its subagents instead of asking again for the same action."
+ },
+ {
+  "id": "new_04_0296",
+  "en": "Improved recurring cron schedules created with the agent's"
+ },
+ {
+  "id": "new_04_0297",
+  "en": "Improved rendering speed for long conversations, and made long conversations load faster when you resume them."
+ },
+ {
+  "id": "new_04_0298",
+  "en": "Improved rendering speed while a response streams, when a permission prompt appears, and when you resize the window."
+ },
+ {
+  "id": "new_04_0299",
+  "en": "Improved resuming a conversation to use about 10% less CPU by not rendering already finished tool calls a second time."
+ },
+ {
+  "id": "new_04_0300",
+  "en": "Improved startup CPU usage when the CLI refreshes its conversation summaries."
+ },
+ {
+  "id": "new_04_0301",
+  "en": "Improved startup and mid-session error diagnostics by detecting unsupported Linux x86_64 CPU instruction sets ("
+ },
+ {
+  "id": "new_04_0302",
+  "en": "Improved streaming of agent replies: lines that scroll off the top of the screen are now scrolled into your terminal's scrollback instead of repainting the whole screen, and text wrapping writes whole runs of text at a time, so streaming writes about 70% fewer bytes to the terminal and stays much smoother over slow SSH connections."
+ },
+ {
+  "id": "new_04_0303",
+  "en": "Improved terminal sandbox defaults to protect more credentials: sandboxed commands can no longer read or modify"
+ },
+ {
+  "id": "new_04_0304",
+  "en": "Improved the after-compaction size shown in the compaction marker and in"
+ },
+ {
+  "id": "new_04_0305",
+  "en": "Improved the in-progress status line to show what the agent is waiting on, such as initializing MCP servers or retrying an unavailable model (for example"
+ },
+ {
+  "id": "new_04_0306",
+  "en": "Improved the inline diff preview when the agent asks to edit or create a file so it renders like the"
+ },
+ {
+  "id": "new_04_0307",
+  "en": "Improved the position indicator under long"
+ },
+ {
+  "id": "new_04_0308",
+  "en": "Improved timer labels in"
+ },
+ {
+  "id": "new_04_0309",
+  "en": "Improved warm startup speed and multi-window binary management by caching verified backend binary and release-channel metadata in"
+ },
+ {
+  "id": "new_04_0310",
+  "en": "In Gemini Enterprise,"
+ },
+ {
+  "id": "new_04_0311",
+  "en": "In a conversation, do either of the following:"
+ },
+ {
+  "id": "new_04_0312",
+  "en": "In a personal manifest"
+ },
+ {
+  "id": "new_04_0313",
+  "en": "In a project’s manifest"
+ },
+ {
+  "id": "new_04_0314",
+  "en": "In alt-screen mode, copies text to the clipboard when you release a mouse selection. When"
+ },
+ {
+  "id": "new_04_0315",
+  "en": "In inline rendering, clears your terminal’s scrollback when the CLI redraws the conversation, such as after you resize the window."
+ },
+ {
+  "id": "new_04_0316",
+  "en": "In just days of agentic collaboration, a small team of researchers and engineers used Teamwork powered by Gemini 4 Argon to build and deploy two foundational capabilities inside our internal"
+ },
+ {
+  "id": "new_04_0317",
+  "en": "In the Antigravity App ("
+ },
+ {
+  "id": "new_04_0318",
+  "en": "In the Antigravity App, the"
+ },
+ {
+  "id": "new_04_0319",
+  "en": "In the Antigravity CLI, skills in"
+ },
+ {
+  "id": "new_04_0320",
+  "en": "In the Antigravity CLI, the"
+ },
+ {
+  "id": "new_04_0321",
+  "en": "In the agent’s response, up to 500 pixels tall"
+ },
+ {
+  "id": "new_04_0322",
+  "en": "In the following example, the title of the second conversation is replaced with"
+ },
+ {
+  "id": "new_04_0323",
+  "en": "In the left sidebar, click"
+ },
+ {
+  "id": "new_04_0324",
+  "en": "In the side panel, up to the panel’s full height"
+ },
+ {
+  "id": "new_04_0325",
+  "en": "In the side panel’s"
+ },
+ {
+  "id": "new_04_0326",
+  "en": "In this example, the agent added a route and a test. The route file is staged,\nand the test file has unstaged changes:"
+ },
+ {
+  "id": "new_04_0327",
+  "en": "In this example, the agent reads the relevant code, builds a compact widget,\nand embeds it in its response. The diagram shows each stage of the request,\nfrom the client through"
+ },
+ {
+  "id": "new_04_0328",
+  "en": "In this mode, all standard file creations, edits, and replacements inside your workspace run automatically. Subagents spawned during the session also inherit the"
+ },
+ {
+  "id": "new_04_0329",
+  "en": "In version 2.26.0 and later, you can sort and filter the list. Click the\nfilter icon at the right of the search box, and then choose one of these\noptions:"
+ },
+ {
+  "id": "new_04_0330",
+  "en": "In versions earlier than 2.26.0, each question replaces the message box, and"
+ },
+ {
+  "id": "new_04_0331",
+  "en": "In windows narrower than 1024 pixels, the sidebar and side panel no longer open side by side. Opening the side panel hides the sidebar, and the sidebar button closes the side panel, so the conversation keeps its room."
+ },
+ {
+  "id": "new_04_0332",
+  "en": "Include unstaged changes"
+ },
+ {
+  "id": "new_04_0333",
+  "en": "Included by"
+ },
+ {
+  "id": "new_04_0334",
+  "en": "Individual accounts"
+ },
+ {
+  "id": "new_04_0335",
+  "en": "Inherit Global"
+ },
+ {
+  "id": "new_04_0336",
+  "en": "Initial Agent Client Protocol (ACP) server release with multi-method authentication, model and mode selectors, MCP tool streaming, and Gemini Enterprise policy controls"
+ },
+ {
+  "id": "new_04_0337",
+  "en": "Initial release of Antigravity for Eclipse with agentic chat, side-by-side diff review, artifact previews, workspace trust, and theme synchronization."
+ },
+ {
+  "id": "new_04_0338",
+  "en": "Injected into every conversation session while the plugin is enabled."
+ },
+ {
+  "id": "new_04_0339",
+  "en": "Inline diff hunk keyboard shortcuts, unified telemetry settings, Cloud Workstations ambient authentication, and server auto-recovery"
+ },
+ {
+  "id": "new_04_0340",
+  "en": "Inline widget"
+ },
+ {
+  "id": "new_04_0341",
+  "en": "Input format for print mode ("
+ },
+ {
+  "id": "new_04_0342",
+  "en": "Insert the highlighted path, followed by a space."
+ },
+ {
+  "id": "new_04_0343",
+  "en": "Insert the highlighted path. For a directory, the list then shows what’s inside it."
+ },
+ {
+  "id": "new_04_0344",
+  "en": "Inside"
+ },
+ {
+  "id": "new_04_0345",
+  "en": "Install from Eclipse Marketplace"
+ },
+ {
+  "id": "new_04_0346",
+  "en": "Install the Google Antigravity extension for Eclipse, open the Antigravity view, and sign in with a Google Account or Gemini Enterprise."
+ },
+ {
+  "id": "new_04_0347",
+  "en": "Install, configure, use, and manage Antigravity plugins that bundle reusable skills, MCP servers, custom agents, rules, and lifecycle hooks."
+ },
+ {
+  "id": "new_04_0348",
+  "en": "Installed MCP servers on a plugin's page now include a Configure button so you can fill in or update their declared variables without turning the plugin off and on again."
+ },
+ {
+  "id": "new_04_0349",
+  "en": "Installed in"
+ }
+]

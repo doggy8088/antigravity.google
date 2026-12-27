@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "new_00_0000",
+  "en": "\" on hover when signed in) and route clicks to the sign-in sidebar ("
+ },
+ {
+  "id": "new_00_0001",
+  "en": "'s local loopback server to reduce latency and resource overhead across consecutive model turns and tool calls."
+ },
+ {
+  "id": "new_00_0002",
+  "en": "(111.5 MiB flat vs. 20.2 GiB) and accelerate forward and backward GNN passes by"
+ },
+ {
+  "id": "new_00_0003",
+  "en": "(Allowed in sandbox under the Default and Auto presets)"
+ },
+ {
+  "id": "new_00_0004",
+  "en": "(CAS) operations directly in NIC hardware via PCIe AtomicOps in"
+ },
+ {
+  "id": "new_00_0005",
+  "en": "(CLI and Marketplace) / Optional (local folders)"
+ },
+ {
+  "id": "new_00_0006",
+  "en": "(Marketplace) / Optional (local)"
+ },
+ {
+  "id": "new_00_0007",
+  "en": "(Personalized PageRank)"
+ },
+ {
+  "id": "new_00_0008",
+  "en": "(Preview)"
+ },
+ {
+  "id": "new_00_0009",
+  "en": "(Preview) enables the terminal sandbox automatically so commands run inside the sandbox by default, and automatically evaluates commands that need to run outside the sandbox so safe, reversible commands run without prompting while risky or irreversible commands pause for approval. Refer to"
+ },
+ {
+  "id": "new_00_0010",
+  "en": "(Preview): Automatically approves\nworkspace file edits, runs terminal commands inside the"
+ },
+ {
+  "id": "new_00_0011",
+  "en": "(Preview): Automatically approves workspace file edits, runs terminal commands inside the"
+ },
+ {
+  "id": "new_00_0012",
+  "en": "(Preview;"
+ },
+ {
+  "id": "new_00_0013",
+  "en": "(Recommended)"
+ },
+ {
+  "id": "new_00_0014",
+  "en": "(String)"
+ },
+ {
+  "id": "new_00_0015",
+  "en": "(Transport Abstraction → Core Pinned Arena → Batched Doorbells → Distributed Algorithms → Live Audit). Specialized Gemini 4 Argon agents implemented pluggable backends across SmartNIC RDMA, Linux"
+ },
+ {
+  "id": "new_00_0016",
+  "en": "(Windows and Linux) to list the\ncommands that are available in the current view. Each command shows its\nkeyboard shortcut, if it has one. Type to filter the list, and then press"
+ },
+ {
+  "id": "new_00_0017",
+  "en": "(Windows and Linux) to open the"
+ },
+ {
+  "id": "new_00_0018",
+  "en": "(Windows and Linux) to search past conversations by title, project, and full text, including your prompts and the agent’s responses. The same command palette also finds files in your project, runs app commands, and starts a conversation in another project."
+ },
+ {
+  "id": "new_00_0019",
+  "en": "(Windows and Linux) while you click it."
+ },
+ {
+  "id": "new_00_0020",
+  "en": "(Windows and Linux), and then\ntype part of a project name. Select a project to start a new conversation in\nit, or select"
+ },
+ {
+  "id": "new_00_0021",
+  "en": "(Windows and Linux), and then type part of a file name or path. Results show\neach file’s name and its path in the project. Select a file to open it in the\nside panel."
+ },
+ {
+  "id": "new_00_0022",
+  "en": "(Windows and Linux), or click"
+ },
+ {
+  "id": "new_00_0023",
+  "en": "(Windows and Linux). With an empty search box, the palette lists your recent\nconversations, most recently updated first by default. When you type, the\npalette searches the following parts of each conversation:"
+ },
+ {
+  "id": "new_00_0024",
+  "en": "(all available\nplugins) and"
+ },
+ {
+  "id": "new_00_0025",
+  "en": "(always waits),"
+ },
+ {
+  "id": "new_00_0026",
+  "en": "(auto-approve workspace file edits),"
+ },
+ {
+  "id": "new_00_0027",
+  "en": "(boolean, default"
+ },
+ {
+  "id": "new_00_0028",
+  "en": "(currently the same as"
+ },
+ {
+  "id": "new_00_0029",
+  "en": "(default mode)"
+ },
+ {
+  "id": "new_00_0030",
+  "en": "(default) shows one list, most recent first, and"
+ },
+ {
+  "id": "new_00_0031",
+  "en": "(default): Groups related tool calls and thoughts into short\nsummaries while keeping commands and responses visible."
+ },
+ {
+  "id": "new_00_0032",
+  "en": "(default): Prompts for approval before running write, shell, or web tools."
+ },
+ {
+  "id": "new_00_0033",
+  "en": "(default): Prompts for your approval before running write,\nbash, web, or MCP tools, unless an allow rule covers the action."
+ },
+ {
+  "id": "new_00_0034",
+  "en": "(default,"
+ },
+ {
+  "id": "new_00_0035",
+  "en": "(default;"
+ },
+ {
+  "id": "new_00_0036",
+  "en": "(default; uses your terminal’s colors),"
+ },
+ {
+  "id": "new_00_0037",
+  "en": "(expanded in"
+ },
+ {
+  "id": "new_00_0038",
+  "en": "(for example after laptop sleep or a Wi-Fi change) stopping the turn with"
+ },
+ {
+  "id": "new_00_0039",
+  "en": "(grouped by workspace)."
+ },
+ {
+  "id": "new_00_0040",
+  "en": "(groups related tool calls and thoughts into summaries while keeping commands and responses visible), or"
+ },
+ {
+  "id": "new_00_0041",
+  "en": "(held until the current turn ends) or"
+ },
+ {
+  "id": "new_00_0042",
+  "en": "(ideal for release checklists or audit\nrubrics). The Antigravity CLI doesn’t support rule mentions."
+ },
+ {
+  "id": "new_00_0043",
+  "en": "(including subagents),"
+ },
+ {
+  "id": "new_00_0044",
+  "en": "(integer, default"
+ },
+ {
+  "id": "new_00_0045",
+  "en": "(interrupts the agent and sends it right away)."
+ },
+ {
+  "id": "new_00_0046",
+  "en": "(never uses the alternate screen; available only in"
+ },
+ {
+  "id": "new_00_0047",
+  "en": "(never waits). Doesn’t affect file edits."
+ },
+ {
+  "id": "new_00_0048",
+  "en": "(none — flat handler array)"
+ },
+ {
+  "id": "new_00_0049",
+  "en": "(none)"
+ },
+ {
+  "id": "new_00_0050",
+  "en": "(not at the root of"
+ },
+ {
+  "id": "new_00_0051",
+  "en": "(omitted in the default mode)."
+ },
+ {
+  "id": "new_00_0052",
+  "en": "(omitted outside a repository)."
+ },
+ {
+  "id": "new_00_0053",
+  "en": "(one list, most recent first) or"
+ },
+ {
+  "id": "new_00_0054",
+  "en": "(or pass a\nspecific directory path):"
+ },
+ {
+  "id": "new_00_0055",
+  "en": "(or pressing"
+ },
+ {
+  "id": "new_00_0056",
+  "en": "(previous permission settings):\nDefine how the agent accesses files outside the project boundary (Always\nAllow, Always Ask, or Always Deny)."
+ },
+ {
+  "id": "new_00_0057",
+  "en": "(previous permission settings): Toggle the terminal sandbox\ncontainer on or off within the custom security preset (refer to"
+ },
+ {
+  "id": "new_00_0058",
+  "en": "(prompts before every tool action, including file reads, even if an allow rule matches). Deny rules apply in every mode."
+ },
+ {
+  "id": "new_00_0059",
+  "en": "(prompts for write, bash, web, and MCP tools unless an allow rule covers them),"
+ },
+ {
+  "id": "new_00_0060",
+  "en": "(renders every tool call, command, and thought in full),"
+ },
+ {
+  "id": "new_00_0061",
+  "en": "(renders only responses and collapses tool activity into a token usage summary)."
+ },
+ {
+  "id": "new_00_0062",
+  "en": "(renders the conversation inline and opens full-screen views in the alternate screen),"
+ },
+ {
+  "id": "new_00_0063",
+  "en": "(research and outline steps before writing code). Can be overridden per session with"
+ },
+ {
+  "id": "new_00_0064",
+  "en": "(runs commands, web requests, and MCP tools without prompting unless an ask or deny rule matches), or"
+ },
+ {
+  "id": "new_00_0065",
+  "en": "(runs terminal commands without prompting when the sandbox is on and the command runs inside it; in"
+ },
+ {
+  "id": "new_00_0066",
+  "en": "(runs the whole TUI in the alternate screen), or"
+ },
+ {
+  "id": "new_00_0067",
+  "en": "(skipping a"
+ },
+ {
+  "id": "new_00_0068",
+  "en": "(standard"
+ },
+ {
+  "id": "new_00_0069",
+  "en": "(string): Shell command that prints the status line."
+ },
+ {
+  "id": "new_00_0070",
+  "en": "(string): Shell command that prints the window title."
+ },
+ {
+  "id": "new_00_0071",
+  "en": "(string): Shell command to run, through"
+ },
+ {
+  "id": "new_00_0072",
+  "en": "(string, default"
+ },
+ {
+  "id": "new_00_0073",
+  "en": "(string[], default"
+ },
+ {
+  "id": "new_00_0074",
+  "en": "(such as on existing subscriptions or additional regions) and must be enabled for the specific region ("
+ },
+ {
+  "id": "new_00_0075",
+  "en": "(the default), the\nprimary agent automatically delegates specialized tasks—such as security\nreviews, accessibility audits, or framework migrations—to the plugin’s\nbundled subagents in the background."
+ },
+ {
+  "id": "new_00_0076",
+  "en": "(the default), you\ncan select the plugin’s custom agent as your primary session agent:"
+ },
+ {
+  "id": "new_00_0077",
+  "en": "(the default; leave"
+ },
+ {
+  "id": "new_00_0078",
+  "en": "(the magnifying glass icon) next to the back and forward\nbuttons at the top left of the window."
+ },
+ {
+  "id": "new_00_0079",
+  "en": "(the proxy’s"
+ },
+ {
+  "id": "new_00_0080",
+  "en": "(the proxy’s CA\ncertificate), and"
+ },
+ {
+  "id": "new_00_0081",
+  "en": "(the three-dot menu) at the top of the\nartifact, and then click"
+ },
+ {
+  "id": "new_00_0082",
+  "en": "(updated permission system): Choose the project’s"
+ },
+ {
+  "id": "new_00_0083",
+  "en": "(uses"
+ },
+ {
+  "id": "new_00_0084",
+  "en": "(without"
+ },
+ {
+  "id": "new_00_0085",
+  "en": "(your installed plugins, skills, rules, and\ncustom agents):"
+ },
+ {
+  "id": "new_00_0086",
+  "en": ")\nin the"
+ },
+ {
+  "id": "new_00_0087",
+  "en": ")\ninterrupts the agent and sends it right away. Press"
+ },
+ {
+  "id": "new_00_0088",
+  "en": ")\nwith an"
+ },
+ {
+  "id": "new_00_0089",
+  "en": ") Command Palette command, added an"
+ },
+ {
+  "id": "new_00_0090",
+  "en": ") Command Palette command."
+ },
+ {
+  "id": "new_00_0091",
+  "en": ") OpenAPI/JSON Schema keyword mappings."
+ },
+ {
+  "id": "new_00_0092",
+  "en": ") again to switch to the"
+ },
+ {
+  "id": "new_00_0093",
+  "en": ") alongside Model Context Protocol (MCP) server loading from"
+ },
+ {
+  "id": "new_00_0094",
+  "en": ") alongside optional skills, MCP server\nconfigurations, custom agents, rules, and lifecycle hooks:"
+ },
+ {
+  "id": "new_00_0095",
+  "en": ") and\noptional files or subdirectories for documentation, visual assets, and\ncustomization components:"
+ },
+ {
+  "id": "new_00_0096",
+  "en": ") and Gemini Enterprise API ("
+ },
+ {
+  "id": "new_00_0097",
+  "en": ") and OAuth ("
+ },
+ {
+  "id": "new_00_0098",
+  "en": ") and configurable per-session MCP tool output size limits ("
+ },
+ {
+  "id": "new_00_0099",
+  "en": ") and custom TLS CA certificate ("
+ },
+ {
+  "id": "new_00_0100",
+  "en": ") and custom-domain Cloud Developer Environments by validating"
+ },
+ {
+  "id": "new_00_0101",
+  "en": ") and global Private Service Connect (PSC) endpoints\nserve a single-level wildcard TLS certificate for"
+ },
+ {
+  "id": "new_00_0102",
+  "en": ") and hunk folding ("
+ },
+ {
+  "id": "new_00_0103",
+  "en": ") and provides an interactive review workflow where you can add line-by-line comments to steer the agent’s next steps."
+ },
+ {
+  "id": "new_00_0104",
+  "en": ") and should use relative paths (such as"
+ },
+ {
+  "id": "new_00_0105",
+  "en": ") and skills, rules, and hooks ("
+ },
+ {
+  "id": "new_00_0106",
+  "en": ") and submitting to the Marketplace"
+ },
+ {
+  "id": "new_00_0107",
+  "en": ") and the prompt placeholder hint (such as"
+ },
+ {
+  "id": "new_00_0108",
+  "en": ") and workspace ("
+ },
+ {
+  "id": "new_00_0109",
+  "en": ") and/or be selected directly by the user as the"
+ },
+ {
+  "id": "new_00_0110",
+  "en": ") are available automatically while the plugin is enabled."
+ },
+ {
+  "id": "new_00_0111",
+  "en": ") at the end of assistant responses on Gemini Enterprise when generated output matches cited source repositories."
+ },
+ {
+  "id": "new_00_0112",
+  "en": ") at the start of\nthe line. To comment on several lines, select them and click"
+ },
+ {
+  "id": "new_00_0113",
+  "en": ") at the top right of the card to cancel the questionnaire and stop the\nagent."
+ },
+ {
+  "id": "new_00_0114",
+  "en": ") blocks (4,096 edges/block) directly through"
+ },
+ {
+  "id": "new_00_0115",
+  "en": ") command, and deprecated the legacy"
+ },
+ {
+  "id": "new_00_0116",
+  "en": ") configurations use"
+ },
+ {
+  "id": "new_00_0117",
+  "en": ") connect the agent to external APIs, databases, and developer tools over remote Streamable HTTP endpoints or local standard input/output ("
+ },
+ {
+  "id": "new_00_0118",
+  "en": ") crashing at startup with a missing"
+ },
+ {
+  "id": "new_00_0119",
+  "en": ") define specialized personas and subagents with tailored system prompts, curated tool allowlists, model selections, and command execution policies. A custom agent bundled in a plugin can be selected as the primary session agent for a dedicated workflow or spawned in the background by the main agent to handle focused tasks, such as a security posture audit, log investigation, or code review, in an isolated context window."
+ },
+ {
+  "id": "new_00_0120",
+  "en": ") directly in the error screen."
+ },
+ {
+  "id": "new_00_0121",
+  "en": ") during\nsign-in to discover assigned licenses and load the model catalog before routing\ninference traffic to"
+ },
+ {
+  "id": "new_00_0122",
+  "en": ") during step streaming and at the end of each prompt turn."
+ },
+ {
+  "id": "new_00_0123",
+  "en": ") error instead of"
+ },
+ {
+  "id": "new_00_0124",
+  "en": ") execute deterministic shell commands or scripts at specific points in the agent’s execution loop, including"
+ },
+ {
+  "id": "new_00_0125",
+  "en": ") fallback."
+ },
+ {
+  "id": "new_00_0126",
+  "en": ") followed by your query\nto search the code in your workspace:"
+ },
+ {
+  "id": "new_00_0127",
+  "en": ") for ACP clients that advertise"
+ },
+ {
+  "id": "new_00_0128",
+  "en": ") for Xcode, JetBrains IDEs, Zed, and custom ACP clients, with multi-method authentication ("
+ },
+ {
+  "id": "new_00_0129",
+  "en": ") for Xcode, JetBrains IDEs, Zed, and custom ACP clients, with multi-method authentication, configurable model and session mode selectors, rich tool and permission streaming, and Gemini Enterprise administrator policy controls."
+ },
+ {
+  "id": "new_00_0130",
+  "en": ") for remote servers that do not support Dynamic Client Registration (DCR)."
+ },
+ {
+  "id": "new_00_0131",
+  "en": ") have a"
+ },
+ {
+  "id": "new_00_0132",
+  "en": ") holds it until\nthe current turn ends, and"
+ },
+ {
+  "id": "new_00_0133",
+  "en": ") in the message box and select"
+ },
+ {
+  "id": "new_00_0134",
+  "en": ") in the prompt box\nto open the conversation picker:"
+ },
+ {
+  "id": "new_00_0135",
+  "en": ") install in an enabled\nstate and prompt for browser sign-in when the MCP server connects."
+ },
+ {
+  "id": "new_00_0136",
+  "en": ") licenses by routing configuration and license self-assignment calls to the regional endpoint."
+ },
+ {
+  "id": "new_00_0137",
+  "en": ") next to the prompt."
+ },
+ {
+  "id": "new_00_0138",
+  "en": ") once the server recovers."
+ },
+ {
+  "id": "new_00_0139",
+  "en": ") option in"
+ },
+ {
+  "id": "new_00_0140",
+  "en": ") or press"
+ },
+ {
+  "id": "new_00_0141",
+  "en": ") or the"
+ },
+ {
+  "id": "new_00_0142",
+  "en": ") prefixes in"
+ },
+ {
+  "id": "new_00_0143",
+  "en": ") processes. Plugins can declare required user variables (such as API tokens or workspace URLs) or OAuth 2.0 authentication flows, prompting you once during setup in the Antigravity UI or CLI and automatically scoping tool availability to the plugin’s lifecycle."
+ },
+ {
+  "id": "new_00_0144",
+  "en": ") rather than"
+ },
+ {
+  "id": "new_00_0145",
+  "en": ") release binaries, Gemini 3.8 Flash model options, client"
+ },
+ {
+  "id": "new_00_0146",
+  "en": ") release binary support alongside Apple silicon ("
+ },
+ {
+  "id": "new_00_0147",
+  "en": ") selection via ACP"
+ },
+ {
+  "id": "new_00_0148",
+  "en": ") serve a single-level"
+ },
+ {
+  "id": "new_00_0149",
+  "en": ") server support ("
+ },
+ {
+  "id": "new_00_0150",
+  "en": ") session config picker ("
+ },
+ {
+  "id": "new_00_0151",
+  "en": ") set to"
+ },
+ {
+  "id": "new_00_0152",
+  "en": ") so non-ASCII UTF-8 text is delivered to the model unescaped."
+ },
+ {
+  "id": "new_00_0153",
+  "en": ") so your plugin works across macOS, Linux, and Windows."
+ },
+ {
+  "id": "new_00_0154",
+  "en": ") support, and live session credential rotation on re-authenticate."
+ },
+ {
+  "id": "new_00_0155",
+  "en": ") take precedence over"
+ },
+ {
+  "id": "new_00_0156",
+  "en": ") that establish persistent guardrails, coding conventions, API usage constraints, and domain standards. Rules bundled inside a plugin can remain active whenever the plugin is enabled or load dynamically when the agent determines they are relevant to the task at hand, ensuring the agent follows organizational policies and partner best practices such as query cost limits, SDK conventions, or read-only operational modes."
+ },
+ {
+  "id": "new_00_0157",
+  "en": ") that groups Gemini model variants by family and defers agent rebuilds until the next prompt turn so switching models or thinking levels responds instantaneously."
+ },
+ {
+  "id": "new_00_0158",
+  "en": ") that is replaced when the plugin\nupdates. To keep your plugin self-contained across machines and operating\nsystems, reference these variables in your plugin’s MCP server configuration\ninstead of hardcoding absolute paths:"
+ },
+ {
+  "id": "new_00_0159",
+  "en": ") that this agent loads."
+ },
+ {
+  "id": "new_00_0160",
+  "en": ") that you can edit to explicitly trust specific URLs."
+ },
+ {
+  "id": "new_00_0161",
+  "en": ") to confirm your active mode."
+ },
+ {
+  "id": "new_00_0162",
+  "en": ") to document\nsetup prerequisites, included tools, and example workflows in the Marketplace\ndetail view before installation:"
+ },
+ {
+  "id": "new_00_0163",
+  "en": ") to leave feedback, or"
+ },
+ {
+  "id": "new_00_0164",
+  "en": ") to prompt\nusers for API keys in a setup dialog before enabling the plugin, or configure"
+ },
+ {
+  "id": "new_00_0165",
+  "en": ") to queue feedback for your next prompt."
+ },
+ {
+  "id": "new_00_0166",
+  "en": ") to queue line-scoped code comments for your next prompt."
+ },
+ {
+  "id": "new_00_0167",
+  "en": ") to reopen the sign-in picker."
+ },
+ {
+  "id": "new_00_0168",
+  "en": ") to run it once and exit."
+ },
+ {
+  "id": "new_00_0169",
+  "en": ") to switch to the"
+ },
+ {
+  "id": "new_00_0170",
+  "en": ") to temporarily override your persistent default mode for a single terminal run:"
+ },
+ {
+  "id": "new_00_0171",
+  "en": ") to the"
+ },
+ {
+  "id": "new_00_0172",
+  "en": ") to the Gemini API key and Agent Platform (Vertex AI) model catalog."
+ },
+ {
+  "id": "new_00_0173",
+  "en": ") to the Gemini Enterprise license picker so users without a pre-assigned license can request one directly during sign-in."
+ },
+ {
+  "id": "new_00_0174",
+  "en": ") to trigger a plugin skill explicitly."
+ },
+ {
+  "id": "new_00_0175",
+  "en": ") to when neither the editor nor the terminal has focus ("
+ },
+ {
+  "id": "new_00_0176",
+  "en": ") together with"
+ },
+ {
+  "id": "new_00_0177",
+  "en": ") vs. local"
+ },
+ {
+  "id": "new_00_0178",
+  "en": ") where your subscription is provisioned. An administrator must go to"
+ },
+ {
+  "id": "new_00_0179",
+  "en": ") with persistent"
+ },
+ {
+  "id": "new_00_0180",
+  "en": ") with up to 56× lower cumulative memory"
+ },
+ {
+  "id": "new_00_0181",
+  "en": ") without altering type-like strings and added"
+ },
+ {
+  "id": "new_00_0182",
+  "en": "),\nand Antigravity for IDEs:"
+ },
+ {
+  "id": "new_00_0183",
+  "en": "),\nlets the agent read and edit files outside your workspace folders, subject to\nyour Tool Permission, Agent Mode, and permission rules. Set to"
+ },
+ {
+  "id": "new_00_0184",
+  "en": "), Apple’s kernel-level sandboxing mechanism. On Linux, it uses\nkernel namespaces for process isolation."
+ },
+ {
+  "id": "new_00_0185",
+  "en": "), Gemini 3.6 Flash, Gemini 3.5 Flash, and Gemini 3.1 Pro support and automatic session rebuilds across authentication-method switches."
+ },
+ {
+  "id": "new_00_0186",
+  "en": "), Hjson"
+ },
+ {
+  "id": "new_00_0187",
+  "en": "), Linux, and Windows builds."
+ },
+ {
+  "id": "new_00_0188",
+  "en": "), allows the CLI to\nuse your AI credits for model requests after your plan’s quota runs out. Off\nby default. This option isn’t shown for business accounts."
+ },
+ {
+  "id": "new_00_0189",
+  "en": "), and accept or reject agent steps."
+ },
+ {
+  "id": "new_00_0190",
+  "en": "), and an addition-only diff preview, followed by this prompt:"
+ },
+ {
+  "id": "new_00_0191",
+  "en": "), and helper executables are placed under"
+ },
+ {
+  "id": "new_00_0192",
+  "en": "), and pass structured runtime inputs via"
+ },
+ {
+  "id": "new_00_0193",
+  "en": "), and propagating"
+ },
+ {
+  "id": "new_00_0194",
+  "en": "), by contrast, aggregates node embeddings across sparse, irregular edge lists ("
+ },
+ {
+  "id": "new_00_0195",
+  "en": "), enabling zero-click language server startup and direct webview routing to license and project selection while falling back to interactive terminal login when ambient credentials are unavailable."
+ },
+ {
+  "id": "new_00_0196",
+  "en": "), gathering features onto edges materializes an O(|E| × D) intermediate tensor in High-Bandwidth Memory (HBM)—consuming 20.2 GiB of temporary HBM at 20 million edges and exhausting a single TPU v6e device."
+ },
+ {
+  "id": "new_00_0197",
+  "en": "), including OAuth sign-in and user-prompted API key variables."
+ },
+ {
+  "id": "new_00_0198",
+  "en": "), interpolated as"
+ },
+ {
+  "id": "new_00_0199",
+  "en": "), not a YAML array."
+ },
+ {
+  "id": "new_00_0200",
+  "en": "), open a plugin’s detail page\nand click any"
+ },
+ {
+  "id": "new_00_0201",
+  "en": "), open a plugin’s detail view and click any"
+ },
+ {
+  "id": "new_00_0202",
+  "en": "), outbound HTTP proxy ("
+ },
+ {
+  "id": "new_00_0203",
+  "en": "), pressing"
+ },
+ {
+  "id": "new_00_0204",
+  "en": "), restricts\nall agent-initiated terminal commands to a secure OS container. When"
+ },
+ {
+  "id": "new_00_0205",
+  "en": "), rings the terminal\nbell and shows a desktop notification when the agent needs your approval or an\nanswer, or finishes its turn. Off by default."
+ },
+ {
+  "id": "new_00_0206",
+  "en": "), sends prompts that start with"
+ },
+ {
+  "id": "new_00_0207",
+  "en": "), such as"
+ },
+ {
+  "id": "new_00_0208",
+  "en": "), the CLI collects usage data to help\nGoogle improve Antigravity. This choice is saved with your account instead of\nin"
+ },
+ {
+  "id": "new_00_0209",
+  "en": "), the conversation renders inline, and full-screen views\nsuch as the diff viewer, the artifact viewer, and"
+ },
+ {
+  "id": "new_00_0210",
+  "en": "), the custom VJP saves"
+ },
+ {
+  "id": "new_00_0211",
+  "en": "), where prompts, content, and model responses are never collected: the row now shows"
+ },
+ {
+  "id": "new_00_0212",
+  "en": "), which\nchanges your global preset, or the project’s preset if the project\noverrides it. To remove a project override, choose"
+ },
+ {
+  "id": "new_00_0213",
+  "en": "), with Gemini 3.7 Flash ("
+ },
+ {
+  "id": "new_00_0214",
+  "en": "), with automatic fallback to accepting or rejecting all changes in the active side-by-side diff tab."
+ },
+ {
+  "id": "new_00_0215",
+  "en": "). A\nbundled agent can run as a background"
+ },
+ {
+  "id": "new_00_0216",
+  "en": "). Any non-zero exit code is\nlogged as a hook execution error and ignored (failing open):"
+ },
+ {
+  "id": "new_00_0217",
+  "en": "). Covers the command whether it runs inside or outside the terminal sandbox."
+ },
+ {
+  "id": "new_00_0218",
+  "en": "). Expanded in"
+ },
+ {
+  "id": "new_00_0219",
+  "en": "). Exposed as"
+ },
+ {
+  "id": "new_00_0220",
+  "en": "). For"
+ },
+ {
+  "id": "new_00_0221",
+  "en": "). For complete workflow details, refer to the"
+ },
+ {
+  "id": "new_00_0222",
+  "en": "). For operations not covered by an explicit rule, Antigravity CLI evaluates your active"
+ },
+ {
+  "id": "new_00_0223",
+  "en": "). Gemini Enterprise authentication for JetBrains IDEs, Zed, Xcode, and Eclipse is currently in"
+ },
+ {
+  "id": "new_00_0224",
+  "en": "). In standard"
+ },
+ {
+  "id": "new_00_0225",
+  "en": "). Increment on every release so installed clients detect updates."
+ },
+ {
+  "id": "new_00_0226",
+  "en": "). Keep component directories ("
+ },
+ {
+  "id": "new_00_0227",
+  "en": "). Must remain legible on both Light and Dark themes."
+ },
+ {
+  "id": "new_00_0228",
+  "en": "). Omit suffixes like"
+ },
+ {
+  "id": "new_00_0229",
+  "en": "). Omit when using the default"
+ },
+ {
+  "id": "new_00_0230",
+  "en": "). Required by"
+ },
+ {
+  "id": "new_00_0231",
+  "en": "). The Antigravity CLI also loads the skills in\nthe"
+ },
+ {
+  "id": "new_00_0232",
+  "en": "):\nControl how the agent runs shell commands."
+ },
+ {
+  "id": "new_00_0233",
+  "en": "): All commands run without prompting with no isolation or restrictions, and the agent has full read and write access to your filesystem."
+ },
+ {
+  "id": "new_00_0234",
+  "en": "): Antigravity automatically checks commands that need to run outside the sandbox so safe, reversible commands run without prompting, while risky or irreversible commands still pause for your approval (unless covered by a"
+ },
+ {
+  "id": "new_00_0235",
+  "en": "): Antigravity automatically evaluates commands that need to run outside the sandbox so safe, reversible commands proceed without prompting, while risky or irreversible commands still require approval."
+ },
+ {
+  "id": "new_00_0236",
+  "en": "): Choose a preset from the permissions picker. The picker changes your global preset, or the project’s preset if the project overrides it. To remove a project override, choose"
+ },
+ {
+  "id": "new_00_0237",
+  "en": "): Commands also run inside the terminal sandbox by default. When a command needs to run outside the sandbox, Antigravity automatically evaluates it so safe, reversible commands run without prompting, while risky or irreversible commands still ask for your approval."
+ },
+ {
+  "id": "new_00_0238",
+  "en": "): Commands run without prompting inside the"
+ },
+ {
+  "id": "new_00_0239",
+  "en": "): Currently works the same as"
+ },
+ {
+  "id": "new_00_0240",
+  "en": "): Folders you chose to trust\nwhen the CLI asked. The CLI adds entries for you."
+ },
+ {
+  "id": "new_00_0241",
+  "en": "): In inline rendering,\nclears your terminal’s scrollback when the CLI redraws the conversation, such\nas after you resize the window. Set to"
+ },
+ {
+  "id": "new_00_0242",
+  "en": "): Number of blank lines above the status line."
+ },
+ {
+  "id": "new_00_0243",
+  "en": "): Number of prompt history entries\nkept on disk. The CLI trims the history when it exits:"
+ },
+ {
+  "id": "new_00_0244",
+  "en": "): Optional."
+ },
+ {
+  "id": "new_00_0245",
+  "en": "): Renders the conversation inline in\nyour terminal’s scrollback and opens full-screen views, such as the diff\nviewer, in the alternate screen."
+ },
+ {
+  "id": "new_00_0246",
+  "en": "): Runs the whole TUI in the\nalternate screen, with its own scrollback, mouse-wheel scrolling, and\nscrollbar."
+ },
+ {
+  "id": "new_00_0247",
+  "en": "): Set to"
+ },
+ {
+  "id": "new_00_0248",
+  "en": "): Terminal commands run inside the isolated"
+ },
+ {
+  "id": "new_00_0249",
+  "en": "): The agent\nalways waits for your review."
+ },
+ {
+  "id": "new_00_0250",
+  "en": "): The agent continues without waiting\nfor your review."
+ },
+ {
+  "id": "new_00_0251",
+  "en": "): The model you chose with"
+ },
+ {
+  "id": "new_00_0252",
+  "en": "): The sandbox is off and every terminal command requires approval. The agent can read and write the workspace, and needs approval for anything else."
+ },
+ {
+  "id": "new_00_0253",
+  "en": "): Uses your terminal’s own\ncursor shape instead of a block cursor."
+ },
+ {
+  "id": "new_00_0254",
+  "en": "): When"
+ },
+ {
+  "id": "new_00_0255",
+  "en": "): moves a staged file back to"
+ },
+ {
+  "id": "new_00_0256",
+  "en": "): moves the file to"
+ },
+ {
+  "id": "new_00_0257",
+  "en": "+6 more lines"
+ },
+ {
+  "id": "new_00_0258",
+  "en": "+N more lines"
+ },
+ {
+  "id": "new_00_0259",
+  "en": ",\nand each plugin has a"
+ },
+ {
+  "id": "new_00_0260",
+  "en": ",\nand the start of its task."
+ },
+ {
+  "id": "new_00_0261",
+  "en": ",\nauthenticate with your corporate identity (including BYOID and Workforce\nIdentity Federation), then select your organization’s"
+ },
+ {
+  "id": "new_00_0262",
+  "en": ",\nbrings the Antigravity agent directly into Eclipse. Delegate complex coding\ntasks, run multi-step agentic workflows, and review proposed file changes\nwithout leaving your Eclipse workspace."
+ },
+ {
+  "id": "new_00_0263",
+  "en": ",\neven when the agent reads files in that folder."
+ },
+ {
+  "id": "new_00_0264",
+  "en": ",\nreceive event context as JSON on"
+ },
+ {
+  "id": "new_00_0265",
+  "en": ", Antigravity loads the customizations in"
+ },
+ {
+  "id": "new_00_0266",
+  "en": ", MCP server configs,"
+ },
+ {
+  "id": "new_00_0267",
+  "en": ", Preview)"
+ },
+ {
+  "id": "new_00_0268",
+  "en": ", a Visual Studio Marketplace"
+ },
+ {
+  "id": "new_00_0269",
+  "en": ", a folder that Antigravity scans one level deep, or the folder or file of a single customization. In"
+ },
+ {
+  "id": "new_00_0270",
+  "en": ", a full-screen panel that allows you to inspect changes in your workspace and conversation history. It has three views ("
+ },
+ {
+  "id": "new_00_0271",
+  "en": ", a hardware-accelerated Partitioned Global Address Space (PGAS) over RDMA. FarArray scales lock-free shared-memory graph algorithms to"
+ },
+ {
+  "id": "new_00_0272",
+  "en": ", a one-click install from the MCP Store that uses your Google credentials. It lets the agent search and read official documentation for Android, Firebase, Google Cloud, Google Maps Platform, Antigravity, and other Google developer products. For details and an example prompt, refer to"
+ },
+ {
+  "id": "new_00_0273",
+  "en": ", a row shown only while the theme is in season, for a Halloween startup banner, a moon-phase spinner, and a themed running light and prompt box borders."
+ },
+ {
+  "id": "new_00_0274",
+  "en": ", agents ask before running any terminal command."
+ },
+ {
+  "id": "new_00_0275",
+  "en": ", along with\nglobal overrides such as"
+ },
+ {
+  "id": "new_00_0276",
+  "en": ", an unparseable"
+ },
+ {
+  "id": "new_00_0277",
+  "en": ", and Marketplace submission."
+ },
+ {
+  "id": "new_00_0278",
+  "en": ", and POSIX shared memory:"
+ },
+ {
+  "id": "new_00_0279",
+  "en": ", and a rule file directly inside"
+ },
+ {
+  "id": "new_00_0280",
+  "en": ", and a saved"
+ },
+ {
+  "id": "new_00_0281",
+  "en": ", and background-tab timer drift."
+ },
+ {
+  "id": "new_00_0282",
+  "en": ", and bundled logo asset, submit\nit through the"
+ },
+ {
+  "id": "new_00_0283",
+  "en": ", and can set\na"
+ },
+ {
+  "id": "new_00_0284",
+  "en": ", and consolidated"
+ },
+ {
+  "id": "new_00_0285",
+  "en": ", and custom"
+ },
+ {
+  "id": "new_00_0286",
+  "en": ", and do not prefix with"
+ },
+ {
+  "id": "new_00_0287",
+  "en": ", and failing to write or edit regular project files with"
+ },
+ {
+  "id": "new_00_0288",
+  "en": ", and its full path. If the conversation has subagents, they’re\nlisted first when"
+ },
+ {
+  "id": "new_00_0289",
+  "en": ", and it’s always off for business accounts."
+ },
+ {
+  "id": "new_00_0290",
+  "en": ", and must exit with code"
+ },
+ {
+  "id": "new_00_0291",
+  "en": ", and normalized wire tool path arguments and"
+ },
+ {
+  "id": "new_00_0292",
+  "en": ", and reports every"
+ },
+ {
+  "id": "new_00_0293",
+  "en": ", and restart Eclipse when prompted. Check out the"
+ },
+ {
+  "id": "new_00_0294",
+  "en": ", and search for the PDF. Links to PDFs on the web open in the built-in browser."
+ },
+ {
+  "id": "new_00_0295",
+  "en": ", and sets your terminal window title from what the command prints to"
+ },
+ {
+  "id": "new_00_0296",
+  "en": ", and showing raw codes in older Windows consoles; like"
+ },
+ {
+  "id": "new_00_0297",
+  "en": ", and shows what the command prints to"
+ },
+ {
+  "id": "new_00_0298",
+  "en": ", and sidecar manifests for invalid JSON syntax, unknown fields, bad variable placeholders, unrecognized hook tool matchers, and missing hook scripts."
+ },
+ {
+  "id": "new_00_0299",
+  "en": ", and the Marketplace; defaults to the folder name when loaded from a local directory without a"
+ },
+ {
+  "id": "new_00_0300",
+  "en": ", and the agent also receives the item’s full path\nwhen you send the prompt. A path that you type or edit yourself is sent as\nplain text."
+ },
+ {
+  "id": "new_00_0301",
+  "en": ", and the agent can read and write workspace and temporary directories without asking. When a command needs to run outside the sandbox, Antigravity automatically evaluates it so safe, reversible commands proceed without prompting while risky or irreversible actions still pause for your approval."
+ },
+ {
+  "id": "new_00_0302",
+  "en": ", and the prompt input box shows"
+ },
+ {
+  "id": "new_00_0303",
+  "en": ", and then\nclick"
+ },
+ {
+  "id": "new_00_0304",
+  "en": ", and then open the"
+ },
+ {
+  "id": "new_00_0305",
+  "en": ", and then press"
+ },
+ {
+  "id": "new_00_0306",
+  "en": ", and use them in the side panel."
+ },
+ {
+  "id": "new_00_0307",
+  "en": ", and uses a flat handler array for"
+ },
+ {
+  "id": "new_00_0308",
+  "en": ", and your permission rules."
+ },
+ {
+  "id": "new_00_0309",
+  "en": ", as described in"
+ },
+ {
+  "id": "new_00_0310",
+  "en": ", attach images, switch"
+ },
+ {
+  "id": "new_00_0311",
+  "en": ", automatically falling back to an available ephemeral port for additional windows, and displaying a notification with an"
+ },
+ {
+  "id": "new_00_0312",
+  "en": ", automatically retrying the prompt turn without browser tools if the MCP server fails to start, and separating unavailability notices from assistant replies."
+ },
+ {
+  "id": "new_00_0313",
+  "en": ", behaves like"
+ },
+ {
+  "id": "new_00_0314",
+  "en": ", but not files in deeper folders."
+ },
+ {
+  "id": "new_00_0315",
+  "en": ", cached callable signatures in"
+ },
+ {
+  "id": "new_00_0316",
+  "en": ", check every subcommand in pipelines, and prompt before destructive Git or file commands."
+ },
+ {
+  "id": "new_00_0317",
+  "en": ", checks a plugin's context providers (missing"
+ },
+ {
+  "id": "new_00_0318",
+  "en": ", component\nfrontmatter, MCP server and hook configurations, and logo paths ("
+ },
+ {
+  "id": "new_00_0319",
+  "en": ", content cut to fit the 24 KB limit, or an"
+ },
+ {
+  "id": "new_00_0320",
+  "en": ", coordinating concurrent updates across windows with"
+ },
+ {
+  "id": "new_00_0321",
+  "en": ", defaulting to 15 seconds with OS sleep and suspend drift detection) to automatically detect and restart hung or crashed background server processes."
+ },
+ {
+  "id": "new_00_0322",
+  "en": ", delivering"
+ },
+ {
+  "id": "new_00_0323",
+  "en": ", don’t run as slash\ncommands:"
+ },
+ {
+  "id": "new_00_0324",
+  "en": ", each server shows"
+ },
+ {
+  "id": "new_00_0325",
+  "en": ", enabled by default), providing"
+ },
+ {
+  "id": "new_00_0326",
+  "en": ", enabled by default, that isolates shell commands executed by agents. Sandboxed commands can write to your project folders, temporary directories, and common build caches, and read system directories such as"
+ },
+ {
+  "id": "new_00_0327",
+  "en": ", except for business and enterprise accounts. If"
+ },
+ {
+  "id": "new_00_0328",
+  "en": ", for\nexample"
+ },
+ {
+  "id": "new_00_0329",
+  "en": ", for rules and\ncustom agent files."
+ },
+ {
+  "id": "new_00_0330",
+  "en": ", for skills, plugins, and custom agents\nstored in folders."
+ },
+ {
+  "id": "new_00_0331",
+  "en": ", have no badge unless the\nproject has several folders; then the project’s items show their folder name.\nPlugins always show a"
+ },
+ {
+  "id": "new_00_0332",
+  "en": ", if the sandbox isn’t available on your machine (for\nexample, on Windows 10, earlier Windows 11 builds, or Linux hosts and some\ncontainers that block unprivileged user namespaces), Sandbox Mode has no effect,"
+ },
+ {
+  "id": "new_00_0333",
+  "en": ", if the sandbox isn’t available on your machine,"
+ },
+ {
+  "id": "new_00_0334",
+  "en": ", if the sandbox isn’t available on your machine—for example, on Windows 10, earlier Windows 11 builds, or Linux hosts and some containers that block unprivileged user namespaces—"
+ },
+ {
+  "id": "new_00_0335",
+  "en": ", if the terminal sandbox isn’t available on your machine,"
+ },
+ {
+  "id": "new_00_0336",
+  "en": ", in the workspace folder\nor a parent folder up to the repository root."
+ },
+ {
+  "id": "new_00_0337",
+  "en": ", including uncommitted changes. This option appears only when Antigravity can find the base branch."
+ },
+ {
+  "id": "new_00_0338",
+  "en": ", install plugins from a GitHub\nrepository or local directory, or"
+ },
+ {
+  "id": "new_00_0339",
+  "en": ", installing it via"
+ },
+ {
+  "id": "new_00_0340",
+  "en": ", instead of an array, as some plugins written for other tools do."
+ },
+ {
+  "id": "new_00_0341",
+  "en": ", instead of raw seconds such as"
+ },
+ {
+  "id": "new_00_0342",
+  "en": ", invalid or duplicate triggers, unknown fields, missing command files), warns about"
+ },
+ {
+  "id": "new_00_0343",
+  "en": ", is added to the message box."
+ },
+ {
+  "id": "new_00_0344",
+  "en": ", it opens in the"
+ },
+ {
+  "id": "new_00_0345",
+  "en": ", kept for compatibility."
+ },
+ {
+  "id": "new_00_0346",
+  "en": ", live"
+ },
+ {
+  "id": "new_00_0347",
+  "en": ", loaded in addition to the default"
+ },
+ {
+  "id": "new_00_0348",
+  "en": ", lock-free graph algorithms, and Pallas/XLA compiler lowering—reliably executed end-to-end implementation, testing, and verification across strict quality gates."
+ },
+ {
+  "id": "new_00_0349",
+  "en": ", matching the other color schemes."
+ }
+]

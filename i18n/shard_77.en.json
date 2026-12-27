@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "(ACP) server, so editors that support ACP, such as JetBrains IDEs, Android Studio, and Zed, can run the agent in their own chat panel."
+ },
+ {
+  "id": 2,
+  "en": "(ACP), a standard bridge between editors and AI assistants; see"
+ },
+ {
+  "id": 3,
+  "en": "(App default)"
+ },
+ {
+  "id": 4,
+  "en": "(App or editor side\npanel) or with"
+ },
+ {
+  "id": 5,
+  "en": "(App, CLI"
+ },
+ {
+  "id": 6,
+  "en": "(CLI default where available)"
+ },
+ {
+  "id": 7,
+  "en": "(Metal on Apple Silicon, CUDA on Linux and Windows). You\ncan switch to"
+ },
+ {
+  "id": 8,
+  "en": "(SSH is a secure link to another computer):\nyour files live on a remote Linux server, and you want to open them from the\nApp on your laptop."
+ },
+ {
+  "id": 9,
+  "en": "(Turn 2) to return to clean Iteration\n1; selecting Turn 1 rewinds before your initial studio build."
+ },
+ {
+  "id": 10,
+  "en": "(a fenced-off space for commands):"
+ },
+ {
+  "id": 11,
+  "en": "(active model’s remaining quota bar and percentage in the built-in status line), and"
+ },
+ {
+  "id": 12,
+  "en": "(auto-approves file edits),"
+ },
+ {
+  "id": 13,
+  "en": "(automatic overrides and checks):"
+ },
+ {
+  "id": 14,
+  "en": "(browse real examples in"
+ },
+ {
+  "id": 15,
+  "en": "(cloud\nchats), and"
+ },
+ {
+  "id": 16,
+  "en": "(command-line\ninterface),"
+ },
+ {
+  "id": 17,
+  "en": "(command-line interface):"
+ },
+ {
+  "id": 18,
+  "en": "(context window usage on the bottom prompt divider, for example"
+ },
+ {
+  "id": 19,
+  "en": "(developer library):"
+ },
+ {
+  "id": 20,
+  "en": "(developer library,"
+ },
+ {
+  "id": 21,
+  "en": "(export"
+ },
+ {
+  "id": 22,
+  "en": "(fixed pair on"
+ },
+ {
+  "id": 23,
+  "en": "(for code editors),"
+ },
+ {
+  "id": 24,
+  "en": "(including Google Cloud SSO, BYOID / WIF, and license selection)"
+ },
+ {
+  "id": 25,
+  "en": "(including bundled Calico Cat and Shiba Inu Layer 2 previews), three lighting presets,"
+ },
+ {
+  "id": 26,
+  "en": "(interactive panels linked to outside apps), and\nremote Linux folders over SSH (a secure remote connection)."
+ },
+ {
+  "id": 27,
+  "en": "(letting the\nassistant spend extra time thinking before acting). See"
+ },
+ {
+  "id": 28,
+  "en": "(off by\ndefault)."
+ },
+ {
+  "id": 29,
+  "en": "(often called an MCP server) when you need:"
+ },
+ {
+  "id": 30,
+  "en": "(on Antigravity Web,\nschedules run in your cloud"
+ },
+ {
+  "id": 31,
+  "en": "(one regular chat)."
+ },
+ {
+  "id": 32,
+  "en": "(or clicking"
+ },
+ {
+  "id": 33,
+  "en": "(or open"
+ },
+ {
+  "id": 34,
+  "en": "(or use the bundled zero-key sample\npreview) to swap the calico cat on Layer 2 for a smiling Shiba Inu while\nthe sky (Layer 0), Torii gate (Layer 1), and KYOTO title (Layer 3) stay\nuntouched"
+ },
+ {
+  "id": 35,
+  "en": "(outlines a plan\nbefore editing). You can also pass"
+ },
+ {
+  "id": 36,
+  "en": "(paid plans; App, CLI, IDE\nextensions)"
+ },
+ {
+  "id": 37,
+  "en": "(personal accounts)"
+ },
+ {
+  "id": 38,
+  "en": "(plus a specific mode and model) in"
+ },
+ {
+  "id": 39,
+  "en": "(read-only)"
+ },
+ {
+  "id": 40,
+  "en": "(rolling out gradually); not Free, Plus, or business."
+ },
+ {
+  "id": 41,
+  "en": "(save\ndefaults in"
+ },
+ {
+  "id": 42,
+  "en": "(shown when the active model offers effort variants)"
+ },
+ {
+  "id": 43,
+  "en": "(standard GPU) or"
+ },
+ {
+  "id": 44,
+  "en": "(stored as"
+ },
+ {
+  "id": 45,
+  "en": "(the CLI equivalent of\nTurbo) for isolated, trusted spaces only. Both turn off the sandbox, though\nexplicit"
+ },
+ {
+  "id": 46,
+  "en": "(time until the active model’s quota resets in the built-in status line)."
+ },
+ {
+  "id": 47,
+  "en": "(unified checkpoint for TensorRT-RTX) to download\nthe updated weights."
+ },
+ {
+  "id": 48,
+  "en": "(works\nin the Antigravity App, CLI, and IDE extensions). Antigravity reviews what\nworked, drafts a reusable skill (or rule), and shows you a proposal to"
+ },
+ {
+  "id": 49,
+  "en": ")\nand optionally enable MTP speculative decoding with"
+ },
+ {
+  "id": 50,
+  "en": ")\ngoing while you step away? Next, set safe boundaries in"
+ },
+ {
+  "id": 51,
+  "en": ")\nto read comments and edit shared drafts with no copy-pasting."
+ },
+ {
+  "id": 52,
+  "en": ") after the model in the built-in status\nline."
+ },
+ {
+  "id": 53,
+  "en": ") alongside native terminal, editor, and programmatic SDK interfaces, Antigravity supports both synchronous interactive pair-programming and asynchronous cloud or background agent workflows independent of a single IDE. Select any surface below to explore live interface previews, core workflows, and quickstart paths:"
+ },
+ {
+  "id": 54,
+  "en": ") and\noffloading side prompts to"
+ },
+ {
+  "id": 55,
+  "en": ") and Windows 11\n("
+ },
+ {
+  "id": 56,
+  "en": ") and Windows 11 ("
+ },
+ {
+  "id": 57,
+  "en": ") and hard-refresh"
+ },
+ {
+  "id": 58,
+  "en": ") and permissions preset, and press"
+ },
+ {
+  "id": 59,
+  "en": ") and post updates on one\nshared board using"
+ },
+ {
+  "id": 60,
+  "en": ") and the client prompts you to sign in directly in the editor using one of these methods. If you already signed in locally with an interactive"
+ },
+ {
+  "id": 61,
+  "en": ") and unknown\nterminals. There is no"
+ },
+ {
+  "id": 62,
+  "en": ") and unrecognized terminals."
+ },
+ {
+  "id": 63,
+  "en": ") answers one\nprompt without opening a chat window, making it easy to drop into scripts\n("
+ },
+ {
+  "id": 64,
+  "en": ") embeds\nthe assistant inside your own Python apps. Wire in custom functions, code-based\napproval rules, external tools, or offline"
+ },
+ {
+  "id": 65,
+  "en": ") for least-privilege execution."
+ },
+ {
+  "id": 66,
+  "en": ") in your editor’s sign-in prompt if your client supports ACP terminal authentication. For local CLI configs, you can also run"
+ },
+ {
+  "id": 67,
+  "en": ") machines with an NVIDIA RTX 30 series\nGPU or newer (16 GB VRAM minimum), setting"
+ },
+ {
+  "id": 68,
+  "en": ") machines with an NVIDIA RTX 30 series GPU or newer (16 GB VRAM minimum),\nyou can also use"
+ },
+ {
+  "id": 69,
+  "en": ") on the right side of the bottom prompt\ndivider, including when a custom"
+ },
+ {
+  "id": 70,
+  "en": ") runs inference through LiteRT’s NVIDIA TensorRT-RTX\nintegration. Compared to the standard GPU backend, TensorRT-RTX delivers\nroughly 3x faster decode (for example, on an RTX 5080), plus an additional 1.2x\nto 1.45x speedup when you enable Multi-Token Prediction (MTP) speculative\ndecoding. See the"
+ },
+ {
+  "id": 71,
+  "en": ") runs the same assistant inside your terminal. Besides\nback-and-forth chat, its"
+ },
+ {
+  "id": 72,
+  "en": ") so writers\ninstall them in one step. Built-in tools are already included, and local plugins\ncan also include a sidecar, kept off until enabled (sidecars aren’t distributed\nin Marketplace bundles)."
+ },
+ {
+  "id": 73,
+  "en": ") starts a new session from a copy of an existing conversation so you can explore a different direction without changing the original. The new session is ready for prompts immediately and doesn’t replay copied history. Clients that support fork points (such as JetBrains IDEs) can also fork from a specific agent message."
+ },
+ {
+  "id": 74,
+  "en": ") to automatically configure project packages, runtimes, and"
+ },
+ {
+  "id": 75,
+  "en": ") to inspect\nphases and agents. See"
+ },
+ {
+  "id": 76,
+  "en": ") visible on the bottom prompt divider without opening"
+ },
+ {
+  "id": 77,
+  "en": "),\nor run a sidecar when you need custom background code that watches a folder\nor external event and starts a fresh review chat automatically\n("
+ },
+ {
+  "id": 78,
+  "en": "),\nso they’re easy to read and share. If you already have a signed-in command-line\ntool, a skill can guide Antigravity through it with no extra MCP setup."
+ },
+ {
+  "id": 79,
+  "en": "),\nthe studio splits a flat poster into four floating 3D layers you can tilt,\nrelight, edit one layer at a time, and save as a standalone 3D web card."
+ },
+ {
+  "id": 80,
+  "en": "), and a\nskill teaches Antigravity how you use it. In the"
+ },
+ {
+  "id": 81,
+  "en": "), and hooks run extra checks\nautomatically before or after an action."
+ },
+ {
+  "id": 82,
+  "en": "), including skills\nand App-installed plugins."
+ },
+ {
+  "id": 83,
+  "en": "), or open an external editor ("
+ },
+ {
+  "id": 84,
+  "en": "), sharing your CLI"
+ },
+ {
+  "id": 85,
+  "en": "). Ask Antigravity\nto draft release notes, and it loads the skill and follows those steps\nautomatically."
+ },
+ {
+  "id": 86,
+  "en": "). For system requirements and\ntroubleshooting, see"
+ },
+ {
+  "id": 87,
+  "en": "). Must be an expanded path to an existing writable directory. Does not redirect NVIDIA TensorRT-RTX engine caches, which are stored next to"
+ },
+ {
+  "id": 88,
+  "en": "). Previously stored credentials don’t carry over—sign in once when prompted after updating. Your existing conversations are imported automatically when you reopen them."
+ },
+ {
+  "id": 89,
+  "en": "). Remains visible even when a custom"
+ },
+ {
+  "id": 90,
+  "en": "). Sign in once when prompted after updating; your existing conversations are imported automatically when you reopen them."
+ },
+ {
+  "id": 91,
+  "en": "). Teammates in\nthe CLI (command-line interface) or a code editor still get plain text."
+ },
+ {
+  "id": 92,
+  "en": "). The server speaks ACP protocol version 1 over"
+ },
+ {
+  "id": 93,
+  "en": "). The workspace directory is passed in the"
+ },
+ {
+  "id": 94,
+  "en": "). Zero external npm packages required."
+ },
+ {
+  "id": 95,
+  "en": "): Approve edits and safe commands, and ask before irreversible actions. Offered when Auto mode and the OS terminal sandbox are available for your environment and account."
+ },
+ {
+  "id": 96,
+  "en": "): Approve file edits in the workspace without asking."
+ },
+ {
+  "id": 97,
+  "en": "): Ask before edits and commands, per your permission settings."
+ },
+ {
+  "id": 98,
+  "en": "): Connect through the"
+ },
+ {
+  "id": 99,
+  "en": "): Plan carefully before executing a task."
+ },
+ {
+  "id": 100,
+  "en": "): Run the Antigravity App agent interface directly inside your editor."
+ },
+ {
+  "id": 101,
+  "en": "): Shows active conversation context window\nusage (for example,"
+ },
+ {
+  "id": 102,
+  "en": "): Shows the active model’s remaining quota bar and\npercentage (for example,"
+ },
+ {
+  "id": 103,
+  "en": "): Shows time until the active model’s quota\nresets (for example,"
+ },
+ {
+  "id": 104,
+  "en": ",\nadd only the simplest extra layer your task needs. New to AI agents? See"
+ },
+ {
+  "id": 105,
+  "en": ",\nand open"
+ },
+ {
+  "id": 106,
+  "en": ",\nmatch Antigravity’s setup to the job in front of you:"
+ },
+ {
+  "id": 107,
+  "en": ",\nrun"
+ },
+ {
+  "id": 108,
+  "en": ",\nthen submit your plugin using the"
+ },
+ {
+  "id": 109,
+  "en": ",\ntoggle each checkbox with"
+ },
+ {
+  "id": 110,
+  "en": ", Antigravity is available directly from the"
+ },
+ {
+  "id": 111,
+  "en": ", Zellij,"
+ },
+ {
+  "id": 112,
+  "en": ", and leave"
+ },
+ {
+  "id": 113,
+  "en": ", and pick\nyour computer at"
+ },
+ {
+  "id": 114,
+  "en": ", and run"
+ },
+ {
+  "id": 115,
+  "en": ", and sign in when prompted with your Google Account or"
+ },
+ {
+  "id": 116,
+  "en": ", ask Antigravity to restart"
+ },
+ {
+  "id": 117,
+  "en": ", attach\nGitHub repositories, Google Drive files, or uploads, and start chatting (or open"
+ },
+ {
+  "id": 118,
+  "en": ", breadth across parts)"
+ },
+ {
+  "id": 119,
+  "en": ", depth on one problem)"
+ },
+ {
+  "id": 120,
+  "en": ", enable"
+ },
+ {
+  "id": 121,
+  "en": ", enter your server details, and sign in. See"
+ },
+ {
+  "id": 122,
+  "en": ", follow"
+ },
+ {
+  "id": 123,
+  "en": ", off by default)."
+ },
+ {
+  "id": 124,
+  "en": ", opaque background Layer 0,\ntransparent cutout Layers 1 to 3), loopback binding, and bundled sample\nfallbacks upfront."
+ },
+ {
+  "id": 125,
+  "en": ", or\nswitch from the permissions menu in the message box. See"
+ },
+ {
+  "id": 126,
+  "en": ", or browse"
+ },
+ {
+  "id": 127,
+  "en": ", or by hovering a turn and clicking"
+ },
+ {
+  "id": 128,
+  "en": ", or connect directly to Gemini models using a"
+ },
+ {
+  "id": 129,
+  "en": ", or follow"
+ },
+ {
+  "id": 130,
+  "en": ", or see"
+ },
+ {
+  "id": 131,
+  "en": ", or try"
+ },
+ {
+  "id": 132,
+  "en": ", or web), or see"
+ },
+ {
+  "id": 133,
+  "en": ", override per project in"
+ },
+ {
+  "id": 134,
+  "en": ", paste your"
+ },
+ {
+  "id": 135,
+  "en": ", repeatable multi-step scripts)"
+ },
+ {
+  "id": 136,
+  "en": ", so any ACP client can run it and chat with the agent in its own panel. JetBrains IDEs, Android Studio, and Zed support ACP natively and offer one-click installation from the"
+ },
+ {
+  "id": 137,
+  "en": ", so scripts should check its output).\nEmbedding Antigravity in Python? Use"
+ },
+ {
+  "id": 138,
+  "en": ", strict CSP\nheaders, and escaped web card exports guides Antigravity to wire safe DOM\nrendering, path guards, and in-memory API key handling automatically."
+ },
+ {
+  "id": 139,
+  "en": ", switch\nbetween"
+ },
+ {
+  "id": 140,
+  "en": ", terminal"
+ },
+ {
+  "id": 141,
+  "en": ", the Antigravity CLI, and Antigravity App."
+ },
+ {
+  "id": 142,
+  "en": ", then run"
+ },
+ {
+  "id": 143,
+  "en": ", toggle any combination of checkboxes with"
+ },
+ {
+  "id": 144,
+  "en": ", turn on"
+ },
+ {
+  "id": 145,
+  "en": ", two questions set your\ncomfort level:"
+ },
+ {
+  "id": 146,
+  "en": ", use the instance switcher (below"
+ },
+ {
+  "id": 147,
+  "en": ", where you can press"
+ },
+ {
+  "id": 148,
+  "en": ", which JetBrains IDEs, Android Studio, Zed, and other ACP clients launch—either through the ACP Registry or by configuring"
+ },
+ {
+  "id": 149,
+  "en": ", which launches"
+ },
+ {
+  "id": 150,
+  "en": ", workflow agents\nfollow a fixed track and report back to the script instead of talking to each\nother on a shared board. Unless your permissions already allow it, Antigravity\nshows you the script to approve before it runs, and you can save a script to run\nagain later."
+ },
+ {
+  "id": 151,
+  "en": ", you can combine custom"
+ },
+ {
+  "id": 152,
+  "en": "-mentioned"
+ },
+ {
+  "id": 153,
+  "en": ".\nCheck usage in"
+ },
+ {
+  "id": 154,
+  "en": ".\nIf you imported"
+ },
+ {
+  "id": 155,
+  "en": ".\nIn the CLI,"
+ },
+ {
+  "id": 156,
+  "en": ".\nSee"
+ },
+ {
+  "id": 157,
+  "en": ".\nUse the switcher menu to jump between cloud chats and your connected computers,\nand add the site to your phone’s home screen for alerts when Antigravity\nfinishes or needs input."
+ },
+ {
+  "id": 158,
+  "en": ". ACP-based IDE integrations (JetBrains IDEs, Android Studio, Zed, and custom"
+ },
+ {
+  "id": 159,
+  "en": ". Antigravity reverts\nboth your workspace files and your conversation history back to the state\nright before that turn (clean Iteration 1), then pre-fills the glitch prompt\nin your input box so you can tweak one line (such as switching from neon\nscanlines to warm gallery lighting) and re-run. To keep your code edits and\nrewind only the conversation, press"
+ },
+ {
+  "id": 160,
+  "en": ". Calling"
+ },
+ {
+  "id": 161,
+  "en": ". Every custom setup registers the same command:"
+ },
+ {
+  "id": 162,
+  "en": ". For custom local configs, pass"
+ },
+ {
+  "id": 163,
+  "en": ". If you don’t have a Google AI Ultra plan, you can subscribe on"
+ },
+ {
+  "id": 164,
+  "en": ". In IntelliJ-based IDEs, Android Studio, and Zed, choose"
+ },
+ {
+  "id": 165,
+  "en": ". Other editors can also connect manually (for VS Code, use the official"
+ },
+ {
+  "id": 166,
+  "en": ". Otherwise, match the run mode\nto your schedule:"
+ },
+ {
+  "id": 167,
+  "en": ". Powered by"
+ },
+ {
+  "id": 168,
+  "en": ". Sign in once when prompted; afterward,"
+ },
+ {
+  "id": 169,
+  "en": ". These rules also apply to ACP-based IDE integrations (JetBrains IDEs, Android Studio, Zed, and custom"
+ },
+ {
+  "id": 170,
+  "en": "/btw command"
+ },
+ {
+  "id": 171,
+  "en": "/rewind + /copy"
+ },
+ {
+  "id": 172,
+  "en": "1 helper, 1 model"
+ },
+ {
+  "id": 173,
+  "en": "3D Angle"
+ },
+ {
+  "id": 174,
+  "en": "3D Pop-Out Poster Studio"
+ },
+ {
+  "id": 175,
+  "en": "3D Pop-Out Poster Studio walkthrough: start from one flat Kyoto poster that fans into four editable 3D layers, build and test the studio from a single prompt, test a neon CRT glitch filter and snap both files and chat back to clean Iteration 1 with /rewind, draft a Layer 2 Shiba Inu swap prompt with /btw and /copy btw, switch to Moonlit Mist, and save a shareable 3D web card. The video has sound."
+ },
+ {
+  "id": 176,
+  "en": "3D mechanical"
+ },
+ {
+  "id": 177,
+  "en": "3D pop-out poster studio"
+ },
+ {
+  "id": 178,
+  "en": ":\nBoth"
+ },
+ {
+  "id": 179,
+  "en": ":\nChecking request payloads, layer extraction, HTML-escaped web card export, and\nCSP headers using zero-dependency"
+ },
+ {
+  "id": 180,
+  "en": ": Automatically emits OSC 9;4\nprogress bar sequences in supported terminals ("
+ },
+ {
+  "id": 181,
+  "en": ": Built into Google Antigravity for users with\npersonal Google Accounts with no extra setup required (used by the agent to\ngenerate assets during the build). Running live"
+ },
+ {
+  "id": 182,
+  "en": ": Command hooks run through a shell ("
+ },
+ {
+  "id": 183,
+  "en": ": Configure enterprise sign-in, license selection, and governance."
+ },
+ {
+  "id": 184,
+  "en": ": Confirm"
+ },
+ {
+  "id": 185,
+  "en": ": Confirm the local server\nis still listening (in the"
+ },
+ {
+  "id": 186,
+  "en": ": Customize visual themes, panel layouts, and opt-in UI controls\nsuch as the"
+ },
+ {
+  "id": 187,
+  "en": ": Displays the percentage used, token count, a segmented\nprogress bar, and a breakdown across"
+ },
+ {
+  "id": 188,
+  "en": ": Each hook command starts in the directory containing its"
+ },
+ {
+  "id": 189,
+  "en": ": If you already run the desktop"
+ },
+ {
+  "id": 190,
+  "en": ": Including a bundled four-layer\nKyoto sample (plus the Shiba Inu Layer 2 variant) and"
+ },
+ {
+  "id": 191,
+  "en": ": Keeping\ncreative dead ends out of active context with"
+ },
+ {
+  "id": 192,
+  "en": ": Learn about ACP sessions, hooks, flags, custom"
+ },
+ {
+  "id": 193,
+  "en": ": Leaving"
+ },
+ {
+  "id": 194,
+  "en": ": Lightweight single-thread build that runs cleanly\non"
+ },
+ {
+  "id": 195,
+  "en": ": Malformed"
+ },
+ {
+  "id": 196,
+  "en": ": Opt-in live usage readouts around\nthe prompt (off by default,"
+ },
+ {
+  "id": 197,
+  "en": ": Pairing fast creative\nexperimentation with clean file-and-chat rollbacks instead of patching over\nrejected visual edits."
+ },
+ {
+  "id": 198,
+  "en": ": Paste or attach images, audio, video, PDFs, and workspace files as context in your prompt."
+ },
+ {
+  "id": 199,
+  "en": ": Practice"
+ },
+ {
+  "id": 200,
+  "en": ": Review individual and enterprise sign-in flows across IDE extensions."
+ },
+ {
+  "id": 201,
+  "en": ": Run custom scripts before or after tool calls, model invocations, and turns."
+ },
+ {
+  "id": 202,
+  "en": ": Shows remaining quota across your model groups (for example,\n5-hour and weekly limits). You can also view full model quota cards and manage"
+ },
+ {
+  "id": 203,
+  "en": ": Sign in with your"
+ },
+ {
+  "id": 204,
+  "en": ": Sign in with your personal Google Account from your editor’s Antigravity panel or AI agent settings to complete authentication in your default web browser."
+ },
+ {
+  "id": 205,
+  "en": ": Specifying"
+ },
+ {
+  "id": 206,
+  "en": ": Specifying exact API\npayload constraints ("
+ },
+ {
+  "id": 207,
+  "en": ": Start a prompt right away or create a cloud project—sessions keep running in an isolated, Google-managed cloud environment even if you close your browser tab or switch devices."
+ },
+ {
+  "id": 208,
+  "en": ": Terminal multiplexers ("
+ },
+ {
+  "id": 209,
+  "en": ": The verification server from the build step\nmay still be listening, or another local app is bound to"
+ },
+ {
+  "id": 210,
+  "en": ": in Antigravity App, it saves the automation to"
+ },
+ {
+  "id": 211,
+  "en": "; for Xcode, use"
+ },
+ {
+  "id": 212,
+  "en": "; in full-screen"
+ },
+ {
+  "id": 213,
+  "en": "; in the"
+ },
+ {
+  "id": 214,
+  "en": "; newer releases merge the sandboxed"
+ },
+ {
+  "id": 215,
+  "en": "; see"
+ },
+ {
+  "id": 216,
+  "en": "A clickable screen paired with MCP (Antigravity App only)."
+ },
+ {
+  "id": 217,
+  "en": "A standard way (Model Context Protocol) to connect outside apps."
+ },
+ {
+  "id": 218,
+  "en": "ACP Agents tool window"
+ },
+ {
+  "id": 219,
+  "en": "ACP hooks"
+ },
+ {
+  "id": 220,
+  "en": "ACP integration"
+ },
+ {
+  "id": 221,
+  "en": "ACP server (agy acp)"
+ },
+ {
+  "id": 222,
+  "en": "ACP server (agy acp) - Antigravity CLI"
+ },
+ {
+  "id": 223,
+  "en": "ACP server (agy acp) - Antigravity CLI Antigravity CLI Features"
+ },
+ {
+  "id": 224,
+  "en": "ACP server (agy acp) - Antigravity CLI | Google Antigravity Docs"
+ },
+ {
+  "id": 225,
+  "en": "API key (optional)"
+ },
+ {
+  "id": 226,
+  "en": "Accelerating the search for antimicrobial peptides with Google Antigravity"
+ },
+ {
+  "id": 227,
+  "en": "Accept edits"
+ },
+ {
+  "id": 228,
+  "en": "Accept or reject individual changes inline or attach a targeted revision comment."
+ },
+ {
+  "id": 229,
+  "en": "Accurate scientific data curation and citation verification with Google Antigravity"
+ },
+ {
+  "id": 230,
+  "en": "Active schedules show up in the task count at the bottom of the screen and in"
+ },
+ {
+  "id": 231,
+  "en": "Active voice dictation or live call ("
+ },
+ {
+  "id": 232,
+  "en": "Actual quickstart code from the SDK guide: enforce explicit tool policies around an async workspace agent."
+ },
+ {
+  "id": 233,
+  "en": "Add Google Workspace and Build with Google integrations inside Antigravity Web."
+ },
+ {
+  "id": 234,
+  "en": "Add a feature across linked files"
+ },
+ {
+  "id": 235,
+  "en": "Add the official"
+ },
+ {
+  "id": 236,
+  "en": "Added a floating scroll to top button in long conversations once you scroll up, letting you jump straight back to the opening prompt."
+ },
+ {
+  "id": 237,
+  "en": "Added a mute toggle button in the built-in browser tab strip and a right-click Mute Tab option to mute or unmute audio."
+ },
+ {
+  "id": 238,
+  "en": "Added automatic remote SSH server upgrades so connecting to a host running an older server version upgrades it to match your desktop app version."
+ },
+ {
+  "id": 239,
+  "en": "Added seven new partner plugins to the Marketplace: Whenever, Smarter Drafter, Ideals, Res Ipsa, Vasara, DirectCase Legal Search, and an AppSec plugin from Palo Alto Networks."
+ },
+ {
+  "id": 240,
+  "en": "Additionally, certain advanced third-party models (e.g. Anthropic Fable 5 and 5.1 under the consumer version of Antigravity) require logging and retention of your Interactions for safety purposes. To use these models, you must enable the telemetry toggle. These third-party models are ineligible for Zero Data Retention (ZDR) and are subject to a 30-day safety retention period by the provider."
+ },
+ {
+  "id": 241,
+  "en": "Adds a chat panel and inline edit previews beside your files."
+ },
+ {
+  "id": 242,
+  "en": "Adjust"
+ },
+ {
+  "id": 243,
+  "en": "Admin settings manage"
+ },
+ {
+  "id": 244,
+  "en": "After learning the basics in"
+ },
+ {
+  "id": 245,
+  "en": "After picking where to work in"
+ },
+ {
+  "id": 246,
+  "en": "Agent Client Protocol (ACP) - IDE extensions"
+ },
+ {
+  "id": 247,
+  "en": "Agent Client Protocol (ACP) - IDE extensions IDE extensions Get started"
+ },
+ {
+  "id": 248,
+  "en": "Agent Client Protocol (ACP) - IDE extensions | Google Antigravity Docs"
+ },
+ {
+  "id": 249,
+  "en": "Agent Client Protocol (ACP) and other editors"
+ },
+ {
+  "id": 250,
+  "en": "Agent Client Protocol (ACP) integrations"
+ },
+ {
+  "id": 251,
+  "en": "Agent Panel"
+ },
+ {
+  "id": 252,
+  "en": "Agent lifecycle"
+ },
+ {
+  "id": 253,
+  "en": "Agent panel"
+ },
+ {
+  "id": 254,
+  "en": "Agent stream and browser verifier"
+ },
+ {
+  "id": 255,
+  "en": "Agent swarms"
+ },
+ {
+  "id": 256,
+  "en": "Agent swarms (/swarm)"
+ },
+ {
+  "id": 257,
+  "en": "Agentic cheminformatics with Google Antigravity"
+ },
+ {
+  "id": 258,
+  "en": "Agents beside your Gradle builds and Android emulators."
+ },
+ {
+  "id": 259,
+  "en": "Aiven external documentation"
+ },
+ {
+  "id": 260,
+  "en": "All plans (Preview); App, CLI, Remote Agents"
+ },
+ {
+  "id": 261,
+  "en": "All plans; App, CLI,"
+ },
+ {
+  "id": 262,
+  "en": "All plans; App, CLI, IDE extensions"
+ },
+ {
+  "id": 263,
+  "en": "AlphaGenome 2 is our next-generation DNA sequence model that bridges single-cell biology and human genetics, predicting how variants affect human cell types."
+ },
+ {
+  "id": 264,
+  "en": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease"
+ },
+ {
+  "id": 265,
+  "en": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome"
+ },
+ {
+  "id": 266,
+  "en": "An agentic AI partner for expanding historical research, pairing epigraphic models with Google Antigravity to restore, date, and place ancient Greek and Latin inscriptions."
+ },
+ {
+  "id": 267,
+  "en": "An example interactive panel right inside the Antigravity App: inline in chat, in the side panel, full page, and as a custom file viewer."
+ },
+ {
+  "id": 268,
+  "en": "An interactive panel (MCP App)."
+ },
+ {
+  "id": 269,
+  "en": "Analyze protein sequence, 3D AlphaFold structure, function, interactions, and pathways directly inside your research workspace."
+ },
+ {
+  "id": 270,
+  "en": "Android Studio and ACP"
+ },
+ {
+  "id": 271,
+  "en": "Android Studio now runs on the Antigravity CLI ACP server ("
+ },
+ {
+  "id": 272,
+  "en": "Android Studio setup"
+ },
+ {
+  "id": 273,
+  "en": "Android Studio showing Google Antigravity installed under Tools > AI > Agents alongside the right-hand Agent tool window with Gemini 4 Neon selected"
+ },
+ {
+  "id": 274,
+  "en": "Antigravity App UI simulator"
+ },
+ {
+  "id": 275,
+  "en": "Antigravity App and Antigravity Web ("
+ },
+ {
+  "id": 276,
+  "en": "Antigravity App composer showing the context and quota ring next to the send button with the usage popover open, displaying Context Window token breakdown and Usage model quota limits"
+ },
+ {
+  "id": 277,
+  "en": "Antigravity App multi-agent Swarm board with parallel worker roster and shared feed"
+ },
+ {
+  "id": 278,
+  "en": "Antigravity App showing a conversation on the left, an Implementation Plan artifact in the side panel on the right, and an inline review comment queued in the message box"
+ },
+ {
+  "id": 279,
+  "en": "Antigravity App showing an Implementation Plan artifact with proposed code diff beside the conversation stream and Proceed approval button"
+ },
+ {
+  "id": 280,
+  "en": "Antigravity App verifying antigravity.google live in the built-in browser side panel alongside the agent conversation and Gemini 4 Neon Medium message box"
+ },
+ {
+  "id": 281,
+  "en": "Antigravity App workspace showing Gemini 4 Neon (Medium) in the message box alongside the right-hand Overview panel with Review, Files, Terminal, Plugins, and Artifacts"
+ },
+ {
+  "id": 282,
+  "en": "Antigravity App workspace showing the left project sidebar, agent conversation with browser verification, message box with Gemini 4 Neon Medium, and the right-hand built-in browser displaying antigravity.google"
+ },
+ {
+  "id": 283,
+  "en": "Antigravity App:"
+ },
+ {
+  "id": 284,
+  "en": "Antigravity CLI Projects connection menu showing Google Drive, GitHub, and Upload Files"
+ },
+ {
+  "id": 285,
+  "en": "Antigravity CLI Swarm board inside the terminal showing multi-agent status and board posts"
+ },
+ {
+  "id": 286,
+  "en": "Antigravity CLI emits OSC 9;4 progress bar escape sequences in supported terminals so your terminal tab or OS taskbar shows when a session needs your attention:"
+ },
+ {
+  "id": 287,
+  "en": "Antigravity CLI hooks"
+ },
+ {
+  "id": 288,
+  "en": "Antigravity CLI in a terminal window summarizing a file and running a slash command"
+ },
+ {
+  "id": 289,
+  "en": "Antigravity CLI in auto mode showing the auto status bar label and Shift+Tab mode hint"
+ },
+ {
+  "id": 290,
+  "en": "Antigravity CLI plugin for Sinch: Conversation API (SMS, RCS, WhatsApp), Voice, Verification, Fax, Numbers, 10DLC, Email (Mailgun, Mailjet), and more"
+ },
+ {
+  "id": 291,
+  "en": "Antigravity CLI session showing the full Antigravity pixel logo, live tool stream, inline /btw side question, and Gemini 4 Argon status bar"
+ },
+ {
+  "id": 292,
+  "en": "Antigravity CLI showing opt-in usage indicators with ctx 25.4k/1M on the bottom prompt divider and a 78% quota bar with a 6h reset countdown in the status line"
+ },
+ {
+  "id": 293,
+  "en": "Antigravity CLI:"
+ },
+ {
+  "id": 294,
+  "en": "Antigravity IDE displaying inline diff changes with Accept/Reject controls, inline comment composer, and Agent summary panel"
+ },
+ {
+  "id": 295,
+  "en": "Antigravity IDE editor tab alongside the right Agent conversation panel and model selector"
+ },
+ {
+  "id": 296,
+  "en": "Antigravity Web"
+ },
+ {
+  "id": 297,
+  "en": "Antigravity Web Create Project dialog with Add Resource open showing Google Drive, Upload Files, and GitHub connections"
+ },
+ {
+  "id": 298,
+  "en": "Antigravity Web Customizations Marketplace showing Featured Firebase alongside Google Workspace and Build with Google plugins"
+ },
+ {
+  "id": 299,
+  "en": "Antigravity Web workspace showing the left navigation rail, cloud project selector, Set up my environment shortcut, and Gemini 4 Neon Medium in the message box"
+ },
+ {
+  "id": 300,
+  "en": "Antigravity already reads and edits files, searches the web, runs commands, and\nbrowses pages out of the box."
+ },
+ {
+  "id": 301,
+  "en": "Antigravity delivers native agentic assistance across purpose-built product surfaces, with dynamic reasoning controls, multi-agent orchestration, and enterprise-grade security. Evolved from the Agent Manager into a standalone desktop command center (Antigravity App) and web app ("
+ },
+ {
+  "id": 302,
+  "en": "Antigravity has three cross-machine options with similar names. Ignore the word\n“remote” and ask two questions:"
+ },
+ {
+  "id": 303,
+  "en": "Antigravity in Android Studio uses the Antigravity CLI permission model to control which files, directories, and tools the agent can access."
+ },
+ {
+  "id": 304,
+  "en": "Antigravity in JetBrains IDEs uses the Antigravity CLI permission model to control which files, directories, and tools the agent can access."
+ },
+ {
+  "id": 305,
+  "en": "Antigravity in Zed uses the Antigravity CLI permission model to control which files, directories, and tools the agent can access."
+ },
+ {
+  "id": 306,
+  "en": "Antigravity integrates with editors in two ways:"
+ },
+ {
+  "id": 307,
+  "en": "Antigravity meets you where you already work: a desktop app, a terminal, your\ncode editor, or Python code. You don’t have to pick just one forever, since the\nAntigravity App, Antigravity CLI (command-line interface in your terminal), and\nIDE extensions (for code editors like VS Code) share the same assistant and\nsign-in."
+ },
+ {
+  "id": 308,
+  "en": "Antigravity permission rules"
+ },
+ {
+  "id": 309,
+  "en": "Antigravity runs the unit tests during the build and can start or restart the\nlocal server directly from your conversation. If the studio is not running\nyet, ask Antigravity in the conversation to start or restart"
+ },
+ {
+  "id": 310,
+  "en": "Any modern desktop or mobile browser (Google AI Pro or Google AI Ultra personal account for cloud Remote Agents)"
+ },
+ {
+  "id": 311,
+  "en": "Any modern desktop or mobile browser."
+ },
+ {
+  "id": 312,
+  "en": "App + CLI"
+ },
+ {
+  "id": 313,
+  "en": "App runs sandboxed commands automatically when available and asks outside it; CLI confines commands to the sandbox but still asks before running them unless"
+ },
+ {
+  "id": 314,
+  "en": "App, CLI, IDE extensions (code editors)"
+ },
+ {
+  "id": 315,
+  "en": "App, CLI, Python SDK"
+ },
+ {
+  "id": 316,
+  "en": "App, CLI, Remote Agents"
+ },
+ {
+  "id": 317,
+  "en": "App, CLI, Web"
+ },
+ {
+  "id": 318,
+  "en": "App, Web"
+ },
+ {
+  "id": 319,
+  "en": "Approve only the specific actions a task needs, and inspect a paused\nautomation’s permissions before enabling it."
+ },
+ {
+  "id": 320,
+  "en": "Approve the plan with Proceed or leave inline comments to refine the approach before code changes run."
+ },
+ {
+  "id": 321,
+  "en": "Approve waiting subagent"
+ },
+ {
+  "id": 322,
+  "en": "Artifacts guide"
+ },
+ {
+  "id": 323,
+  "en": "As the task runs, the built-in browser stays open in the side panel beside your\nconversation—for example, opening"
+ },
+ {
+  "id": 324,
+  "en": "Ask Antigravity anytime to list or cancel it."
+ },
+ {
+  "id": 325,
+  "en": "Ask a side question mid-run"
+ },
+ {
+  "id": 326,
+  "en": "Ask questions across your contracts and get answers quoted from the clause text, find provisions, and redline documents in your Syntheia workspace."
+ },
+ {
+  "id": 327,
+  "en": "Ask quick codebase questions mid-run without interrupting active commands or edits."
+ },
+ {
+  "id": 328,
+  "en": "Ask read-only side questions while the agent works and copy answers cleanly with /copy btw."
+ },
+ {
+  "id": 329,
+  "en": "Ask the side question off your main thread and copy the raw Markdown answer\nstraight to your clipboard:"
+ },
+ {
+  "id": 330,
+  "en": "Asks before sensitive actions; add"
+ },
+ {
+  "id": 331,
+  "en": "Async lifecycle context"
+ },
+ {
+  "id": 332,
+  "en": "Attach GitHub repositories, Google Drive files, or local file uploads to mount directly inside your cloud workspace."
+ },
+ {
+  "id": 333,
+  "en": "Attach cloud resources"
+ },
+ {
+  "id": 334,
+  "en": "Attachments and embedded resources"
+ },
+ {
+  "id": 335,
+  "en": "Audit live worker handoffs, verification gates, and completion status in real time."
+ },
+ {
+  "id": 336,
+  "en": "Authentication and licensing on IDE extensions"
+ },
+ {
+  "id": 337,
+  "en": "Availability below lists the desktop"
+ },
+ {
+  "id": 338,
+  "en": "Await response.text() or stream structured tool events in CI pipelines."
+ },
+ {
+  "id": 339,
+  "en": "Background helpers (sidecars)"
+ },
+ {
+  "id": 340,
+  "en": "Background specialist helpers fixing and verifying a tricky bug with /boost in the Antigravity CLI."
+ },
+ {
+  "id": 341,
+  "en": "Background task ("
+ },
+ {
+  "id": 342,
+  "en": "Background trigger (automation or sidecar)."
+ },
+ {
+  "id": 343,
+  "en": "Before adding extra agents, try turning up"
+ },
+ {
+  "id": 344,
+  "en": "Best when:"
+ },
+ {
+  "id": 345,
+  "en": "Bigger tasks with clear finish lines."
+ },
+ {
+  "id": 346,
+  "en": "Blocked automatically"
+ },
+ {
+  "id": 347,
+  "en": "Board feed and diff summary"
+ },
+ {
+  "id": 348,
+  "en": "BoardWise external documentation"
+ },
+ {
+  "id": 349,
+  "en": "Boost (/boost, depth on one problem)"
+ },
+ {
+  "id": 350,
+  "en": "Boost diagram showing specialist check-and-improve rounds that build a fix, challenge it, and re-test before a final spot-check"
+ }
+]

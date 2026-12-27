@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "en": "(App and IDE extensions) or"
+ },
+ {
+  "id": 1,
+  "en": "(Auto-allowed in workspace, and outside workspace in"
+ },
+ {
+  "id": 2,
+  "en": "(CLI) instead."
+ },
+ {
+  "id": 3,
+  "en": "(DCR):"
+ },
+ {
+  "id": 4,
+  "en": "(For IntelliJ-based IDEs, Zed, and Xcode, configure your authentication method in JSON settings instead — see"
+ },
+ {
+  "id": 5,
+  "en": "(If you’ve signed in before, select"
+ },
+ {
+  "id": 6,
+  "en": "(Remote Agents) so sign-in succeeds across every surface."
+ },
+ {
+  "id": 7,
+  "en": "(Remote Agents), or provide a pre-registered OAuth client (never commit a plaintext"
+ },
+ {
+  "id": 8,
+  "en": "(accepting any"
+ },
+ {
+  "id": 9,
+  "en": "(and\nstore templates or static data in"
+ },
+ {
+  "id": 10,
+  "en": "(and, in"
+ },
+ {
+  "id": 11,
+  "en": "(as shown in the"
+ },
+ {
+  "id": 12,
+  "en": "(built-in skill)"
+ },
+ {
+  "id": 13,
+  "en": "(conversation title, first prompt preview, or"
+ },
+ {
+  "id": 14,
+  "en": "(creating or editing outside-workspace files still\nasks for approval), runs terminal commands inside the"
+ },
+ {
+  "id": 15,
+  "en": "(days),"
+ },
+ {
+  "id": 16,
+  "en": "(except installed"
+ },
+ {
+  "id": 17,
+  "en": "(flat list)."
+ },
+ {
+  "id": 18,
+  "en": "(for terminal\nprompts) or"
+ },
+ {
+  "id": 19,
+  "en": "(group by workspace) or"
+ },
+ {
+  "id": 20,
+  "en": "(including database write-ahead log files), last"
+ },
+ {
+  "id": 21,
+  "en": "(including user-scope marketplace installs tracked in"
+ },
+ {
+  "id": 22,
+  "en": "(largest first, with ties broken by most recently modified) or"
+ },
+ {
+  "id": 23,
+  "en": "(local surfaces only)"
+ },
+ {
+  "id": 24,
+  "en": "(local surfaces) and"
+ },
+ {
+  "id": 25,
+  "en": "(local)"
+ },
+ {
+  "id": 26,
+  "en": "(local) and"
+ },
+ {
+  "id": 27,
+  "en": "(oldest first)."
+ },
+ {
+  "id": 28,
+  "en": "(omit to delete all backups)."
+ },
+ {
+  "id": 29,
+  "en": "(or directly to"
+ },
+ {
+  "id": 30,
+  "en": "(or pass a\nspecific directory path). For full walkthroughs including MCP servers, skills,\nsubagents, and instruction files, see"
+ },
+ {
+  "id": 31,
+  "en": "(selecting it can route you to the wrong tenant). Expand"
+ },
+ {
+  "id": 32,
+  "en": "(selecting it can route you to the wrong tenant). Select"
+ },
+ {
+  "id": 33,
+  "en": "(sent into the current turn; the agent reads it after its current step)."
+ },
+ {
+  "id": 34,
+  "en": "(supported in Antigravity App, Antigravity CLI, and Antigravity IDE 2.6.0 or later; not used by"
+ },
+ {
+  "id": 35,
+  "en": "(weeks), and standard duration units ("
+ },
+ {
+  "id": 36,
+  "en": "(which summarizes your prompt context inside a live session),"
+ },
+ {
+  "id": 37,
+  "en": "(which you can pass directly to"
+ },
+ {
+  "id": 38,
+  "en": "(with your project workspace open if you also want to import"
+ },
+ {
+  "id": 39,
+  "en": ") and conversations grouped by\nworkspace ("
+ },
+ {
+  "id": 40,
+  "en": ") and do not rewrite retired legacy names ("
+ },
+ {
+  "id": 41,
+  "en": ") and eager MCP tools ("
+ },
+ {
+  "id": 42,
+  "en": ") and flags."
+ },
+ {
+  "id": 43,
+  "en": ") and start the built-in migration in any of three ways:"
+ },
+ {
+  "id": 44,
+  "en": ") are accessed on the"
+ },
+ {
+  "id": 45,
+  "en": ") are expanded, and relative paths are prefixed with"
+ },
+ {
+  "id": 46,
+  "en": ") before execution."
+ },
+ {
+  "id": 47,
+  "en": ") evaluate each main conversation together with all of its descendant subagents as a single subtree. Before deleting—or when you pass"
+ },
+ {
+  "id": 48,
+  "en": ") for implementation—custom planner and executor selection (such as Gemini 4 Neon or Claude models),"
+ },
+ {
+  "id": 49,
+  "en": ") into the"
+ },
+ {
+  "id": 50,
+  "en": ") on your OAuth client. On local surfaces, you can alternatively support"
+ },
+ {
+  "id": 51,
+  "en": ") or one or more conversation IDs. You cannot combine explicit conversation IDs with rule filters in the same command."
+ },
+ {
+  "id": 52,
+  "en": ") or unambiguous ID prefixes. If a prefix matches multiple conversations, pass a longer prefix. Cannot be combined with rule filters."
+ },
+ {
+  "id": 53,
+  "en": ") rather than on\nthe root object."
+ },
+ {
+  "id": 54,
+  "en": ") sends it\ninto the current turn so the agent reads it after its current step finishes.\nPress"
+ },
+ {
+  "id": 55,
+  "en": ") so they do not clutter the stable API surface. Note\nthat APIs under"
+ },
+ {
+  "id": 56,
+  "en": ") to\nregister multiple lifecycle hooks at once without constructing per-event hook\nlists manually. The SDK inspects each hook’s type and routes it to every\nmatching lifecycle pipeline, including classes that inherit from multiple hook\ninterfaces."
+ },
+ {
+  "id": 57,
+  "en": ") to move the\ncursor from line to line."
+ },
+ {
+  "id": 58,
+  "en": ") to print available subcommands ("
+ },
+ {
+  "id": 59,
+  "en": ") to resume threads based on your active\nworkspace. In the picker, press"
+ },
+ {
+  "id": 60,
+  "en": ") to roll the conversation history back to an\nearlier message:"
+ },
+ {
+  "id": 61,
+  "en": ") until you close the picker."
+ },
+ {
+  "id": 62,
+  "en": "),\nlets the agent read and edit files outside your workspace folders, subject to\nyour Tool Permission, Agent Mode, and permission rules (in"
+ },
+ {
+  "id": 63,
+  "en": "), Antigravity prefixes it with"
+ },
+ {
+  "id": 64,
+  "en": "), and commands outside"
+ },
+ {
+  "id": 65,
+  "en": "), and sandboxed or safe, reversible commands run automatically, while outside-workspace file writes and risky or irreversible actions still require approval. Any tool action that requires approval it can’t obtain in headless mode is soft-denied: the run continues, exits"
+ },
+ {
+  "id": 66,
+  "en": "), and toggle it off or uninstall it."
+ },
+ {
+  "id": 67,
+  "en": "), because their quoting\nand statement-chaining rules differ from POSIX shells. To match a command and\nits subcommands on Windows, use the"
+ },
+ {
+  "id": 68,
+  "en": "), because their quoting and statement-chaining rules differ from POSIX shells. When Antigravity detects any of these (or cannot cleanly parse the command), it disables prefix matching for the entire command line: the command runs without prompting only if a rule matches the full line"
+ },
+ {
+  "id": 69,
+  "en": "), because their quoting and statement-chaining rules differ from POSIX shells. When Antigravity detects any of these, it disables prefix matching for the entire command line: the command runs without prompting only if a rule matches the full line"
+ },
+ {
+  "id": 70,
+  "en": "), calling it as a tool or subagent from another harness, using the Antigravity CLI in"
+ },
+ {
+  "id": 71,
+  "en": "), direct resume by ID\n("
+ },
+ {
+  "id": 72,
+  "en": "), each file read returns at most 800 lines or 46,080 bytes. Content past that threshold requires extra read calls and risks being missed."
+ },
+ {
+  "id": 73,
+  "en": "), runs shell commands inside the"
+ },
+ {
+  "id": 74,
+  "en": "), select"
+ },
+ {
+  "id": 75,
+  "en": "), the agent can read files outside your workspace folders without prompting (subject to your"
+ },
+ {
+  "id": 76,
+  "en": "), total on-disk"
+ },
+ {
+  "id": 77,
+  "en": "). All commands executed in Windows shells ("
+ },
+ {
+  "id": 78,
+  "en": "). At least one of"
+ },
+ {
+  "id": 79,
+  "en": "). Check this field before returning"
+ },
+ {
+  "id": 80,
+  "en": "). Counts also work with motions in\nVISUAL mode, such as"
+ },
+ {
+  "id": 81,
+  "en": "). Each skill counts its name, path, and"
+ },
+ {
+  "id": 82,
+  "en": "). Evaluated against the latest modification time across a main conversation and its subagents."
+ },
+ {
+  "id": 83,
+  "en": "). Everything else above is already handled inside the"
+ },
+ {
+  "id": 84,
+  "en": "). If pre-compact backups exist from"
+ },
+ {
+  "id": 85,
+  "en": "). If you select"
+ },
+ {
+  "id": 86,
+  "en": "). In NORMAL mode, press"
+ },
+ {
+  "id": 87,
+  "en": "). Instruct the\nagent to run the script instead of reading its full source."
+ },
+ {
+  "id": 88,
+  "en": "). Supports"
+ },
+ {
+  "id": 89,
+  "en": "). When your history spans more than one workspace, you\ncan switch views temporarily or change your default layout:"
+ },
+ {
+  "id": 90,
+  "en": "): run"
+ },
+ {
+  "id": 91,
+  "en": "): set"
+ },
+ {
+  "id": 92,
+  "en": ")—including calling it as a tool or subagent from another harness—is permitted under our"
+ },
+ {
+  "id": 93,
+  "en": ", an active member anywhere in a main/subagent tree skips the entire subtree)."
+ },
+ {
+  "id": 94,
+  "en": ", and Command Prompt) also require an exact match ("
+ },
+ {
+  "id": 95,
+  "en": ", and Command Prompt), all commands\nrequire a full-line exact match by default ("
+ },
+ {
+  "id": 96,
+  "en": ", and attach an\ninteraction handler such as"
+ },
+ {
+  "id": 97,
+  "en": ", and each"
+ },
+ {
+  "id": 98,
+  "en": ", and gives you a direct link to the plugin in"
+ },
+ {
+  "id": 99,
+  "en": ", and launches"
+ },
+ {
+  "id": 100,
+  "en": ", and listing, cleaning, or compacting saved conversations with"
+ },
+ {
+  "id": 101,
+  "en": ", and maps Claude Code tool grants to Antigravity’s native tools:"
+ },
+ {
+  "id": 102,
+  "en": ", and plugins."
+ },
+ {
+  "id": 103,
+  "en": ", and returns a direct link to the plugin in"
+ },
+ {
+  "id": 104,
+  "en": ", and the common fields, with"
+ },
+ {
+  "id": 105,
+  "en": ", and user configuration folders ("
+ },
+ {
+  "id": 106,
+  "en": ", and your permission rules (in"
+ },
+ {
+  "id": 107,
+  "en": ", are not open in another process, and do not already have a pre-compact backup. When you pass explicit"
+ },
+ {
+  "id": 108,
+  "en": ", attaches the forked\nconversation to that project, and syncs its local resource directories into\nyour active session (refer to"
+ },
+ {
+  "id": 109,
+  "en": ", choose your organization’s sign-in method:"
+ },
+ {
+  "id": 110,
+  "en": ", choose your sign-in method:"
+ },
+ {
+  "id": 111,
+  "en": ", drops"
+ },
+ {
+  "id": 112,
+  "en": ", earlier turns are\ncompacted into a summary while recent turns remain verbatim in context. When"
+ },
+ {
+  "id": 113,
+  "en": ", enabled by default, that isolates shell commands executed by agents. Sandboxed commands can write to your project folders, temporary directories, and common build caches, and read system directories (such as"
+ },
+ {
+  "id": 114,
+  "en": ", enter your administrator’s provider resource name at the"
+ },
+ {
+  "id": 115,
+  "en": ", expand"
+ },
+ {
+  "id": 116,
+  "en": ", if a workspace is open) and presents a summary grouped by category, along with anything it will skip and why. It never prints secret values such as API keys, tokens, or"
+ },
+ {
+  "id": 117,
+  "en": ", nor"
+ },
+ {
+  "id": 118,
+  "en": ", or a pre-registered OAuth client configured for a built-in or Marketplace integration."
+ },
+ {
+  "id": 119,
+  "en": ", or aliases"
+ },
+ {
+  "id": 120,
+  "en": ", or configuring it through supported customization and extension mechanisms (such as custom agents,"
+ },
+ {
+  "id": 121,
+  "en": ", or ensure any CLI tool your plugin uses accepts credentials via\nan environment variable instead of requiring an interactive local browser\nlogin."
+ },
+ {
+  "id": 122,
+  "en": ", or supported prompt extensions)."
+ },
+ {
+  "id": 123,
+  "en": ", other projects’ conversations, and organization policies requiring outside-workspace file review still apply), and runs terminal commands inside the"
+ },
+ {
+  "id": 124,
+  "en": ", other projects’ conversations, and organization policies requiring outside-workspace file review still apply."
+ },
+ {
+  "id": 125,
+  "en": ", paste your administrator’s provider resource name into"
+ },
+ {
+  "id": 126,
+  "en": ", reading outside-workspace files is already allowed by default,\nwhile creating or editing them still asks unless this setting is enabled or a"
+ },
+ {
+  "id": 127,
+  "en": ", reading outside-workspace files is already allowed by default, while creating or editing them still asks unless this setting is"
+ },
+ {
+  "id": 128,
+  "en": ", reading outside-workspace files is already allowed while creating or editing them still requires this setting or a"
+ },
+ {
+  "id": 129,
+  "en": ", reverting is a single action:"
+ },
+ {
+  "id": 130,
+  "en": ", select your migrated plugin (for example,"
+ },
+ {
+  "id": 131,
+  "en": ", set"
+ },
+ {
+  "id": 132,
+  "en": ", standalone"
+ },
+ {
+  "id": 133,
+  "en": ", the CLI approves workspace file edits, allows reading files outside your workspace ("
+ },
+ {
+  "id": 134,
+  "en": ", the CLI loads"
+ },
+ {
+  "id": 135,
+  "en": ", the migration fills in missing frontmatter automatically."
+ },
+ {
+  "id": 136,
+  "en": ", the plugin loads automatically and is ready on your next turn. Otherwise, it starts"
+ },
+ {
+  "id": 137,
+  "en": ", the plugin loads automatically and its skills, rules, agents, and MCP servers are ready on your next turn."
+ },
+ {
+  "id": 138,
+  "en": ", the runtime uses\nits default threshold."
+ },
+ {
+  "id": 139,
+  "en": ", then under"
+ },
+ {
+  "id": 140,
+  "en": ", using the built-in tool group helpers:"
+ },
+ {
+  "id": 141,
+  "en": ", validates"
+ },
+ {
+  "id": 142,
+  "en": ", validates the JSON files, and gives you a direct link to the plugin in"
+ },
+ {
+  "id": 143,
+  "en": ", verifies its converted skills and MCP server with"
+ },
+ {
+  "id": 144,
+  "en": ", which shows a\nsyntax-highlighted unified diff matching your color scheme, with word-level\nhighlights on modified lines and automatic line wrapping. The top-right header\ntracks your position as"
+ },
+ {
+  "id": 145,
+  "en": ", which use the CLI):"
+ },
+ {
+  "id": 146,
+  "en": ", you can\nchoose the orchestrator and executor models and their thinking levels under"
+ },
+ {
+  "id": 147,
+  "en": ", you can optionally import those with a single CLI command."
+ },
+ {
+  "id": 148,
+  "en": ", you may not use Antigravity entitlements or credentials (such as OAuth tokens) directly inside third-party software, tools, or services outside the official Antigravity runtime. You also may not modify or bypass the Antigravity runtime, repurpose the Antigravity harness as a raw model proxy for an external agent loop or inference backend, or share, pool, or resell individual entitlements across multiple users."
+ },
+ {
+  "id": 149,
+  "en": ". Because Antigravity requires"
+ },
+ {
+  "id": 150,
+  "en": ". Because Remote Agents does not use CIMD, servers without DCR require a pre-registered OAuth client for Remote Agents (for published Marketplace plugins, see"
+ },
+ {
+  "id": 151,
+  "en": ". Deleting a conversation with"
+ },
+ {
+  "id": 152,
+  "en": ". How you configure your OAuth provider\ndepends on whether it supports"
+ },
+ {
+  "id": 153,
+  "en": ". However, repurposing the Antigravity harness as a raw model proxy for an external agent loop or sharing, pooling, or reselling individual entitlements across multiple users is not permitted."
+ },
+ {
+  "id": 154,
+  "en": ". Keep reference files one level deep and link to them directly\nfrom"
+ },
+ {
+  "id": 155,
+  "en": ". Open the plugin page, enter the values, and toggle the plugin on."
+ },
+ {
+  "id": 156,
+  "en": ". Open the plugin page, fill in the requested values, and toggle the plugin on."
+ },
+ {
+  "id": 157,
+  "en": ". Placeholders such as"
+ },
+ {
+  "id": 158,
+  "en": ". Project-scope and local-scope installs are skipped because imported Antigravity plugins apply across all workspaces; pass a plugin’s directory path directly if you want to import it globally."
+ },
+ {
+  "id": 159,
+  "en": ". Share\nyour pre-registered OAuth client credentials for Remote Agents through the"
+ },
+ {
+  "id": 160,
+  "en": ". That button is only for standard Google Cloud, Google Workspace, or Cloud Identity accounts and can route you to the wrong tenant or trigger"
+ },
+ {
+  "id": 161,
+  "en": ". The CLI rewinds the conversation to the point just before\nthat message, which removes the message and everything after it, and places the\nmessage text back in the prompt so you can edit and resend it."
+ },
+ {
+  "id": 162,
+  "en": ". Tool-specific lines that only apply to Claude Code are stripped and reported in the final summary."
+ },
+ {
+  "id": 163,
+  "en": ". Under"
+ },
+ {
+  "id": 164,
+  "en": ". You can dismiss any suggestion or switch layouts anytime in"
+ },
+ {
+  "id": 165,
+  "en": "/blog/leveling-up-game-development-for-a-good-cause"
+ },
+ {
+  "id": 166,
+  "en": "/blog/mcp-apps-in-antigravity"
+ },
+ {
+  "id": 167,
+  "en": "/blog/plugin-ecosystem-momentum"
+ },
+ {
+  "id": 168,
+  "en": "10 minutes"
+ },
+ {
+  "id": 169,
+  "en": "20,000 tokens"
+ },
+ {
+  "id": 170,
+  "en": "800 lines or 45 KiB ("
+ },
+ {
+  "id": 171,
+  "en": ": 1,024 chars, body: under 500 lines"
+ },
+ {
+  "id": 172,
+  "en": ": 64 chars,"
+ },
+ {
+  "id": 173,
+  "en": ": A single sentence at the end of"
+ },
+ {
+  "id": 174,
+  "en": ": Antigravity caps each rule file at 24 KB. If"
+ },
+ {
+  "id": 175,
+  "en": ": Antigravity natively discovers and loads"
+ },
+ {
+  "id": 176,
+  "en": ": Ask the agent directly:"
+ },
+ {
+  "id": 177,
+  "en": ": Automatically approves workspace file edits, allows reading files outside your workspace without prompting ("
+ },
+ {
+  "id": 178,
+  "en": ": Because every skill’s"
+ },
+ {
+  "id": 179,
+  "en": ": Because plugin MCP configs substitute"
+ },
+ {
+  "id": 180,
+  "en": ": Both"
+ },
+ {
+  "id": 181,
+  "en": ": Bring over Codex"
+ },
+ {
+  "id": 182,
+  "en": ": Call a default lazy-loaded MCP tool (MCP tools configured with"
+ },
+ {
+  "id": 183,
+  "en": ": Claude Code’s tool names and allow-list syntax differ from Antigravity’s. Configure these directly using"
+ },
+ {
+  "id": 184,
+  "en": ": Cleaning or compacting a conversation keeps user-facing artifact files (such as implementation plans and walkthroughs) intact."
+ },
+ {
+  "id": 185,
+  "en": ": Configure workspace and global rules and MCP servers in Antigravity."
+ },
+ {
+  "id": 186,
+  "en": ": Configure your authentication method and Google Cloud project in JSON settings below."
+ },
+ {
+  "id": 187,
+  "en": ": Controls whether the agent can read and write files outside your active workspace directories ("
+ },
+ {
+  "id": 188,
+  "en": ": Convert Cursor"
+ },
+ {
+  "id": 189,
+  "en": ": Converted into"
+ },
+ {
+  "id": 190,
+  "en": ": Converted to skills named after each file so you can still invoke them with"
+ },
+ {
+  "id": 191,
+  "en": ": Copied whole, including"
+ },
+ {
+  "id": 192,
+  "en": ": Core software engineering tools ("
+ },
+ {
+  "id": 193,
+  "en": ": Create, overwrite, or append to a file."
+ },
+ {
+  "id": 194,
+  "en": ": Default toolset for autonomous agents (excludes"
+ },
+ {
+  "id": 195,
+  "en": ": Disables all skills for the subagent,\nisolating its context from parent skills."
+ },
+ {
+  "id": 196,
+  "en": ": Do not commit a\nplaintext"
+ },
+ {
+  "id": 197,
+  "en": ": Each Antigravity rule file has a 24 KB cap; larger"
+ },
+ {
+  "id": 198,
+  "en": ": Each Antigravity rule file has a 24 KB limit. If your"
+ },
+ {
+  "id": 199,
+  "en": ": Execute a shell command."
+ },
+ {
+  "id": 200,
+  "en": ": File read, create, and edit tools ("
+ },
+ {
+  "id": 201,
+  "en": ": Global user rules configured only inside Cursor’s UI settings database are not stored in"
+ },
+ {
+  "id": 202,
+  "en": ": Hook matchers compare against the active tool name verbatim ("
+ },
+ {
+  "id": 203,
+  "en": ": If a Codex MCP server has the same name as an existing Antigravity server, the migrated entry is prefixed (for example,"
+ },
+ {
+  "id": 204,
+  "en": ": If an imported MCP server or subagent clashes with an existing Antigravity server or built-in agent ("
+ },
+ {
+  "id": 205,
+  "en": ": If one"
+ },
+ {
+  "id": 206,
+  "en": ": If you chose"
+ },
+ {
+  "id": 207,
+  "en": ": If you selected"
+ },
+ {
+  "id": 208,
+  "en": ": If your\nauthorization server restricts"
+ },
+ {
+  "id": 209,
+  "en": ": If your authorization server\nexposes a"
+ },
+ {
+  "id": 210,
+  "en": ": If your authorization server exposes a"
+ },
+ {
+  "id": 211,
+  "en": ": If your authorization server restricts"
+ },
+ {
+  "id": 212,
+  "en": ": Import Claude Code MCP servers, skills, commands, subagents,"
+ },
+ {
+  "id": 213,
+  "en": ": Import Gemini CLI extensions, skills, and MCP servers."
+ },
+ {
+  "id": 214,
+  "en": ": In the Antigravity App,\nclicking"
+ },
+ {
+  "id": 215,
+  "en": ": In the CLI,"
+ },
+ {
+  "id": 216,
+  "en": ": Inherits parent skills, optionally\nfiltered to an allowlist of"
+ },
+ {
+  "id": 217,
+  "en": ": Install, inspect, enable, disable, and validate Antigravity plugins."
+ },
+ {
+  "id": 218,
+  "en": ": Interactive terminals prompt"
+ },
+ {
+  "id": 219,
+  "en": ": Learn about workspace scoping, branching with"
+ },
+ {
+  "id": 220,
+  "en": ": Learn how Antigravity discovers and loads customizations."
+ },
+ {
+  "id": 221,
+  "en": ": List adjacent workflows that share\nvocabulary with your skill but require a different procedure (for example,\ndistinguishing schema migrations from read-only SQL queries)."
+ },
+ {
+  "id": 222,
+  "en": ": List available resources from an MCP server."
+ },
+ {
+  "id": 223,
+  "en": ": Manage and extend your Antigravity setup."
+ },
+ {
+  "id": 224,
+  "en": ": Match both default lazy-loaded MCP tool calls ("
+ },
+ {
+  "id": 225,
+  "en": ": Matches absolute paths or paths relative to project workspace roots (when the"
+ },
+ {
+  "id": 226,
+  "en": ": Matches absolute paths or paths relative to workspace roots (when the"
+ },
+ {
+  "id": 227,
+  "en": ": Matches by exact word or token prefix literally by default on POSIX shells. To match by regular expression, start the target with the"
+ },
+ {
+  "id": 228,
+  "en": ": Matches command prefixes word-by-word literally by default on POSIX shells (or with"
+ },
+ {
+  "id": 229,
+  "en": ": Matches command prefixes word-by-word literally by default on POSIX shells. If you want to use a regular expression, add the"
+ },
+ {
+  "id": 230,
+  "en": ": Methods and properties decorated\nwith"
+ },
+ {
+  "id": 231,
+  "en": ": Most day-to-day development, such as\nfeature work, bug fixes, refactoring, and multi-file debugging, where you\nwant a top-tier planner model (such as Gemini 4 Neon, Gemini 4 Carbon, or\nClaude Opus 5.5) to plan and review the work while an executor model (Gemini 4\nHydrogen by default, or Gemini 4 Neon or Claude Sonnet 5.5) carries out\nimplementation steps."
+ },
+ {
+  "id": 232,
+  "en": ": Move API tables, data schemas, long\nexamples, and secondary sub-workflows into focused Markdown files inside"
+ },
+ {
+  "id": 233,
+  "en": ": Preserves the system prompt body, sets"
+ },
+ {
+  "id": 234,
+  "en": ": Read a resource from an MCP server."
+ },
+ {
+  "id": 235,
+  "en": ": Read the contents of a file."
+ },
+ {
+  "id": 236,
+  "en": ": Read-only tools that do not modify files or run\ncommands."
+ },
+ {
+  "id": 237,
+  "en": ": Reading files outside your workspace is allowed without prompting, while creating or editing files outside your workspace still asks for approval (unless"
+ },
+ {
+  "id": 238,
+  "en": ": Register"
+ },
+ {
+  "id": 239,
+  "en": ": Register\nboth redirect URIs above on your OAuth client:"
+ },
+ {
+  "id": 240,
+  "en": ": Registers a client dynamically via"
+ },
+ {
+  "id": 241,
+  "en": ": Remove general coding best practices\nor background explanations the agent already knows. Keep"
+ },
+ {
+  "id": 242,
+  "en": ": Replace long inline shell\nrecipes or multi-step code blocks with executable scripts in"
+ },
+ {
+  "id": 243,
+  "en": ": Replace text in an existing file."
+ },
+ {
+  "id": 244,
+  "en": ": Replaces parent skills entirely with\nsubagent-specific"
+ },
+ {
+  "id": 245,
+  "en": ": Restoring a conversation from its pre-compact backup replaces the compacted database with the original snapshot. Any turns added to that conversation after compaction are discarded."
+ },
+ {
+  "id": 246,
+  "en": ": Run Antigravity directly inside VS Code-compatible editors."
+ },
+ {
+  "id": 247,
+  "en": ": Servers pointing to a legacy"
+ },
+ {
+  "id": 248,
+  "en": ": Servers using"
+ },
+ {
+  "id": 249,
+  "en": ": Servers with"
+ },
+ {
+  "id": 250,
+  "en": ": Skip"
+ },
+ {
+  "id": 251,
+  "en": ": Tools that can read and create or edit files\nwithout executing shell commands."
+ },
+ {
+  "id": 252,
+  "en": ": Top-level\nclasses, functions, and submodules decorated with"
+ },
+ {
+  "id": 253,
+  "en": ": Use the built-in"
+ },
+ {
+  "id": 254,
+  "en": ": When another skill handles the excluded task,\nname it directly in parentheses so the agent routes to it immediately."
+ },
+ {
+  "id": 255,
+  "en": ": Work where every intermediate step\nneeds maximum reasoning depth on a single model, such as designing complex\ndistributed systems from scratch, untangling subtle concurrency race\nconditions, or running multi-repository migrations."
+ },
+ {
+  "id": 256,
+  "en": ": highlight your target session and press"
+ },
+ {
+  "id": 257,
+  "en": ": start typing to instantly filter conversations by their title, the\nfirst line of the first prompt, or conversation ID."
+ },
+ {
+  "id": 258,
+  "en": "; creating or editing files outside your workspace still asks for approval, and protected configuration files such as"
+ },
+ {
+  "id": 259,
+  "en": "; optional with"
+ },
+ {
+  "id": 260,
+  "en": "; outside-workspace writes still prompt), runs terminal commands in the sandbox by default, and automatically evaluates commands outside the sandbox so safe, reversible commands run without prompting. Available in"
+ },
+ {
+  "id": 261,
+  "en": "; outside-workspace writes still prompt), runs terminal commands inside the"
+ },
+ {
+  "id": 262,
+  "en": "; supports"
+ },
+ {
+  "id": 263,
+  "en": "@-mentions"
+ },
+ {
+  "id": 264,
+  "en": "A, Vault project document analysis, and specialized knowledge source research."
+ },
+ {
+  "id": 265,
+  "en": "Access to Gemini 4 Hydrogen"
+ },
+ {
+  "id": 266,
+  "en": "Access to frontier Gemini models—including Gemini 4 Neon, Gemini 4 Carbon, and Gemini 4 Hydrogen—within your shared Gemini quota, plus paid-tier third-party models (refer to"
+ },
+ {
+  "id": 267,
+  "en": "Active and recent session protection"
+ },
+ {
+  "id": 268,
+  "en": "Add negative triggers"
+ },
+ {
+  "id": 269,
+  "en": "After authenticating in your browser, select your billing model and license (or"
+ },
+ {
+  "id": 270,
+  "en": "After authenticating in your browser, select your billing model and license (or your"
+ },
+ {
+  "id": 271,
+  "en": "After tool call"
+ },
+ {
+  "id": 272,
+  "en": "After turn"
+ },
+ {
+  "id": 273,
+  "en": "Agent Skills specification"
+ },
+ {
+  "id": 274,
+  "en": "Agent configuration"
+ },
+ {
+  "id": 275,
+  "en": "Agent idle"
+ },
+ {
+  "id": 276,
+  "en": "Aggregate customization budget"
+ },
+ {
+  "id": 277,
+  "en": "All active skills share a 20,000-token customization budget with custom subagents, workflows, and MCP tools (separate from the 20,000-token"
+ },
+ {
+  "id": 278,
+  "en": "Always keep the"
+ },
+ {
+  "id": 279,
+  "en": "Antigravity App, CLI, and IDE"
+ },
+ {
+  "id": 280,
+  "en": "Antigravity CLI supports an interactive"
+ },
+ {
+  "id": 281,
+  "en": "Antigravity VS Code extension"
+ },
+ {
+  "id": 282,
+  "en": "Antigravity converts"
+ },
+ {
+  "id": 283,
+  "en": "Antigravity converts each"
+ },
+ {
+  "id": 284,
+  "en": "Antigravity creates"
+ },
+ {
+  "id": 285,
+  "en": "Antigravity publishes its OAuth Client ID Metadata Document for local surfaces (Antigravity App, Antigravity CLI, and Antigravity IDE 2.6.0 or later) at the following URL (Remote Agents uses Dynamic Client Registration or a pre-registered OAuth client instead of CIMD):"
+ },
+ {
+  "id": 286,
+  "en": "Antigravity rule trigger"
+ },
+ {
+  "id": 287,
+  "en": "Antigravity uses different OAuth redirect URIs and DCR client names on local surfaces versus"
+ },
+ {
+  "id": 288,
+  "en": "Antigravity writes"
+ },
+ {
+  "id": 289,
+  "en": "Antigravity writes imported Cursor settings into a single plugin at"
+ },
+ {
+  "id": 290,
+  "en": "Antigravity writes your imported Codex settings into one plugin at"
+ },
+ {
+  "id": 291,
+  "en": "Antigravity writes your imported settings into a single plugin at"
+ },
+ {
+  "id": 292,
+  "en": "Approve, deny, or rewrite arguments ("
+ },
+ {
+  "id": 293,
+  "en": "Artifacts preserved"
+ },
+ {
+  "id": 294,
+  "en": "As an agent runs multi-turn sessions, its conversation trajectory grows. You can\nconfigure automatic sliding-window context compaction on long-running sessions\nusing"
+ },
+ {
+  "id": 295,
+  "en": "As your library of skills grows, overlapping keywords can cause the agent to\nactivate the wrong skill (over-triggering). Add explicit"
+ },
+ {
+  "id": 296,
+  "en": "Asia (44 countries and territories)"
+ },
+ {
+  "id": 297,
+  "en": "Automatically approves workspace file edits, reads files outside the workspace without prompting ("
+ },
+ {
+  "id": 298,
+  "en": "Available hook decorators include:"
+ },
+ {
+  "id": 299,
+  "en": "BYOID / Workforce Identity Federation (WIF)"
+ },
+ {
+  "id": 300,
+  "en": "Because all migrated items live inside"
+ },
+ {
+  "id": 301,
+  "en": "Before tool call"
+ },
+ {
+  "id": 302,
+  "en": "Before turn"
+ },
+ {
+  "id": 303,
+  "en": "Before writing any files, confirm:"
+ },
+ {
+  "id": 304,
+  "en": "Begin configuring your new visual parameters and troubleshooting any setup anomalies, or explore other migration guides:"
+ },
+ {
+  "id": 305,
+  "en": "Built-in skill"
+ },
+ {
+  "id": 306,
+  "en": "Business Account Sign In"
+ },
+ {
+  "id": 307,
+  "en": "Button label"
+ },
+ {
+  "id": 308,
+  "en": "Button size"
+ },
+ {
+  "id": 309,
+  "en": "Button theme"
+ },
+ {
+  "id": 310,
+  "en": "By default,"
+ },
+ {
+  "id": 311,
+  "en": "By default, subagents inherit all skills configured on the parent agent. You can\ncontrol how each subagent discovers and accesses skills by setting"
+ },
+ {
+  "id": 312,
+  "en": "By default, the"
+ },
+ {
+  "id": 313,
+  "en": "CLI import options"
+ },
+ {
+  "id": 314,
+  "en": "Call out common look-alike tasks"
+ },
+ {
+  "id": 315,
+  "en": "Can I use Antigravity CLI headless mode from another harness or share accounts?"
+ },
+ {
+  "id": 316,
+  "en": "Can I use third-party software (such as Claude Code, OpenClaw, or OpenCode) with my Antigravity account?"
+ },
+ {
+  "id": 317,
+  "en": "Certain shell constructs can hide arbitrary command execution behind an otherwise benign prefix, such as command or process substitution ("
+ },
+ {
+  "id": 318,
+  "en": "Civil legal guidance for people handling a U.S. court case without a lawyer: assess a case, find procedural deadlines, and get next steps."
+ },
+ {
+  "id": 319,
+  "en": "Class and instance"
+ },
+ {
+  "id": 320,
+  "en": "Claude Code"
+ },
+ {
+  "id": 321,
+  "en": "Claude Code source"
+ },
+ {
+  "id": 322,
+  "en": "Claude Code tool"
+ },
+ {
+  "id": 323,
+  "en": "Clean up resources or flush telemetry when a session closes."
+ },
+ {
+  "id": 324,
+  "en": "Cleaning saved conversations"
+ },
+ {
+  "id": 325,
+  "en": "Close the panel and return to the prompt, canceling any search still in progress"
+ },
+ {
+  "id": 326,
+  "en": "Codex source"
+ },
+ {
+  "id": 327,
+  "en": "Command-line subcommands"
+ },
+ {
+  "id": 328,
+  "en": "Compacting saved conversations"
+ },
+ {
+  "id": 329,
+  "en": "Compaction never edits the original database in place. It writes a deduplicated, vacuumed copy first, skips any conversation whose compacted copy is not smaller or whose source file changed mid-run, preserves the original modification timestamp, swaps the compacted file in, and moves the original into"
+ },
+ {
+  "id": 330,
+  "en": "Complete authentication in the web browser window that opens automatically."
+ },
+ {
+  "id": 331,
+  "en": "Complete browser authentication, then select your billing model and license (or target"
+ },
+ {
+  "id": 332,
+  "en": "Confidential clients (requiring a client secret)"
+ },
+ {
+  "id": 333,
+  "en": "Configure Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Claude, and reasoning effort."
+ },
+ {
+  "id": 334,
+  "en": "Configure environment paths and shell settings ("
+ },
+ {
+  "id": 335,
+  "en": "Configure your OAuth authorization server based on how it handles client registration and redirect URIs:"
+ },
+ {
+  "id": 336,
+  "en": "Configuring subagent skills ("
+ },
+ {
+  "id": 337,
+  "en": "Configuring subagent skills (skills_config)"
+ },
+ {
+  "id": 338,
+  "en": "Confirm Undo"
+ },
+ {
+  "id": 339,
+  "en": "Confirm what to import"
+ },
+ {
+  "id": 340,
+  "en": "Confirm what you want to import and choose a plugin name (defaults to"
+ },
+ {
+  "id": 341,
+  "en": "Connect Harvey"
+ },
+ {
+  "id": 342,
+  "en": "Context compaction"
+ },
+ {
+  "id": 343,
+  "en": "Conversation Picker Grouping"
+ },
+ {
+  "id": 344,
+  "en": "Conversation View"
+ },
+ {
+  "id": 345,
+  "en": "Conversation-only revert in the Antigravity App"
+ },
+ {
+  "id": 346,
+  "en": "Conversion details"
+ },
+ {
+  "id": 347,
+  "en": "Converts prompts to"
+ },
+ {
+  "id": 348,
+  "en": "Converts stdio and remote"
+ },
+ {
+  "id": 349,
+  "en": "Copies each skill folder whole, including"
+ }
+]

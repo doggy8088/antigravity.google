@@ -1,0 +1,582 @@
+[
+ {
+  "id": "s0001",
+  "en": "(boolean) registers the tool upfront instead of lazily (see"
+ },
+ {
+  "id": "s0002",
+  "en": "(listed under"
+ },
+ {
+  "id": "s0003",
+  "en": ") controls background execution:"
+ },
+ {
+  "id": "s0004",
+  "en": ", Antigravity registers its full description and parameter schema upfront in the model’s native tool declarations as"
+ },
+ {
+  "id": "s0005",
+  "en": ", and start talking. A status row below the prompt shows how long voice mode has been on and whether the agent is listening, thinking, or speaking, and what you both say appears in the conversation alongside the agent’s work. Press"
+ },
+ {
+  "id": "s0006",
+  "en": ", enabled by"
+ },
+ {
+  "id": "s0007",
+  "en": ", follow the manual steps in the"
+ },
+ {
+  "id": "s0008",
+  "en": ", instead of full declarations."
+ },
+ {
+  "id": "s0009",
+  "en": ", or missing from a non-empty"
+ },
+ {
+  "id": "s0010",
+  "en": ", which runs only in the\nAntigravity App:"
+ },
+ {
+  "id": "s0011",
+  "en": ", you speak to\nAntigravity the way you’d talk to a teammate on a call: give it a task, steer\nthe work while it runs, and answer permission prompts without clicking."
+ },
+ {
+  "id": "s0012",
+  "en": ".\nThe"
+ },
+ {
+  "id": "s0013",
+  "en": ". Everything that the agent wrote, edited, or drew stays in the conversation, along with a transcript of what you both said, and any task that’s still running keeps going after you hang up. To learn how Antigravity handles your voice, see"
+ },
+ {
+  "id": "s0014",
+  "en": ". If the Antigravity App asks for access to your microphone, allow it."
+ },
+ {
+  "id": "s0015",
+  "en": ". It’s available in the Antigravity App and the Antigravity CLI. Turn it on and talk with the agent the way you’d talk to a teammate on a call: give it a task, steer the work while it runs, and answer permission prompts without clicking. The agent answers out loud in real time, and its work appears in the conversation as usual."
+ },
+ {
+  "id": "s0016",
+  "en": "/blog/antigravity-voice-mode"
+ },
+ {
+  "id": "s0017",
+  "en": "6 Nov 2026"
+ },
+ {
+  "id": "s0018",
+  "en": "7 min read"
+ },
+ {
+  "id": "s0019",
+  "en": ": Antigravity includes the exact"
+ },
+ {
+  "id": "s0020",
+  "en": ": Because the tool’s full schema is sent to the model on every turn, reserve eager loading for frequently used core tools where saving an extra file-read step outweighs the per-turn token cost."
+ },
+ {
+  "id": "s0021",
+  "en": ": The agent calls"
+ },
+ {
+  "id": "s0022",
+  "en": ": When an MCP server connects, Antigravity writes each tool’s JSON schema ("
+ },
+ {
+  "id": "s0023",
+  "en": ": When the agent needs a lazy-loaded tool, it reads"
+ },
+ {
+  "id": "s0024",
+  "en": "An agent that narrates every step gets old fast. By default, the agent works quietly and speaks up only when it has an answer or needs your input. Want a play-by-play? Say “keep me posted,” and you hear a short update about every 30 seconds, or ask for a different interval, such as “update me once a minute.” Voice mode starts quiet again every time you turn it on."
+ },
+ {
+  "id": "s0025",
+  "en": "Any enabled tools on the server not listed with"
+ },
+ {
+  "id": "s0026",
+  "en": "Approve by voice, with guardrails"
+ },
+ {
+  "id": "s0027",
+  "en": "As agents take on longer tasks, more of that loop is steering. You remember a detail that you forgot to mention, answer a permission prompt, or wonder what the agent is doing right now. Each of those moments pulls you back to the keyboard and away from whatever you were looking at."
+ },
+ {
+  "id": "s0028",
+  "en": "Built on your conversation"
+ },
+ {
+  "id": "s0029",
+  "en": "By default, all enabled MCP tools are"
+ },
+ {
+  "id": "s0030",
+  "en": "Choose a voice, and start talking."
+ },
+ {
+  "id": "s0031",
+  "en": "Choose from nine voices, and set how fast the agent talks, from 0.75x to 2x, right from the call controls. Mute your microphone with"
+ },
+ {
+  "id": "s0032",
+  "en": "Compact system prompt"
+ },
+ {
+  "id": "s0033",
+  "en": "Configure eager tools"
+ },
+ {
+  "id": "s0034",
+  "en": "Connected MCP servers can expose dozens of tools with large JSON schemas. Loading every tool definition into the model’s context window on every turn consumes tokens and increases latency, even when those tools aren’t used. To keep context usage low, Antigravity supports both"
+ },
+ {
+  "id": "s0035",
+  "en": "Describe what you want the way you’d describe it to a teammate. For example, ask the agent to find the failing test and fix it, and it confirms what it’s going to do and gets to work. Quick questions about something it just said get an answer right away, and anything that needs your code, files, or tools becomes work in the conversation. When the work is done, you hear the result."
+ },
+ {
+  "id": "s0036",
+  "en": "Direct invocation"
+ },
+ {
+  "id": "s0037",
+  "en": "Eager loading"
+ },
+ {
+  "id": "s0038",
+  "en": "Enabled by Gemini Live"
+ },
+ {
+  "id": "s0039",
+  "en": "Fixed an issue where voice mode could attach something you said earlier in a call to your latest words, which sometimes kept it from answering."
+ },
+ {
+  "id": "s0040",
+  "en": "Fixed an issue where voice mode couldn't see links and @ mentions in messages you typed, and skipped messages that contained only a link."
+ },
+ {
+  "id": "s0041",
+  "en": "Fixed an issue where voice mode showed \"Couldn't connect\" when your sign-in needed an update. It now asks you to sign in again."
+ },
+ {
+  "id": "s0042",
+  "en": "Fixed an issue where, after a brief drop in a voice call, the transcript could show parts of a reply you never heard."
+ },
+ {
+  "id": "s0043",
+  "en": "Higher token footprint"
+ },
+ {
+  "id": "s0044",
+  "en": "If Antigravity is unable to write a server’s tool schema files to disk during initialization, it automatically falls back to eagerly loading all enabled tools for that server."
+ },
+ {
+  "id": "s0045",
+  "en": "Introducing voice mode in Antigravity, enabled by Gemini Live"
+ },
+ {
+  "id": "s0046",
+  "en": "Lazy loading (default)"
+ },
+ {
+  "id": "s0047",
+  "en": "Make it yours"
+ },
+ {
+  "id": "s0048",
+  "en": "Nick Van der Auwermeulen"
+ },
+ {
+  "id": "s0049",
+  "en": "No. Your current workflows keep working for now. A new workflows system is on the way, along with instructions for moving to it. In the meantime, you can keep using your workflows or migrate them to skills."
+ },
+ {
+  "id": "s0050",
+  "en": "Nov 6, 2026"
+ },
+ {
+  "id": "s0051",
+  "en": "November 6, 2026"
+ },
+ {
+  "id": "s0052",
+  "en": "On-demand invocation"
+ },
+ {
+  "id": "s0053",
+  "en": "Open the Antigravity App 2.12.0 or later."
+ },
+ {
+  "id": "s0054",
+  "en": "Per-tool settings keyed by tool name ("
+ },
+ {
+  "id": "s0055",
+  "en": "Quiet until you need it"
+ },
+ {
+  "id": "s0056",
+  "en": "Read the voice mode docs"
+ },
+ {
+  "id": "s0057",
+  "en": "Schema caching on disk"
+ },
+ {
+  "id": "s0058",
+  "en": "Section titled “Configure eager tools”"
+ },
+ {
+  "id": "s0059",
+  "en": "Section titled “Eager loading”"
+ },
+ {
+  "id": "s0060",
+  "en": "Section titled “Lazy loading (default)”"
+ },
+ {
+  "id": "s0061",
+  "en": "Section titled “Tool loading: lazy vs. eager”"
+ },
+ {
+  "id": "s0062",
+  "en": "Show it, don’t just say it"
+ },
+ {
+  "id": "s0063",
+  "en": "Some of the best engineering happens out loud. You talk a bug through with a teammate, think out loud in front of a whiteboard, or say &quot;wait, try it the…"
+ },
+ {
+  "id": "s0064",
+  "en": "Some of the best engineering happens out loud. You talk a bug through with a teammate, think out loud in front of a whiteboard, or say “wait, try it the other way” halfway through a pairing session. Working with an agent has mostly had a different rhythm: you type a prompt, the agent works, you read what it did, and you type again."
+ },
+ {
+  "id": "s0065",
+  "en": "Some things are better read than heard. Ask the agent to show you a table or draw a diagram, and it adds it to the conversation and walks you through it out loud instead of reading every cell to you. When you do want an answer word for word, just ask."
+ },
+ {
+  "id": "s0066",
+  "en": "Start a new conversation or open an existing one."
+ },
+ {
+  "id": "s0067",
+  "en": "Start the Antigravity CLI in your project."
+ },
+ {
+  "id": "s0068",
+  "en": "Talk it through"
+ },
+ {
+  "id": "s0069",
+  "en": "Talk with the agent out loud in the Google Antigravity App and the Antigravity CLI. With voice mode in Antigravity, enabled by Gemini Live, you can give tasks, steer work while it runs, and answer permission prompts by voice, and hear the agent answer in real time."
+ },
+ {
+  "id": "s0070",
+  "en": "Talk with the agent out loud, and hear it answer in real time. With voice mode in Antigravity, enabled by"
+ },
+ {
+  "id": "s0071",
+  "en": "The Antigravity App provides an automated migration command that discovers your existing workflows and converts them to skill directory bundles."
+ },
+ {
+  "id": "s0072",
+  "en": "The Installed tab of the Customizations page in the Antigravity App, showing the top of the Skills &#x26; Rules list with the All filter button, Built In badges on the agy-customizations and antigravity-guide skills, and the tooltip Included by ~/.gemini/config/skills.json over the Global badge of fix-lint-errors"
+ },
+ {
+  "id": "s0073",
+  "en": "The agent still does the real work in the conversation. It reads your code, edits files, runs commands, and shows you the results, so you can keep your eyes on your code while you listen, and read along whenever you want the details. While you talk, a panel above the message box shows what you’re saying, and then lights up the agent’s reply word by word as it speaks."
+ },
+ {
+  "id": "s0074",
+  "en": "The rest is a command away:"
+ },
+ {
+  "id": "s0075",
+  "en": "The voice picker in the Antigravity App, with an animated voice orb between previous and next arrows, the voice Fola described as Clear and friendly, nine page dots, and a Use Fola button"
+ },
+ {
+  "id": "s0076",
+  "en": "This release fixes several voice mode issues. Voice mode now asks you to sign in again when your sign-in needs an update, and it sees the links and @ mentions in messages you type."
+ },
+ {
+  "id": "s0077",
+  "en": "To eagerly load specific tools from an MCP server, add a"
+ },
+ {
+  "id": "s0078",
+  "en": "To learn more, see the"
+ },
+ {
+  "id": "s0079",
+  "en": "To use voice mode in the Antigravity App, do the following:"
+ },
+ {
+  "id": "s0080",
+  "en": "To use voice mode in the Antigravity CLI, do the following:"
+ },
+ {
+  "id": "s0081",
+  "en": "Today, we’re introducing"
+ },
+ {
+  "id": "s0082",
+  "en": "Tool loading"
+ },
+ {
+  "id": "s0083",
+  "en": "Tool loading: lazy vs. eager"
+ },
+ {
+  "id": "s0084",
+  "en": "View release 2.29.1"
+ },
+ {
+  "id": "s0085",
+  "en": "Voice mode doesn’t replace the conversation; it gives it a voice. In voice mode, the Gemini Live model can reach only the conversation that you started voice mode in, and work on your files, commands, and tools happens in that conversation, under your usual permissions. You can also type a message or attach a screenshot or a log file while you talk. The agent acknowledges it out loud and works on it like a spoken request."
+ },
+ {
+  "id": "s0086",
+  "en": "Voice mode fixes for sign-in, links, and transcripts"
+ },
+ {
+  "id": "s0087",
+  "en": "Voice mode in Antigravity"
+ },
+ {
+  "id": "s0088",
+  "en": "Voice mode in Antigravity - Blog"
+ },
+ {
+  "id": "s0089",
+  "en": "Voice mode in Antigravity is available in the Antigravity App and in the Antigravity CLI version 1.5.0 and later."
+ },
+ {
+  "id": "s0090",
+  "en": "Voice mode in Antigravity | Google Antigravity Blog"
+ },
+ {
+  "id": "s0091",
+  "en": "Voice mode in your terminal"
+ },
+ {
+  "id": "s0092",
+  "en": "Voice mode runs on the"
+ },
+ {
+  "id": "s0093",
+  "en": "Voice mode turns a conversation in the Antigravity App into a spoken, two-way conversation with the agent. Click"
+ },
+ {
+  "id": "s0094",
+  "en": "Voice mode works the same way in the Antigravity CLI. In a conversation, run"
+ },
+ {
+  "id": "s0095",
+  "en": "Voice mode, enabled by Gemini Live, and remote agents, which run conversations in the cloud, are starting to roll out. This release also adds redesigned Home and Automations pages, a native Jupyter notebook viewer, and downloads and browsing history in the built-in browser."
+ },
+ {
+  "id": "s0096",
+  "en": "Voice mode, enabled by Gemini Live, lets you talk to Antigravity and hand requests to the agent by voice. Start it from the button in an empty message box. Voice mode is rolling out gradually, so you may not see it yet."
+ },
+ {
+  "id": "s0097",
+  "en": "What is voice mode in Antigravity?"
+ },
+ {
+  "id": "s0098",
+  "en": "What you can do with voice mode"
+ },
+ {
+  "id": "s0099",
+  "en": "When an enabled tool is configured with"
+ },
+ {
+  "id": "s0100",
+  "en": "When the agent needs your approval for an action, it reads the request out loud with its recommendation and waits for your answer. Say “allow it just this once,” “allow it for this conversation,” or “no, run the tests first,” and the agent confirms with a quick “Done.”"
+ },
+ {
+  "id": "s0101",
+  "en": "When you’re done, say “Bye,” or click"
+ },
+ {
+  "id": "s0102",
+  "en": "Workflows are deprecated, and a new workflows system is on the way. Your\ncurrent workflows keep working for now. To move them to"
+ },
+ {
+  "id": "s0103",
+  "en": "Workflows are deprecated, and a new workflows system is on the way. Your current workflows keep working for now. To move them to Agent skills, follow the…"
+ },
+ {
+  "id": "s0104",
+  "en": "You don’t have to wait for a task to finish to change it. Add a detail, correct course (“just check it, don’t change anything yet”), or ask “What are you doing?” to hear where things stand. Say “stop,” and the agent stops the task that’s running. Say “hold on” when you need a moment to read."
+ },
+ {
+  "id": "s0105",
+  "en": "Your usual"
+ },
+ {
+  "id": "s0106",
+  "en": "and read its replies instead. If you switch to another conversation, voice mode keeps going in a floating dock, so you can keep talking while you look at something else."
+ },
+ {
+  "id": "s0107",
+  "en": "and set"
+ },
+ {
+  "id": "s0108",
+  "en": "are applied, so"
+ },
+ {
+  "id": "s0109",
+  "en": "changes the voice,"
+ },
+ {
+  "id": "s0110",
+  "en": "command is available only in the Antigravity App 2.12.0 and later, not in the Antigravity CLI or the Antigravity IDE. To migrate without the Antigravity App, follow the"
+ },
+ {
+  "id": "s0111",
+  "en": "command, which automates the migration, is available only in the Antigravity\nApp 2.12.0 and later."
+ },
+ {
+  "id": "s0112",
+  "en": "directly in a single turn without reading the schema file from disk or calling"
+ },
+ {
+  "id": "s0113",
+  "en": "directory path in the agent’s system prompt (so you don’t need to know the path for the agent to work) and lists each server’s tool names, grouped under"
+ },
+ {
+  "id": "s0114",
+  "en": "documentation. Let us know on"
+ },
+ {
+  "id": "s0115",
+  "en": "file if the server provides instructions during initialization."
+ },
+ {
+  "id": "s0116",
+  "en": "for each tool you want pre-registered:"
+ },
+ {
+  "id": "s0117",
+  "en": "in the Antigravity App 2.12.0\nor later, or follow the"
+ },
+ {
+  "id": "s0118",
+  "en": "in the Antigravity App and Antigravity IDE, or"
+ },
+ {
+  "id": "s0119",
+  "en": "in the Antigravity CLI), along with an optional"
+ },
+ {
+  "id": "s0120",
+  "en": "in the message box, choose a voice the first time, and start talking. Voice mode continues the conversation that you’re in, so the agent already has the context of everything that came before, including the messages that you typed."
+ },
+ {
+  "id": "s0121",
+  "en": "in the system prompt)."
+ },
+ {
+  "id": "s0122",
+  "en": "lets you interrupt the agent by talking. Working over SSH? Run"
+ },
+ {
+  "id": "s0123",
+  "en": "list, stays hidden."
+ },
+ {
+  "id": "s0124",
+  "en": "manual migration guide"
+ },
+ {
+  "id": "s0125",
+  "en": "map to the server’s entry in"
+ },
+ {
+  "id": "s0126",
+  "en": "model. It hears your voice directly instead of a transcript, so a misheard word in the transcript doesn’t mean that it misunderstood you. It answers out loud in real time, and you can interrupt it at any time just by talking, the same way you’d jump in on a call."
+ },
+ {
+  "id": "s0127",
+  "en": "on Windows and Linux, or mute the agent’s voice with"
+ },
+ {
+  "id": "s0128",
+  "en": "on an empty prompt to hang up when the agent is idle."
+ },
+ {
+  "id": "s0129",
+  "en": "on screen, so the riskiest actions always get a second look. You can still deny them by voice."
+ },
+ {
+  "id": "s0130",
+  "en": "on your own computer and start the CLI with"
+ },
+ {
+  "id": "s0131",
+  "en": "only affects enabled tools; a tool marked"
+ },
+ {
+  "id": "s0132",
+  "en": "remain lazy-loaded by default. Eager vs. lazy loading is evaluated after"
+ },
+ {
+  "id": "s0133",
+  "en": "runs the tool’s calls as background tasks, and"
+ },
+ {
+  "id": "s0134",
+  "en": "runs them in the foreground."
+ },
+ {
+  "id": "s0135",
+  "en": "set, and voice mode uses your computer’s microphone and speaker."
+ },
+ {
+  "id": "s0136",
+  "en": "sets how fast the agent talks, and"
+ },
+ {
+  "id": "s0137",
+  "en": "still apply. Destructive actions, such as deleting files, running commands with elevated privileges, or force-pushing to a Git remote, can’t be approved by voice. For those, you click"
+ },
+ {
+  "id": "s0138",
+  "en": "that is also in"
+ },
+ {
+  "id": "s0139",
+  "en": "to inspect the tool’s parameters and then invokes the tool through the built-in"
+ },
+ {
+  "id": "s0140",
+  "en": "to list the available skills, grouped by where they came from.\nThe list also includes built-in skills that don’t run as slash commands in the\nAntigravity CLI, such as"
+ },
+ {
+  "id": "s0141",
+  "en": "to mute your microphone, and press"
+ },
+ {
+  "id": "s0142",
+  "en": "tool (passing"
+ },
+ {
+  "id": "s0143",
+  "en": "tool loading."
+ },
+ {
+  "id": "s0144",
+  "en": "voice mode in Antigravity"
+ },
+ {
+  "id": "s0145",
+  "en": "what you build when you can just talk it through."
+ }
+]

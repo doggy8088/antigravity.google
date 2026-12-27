@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "AgentConfig preset methods and DebugConfig"
+ },
+ {
+  "id": 2,
+  "en": "Agents in Google Antigravity, powered by Gemini, deliver up to 2.69× speedups on DeepSeek-V4 TPU kernels, find candidate scheduling changes that cut TPU workload interruptions by 55.1% in offline replays of production traces on Google’s Borg cluster scheduler, and achieve a +5.0% speedup on the DPC4 CPU data-prefetcher benchmark, beating the best human (+3.5%) and prior AI (+3.8%) designs in under a quarter of the time and a fifth of the evaluations."
+ },
+ {
+  "id": 3,
+  "en": "Agents in Google Antigravity, powered by Gemini, deliver up to 2.69× speedups on DeepSeek-V4 TPU kernels, find candidate scheduling changes that cut TPU…"
+ },
+ {
+  "id": 4,
+  "en": "Agents limited exclusively to custom Python tools or MCP servers."
+ },
+ {
+  "id": 5,
+  "en": "Agents that can read, write files, and ask questions without executing shell commands."
+ },
+ {
+  "id": 6,
+  "en": "Alias for"
+ },
+ {
+  "id": 7,
+  "en": "All 11 default tools ("
+ },
+ {
+  "id": 8,
+  "en": "All 15"
+ },
+ {
+  "id": 9,
+  "en": "All configuration subclasses ("
+ },
+ {
+  "id": 10,
+  "en": "All five numeric budget limits are evaluated after each invocation; once\ncumulative usage reaches any configured limit, pending tool calls are denied and\nfurther model invocations halt with the corresponding"
+ },
+ {
+  "id": 11,
+  "en": "All parameters on"
+ },
+ {
+  "id": 12,
+  "en": "All primitives below are accessed as"
+ },
+ {
+  "id": 13,
+  "en": "All roles"
+ },
+ {
+  "id": 14,
+  "en": "All spans are emitted under the tracer name"
+ },
+ {
+  "id": 15,
+  "en": "All steps"
+ },
+ {
+  "id": 16,
+  "en": "All updates"
+ },
+ {
+  "id": 17,
+  "en": "Allowed?"
+ },
+ {
+  "id": 18,
+  "en": "Allowlist of declared subagent names this subagent may invoke when nested delegation is enabled (an empty list"
+ },
+ {
+  "id": 19,
+  "en": "Allowlist or denylist server tools"
+ },
+ {
+  "id": 20,
+  "en": "Allows read-only tools ("
+ },
+ {
+  "id": 21,
+  "en": "Alpha ("
+ },
+ {
+  "id": 22,
+  "en": "AlphaEvolve"
+ },
+ {
+  "id": 23,
+  "en": "Alternatively, export environment variables and instantiate"
+ },
+ {
+  "id": 24,
+  "en": "Always proceed (Turbo)"
+ },
+ {
+  "id": 25,
+  "en": "Amdahl’s law"
+ },
+ {
+  "id": 26,
+  "en": "Amount of extended reasoning performed before responding."
+ },
+ {
+  "id": 27,
+  "en": "An abstracted UI"
+ },
+ {
+  "id": 28,
+  "en": "An optimization target:"
+ },
+ {
+  "id": 29,
+  "en": "Analyst"
+ },
+ {
+  "id": 30,
+  "en": "Analyst (read-only):"
+ },
+ {
+  "id": 31,
+  "en": "Analytics query partitioning and cost"
+ },
+ {
+  "id": 32,
+  "en": "Android Studio - IDE extensions"
+ },
+ {
+  "id": 33,
+  "en": "Android Studio - IDE extensions IDE extensions Get started"
+ },
+ {
+  "id": 34,
+  "en": "Android Studio - IDE extensions | Google Antigravity Docs"
+ },
+ {
+  "id": 35,
+  "en": "Antigravity IDE (standalone)"
+ },
+ {
+  "id": 36,
+  "en": "Antigravity IDE extensions documentation"
+ },
+ {
+  "id": 37,
+  "en": "Antigravity IDE extensions in action"
+ },
+ {
+  "id": 38,
+  "en": "Antigravity IDE extensions support the full security, compliance, and governance tiers of the Antigravity platform."
+ },
+ {
+  "id": 39,
+  "en": "Antigravity Remote Agents run your agent sessions and tools in an isolated,\nGoogle-managed cloud environment rather than on your local machine."
+ },
+ {
+  "id": 40,
+  "en": "Antigravity automatically dispatches this agent team, measures your baseline, runs parallel workers with clean-room evaluation, and returns an independently audited diff."
+ },
+ {
+  "id": 41,
+  "en": "Antigravity in enterprise"
+ },
+ {
+  "id": 42,
+  "en": "Antigravity listens for MCP"
+ },
+ {
+  "id": 43,
+  "en": "Antigravity provides multiple ways to work with agents remotely depending on\nwhere your code and tools live:"
+ },
+ {
+  "id": 44,
+  "en": "Antigravity: Download Logs for Support"
+ },
+ {
+  "id": 45,
+  "en": "Any explicit"
+ },
+ {
+  "id": 46,
+  "en": "Any other unhandled exception inside a trigger is logged and stops only that trigger’s task without auto-restarting it and without crashing sibling triggers or the active"
+ },
+ {
+  "id": 47,
+  "en": "Append-Only Eval Ledger"
+ },
+ {
+  "id": 48,
+  "en": "Appends a progress or result line (requires at least 1 value) to the current phase and"
+ },
+ {
+  "id": 49,
+  "en": "Application Default Credentials (ADC),"
+ },
+ {
+  "id": 50,
+  "en": "Application platform infrastructure"
+ },
+ {
+  "id": 51,
+  "en": "Application platforms"
+ },
+ {
+  "id": 52,
+  "en": "Application security engineering"
+ },
+ {
+  "id": 53,
+  "en": "Applied to every"
+ },
+ {
+  "id": 54,
+  "en": "Approves matching calls ("
+ },
+ {
+  "id": 55,
+  "en": "Approving shell commands safely"
+ },
+ {
+  "id": 56,
+  "en": "ArchAgent v2"
+ },
+ {
+  "id": 57,
+  "en": "Architectural design review"
+ },
+ {
+  "id": 58,
+  "en": "Architecture and benchmark synthesis"
+ },
+ {
+  "id": 59,
+  "en": "Architecture and docs"
+ },
+ {
+  "id": 60,
+  "en": "Architecture diagrams and ADR artifacts"
+ },
+ {
+  "id": 61,
+  "en": "Archived Only"
+ },
+ {
+  "id": 62,
+  "en": "Argument dictionary (default)"
+ },
+ {
+  "id": 63,
+  "en": "Artifact-guided refactoring plans"
+ },
+ {
+  "id": 64,
+  "en": "Artifacts and implementation plans"
+ },
+ {
+  "id": 65,
+  "en": "Artifacts and verification"
+ },
+ {
+  "id": 66,
+  "en": "Assessed execution/network tools ("
+ },
+ {
+  "id": 67,
+  "en": "Assessment model ("
+ },
+ {
+  "id": 68,
+  "en": "Associates a model name and modalities with an authentication endpoint."
+ },
+ {
+  "id": 69,
+  "en": "Asynchronous peer-to-peer multi-agent chat using independent agent loops,"
+ },
+ {
+  "id": 70,
+  "en": "Asynchronous tools are awaited directly on the active event loop. When the model issues multiple tool calls in a single step,"
+ },
+ {
+  "id": 71,
+  "en": "Atomically reads"
+ },
+ {
+  "id": 72,
+  "en": "Attach"
+ },
+ {
+  "id": 73,
+  "en": "Attach an HTTP request header to a remote"
+ },
+ {
+  "id": 74,
+  "en": "Attach or remove resources when creating a project in the Antigravity App or on\nthe web, or at any time under"
+ },
+ {
+  "id": 75,
+  "en": "Attach stdio and Streamable HTTP Model Context Protocol servers with tool filtering, eager or lazy loading, and scoped policies."
+ },
+ {
+  "id": 76,
+  "en": "Attached"
+ },
+ {
+  "id": 77,
+  "en": "Attribute or method"
+ },
+ {
+  "id": 78,
+  "en": "Attributes and status"
+ },
+ {
+  "id": 79,
+  "en": "Audit Rejected → back to Sentinel → revoke"
+ },
+ {
+  "id": 80,
+  "en": "Auditing MCP calls"
+ },
+ {
+  "id": 81,
+  "en": "Audits candidate against benchmark gaming"
+ },
+ {
+  "id": 82,
+  "en": "Auth"
+ },
+ {
+  "id": 83,
+  "en": "Authenticate Antigravity App Get started"
+ },
+ {
+  "id": 84,
+  "en": "Authenticate and manage credentials across Antigravity App, Antigravity CLI, IDE extensions, and the Antigravity SDK."
+ },
+ {
+  "id": 85,
+  "en": "Authenticate the Google Antigravity Python SDK with the Gemini Developer API, Gemini Enterprise Agent Platform (Express and Standard ADC), or local models."
+ },
+ {
+  "id": 86,
+  "en": "Authenticate with ADC"
+ },
+ {
+  "id": 87,
+  "en": "Authenticate with Gemini API keys, Gemini Enterprise Express or Standard ADC, custom gateways, or offline local models."
+ },
+ {
+  "id": 88,
+  "en": "Authentication - Antigravity SDK"
+ },
+ {
+  "id": 89,
+  "en": "Authentication - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 90,
+  "en": "Authentication - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 91,
+  "en": "Author and execute code-driven multi-agent workflows with google.antigravity.beta.workflows, @workflows.define, parallel fan-out, sequential pipelines, and agent.beta.run_workflow()."
+ },
+ {
+  "id": 92,
+  "en": "Author custom skills ("
+ },
+ {
+  "id": 93,
+  "en": "Authoring and validation:"
+ },
+ {
+  "id": 94,
+  "en": "Authoring modes"
+ },
+ {
+  "id": 95,
+  "en": "Auto permission preset"
+ },
+ {
+  "id": 96,
+  "en": "Auto-playing pinball machine"
+ },
+ {
+  "id": 97,
+  "en": "Auto-wrapped in one"
+ },
+ {
+  "id": 98,
+  "en": "Automate routine checks with scheduled tasks, simply define a cron schedule and the agents start and run autonomously in the background."
+ },
+ {
+  "id": 99,
+  "en": "Automate setup and store secrets"
+ },
+ {
+  "id": 100,
+  "en": "Automated FinOps and deal modeling"
+ },
+ {
+  "id": 101,
+  "en": "Automated accessibility and token audits"
+ },
+ {
+  "id": 102,
+  "en": "Automated config and query optimization"
+ },
+ {
+  "id": 103,
+  "en": "Automated financial reporting"
+ },
+ {
+  "id": 104,
+  "en": "Automated ledger reconciliation"
+ },
+ {
+  "id": 105,
+  "en": "Automated presubmit verification"
+ },
+ {
+  "id": 106,
+  "en": "Automated safety assessment ("
+ },
+ {
+  "id": 107,
+  "en": "Automated safety assessment (policy.auto)"
+ },
+ {
+  "id": 108,
+  "en": "Automated scheduled task and skills"
+ },
+ {
+  "id": 109,
+  "en": "Automated technical scoping"
+ },
+ {
+  "id": 110,
+  "en": "Automated testing and QA verification"
+ },
+ {
+  "id": 111,
+  "en": "Automated testing, mocking, and"
+ },
+ {
+  "id": 112,
+  "en": "Automated testing, mocking, and QA verification"
+ },
+ {
+  "id": 113,
+  "en": "Automatic lightweight preset and compaction"
+ },
+ {
+  "id": 114,
+  "en": "Automatic with"
+ },
+ {
+  "id": 115,
+  "en": "Automatically retries transient HTTP"
+ },
+ {
+  "id": 116,
+  "en": "Automations and Swarm"
+ },
+ {
+  "id": 117,
+  "en": "Autonomous Python docstring auditor that disables"
+ },
+ {
+  "id": 118,
+  "en": "Autonomous codebase optimization with Antigravity and Gemini"
+ },
+ {
+  "id": 119,
+  "en": "Autonomous codebase optimization with Antigravity and Gemini - Blog"
+ },
+ {
+  "id": 120,
+  "en": "Autonomous codebase optimization with Antigravity and Gemini | Google Antigravity Blog"
+ },
+ {
+  "id": 121,
+  "en": "Autonomous documentation maintenance agent that reads source files and restricts writes to"
+ },
+ {
+  "id": 122,
+  "en": "Autonomous optimization in real engineering environments therefore requires more than a better search loop over code. The system itself must discover"
+ },
+ {
+  "id": 123,
+  "en": "Available permission presets:"
+ },
+ {
+  "id": 124,
+  "en": "Avoid mixing endpoints accidentally"
+ },
+ {
+  "id": 125,
+  "en": "BI dashboard and SQL consolidation"
+ },
+ {
+  "id": 126,
+  "en": "Backend and full-stack"
+ },
+ {
+  "id": 127,
+  "en": "Backend model API quota was exhausted during the turn (raises"
+ },
+ {
+  "id": 128,
+  "en": "Background async triggers (such as"
+ },
+ {
+  "id": 129,
+  "en": "Background triggers"
+ },
+ {
+  "id": 130,
+  "en": "Backlog triage and commit verification"
+ },
+ {
+  "id": 131,
+  "en": "Backlog triage and verification"
+ },
+ {
+  "id": 132,
+  "en": "Balanced latency and depth for everyday coding tasks."
+ },
+ {
+  "id": 133,
+  "en": "Base class"
+ },
+ {
+  "id": 134,
+  "en": "Be at least"
+ },
+ {
+  "id": 135,
+  "en": "Be deliberate with subprocess environments"
+ },
+ {
+  "id": 136,
+  "en": "Because"
+ },
+ {
+  "id": 137,
+  "en": "Because both methods return decoded Python data (a"
+ },
+ {
+  "id": 138,
+  "en": "Because execution happens in the cloud, Remote Agents keep working on\nlong-running tasks even when you close your browser, put your laptop to sleep,\nor switch between desktop and mobile devices."
+ },
+ {
+  "id": 139,
+  "en": "Because specific rules outrank server-prefix rules,"
+ },
+ {
+  "id": 140,
+  "en": "Because synchronous tools run in worker threads and batched tool calls run concurrently, use"
+ },
+ {
+  "id": 141,
+  "en": "Before"
+ },
+ {
+  "id": 142,
+  "en": "Before a built-in, custom, MCP, or subagent tool call executes (runs prior to declarative"
+ },
+ {
+  "id": 143,
+  "en": "Before an SDK user turn begins. First"
+ },
+ {
+  "id": 144,
+  "en": "Benchmark preset ("
+ },
+ {
+  "id": 145,
+  "en": "BertiGO"
+ },
+ {
+  "id": 146,
+  "en": "Best fit"
+ },
+ {
+  "id": 147,
+  "en": "Beta"
+ },
+ {
+  "id": 148,
+  "en": "Beta API"
+ },
+ {
+  "id": 149,
+  "en": "Beta namespace and workflows ("
+ },
+ {
+  "id": 150,
+  "en": "Beta namespace and workflows (google.antigravity.beta)"
+ },
+ {
+  "id": 151,
+  "en": "Beyond TPU kernels, we tested the same codebase optimization workflow on"
+ },
+ {
+  "id": 152,
+  "en": "Billing and payments infrastructure"
+ },
+ {
+  "id": 153,
+  "en": "Billing metric verification"
+ },
+ {
+  "id": 154,
+  "en": "Block"
+ },
+ {
+  "id": 155,
+  "en": "Block BypassSandbox when using policy.allow_all()"
+ },
+ {
+  "id": 156,
+  "en": "Blocks matching calls ("
+ },
+ {
+  "id": 157,
+  "en": "Blocks until the active turn completes and the session becomes idle."
+ },
+ {
+  "id": 158,
+  "en": "Borg"
+ },
+ {
+  "id": 159,
+  "en": "Both MCP configuration classes are exported from"
+ },
+ {
+  "id": 160,
+  "en": "Both regular functions and"
+ },
+ {
+  "id": 161,
+  "en": "Bottom-up agent orchestration"
+ },
+ {
+  "id": 162,
+  "en": "Bottom-up target and yardstick co-discovery across isolated branches, coordinated by an orchestrator and verified through a clean-room trust boundary"
+ },
+ {
+  "id": 163,
+  "en": "Boundary types ("
+ },
+ {
+  "id": 164,
+  "en": "Boundary types (google.antigravity.types)"
+ },
+ {
+  "id": 165,
+  "en": "Branch 1"
+ },
+ {
+  "id": 166,
+  "en": "Branched"
+ },
+ {
+  "id": 167,
+  "en": "Branches 2…N"
+ },
+ {
+  "id": 168,
+  "en": "Brief"
+ },
+ {
+  "id": 169,
+  "en": "Browse and manage plugins in the app"
+ },
+ {
+  "id": 170,
+  "en": "Browse and run every official getting-started and deep-dive Python example script from the google-antigravity SDK repository, and install the agent skill."
+ },
+ {
+  "id": 171,
+  "en": "Browse supported Marketplace plugins—including"
+ },
+ {
+  "id": 172,
+  "en": "Browser inspection and UI prototyping"
+ },
+ {
+  "id": 173,
+  "en": "Browser overview - IDE extensions"
+ },
+ {
+  "id": 174,
+  "en": "Browser overview - IDE extensions IDE extensions Features"
+ },
+ {
+  "id": 175,
+  "en": "Browser overview | Google Antigravity Docs"
+ },
+ {
+  "id": 176,
+  "en": "Browser recordings - IDE extensions"
+ },
+ {
+  "id": 177,
+  "en": "Browser recordings - IDE extensions IDE extensions Features"
+ },
+ {
+  "id": 178,
+  "en": "Browser-in-the-loop QA"
+ },
+ {
+  "id": 179,
+  "en": "Browser-in-the-loop QA automation"
+ },
+ {
+  "id": 180,
+  "en": "Browser-in-the-loop UI verification"
+ },
+ {
+  "id": 181,
+  "en": "Browser-verified interactive demos"
+ },
+ {
+  "id": 182,
+  "en": "Budget exhaustion ("
+ },
+ {
+  "id": 183,
+  "en": "Buffered streaming cursors plus"
+ },
+ {
+  "id": 184,
+  "en": "Build autonomous Python agents with the Google Antigravity SDK, including local runtime orchestration, safety policies, tools, MCP, and subagents."
+ },
+ {
+  "id": 185,
+  "en": "Build custom Python agents and hooks"
+ },
+ {
+  "id": 186,
+  "en": "Build with Google Antigravity App Get started"
+ },
+ {
+  "id": 187,
+  "en": "Builder"
+ },
+ {
+  "id": 188,
+  "en": "Builders"
+ },
+ {
+  "id": 189,
+  "en": "Building on recent progress in AI-driven hardware design, we applied the same approach to CPU data-prefetcher design under the"
+ },
+ {
+  "id": 190,
+  "en": "Built for individual developers to enterprise"
+ },
+ {
+  "id": 191,
+  "en": "Built-in policy presets"
+ },
+ {
+  "id": 192,
+  "en": "Built-in tool selection,"
+ },
+ {
+  "id": 193,
+  "en": "Built-in tool, behavior, delegation, and shell settings. When"
+ },
+ {
+  "id": 194,
+  "en": "Business and operations"
+ },
+ {
+  "id": 195,
+  "en": "Business, GTM, and operations"
+ },
+ {
+  "id": 196,
+  "en": "By default ("
+ },
+ {
+  "id": 197,
+  "en": "By default, all tools advertised by an MCP server are exposed to the agent. To trim context overhead or remove destructive operations before the model ever sees them, set either"
+ },
+ {
+  "id": 198,
+  "en": "By default, when"
+ },
+ {
+  "id": 199,
+  "en": "CLEAN-ROOM TRUST BOUNDARY"
+ },
+ {
+  "id": 200,
+  "en": "CLI AI credits - Antigravity CLI Antigravity CLI Get started"
+ },
+ {
+  "id": 201,
+  "en": "CLI settings and tips - Antigravity CLI Antigravity CLI Get started"
+ },
+ {
+  "id": 202,
+  "en": "CLI troubleshooting - Antigravity CLI Antigravity CLI Get started"
+ },
+ {
+  "id": 203,
+  "en": "CLI:"
+ },
+ {
+  "id": 204,
+  "en": "CPU architecture design:"
+ },
+ {
+  "id": 205,
+  "en": "CPU design optimization results"
+ },
+ {
+  "id": 206,
+  "en": "Call"
+ },
+ {
+  "id": 207,
+  "en": "Call and token budget caps ("
+ },
+ {
+  "id": 208,
+  "en": "Call-graph analysis and cleanup"
+ },
+ {
+  "id": 209,
+  "en": "Calling"
+ },
+ {
+  "id": 210,
+  "en": "Calls"
+ },
+ {
+  "id": 211,
+  "en": "Cancel in-flight turns"
+ },
+ {
+  "id": 212,
+  "en": "Cancels the turn currently in progress."
+ },
+ {
+  "id": 213,
+  "en": "Candidate edit"
+ },
+ {
+  "id": 214,
+  "en": "Cap the estimated token size of individual tool responses with"
+ },
+ {
+  "id": 215,
+  "en": "Capabilities and"
+ },
+ {
+  "id": 216,
+  "en": "Capabilities and BuiltinTools"
+ },
+ {
+  "id": 217,
+  "en": "Capabilities, skills, and context"
+ },
+ {
+  "id": 218,
+  "en": "Capacity and quota analysis"
+ },
+ {
+  "id": 219,
+  "en": "Capital modeling dashboard optimization"
+ },
+ {
+  "id": 220,
+  "en": "Capping"
+ },
+ {
+  "id": 221,
+  "en": "Carbon"
+ },
+ {
+  "id": 222,
+  "en": "Catalog of runnable getting-started scripts and deep-dive applications in the official Python SDK repository."
+ },
+ {
+  "id": 223,
+  "en": "Catching SDK exceptions and cancellation"
+ },
+ {
+  "id": 224,
+  "en": "Chat Header Menu: Fixed the chat header showing extra source control controls and missing"
+ },
+ {
+  "id": 225,
+  "en": "Chat Input Formatting: Fixed an issue where pasting multiline text into the chat prompt stripped line breaks."
+ },
+ {
+  "id": 226,
+  "en": "Chat Link Detection: Added automatic linking of URLs typed or pasted into the chat input and shown in sent messages."
+ },
+ {
+  "id": 227,
+  "en": "ChatResponse and stream chunks (google.antigravity.types)"
+ },
+ {
+  "id": 228,
+  "en": "Cheap Yardstick"
+ },
+ {
+  "id": 229,
+  "en": "Checks"
+ },
+ {
+  "id": 230,
+  "en": "Choose a BudgetScope for resumed sessions"
+ },
+ {
+  "id": 231,
+  "en": "Choose a model Antigravity App Get started"
+ },
+ {
+  "id": 232,
+  "en": "Choose a multi-agent pattern"
+ },
+ {
+  "id": 233,
+  "en": "Choose a system instructions format"
+ },
+ {
+  "id": 234,
+  "en": "Choose where to open prompt"
+ },
+ {
+  "id": 235,
+  "en": "Choose your Antigravity Antigravity App Get started"
+ },
+ {
+  "id": 236,
+  "en": "Chunk and telemetry models:"
+ },
+ {
+  "id": 237,
+  "en": "Class"
+ },
+ {
+  "id": 238,
+  "en": "Class subclasses ("
+ },
+ {
+  "id": 239,
+  "en": "Classmethod async context manager that enters"
+ },
+ {
+  "id": 240,
+  "en": "Classmethod sets:"
+ },
+ {
+  "id": 241,
+  "en": "Clean-Room True Evaluation"
+ },
+ {
+  "id": 242,
+  "en": "Clears in-memory step history, turn indices, and compaction indices without closing the session."
+ },
+ {
+  "id": 243,
+  "en": "Clears recorded steps, turn indices, compaction indices, and cached turn output to reclaim memory without closing the session."
+ },
+ {
+  "id": 244,
+  "en": "Climbs fast inner loop (seconds / edit)"
+ },
+ {
+  "id": 245,
+  "en": "Clone from Remote"
+ },
+ {
+  "id": 246,
+  "en": "Clone from This Computer"
+ },
+ {
+  "id": 247,
+  "en": "Closes the underlying connection transport and releases background resources."
+ },
+ {
+  "id": 248,
+  "en": "Closing the loop on tail latency"
+ },
+ {
+  "id": 249,
+  "en": "Cloud Gemini API and Gemini Enterprise (formerly Vertex AI) configuration ("
+ },
+ {
+  "id": 250,
+  "en": "Cloud IDE code view"
+ },
+ {
+  "id": 251,
+  "en": "Cloud data center infrastructure"
+ },
+ {
+  "id": 252,
+  "en": "Cloud data infrastructure"
+ },
+ {
+  "id": 253,
+  "en": "Cloud financial services"
+ },
+ {
+  "id": 254,
+  "en": "Cloud infrastructure"
+ },
+ {
+  "id": 255,
+  "en": "Cloud infrastructure and analytics"
+ },
+ {
+  "id": 256,
+  "en": "Cloud platform reliability"
+ },
+ {
+  "id": 257,
+  "en": "Cluster placement infrastructure"
+ },
+ {
+  "id": 258,
+  "en": "Cluster scheduling infrastructure"
+ },
+ {
+  "id": 259,
+  "en": "Co-Discover Target"
+ },
+ {
+  "id": 260,
+  "en": "Co-discovering targets and yardsticks"
+ },
+ {
+  "id": 261,
+  "en": "Co-discovers target"
+ },
+ {
+  "id": 262,
+  "en": "Code Copy Formatting: Fixed blank lines being dropped when copying from code blocks and raw Markdown views."
+ },
+ {
+  "id": 263,
+  "en": "Code-backed numerical verification"
+ },
+ {
+  "id": 264,
+  "en": "Codebase Optimization in Teamwork: Agent Orchestration Overview"
+ },
+ {
+  "id": 265,
+  "en": "Codebase navigation and onboarding"
+ },
+ {
+  "id": 266,
+  "en": "Codebase-grounded design docs"
+ },
+ {
+  "id": 267,
+  "en": "Codex"
+ },
+ {
+  "id": 268,
+  "en": "Cohort aggregation and policy simulation"
+ },
+ {
+  "id": 269,
+  "en": "Collaborative artifact steering"
+ },
+ {
+  "id": 270,
+  "en": "Collaborative campaign artifacts"
+ },
+ {
+  "id": 271,
+  "en": "Collaborative execution. Directs the agent to surface plans, check assumptions, and work with a user across turns; enables planning mode and built-in slash commands."
+ },
+ {
+  "id": 272,
+  "en": "Collaborative steering"
+ },
+ {
+  "id": 273,
+  "en": "Collaborative whiteboard app"
+ },
+ {
+  "id": 274,
+  "en": "Combine"
+ },
+ {
+  "id": 275,
+  "en": "Combine with streaming and multimodal inputs"
+ },
+ {
+  "id": 276,
+  "en": "Combined retry configuration."
+ },
+ {
+  "id": 277,
+  "en": "Combiner Worker"
+ },
+ {
+  "id": 278,
+  "en": "Command execution"
+ },
+ {
+  "id": 279,
+  "en": "Command-line arguments passed to"
+ },
+ {
+  "id": 280,
+  "en": "Commerce and platform engineering"
+ },
+ {
+  "id": 281,
+  "en": "Commerce and support systems"
+ },
+ {
+  "id": 282,
+  "en": "Commercial operations infrastructure"
+ },
+ {
+  "id": 283,
+  "en": "Commercial recommendation systems"
+ },
+ {
+  "id": 284,
+  "en": "Commercial sales operations"
+ },
+ {
+  "id": 285,
+  "en": "Commercial strategy and econometrics"
+ },
+ {
+  "id": 286,
+  "en": "Commissioning checklist standardization"
+ },
+ {
+  "id": 287,
+  "en": "Common fields ("
+ },
+ {
+  "id": 288,
+  "en": "Common fields (AgentConfig and local configs)"
+ },
+ {
+  "id": 289,
+  "en": "Common hook patterns"
+ },
+ {
+  "id": 290,
+  "en": "Compact prompt profile for small-context and on-device models. Filters default instructions down to core identity, guidelines, and communication style."
+ },
+ {
+  "id": 291,
+  "en": "Compaction"
+ },
+ {
+  "id": 292,
+  "en": "Compare authentication paths"
+ },
+ {
+  "id": 293,
+  "en": "Compiled with"
+ },
+ {
+  "id": 294,
+  "en": "Composing"
+ },
+ {
+  "id": 295,
+  "en": "Compute queue priority and rate-limit fallback tier."
+ },
+ {
+  "id": 296,
+  "en": "Concepts and guides"
+ },
+ {
+  "id": 297,
+  "en": "Concise description telling the delegating agent when to invoke this subagent."
+ },
+ {
+  "id": 298,
+  "en": "Conclude a turn and return validated output when"
+ },
+ {
+  "id": 299,
+  "en": "Conditional checks on arguments, interactive confirmation, or returning targeted denial reasons."
+ },
+ {
+  "id": 300,
+  "en": "Conditional predicates with"
+ },
+ {
+  "id": 301,
+  "en": "Conditional predicates with when"
+ },
+ {
+  "id": 302,
+  "en": "Config or endpoint"
+ },
+ {
+  "id": 303,
+  "en": "Configuration for external OpenAI-compatible servers such as Ollama, LM Studio, or vLLM ("
+ },
+ {
+  "id": 304,
+  "en": "Configuration reference"
+ },
+ {
+  "id": 305,
+  "en": "Configure"
+ },
+ {
+  "id": 306,
+  "en": "Configure Gemini API keys, Gemini Enterprise Express and Standard modes, or offline execution."
+ },
+ {
+  "id": 307,
+  "en": "Configure ModelTarget routing, ThinkingLevel, ServiceTier, retries, .lightweight() and .eval() presets, and LocalAgentConfig."
+ },
+ {
+  "id": 308,
+  "en": "Configure authentication"
+ },
+ {
+  "id": 309,
+  "en": "Configure authentication before starting an agent (see"
+ },
+ {
+  "id": 310,
+  "en": "Configure built-in capabilities"
+ },
+ {
+  "id": 311,
+  "en": "Configure built-in tools, register typed custom Python tools with stateful ToolContext, and load filesystem or in-memory Agent Skills in the Antigravity SDK."
+ },
+ {
+  "id": 312,
+  "en": "Configure context compaction"
+ },
+ {
+  "id": 313,
+  "en": "Configure credentials globally under"
+ },
+ {
+  "id": 314,
+  "en": "Configure default and multi-model routing, Gemini thinking levels and service tiers, retry policies, fluent presets, and LocalAgentConfig options."
+ },
+ {
+  "id": 315,
+  "en": "Configure how an Antigravity SDK agent behaves by customizing its"
+ },
+ {
+  "id": 316,
+  "en": "Configure shell execution ("
+ },
+ {
+  "id": 317,
+  "en": "Configure shell execution (RunCommandConfig)"
+ },
+ {
+  "id": 318,
+  "en": "Configure which built-in system and web tools your agent can see, register synchronous or asynchronous Python functions as custom tools, and attach reusable Agent Skills from"
+ },
+ {
+  "id": 319,
+  "en": "Configure which models power your agent, tune reasoning effort, service tier,\noutput token limits, and retries, and customize runtime behavior through"
+ },
+ {
+  "id": 320,
+  "en": "Configure with Python arguments or environment variables"
+ },
+ {
+  "id": 321,
+  "en": "Configure workspaces, environment, and default safety"
+ },
+ {
+  "id": 322,
+  "en": "Configured"
+ },
+ {
+  "id": 323,
+  "en": "Configures client-side SDK logging ("
+ },
+ {
+  "id": 324,
+  "en": "Configures the target model ("
+ },
+ {
+  "id": 325,
+  "en": "Configuring"
+ },
+ {
+  "id": 326,
+  "en": "Configuring an OpenTelemetry"
+ },
+ {
+  "id": 327,
+  "en": "Configuring sliding-window trajectory compaction thresholds with"
+ },
+ {
+  "id": 328,
+  "en": "Confining"
+ },
+ {
+  "id": 329,
+  "en": "Confirm milestone"
+ },
+ {
+  "id": 330,
+  "en": "Confirm or Reject"
+ },
+ {
+  "id": 331,
+  "en": "Confirmed Gain"
+ },
+ {
+  "id": 332,
+  "en": "Confirmed grades, fidelity verdicts"
+ },
+ {
+  "id": 333,
+  "en": "Connect MCP servers"
+ },
+ {
+  "id": 334,
+  "en": "Connect built-in and custom Python tools, reusable skills, MCP servers,\nspecialized subagents, multi-agent workflows, and event-driven hooks."
+ },
+ {
+  "id": 335,
+  "en": "Connect external"
+ },
+ {
+  "id": 336,
+  "en": "Connect local stdio and remote Streamable HTTP Model Context Protocol (MCP) servers, filter tools, tune payload limits, and enforce MCP safety policies in the Antigravity SDK."
+ },
+ {
+  "id": 337,
+  "en": "Connect repos and files"
+ },
+ {
+  "id": 338,
+  "en": "Connecting local stdio and Streamable HTTP MCP servers ("
+ },
+ {
+  "id": 339,
+  "en": "Connects to Gemini Enterprise Agent Platform using"
+ },
+ {
+  "id": 340,
+  "en": "Consolidated index of top-level and submodule exports, classes, functions, enums, exceptions, and environment variables."
+ },
+ {
+  "id": 341,
+  "en": "Constant"
+ },
+ {
+  "id": 342,
+  "en": "Constrain final responses with Pydantic models or JSON Schema through response_schema and retrieve validated payloads."
+ },
+ {
+  "id": 343,
+  "en": "Construct"
+ },
+ {
+  "id": 344,
+  "en": "Consume"
+ },
+ {
+  "id": 345,
+  "en": "Consume ChatResponse streams"
+ },
+ {
+  "id": 346,
+  "en": "Consume multiple cursors concurrently"
+ },
+ {
+  "id": 347,
+  "en": "Consumer and mapping applications"
+ },
+ {
+  "id": 348,
+  "en": "Consumer vs. enterprise"
+ },
+ {
+  "id": 349,
+  "en": "Contact sales"
+ },
+ {
+  "id": 350,
+  "en": "Contain only ASCII letters, digits, and hyphens ("
+ }
+]

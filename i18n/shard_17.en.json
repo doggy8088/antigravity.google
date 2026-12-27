@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "new_02_0000",
+  "en": ": Include YAML frontmatter with a"
+ },
+ {
+  "id": "new_02_0001",
+  "en": ": Include a"
+ },
+ {
+  "id": "new_02_0002",
+  "en": ": Inspect the files that the agent modified in the conversation."
+ },
+ {
+  "id": "new_02_0003",
+  "en": ": Installed in"
+ },
+ {
+  "id": "new_02_0004",
+  "en": ": Learn how subagents run and how to\nmonitor them."
+ },
+ {
+  "id": "new_02_0005",
+  "en": ": Learn how the agent shares plans, diffs, and\nother deliverables for you to review."
+ },
+ {
+  "id": "new_02_0006",
+  "en": ": Learn how to\nreview, comment on, and approve plan artifacts."
+ },
+ {
+  "id": "new_02_0007",
+  "en": ": Learn how to configure, use, and manage\ninstalled plugins across the Antigravity App, Antigravity CLI, and Antigravity\nIDE."
+ },
+ {
+  "id": "new_02_0008",
+  "en": ": Learn how to install, configure, and use\nplugins across the Antigravity App, Antigravity CLI, and Antigravity IDE."
+ },
+ {
+  "id": "new_02_0009",
+  "en": ": Licenses are assigned by your organization’s Google Cloud administrator. If the License Selector is empty, contact your administrator to ensure your account has been granted access to a Gemini Enterprise Standard or Plus license and that"
+ },
+ {
+  "id": "new_02_0010",
+  "en": ": List all available agents (including plugin\nagents) and launch a session with a specific agent:"
+ },
+ {
+  "id": "new_02_0011",
+  "en": ": Loaded automatically as an"
+ },
+ {
+  "id": "new_02_0012",
+  "en": ": Matches absolute paths or paths relative to project workspace roots. Grants recursive read access to all contained files and folders. Using"
+ },
+ {
+  "id": "new_02_0013",
+  "en": ": Matches absolute paths or paths relative to workspace roots. Grants recursive read access to all contained files and folders."
+ },
+ {
+  "id": "new_02_0014",
+  "en": ": Matches by exact word or token prefix literally by default. To match by regular expression, start the target with the"
+ },
+ {
+  "id": "new_02_0015",
+  "en": ": Matches command prefixes word-by-word literally by default (or with"
+ },
+ {
+  "id": "new_02_0016",
+  "en": ": Matches command prefixes word-by-word literally by default. If you want to use a regular expression, add the"
+ },
+ {
+  "id": "new_02_0017",
+  "en": ": Matches exact MCP tools or all tools on a specified server (applies equally to local and remote MCP servers). Using"
+ },
+ {
+  "id": "new_02_0018",
+  "en": ": Matches exact MCP tools or all tools on a specified server (applies to local and remote MCP servers)."
+ },
+ {
+  "id": "new_02_0019",
+  "en": ": Matches hostnames and subdomains (for example,"
+ },
+ {
+  "id": "new_02_0020",
+  "en": ": Migrate existing\nextensions from"
+ },
+ {
+  "id": "new_02_0021",
+  "en": ": Move the cursor to the line you want to comment on."
+ },
+ {
+  "id": "new_02_0022",
+  "en": ": Network connectivity can be independently controlled. Use\nthe “Sandbox Allow Network” toggle in Antigravity user settings to allow or\ndeny network access while maintaining file system restrictions."
+ },
+ {
+  "id": "new_02_0023",
+  "en": ": On every turn, the agent sees a list of available skills with\ntheir names and descriptions."
+ },
+ {
+  "id": "new_02_0024",
+  "en": ": Once signed in to"
+ },
+ {
+  "id": "new_02_0025",
+  "en": ": Open"
+ },
+ {
+  "id": "new_02_0026",
+  "en": ": Organize folders, settings, and conversations\ninto projects."
+ },
+ {
+  "id": "new_02_0027",
+  "en": ": Override the global preset under"
+ },
+ {
+  "id": "new_02_0028",
+  "en": ": Prepends"
+ },
+ {
+  "id": "new_02_0029",
+  "en": ": Preserved literal metadata fields ("
+ },
+ {
+  "id": "new_02_0030",
+  "en": ": Prevented"
+ },
+ {
+  "id": "new_02_0031",
+  "en": ": Prompts before all non-read tool calls (overrides"
+ },
+ {
+  "id": "new_02_0032",
+  "en": ": Prompts before every tool action, including file reads, even when\nan allow rule matches (overrides"
+ },
+ {
+  "id": "new_02_0033",
+  "en": ": Quick reference for slash commands, keybindings, and configuration keys."
+ },
+ {
+  "id": "new_02_0034",
+  "en": ": Quits the CLI so you can edit the file."
+ },
+ {
+  "id": "new_02_0035",
+  "en": ": Rather than converting sparse graphs to CSR on the host, the Teamwork-authored kernel streams raw Coordinate (COO) ("
+ },
+ {
+  "id": "new_02_0036",
+  "en": ": Reference helper scripts and docs bundled within that\nsame skill folder using paths relative to the skill directory (such as"
+ },
+ {
+  "id": "new_02_0037",
+  "en": ": Replace\ndeprecated workflows with skills."
+ },
+ {
+  "id": "new_02_0038",
+  "en": ": Requests to run outside the sandbox always pause for your approval, unless the command is already covered by a"
+ },
+ {
+  "id": "new_02_0039",
+  "en": ": Restricts agent shell commands to an OS-level container boundary ("
+ },
+ {
+  "id": "new_02_0040",
+  "en": ": Review all changes made on the current branch."
+ },
+ {
+  "id": "new_02_0041",
+  "en": ": Review and comment on plans, walkthroughs, and\nother deliverables from the agent."
+ },
+ {
+  "id": "new_02_0042",
+  "en": ": Review changes, turns, and\ncommits in the Antigravity CLI."
+ },
+ {
+  "id": "new_02_0043",
+  "en": ": Route"
+ },
+ {
+  "id": "new_02_0044",
+  "en": ": Run a long task autonomously\nonce you’ve agreed on the design."
+ },
+ {
+  "id": "new_02_0045",
+  "en": ": Run an automation right away with"
+ },
+ {
+  "id": "new_02_0046",
+  "en": ": Run scripts at points in the agent loop."
+ },
+ {
+  "id": "new_02_0047",
+  "en": ": Runs all tools without prompting (overrides"
+ },
+ {
+  "id": "new_02_0048",
+  "en": ": Runs commands inside the sandbox by default and automatically checks commands that need to run outside the sandbox so safe, reversible commands proceed without prompting."
+ },
+ {
+  "id": "new_02_0049",
+  "en": ": Runs start close to their scheduled time rather than on the exact minute. Antigravity spreads them out by up to 10% of the interval, and by no more than 15 minutes."
+ },
+ {
+  "id": "new_02_0050",
+  "en": ": Runs terminal commands without prompting when Sandbox\nMode is on and the command runs inside the terminal sandbox; otherwise\nprompts for review."
+ },
+ {
+  "id": "new_02_0051",
+  "en": ": Runs terminal commands, web requests, and MCP tools\nwithout prompting, except actions that match an ask or deny rule (highest\nrisk, use with caution; overrides"
+ },
+ {
+  "id": "new_02_0052",
+  "en": ": Saved by the"
+ },
+ {
+  "id": "new_02_0053",
+  "en": ": Scoped to a single project and committed to version\ncontrol to share across your engineering team. Antigravity also reads"
+ },
+ {
+  "id": "new_02_0054",
+  "en": ": Search\nyour workspace code from the Antigravity CLI."
+ },
+ {
+  "id": "new_02_0055",
+  "en": ": See how skills extend the agent and how to\ninvoke them."
+ },
+ {
+  "id": "new_02_0056",
+  "en": ": Select text and click"
+ },
+ {
+  "id": "new_02_0057",
+  "en": ": Selects the visual theme:"
+ },
+ {
+  "id": "new_02_0058",
+  "en": ": Serialized custom tool JSON responses without ASCII escaping ("
+ },
+ {
+  "id": "new_02_0059",
+  "en": ": Set persistent instructions, coding standards, and architectural constraints that apply to every conversation."
+ },
+ {
+  "id": "new_02_0060",
+  "en": ": Set rule triggers, file includes, and size limits."
+ },
+ {
+  "id": "new_02_0061",
+  "en": ": Settings are scoped, allowing you to have different security settings per project. This means you can have a more permissive setting for a trusted project and a more restrictive security setting for an untrusted folder. For the available presets, refer to"
+ },
+ {
+  "id": "new_02_0062",
+  "en": ": Shows active subagents and\nbackground tasks below the prompt box. On by default; turning it off saves"
+ },
+ {
+  "id": "new_02_0063",
+  "en": ": Shows every tool call, command, and thought in full."
+ },
+ {
+  "id": "new_02_0064",
+  "en": ": Shows only the agent’s responses and collapses tool activity into a\ntoken usage summary."
+ },
+ {
+  "id": "new_02_0065",
+  "en": ": Stage, unstage, or discard unstaged changes per file."
+ },
+ {
+  "id": "new_02_0066",
+  "en": ": Start long-running agent work on your workstation, and then monitor it or approve actions from a phone or laptop."
+ },
+ {
+  "id": "new_02_0067",
+  "en": ": Start the CLI with the"
+ },
+ {
+  "id": "new_02_0068",
+  "en": ": Start typing to instantly filter conversations by their title, the first line of the first prompt, or conversation ID."
+ },
+ {
+  "id": "new_02_0069",
+  "en": ": Starts the session without changing\nthe file. For an invalid value, the CLI uses the default for that key and\napplies the rest of your settings, and the next time it saves a setting, it\ndrops the invalid value. If the file isn’t valid JSON, the CLI uses all\ndefaults and doesn’t save any setting changes until you fix the file."
+ },
+ {
+  "id": "new_02_0070",
+  "en": ": Stripped injected"
+ },
+ {
+  "id": "new_02_0071",
+  "en": ": Such commands prompt for your approval unless already allowed or denied by a"
+ },
+ {
+  "id": "new_02_0072",
+  "en": ": Terminal commands run inside the native OS terminal sandbox ("
+ },
+ {
+  "id": "new_02_0073",
+  "en": ": The agent asks before it reads or edits files outside your workspace folders. To treat those files like workspace files, turn on"
+ },
+ {
+  "id": "new_02_0074",
+  "en": ": The built-in browser keeps its own cookies and sign-ins, separate from your Chrome profile."
+ },
+ {
+  "id": "new_02_0075",
+  "en": ": The chip shows the artifact name and the start of the selected\ntext. The agent receives the selected text."
+ },
+ {
+  "id": "new_02_0076",
+  "en": ": The chip shows the file name and line range, such as"
+ },
+ {
+  "id": "new_02_0077",
+  "en": ": The default"
+ },
+ {
+  "id": "new_02_0078",
+  "en": ": The external editor the CLI opens for artifacts and\nfiles, and for composing prompts ("
+ },
+ {
+  "id": "new_02_0079",
+  "en": ": These requests always require your approval unless the command matches a"
+ },
+ {
+  "id": "new_02_0080",
+  "en": ": To give a subagent new instructions without going through the parent agent, open its conversation and type in its message box. Refer to"
+ },
+ {
+  "id": "new_02_0081",
+  "en": ": To maximize vector unit throughput on TPU v6e, the kernel reshapes 2D node features into hardware-aligned (8, 128) 3D vector register tiles and uses 4-way loop unrolling with software store-to-load register forwarding to avoid VMEM pipeline stalls on duplicate destination nodes."
+ },
+ {
+  "id": "new_02_0082",
+  "en": ": Toggles the display of helpful usage tips while\nthe agent is generating responses. On by default."
+ },
+ {
+  "id": "new_02_0083",
+  "en": ": Turn your custom title on or off."
+ },
+ {
+  "id": "new_02_0084",
+  "en": ": Type in the address bar. For local servers that don’t use HTTPS, include"
+ },
+ {
+  "id": "new_02_0085",
+  "en": ": Use the interactive"
+ },
+ {
+  "id": "new_02_0086",
+  "en": ": Use the toolbar at the bottom of the PDF to show page thumbnails, change pages, zoom, and fit the page or the width. To search the PDF, download it, or copy its path, use the"
+ },
+ {
+  "id": "new_02_0087",
+  "en": ": Use voice in the message box to start conversations and send prompt updates, and in artifact comments to leave precise, inline feedback on plans, code diffs, and deliverables."
+ },
+ {
+  "id": "new_02_0088",
+  "en": ": Validate"
+ },
+ {
+  "id": "new_02_0089",
+  "en": ": Voice dictation in the CLI isn’t currently available for business or enterprise accounts."
+ },
+ {
+  "id": "new_02_0090",
+  "en": ": When"
+ },
+ {
+  "id": "new_02_0091",
+  "en": ": When backed by RDMA-capable SmartNICs, FarArray executes remote 64-bit reads, writes, and atomic"
+ },
+ {
+  "id": "new_02_0092",
+  "en": ": When cluster benchmarks surfaced tail-latency spikes under heavy fan-in, Teamwork analyzed hardware telemetry, diagnosed and tuned FarArray—cutting maximum read latency spikes by"
+ },
+ {
+  "id": "new_02_0093",
+  "en": ": When the CLI runs on a remote machine, run"
+ },
+ {
+  "id": "new_02_0094",
+  "en": ": When the agent fetches web page Markdown for research, it checks your"
+ },
+ {
+  "id": "new_02_0095",
+  "en": ": When you resume a conversation with"
+ },
+ {
+  "id": "new_02_0096",
+  "en": ": With Rendering Mode set to"
+ },
+ {
+  "id": "new_02_0097",
+  "en": ": Work or school accounts managed by an organization, such as\nGoogle Workspace accounts, aren’t personal Google Accounts. To sign in with\none, refer to"
+ },
+ {
+  "id": "new_02_0098",
+  "en": ": Write rules, including"
+ },
+ {
+  "id": "new_02_0099",
+  "en": ": Write skills and learn how the agent uses them."
+ },
+ {
+  "id": "new_02_0100",
+  "en": ": You can open interactive widgets that the agent builds, for example with"
+ },
+ {
+  "id": "new_02_0101",
+  "en": ": Your Workspace administrator must explicitly\nprovision Antigravity for your account. If it isn’t provisioned, sign-in\nfails. Contact your Workspace administrator to request access, or sign in\nwith a personal Google Account instead."
+ },
+ {
+  "id": "new_02_0102",
+  "en": ": Your account must be associated with a country or territory\nwhere Antigravity is available. Refer to"
+ },
+ {
+  "id": "new_02_0103",
+  "en": ": a Google Account with any Antigravity plan\n(including the free tier) or an enterprise account enabled for"
+ },
+ {
+  "id": "new_02_0104",
+  "en": ": a low-latency, kernel-bypass Partitioned Global Address Space (PGAS) inspired by the"
+ },
+ {
+  "id": "new_02_0105",
+  "en": ": adds your changes to the latest commit and keeps its message. If\nnothing is staged, all changes are staged first. If you already pushed that\ncommit, force push it yourself afterward, for example with"
+ },
+ {
+  "id": "new_02_0106",
+  "en": ": agreeing on compatibility, migration, and testing\nexpectations before shared code changes."
+ },
+ {
+  "id": "new_02_0107",
+  "en": ": an inline widget grows to fit its content, up to 500 pixels\ntall. Taller content scrolls inside the widget. For more room, click the\nwidget’s artifact card to open it in the side panel, where it can use the\npanel’s full height, or ask for a standalone artifact."
+ },
+ {
+  "id": "new_02_0108",
+  "en": ": another skill or custom agent with the same name doesn’t\ntake priority. See"
+ },
+ {
+  "id": "new_02_0109",
+  "en": ": anything a widget shows from your code or data is written\ninto the HTML when the agent builds it. After your code or data changes, ask\nthe agent to update the widget."
+ },
+ {
+  "id": "new_02_0110",
+  "en": ": buttons, tabs, sliders, and other controls run inside the\nwidget. Using them doesn’t send a message to the agent."
+ },
+ {
+  "id": "new_02_0111",
+  "en": ": by default, the widget is a standalone artifact\nthat you open in the side panel. A compact widget, such as a small diagram or\nplot, can also appear inline in the agent’s response."
+ },
+ {
+  "id": "new_02_0112",
+  "en": ": charts and plots of data that you provide or that the\nagent computes."
+ },
+ {
+  "id": "new_02_0113",
+  "en": ": choosing between caching strategies, storage backends,\nconcurrency models, or authentication flows."
+ },
+ {
+  "id": "new_02_0114",
+  "en": ": click"
+ },
+ {
+  "id": "new_02_0115",
+  "en": ": clickable layouts for trying out an idea before\nyou build it."
+ },
+ {
+  "id": "new_02_0116",
+  "en": ": each folder that you add to a project."
+ },
+ {
+  "id": "new_02_0117",
+  "en": ": each widget is a single HTML file with its own styles\nand JavaScript, saved as an"
+ },
+ {
+  "id": "new_02_0118",
+  "en": ": each widget runs in an isolated frame. It can’t access your\nfiles or the rest of the Antigravity App, and it can’t embed other web pages."
+ },
+ {
+  "id": "new_02_0119",
+  "en": ": having the agent probe your assumptions for\ngaps and edge cases before you commit to an approach."
+ },
+ {
+  "id": "new_02_0120",
+  "en": ": humans defined the system interfaces, memory layouts, and zero-mock verification harnesses, while Teamwork’s proposer and adversarial verifier agents handled the low-level implementation, debugging, and performance tuning."
+ },
+ {
+  "id": "new_02_0121",
+  "en": ": it now has"
+ },
+ {
+  "id": "new_02_0122",
+  "en": ": pushes the branch’s commits to its upstream branch, or publishes the\nbranch to"
+ },
+ {
+  "id": "new_02_0123",
+  "en": ": relative paths in"
+ },
+ {
+  "id": "new_02_0124",
+  "en": ": relative paths start at the folder that contains\nthe"
+ },
+ {
+  "id": "new_02_0125",
+  "en": ": request flows, call paths, state\nmachines, and data models that you can click through."
+ },
+ {
+  "id": "new_02_0126",
+  "en": ": reverts the file’s unstaged edits."
+ },
+ {
+  "id": "new_02_0127",
+  "en": ": sign in with your personal Google Account."
+ },
+ {
+  "id": "new_02_0128",
+  "en": ": skills use"
+ },
+ {
+  "id": "new_02_0129",
+  "en": ": step-by-step walkthroughs and controls that show\nhow changing a value affects a result."
+ },
+ {
+  "id": "new_02_0130",
+  "en": ": the CLI keeps a"
+ },
+ {
+  "id": "new_02_0131",
+  "en": ": the JSON is valid, the paths are absolute or relative to the\nright folder, and no"
+ },
+ {
+  "id": "new_02_0132",
+  "en": ": the file is in one of the folders listed in"
+ },
+ {
+  "id": "new_02_0133",
+  "en": ": the folder where you start"
+ },
+ {
+  "id": "new_02_0134",
+  "en": ": the item sits one level inside its folder, or a manifest names it."
+ },
+ {
+  "id": "new_02_0135",
+  "en": ": turning a short request into concrete endpoints,\ndata models, and validation rules."
+ },
+ {
+  "id": "new_02_0136",
+  "en": ": widgets can’t load scripts from other sites, apart\nfrom the Tailwind CSS script that they use for styling. The agent draws charts\nand diagrams with HTML, SVG, or canvas instead of an external charting\nlibrary."
+ },
+ {
+  "id": "new_02_0137",
+  "en": ": widgets use the Antigravity App’s theme colors, so\nthey match your light or dark theme."
+ },
+ {
+  "id": "new_02_0138",
+  "en": "; a subagent's summary now keeps the parent agent's 10 most recent messages."
+ },
+ {
+  "id": "new_02_0139",
+  "en": "; each of these now needs its own approval."
+ },
+ {
+  "id": "new_02_0140",
+  "en": "; it now also checks the plugin's"
+ },
+ {
+  "id": "new_02_0141",
+  "en": "; the server is now marked as"
+ },
+ {
+  "id": "new_02_0142",
+  "en": ">100× less DRAM"
+ },
+ {
+  "id": "new_02_0143",
+  "en": "A /grill-me question in the Antigravity App, shown in a card above the message box, asking whether rate limits should be tiered by plan and what limits to use, with the recommended answer first, an Other field with Skip and Submit buttons, and a close button at the top right"
+ },
+ {
+  "id": "new_02_0144",
+  "en": "A /grill-me question in the Antigravity CLI asking how rate limits should be structured across user plans, with the recommended answer first and a Write-in option last"
+ },
+ {
+  "id": "new_02_0145",
+  "en": "A Bookmarks API guide PDF open in the side panel of the Antigravity App, with a toolbar at the bottom for page thumbnails, page navigation, zoom, and fit mode"
+ },
+ {
+  "id": "new_02_0146",
+  "en": "A bullet point in an Antigravity App response selected, with a Quote Ctrl+L popup below the selection; the user message above it contains a bookmarks.js file chip"
+ },
+ {
+  "id": "new_02_0147",
+  "en": "A concise 1–2 sentence summary of the plugin’s purpose and capabilities, displayed on Marketplace cards and plugin listings (120–160 characters recommended)."
+ },
+ {
+  "id": "new_02_0148",
+  "en": "A custom status line below the prompt box showing READY, Gemini 4 Argon (Medium), a context usage bar at 1.0%, artifact, subagent, and task counts, and the sandbox state"
+ },
+ {
+  "id": "new_02_0149",
+  "en": "A discovery manifest is a JSON file that lists customizations stored outside\nthe standard folders, or nested deeper than the scan reaches. Manifests add to\nthe standard folders; they don’t replace them. Skills, rules, custom agents,\nand plugins each have their own manifest:"
+ },
+ {
+  "id": "new_02_0150",
+  "en": "A file name, with or without"
+ },
+ {
+  "id": "new_02_0151",
+  "en": "A file or folder"
+ },
+ {
+  "id": "new_02_0152",
+  "en": "A folder name, such as"
+ },
+ {
+  "id": "new_02_0153",
+  "en": "A line range"
+ },
+ {
+  "id": "new_02_0154",
+  "en": "A manifest supports the following top-level fields:"
+ },
+ {
+  "id": "new_02_0155",
+  "en": "A negative value, such as"
+ },
+ {
+  "id": "new_02_0156",
+  "en": "A new conversation is initialized"
+ },
+ {
+  "id": "new_02_0157",
+  "en": "A past conversation"
+ },
+ {
+  "id": "new_02_0158",
+  "en": "A pending file edit stays open until you accept or reject it. Pressing"
+ },
+ {
+  "id": "new_02_0159",
+  "en": "A plugin can bundle any combination of the following components relative to"
+ },
+ {
+  "id": "new_02_0160",
+  "en": "A plugin is a self-contained directory defined by a"
+ },
+ {
+  "id": "new_02_0161",
+  "en": "A plugin's page now shows its developer and version, with links to its website and repository."
+ },
+ {
+  "id": "new_02_0162",
+  "en": "A positive value, in seconds, replaces both limits. For example,"
+ },
+ {
+  "id": "new_02_0163",
+  "en": "A relative path for nested items, such as"
+ },
+ {
+  "id": "new_02_0164",
+  "en": "A request flow widget embedded in an agent response in the Antigravity App, with a Valid Key and Invalid Key toggle set to Valid Key, four connected stages for Client, requireApiKey, Bookmarks Router, and Database, and a response bar that shows 200 OK"
+ },
+ {
+  "id": "new_02_0165",
+  "en": "A rule"
+ },
+ {
+  "id": "new_02_0166",
+  "en": "A short request such as “add rate limiting” leaves many decisions open: which\nlimits apply to which users, where request counts are stored, and what the API\nreturns when a client is throttled. Without more detail, the agent fills those\ngaps with its own assumptions, which might not match what you had in mind."
+ },
+ {
+  "id": "new_02_0167",
+  "en": "A single plugin can bundle any combination of five customization components:"
+ },
+ {
+  "id": "new_02_0168",
+  "en": "A user-supplied credential or configuration value declared in"
+ },
+ {
+  "id": "new_02_0169",
+  "en": "AI Developer Tools Orchestration — Global, US, EU"
+ },
+ {
+  "id": "new_02_0170",
+  "en": "AI assistant"
+ },
+ {
+  "id": "new_02_0171",
+  "en": "AI developer tools"
+ },
+ {
+  "id": "new_02_0172",
+  "en": "AI developer tools are enabled"
+ },
+ {
+  "id": "new_02_0173",
+  "en": "AI developer tools may be disabled by default"
+ },
+ {
+  "id": "new_02_0174",
+  "en": "AI developer tools overview"
+ },
+ {
+  "id": "new_02_0175",
+  "en": "API keys and configuration variables"
+ },
+ {
+  "id": "new_02_0176",
+  "en": "API tokens and configuration variables"
+ },
+ {
+  "id": "new_02_0177",
+  "en": "APIs). For step-by-step instructions, see"
+ },
+ {
+  "id": "new_02_0178",
+  "en": "APIs, client libraries &amp; programmatic agent updates"
+ },
+ {
+  "id": "new_02_0179",
+  "en": "AST validation while preserving trailing expression nodes, generalized temporary workflow script materialization fallback across read-only workspace mounts, and fixed"
+ },
+ {
+  "id": "new_02_0180",
+  "en": "Absolute paths"
+ },
+ {
+  "id": "new_02_0181",
+  "en": "Accelerating antimicrobial peptide discovery"
+ },
+ {
+  "id": "new_02_0182",
+  "en": "Accept this file edit?"
+ },
+ {
+  "id": "new_02_0183",
+  "en": "Account type"
+ },
+ {
+  "id": "new_02_0184",
+  "en": "Across both FarArray and our Pallas TPU GNN kernels, Gemini 4 Argon didn’t replace human systems intuition—it amplified it. Engineers and researchers set the architectural boundaries, chose the mathematical invariants, and defined uncompromising end-to-end verification suites. Teamwork’s coordinated Gemini 4 Argon agents then turned specifications that once required a year of specialized driver and kernel engineering into verified production code in a matter of hours."
+ },
+ {
+  "id": "new_02_0185",
+  "en": "Activated automatically when files matching the comma-separated glob patterns are in context."
+ },
+ {
+  "id": "new_02_0186",
+  "en": "Activated only when explicitly referenced by the user with"
+ },
+ {
+  "id": "new_02_0187",
+  "en": "Add Comment"
+ },
+ {
+  "id": "new_02_0188",
+  "en": "Add Context"
+ },
+ {
+  "id": "new_02_0189",
+  "en": "Add Terminal Selection to Chat"
+ },
+ {
+  "id": "new_02_0190",
+  "en": "Add Terminal/Output Selection to Chat"
+ },
+ {
+  "id": "new_02_0191",
+  "en": "Add a directory to the workspace (repeatable)."
+ },
+ {
+  "id": "new_02_0192",
+  "en": "Add a skill ("
+ },
+ {
+  "id": "new_02_0193",
+  "en": "Add context to your prompts in the Google Antigravity App and the Antigravity CLI: type @ to mention files, folders, rules, and past conversations, quote text you select, or send a message straight to a subagent."
+ },
+ {
+  "id": "new_02_0194",
+  "en": "Add inline comment"
+ },
+ {
+  "id": "new_02_0195",
+  "en": "Added (a new file that’s staged)"
+ },
+ {
+  "id": "new_02_0196",
+  "en": "Added Agent Client Protocol ("
+ },
+ {
+  "id": "new_02_0197",
+  "en": "Added Auto mode on Windows 11 version 24H2 and later for personal Google Accounts, selectable via"
+ },
+ {
+  "id": "new_02_0198",
+  "en": "Added Gemini 3.8 Flash ("
+ },
+ {
+  "id": "new_02_0199",
+  "en": "Added Gemini Enterprise administrator policy enforcement (terminal command auto-execution policy, outside-workspace file-access"
+ },
+ {
+  "id": "new_02_0200",
+  "en": "Added Intel macOS ("
+ },
+ {
+  "id": "new_02_0201",
+  "en": "Added a bundled"
+ },
+ {
+  "id": "new_02_0202",
+  "en": "Added a project and region self-assignment screen ("
+ },
+ {
+  "id": "new_02_0203",
+  "en": "Added a temporary opt-in Halloween theme: turn on"
+ },
+ {
+  "id": "new_02_0204",
+  "en": "Added an interactive browser-based Gemini Enterprise license picker during OAuth sign-in that lists available subscriptions and persists the selected"
+ },
+ {
+  "id": "new_02_0205",
+  "en": "Added automatic background download, checksum verification, and lifecycle management for the local Antigravity server, external browser sign-in handoff, and diagnostic setup views with copyable package commands when WebKitGTK or Edge WebView2 dependencies are missing."
+ },
+ {
+  "id": "new_02_0206",
+  "en": "Added automatic session model fallback and"
+ },
+ {
+  "id": "new_02_0207",
+  "en": "Added automatic theme and font synchronization between the Eclipse workbench (including Dark, Light, and OS system-default themes) and embedded Antigravity views."
+ },
+ {
+  "id": "new_02_0208",
+  "en": "Added automatic workspace synchronization across open Package Explorer and Project Explorer projects, in-place workspace switching, and smart import notifications when agent turns create new Maven, Gradle, or Eclipse projects."
+ },
+ {
+  "id": "new_02_0209",
+  "en": "Added cross-platform keyboard shortcuts and two-key chords to toggle Antigravity chat ("
+ },
+ {
+  "id": "new_02_0210",
+  "en": "Added dedicated Eclipse editor tabs for previewing agent-generated artifacts (such as implementation plans and markdown reports) and managing Antigravity account settings and feedback."
+ },
+ {
+  "id": "new_02_0211",
+  "en": "Added drag-and-drop support for files or screenshots directly onto the Agent panel."
+ },
+ {
+  "id": "new_02_0212",
+  "en": "Added editor, Terminal, and Console context menu actions to send selected code or terminal output to Antigravity chat, along with automatic tracking of open editors and cursor selection."
+ },
+ {
+  "id": "new_02_0213",
+  "en": "Added enterprise custom LLM gateway routing ("
+ },
+ {
+  "id": "new_02_0214",
+  "en": "Added enterprise terminal command sandboxing support ("
+ },
+ {
+  "id": "new_02_0215",
+  "en": "Added four-tier enterprise LLM gateway model catalog resolution ("
+ },
+ {
+  "id": "new_02_0216",
+  "en": "Added image pasting through your terminal's own paste shortcut, such as"
+ },
+ {
+  "id": "new_02_0217",
+  "en": "Added inline code comments directly from the editor ("
+ },
+ {
+  "id": "new_02_0218",
+  "en": "Added inline editor and diff commenting for the agent ("
+ },
+ {
+  "id": "new_02_0219",
+  "en": "Added keyboard shortcuts ("
+ },
+ {
+  "id": "new_02_0220",
+  "en": "Added model and session mode ("
+ },
+ {
+  "id": "new_02_0221",
+  "en": "Added opt-in automatic language server crash recovery ("
+ },
+ {
+  "id": "new_02_0222",
+  "en": "Added real-time context window token usage streaming ("
+ },
+ {
+  "id": "new_02_0223",
+  "en": "Added rich tool-call execution and permission streaming ("
+ },
+ {
+  "id": "new_02_0224",
+  "en": "Added seamless ambient authentication in Google Cloud Workstations and Google Cloud Shell via the Cloud Developer Environments companion extension ("
+ },
+ {
+  "id": "new_02_0225",
+  "en": "Added side-by-side Eclipse Compare editor diff review for agent file edits with Accept and Reject actions, divergence detection for unsaved editor buffers, and single-step undo via"
+ },
+ {
+  "id": "new_02_0226",
+  "en": "Added source citation blocks ("
+ },
+ {
+  "id": "new_02_0227",
+  "en": "Added support for client-provided custom system instructions via"
+ },
+ {
+  "id": "new_02_0228",
+  "en": "Added support for eager MCP tool loading ("
+ },
+ {
+  "id": "new_02_0229",
+  "en": "Added support for filtering built-in agent tools per session via"
+ },
+ {
+  "id": "new_02_0230",
+  "en": "Added support for the"
+ },
+ {
+  "id": "new_02_0231",
+  "en": "Added the Antigravity chat view, a top-level Antigravity menu, a main toolbar toggle button, and automatic first-launch view docking alongside the Eclipse editor area."
+ },
+ {
+  "id": "new_02_0232",
+  "en": "Added whole-file toggle ("
+ },
+ {
+  "id": "new_02_0233",
+  "en": "Added workspace trust verification before starting the background agent or sharing project paths, with an untrusted-project banner, composer lock,"
+ },
+ {
+  "id": "new_02_0234",
+  "en": "Adds Auto mode on Windows 11 24H2+, whole-file toggle and hunk folding in /diff with combined per-turn file diffs, root conversation ID metadata on MCP tool calls, and streaming CPU/memory optimizations, alongside fixes for subagent plugin inheritance, Remote Control tablet layouts, and prompt undo behavior."
+ },
+ {
+  "id": "new_02_0235",
+  "en": "Adds [ and ] turn-jump shortcuts and progressive background loading to /diff, extends Auto mode sandbox review timeouts, and expands agy plugin install and validate output, alongside fixes for failed tool call error reporting, forked /goal cancellation, and Windows clipboard image paste."
+ },
+ {
+  "id": "new_02_0236",
+  "en": "Adds a Configure MCP servers action for installed plugins in /plugin, restricts sandbox access to ~/.docker, ~/.kube, and ~/_netrc credentials by default, preserves attached media across compaction summaries, and highlights word-level edits in /diff."
+ },
+ {
+  "id": "new_02_0237",
+  "en": "Adds live / search across the /diff file list and file view, expands agy plugin validate to inspect hooks, sidecars, and component manifests, formats task timer durations in human-readable units, and resolves multiple subagent, Windows plugin update, and CJK/emoji cursor positioning issues."
+ },
+ {
+  "id": "new_02_0238",
+  "en": "Adds native terminal shortcut and drag-and-drop image attachment (including over SSH with X11 or Wayland forwarding), organizes the /plugin Discover tab into marketplace shelves, validates plugin names and logos in agy plugin validate, and separates execute_url approvals for sensitive Google apps."
+ },
+ {
+  "id": "new_02_0239",
+  "en": "Adjust the diff view"
+ },
+ {
+  "id": "new_02_0240",
+  "en": "After a tool completes"
+ },
+ {
+  "id": "new_02_0241",
+  "en": "After the model finishes its response turn"
+ },
+ {
+  "id": "new_02_0242",
+  "en": "Agent Mode ("
+ },
+ {
+  "id": "new_02_0243",
+  "en": "Agent editor comments, status bar sign-in indicator and Sign Out command, automatic backend recovery, and sidecar startup caching"
+ },
+ {
+  "id": "new_02_0244",
+  "en": "Agent execution and permission settings"
+ },
+ {
+  "id": "new_02_0245",
+  "en": "Agentic workflows, multi-step task execution, and diff reviews in Eclipse on macOS, Linux, and Windows (Public Preview)."
+ },
+ {
+  "id": "new_02_0246",
+  "en": "Agentic workflows, multi-step task execution, and diff reviews inside Eclipse on macOS, Linux, and Windows (Public Preview)."
+ },
+ {
+  "id": "new_02_0247",
+  "en": "Agents work in"
+ },
+ {
+  "id": "new_02_0248",
+  "en": "All Changes"
+ },
+ {
+  "id": "new_02_0249",
+  "en": "All tools"
+ },
+ {
+  "id": "new_02_0250",
+  "en": "Allow, ask, and deny rules for the agent’s tools. Each rule is an"
+ },
+ {
+  "id": "new_02_0251",
+  "en": "Allow, ask, and deny rules for the agent’s tools. Refer to"
+ },
+ {
+  "id": "new_02_0252",
+  "en": "Allowed in sandbox; checked automatically outside"
+ },
+ {
+  "id": "new_02_0253",
+  "en": "Allowed in sandbox; safe, reversible commands allowed outside"
+ },
+ {
+  "id": "new_02_0254",
+  "en": "Allowlist of built-in tools ("
+ },
+ {
+  "id": "new_02_0255",
+  "en": "Allowlist of tool names exposed to the agent from this server. When set, all other tools on the server are hidden."
+ },
+ {
+  "id": "new_02_0256",
+  "en": "Always-on machine"
+ },
+ {
+  "id": "new_02_0257",
+  "en": "Amend"
+ },
+ {
+  "id": "new_02_0258",
+  "en": "An Antigravity plugin is a versioned, self-contained bundle defined by a"
+ },
+ {
+  "id": "new_02_0259",
+  "en": "An active conversation in the Agent side panel showing task progress updates, edited files, and the bottom toolbar with artifacts, terminal processes, and Review Changes controls"
+ },
+ {
+  "id": "new_02_0260",
+  "en": "An inline comment in the Review pane of the Antigravity App. Below line 20 of bookmarks.js, which returns a 404 not_found error, a comment card reads Return 400 with error invalid_id when the id is not a number, with Delete and Edit Comment buttons"
+ },
+ {
+  "id": "new_02_0261",
+  "en": "Analytics, AI, and cloud (33 servers)"
+ },
+ {
+  "id": "new_02_0262",
+  "en": "Android CLI (Mobile Development)"
+ },
+ {
+  "id": "new_02_0263",
+  "en": "Android CLI logo"
+ },
+ {
+  "id": "new_02_0264",
+  "en": "Another Google product"
+ },
+ {
+  "id": "new_02_0265",
+  "en": "Antigravity > View Third-Party Notices"
+ },
+ {
+  "id": "new_02_0266",
+  "en": "Antigravity CLI (interactive)"
+ },
+ {
+  "id": "new_02_0267",
+  "en": "Antigravity CLI (shell)"
+ },
+ {
+  "id": "new_02_0268",
+  "en": "Antigravity CLI authenticated with a Gemini API key, with &#x22;Gemini API key&#x22; shown in the header in place of an account email"
+ },
+ {
+  "id": "new_02_0269",
+  "en": "Antigravity CLI lets you configure how the agent edits files, runs shell commands, and enforces workspace boundaries through"
+ },
+ {
+  "id": "new_02_0270",
+  "en": "Antigravity CLI loads MCP server definitions from two configuration files:"
+ },
+ {
+  "id": "new_02_0271",
+  "en": "Antigravity Eclipse\nPublisher"
+ },
+ {
+  "id": "new_02_0272",
+  "en": "Antigravity Marketplace"
+ },
+ {
+  "id": "new_02_0273",
+  "en": "Antigravity Marketplace partner intake form"
+ },
+ {
+  "id": "new_02_0274",
+  "en": "Antigravity SDK (Agent SDK)"
+ },
+ {
+  "id": "new_02_0275",
+  "en": "Antigravity SDK logo"
+ },
+ {
+  "id": "new_02_0276",
+  "en": "Antigravity also reads"
+ },
+ {
+  "id": "new_02_0277",
+  "en": "Antigravity also recognizes folders named"
+ },
+ {
+  "id": "new_02_0278",
+  "en": "Antigravity applies the following implicit permission rules:"
+ },
+ {
+  "id": "new_02_0279",
+  "en": "Antigravity automatically sets the"
+ },
+ {
+  "id": "new_02_0280",
+  "en": "Antigravity checks the workspace folder and each parent folder up to the root\nof its repository, such as the folder that contains"
+ },
+ {
+  "id": "new_02_0281",
+  "en": "Antigravity discovers rules in two scopes: your workspace, including parent\nfolders up to the repository root, and your global configuration. Rules are"
+ },
+ {
+  "id": "new_02_0282",
+  "en": "Antigravity doesn’t load rules from subfolders below the workspace folder, even\nwhen the agent reads or edits files there. For details, see"
+ },
+ {
+  "id": "new_02_0283",
+  "en": "Antigravity doesn’t search beyond these folders:"
+ },
+ {
+  "id": "new_02_0284",
+  "en": "Antigravity features"
+ },
+ {
+  "id": "new_02_0285",
+  "en": "Antigravity loads your rules, skills, custom agents, plugins, hooks, and MCP\nservers from standard folders in your project and your home directory. Use this\npage to decide where a customization belongs, to load customizations that live\nin other folders, and to check what Antigravity found."
+ },
+ {
+  "id": "new_02_0286",
+  "en": "Antigravity now has a built-in browser. Web pages open in a browser tab in the side panel, and the panel widens when a page opens so sites are less likely to switch to their narrow mobile layout."
+ },
+ {
+  "id": "new_02_0287",
+  "en": "Antigravity publishes a"
+ },
+ {
+  "id": "new_02_0288",
+  "en": "Antigravity reads customizations from two scopes:"
+ },
+ {
+  "id": "new_02_0289",
+  "en": "Antigravity replaces"
+ },
+ {
+  "id": "new_02_0290",
+  "en": "Antigravity rereads your rules and skills before each turn, so a new or edited\nfile applies to your next message without a restart."
+ },
+ {
+  "id": "new_02_0291",
+  "en": "Antigravity resolves the"
+ },
+ {
+  "id": "new_02_0292",
+  "en": "Antigravity scans each customization folder one level deep. A skill folder must\nsit directly inside"
+ },
+ {
+  "id": "new_02_0293",
+  "en": "Antigravity steps"
+ },
+ {
+  "id": "new_02_0294",
+  "en": "Antigravity: Add Comment"
+ },
+ {
+  "id": "new_02_0295",
+  "en": "Antigravity: Clear All Comments"
+ },
+ {
+  "id": "new_02_0296",
+  "en": "Antigravity: Manage Data Sharing"
+ },
+ {
+  "id": "new_02_0297",
+  "en": "Antigravity: Open Changelog"
+ },
+ {
+  "id": "new_02_0298",
+  "en": "Antigravity: Sign Out"
+ },
+ {
+  "id": "new_02_0299",
+  "en": "Application"
+ },
+ {
+  "id": "new_02_0300",
+  "en": "Application name ("
+ },
+ {
+  "id": "new_02_0301",
+  "en": "Approve in place"
+ },
+ {
+  "id": "new_02_0302",
+  "en": "Approximate timing"
+ },
+ {
+  "id": "new_02_0303",
+  "en": "Architecture &amp; Docs"
+ },
+ {
+  "id": "new_02_0304",
+  "en": "Archive This Conversation"
+ },
+ {
+  "id": "new_02_0305",
+  "en": "Archived conversations don’t appear in the recent conversations list, but\nthey do appear in search results, ranked lower. In version 2.26.0 and later,\narchived results are marked with an archive icon."
+ },
+ {
+  "id": "new_02_0306",
+  "en": "Argument Normalization"
+ },
+ {
+  "id": "new_02_0307",
+  "en": "Array of objects"
+ },
+ {
+  "id": "new_02_0308",
+  "en": "Array of strings"
+ },
+ {
+  "id": "new_02_0309",
+  "en": "Artifact"
+ },
+ {
+  "id": "new_02_0310",
+  "en": "As Antigravity continues to optimize for builders, we are launching the marketplace with integrations from partners across software delivery, enterprise operations, data analytics, design, commerce, and security. Here is a look at what each launch partner brings to your workflow in Antigravity."
+ },
+ {
+  "id": "new_02_0311",
+  "en": "As with file edits, press"
+ },
+ {
+  "id": "new_02_0312",
+  "en": "As your conversation progresses, the"
+ },
+ {
+  "id": "new_02_0313",
+  "en": "Ask for a task in natural language—Antigravity loads relevant plugin skills on demand using progressive disclosure—or invoke a skill explicitly in chat with"
+ },
+ {
+  "id": "new_02_0314",
+  "en": "Ask the agent to query or act on the connected service (such as Jira, Figma, Datadog, Stripe, or Firebase). Bundled MCP tools (namespaced as"
+ },
+ {
+  "id": "new_02_0315",
+  "en": "Atlassian (Productivity &amp; Project Management)"
+ },
+ {
+  "id": "new_02_0316",
+  "en": "Atlassian Teamwork Graph CLI is Atlassian’s agent-first interface to your entire work context: Jira issues, Confluence pages, Bitbucket PRs, along with your connected third-party data sources."
+ },
+ {
+  "id": "new_02_0317",
+  "en": "Atlassian logo"
+ },
+ {
+  "id": "new_02_0318",
+  "en": "Attach a rule"
+ },
+ {
+  "id": "new_02_0319",
+  "en": "Aug 12, 2026"
+ },
+ {
+  "id": "new_02_0320",
+  "en": "Aug 13, 2026"
+ },
+ {
+  "id": "new_02_0321",
+  "en": "Aug 20, 2026"
+ },
+ {
+  "id": "new_02_0322",
+  "en": "Aug 21, 2026"
+ },
+ {
+  "id": "new_02_0323",
+  "en": "Aug 24, 2026"
+ },
+ {
+  "id": "new_02_0324",
+  "en": "Aug 26, 2026"
+ },
+ {
+  "id": "new_02_0325",
+  "en": "Aug 27, 2026"
+ },
+ {
+  "id": "new_02_0326",
+  "en": "Auth0 (Developer Tools)"
+ },
+ {
+  "id": "new_02_0327",
+  "en": "Auth0 logo"
+ },
+ {
+  "id": "new_02_0328",
+  "en": "Authentication Required"
+ },
+ {
+  "id": "new_02_0329",
+  "en": "Authoring plugin components"
+ },
+ {
+  "id": "new_02_0330",
+  "en": "Authoring skills, MCP servers, custom agents, rules, and hooks"
+ },
+ {
+  "id": "new_02_0331",
+  "en": "Auto (Preview)"
+ },
+ {
+  "id": "new_02_0332",
+  "en": "Auto-approve all tool permission requests without prompting."
+ },
+ {
+  "id": "new_02_0333",
+  "en": "Automatic background delegation"
+ },
+ {
+  "id": "new_02_0334",
+  "en": "Automatic enterprise model fallback and compatibility fixes for Xcode MCP tool payloads and Gemini API key authentication"
+ },
+ {
+  "id": "new_02_0335",
+  "en": "Automatic safety evaluation for commands outside the sandbox"
+ },
+ {
+  "id": "new_02_0336",
+  "en": "Automatic skill loading"
+ },
+ {
+  "id": "new_02_0337",
+  "en": "Automatically approves file creations and edits inside your workspace, but still asks before running terminal commands."
+ },
+ {
+  "id": "new_02_0338",
+  "en": "Automatically approves workspace file edits, runs terminal commands in the sandbox by default, and automatically evaluates commands outside the sandbox so safe, reversible commands run without prompting. Available in"
+ },
+ {
+  "id": "new_02_0339",
+  "en": "Automatically evaluate commands with auto mode"
+ },
+ {
+  "id": "new_02_0340",
+  "en": "Automations"
+ },
+ {
+  "id": "new_02_0341",
+  "en": "Automations (previously called scheduled tasks) let you plan ahead with your projects by sending messages to your agents on a schedule, even while you’re away. Open them from"
+ },
+ {
+  "id": "new_02_0342",
+  "en": "Autonomous workflows where safe edits and commands proceed without interruption while irreversible actions still prompt for confirmation."
+ },
+ {
+  "id": "new_02_0343",
+  "en": "Available on Google AI Pro for non-trial subscriptions only. To cancel your trial and switch to a paid Google AI Pro plan,"
+ },
+ {
+  "id": "new_02_0344",
+  "en": "Available with paid Google AI Pro plans or on trial with eligible premium devices. To switch to a paid Google AI Pro plan,"
+ },
+ {
+  "id": "new_02_0345",
+  "en": "Backend &amp; Full-Stack"
+ },
+ {
+  "id": "new_02_0346",
+  "en": "Base44 (Developer Tools)"
+ },
+ {
+  "id": "new_02_0347",
+  "en": "Base44 logo"
+ },
+ {
+  "id": "new_02_0348",
+  "en": "Because some commands cannot run in the sandbox—for example, those requiring network access—the agent can still choose to run commands outside the sandbox:"
+ },
+ {
+  "id": "new_02_0349",
+  "en": "Because the same value limits how long the server has to connect, a small value can stop a slow-starting server from connecting."
+ }
+]

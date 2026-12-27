@@ -1,0 +1,338 @@
+[
+ {
+  "id": 17294,
+  "en": "To get paid Google AI Pro quotas and full model availability right away,"
+ },
+ {
+  "id": 17295,
+  "en": "To install or manage plugins, MCP servers, skills, rules, and custom agents across workspaces, open"
+ },
+ {
+  "id": 17296,
+  "en": "To learn more about reasoning model rate limits—including differences between paid Google AI Pro plans and Google AI Pro trials—refer to the"
+ },
+ {
+  "id": 17297,
+  "en": "To view rules scoped to a specific project, open"
+ },
+ {
+  "id": 17298,
+  "en": "Tradeoffs"
+ },
+ {
+  "id": 17299,
+  "en": "Transcripts"
+ },
+ {
+  "id": 17300,
+  "en": "Trial and promotional benefits and usage limits may differ from paid subscriptions under the"
+ },
+ {
+  "id": 17301,
+  "en": "Turn an idea into a website, dashboard, report, or lightweight web tool in chat, or bring existing assets and publish them to a shareable URL with Spacefast."
+ },
+ {
+  "id": 17302,
+  "en": "Unbound the default Cmd+U (Ctrl+U on Windows and Linux) shortcut for Automations; you can still assign a custom shortcut in Settings > Shortcuts."
+ },
+ {
+  "id": 17303,
+  "en": "Unlimited conversation history, Conversation Management API, and HTML artifact search"
+ },
+ {
+  "id": 17304,
+  "en": "Updated the official Gemini API Marketplace plugin to v2.8.0 with Gemini 4 Neon usage and migration guidance."
+ },
+ {
+  "id": 17305,
+  "en": "Uploads"
+ },
+ {
+  "id": 17306,
+  "en": "Use Hydrogen for better quality with lower quota usage. Leaving on Nov 30."
+ },
+ {
+  "id": 17307,
+  "en": "Use of Gemini models, including Gemini 4 Hydrogen, as the core agent model"
+ },
+ {
+  "id": 17308,
+  "en": "Value"
+ },
+ {
+  "id": 17309,
+  "en": "Values"
+ },
+ {
+  "id": 17310,
+  "en": "View release 1.5.13"
+ },
+ {
+  "id": 17311,
+  "en": "View release 2.35.0"
+ },
+ {
+  "id": 17312,
+  "en": "Volume"
+ },
+ {
+  "id": 17313,
+  "en": "Waiting"
+ },
+ {
+  "id": 17314,
+  "en": "Warning"
+ },
+ {
+  "id": 17315,
+  "en": "Website"
+ },
+ {
+  "id": 17316,
+  "en": "Weekly"
+ },
+ {
+  "id": 17317,
+  "en": "Write Cypher queries, design graph data models, configure drivers, run imports, build GraphRAG pipelines, execute graph algorithms, and manage Aura instances."
+ },
+ {
+  "id": 17318,
+  "en": "You"
+ },
+ {
+  "id": 17319,
+  "en": "You can install and manage Build with Google plugins from the"
+ },
+ {
+  "id": 17320,
+  "en": "You can now search inside full-page HTML artifacts with Cmd+F (Ctrl+F on Windows and Linux), complete with match highlighting and navigation."
+ },
+ {
+  "id": 17321,
+  "en": "adding a new line instead of running the command in"
+ },
+ {
+  "id": 17322,
+  "en": "and in the Antigravity CLI:"
+ },
+ {
+  "id": 17323,
+  "en": "bring logs, traces, metrics, on-call schedules, and LLM evaluation pipelines directly into the agent workflow."
+ },
+ {
+  "id": 17324,
+  "en": "connect agents to task management, e-signature workflows, meeting notes, timeline video editing, live web extraction, and compensation benchmarks."
+ },
+ {
+  "id": 17325,
+  "en": "en-US"
+ },
+ {
+  "id": 17326,
+  "en": "file (managed from"
+ },
+ {
+  "id": 17327,
+  "en": "flags set to"
+ },
+ {
+  "id": 17328,
+  "en": "for availability)"
+ },
+ {
+  "id": 17329,
+  "en": "for details). To upgrade:"
+ },
+ {
+  "id": 17330,
+  "en": "for details."
+ },
+ {
+  "id": 17331,
+  "en": "hint for the"
+ },
+ {
+  "id": 17332,
+  "en": "if no"
+ },
+ {
+  "id": 17333,
+  "en": "ignoring"
+ },
+ {
+  "id": 17334,
+  "en": "ignoring the file contents an editor attaches to a prompt, such as a file with unsaved changes in Zed; the agent now sees the editor's copy instead of the last saved version on disk."
+ },
+ {
+  "id": 17335,
+  "en": "in the Antigravity App and browse the"
+ },
+ {
+  "id": 17336,
+  "en": "in the Antigravity App:"
+ },
+ {
+  "id": 17337,
+  "en": "in the left sidebar and open the"
+ },
+ {
+  "id": 17338,
+  "en": "in the left sidebar instead of"
+ },
+ {
+  "id": 17339,
+  "en": "in the left sidebar, open the"
+ },
+ {
+  "id": 17340,
+  "en": "incident.io (Developer Tools)"
+ },
+ {
+  "id": 17341,
+  "en": "incident.io logo"
+ },
+ {
+  "id": 17342,
+  "en": "invideo"
+ },
+ {
+  "id": 17343,
+  "en": "invideo (Design, Creative &amp; Media)"
+ },
+ {
+  "id": 17344,
+  "en": "invideo logo"
+ },
+ {
+  "id": 17345,
+  "en": "is available on all plans and is the default model for Free, Google AI Plus, and standard Google AI Pro trial accounts."
+ },
+ {
+  "id": 17346,
+  "en": "is included on paid Google AI Pro plans (and trials with eligible premium devices), Google AI Ultra, and Gemini Enterprise within the shared Gemini quota."
+ },
+ {
+  "id": 17347,
+  "en": "join Build with Google, while our scientific computing offerings have expanded into a dedicated Science shelf spanning"
+ },
+ {
+  "id": 17348,
+  "en": "joins Google Workspace alongside"
+ },
+ {
+  "id": 17349,
+  "en": "message in the editor's chat each time the CLI retried a model request, even when the retry succeeded; retries are now silent, as in the terminal, and the chat shows an error only when every retry fails."
+ },
+ {
+  "id": 17350,
+  "en": "models are leaving on November 30, 2026."
+ },
+ {
+  "id": 17351,
+  "en": "on Android (Termux) failing with a"
+ },
+ {
+  "id": 17352,
+  "en": "option of"
+ },
+ {
+  "id": 17353,
+  "en": "option."
+ },
+ {
+  "id": 17354,
+  "en": "panel at its top right. In this example,\nthe agent planned and added an API endpoint, so the panel shows the launcher\nrows and the two artifacts that the agent created:"
+ },
+ {
+  "id": 17355,
+  "en": "plugin-ecosystem-momentum-square.png"
+ },
+ {
+  "id": 17356,
+  "en": "rendering mode and the artifact viewer: a drag that starts in a table now follows its columns, so you copy only the text of the column you drag in, or whole cells separated by tabs when you drag across columns, instead of the borders and the text of neighboring columns."
+ },
+ {
+  "id": 17357,
+  "en": "results reading"
+ },
+ {
+  "id": 17358,
+  "en": "running the agent's shell commands in the directory the editor launched it from, such as your home directory, instead of the session's project folder."
+ },
+ {
+  "id": 17359,
+  "en": "shelf with five focused plugins:"
+ },
+ {
+  "id": 17360,
+  "en": "shell mode when Vim mode is on."
+ },
+ {
+  "id": 17361,
+  "en": "shortcuts, such as"
+ },
+ {
+  "id": 17362,
+  "en": "showing an"
+ },
+ {
+  "id": 17363,
+  "en": "skill reading a redirect notice instead of the page when the agent looked up the Antigravity docs or changelog to answer your questions, such as what's new in the latest release."
+ },
+ {
+  "id": 17364,
+  "en": "steps remain in the conversation history for later turns. If your hook runs on every"
+ },
+ {
+  "id": 17365,
+  "en": "string and optional"
+ },
+ {
+  "id": 17366,
+  "en": "subscribers (and trials bundled with eligible premium devices) receive the following benefits:"
+ },
+ {
+  "id": 17367,
+  "en": "subscribers (standard free and promotional trials) receive different entitlements from paid Google AI Pro plans:"
+ },
+ {
+  "id": 17368,
+  "en": "subscribers receive the following benefits:"
+ },
+ {
+  "id": 17369,
+  "en": "subscriptions include higher quota entitlements and additional frontier models that may not be included in free trials (refer to"
+ },
+ {
+  "id": 17370,
+  "en": "support edge deployment, authentication, graph queries, static security analysis across more than 40 languages, mobile data capture, cloud test automation, and instant web publishing."
+ },
+ {
+  "id": 17371,
+  "en": "tab, and install the plugins for the Google platforms you use."
+ },
+ {
+  "id": 17372,
+  "en": "to cancel your trial and switch to a paid plan (see"
+ },
+ {
+  "id": 17373,
+  "en": "to enable, disable, configure, or uninstall them at any time."
+ },
+ {
+  "id": 17374,
+  "en": "users (not on Google AI Pro or Ultra plans) receive the following benefits:"
+ },
+ {
+  "id": 17375,
+  "en": "with MuJoCo simulation and a live 3D sidecar, and"
+ },
+ {
+  "id": 17376,
+  "en": "with plugins from third-party partners and Google developer platforms. Since then, partners and teams across Google have continued adding new plugins to the marketplace, significantly expanding the capabilities available in Antigravity."
+ },
+ {
+  "id": 17377,
+  "en": "works as before."
+ }
+]

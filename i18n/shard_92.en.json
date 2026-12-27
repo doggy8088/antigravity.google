@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "en": "Here we collaborated with Gemini 4 in Google Antigravity to design enzymes for three reactions of increasing complexity. Enzyme design spans two core tasks: making local edits to improve an existing enzyme, and taking large leaps across sequence space to find new functional starting points (Fig. 1A–B). We tested Gemini on both tasks across more than 800 wet-lab designs, varying its use of native biochemical reasoning, structure prediction, generative models, protein language models (pLMs), sequence data, and prior activity measurements."
+ },
+ {
+  "id": 1,
+  "en": "Hospital pathogen"
+ },
+ {
+  "id": 2,
+  "en": "Hosted API triggers"
+ },
+ {
+  "id": 3,
+  "en": "Hosted Linux sandbox through the Interactions API, or local harness in Python"
+ },
+ {
+  "id": 4,
+  "en": "Hosted cloud API"
+ },
+ {
+  "id": 5,
+  "en": "Hosted remote agents"
+ },
+ {
+  "id": 6,
+  "en": "Hover over or focus"
+ },
+ {
+  "id": 7,
+  "en": "How ADC resolves project and location:"
+ },
+ {
+  "id": 8,
+  "en": "How Antigravity CLI builds on Gemini CLI"
+ },
+ {
+  "id": 9,
+  "en": "How Gemini built the 17-chain ring:"
+ },
+ {
+  "id": 10,
+  "en": "How Gemini solved it:"
+ },
+ {
+  "id": 11,
+  "en": "How OS-level sandboxing isolates shell commands, filesystem paths, and outbound network traffic."
+ },
+ {
+  "id": 12,
+  "en": "How Restricted Mode blocks untrusted repository customizations in the Antigravity App while keeping organization-managed customizations active."
+ },
+ {
+  "id": 13,
+  "en": "How a swarm of Gemini agents guides modeling"
+ },
+ {
+  "id": 14,
+  "en": "How admin ceilings map to client settings"
+ },
+ {
+  "id": 15,
+  "en": "How business plans relate to the rest of Antigravity"
+ },
+ {
+  "id": 16,
+  "en": "How credits work alongside other plans"
+ },
+ {
+  "id": 17,
+  "en": "How developer permissions work"
+ },
+ {
+  "id": 18,
+  "en": "How do Claude Code hooks and permissions map to Antigravity?"
+ },
+ {
+  "id": 19,
+  "en": "How do Codex approval modes and sandboxing map to Antigravity?"
+ },
+ {
+  "id": 20,
+  "en": "How do Cursor background agents compare to Antigravity Remote Agents?"
+ },
+ {
+  "id": 21,
+  "en": "How do Gemini CLI hooks in"
+ },
+ {
+  "id": 22,
+  "en": "How do Gemini CLI hooks in settings.json translate to Antigravity?"
+ },
+ {
+  "id": 23,
+  "en": "How do I access third-party models with a work account?"
+ },
+ {
+  "id": 24,
+  "en": "How do I keep using a CLI, REST API, or SDK for automation?"
+ },
+ {
+  "id": 25,
+  "en": "How do I run parallel tasks like"
+ },
+ {
+  "id": 26,
+  "en": "How do I run parallel tasks like /batch or --worktree?"
+ },
+ {
+  "id": 27,
+  "en": "How do I run recurring or multi-agent workflows in Antigravity?"
+ },
+ {
+  "id": 28,
+  "en": "How do Jules memories and"
+ },
+ {
+  "id": 29,
+  "en": "How do Jules memories and AGENTS.md work in Antigravity?"
+ },
+ {
+  "id": 30,
+  "en": "How do Jules scheduled tasks map to Antigravity?"
+ },
+ {
+  "id": 31,
+  "en": "How licenses appear at sign-in"
+ },
+ {
+  "id": 32,
+  "en": "How the shared local CLI server works"
+ },
+ {
+  "id": 33,
+  "en": "How trust inheritance works"
+ },
+ {
+  "id": 34,
+  "en": "Hub tab"
+ },
+ {
+  "id": 35,
+  "en": "Human-robot interaction (HRI) skills for expressive robot gestures, video-guided gesture imitation in MuJoCo, and social robotics workflows."
+ },
+ {
+  "id": 36,
+  "en": "Hypersaline archaeal virus head-decoration protein (gp12)"
+ },
+ {
+  "id": 37,
+  "en": "Hypervariable C. difficile Ox247 surface coat"
+ },
+ {
+  "id": 38,
+  "en": "I use"
+ },
+ {
+  "id": 39,
+  "en": "I use /loop in Claude Code. What is the equivalent in Antigravity?"
+ },
+ {
+  "id": 40,
+  "en": "If a project contains multiple\nfolders and even one folder is untrusted, the entire project stays in\nRestricted Mode until all of its folders are trusted."
+ },
+ {
+  "id": 41,
+  "en": "If an upstream server only exposes a legacy"
+ },
+ {
+  "id": 42,
+  "en": "If billed monthly rather than annually, Gemini Team Standard is $25 per seat per month and Gemini Team Premium is $125 per seat per month."
+ },
+ {
+  "id": 43,
+  "en": "If sign-in still fails,"
+ },
+ {
+  "id": 44,
+  "en": "If the App keeps waiting after you sign in,"
+ },
+ {
+  "id": 45,
+  "en": "If the App says your account can’t sign in,"
+ },
+ {
+  "id": 46,
+  "en": "If the App won’t open far enough to send feedback, visit the"
+ },
+ {
+  "id": 47,
+  "en": "If the browser doesn’t open,"
+ },
+ {
+  "id": 48,
+  "en": "If the window is still blank on the latest version, you can’t reach the in-app feedback form, so get help from the"
+ },
+ {
+  "id": 49,
+  "en": "If these steps don’t fix the problem, go to"
+ },
+ {
+  "id": 50,
+  "en": "If you already have access,"
+ },
+ {
+  "id": 51,
+  "en": "If you trust a parent directory\nsuch as"
+ },
+ {
+  "id": 52,
+  "en": "If you use antivirus or endpoint security software, allow Antigravity in it."
+ },
+ {
+  "id": 53,
+  "en": "If you use antivirus or endpoint security software, check that it isn’t blocking Antigravity."
+ },
+ {
+  "id": 54,
+  "en": "If you use the"
+ },
+ {
+  "id": 55,
+  "en": "If you use the Antigravity CLI (agy) every day, you probably run multiple agents in parallel across repositories, branches, and SSH hosts."
+ },
+ {
+  "id": 56,
+  "en": "If your account has a single business plan (such as Workspace pay-as-you-go), Antigravity selects it automatically. Otherwise, on"
+ },
+ {
+  "id": 57,
+  "en": "If your account has only one business plan (such as"
+ },
+ {
+  "id": 58,
+  "en": "If your email address exists in multiple identity providers, sign in with the identity bound to your Gemini Enterprise license."
+ },
+ {
+  "id": 59,
+  "en": "If your network still blocks the connection, ask your administrator to allow the hosts listed in"
+ },
+ {
+  "id": 60,
+  "en": "If your organization authenticates through an external identity provider,"
+ },
+ {
+  "id": 61,
+  "en": "If your organization falls outside these requirements, deploy"
+ },
+ {
+  "id": 62,
+  "en": "If your organization manages Gemini Enterprise licenses in"
+ },
+ {
+  "id": 63,
+  "en": "If your organization needs Workforce Identity Federation (BYOID), regional data residency ("
+ },
+ {
+  "id": 64,
+  "en": "If your organization restricts outbound developer traffic using corporate firewalls, proxies, or context-aware access rules, allowlist the following endpoints over TCP port"
+ },
+ {
+  "id": 65,
+  "en": "If your repository is open locally in the Antigravity App or Antigravity CLI alongside your"
+ },
+ {
+  "id": 66,
+  "en": "If your team uses both Cursor and Antigravity, put shared project instructions in"
+ },
+ {
+  "id": 67,
+  "en": "If you’re migrating after December 31, 2026, skip this step. Your GitHub repositories, branches, pull requests, and any"
+ },
+ {
+  "id": 68,
+  "en": "If you’re purchasing a new subscription, enable"
+ },
+ {
+  "id": 69,
+  "en": "Illustrative estimate of annual extra research capacity across five of the nine packages if all patches raised to date are merged and adopted: ~2.5B CPU core-hours/year (just under half from merged PRs, the rest in review). Applying workload-weighted speed-ups across LAMMPS, CP2K, CESM, WRF, and GROMACS to UK ARCHER2 usage (Nov 2025–Oct 2026) corresponds to ~96M core-hours/year on that machine alone. To extrapolate globally, we scale LAMMPS, CP2K, and GROMACS by each package’s UK share of citing papers (4.9–5.6%, OpenAlex), calibrate CESM and WRF against"
+ },
+ {
+  "id": 70,
+  "en": "Image generation is available only on"
+ },
+ {
+  "id": 71,
+  "en": "In Command Prompt:"
+ },
+ {
+  "id": 72,
+  "en": "In Gemini Enterprise, Orchestrator always pairs"
+ },
+ {
+  "id": 73,
+  "en": "In Gemini Enterprise, third-party partner models require"
+ },
+ {
+  "id": 74,
+  "en": "In Gemini Enterprise, third-party partner models require administrator opt-in and are billed by token consumption across four thinking levels (low, medium, high, and max)."
+ },
+ {
+  "id": 75,
+  "en": "In Google Cloud–managed Gemini Enterprise, administrators centrally govern agent permissions, external network/MCP access, multi-agent capabilities, and compliance logging under"
+ },
+ {
+  "id": 76,
+  "en": "In an initial design round, we used"
+ },
+ {
+  "id": 77,
+  "en": "In coastal oceans, brown algae use the enzyme terpene synthase 5AT to build specialized natural products. Because marine brown algae are sparse in standard protein catalogs—which are heavily dominated by bacteria, fungi, and land plants—this enzyme represents an extreme evolutionary orphan."
+ },
+ {
+  "id": 78,
+  "en": "In computational science, faster code does not just save compute; it expands which questions can be answered. Shortening a two-week xTB conformer search on a lab server to roughly one week, or cutting over USD 100,000"
+ },
+ {
+  "id": 79,
+  "en": "In tandem, Gemini curated sequences from a second, faster bacterial family and added family control tags to co-train a single model across both families, generating additional designs for each (Fig. 3A). Across both rounds, top pLM designs outpaced all screened natural relatives in both families (Fig. 3B): our best Family 1 design (~70% identity) ran"
+ },
+ {
+  "id": 80,
+  "en": "In the Antigravity App, repository-level executable customizations (MCP servers,\nJSON hooks, workspace custom agents, Python workflows, executable components of\nrepository-bundled plugins, and workspace environment variables) stay blocked in\nRestricted Mode until you trust every folder in the project. Rules, agent\nskills, and legacy Markdown workflows load without trusting the folder. See"
+ },
+ {
+  "id": 81,
+  "en": "In-session polling or recurring checks"
+ },
+ {
+  "id": 82,
+  "en": "Include any error message (and trace ID, if shown) along with the log file from your most recent session:"
+ },
+ {
+  "id": 83,
+  "en": "Include reproducible timings and trade-offs in performance PRs."
+ },
+ {
+  "id": 84,
+  "en": "Included Gemini models"
+ },
+ {
+  "id": 85,
+  "en": "Included by default"
+ },
+ {
+  "id": 86,
+  "en": "Included models"
+ },
+ {
+  "id": 87,
+  "en": "Included usage"
+ },
+ {
+  "id": 88,
+  "en": "Includes:"
+ },
+ {
+  "id": 89,
+  "en": "Individual Google AI plans do not support the following options:"
+ },
+ {
+  "id": 90,
+  "en": "Initial setup and"
+ },
+ {
+  "id": 91,
+  "en": "Inline SVG charts for the widget sandbox"
+ },
+ {
+  "id": 92,
+  "en": "Inside VS Code, Visual Studio, Eclipse, JetBrains IDEs, Android Studio, Zed, or Xcode"
+ },
+ {
+  "id": 93,
+  "en": "Install a supported client"
+ },
+ {
+  "id": 94,
+  "en": "Installing or updating the App fails with a download error, or the App stops updating."
+ },
+ {
+  "id": 95,
+  "en": "Interactions API with a hosted Linux sandbox ("
+ },
+ {
+  "id": 96,
+  "en": "Interactive Quarterly Review Hub walkthrough: see how a spreadsheet, update docs, and an email thread flow into a 4-tab Q4 review hub (with auto-generated sample files if you want to try it first), set up Knowledge Work layout and Google Workspace plugins, run @drive with /generative_ui, inspect verified source traces and filter Customer Voice quotes by ARR impact, save formatting rules with /learn, and stage an unsent Gmail pre-read draft. The video has sound."
+ },
+ {
+  "id": 97,
+  "en": "Interactive cloud CLI"
+ },
+ {
+  "id": 98,
+  "en": "Interactive quarterly review hub"
+ },
+ {
+  "id": 99,
+  "en": "Interactive triage beats a wall of prose"
+ },
+ {
+  "id": 100,
+  "en": "Interactive widget does not appear in the CLI"
+ },
+ {
+  "id": 101,
+  "en": "Interactive widgets ("
+ },
+ {
+  "id": 102,
+  "en": "Introducing Agent View in Antigravity CLI"
+ },
+ {
+  "id": 103,
+  "en": "Introducing Agent View in Antigravity CLI - Blog"
+ },
+ {
+  "id": 104,
+  "en": "Introducing Agent View in Antigravity CLI | Google Antigravity Blog"
+ },
+ {
+  "id": 105,
+  "en": "Invoiced (offline terms), reseller-managed, non-card payment methods (such as PayPal or SEPA), free trials, and"
+ },
+ {
+  "id": 106,
+  "en": "Invoiced Cloud Billing account, or an upgraded self-serve Cloud Billing account with"
+ },
+ {
+  "id": 107,
+  "en": "Isolated Google-managed cloud environment (keeps running with your laptop closed)"
+ },
+ {
+  "id": 108,
+  "en": "I’m an existing Google Cloud user with a billing account"
+ },
+ {
+  "id": 109,
+  "en": "JSON allowlist."
+ },
+ {
+  "id": 110,
+  "en": "JavaScript"
+ },
+ {
+  "id": 111,
+  "en": "Jue Wang"
+ },
+ {
+  "id": 112,
+  "en": "Jules Model Context Protocol (MCP) connections aren’t included in"
+ },
+ {
+  "id": 113,
+  "en": "Jules Turndown changelog"
+ },
+ {
+  "id": 114,
+  "en": "Jules ran every task in a Google-hosted cloud VM. Antigravity gives you cloud execution through"
+ },
+ {
+  "id": 115,
+  "en": "Jules workflow"
+ },
+ {
+  "id": 116,
+  "en": "Keep complete ownership of your IP, with zero model training on your business data."
+ },
+ {
+  "id": 117,
+  "en": "Keep the GitHub App connected until the export finishes"
+ },
+ {
+  "id": 118,
+  "en": "Keeps the agent iterating until the goal is verified complete; does not bypass tool approval prompts, which are controlled by"
+ },
+ {
+  "id": 119,
+  "en": "Knowledge Work layout"
+ },
+ {
+  "id": 120,
+  "en": "LAMMPS (Atomistic materials simulation (alloys, polymers)): 24% average time saved, up to 48% max in a single workflow (1 merged · 6 in review)"
+ },
+ {
+  "id": 121,
+  "en": "Large multi-chain assemblies:"
+ },
+ {
+  "id": 122,
+  "en": "Lawstronaut Legal Research external documentation"
+ },
+ {
+  "id": 123,
+  "en": "Learning Proposal"
+ },
+ {
+  "id": 124,
+  "en": "Learning from past data to score de novo enzymes"
+ },
+ {
+  "id": 125,
+  "en": "Learnosity Build Aide external documentation"
+ },
+ {
+  "id": 126,
+  "en": "Legacy Gemini CLI keys"
+ },
+ {
+  "id": 127,
+  "en": "Legacy Markdown workflows are deprecated. For step-by-step prompt instructions,\nmove them to"
+ },
+ {
+  "id": 128,
+  "en": "Lewis Conway"
+ },
+ {
+  "id": 129,
+  "en": "Licensing"
+ },
+ {
+  "id": 130,
+  "en": "Ligand-binding pocket edits weakened substrate binding:"
+ },
+ {
+  "id": 131,
+  "en": "LigandMPNN"
+ },
+ {
+  "id": 132,
+  "en": "Lightweight first-party Gemini models continue to run in the background for high-frequency client-side coordination—such as context management and summaries. These background models consume first-party tokens, which can incur charges."
+ },
+ {
+  "id": 133,
+  "en": "Linked Git worktrees:"
+ },
+ {
+  "id": 134,
+  "en": "Linux and macOS"
+ },
+ {
+  "id": 135,
+  "en": "Linux:"
+ },
+ {
+  "id": 136,
+  "en": "Loaded automatically at workspace and global ("
+ },
+ {
+  "id": 137,
+  "en": "Loaded automatically in both Cursor and Antigravity without migration ("
+ },
+ {
+  "id": 138,
+  "en": "Local App, CLI, and IDE extensions"
+ },
+ {
+  "id": 139,
+  "en": "Local Git checkout ("
+ },
+ {
+  "id": 140,
+  "en": "Local Python harness"
+ },
+ {
+  "id": 141,
+  "en": "Local client configuration"
+ },
+ {
+  "id": 142,
+  "en": "Local edits on a de novo 4MU-Ac esterase showing mutation locations, initial screening rates across 30 active variants, and Michaelis-Menten kinetics"
+ },
+ {
+  "id": 143,
+  "en": "Local terminal, headless CI ("
+ },
+ {
+  "id": 144,
+  "en": "Location: Global"
+ },
+ {
+  "id": 145,
+  "en": "Looking for smaller team plans or $0-seat-fee usage billing?"
+ },
+ {
+  "id": 146,
+  "en": "Loop mutations to speed up catalysis:"
+ },
+ {
+  "id": 147,
+  "en": "Luca Schulz"
+ },
+ {
+  "id": 148,
+  "en": "Lucy Colwell"
+ },
+ {
+  "id": 149,
+  "en": "M AgriLife Research"
+ },
+ {
+  "id": 150,
+  "en": "MCP allowlists"
+ },
+ {
+  "id": 151,
+  "en": "MCP tools or"
+ },
+ {
+  "id": 152,
+  "en": "Make sure the new\nfolder is your active project first:"
+ },
+ {
+  "id": 153,
+  "en": "Making durable progress requires technical advances in multiple fields and deep partnerships across AI and plant science. We warmly encourage researchers across fields such as photosynthesis, enzyme design and engineering, organelle delivery, and crop breeding to build on these advances."
+ },
+ {
+  "id": 154,
+  "en": "Manage Gemini Enterprise in the"
+ },
+ {
+  "id": 155,
+  "en": "Manage Shopify store data through Matrixify: bulk import, export, update, and migrate."
+ },
+ {
+  "id": 156,
+  "en": "Manage pay-as-you-go usage"
+ },
+ {
+  "id": 157,
+  "en": "Manage prepaid credits"
+ },
+ {
+  "id": 158,
+  "en": "Manage the same Google Workspace plugins from your synced"
+ },
+ {
+  "id": 159,
+  "en": "Manage the server with"
+ },
+ {
+  "id": 160,
+  "en": "Manage users"
+ },
+ {
+  "id": 161,
+  "en": "Manage your plan later"
+ },
+ {
+  "id": 162,
+  "en": "Managed in"
+ },
+ {
+  "id": 163,
+  "en": "Managed in the Google Cloud console (requires a GCP project, API enablement, and IAM roles)"
+ },
+ {
+  "id": 164,
+  "en": "Management surface"
+ },
+ {
+  "id": 165,
+  "en": "Managing Antigravity in the Gemini Admin Console?"
+ },
+ {
+  "id": 166,
+  "en": "Many startup and sign-in problems are already fixed in recent releases. Before you try anything else, update to the latest version from the"
+ },
+ {
+  "id": 167,
+  "en": "Map your day-to-day Cursor workflows to Antigravity’s built-in commands and agent surfaces:"
+ },
+ {
+  "id": 168,
+  "en": "Map your exported Jules files to Antigravity"
+ },
+ {
+  "id": 169,
+  "en": "Map your regular Gemini CLI commands and configuration files to their Antigravity equivalents:"
+ },
+ {
+  "id": 170,
+  "en": "Matrixify external documentation"
+ },
+ {
+  "id": 171,
+  "en": "Max in a single workflow"
+ },
+ {
+  "id": 172,
+  "en": "Max:"
+ },
+ {
+  "id": 173,
+  "en": "Merge the useful entries from"
+ },
+ {
+  "id": 174,
+  "en": "Metadata logging"
+ },
+ {
+  "id": 175,
+  "en": "Methanoculleus"
+ },
+ {
+  "id": 176,
+  "en": "Methanogenic archaeal arm-swapped trimer"
+ },
+ {
+  "id": 177,
+  "en": "Methodology"
+ },
+ {
+  "id": 178,
+  "en": "Metrics Explorer"
+ },
+ {
+  "id": 179,
+  "en": "Michael V LeVine"
+ },
+ {
+  "id": 180,
+  "en": "Michael V. LeVine"
+ },
+ {
+  "id": 181,
+  "en": "Migrate from Jules"
+ },
+ {
+  "id": 182,
+  "en": "Migrate from Jules Antigravity App Get started"
+ },
+ {
+  "id": 183,
+  "en": "Migrate from Jules | Google Antigravity Docs"
+ },
+ {
+  "id": 184,
+  "en": "Mint external documentation"
+ },
+ {
+  "id": 185,
+  "en": "Model Context Protocol (MCP) servers"
+ },
+ {
+  "id": 186,
+  "en": "Model availability"
+ },
+ {
+  "id": 187,
+  "en": "Model unavailable, retrying"
+ },
+ {
+  "id": 188,
+  "en": "Models and hybrid execution"
+ },
+ {
+  "id": 189,
+  "en": "Models and hybrid execution Antigravity App Business"
+ },
+ {
+  "id": 190,
+  "en": "Models and hybrid execution | Google Antigravity Docs"
+ },
+ {
+  "id": 191,
+  "en": "Models and supported surfaces"
+ },
+ {
+  "id": 192,
+  "en": "Models such as AlphaFold 3 (AF3) have transformed 3D structure prediction of proteins and biomolecular complexes."
+ },
+ {
+  "id": 193,
+  "en": "Models such as AlphaFold 3 (AF3) have transformed 3D structure prediction of proteins and biomolecular complexes. Still, certain targets remain challenging—especially rare, fast-evolving proteins with few known relatives, and giant complexes built from many identical subunits. To improve performance, Gemini agents in Google Antigravity combine AF3 with biological reasoning and iterative refinement to mine metagenomic databases, build better sequence alignments, and assemble large complexes—delivering major accuracy gains across CASP17 targets from the “Difficult Protein Structures and Complexes” group."
+ },
+ {
+  "id": 194,
+  "en": "Molecular docking for drug screening"
+ },
+ {
+  "id": 195,
+  "en": "Molecular dynamics for protein folding"
+ },
+ {
+  "id": 196,
+  "en": "Monthly spend limit"
+ },
+ {
+  "id": 197,
+  "en": "More in Deep dives"
+ },
+ {
+  "id": 198,
+  "en": "More in Science"
+ },
+ {
+  "id": 199,
+  "en": "Most speed-ups come from clear, verifiable fixes removing repeated work, redundant transforms, or wasted memory traffic hidden inside large codebases:"
+ },
+ {
+  "id": 200,
+  "en": "Move durable instructions and test commands into"
+ },
+ {
+  "id": 201,
+  "en": "Move hook definitions out of"
+ },
+ {
+  "id": 202,
+  "en": "Move your repositories, setup scripts, repository memories, environment variables, and scheduled tasks from Jules to Google Antigravity. Jules is read-only after November 11, 2026, and winds down on December 31, 2026."
+ },
+ {
+  "id": 203,
+  "en": "Mozark external documentation"
+ },
+ {
+  "id": 204,
+  "en": "Multi-agent commands"
+ },
+ {
+  "id": 205,
+  "en": "Multi-region data residency endpoints ("
+ },
+ {
+  "id": 206,
+  "en": "Multi-subunit scale bottleneck (Part 2 target):"
+ },
+ {
+  "id": 207,
+  "en": "Multiple plans available"
+ },
+ {
+  "id": 208,
+  "en": "Multiple plans or licenses appear during sign-in"
+ },
+ {
+  "id": 209,
+  "en": "Multiple windows:"
+ },
+ {
+  "id": 210,
+  "en": "NCAR Derecho"
+ },
+ {
+  "id": 211,
+  "en": "NSF ACCESS"
+ },
+ {
+  "id": 212,
+  "en": "Nano Banana, Gemini Omni, Genie 4, and Lyria"
+ },
+ {
+  "id": 213,
+  "en": "Native"
+ },
+ {
+  "id": 214,
+  "en": "Navigating enzyme sequence-structure space with Gemini 4 across three design approaches and three target enzymes of increasing size and complexity"
+ },
+ {
+  "id": 215,
+  "en": "Nearly all biomass on Earth—and over four-fifths of the calories we eat—derives from carbon fixed by Rubisco, the carboxylase of photosynthesis. Having evolved more than three billion years ago in an almost oxygen-free atmosphere, present-day plant Rubisco works slowly and mistakes oxygen for carbon dioxide roughly one in four times, driving wasteful photorespiration in staple crops. Across natural Rubiscos, speed appears to trade off against specificity—though whether that reflects a hard chemical ceiling or limited exploration of sequence space remains actively debated (Fig. 6A)."
+ },
+ {
+  "id": 216,
+  "en": "Need Google Cloud governance or more than 200 seats?"
+ },
+ {
+  "id": 217,
+  "en": "Needs you"
+ },
+ {
+  "id": 218,
+  "en": "Networking and endpoints"
+ },
+ {
+  "id": 219,
+  "en": "Networking and endpoints Antigravity App Business"
+ },
+ {
+  "id": 220,
+  "en": "Networking and endpoints | Google Antigravity Docs"
+ },
+ {
+  "id": 221,
+  "en": "New subscriptions enable this by default in their purchase region; existing subscriptions or additional regions must be toggled on manually."
+ },
+ {
+  "id": 222,
+  "en": "Next case study"
+ },
+ {
+  "id": 223,
+  "en": "Next, open"
+ },
+ {
+  "id": 224,
+  "en": "Next, we tried a harder goal: introducing DEHP hydrolysis into 19 natural esterases previously reported to lack this activity using Gemini’s biochemical knowledge and reasoning, allowing AF3 and LigandMPNN only for candidate scoring. Across 38 tested designs, most failed to yield active enzyme and only three showed trace activity, suggesting active-site editing remains challenging."
+ },
+ {
+  "id": 225,
+  "en": "No Gemini Enterprise license was found for this project and location"
+ },
+ {
+  "id": 226,
+  "en": "No Google Cloud project required for most teams"
+ },
+ {
+  "id": 227,
+  "en": "No additional seat license required, no seat caps"
+ },
+ {
+  "id": 228,
+  "en": "No automated Jules importer"
+ },
+ {
+  "id": 229,
+  "en": "No limit on number of seats"
+ },
+ {
+  "id": 230,
+  "en": "No plan found"
+ },
+ {
+  "id": 231,
+  "en": "No plan found for this account"
+ },
+ {
+  "id": 232,
+  "en": "No seat caps"
+ },
+ {
+  "id": 233,
+  "en": "No seat fee"
+ },
+ {
+  "id": 234,
+  "en": "No seat fee, no seat caps"
+ },
+ {
+  "id": 235,
+  "en": "No. Antigravity natively discovers"
+ },
+ {
+  "id": 236,
+  "en": "No. Built-in plugins, organization-managed plugins, plugins you installed using\nthe plugin manager, and plugins listed in your global"
+ },
+ {
+  "id": 237,
+  "en": "No. Your existing Markdown workflows keep working while you transition. For reusable step-by-step instructions, migrate them to"
+ },
+ {
+  "id": 238,
+  "en": "None. No terminal commands, local database, or external charting library required."
+ },
+ {
+  "id": 239,
+  "en": "Normal prompts start working right away, and"
+ },
+ {
+  "id": 240,
+  "en": "Normally, the baseline MSA pairs interacting chains by matching sequences from the same species. Because"
+ },
+ {
+  "id": 241,
+  "en": "Not eligible"
+ },
+ {
+  "id": 242,
+  "en": "Not self-serve today"
+ },
+ {
+  "id": 243,
+  "en": "Not supported"
+ },
+ {
+  "id": 244,
+  "en": "Not supported today"
+ },
+ {
+  "id": 245,
+  "en": "Not trusted:"
+ },
+ {
+  "id": 246,
+  "en": "Notify your users"
+ },
+ {
+  "id": 247,
+  "en": "Numbers look stale after someone edits the Sheet"
+ },
+ {
+  "id": 248,
+  "en": "OAuth, SSO"
+ },
+ {
+  "id": 249,
+  "en": "OS-level container isolation for shell commands and network restrictions ("
+ },
+ {
+  "id": 250,
+  "en": "Off by default; requires"
+ },
+ {
+  "id": 251,
+  "en": "Official"
+ },
+ {
+  "id": 252,
+  "en": "Older"
+ },
+ {
+  "id": 253,
+  "en": "On Linux and macOS, confirm"
+ },
+ {
+  "id": 254,
+  "en": "On Windows PowerShell, set each variable with"
+ },
+ {
+  "id": 255,
+  "en": "On Windows,"
+ },
+ {
+  "id": 256,
+  "en": "On Windows, download the script first so that you can pass a flag to it. In PowerShell:"
+ },
+ {
+  "id": 257,
+  "en": "On Windows, run"
+ },
+ {
+  "id": 258,
+  "en": "On Windows, save the schema to a file and pass its path. Windows PowerShell 5.1 and Command Prompt remove the double quotes from an inline JSON string:"
+ },
+ {
+  "id": 259,
+  "en": "On a work network, ask your administrator to allow the update and download hosts listed in"
+ },
+ {
+  "id": 260,
+  "en": "On the model esterase described above, over 1,500 prior measurements provided significant training data. Real-world targets rarely come with that luxury, so we turned our attention to a more challenging ester hydrolysis reaction: degrading bis(2-ethylhexyl) phthalate (DEHP), a toxic plastic additive that pollutes soil and water."
+ },
+ {
+  "id": 261,
+  "en": "On your first business sign-in, review"
+ },
+ {
+  "id": 262,
+  "en": "Onboarding\nFriction"
+ },
+ {
+  "id": 263,
+  "en": "Onboarding workflow"
+ },
+ {
+  "id": 264,
+  "en": "Once Antigravity updates the hub, save those preferences for future\nconversations with the"
+ },
+ {
+  "id": 265,
+  "en": "Once enabled by your administrator, models appear automatically in your client:"
+ },
+ {
+  "id": 266,
+  "en": "Once migrated, you can use"
+ },
+ {
+  "id": 267,
+  "en": "Once your administrator enables pay-as-you-go and adds prepaid credits, reopen Antigravity or go to"
+ },
+ {
+  "id": 268,
+  "en": "Once your hub is open, paste any follow-up prompt below into the same\nconversation, or click"
+ },
+ {
+  "id": 269,
+  "en": "Once your settings are imported, map your daily Claude Code habits to Antigravity’s built-in commands and orchestration features:"
+ },
+ {
+  "id": 270,
+  "en": "Once you’re signed in, explore core Antigravity workflows—or try a guided walkthrough in"
+ },
+ {
+  "id": 271,
+  "en": "One preference pass sticks across quarters"
+ },
+ {
+  "id": 272,
+  "en": "Only selected models"
+ },
+ {
+  "id": 273,
+  "en": "Open Algolia DocSearch in the Antigravity App"
+ },
+ {
+  "id": 274,
+  "en": "Open Algolia DocSearch plugin in Antigravity"
+ },
+ {
+  "id": 275,
+  "en": "Open Braintrust in the Antigravity App"
+ },
+ {
+  "id": 276,
+  "en": "Open Braintrust plugin in Antigravity"
+ },
+ {
+  "id": 277,
+  "en": "Open Designkit in the Antigravity App"
+ },
+ {
+  "id": 278,
+  "en": "Open Designkit plugin in Antigravity"
+ },
+ {
+  "id": 279,
+  "en": "Open Earth Science in the Antigravity App"
+ },
+ {
+  "id": 280,
+  "en": "Open Earth Science plugin in Antigravity"
+ },
+ {
+  "id": 281,
+  "en": "Open Framer in the Antigravity App"
+ },
+ {
+  "id": 282,
+  "en": "Open Framer plugin in Antigravity"
+ },
+ {
+  "id": 283,
+  "en": "Open GC AI in the Antigravity App"
+ },
+ {
+  "id": 284,
+  "en": "Open GC AI plugin in Antigravity"
+ },
+ {
+  "id": 285,
+  "en": "Open Google Cloud project billing"
+ },
+ {
+  "id": 286,
+  "en": "Open Graphify in the Antigravity App"
+ },
+ {
+  "id": 287,
+  "en": "Open Graphify plugin in Antigravity"
+ },
+ {
+  "id": 288,
+  "en": "Open Human-Robot Interaction in the Antigravity App"
+ },
+ {
+  "id": 289,
+  "en": "Open Human-Robot Interaction plugin in Antigravity"
+ },
+ {
+  "id": 290,
+  "en": "Open Lawstronaut Legal Research in the Antigravity App"
+ },
+ {
+  "id": 291,
+  "en": "Open Lawstronaut Legal Research plugin in Antigravity"
+ },
+ {
+  "id": 292,
+  "en": "Open Learnosity Build Aide in the Antigravity App"
+ },
+ {
+  "id": 293,
+  "en": "Open Learnosity Build Aide plugin in Antigravity"
+ },
+ {
+  "id": 294,
+  "en": "Open Matrixify in the Antigravity App"
+ },
+ {
+  "id": 295,
+  "en": "Open Matrixify plugin in Antigravity"
+ },
+ {
+  "id": 296,
+  "en": "Open Mint in the Antigravity App"
+ },
+ {
+  "id": 297,
+  "en": "Open Mint plugin in Antigravity"
+ },
+ {
+  "id": 298,
+  "en": "Open Mozark in the Antigravity App"
+ },
+ {
+  "id": 299,
+  "en": "Open Mozark plugin in Antigravity"
+ },
+ {
+  "id": 300,
+  "en": "Open Robotics Hardware Design in the Antigravity App"
+ },
+ {
+  "id": 301,
+  "en": "Open Robotics Hardware Design plugin in Antigravity"
+ },
+ {
+  "id": 302,
+  "en": "Open Robotics Overview in the Antigravity App"
+ },
+ {
+  "id": 303,
+  "en": "Open Robotics Overview plugin in Antigravity"
+ },
+ {
+  "id": 304,
+  "en": "Open Robotics Planning &amp; Control in the Antigravity App"
+ },
+ {
+  "id": 305,
+  "en": "Open Robotics Planning &amp; Control plugin in Antigravity"
+ },
+ {
+  "id": 306,
+  "en": "Open Robotics Simulation (MuJoCo) in the Antigravity App"
+ },
+ {
+  "id": 307,
+  "en": "Open Robotics Simulation (MuJoCo) plugin in Antigravity"
+ },
+ {
+  "id": 308,
+  "en": "Open Tiiny Host in the Antigravity App"
+ },
+ {
+  "id": 309,
+  "en": "Open Tiiny Host plugin in Antigravity"
+ },
+ {
+  "id": 310,
+  "en": "Open Usage"
+ },
+ {
+  "id": 311,
+  "en": "Open a folder or isolated Git worktree in the App, run the CLI in your repository, or chat from your IDE."
+ },
+ {
+  "id": 312,
+  "en": "Open any session’s latest update in the preview pane immediately, with no extra model calls or quota usage. When a command needs permission, allow it or deny it with a reason right from the preview pane without switching context."
+ },
+ {
+  "id": 313,
+  "en": "Open bare"
+ },
+ {
+  "id": 314,
+  "en": "Open latest update in preview pane"
+ },
+ {
+  "id": 315,
+  "en": "Open the Antigravity panel or agent view in your editor—VS Code, Visual Studio, Eclipse, IntelliJ-based IDEs, Android Studio, Zed (via"
+ },
+ {
+  "id": 316,
+  "en": "Open the enterprise SSO option"
+ },
+ {
+  "id": 317,
+  "en": "OpenAlex"
+ },
+ {
+  "id": 318,
+  "en": "Opt in to the direct Gemini API backend in"
+ },
+ {
+  "id": 319,
+  "en": "Option 1: Connect a Google Cloud project"
+ },
+ {
+  "id": 320,
+  "en": "Option 2: Create and use an API key"
+ },
+ {
+  "id": 321,
+  "en": "Optional pay-as-you-go overages"
+ },
+ {
+  "id": 322,
+  "en": "Optional: Let Antigravity prepare your repository files"
+ },
+ {
+  "id": 323,
+  "en": "Or click"
+ },
+ {
+  "id": 324,
+  "en": "Or specify a base model ID with"
+ },
+ {
+  "id": 325,
+  "en": "Or use in the Python SDK"
+ },
+ {
+  "id": 326,
+  "en": "Organization usage limits"
+ },
+ {
+  "id": 327,
+  "en": "Organizations requiring more than 200 seats, pooled quotas, invoiced billing, or Google Cloud compliance controls should deploy"
+ },
+ {
+  "id": 328,
+  "en": "Organizations that need more than 200 seats, regional data residency ("
+ },
+ {
+  "id": 329,
+  "en": "Organization’s prepaid credit balance is exhausted"
+ },
+ {
+  "id": 330,
+  "en": "Other billing options"
+ },
+ {
+  "id": 331,
+  "en": "Other plan options"
+ },
+ {
+  "id": 332,
+  "en": "Other plans"
+ },
+ {
+  "id": 333,
+  "en": "Our 4MU-Ac and DEHP esterase campaigns tested how well Gemini could make local edits and take large sequence leaps on single-chain hydrolases. Next, we brought that approach to a far harder target—a multi-subunit carbon-fixing enzyme constrained by one of biology’s most famous kinetic trade-offs: Rubisco."
+ },
+ {
+  "id": 334,
+  "en": "Our data suggests that Gemini can navigate the sequence–function space of a bacterial Rubisco. However, overcoming fundamental kinetic trade-offs and translating biochemical advances to crops will be far harder. Plant Rubisco is a 16-subunit complex requiring specialized chaperones for functional assembly, plastid delivery remains unsolved in major cereals, and real-world yield depends on balancing kinetics with heat resilience and nitrogen cost. A concrete goal is to improve kinetic parameters of Rubisco in a way that could translate to improvements in crop yields—combining faster carboxylation with the high CO"
+ },
+ {
+  "id": 335,
+  "en": "Outside of file access policy"
+ },
+ {
+  "id": 336,
+  "en": "Overview and routing guide for the Antigravity Robotics plugin suite and companion CAD and Simulation plugin, plus a skill for packaging and sharing robotics demos."
+ },
+ {
+  "id": 337,
+  "en": "Ox247 presents the same pairing challenge as Case 4, only much more extreme. Its compact SLPL type is rarer in standard databases and too divergent from other"
+ },
+ {
+  "id": 338,
+  "en": "Paid individual plans"
+ },
+ {
+  "id": 339,
+  "en": "Paid, card-paying Google Workspace"
+ },
+ {
+  "id": 340,
+  "en": "Parallel runs ("
+ },
+ {
+  "id": 341,
+  "en": "Parent discovery up to the repository root:"
+ },
+ {
+  "id": 342,
+  "en": "Part 1: Curating better evolutionary alignments"
+ },
+ {
+  "id": 343,
+  "en": "Part 2: Assembling large complexes — the 17-chain T2404 complex"
+ },
+ {
+  "id": 344,
+  "en": "Pass the key to"
+ },
+ {
+  "id": 345,
+  "en": "Past Jules sessions are read-only archives and don’t import as resumable chats. Apply any unpushed"
+ },
+ {
+  "id": 346,
+  "en": "Paste the sign-in URL or provider path from your administrator into"
+ },
+ {
+  "id": 347,
+  "en": "Pause / play"
+ },
+ {
+  "id": 348,
+  "en": "Pause structure rotation"
+ },
+ {
+  "id": 349,
+  "en": "Pay As You Go and API keys"
+ }
+]

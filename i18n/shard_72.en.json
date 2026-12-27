@@ -1,0 +1,314 @@
+[
+ {
+  "id": 1,
+  "en": "when no turn is executing and the session is ready for input."
+ },
+ {
+  "id": 2,
+  "en": "when non-empty, since"
+ },
+ {
+  "id": 3,
+  "en": "when not reported and"
+ },
+ {
+  "id": 4,
+  "en": "when reconnecting:"
+ },
+ {
+  "id": 5,
+  "en": "when specified; you can set any combination of limits together."
+ },
+ {
+  "id": 6,
+  "en": "when starting the agent. When a\ncustom"
+ },
+ {
+  "id": 7,
+  "en": "when subagents are disabled also raises"
+ },
+ {
+  "id": 8,
+  "en": "when the model explicitly recorded zero tokens for that category:"
+ },
+ {
+  "id": 9,
+  "en": "when the runtime should spawn and manage a local MCP server subprocess and communicate over standard input and output. Environment variables in"
+ },
+ {
+  "id": 10,
+  "en": "when the session starts."
+ },
+ {
+  "id": 11,
+  "en": "when the step carries a finalized response message."
+ },
+ {
+  "id": 12,
+  "en": "when unannotated or annotated as"
+ },
+ {
+  "id": 13,
+  "en": "when unset)."
+ },
+ {
+  "id": 14,
+  "en": "when using"
+ },
+ {
+  "id": 15,
+  "en": "when you intentionally want to mutate an ancestor scope)."
+ },
+ {
+  "id": 16,
+  "en": "when you need custom proxy URLs,\ncustom HTTP headers, an explicit API key, or"
+ },
+ {
+  "id": 17,
+  "en": "when you only need the final string:"
+ },
+ {
+  "id": 18,
+  "en": "when you want\nthe model to call"
+ },
+ {
+  "id": 19,
+  "en": "when you want to attach"
+ },
+ {
+  "id": 20,
+  "en": "when you want to override the agent’s persona\nwith"
+ },
+ {
+  "id": 21,
+  "en": "whenever"
+ },
+ {
+  "id": 22,
+  "en": "whenever you pair sandboxing with"
+ },
+ {
+  "id": 23,
+  "en": "whenever you use a"
+ },
+ {
+  "id": 24,
+  "en": "while"
+ },
+ {
+  "id": 25,
+  "en": "while denying"
+ },
+ {
+  "id": 26,
+  "en": "while keeping"
+ },
+ {
+  "id": 27,
+  "en": "while the agent session has an active"
+ },
+ {
+  "id": 28,
+  "en": "while write tools or MCP servers are active without a"
+ },
+ {
+  "id": 29,
+  "en": "with ADC), or custom"
+ },
+ {
+  "id": 30,
+  "en": "with OS file watching ("
+ },
+ {
+  "id": 31,
+  "en": "with a vision-capable LiteRT-LM checkpoint (such as Gemma 4)\nand optional"
+ },
+ {
+  "id": 32,
+  "en": "with an OTLP exporter."
+ },
+ {
+  "id": 33,
+  "en": "with explicit"
+ },
+ {
+  "id": 34,
+  "en": "with inline source)."
+ },
+ {
+  "id": 35,
+  "en": "with isolated custom tools, and a 3-tier"
+ },
+ {
+  "id": 36,
+  "en": "with isolated tools, and three-tier nested delegation using"
+ },
+ {
+  "id": 37,
+  "en": "with no auth arguments. Either"
+ },
+ {
+  "id": 38,
+  "en": "with no model arguments, the SDK populates\ntwo default targets defined in"
+ },
+ {
+  "id": 39,
+  "en": "with other explicit rules (including"
+ },
+ {
+  "id": 40,
+  "en": "with sandboxed, pre-configured, or local models"
+ },
+ {
+  "id": 41,
+  "en": "with the default GPU backend on a host where\nMetal or CUDA acceleration is not detected, the SDK logs a startup warning\nbecause quantized local inference on CPU can be slow. Pass"
+ },
+ {
+  "id": 42,
+  "en": "with the default section title"
+ },
+ {
+  "id": 43,
+  "en": "with underscores, such as"
+ },
+ {
+  "id": 44,
+  "en": "with your Google Cloud"
+ },
+ {
+  "id": 45,
+  "en": "without OS sandboxing."
+ },
+ {
+  "id": 46,
+  "en": "without awaiting it, then call"
+ },
+ {
+  "id": 47,
+  "en": "without emitting a separate text reply."
+ },
+ {
+  "id": 48,
+  "en": "without losing events. An internal lock\nserializes upstream pulls, and any stream error is recorded and re-raised to\neach cursor that reaches the end of the buffer."
+ },
+ {
+  "id": 49,
+  "en": "without registering a"
+ },
+ {
+  "id": 50,
+  "en": "without removing its configuration."
+ },
+ {
+  "id": 51,
+  "en": "workflow"
+ },
+ {
+  "id": 52,
+  "en": "workflow script that executed."
+ },
+ {
+  "id": 53,
+  "en": "workflow scripts ("
+ },
+ {
+  "id": 54,
+  "en": "working directories, and"
+ },
+ {
+  "id": 55,
+  "en": "working directories, and workflow scripts) to the\nconfigured workspace directories (along with"
+ },
+ {
+  "id": 56,
+  "en": "works with streaming cursors and multimodal"
+ },
+ {
+  "id": 57,
+  "en": "wrapper, open a"
+ },
+ {
+  "id": 58,
+  "en": "wrapper."
+ },
+ {
+  "id": 59,
+  "en": "wrappers exposed as tools (with optional auto-injected"
+ },
+ {
+  "id": 60,
+  "en": "wrappers, and callable class or dataclass instances (both sync and"
+ },
+ {
+  "id": 61,
+  "en": "write to the local scope (so per-turn or per-operation updates do not overwrite parent session values; access"
+ },
+ {
+  "id": 62,
+  "en": "written by performance engineers. We evaluated this approach on these five kernels using both"
+ },
+ {
+  "id": 63,
+  "en": "yardstick"
+ },
+ {
+  "id": 64,
+  "en": "yields"
+ },
+ {
+  "id": 65,
+  "en": "you pass to"
+ },
+ {
+  "id": 66,
+  "en": "yourself."
+ },
+ {
+  "id": 67,
+  "en": "yourself:"
+ },
+ {
+  "id": 68,
+  "en": "— attach GitHub repositories, Google Drive files, and local uploads."
+ },
+ {
+  "id": 69,
+  "en": "— commit Git changes, open an interactive terminal, preview web apps, and run browser automation."
+ },
+ {
+  "id": 70,
+  "en": "— configure setup scripts,"
+ },
+ {
+  "id": 71,
+  "en": "— launch from the web, Antigravity App, or Antigravity CLI."
+ },
+ {
+  "id": 72,
+  "en": "— run recurring scheduled automations and parallel"
+ },
+ {
+  "id": 73,
+  "en": "— use"
+ },
+ {
+  "id": 74,
+  "en": "’s auto-applied lightweight defaults). Pass"
+ },
+ {
+  "id": 75,
+  "en": "“Optimize the p95 latency of this parser on bench/run.sh while keeping all unit tests passing”"
+ },
+ {
+  "id": 76,
+  "en": "“Optimize this Pallas kernel against bench/eval.py.”"
+ },
+ {
+  "id": 77,
+  "en": "↑ Ad-hoc steering to Orchestrator"
+ },
+ {
+  "id": 78,
+  "en": "↑ Adversarial probes on Worker Fleet"
+ }
+]

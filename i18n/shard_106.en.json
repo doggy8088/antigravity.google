@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "downloads, sign-in pages, payment surfaces, and blocked file types stay gated or blocked."
+ },
+ {
+  "id": 2,
+  "en": "effort (or highest enabled). Pairing"
+ },
+ {
+  "id": 3,
+  "en": "enabled for Google Workspace accounts), complete any in-app verification prompt, or check usage and subscription status under"
+ },
+ {
+  "id": 4,
+  "en": "enabled on Android, iOS, and iPadOS (GitHub repository connections and OAuth Marketplace plugins on Remote Agents require a personal Google Account—see"
+ },
+ {
+  "id": 5,
+  "en": "enabled) on the same host where"
+ },
+ {
+  "id": 6,
+  "en": "enabled), and connected Google Cloud\npay-as-you-go projects, the browser subagent runs directly inside the App’s\nbuilt-in side-panel browser rather than Google Chrome. It keeps an isolated,\npersistent cookie profile per Antigravity account, separate from Chrome; refer\nto"
+ },
+ {
+  "id": 7,
+  "en": "enabled), and connected Google Cloud pay-as-you-go\nprojects, the built-in browser isolates"
+ },
+ {
+  "id": 8,
+  "en": "enabled), and connected Google Cloud pay-as-you-go projects\nto preview local servers, read docs next to your code, and send page context\nback to the agent"
+ },
+ {
+  "id": 9,
+  "en": "enabled), or a connected Google Cloud pay-as-you-go project,\nskip this section—"
+ },
+ {
+  "id": 10,
+  "en": "enabled), or a connected Google Cloud pay-as-you-go project, you don’t need to\nset up Chrome or type a slash command first. Describe what you want verified,\ntested, or researched in the message box, and the main agent starts a"
+ },
+ {
+  "id": 11,
+  "en": "enabled. Machines signed in to the same personal or admin-enabled Google Workspace account appear automatically (or pair from"
+ },
+ {
+  "id": 12,
+  "en": "enables the sandbox automatically and auto-evaluates commands outside it so safe, reversible ones proceed while risky or irreversible ones ask ("
+ },
+ {
+  "id": 13,
+  "en": "error on ChromeOS"
+ },
+ {
+  "id": 14,
+  "en": "example prompt"
+ },
+ {
+  "id": 15,
+  "en": "executor) hands off normally; setting both to the same effort ("
+ },
+ {
+  "id": 16,
+  "en": "fails session\nauthentication. When connecting to multiple hosts—or if local port"
+ },
+ {
+  "id": 17,
+  "en": "filters), Agent View\ntreats the rest of the text as a single title-only phrase and skips full-text\nmessage search (for example,"
+ },
+ {
+  "id": 18,
+  "en": "first if you aren’t signed in or your\ncredentials expired). The CLI stays standalone—and rejects"
+ },
+ {
+  "id": 19,
+  "en": "first so Remote Control serves\nboth remote and local CLI sessions."
+ },
+ {
+  "id": 20,
+  "en": "folder if you used one previously):"
+ },
+ {
+  "id": 21,
+  "en": "followed by the task—the subagent runs directly inside the built-in browser with no external browser setup. In the Antigravity CLI and on free-tier or unmanaged Google Workspace accounts,"
+ },
+ {
+  "id": 22,
+  "en": "follows your device language settings,"
+ },
+ {
+  "id": 23,
+  "en": "footer notice is visible (8 seconds)."
+ },
+ {
+  "id": 24,
+  "en": "for\nremote conversations."
+ },
+ {
+  "id": 25,
+  "en": "for Android, iOS, and iPadOS (work accounts require Antigravity App"
+ },
+ {
+  "id": 26,
+  "en": "for Android, iOS, and iPadOS)\nwhen enabled by your\nadministrator (off by default; see"
+ },
+ {
+  "id": 27,
+  "en": "for Gemini Enterprise) for the built-in browser."
+ },
+ {
+  "id": 28,
+  "en": "for Workspace pay-as-you-go and Gemini Team;"
+ },
+ {
+  "id": 29,
+  "en": "for a managed persistent server."
+ },
+ {
+  "id": 30,
+  "en": "for admin setup, BYOID/WIF, and VPC Service Controls."
+ },
+ {
+  "id": 31,
+  "en": "for all ports), and sensitive Google subdomains ("
+ },
+ {
+  "id": 32,
+  "en": "for direct browser access with no cloud relay."
+ },
+ {
+  "id": 33,
+  "en": "for endpoint precedence,"
+ },
+ {
+  "id": 34,
+  "en": "for fallbacks and"
+ },
+ {
+  "id": 35,
+  "en": "for flicker-free long sessions and locked scroll position while streaming."
+ },
+ {
+  "id": 36,
+  "en": "for full device and account details."
+ },
+ {
+  "id": 37,
+  "en": "for how you build and work"
+ },
+ {
+  "id": 38,
+  "en": "for list actions."
+ },
+ {
+  "id": 39,
+  "en": "for local HTTP servers such as"
+ },
+ {
+  "id": 40,
+  "en": "for local interactive sessions ("
+ },
+ {
+  "id": 41,
+  "en": "for minimum App versions). In the"
+ },
+ {
+  "id": 42,
+  "en": "for per-model-group remaining quota and reset timers, and view your active plan on the"
+ },
+ {
+  "id": 43,
+  "en": "for precompiled binaries)."
+ },
+ {
+  "id": 44,
+  "en": "for preset details and"
+ },
+ {
+  "id": 45,
+  "en": "for remote and cloud conversations (plus granular tool and network rules)."
+ },
+ {
+  "id": 46,
+  "en": "for repository-level MCP servers, hooks, custom agents, and plugins."
+ },
+ {
+  "id": 47,
+  "en": "for setup instructions or the"
+ },
+ {
+  "id": 48,
+  "en": "for setup prerequisites, API key configuration, and streaming examples."
+ },
+ {
+  "id": 49,
+  "en": "for the full guide, shortcuts, and settings, and tell us what works well or where you still hit friction on"
+ },
+ {
+  "id": 50,
+  "en": "for work accounts)."
+ },
+ {
+  "id": 51,
+  "en": "forwarding reminder (it never auto-launches\na browser):"
+ },
+ {
+  "id": 52,
+  "en": "fragment authenticates your browser tab locally—staying in\nthe URL fragment rather than HTTP request headers—and Antigravity clears it\nfrom the address bar once authenticated so your browser cleanly displays"
+ },
+ {
+  "id": 53,
+  "en": "fragment) in your browser.\nThe"
+ },
+ {
+  "id": 54,
+  "en": "from Google Play on your Android phone, foldable, or tablet ("
+ },
+ {
+  "id": 55,
+  "en": "from a conversation’s title-bar menu ("
+ },
+ {
+  "id": 56,
+  "en": "from the profile or gear button in\nthe top bar, and jump to"
+ },
+ {
+  "id": 57,
+  "en": "from your applications launcher or menu (on Linux, look for"
+ },
+ {
+  "id": 58,
+  "en": "full screen (altscreen)"
+ },
+ {
+  "id": 59,
+  "en": "grants when fetching web page Markdown for research."
+ },
+ {
+  "id": 60,
+  "en": "grants, not"
+ },
+ {
+  "id": 61,
+  "en": "handles required Linux dependencies and adds the"
+ },
+ {
+  "id": 62,
+  "en": "has no effect because no account session is stored."
+ },
+ {
+  "id": 63,
+  "en": "header matches the port the\nserver is bound to, so forwarding"
+ },
+ {
+  "id": 64,
+  "en": "header. Match both ports ("
+ },
+ {
+  "id": 65,
+  "en": "headers separate from your shared OAuth token store, and aren’t saved into conversation history or forks."
+ },
+ {
+  "id": 66,
+  "en": "headers, and OAuth/JWT tokens from logs."
+ },
+ {
+  "id": 67,
+  "en": "hosts to interact or sign in."
+ },
+ {
+  "id": 68,
+  "en": "iOS 26 or later / iPadOS 26 or later (iPhone, iPhone Duo, and iPad; personal Google Account or eligible Google Workspace account)"
+ },
+ {
+  "id": 69,
+  "en": "iPad"
+ },
+ {
+  "id": 70,
+  "en": "if requests fail."
+ },
+ {
+  "id": 71,
+  "en": "if tunneling)."
+ },
+ {
+  "id": 72,
+  "en": "in\nthe CLI)."
+ },
+ {
+  "id": 73,
+  "en": "in\nthe same editor without changing its Cloud Run service ID; URL updates take\nabout 8–10 seconds. If you map it in the sidecar and your app uses Google\nSign-In, ask Antigravity in chat to authorize the new domain afterward."
+ },
+ {
+  "id": 74,
+  "en": "in ACP editors"
+ },
+ {
+  "id": 75,
+  "en": "in Antigravity"
+ },
+ {
+  "id": 76,
+  "en": "in ChromeOS"
+ },
+ {
+  "id": 77,
+  "en": "in Chrome—useful if Linux is disabled on a managed Chromebook."
+ },
+ {
+  "id": 78,
+  "en": "in Cloud\nRun (Antigravity configures this automatically for apps it builds). Starter Tier\ndirect uploads support Node.js ("
+ },
+ {
+  "id": 79,
+  "en": "in Settings when system\nalerts are disabled; Android also supports"
+ },
+ {
+  "id": 80,
+  "en": "in a Remote Agents project in the Antigravity App or on the web)\nbefore deploying from Remote Agents."
+ },
+ {
+  "id": 81,
+  "en": "in a standalone session, the CLI stays open\nand displays a"
+ },
+ {
+  "id": 82,
+  "en": "in a terminal)."
+ },
+ {
+  "id": 83,
+  "en": "in both default single-process mode and"
+ },
+ {
+  "id": 84,
+  "en": "in chat (authorize in the App with a browser sign-in prompt). Requires"
+ },
+ {
+  "id": 85,
+  "en": "in earlier 2.x releases) in the left sidebar instead\nof"
+ },
+ {
+  "id": 86,
+  "en": "in earlier releases)"
+ },
+ {
+  "id": 87,
+  "en": "in place"
+ },
+ {
+  "id": 88,
+  "en": "in the\nright side panel to manage deployments without running commands. On"
+ },
+ {
+  "id": 89,
+  "en": "in the ADC JSON file → 2)"
+ },
+ {
+  "id": 90,
+  "en": "in the Antigravity App and Chrome DevTools"
+ },
+ {
+  "id": 91,
+  "en": "in the Antigravity App, enabled by default unless turned off by your administrator in the"
+ },
+ {
+  "id": 92,
+  "en": "in the Antigravity App, enabled by default unless turned off in the"
+ },
+ {
+  "id": 93,
+  "en": "in the Antigravity CLI, and wait for the window to reset—or ask your administrator to enable pay-as-you-go prepaid credits under"
+ },
+ {
+  "id": 94,
+  "en": "in the Antigravity CLI."
+ },
+ {
+  "id": 95,
+  "en": "in the Antigravity CLI. See"
+ },
+ {
+  "id": 96,
+  "en": "in the App (or"
+ },
+ {
+  "id": 97,
+  "en": "in the CLI and IDE, or\nthe App’s bundled Node.js runtime). Supports Chrome DevTools performance\ntraces, Lighthouse audits, heap snapshots, device/network throttling, custom\nscript evaluation ("
+ },
+ {
+  "id": 98,
+  "en": "in the CLI) to combine a larger planner model with a faster executor model for higher quality, faster turnaround, and lower token usage:"
+ },
+ {
+  "id": 99,
+  "en": "in the CLI). Direct Google Cloud project connections require the"
+ },
+ {
+  "id": 100,
+  "en": "in the CLI. Standalone"
+ },
+ {
+  "id": 101,
+  "en": "in the ChromeOS"
+ },
+ {
+  "id": 102,
+  "en": "in the ChromeOS shelf, select"
+ },
+ {
+  "id": 103,
+  "en": "in the Gemini Admin Console."
+ },
+ {
+  "id": 104,
+  "en": "in the Google Cloud console, the built-in\nbrowser and"
+ },
+ {
+  "id": 105,
+  "en": "in the Settings sidebar, or\npress"
+ },
+ {
+  "id": 106,
+  "en": "in the bottom-right status bar and select"
+ },
+ {
+  "id": 107,
+  "en": "in the chat\nprompt to leave the TUI without stopping running turns, subagents, or"
+ },
+ {
+  "id": 108,
+  "en": "in the chat composer and select"
+ },
+ {
+  "id": 109,
+  "en": "in the chat panel to inspect session token usage and remaining account quota without running a model turn. Note that"
+ },
+ {
+  "id": 110,
+  "en": "in the chat panel, open"
+ },
+ {
+  "id": 111,
+  "en": "in the chat prompt (or close the\nterminal). Active turns keep running on the shared server; run"
+ },
+ {
+  "id": 112,
+  "en": "in the desktop Antigravity App (or from a conversation’s title-bar menu ("
+ },
+ {
+  "id": 113,
+  "en": "in the editor’s chat panel to view session token usage and remaining model quota without sending a prompt (refer to"
+ },
+ {
+  "id": 114,
+  "en": "in the footer to open the Google Cloud console."
+ },
+ {
+  "id": 115,
+  "en": "in the list at any time to see your active bindings."
+ },
+ {
+  "id": 116,
+  "en": "in the message box (or, on an eligible Antigravity App account\nwith the built-in browser active, ask in plain language):"
+ },
+ {
+  "id": 117,
+  "en": "in the message box composer)."
+ },
+ {
+  "id": 118,
+  "en": "in the model selector (or"
+ },
+ {
+  "id": 119,
+  "en": "in the model selector) in the Antigravity App, or by running"
+ },
+ {
+  "id": 120,
+  "en": "in the model selector) in the Antigravity App, or run"
+ },
+ {
+  "id": 121,
+  "en": "in the model selector)."
+ },
+ {
+  "id": 122,
+  "en": "in the right side panel and clicking"
+ },
+ {
+  "id": 123,
+  "en": "in the saved JSON file to paint your terminal background with the scheme’s"
+ },
+ {
+  "id": 124,
+  "en": "in the side panel (include"
+ },
+ {
+  "id": 125,
+  "en": "in the terminal when you want to stop\nthe server."
+ },
+ {
+  "id": 126,
+  "en": "in the toolbar. Right-click images to"
+ },
+ {
+  "id": 127,
+  "en": "include the"
+ },
+ {
+  "id": 128,
+  "en": "including"
+ },
+ {
+  "id": 129,
+  "en": "incompatible protocol version"
+ },
+ {
+  "id": 130,
+  "en": "indicators under"
+ },
+ {
+  "id": 131,
+  "en": "inheritance, and terminal screen painting:"
+ },
+ {
+  "id": 132,
+  "en": "inside a session"
+ },
+ {
+  "id": 133,
+  "en": "inside an active CLI prompt or launch with"
+ },
+ {
+  "id": 134,
+  "en": "inside the CLI to open the interactive"
+ },
+ {
+  "id": 135,
+  "en": "install cleanly."
+ },
+ {
+  "id": 136,
+  "en": "installer ("
+ },
+ {
+  "id": 137,
+  "en": "installs and leaves"
+ },
+ {
+  "id": 138,
+  "en": "instance or local service holds port"
+ },
+ {
+  "id": 139,
+  "en": "instead (refer to"
+ },
+ {
+  "id": 140,
+  "en": "instead of the terminal UI."
+ },
+ {
+  "id": 141,
+  "en": "instead. See"
+ },
+ {
+  "id": 142,
+  "en": "instead:"
+ },
+ {
+  "id": 143,
+  "en": "interactively; in non-interactive shells, refuses to interrupt active work unless you pass"
+ },
+ {
+  "id": 144,
+  "en": "interfaces—optimized for single-hand triage on phones and two-pane side-by-side review on unfolded Android foldables, Android tablets, iPhone Duo, and iPad."
+ },
+ {
+  "id": 145,
+  "en": "into the background server. Pass"
+ },
+ {
+  "id": 146,
+  "en": "is\nalready busy—change both sides together:"
+ },
+ {
+  "id": 147,
+  "en": "is\nenabled by your administrator), and unmanaged"
+ },
+ {
+  "id": 148,
+  "en": "is Google’s fast, high-efficiency model built for focused\nexecution, high-frequency coding workflows, and parallel subagent tasks. It’s\nthe default model for Free, Google AI Plus, and standard Google AI Pro trial\naccounts, and is available on all plans."
+ },
+ {
+  "id": 149,
+  "en": "is a launch mode of"
+ },
+ {
+  "id": 150,
+  "en": "is already in use, Antigravity CLI exits immediately with an\nerror telling you to retry with"
+ },
+ {
+  "id": 151,
+  "en": "is also supported in the Antigravity\nIDE ("
+ },
+ {
+  "id": 152,
+  "en": "is applied (other"
+ },
+ {
+  "id": 153,
+  "en": "is available on all personal Google Account plans (Free, Google AI Plus, Google AI Pro, and Google AI Ultra), and on eligible"
+ },
+ {
+  "id": 154,
+  "en": "is available on all plans and is the default model for Free, Google AI Plus, and standard Google AI Pro trial accounts ("
+ },
+ {
+  "id": 155,
+  "en": "is created after startup) for file additions, edits, renames, and removals:"
+ },
+ {
+  "id": 156,
+  "en": "is currently English-only."
+ },
+ {
+  "id": 157,
+  "en": "is enabled by an administrator), and connected Google Cloud pay-as-you-go projects, ask in plain language or type"
+ },
+ {
+  "id": 158,
+  "en": "is enabled by an administrator), and connected Google Cloud pay-as-you-go projects, the agent can also drive the built-in browser directly across single or parallel tabs—ask in plain language or run"
+ },
+ {
+  "id": 159,
+  "en": "is enabled by an administrator), and connected Google Cloud pay-as-you-go projects, the main agent can launch single or parallel"
+ },
+ {
+  "id": 160,
+  "en": "is enabled by an administrator, and connected Google Cloud pay-as-you-go projects). Antigravity IDE doesn’t include a built-in browser and always runs browser tasks in your local Google Chrome when you invoke"
+ },
+ {
+  "id": 161,
+  "en": "is enabled by default unless\nan administrator turns it off."
+ },
+ {
+  "id": 162,
+  "en": "is enabled by your\nadministrator), and connected Google Cloud pay-as-you-go projects (refer to"
+ },
+ {
+  "id": 163,
+  "en": "is enabled by your administrator), and unmanaged"
+ },
+ {
+  "id": 164,
+  "en": "is enabled in"
+ },
+ {
+  "id": 165,
+  "en": "is enabled, and connected Google Cloud pay-as-you-go projects)."
+ },
+ {
+  "id": 166,
+  "en": "is for personal Google Accounts only."
+ },
+ {
+  "id": 167,
+  "en": "is not supported). It is available across"
+ },
+ {
+  "id": 168,
+  "en": "is omitted)."
+ },
+ {
+  "id": 169,
+  "en": "is passed. Launches with"
+ },
+ {
+  "id": 170,
+  "en": "is personal Google Accounts only;"
+ },
+ {
+  "id": 171,
+  "en": "is rolling out gradually on"
+ },
+ {
+  "id": 172,
+  "en": "is still set to"
+ },
+ {
+  "id": 173,
+  "en": "is supported on Gemini Neon, Gemini Helium, and Gemini Hydrogen):"
+ },
+ {
+  "id": 174,
+  "en": "is the default executor model for"
+ },
+ {
+  "id": 175,
+  "en": "is unset while"
+ },
+ {
+  "id": 176,
+  "en": "is used),"
+ },
+ {
+  "id": 177,
+  "en": "isn’t available):"
+ },
+ {
+  "id": 178,
+  "en": "isn’t set)."
+ },
+ {
+  "id": 179,
+  "en": "isn’t set):"
+ },
+ {
+  "id": 180,
+  "en": "it. Repository-level"
+ },
+ {
+  "id": 181,
+  "en": "key"
+ },
+ {
+  "id": 182,
+  "en": "key (set"
+ },
+ {
+  "id": 183,
+  "en": "keys are ignored)."
+ },
+ {
+  "id": 184,
+  "en": "keys to move\nacross matching rows and sections."
+ },
+ {
+  "id": 185,
+  "en": "label)."
+ },
+ {
+  "id": 186,
+  "en": "later to reattach."
+ },
+ {
+  "id": 187,
+  "en": "launches directly in Agent View (takes effect on the next launch). Launches with"
+ },
+ {
+  "id": 188,
+  "en": "layout as the desktop Antigravity App, with cloud-first differences:"
+ },
+ {
+  "id": 189,
+  "en": "layout right toward the single-conversation view ("
+ },
+ {
+  "id": 190,
+  "en": "layout to view, add, or authenticate custom MCP servers)."
+ },
+ {
+  "id": 191,
+  "en": "layout):"
+ },
+ {
+  "id": 192,
+  "en": "layout, the CLI restores your saved"
+ },
+ {
+  "id": 193,
+  "en": "light and dark mode. Each custom theme has a light or dark polarity (set with"
+ },
+ {
+  "id": 194,
+  "en": "limits (with\nin-app upgrade or"
+ },
+ {
+  "id": 195,
+  "en": "limits, and in-app upgrade or"
+ },
+ {
+  "id": 196,
+  "en": "line)."
+ },
+ {
+  "id": 197,
+  "en": "links are rewritten automatically to"
+ },
+ {
+  "id": 198,
+  "en": "list actions replace\nonly the list’s default keys for that action and don’t affect typing in the\nchat pane. They can’t reuse a layout shortcut or a global navigation key that\nAgent View already uses."
+ },
+ {
+  "id": 199,
+  "en": "list only"
+ },
+ {
+  "id": 200,
+  "en": "location) or"
+ },
+ {
+  "id": 201,
+  "en": "locations. Organizations pinned to other regions fall back to"
+ },
+ {
+  "id": 202,
+  "en": "macOS / Linux / ChromeOS / Googlebook"
+ },
+ {
+  "id": 203,
+  "en": "macOS / Linux:"
+ },
+ {
+  "id": 204,
+  "en": "macOS 12 (Monterey)+, Windows 10 (64-bit)+, or Linux / ChromeOS (Linux development environment) / Googlebook (glibc >= 2.28, glibcxx >= 3.4.25)."
+ },
+ {
+  "id": 205,
+  "en": "macOS/Linux"
+ },
+ {
+  "id": 206,
+  "en": "mapping) in chat or in the Google Cloud console, switch to an existing billed project, or ask Antigravity in chat to upgrade your project (or click"
+ },
+ {
+  "id": 207,
+  "en": "mapping)."
+ },
+ {
+  "id": 208,
+  "en": "marker in diffs (also low effort indicator)."
+ },
+ {
+  "id": 209,
+  "en": "marker in diffs."
+ },
+ {
+  "id": 210,
+  "en": "masked surfaces"
+ },
+ {
+  "id": 211,
+  "en": "match (or a full-line"
+ },
+ {
+  "id": 212,
+  "en": "may type a curly quote\n("
+ },
+ {
+  "id": 213,
+  "en": "menu beside any installed plugin (or open the plugin card) to enable, disable, or configure it. If a disabled plugin requires setup—such as MCP configuration variables or a"
+ },
+ {
+  "id": 214,
+  "en": "mid-session,"
+ },
+ {
+  "id": 215,
+  "en": "mode\n(working directly in the folder) or"
+ },
+ {
+  "id": 216,
+  "en": "mode\nand logo finish."
+ },
+ {
+  "id": 217,
+  "en": "mode (creating an isolated\nGit worktree)."
+ },
+ {
+  "id": 218,
+  "en": "mode (refer to"
+ },
+ {
+  "id": 219,
+  "en": "mode only"
+ },
+ {
+  "id": 220,
+  "en": "mode turns this on automatically)."
+ },
+ {
+  "id": 221,
+  "en": "mode when you want visual diff review, rendered Markdown\nartifacts, and multi-conversation tabs in a browser without installing the\ndesktop Antigravity App:"
+ },
+ {
+  "id": 222,
+  "en": "mode)"
+ },
+ {
+  "id": 223,
+  "en": "mode), the web ("
+ },
+ {
+  "id": 224,
+  "en": "mode, and your custom themes."
+ },
+ {
+  "id": 225,
+  "en": "mode. When omitted, the CLI infers polarity from"
+ },
+ {
+  "id": 226,
+  "en": "mode:"
+ },
+ {
+  "id": 227,
+  "en": "must come"
+ },
+ {
+  "id": 228,
+  "en": "navigation and standard HTTP(S)"
+ },
+ {
+  "id": 229,
+  "en": "needed). If Windows IPv6 localhost forwarding\ndoesn’t connect, replace"
+ },
+ {
+  "id": 230,
+  "en": "net-terms (invoiced) billing"
+ },
+ {
+  "id": 231,
+  "en": "never calls a model\nor uses quota"
+ },
+ {
+  "id": 232,
+  "en": "next to it and follow"
+ },
+ {
+  "id": 233,
+  "en": "next to the search field."
+ },
+ {
+  "id": 234,
+  "en": "now supports Gemini Helium as an\nexecutor model. Instead of switching models mid-task, Orchestrator uses a larger\nreasoning model like Gemini Neon or Gemini Carbon for planning while handing off\ntask execution to a faster model. If the executor model hits friction, it hands\nback to the planner to inspect state, repair the plan, and resume execution,\nstretching your quota further on every run."
+ },
+ {
+  "id": 235,
+  "en": "offers to import MCP servers, skills, rules, and instructions from"
+ },
+ {
+  "id": 236,
+  "en": "on\nWindows and Linux. If that shortcut types a curly quote ("
+ },
+ {
+  "id": 237,
+  "en": "on\nmacOS /"
+ },
+ {
+  "id": 238,
+  "en": "on\npersonal Google Accounts, Google Workspace pay-as-you-go, Gemini Team, and\nGemini Enterprise plans (when"
+ },
+ {
+  "id": 239,
+  "en": "on Android)."
+ },
+ {
+  "id": 240,
+  "en": "on Android, iOS, and iPadOS) when enabled by your administrator"
+ },
+ {
+  "id": 241,
+  "en": "on Android, iOS, iPadOS) are available on pay-as-you-go or eligible"
+ },
+ {
+  "id": 242,
+  "en": "on Gemini Enterprise whenever at least one eligible planner and one eligible executor model are allowed). Custom planner and executor selection is available in local sessions on"
+ },
+ {
+  "id": 243,
+  "en": "on Google AI Pro and Google AI Ultra personal accounts."
+ },
+ {
+  "id": 244,
+  "en": "on Google AI Pro/Ultra personal accounts, and partners such as"
+ },
+ {
+  "id": 245,
+  "en": "on Google AI Ultra,\nGoogle AI Pro, Gemini Team plans, Google Workspace pay-as-you-go, or Gemini\nEnterprise (where enabled) to plan with Gemini Neon by default and hand\nimplementation steps to a faster executor, or choose Gemini Neon as the\nexecutor itself."
+ },
+ {
+  "id": 246,
+  "en": "on Starter Tier (or"
+ },
+ {
+  "id": 247,
+  "en": "on Windows and Linux from any active view."
+ },
+ {
+  "id": 248,
+  "en": "on Windows and Linux to jump\ndirectly to a setting. Matching settings also appear in the"
+ },
+ {
+  "id": 249,
+  "en": "on Windows and Linux) to manage cloud\nenvironments, permissions, appearance, and account preferences in your browser.\nSelect a region below to inspect how cloud environments are configured:"
+ },
+ {
+  "id": 250,
+  "en": "on Windows and Linux) to monitor, search, and triage parallel conversations in a split terminal workspace ("
+ },
+ {
+  "id": 251,
+  "en": "on a card to install, or open the card to inspect its starter prompts,"
+ },
+ {
+  "id": 252,
+  "en": "on a custom scheme to remove its file from"
+ },
+ {
+  "id": 253,
+  "en": "on a local HTTP port instead of launching the terminal UI ("
+ },
+ {
+  "id": 254,
+  "en": "on a machine without\na desktop environment and open the workspace in your local browser."
+ },
+ {
+  "id": 255,
+  "en": "on a running conversation\nin Agent View, or run"
+ },
+ {
+  "id": 256,
+  "en": "on an"
+ },
+ {
+  "id": 257,
+  "en": "on an eligible Google Cloud Starter Tier project (or deploy to any standard billed Google Cloud project), map"
+ },
+ {
+  "id": 258,
+  "en": "on an expanded file card to open the full workspace file. On unfolded Android foldables and Android tablets ("
+ },
+ {
+  "id": 259,
+  "en": "on an unbilled standard project) to\nfinish in the Google Cloud console without redeploying, or click"
+ },
+ {
+  "id": 260,
+  "en": "on business and\nenterprise plans)."
+ },
+ {
+  "id": 261,
+  "en": "on headless Linux machines, WSL, containers, or alongside any editor—or tunnel over"
+ },
+ {
+  "id": 262,
+  "en": "on headless hosts without a keyring) and restores it\nautomatically on future launches."
+ },
+ {
+  "id": 263,
+  "en": "on iOS), supporting paste-code OAuth, API-key/HTTP Basic credentials, and multi-account connections. Inline cards in Remote Control runs install directly on the paired host (with confirmation on Android) and resume the turn once connected."
+ },
+ {
+  "id": 264,
+  "en": "on macOS and Linux) so toolchains keep working."
+ },
+ {
+  "id": 265,
+  "en": "on macOS instead of opening Agent View"
+ },
+ {
+  "id": 266,
+  "en": "on macOS)"
+ },
+ {
+  "id": 267,
+  "en": "on macOS) while dragging with your mouse."
+ },
+ {
+  "id": 268,
+  "en": "on macOS, Windows, Linux, or Googlebook over an encrypted connection."
+ },
+ {
+  "id": 269,
+  "en": "on macOS, Windows, and Linux for personal\naccounts) and"
+ },
+ {
+  "id": 270,
+  "en": "on macOS/Linux)."
+ },
+ {
+  "id": 271,
+  "en": "on or off"
+ },
+ {
+  "id": 272,
+  "en": "on personal plans, or"
+ },
+ {
+  "id": 273,
+  "en": "on supported work accounts) to steer local sessions from"
+ },
+ {
+  "id": 274,
+  "en": "on supported work accounts), or open"
+ },
+ {
+  "id": 275,
+  "en": "on supported work accounts)."
+ },
+ {
+  "id": 276,
+  "en": "on supported work accounts, or a conversation’s title-bar menu ("
+ },
+ {
+  "id": 277,
+  "en": "on the host). When disabled by organization policy, reverse tunnels are blocked and remote handoff options appear disabled in the app and on"
+ },
+ {
+  "id": 278,
+  "en": "on the host."
+ },
+ {
+  "id": 279,
+  "en": "on the host—see"
+ },
+ {
+  "id": 280,
+  "en": "on the in-chat card, or open"
+ },
+ {
+  "id": 281,
+  "en": "on the last one."
+ },
+ {
+  "id": 282,
+  "en": "on the next launch ("
+ },
+ {
+  "id": 283,
+  "en": "on the shared-server update strip."
+ },
+ {
+  "id": 284,
+  "en": "on the theme card under"
+ },
+ {
+  "id": 285,
+  "en": "on your cloud sessions ("
+ },
+ {
+  "id": 286,
+  "en": "once enabled by an admin (off by default; see"
+ },
+ {
+  "id": 287,
+  "en": "only\nwhen the entire command or permission target fits on screen inside the dock."
+ },
+ {
+  "id": 288,
+  "en": "only (installed skills, rules, custom agents, and MCP tools remain active in the background; switch to"
+ },
+ {
+  "id": 289,
+  "en": "only and hides"
+ },
+ {
+  "id": 290,
+  "en": "only if you need to enter a"
+ },
+ {
+  "id": 291,
+  "en": "only), and"
+ },
+ {
+  "id": 292,
+  "en": "only). Executables, scripts, and active markup ("
+ },
+ {
+  "id": 293,
+  "en": "only): Never uses the alternate screen for standard\nfull-screen views."
+ },
+ {
+  "id": 294,
+  "en": "opens Agent View without starting a local shared server."
+ },
+ {
+  "id": 295,
+  "en": "opens a fresh conversation inside the Agent View pane; other built-in\nslash commands (such as"
+ },
+ {
+  "id": 296,
+  "en": "opens that project’s\nsettings by default. Otherwise, it opens global settings. To install or manage\nplugins, MCP servers, skills, rules, and custom agents, open"
+ },
+ {
+  "id": 297,
+  "en": "opens the terminal UI instead (or exits with an unknown-flag error)"
+ },
+ {
+  "id": 298,
+  "en": "options in Antigravity CLI."
+ },
+ {
+  "id": 299,
+  "en": "or\nlater for work accounts;"
+ },
+ {
+  "id": 300,
+  "en": "or\nlater. Use"
+ },
+ {
+  "id": 301,
+  "en": "or SSH."
+ },
+ {
+  "id": 302,
+  "en": "or Standard Mode with"
+ },
+ {
+  "id": 303,
+  "en": "or a paired Remote Control computer (when connected)."
+ },
+ {
+  "id": 304,
+  "en": "or affect other sessions, keep explicit"
+ },
+ {
+  "id": 305,
+  "en": "or auth failure over SSH"
+ },
+ {
+  "id": 306,
+  "en": "or browser ("
+ },
+ {
+  "id": 307,
+  "en": "or built output folders."
+ },
+ {
+  "id": 308,
+  "en": "or later for improved idle and SSH WebSocket reconnection and browser\nsign-in reliability. Run"
+ },
+ {
+  "id": 309,
+  "en": "or later for personal accounts, or"
+ },
+ {
+  "id": 310,
+  "en": "or later for the built-in browser."
+ },
+ {
+  "id": 311,
+  "en": "or later for work\naccounts):"
+ },
+ {
+  "id": 312,
+  "en": "or later or Antigravity CLI"
+ },
+ {
+  "id": 313,
+  "en": "or later so Agent View, its shortcuts, and"
+ },
+ {
+  "id": 314,
+  "en": "or later. Use"
+ },
+ {
+  "id": 315,
+  "en": "or later:"
+ },
+ {
+  "id": 316,
+  "en": "or launch in Agent View."
+ },
+ {
+  "id": 317,
+  "en": "or let users supply manual"
+ },
+ {
+  "id": 318,
+  "en": "or on"
+ },
+ {
+  "id": 319,
+  "en": "or over"
+ },
+ {
+  "id": 320,
+  "en": "or pass"
+ },
+ {
+  "id": 321,
+  "en": "or per-computer plugins, set your cloud"
+ },
+ {
+  "id": 322,
+  "en": "or per-computer plugins."
+ },
+ {
+  "id": 323,
+  "en": "or refer to"
+ },
+ {
+  "id": 324,
+  "en": "or remote Streamable HTTP MCP servers with OAuth (DCR and CIMD)."
+ },
+ {
+  "id": 325,
+  "en": "or standalone"
+ },
+ {
+  "id": 326,
+  "en": "or step between list-only, split, and single-conversation layouts ("
+ },
+ {
+  "id": 327,
+  "en": "or steps one layout left toward the list-only view ("
+ },
+ {
+  "id": 328,
+  "en": "or the relative luminance of"
+ },
+ {
+  "id": 329,
+  "en": "orchestrator (planner) model"
+ },
+ {
+  "id": 330,
+  "en": "outside built-in Git, Go, npm, and Python toolchains), and unapproved network domains."
+ },
+ {
+  "id": 331,
+  "en": "outside the EEA (including the EU), the UK, and Switzerland; in those regions, Google Antigravity remains supported on desktop (macOS, Windows, Linux, and Googlebook), the web, the IDE, and the CLI. For full device, plan, and host version details, see"
+ },
+ {
+  "id": 332,
+  "en": "override file intact rather than expanding it, place the file directly in"
+ },
+ {
+  "id": 333,
+  "en": "package ("
+ },
+ {
+  "id": 334,
+  "en": "package and distribute"
+ },
+ {
+  "id": 335,
+  "en": "package via the"
+ },
+ {
+  "id": 336,
+  "en": "packages above (see the"
+ },
+ {
+  "id": 337,
+  "en": "page in the Antigravity App.\nPlugins that declare only"
+ },
+ {
+  "id": 338,
+  "en": "page or when you enable a plugin that bundles the\nsidecar. Every argument must have a value before you can continue. Antigravity\nsaves argument values under"
+ },
+ {
+  "id": 339,
+  "en": "page where you pick\nboth. To import or create custom themes, run"
+ },
+ {
+  "id": 340,
+  "en": "page) or in"
+ },
+ {
+  "id": 341,
+  "en": "page, click the"
+ },
+ {
+  "id": 342,
+  "en": "pairs two models in a single conversation: a larger"
+ },
+ {
+  "id": 343,
+  "en": "panel ("
+ },
+ {
+  "id": 344,
+  "en": "panel in the desktop Antigravity App (macOS, Windows, and\nLinux) using any of the following methods:"
+ },
+ {
+  "id": 345,
+  "en": "panel is laid\nout:"
+ },
+ {
+  "id": 346,
+  "en": "panel opens below the prompt and lists each\nsetting with its current value."
+ },
+ {
+  "id": 347,
+  "en": "panels without clearing your terminal scrollback."
+ },
+ {
+  "id": 348,
+  "en": "path if you need"
+ },
+ {
+  "id": 349,
+  "en": "per Starter Tier project (shared across supported Google tools such as Google AI Studio)"
+ },
+ {
+  "id": 350,
+  "en": "phones, foldables, and tablets and"
+ }
+]

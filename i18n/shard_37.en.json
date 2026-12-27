@@ -1,0 +1,882 @@
+[
+ {
+  "id": 1400,
+  "en": "panel from the conversation header and choose"
+ },
+ {
+  "id": 1401,
+  "en": "panel stays hidden until a conversation produces output, omits the"
+ },
+ {
+  "id": 1402,
+  "en": "parameter receiving calls without that argument, so the value the model sends now reaches the tool."
+ },
+ {
+  "id": 1403,
+  "en": "passes your prompt to a family of agents: a coordinator that spins up specialized parallel workers in isolated git worktrees so edits never collide, and adversarial verifiers dedicated to running tests and challenging diffs. Every agent collaborates directly on a shared, append-only message board, parking at zero token cost when idle and activating the instant an agent needs input."
+ },
+ {
+  "id": 1404,
+  "en": "permission preset."
+ },
+ {
+  "id": 1405,
+  "en": "permission presets"
+ },
+ {
+  "id": 1406,
+  "en": "permission prompts"
+ },
+ {
+  "id": 1407,
+  "en": "personal Google Accounts"
+ },
+ {
+  "id": 1408,
+  "en": "picker, and pause instead of retrying when their model runs out of quota, and a monitor worker alerts the coordinator when the whole swarm stalls."
+ },
+ {
+  "id": 1409,
+  "en": "placeholder so you can edit it first (connected services such as Google Calendar, Drive, Slides, or Figma prompt you to sign in when you run the prompt). Selecting"
+ },
+ {
+  "id": 1410,
+  "en": "plans across the Antigravity App and the Antigravity\nCLI."
+ },
+ {
+  "id": 1411,
+  "en": "plans across the Google Antigravity App and the\nAntigravity CLI."
+ },
+ {
+  "id": 1412,
+  "en": "plugin in the background if needed, prefills"
+ },
+ {
+  "id": 1413,
+  "en": "prefix in the"
+ },
+ {
+  "id": 1414,
+  "en": "presets, navigating to an unapproved site pauses\nwith"
+ },
+ {
+  "id": 1415,
+  "en": "prompt offers per-run,\nconversation, or always-allow choices for that domain ("
+ },
+ {
+  "id": 1416,
+  "en": "queued-messages mode briefly disappearing from the conversation and reappearing when it arrived just as the turn ended."
+ },
+ {
+  "id": 1417,
+  "en": "recorded after a test run"
+ },
+ {
+  "id": 1418,
+  "en": "reloaded servers or a new turn started, so the sign-in link you already opened keeps working."
+ },
+ {
+  "id": 1419,
+  "en": "rendering mode the lines hidden under the pinned prompt header were scrolled past without ever being shown."
+ },
+ {
+  "id": 1420,
+  "en": "results; they are now cut cleanly with an ellipsis."
+ },
+ {
+  "id": 1421,
+  "en": "right next to your conversation so you can see\nevery click, scroll, and input as it happens:"
+ },
+ {
+  "id": 1422,
+  "en": "role-based onboarding flow"
+ },
+ {
+  "id": 1423,
+  "en": "row to the active-items tray below the prompt while a swarm runs, showing the latest post and the post count and then"
+ },
+ {
+  "id": 1424,
+  "en": "rows and"
+ },
+ {
+  "id": 1425,
+  "en": "rows, a"
+ },
+ {
+  "id": 1426,
+  "en": "rule for the\nsame site, including under the"
+ },
+ {
+  "id": 1427,
+  "en": "rule wins over an"
+ },
+ {
+  "id": 1428,
+  "en": "rules in"
+ },
+ {
+  "id": 1429,
+  "en": "rules under"
+ },
+ {
+  "id": 1430,
+  "en": "rules, and deduplication of rule files."
+ },
+ {
+  "id": 1431,
+  "en": "run agent work on\na schedule, but at different scopes:"
+ },
+ {
+  "id": 1432,
+  "en": "runs inside the built-in browser with no\nChrome or Node.js setup required."
+ },
+ {
+  "id": 1433,
+  "en": "runs so they no longer make a background model request to generate a conversation title that print mode never shows."
+ },
+ {
+  "id": 1434,
+  "en": "runs with the flag no longer wait on any remaining interaction, while your explicit deny rules still apply."
+ },
+ {
+  "id": 1435,
+  "en": "runs work while you’re still working in the current conversation.\nFor unattended, recurring jobs that should keep running when no conversation is\nopen, use"
+ },
+ {
+  "id": 1436,
+  "en": "same local\nmachine"
+ },
+ {
+  "id": 1437,
+  "en": "same machine"
+ },
+ {
+  "id": 1438,
+  "en": "scrolls down half a page."
+ },
+ {
+  "id": 1439,
+  "en": "scrolls the active text viewport down one page;"
+ },
+ {
+  "id": 1440,
+  "en": "scrolls the active text viewport up one page;"
+ },
+ {
+  "id": 1441,
+  "en": "scrolls up half a page."
+ },
+ {
+  "id": 1442,
+  "en": "section shows a notice instead of\nthese controls. For IDE browser settings ("
+ },
+ {
+  "id": 1443,
+  "en": "section to configure browser permissions:"
+ },
+ {
+  "id": 1444,
+  "en": "server reads certificates from the OS trust store (through"
+ },
+ {
+  "id": 1445,
+  "en": "session, run"
+ },
+ {
+  "id": 1446,
+  "en": "sessions dropping back to the default mode when an editor reloaded or resumed an open session, so a session in"
+ },
+ {
+  "id": 1447,
+  "en": "sessions exiting before the agent backend finished shutting down when the client closed the connection, which could interrupt saving conversation data."
+ },
+ {
+  "id": 1448,
+  "en": "sessions it now shows that session's agent, including a custom agent's commands."
+ },
+ {
+  "id": 1449,
+  "en": "sessions, so editors can switch a session to"
+ },
+ {
+  "id": 1450,
+  "en": "sessions, so they now appear in the"
+ },
+ {
+  "id": 1451,
+  "en": "sessions, where only a"
+ },
+ {
+  "id": 1452,
+  "en": "sessions, which failed and now upload successfully."
+ },
+ {
+  "id": 1453,
+  "en": "sessions, which now load in full up to 20 MiB and report an error above that instead of showing partial content."
+ },
+ {
+  "id": 1454,
+  "en": "setting: right away instead of queued, or queued instead of right away ("
+ },
+ {
+  "id": 1455,
+  "en": "setting; defaults to"
+ },
+ {
+  "id": 1456,
+  "en": "settings\ninto them; environment variables always take precedence. The extension keeps"
+ },
+ {
+  "id": 1457,
+  "en": "setup) and confirm"
+ },
+ {
+  "id": 1458,
+  "en": "setup):"
+ },
+ {
+  "id": 1459,
+  "en": "shares a single live Chrome connection and your active Chrome profile, run one browser session at a time; refer to"
+ },
+ {
+  "id": 1460,
+  "en": "ships with a built-in Swarm UI in Antigravity’s side pane (and a live full-screen terminal board via"
+ },
+ {
+  "id": 1461,
+  "en": "shows or hides the message,"
+ },
+ {
+  "id": 1462,
+  "en": "shows symlinked plugins again."
+ },
+ {
+  "id": 1463,
+  "en": "side panel"
+ },
+ {
+  "id": 1464,
+  "en": "side panel is available on all desktop Antigravity App accounts\n("
+ },
+ {
+  "id": 1465,
+  "en": "sidebar tree"
+ },
+ {
+  "id": 1466,
+  "en": "sidebar:"
+ },
+ {
+  "id": 1467,
+  "en": "site navigation and standard HTTP(S)"
+ },
+ {
+  "id": 1468,
+  "en": "so an unknown field under"
+ },
+ {
+  "id": 1469,
+  "en": "so commands on the built-in list of protected commands are no longer approved automatically and go through the usual checks, while every other command still runs without asking."
+ },
+ {
+  "id": 1470,
+  "en": "so the"
+ },
+ {
+  "id": 1471,
+  "en": "so the agent can create, fix, or explain rules, skills, plugins, hooks, and MCP servers."
+ },
+ {
+  "id": 1472,
+  "en": "so you can choose"
+ },
+ {
+  "id": 1473,
+  "en": "status row"
+ },
+ {
+  "id": 1474,
+  "en": "stays hidden until the conversation produces output, omits"
+ },
+ {
+  "id": 1475,
+  "en": "step through posts,"
+ },
+ {
+  "id": 1476,
+  "en": "stops the stream, closes menus, or clears the prompt."
+ },
+ {
+  "id": 1477,
+  "en": "subagent\nwhen a task needs live rendering, clicks or form input, responsive layout\nchecks, visual screenshots, console or network inspection, or pages where you’re\nsigned in."
+ },
+ {
+  "id": 1478,
+  "en": "subagent (plain-language prompts don’t auto-launch the browser subagent in the IDE). The subagent drives your local Google Chrome through the Chrome DevTools MCP server, which Antigravity IDE starts with"
+ },
+ {
+  "id": 1479,
+  "en": "subagent asks before\nrunning"
+ },
+ {
+  "id": 1480,
+  "en": "subagent asks for review ("
+ },
+ {
+  "id": 1481,
+  "en": "subagent automatically in the built-in browser:"
+ },
+ {
+  "id": 1482,
+  "en": "subagent can navigate pages, click and fill in forms, inspect console messages and network requests, run performance traces and Lighthouse audits, take screenshots, and optionally record page interactions as a WebM video (refer to"
+ },
+ {
+  "id": 1483,
+  "en": "subagent drives your local Google Chrome\n(version 144 or later) on the same machine through the Chrome DevTools MCP\nserver (launched with"
+ },
+ {
+  "id": 1484,
+  "en": "subagent in its own isolated context\nwindow:"
+ },
+ {
+  "id": 1485,
+  "en": "subagent open pages, click through flows, inspect console and network errors, take screenshots, and verify visual fixes before completing a task:"
+ },
+ {
+  "id": 1486,
+  "en": "subagent runs in its own isolated context window so page\nsnapshots and screenshots don’t crowd your main conversation:"
+ },
+ {
+  "id": 1487,
+  "en": "subagent to open pages, test flows,\ncapture screenshots, and inspect console errors or network requests. On personal\nGoogle Accounts in the Antigravity App ("
+ },
+ {
+  "id": 1488,
+  "en": "subagent works in your own Chrome, it shares\nthe same cookies and sign-ins as your normal Chrome browsing. It can open pages\non sites where you’re signed in, so allow only the sites that you want it to act\non. For details, refer to"
+ },
+ {
+  "id": 1489,
+  "en": "subagents\nautomatically from plain-language prompts—you don’t have to type"
+ },
+ {
+  "id": 1490,
+  "en": "subagents automatically in the built-in browser, or you can invoke"
+ },
+ {
+  "id": 1491,
+  "en": "subagents automatically); in the Antigravity CLI, the\nAntigravity IDE, and business or enterprise accounts, it connects to Google\nChrome ("
+ },
+ {
+  "id": 1492,
+  "en": "subagents concurrently. Each subagent\nowns its own dedicated tab in the side panel and cannot navigate, inspect, or\nclose another subagent’s tab or tabs that you opened yourself."
+ },
+ {
+  "id": 1493,
+  "en": "subagents in parallel isolated tabs."
+ },
+ {
+  "id": 1494,
+  "en": "subagents or your own custom subagents. Each subagent can share its\nparent’s workspace ("
+ },
+ {
+  "id": 1495,
+  "en": "subagents simultaneously in isolated tabs with an animated live cursor, zero focus theft, a one-click"
+ },
+ {
+  "id": 1496,
+  "en": "such as implementation plans (for\nexample, after you run"
+ },
+ {
+  "id": 1497,
+  "en": "supported MCP servers"
+ },
+ {
+  "id": 1498,
+  "en": "tab (while configured skills, rules, custom agents, and MCP servers continue running in the background) and tucks developer controls ("
+ },
+ {
+  "id": 1499,
+  "en": "tab and send the pre-filled command. The\nagent then asks for each detail:"
+ },
+ {
+  "id": 1500,
+  "en": "tab by selecting"
+ },
+ {
+  "id": 1501,
+  "en": "tab until you turn them on."
+ },
+ {
+  "id": 1502,
+  "en": "tab)"
+ },
+ {
+  "id": 1503,
+  "en": "tab, or from"
+ },
+ {
+  "id": 1504,
+  "en": "tab, where it’s listed\nunder"
+ },
+ {
+  "id": 1505,
+  "en": "tab, which\nopens a new conversation with the command filled in for you to send. The agent\nasks for a cadence, day, and time, pins the schedule to an IANA timezone with"
+ },
+ {
+  "id": 1506,
+  "en": "tab. Antigravity App only."
+ },
+ {
+  "id": 1507,
+  "en": "tabs when signed out, and updated the status bar item to reflect live sign-in status (\"Antigravity: Sign in\" when signed out, or \"Antigravity — signed in as"
+ },
+ {
+  "id": 1508,
+  "en": "takeover button, and pause-and-resume sign-in\nhandoff. On these accounts, the main agent also starts"
+ },
+ {
+  "id": 1509,
+  "en": "takeover button, and pause-and-resume sign-in handoff."
+ },
+ {
+  "id": 1510,
+  "en": "terminal shell integration"
+ },
+ {
+  "id": 1511,
+  "en": "that runs the tests and reviews all three diffs."
+ },
+ {
+  "id": 1512,
+  "en": "the folder where\nbuilt-in browser downloads are saved ("
+ },
+ {
+  "id": 1513,
+  "en": "to\nlet the agent run commands without asking."
+ },
+ {
+  "id": 1514,
+  "en": "to\nreturn to the prompt and respond."
+ },
+ {
+  "id": 1515,
+  "en": "to approve a\npending request from your main conversation."
+ },
+ {
+  "id": 1516,
+  "en": "to approve a pending request without leaving the\nmain conversation."
+ },
+ {
+  "id": 1517,
+  "en": "to approve a site request from your main\nconversation."
+ },
+ {
+  "id": 1518,
+  "en": "to approve each command, or"
+ },
+ {
+  "id": 1519,
+  "en": "to clear the filter."
+ },
+ {
+  "id": 1520,
+  "en": "to complete it from the suggestions), and then describe your\ntask:"
+ },
+ {
+  "id": 1521,
+  "en": "to configure allowed and denied sites for opening URLs and downloading files; refer to"
+ },
+ {
+  "id": 1522,
+  "en": "to configure your initial"
+ },
+ {
+  "id": 1523,
+  "en": "to connect to Google Chrome. Refer to"
+ },
+ {
+  "id": 1524,
+  "en": "to dismiss the row; a new post brings it back."
+ },
+ {
+  "id": 1525,
+  "en": "to drive local Google Chrome ("
+ },
+ {
+  "id": 1526,
+  "en": "to drive your local Google Chrome ("
+ },
+ {
+  "id": 1527,
+  "en": "to find a\nmember, and click a member to open its conversation."
+ },
+ {
+  "id": 1528,
+  "en": "to go back to the old behavior."
+ },
+ {
+  "id": 1529,
+  "en": "to have the agent set up a\nbackground automation. For a side-by-side comparison, refer to"
+ },
+ {
+  "id": 1530,
+  "en": "to import MCP servers, skills, rules, and instructions from Claude Code, Codex, Cursor, and Gemini CLI. You can dismiss any suggestion or switch layouts anytime in"
+ },
+ {
+  "id": 1531,
+  "en": "to jump to the next\nworker that’s waiting for a tool approval, or press"
+ },
+ {
+  "id": 1532,
+  "en": "to launch browser subagents directly inside the built-in browser—no Chrome install or setup required."
+ },
+ {
+  "id": 1533,
+  "en": "to manage"
+ },
+ {
+  "id": 1534,
+  "en": "to manage\nboth the built-in browser and the browser subagent:"
+ },
+ {
+  "id": 1535,
+  "en": "to manage the same controls; refer to the"
+ },
+ {
+  "id": 1536,
+  "en": "to monitor the browser subagent or respond to\nsite permission prompts, or press"
+ },
+ {
+  "id": 1537,
+  "en": "to navigate;\nclick the connection security icon in the address bar to check TLS certificate\ndetails or choose"
+ },
+ {
+  "id": 1538,
+  "en": "to open"
+ },
+ {
+  "id": 1539,
+  "en": "to open in your default external browser). To open a blank browser tab, press"
+ },
+ {
+  "id": 1540,
+  "en": "to open pages, interact\nwith your running app, inspect console and network activity, capture\nscreenshots, and verify visual fixes."
+ },
+ {
+  "id": 1541,
+  "en": "to open the live board\nfull screen. To type it quickly, enter"
+ },
+ {
+  "id": 1542,
+  "en": "to open the live board full screen."
+ },
+ {
+  "id": 1543,
+  "en": "to redo it."
+ },
+ {
+  "id": 1544,
+  "en": "to reject it."
+ },
+ {
+  "id": 1545,
+  "en": "to remove visited URLs and address-bar\nautocomplete suggestions. (To clear cookies and storage for a specific site,\nclick the security icon in that site’s address bar and choose"
+ },
+ {
+  "id": 1546,
+  "en": "to resolve all pending\nchanges at once."
+ },
+ {
+  "id": 1547,
+  "en": "to return to the current state."
+ },
+ {
+  "id": 1548,
+  "en": "to see\nthe swarm’s workers by name and open any worker’s conversation."
+ },
+ {
+  "id": 1549,
+  "en": "to show posts from or\nto one member, and turn"
+ },
+ {
+  "id": 1550,
+  "en": "to start with the default"
+ },
+ {
+  "id": 1551,
+  "en": "to stop the CLI from extracting and running its bundled"
+ },
+ {
+  "id": 1552,
+  "en": "to stream logs from\nthe background server."
+ },
+ {
+  "id": 1553,
+  "en": "to switch into the subagent’s conversation and watch it work, or press"
+ },
+ {
+  "id": 1554,
+  "en": "to take over, or\nclick the subagent’s name in your conversation to inspect its step log:"
+ },
+ {
+  "id": 1555,
+  "en": "to test local development sites, read documentation, and verify visual changes."
+ },
+ {
+  "id": 1556,
+  "en": "to the JSON input that hooks receive, so a single hook command can handle several events, knows the agent's working directory, and can match a"
+ },
+ {
+  "id": 1557,
+  "en": "to try the new Knowledge Work layout today."
+ },
+ {
+  "id": 1558,
+  "en": "to undo an individual or file-level"
+ },
+ {
+  "id": 1559,
+  "en": "to use an automatically assigned port, or set a fixed port for remote and port-forwarded environments."
+ },
+ {
+  "id": 1560,
+  "en": "to view downloaded files; click"
+ },
+ {
+  "id": 1561,
+  "en": "to watch the board. Its\nswarm actions appear as compact tool rows in the transcript."
+ },
+ {
+  "id": 1562,
+  "en": "toggle and code syntax preview."
+ },
+ {
+  "id": 1563,
+  "en": "toggle in Antigravity"
+ },
+ {
+  "id": 1564,
+  "en": "tool groups, inline code diffs, line counts, and subagent cards in the thread; permission prompts include raw command-rule editors."
+ },
+ {
+  "id": 1565,
+  "en": "tool window opens automatically on first launch, docked as a tab next to Solution Explorer. To open it later, navigate to"
+ },
+ {
+  "id": 1566,
+  "en": "tool window, you can control how much the agent\ndoes on its own:"
+ },
+ {
+  "id": 1567,
+  "en": "tool window, you can track the parent agent and any child"
+ },
+ {
+  "id": 1568,
+  "en": "tree to"
+ },
+ {
+  "id": 1569,
+  "en": "turning Claude Code plugin commands into skills that did not load or were all named"
+ },
+ {
+  "id": 1570,
+  "en": "turns hanging when a tool call needed a second permission approval, such as a command that asks again after its first approval; the editor now receives a new permission request instead of the turn waiting forever."
+ },
+ {
+  "id": 1571,
+  "en": "turns your conversation into a coordinator that\nsplits a task across named workers, usually with a verifier that reviews and\ntests their changes. Unlike subagents, which report privately to the agent that\nstarted them, swarm workers coordinate on one shared message board with"
+ },
+ {
+  "id": 1572,
+  "en": "twice to clear your prompt box (when no streaming is active)"
+ },
+ {
+  "id": 1573,
+  "en": "unchanged, which caused the plugin's hooks to be skipped;"
+ },
+ {
+  "id": 1574,
+  "en": "unless the gateway runs on the same machine ("
+ },
+ {
+  "id": 1575,
+  "en": "unless you want to force a browser subagent run. For the complete App\nwalkthrough and demos, refer to"
+ },
+ {
+  "id": 1576,
+  "en": "until the coordinator creates the board."
+ },
+ {
+  "id": 1577,
+  "en": "warning, which asks you to run"
+ },
+ {
+  "id": 1578,
+  "en": "when UI plugins or MCP Apps are active)."
+ },
+ {
+  "id": 1579,
+  "en": "when one focused side task can run in the\nbackground while you keep working."
+ },
+ {
+  "id": 1580,
+  "en": "when the model took more than 60 seconds to start responding, which are now retried."
+ },
+ {
+  "id": 1581,
+  "en": "when the problem is hard rather than large, and\nyou want several lines of reasoning checked against each other."
+ },
+ {
+  "id": 1582,
+  "en": "when the project spans many milestones and\nneeds an upfront specification and strict verification before handoff."
+ },
+ {
+  "id": 1583,
+  "en": "when the server reconnected during sign-in, such as when"
+ },
+ {
+  "id": 1584,
+  "en": "when the swarm finishes; press"
+ },
+ {
+  "id": 1585,
+  "en": "when the task is large but divides cleanly, and you want to watch\nand steer a team as it works."
+ },
+ {
+  "id": 1586,
+  "en": "when you sign in with Application Default Credentials ("
+ },
+ {
+  "id": 1587,
+  "en": "when you want the agent in your current\nconversation to wake up after a timer or poll an operation while you keep\nworking."
+ },
+ {
+  "id": 1588,
+  "en": "when your home is"
+ },
+ {
+  "id": 1589,
+  "en": "wherever the CLI itself offers Auto mode; it approves edits inside the workspace and runs commands in the terminal sandbox, and still asks before commands that would leave the sandbox unless Auto mode's review clears them."
+ },
+ {
+  "id": 1590,
+  "en": "while the\nterminal is focused. In the Command Palette, the same command appears as"
+ },
+ {
+  "id": 1591,
+  "en": "while the subagent plans its next move)."
+ },
+ {
+  "id": 1592,
+  "en": "with\ndedicated site, upload, download, and page-isolation protections:"
+ },
+ {
+  "id": 1593,
+  "en": "with Gemini 4 Carbon puts an entire multi-agent team behind your keyboard. Starting today,"
+ },
+ {
+  "id": 1594,
+  "en": "with a personal Google\nAccount, Antigravity picks an initial layout based on the role you select\n("
+ },
+ {
+  "id": 1595,
+  "en": "with these steps. When the subagent connects, Chrome asks you to allow remote\ndebugging—click"
+ },
+ {
+  "id": 1596,
+  "en": "within 60\nseconds."
+ },
+ {
+  "id": 1597,
+  "en": "within 60 seconds so the subagent can attach to the\nbrowser."
+ },
+ {
+  "id": 1598,
+  "en": "within 60 seconds when Chrome asks whether to allow remote debugging."
+ },
+ {
+  "id": 1599,
+  "en": "within 60 seconds. Chrome must be running on the same local machine as\nyour workspace (and in the Antigravity IDE or CLI, Node.js must be installed so"
+ },
+ {
+  "id": 1600,
+  "en": "without a port in"
+ },
+ {
+  "id": 1601,
+  "en": "without a port to match all ports on"
+ },
+ {
+  "id": 1602,
+  "en": "without creating a project first."
+ },
+ {
+  "id": 1603,
+  "en": "work together."
+ },
+ {
+  "id": 1604,
+  "en": "worker. It stays asleep while the swarm\nis making progress, and posts only if every member has gone quiet before the\nwork is done, to call on whoever can get it moving again."
+ },
+ {
+  "id": 1605,
+  "en": "works best when the pieces of a task can proceed independently. State\nwhat you want and how to verify it, and let the coordinator decide how to split\nit."
+ },
+ {
+  "id": 1606,
+  "en": "works in local workspaces where Antigravity IDE and Google Chrome run on the same computer. In Remote-SSH, Dev Containers, or cloud workstation sessions, the remote agent host can’t attach to Chrome on your local machine."
+ },
+ {
+  "id": 1607,
+  "en": "works only if your terminal sends"
+ },
+ {
+  "id": 1608,
+  "en": "workspace) as the agent’s workspace, and follows along when\nyou switch solutions or folders, asking first if a chat is in progress."
+ },
+ {
+  "id": 1609,
+  "en": "writing run state into"
+ },
+ {
+  "id": 1610,
+  "en": "zooms the focused pane,"
+ },
+ {
+  "id": 1611,
+  "en": "—always require their own explicit rule. A rule for"
+ },
+ {
+  "id": 1612,
+  "en": "—and the\nbrowser subagent reclaims the authenticated tab and picks up where it\nstopped."
+ },
+ {
+  "id": 1613,
+  "en": "—are automatically blocked\nfor agent-controlled tabs."
+ },
+ {
+  "id": 1614,
+  "en": "—are never covered by a general"
+ },
+ {
+  "id": 1615,
+  "en": "—it displays"
+ },
+ {
+  "id": 1616,
+  "en": "—switching only changes which controls are shown in the\ninterface:"
+ },
+ {
+  "id": 1617,
+  "en": "“It runs in the built-in browser, so no\nseparate browser install is needed.”"
+ },
+ {
+  "id": 1618,
+  "en": "“Requires Google Chrome”"
+ },
+ {
+  "id": 1619,
+  "en": "”Fast-path” confirmations (Ctrl+K)"
+ }
+]

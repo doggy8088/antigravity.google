@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "en": "Google Cloud Starter Tier:"
+ },
+ {
+  "id": 1,
+  "en": "Google Cloud project + Cloud Billing ("
+ },
+ {
+  "id": 2,
+  "en": "Google Cloud:"
+ },
+ {
+  "id": 3,
+  "en": "Google Cloud: Antigravity\nApps"
+ },
+ {
+  "id": 4,
+  "en": "Google Cloud’s hosting service, which keeps your website\nonline at a live HTTPS address."
+ },
+ {
+  "id": 5,
+  "en": "Google One AI credits don’t apply to Google Workspace, Gemini Team plans, Gemini Enterprise, or Gemini API key sessions. Organization accounts use administrator-managed prepaid credits in the"
+ },
+ {
+  "id": 6,
+  "en": "Google One AI credits don’t apply to Google Workspace, Gemini Team plans, Gemini Enterprise, or Gemini API key sessions. Running"
+ },
+ {
+  "id": 7,
+  "en": "Google Sign-In shows an “unauthorized domain” error:"
+ },
+ {
+  "id": 8,
+  "en": "Gravity Hearth"
+ },
+ {
+  "id": 9,
+  "en": "Gravity Hearth in classic 1.0g mode with the interactive gravity dial, audio, TV kiosk, Cast, and fullscreen controls visible"
+ },
+ {
+  "id": 10,
+  "en": "Grounded codebase answers"
+ },
+ {
+  "id": 11,
+  "en": "Growing past Starter Tier without rebuilding:"
+ },
+ {
+  "id": 12,
+  "en": "HIPAA"
+ },
+ {
+  "id": 13,
+  "en": "HTML"
+ },
+ {
+  "id": 14,
+  "en": "HTML resources with MCP tools (App)"
+ },
+ {
+  "id": 15,
+  "en": "Hand-painted art, lightweight database writes:"
+ },
+ {
+  "id": 16,
+  "en": "Handles one-click"
+ },
+ {
+  "id": 17,
+  "en": "Hanukkah Menorah"
+ },
+ {
+  "id": 18,
+  "en": "Hanukkah Scarf"
+ },
+ {
+  "id": 19,
+  "en": "Have fun with it"
+ },
+ {
+  "id": 20,
+  "en": "Headless mode (also called print mode) sends a single prompt to the agent, streams or returns the response, and exits. Use it whenever you need the agent’s output in a script or pipeline instead of an interactive terminal UI."
+ },
+ {
+  "id": 21,
+  "en": "Headless mode uses your cached credentials. Authenticate once with an interactive"
+ },
+ {
+  "id": 22,
+  "en": "Headless servers and CI (Application Default Credentials):"
+ },
+ {
+  "id": 23,
+  "en": "Help and resources"
+ },
+ {
+  "id": 24,
+  "en": "High-rigor Solve-Verify Loop (SVL) for complex engineering, scientific computing, data analysis, and document deliverables."
+ },
+ {
+  "id": 25,
+  "en": "Holiday launch edition (quick tweak)"
+ },
+ {
+  "id": 26,
+  "en": "IDE extensions and Antigravity IDE"
+ },
+ {
+  "id": 27,
+  "en": "IDE extensions and Antigravity IDE features"
+ },
+ {
+  "id": 28,
+  "en": "IDE extensions setup"
+ },
+ {
+  "id": 29,
+  "en": "IDEs tab"
+ },
+ {
+  "id": 30,
+  "en": "IDEs tab in Browser use"
+ },
+ {
+  "id": 31,
+  "en": "If the sandbox isn’t available on your machine—for example, on Windows 10, earlier Windows 11 builds, or Linux hosts and some containers that block unprivileged user namespaces—"
+ },
+ {
+  "id": 32,
+  "en": "If you build one, share your"
+ },
+ {
+  "id": 33,
+  "en": "If you had Claude Code plugins installed under"
+ },
+ {
+  "id": 34,
+  "en": "If you have 10 minutes over the holidays, build your own virtual fireplace, put it on a live"
+ },
+ {
+  "id": 35,
+  "en": "If your organization’s administrator has disabled the browser subagent, the\nsection displays a notice instead of these settings. In the Antigravity IDE,\nclick"
+ },
+ {
+  "id": 36,
+  "en": "Image\ngeneration uses a separate rolling allowance without AI Credits overage. If a"
+ },
+ {
+  "id": 37,
+  "en": "Image generation allowance:"
+ },
+ {
+  "id": 38,
+  "en": "Image generation pauses partway through building your art:"
+ },
+ {
+  "id": 39,
+  "en": "Image generation uses a separate rolling\nallowance without AI Credits overage. Using the downloadable starter asset\npack in Step 2 is the fastest path on Google AI Pro (zero image-generation\ncalls); if a “Generate your own art” run pauses partway through, ask\nAntigravity to finish the remaining images later in the same chat or switch to\nthe starter asset pack."
+ },
+ {
+  "id": 40,
+  "en": "Implementation plan Antigravity App Features"
+ },
+ {
+  "id": 41,
+  "en": "Implementation plan | Google Antigravity Docs"
+ },
+ {
+  "id": 42,
+  "en": "In remote conversations, side questions can’t call tools. The answer opens in a\nfloating"
+ },
+ {
+  "id": 43,
+  "en": "In the Agent pane within Antigravity, enter the following prompt. To optimize your workflow and conserve tokens, we recommend selecting"
+ },
+ {
+  "id": 44,
+  "en": "In the Antigravity App built-in browser,"
+ },
+ {
+  "id": 45,
+  "en": "In the Antigravity App, each side question opens as a"
+ },
+ {
+  "id": 46,
+  "en": "In the Antigravity App, open"
+ },
+ {
+  "id": 47,
+  "en": "In the Antigravity App, type"
+ },
+ {
+  "id": 48,
+  "en": "In the Antigravity CLI, type"
+ },
+ {
+  "id": 49,
+  "en": "In the App UI, you do"
+ },
+ {
+  "id": 50,
+  "en": "In the desktop"
+ },
+ {
+  "id": 51,
+  "en": "In the terminal interface, the TUI partitions artifact review into two interactive layers: the"
+ },
+ {
+  "id": 52,
+  "en": "Individuals, quick prototyping, local CLI and SDK scripts"
+ },
+ {
+  "id": 53,
+  "en": "Inline quota prompt"
+ },
+ {
+  "id": 54,
+  "en": "Inside Window"
+ },
+ {
+  "id": 55,
+  "en": "Inside the session, run"
+ },
+ {
+  "id": 56,
+  "en": "Inspect diffs, review implementation plans and walkthroughs, and publish live full-stack web apps on Cloud Run."
+ },
+ {
+  "id": 57,
+  "en": "Inspect, comment, and render diagrams in the detail viewer"
+ },
+ {
+  "id": 58,
+  "en": "Install the CLI from the"
+ },
+ {
+  "id": 59,
+  "en": "Interactive panels inline in chat, in the side panel, full page, or as file viewers."
+ },
+ {
+  "id": 60,
+  "en": "Interactive sign-in:"
+ },
+ {
+  "id": 61,
+  "en": "Interactive street and builder"
+ },
+ {
+  "id": 62,
+  "en": "Interactive toggle"
+ },
+ {
+  "id": 63,
+  "en": "Interactive visual artifacts and diffs"
+ },
+ {
+  "id": 64,
+  "en": "Invite friends to visit your place:"
+ },
+ {
+  "id": 65,
+  "en": "JAX"
+ },
+ {
+  "id": 66,
+  "en": "Jump from setup into end-to-end engineering, research, and team workflows across Antigravity App, Mobile, Web, CLI, IDE, and SDK."
+ },
+ {
+  "id": 67,
+  "en": "Jumps the active viewport directly to the top or bottom."
+ },
+ {
+  "id": 68,
+  "en": "Keep the sandbox on so commands stay inside your project folder without\nunapproved internet access, and review unfamiliar repositories in Restricted\nMode with"
+ },
+ {
+  "id": 69,
+  "en": "Keep your computer awake for local automations"
+ },
+ {
+  "id": 70,
+  "en": "Keeping art\ngeneration, database schema, and deployment focused in a single chat thread."
+ },
+ {
+  "id": 71,
+  "en": "Key guides"
+ },
+ {
+  "id": 72,
+  "en": "LAMMPS"
+ },
+ {
+  "id": 73,
+  "en": "Large org, resold/invoiced billing, pooled quotas, or HIPAA, DRZ, VPC-SC, and BYOID"
+ },
+ {
+  "id": 74,
+  "en": "Launch Remote Agents in an isolated, Google-managed cloud workspace from any desktop or mobile browser with Automations, Plugins, and Gemini models."
+ },
+ {
+  "id": 75,
+  "en": "Learn how Antigravity Apps provisions Starter Tier projects, .cloud.run domains, Cloud Firestore, and Google Sign-In."
+ },
+ {
+  "id": 76,
+  "en": "Learn more about App panels and split view"
+ },
+ {
+  "id": 77,
+  "en": "Learn more about Browser web UI ("
+ },
+ {
+  "id": 78,
+  "en": "Learn more about artifacts"
+ },
+ {
+  "id": 79,
+  "en": "Learn more about forking conversations"
+ },
+ {
+  "id": 80,
+  "en": "Legacy IDE workflows"
+ },
+ {
+  "id": 81,
+  "en": "Legacy access lists and"
+ },
+ {
+  "id": 82,
+  "en": "Legacy access lists and unsandboxed rules"
+ },
+ {
+  "id": 83,
+  "en": "Let browser subagents open, test, and inspect web pages live in the Google Antigravity App's built-in browser or across parallel tabs, drive local Google Chrome in the Antigravity CLI, Antigravity IDE, and VS Code, and configure profiles, recordings, and allowlist and denylist rules."
+ },
+ {
+  "id": 84,
+  "en": "Let friends move in next door:"
+ },
+ {
+  "id": 85,
+  "en": "Link to section"
+ },
+ {
+  "id": 86,
+  "en": "Local previews only work on your own computer.\nHosting with"
+ },
+ {
+  "id": 87,
+  "en": "Looking for scripting or CI details? Jump to"
+ },
+ {
+  "id": 88,
+  "en": "Looking for zero-setup built-in browser automation? The built-in side-panel\nbrowser, plain-language auto-invocation, parallel browser tabs, live animated\ncursor, and pause-and-resume sign-in handoff are available exclusively in the"
+ },
+ {
+  "id": 89,
+  "en": "Lower trial entitlement"
+ },
+ {
+  "id": 90,
+  "en": "MACE"
+ },
+ {
+  "id": 91,
+  "en": "MCP Apps (interactive UI)"
+ },
+ {
+  "id": 92,
+  "en": "MCP server / plugin"
+ },
+ {
+  "id": 93,
+  "en": "Make it cozy or make it weird, and text the link to friends or throw it up on the living room TV. Eligible accounts get up to 10 no-cost Starter Tier slots per project (shared across supported Google tools), so there’s plenty of room to experiment over the break."
+ },
+ {
+  "id": 94,
+  "en": "Make sure you’re running an up-to-date Antigravity CLI ("
+ },
+ {
+  "id": 95,
+  "en": "Manage quota during multi-agent and autonomous runs"
+ },
+ {
+  "id": 96,
+  "en": "Manage quota on long runs"
+ },
+ {
+  "id": 97,
+  "en": "Manage your deployed apps,\ncheck how many of your 10 no-cost Starter Tier slots remain, or map custom"
+ },
+ {
+  "id": 98,
+  "en": "Managing quota during swarm runs"
+ },
+ {
+  "id": 99,
+  "en": "Migrate from Gemini CLI - Antigravity CLI"
+ },
+ {
+  "id": 100,
+  "en": "Migrate from Gemini CLI - Antigravity CLI Antigravity CLI Get started"
+ },
+ {
+  "id": 101,
+  "en": "Migrate from Gemini CLI - Antigravity CLI | Google Antigravity Docs"
+ },
+ {
+  "id": 102,
+  "en": "Mobile workflows and UI - Antigravity Mobile Antigravity Mobile Features"
+ },
+ {
+  "id": 103,
+  "en": "Mobile, CLI, and editors"
+ },
+ {
+  "id": 104,
+  "en": "Model AI Credits"
+ },
+ {
+  "id": 105,
+  "en": "Model and quota profile:"
+ },
+ {
+  "id": 106,
+  "en": "Model quotas command ("
+ },
+ {
+  "id": 107,
+  "en": "Move the selection up or down through the artifact list."
+ },
+ {
+  "id": 108,
+  "en": "Nano Banana"
+ },
+ {
+  "id": 109,
+  "en": "Nano Banana 3 is now available in Antigravity with improved quality and precise control for image generation tasks, built directly into your workflows."
+ },
+ {
+  "id": 110,
+  "en": "Need team seat quotas or centralized organization controls?"
+ },
+ {
+  "id": 111,
+  "en": "Night market lantern walk (intermediate)"
+ },
+ {
+  "id": 112,
+  "en": "No manual plugin setup needed. Open a"
+ },
+ {
+  "id": 113,
+  "en": "No-cost"
+ },
+ {
+  "id": 114,
+  "en": "No-cost Starter Tier requires a\npersonal Google Account with no active or prior paid Cloud Billing account and\nsufficient account activity in a supported territory (see"
+ },
+ {
+  "id": 115,
+  "en": "No. 01\nMidnight Book Emporium"
+ },
+ {
+  "id": 116,
+  "en": "Node.js server deployed to Google Cloud Run on Starter Tier, Cloud Firestore persistence with a 15-second write-invalidated cache, and Firebase Auth Google Sign-In (1 shop per signed-in user)."
+ },
+ {
+  "id": 117,
+  "en": "None required when building on web, desktop App, or mobile. No Dockerfile or local database required (and no credit card required for eligible Starter Tier accounts)."
+ },
+ {
+  "id": 118,
+  "en": "Not supported on work accounts"
+ },
+ {
+  "id": 119,
+  "en": "On a personal Google Account in the Antigravity App,\nturn on"
+ },
+ {
+  "id": 120,
+  "en": "On an empty idle prompt, open transcript mode (full-screen) or chat-only rewind picker (inline mode; workspace files stay untouched)."
+ },
+ {
+  "id": 121,
+  "en": "Once Antigravity finishes deploying, open your live"
+ },
+ {
+  "id": 122,
+  "en": "Once you run the follow-up prompt, Chrome Tab Casting ("
+ },
+ {
+  "id": 123,
+  "en": "One Google-managed no-cost project from Google\nCloud (shared across supported Google tools such as Google AI Studio and\nAntigravity Remote Agents, with no credit card required for eligible accounts)\nthat lets you host up to 10 no-cost live web apps while you build and share.\nAccounts with an active or prior paid Cloud Billing account can deploy using a\nstandard user-managed Google Cloud project with a linked Cloud Billing account\ninstead."
+ },
+ {
+  "id": 124,
+  "en": "One-time Google Cloud project setup"
+ },
+ {
+  "id": 125,
+  "en": "Open Boost in the Antigravity App"
+ },
+ {
+  "id": 126,
+  "en": "Open Boost plugin in Antigravity"
+ },
+ {
+  "id": 127,
+  "en": "Open Your Shop"
+ },
+ {
+  "id": 128,
+  "en": "Open Your Shop Next\nDoor"
+ },
+ {
+  "id": 129,
+  "en": "Open browsing with owner-controlled sign-in:"
+ },
+ {
+  "id": 130,
+  "en": "Open the Google Antigravity mobile app, sign in with your personal Google\nAccount, and confirm"
+ },
+ {
+  "id": 131,
+  "en": "Open the artifact picker ("
+ },
+ {
+  "id": 132,
+  "en": "Open the artifact picker (/artifact)"
+ },
+ {
+  "id": 133,
+  "en": "Open the browser workspace"
+ },
+ {
+  "id": 134,
+  "en": "Open the menu next to"
+ },
+ {
+  "id": 135,
+  "en": "Open with"
+ },
+ {
+  "id": 136,
+  "en": "Opt in to the Gemini backend"
+ },
+ {
+  "id": 137,
+  "en": "Organize multi-folder workspaces, branch threads, attach context, speak to the agent, inspect notebooks, navigate panels and search, and automate browsers."
+ },
+ {
+  "id": 138,
+  "en": "Outside Waving"
+ },
+ {
+  "id": 139,
+  "en": "Outside-workspace file access"
+ },
+ {
+  "id": 140,
+  "en": "PHP"
+ },
+ {
+  "id": 141,
+  "en": "PNG"
+ },
+ {
+  "id": 142,
+  "en": "Paid plans only"
+ },
+ {
+  "id": 143,
+  "en": "Parallel and long-running commands consume quota faster than a single chat turn because each worker or continuation triggers additional model calls. Use these habits to keep usage predictable:"
+ },
+ {
+  "id": 144,
+  "en": "Pastes (yanks) text from the kill ring."
+ },
+ {
+  "id": 145,
+  "en": "Pastes text, graphic media files, or clipboard blocks into the prompt."
+ },
+ {
+  "id": 146,
+  "en": "Path 1: Gemini API (Google AI Studio)"
+ },
+ {
+  "id": 147,
+  "en": "Path 2: Gemini Platform API (Google Cloud)"
+ },
+ {
+  "id": 148,
+  "en": "Pay as you go (Gemini API)"
+ },
+ {
+  "id": 149,
+  "en": "Pay as you go (Gemini API) Antigravity App Get started"
+ },
+ {
+  "id": 150,
+  "en": "Pay as you go (Gemini API) | Google Antigravity Docs"
+ },
+ {
+  "id": 151,
+  "en": "Pay as you go, API keys, and business options"
+ },
+ {
+  "id": 152,
+  "en": "Pay per token with $0 seat fees using a Google AI Studio Gemini API key or a Google Cloud project."
+ },
+ {
+  "id": 153,
+  "en": "Per-seat licenses"
+ },
+ {
+  "id": 154,
+  "en": "Per-seat quotas (Team Standard or Team Premium, up to 200 seats) in the Gemini Admin Console with zero Google Cloud setup."
+ },
+ {
+  "id": 155,
+  "en": "Per-seat subscription ("
+ },
+ {
+  "id": 156,
+  "en": "Per-token billing with $0 seat fees through the Gemini Platform API (Google Cloud) or a Gemini API key (Google AI Studio)."
+ },
+ {
+  "id": 157,
+  "en": "Permissions picker open above the Antigravity App message box showing Request Review checked alongside Auto and Turbo"
+ },
+ {
+  "id": 158,
+  "en": "Personal Gemini API keys aren’t supported for Google Workspace, Gemini Enterprise, or managed enterprise accounts, and don’t cover third-party model providers or cloud conversations; custom Gemini-compatible endpoints ("
+ },
+ {
+  "id": 159,
+  "en": "Personal Google AI Pro and Ultra accounts only"
+ },
+ {
+  "id": 160,
+  "en": "Personal Google Account on"
+ },
+ {
+  "id": 161,
+  "en": "Personal plans and baseline quota"
+ },
+ {
+  "id": 162,
+  "en": "Pick a cloud project, run /env-setup, choose Gemini Neon, and adjust permissions in the browser."
+ },
+ {
+  "id": 163,
+  "en": "Pick a standard user-managed Google Cloud\nproject with a linked Cloud Billing account if your account is not eligible\nfor Starter Tier."
+ },
+ {
+  "id": 164,
+  "en": "Pick a starter theme"
+ },
+ {
+  "id": 165,
+  "en": "Pick a starter theme below and launch it in Remote Agents: tap"
+ },
+ {
+  "id": 166,
+  "en": "Pick an art tab below,\nthen launch the prompt for your surface:"
+ },
+ {
+  "id": 167,
+  "en": "Picker keybindings"
+ },
+ {
+  "id": 168,
+  "en": "Picture a cozy virtual town square that grows with your friends. You start by\ndesigning your own storybook shop: pick a shop type, give it a playful name, and\nchoose an illustrated animal shopkeeper to greet visitors out front. Then share\nyour live web link in a group chat to invite friends over:"
+ },
+ {
+  "id": 169,
+  "en": "Plan review policy"
+ },
+ {
+  "id": 170,
+  "en": "Plans and AI credits"
+ },
+ {
+  "id": 171,
+  "en": "Plans and AI credits Antigravity App Get started"
+ },
+ {
+  "id": 172,
+  "en": "Plans and AI credits | Google Antigravity Docs"
+ },
+ {
+  "id": 173,
+  "en": "Pre-configure"
+ },
+ {
+  "id": 174,
+  "en": "Preset availability"
+ },
+ {
+  "id": 175,
+  "en": "Press / to search"
+ },
+ {
+  "id": 176,
+  "en": "Previous permission settings (earlier versions)"
+ },
+ {
+  "id": 177,
+  "en": "Previous permission settings use the same"
+ },
+ {
+  "id": 178,
+  "en": "Privacy and usage policies"
+ },
+ {
+  "id": 179,
+  "en": "Put it on your TV"
+ },
+ {
+  "id": 180,
+  "en": "QCML"
+ },
+ {
+  "id": 181,
+  "en": "Quota refresh"
+ },
+ {
+  "id": 182,
+  "en": "Rainy\nDusk"
+ },
+ {
+  "id": 183,
+  "en": "Rainy Dusk"
+ },
+ {
+  "id": 184,
+  "en": "Rather than switching from"
+ },
+ {
+  "id": 185,
+  "en": "Rather than switching to"
+ },
+ {
+  "id": 186,
+  "en": "Read URLs"
+ },
+ {
+  "id": 187,
+  "en": "Receives the tool call, tool output ("
+ },
+ {
+  "id": 188,
+  "en": "Record required permissions with a test run"
+ },
+ {
+  "id": 189,
+  "en": "Reference files with @, trigger / workflows, select Gemini or Orchestrator, and set permissions."
+ },
+ {
+  "id": 190,
+  "en": "Regional data residency (US and EU)"
+ },
+ {
+  "id": 191,
+  "en": "Reindeer Antlers"
+ },
+ {
+  "id": 192,
+  "en": "Relaunch Antigravity App"
+ },
+ {
+  "id": 193,
+  "en": "Remaining AI Credits"
+ },
+ {
+  "id": 194,
+  "en": "Remote Agents plugins"
+ },
+ {
+  "id": 195,
+  "en": "Remote control and headless execution"
+ },
+ {
+  "id": 196,
+  "en": "Renames the highlighted conversation in the conversation picker."
+ },
+ {
+  "id": 197,
+  "en": "Render rich Markdown and Mermaid diagrams"
+ },
+ {
+  "id": 198,
+  "en": "Reply in chat asking Antigravity\nto regenerate that specific backdrop, storefront, or animal shopkeeper with\nNano Banana and redeploy."
+ },
+ {
+  "id": 199,
+  "en": "Reply in chat:"
+ },
+ {
+  "id": 200,
+  "en": "Request, response, and telemetry logging"
+ },
+ {
+  "id": 201,
+  "en": "Restricts all local execution commands launched by agents to OS containment rings (no effect if the sandbox isn’t available on your machine)."
+ },
+ {
+  "id": 202,
+  "en": "Resume paused workers deliberately"
+ },
+ {
+  "id": 203,
+  "en": "Returning"
+ },
+ {
+  "id": 204,
+  "en": "Review and deploy"
+ },
+ {
+  "id": 205,
+  "en": "Review the proposed changes, add inline comments, and verify the plan in your workspace."
+ },
+ {
+  "id": 206,
+  "en": "Route worker roles to lighter models"
+ },
+ {
+  "id": 207,
+  "en": "Run Gemini-powered coding agents across the"
+ },
+ {
+  "id": 208,
+  "en": "Run agents in the cloud on any device"
+ },
+ {
+  "id": 209,
+  "en": "Run cloud workspaces from the web, desktop App, Antigravity Mobile, or CLI and connect cloud plugins."
+ },
+ {
+  "id": 210,
+  "en": "Run end-to-end tasks from your terminal with live file exploration, structured summaries, and instant execution-mode controls."
+ },
+ {
+  "id": 211,
+  "en": "Run in a terminal sandbox with OS containment restrictions enabled (no effect if the sandbox isn’t available on your machine)."
+ },
+ {
+  "id": 212,
+  "en": "Run the focused action (opens the detail viewer when"
+ },
+ {
+  "id": 213,
+  "en": "Runs cleanly in a single chat thread with"
+ },
+ {
+  "id": 214,
+  "en": "Runs your agent in a Google-managed\ncloud workspace so you do not need to install local developer tools or leave\nyour computer awake, and lets you publish a live web app straight from chat on\nweb, desktop, mobile, or CLI."
+ },
+ {
+  "id": 215,
+  "en": "SSE"
+ },
+ {
+  "id": 216,
+  "en": "SVG"
+ },
+ {
+  "id": 217,
+  "en": "SWAT+"
+ },
+ {
+  "id": 218,
+  "en": "Same\nconversation each run"
+ },
+ {
+  "id": 219,
+  "en": "Santa Hat"
+ },
+ {
+  "id": 220,
+  "en": "Save review decisions, submit approvals or rejections to the agent, and return to the prompt box."
+ },
+ {
+  "id": 221,
+  "en": "Scheduled automations (/automation)"
+ },
+ {
+  "id": 222,
+  "en": "Screenshots in subagent steps and optional session recordings (MP4 in Antigravity CLI)"
+ },
+ {
+  "id": 223,
+  "en": "Search releases in this tab"
+ },
+ {
+  "id": 224,
+  "en": "Search releases, features, or fixes..."
+ },
+ {
+  "id": 225,
+  "en": "Seats and eligibility"
+ },
+ {
+  "id": 226,
+  "en": "Section titled “AI credits and overages”"
+ },
+ {
+  "id": 227,
+  "en": "Section titled “Antigravity SDK”"
+ },
+ {
+  "id": 228,
+  "en": "Section titled “App panels and split view”"
+ },
+ {
+  "id": 229,
+  "en": "Section titled “Artifacts and review”"
+ },
+ {
+  "id": 230,
+  "en": "Section titled “Availability and organization controls”"
+ },
+ {
+  "id": 231,
+  "en": "Section titled “Before running an automation unattended”"
+ },
+ {
+  "id": 232,
+  "en": "Section titled “Browser profiles and cookies”"
+ },
+ {
+  "id": 233,
+  "en": "Section titled “Browser web UI (agy --hub)”"
+ },
+ {
+  "id": 234,
+  "en": "Section titled “Build and host your own shareable main street”"
+ },
+ {
+  "id": 235,
+  "en": "Section titled “Business and Google Workspace”"
+ },
+ {
+  "id": 236,
+  "en": "Section titled “CLI setup and quick tips”"
+ },
+ {
+  "id": 237,
+  "en": "Section titled “Chrome profile and session recordings”"
+ },
+ {
+  "id": 238,
+  "en": "Section titled “Cloud hosting cheat sheet”"
+ },
+ {
+  "id": 239,
+  "en": "Section titled “Common permission rules (settings UI)”"
+ },
+ {
+  "id": 240,
+  "en": "Section titled “Common settings.json recipes”"
+ },
+ {
+  "id": 241,
+  "en": "Section titled “Compare the two paths”"
+ },
+ {
+  "id": 242,
+  "en": "Section titled “Configure IDE browser settings”"
+ },
+ {
+  "id": 243,
+  "en": "Section titled “Connect your client”"
+ },
+ {
+  "id": 244,
+  "en": "Section titled “Decision guides”"
+ },
+ {
+  "id": 245,
+  "en": "Section titled “Defaults by surface”"
+ },
+ {
+  "id": 246,
+  "en": "Section titled “Editor agent side panel”"
+ },
+ {
+  "id": 247,
+  "en": "Section titled “Enable overages and status line tracking”"
+ },
+ {
+  "id": 248,
+  "en": "Section titled “Features and compatibility”"
+ },
+ {
+  "id": 249,
+  "en": "Section titled “Geographical availability”"
+ },
+ {
+  "id": 250,
+  "en": "Section titled “Holiday launch edition (quick tweak)”"
+ },
+ {
+  "id": 251,
+  "en": "Section titled “IDE extensions and Antigravity IDE features”"
+ },
+ {
+  "id": 252,
+  "en": "Section titled “Inspect, comment, and render diagrams in the detail viewer”"
+ },
+ {
+  "id": 253,
+  "en": "Section titled “Knowledge Work”"
+ },
+ {
+  "id": 254,
+  "en": "Section titled “Legacy access lists and unsandboxed rules”"
+ },
+ {
+  "id": 255,
+  "en": "Section titled “Manage quota during multi-agent and autonomous runs”"
+ },
+ {
+  "id": 256,
+  "en": "Section titled “Night market lantern walk (intermediate)”"
+ },
+ {
+  "id": 257,
+  "en": "Section titled “One-time Google Cloud project setup”"
+ },
+ {
+  "id": 258,
+  "en": "Section titled “Open the artifact picker (/artifact)”"
+ },
+ {
+  "id": 259,
+  "en": "Section titled “Path 1: Gemini API (Google AI Studio)”"
+ },
+ {
+  "id": 260,
+  "en": "Section titled “Path 2: Gemini Platform API (Google Cloud)”"
+ },
+ {
+  "id": 261,
+  "en": "Section titled “Pay as you go (Gemini API)”"
+ },
+ {
+  "id": 262,
+  "en": "Section titled “Pay as you go, API keys, and business options”"
+ },
+ {
+  "id": 263,
+  "en": "Section titled “Personal plans and baseline quota”"
+ },
+ {
+  "id": 264,
+  "en": "Section titled “Picker keybindings”"
+ },
+ {
+  "id": 265,
+  "en": "Section titled “Plan review policy”"
+ },
+ {
+  "id": 266,
+  "en": "Section titled “Plans and AI credits”"
+ },
+ {
+  "id": 267,
+  "en": "Section titled “Plans and quotas”"
+ },
+ {
+  "id": 268,
+  "en": "Section titled “Privacy and usage policies”"
+ },
+ {
+  "id": 269,
+  "en": "Section titled “Sign-in and accounts”"
+ },
+ {
+  "id": 270,
+  "en": "Section titled “Skills, rules, themes, and MCP servers”"
+ },
+ {
+  "id": 271,
+  "en": "Section titled “Slash commands and multi-agent workflows”"
+ },
+ {
+  "id": 272,
+  "en": "Section titled “Supported surfaces and shared workflows”"
+ },
+ {
+  "id": 273,
+  "en": "Section titled “Support”"
+ },
+ {
+  "id": 274,
+  "en": "Section titled “Team directory street (quick tweak)”"
+ },
+ {
+  "id": 275,
+  "en": "Section titled “Terminal UI, workflows, and commands”"
+ },
+ {
+  "id": 276,
+  "en": "Section titled “Terms of service”"
+ },
+ {
+  "id": 277,
+  "en": "Section titled “Three “apps” explained”"
+ },
+ {
+  "id": 278,
+  "en": "Section titled “Under the hood”"
+ },
+ {
+  "id": 279,
+  "en": "Section titled “Which option fits my team?”"
+ },
+ {
+  "id": 280,
+  "en": "Section titled “Working in full-panel extensions”"
+ },
+ {
+  "id": 281,
+  "en": "See Activity"
+ },
+ {
+  "id": 282,
+  "en": "Selecting Orchestrator in the Antigravity CLI: complete /model with Tab, highlight Orchestrator, choose Gemini Carbon as the Planner with Left and Right arrows, press Tab to review Gemini Helium and Gemini Hydrogen on the Executor row, confirm with Enter, and check that /effort doesn&#x27;t apply to it."
+ },
+ {
+  "id": 283,
+  "en": "Selecting Orchestrator in the Antigravity CLI: complete /model with Tab, highlight Orchestrator, choose Gemini Carbon as the Planner with Left and Right arrows, press Tab to review Gemini Helium and Gemini Hydrogen on the Executor row, confirm with Enter, and check that /effort doesn't apply to it."
+ },
+ {
+  "id": 284,
+  "en": "Sends one message the opposite way from your"
+ },
+ {
+  "id": 285,
+  "en": "Separate rule stores"
+ },
+ {
+  "id": 286,
+  "en": "Seriously, though, this is fun and fast to build. I made one called"
+ },
+ {
+  "id": 287,
+  "en": "Session-scoped"
+ },
+ {
+  "id": 288,
+  "en": "Set up Antigravity Apps"
+ },
+ {
+  "id": 289,
+  "en": "Set up a Gemini API key →"
+ },
+ {
+  "id": 290,
+  "en": "Set up the Knowledge Work layout in the Antigravity App and practice everyday\nwriting, research, and team review workflows with step-by-step guides."
+ },
+ {
+  "id": 291,
+  "en": "Settings > Manage\nplugins"
+ },
+ {
+  "id": 292,
+  "en": "Settings > Permissions section"
+ },
+ {
+  "id": 293,
+  "en": "Settings location and filter"
+ },
+ {
+  "id": 294,
+  "en": "Setup and billing"
+ },
+ {
+  "id": 295,
+  "en": "Setup and quick tips"
+ },
+ {
+  "id": 296,
+  "en": "Shared Chrome profile"
+ },
+ {
+  "id": 297,
+  "en": "Ship"
+ },
+ {
+  "id": 298,
+  "en": "Side-by-side guides for picking where to work, adding extensions, using multiple agents, working remotely, and setting permissions and automation."
+ },
+ {
+  "id": 299,
+  "en": "Sign in to the desktop App"
+ },
+ {
+  "id": 300,
+  "en": "Sign in with Google"
+ },
+ {
+  "id": 301,
+  "en": "Sign-in and accounts"
+ },
+ {
+  "id": 302,
+  "en": "Single starter prompt + quick chat confirmations"
+ },
+ {
+  "id": 303,
+  "en": "Ski chalet"
+ },
+ {
+  "id": 304,
+  "en": "Skills, rules, themes, and MCP servers"
+ },
+ {
+  "id": 305,
+  "en": "Slash commands and multi-agent workflows"
+ },
+ {
+  "id": 306,
+  "en": "Small-to-midsize team (up to 200 seats, predictable monthly bill, no Google Cloud setup)"
+ },
+ {
+  "id": 307,
+  "en": "Snowy Holiday"
+ },
+ {
+  "id": 308,
+  "en": "Specifying a\ncomplete Nano Banana storybook art manifest, Firestore caching rules,\nowner-scoped sign-in, and live HTTPS verification inside one concise prompt."
+ },
+ {
+  "id": 309,
+  "en": "Specifying an unmapped or misspelled tool name in the"
+ },
+ {
+  "id": 310,
+  "en": "Standard Mode"
+ },
+ {
+  "id": 311,
+  "en": "Standard Mode (Google Cloud project + ADC):"
+ },
+ {
+  "id": 312,
+  "en": "Standard Mode vs. API keys and Express Mode"
+ },
+ {
+  "id": 313,
+  "en": "Starship lounge"
+ },
+ {
+  "id": 314,
+  "en": "Start a Remote Agents chat and connect Google Cloud."
+ },
+ {
+  "id": 315,
+  "en": "Start a new chat in the"
+ },
+ {
+  "id": 316,
+  "en": "Start, monitor, and steer Remote Agents runs and connect cloud plugins from Android, iOS, and iPadOS."
+ },
+ {
+  "id": 317,
+  "en": "Starter Tier (eligible personal accounts):"
+ },
+ {
+  "id": 318,
+  "en": "Starter asset pack"
+ },
+ {
+  "id": 319,
+  "en": "Status line indicator"
+ },
+ {
+  "id": 320,
+  "en": "Steer local Antigravity App and CLI sessions running on your own powered-on computer from Antigravity Mobile or any web browser using QR code pairing, preserving your local workspace and toolchains (unlike cloud-hosted Remote Agents)."
+ },
+ {
+  "id": 321,
+  "en": "Steer your local"
+ },
+ {
+  "id": 322,
+  "en": "Steer your local App and CLI from mobile or web"
+ },
+ {
+  "id": 323,
+  "en": "Stepping away during a scheduled run?"
+ },
+ {
+  "id": 324,
+  "en": "Stone cabin"
+ },
+ {
+  "id": 325,
+  "en": "Storybook art pack ("
+ },
+ {
+  "id": 326,
+  "en": "Subset of Gemini models"
+ },
+ {
+  "id": 327,
+  "en": "Supported surfaces and shared workflows"
+ },
+ {
+  "id": 328,
+  "en": "Surface-tailored workflows for native mobile apps, terminal power users ("
+ },
+ {
+  "id": 329,
+  "en": "Survives App restarts and runs in the cloud; fresh chat each run"
+ },
+ {
+  "id": 330,
+  "en": "Suspends the CLI session to the terminal background."
+ },
+ {
+  "id": 331,
+  "en": "Switch between accept-edits, auto, plan, and default modes alongside Gemini reasoning effort."
+ },
+ {
+  "id": 332,
+  "en": "Switching from a Google AI Pro trial to a paid plan"
+ },
+ {
+  "id": 333,
+  "en": "TUI"
+ },
+ {
+  "id": 334,
+  "en": "TUI command"
+ },
+ {
+  "id": 335,
+  "en": "Tap the profile or gear button in the top bar to open"
+ },
+ {
+  "id": 336,
+  "en": "Team directory street (quick tweak)"
+ },
+ {
+  "id": 337,
+  "en": "Teams, production CI/CD, regional endpoints, and partner models"
+ },
+ {
+  "id": 338,
+  "en": "Terminal UI, workflows, and commands"
+ },
+ {
+  "id": 339,
+  "en": "Terms and data use"
+ },
+ {
+  "id": 340,
+  "en": "Terms of service"
+ },
+ {
+  "id": 341,
+  "en": "Test your live street and share it."
+ },
+ {
+  "id": 342,
+  "en": "The @ autocomplete menu open above the Antigravity App message box after typing @r, showing Rules and matching project files including routes, README.md, rules.json, bookmarks.js, and bookmarks.test.js"
+ },
+ {
+  "id": 343,
+  "en": "The @ menu above the Antigravity App message box after typing @r, showing Rules and matching project files including routes, README.md, rules.json, bookmarks.js, and bookmarks.test.js with their paths"
+ },
+ {
+  "id": 344,
+  "en": "The Antigravity App with a conversation in which the agent planned and added a GET /v1/bookmarks/ endpoint. The Overview panel at the top right shows the Review, Files, Terminal, Browser, and Plugins rows, and an Artifacts section that lists Walkthrough and Implementation Plan"
+ },
+ {
+  "id": 345,
+  "en": "The Antigravity App with a conversation on the left and the Overview panel at the top right listing Review, Files, Terminal, Browser, Plugins, and the Walkthrough and Implementation Plan artifacts"
+ },
+ {
+  "id": 346,
+  "en": "The Antigravity App, Antigravity Mobile, Antigravity Web, Antigravity CLI, and IDE extensions run on the same agent harness, so core capabilities carry across surfaces. Use the map below to jump directly to a capability area, or browse shared features and surface-specific guides for"
+ },
+ {
+  "id": 347,
+  "en": "The Antigravity CLI /config panel with the Remote Agent tab selected and Permission Preset expanded to show proceed-in-sandbox and always-proceed (turbo)"
+ },
+ {
+  "id": 348,
+  "en": "The JSON state payload matches the payload sent to custom status line scripts, including"
+ },
+ {
+  "id": 349,
+  "en": "The Model selector menu open above the Antigravity App prompt box, listing Gemini Neon, Gemini Carbon, Gemini Helium, Gemini Hydrogen, Orchestrator, Claude Opus 5.5, and Claude Sonnet 5.5, with the Orchestrator planner submenu showing Gemini Neon, Gemini Carbon, and Claude Opus 5.5"
+ }
+]

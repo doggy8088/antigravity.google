@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "Open Granola plugin in Antigravity"
+ },
+ {
+  "id": 2,
+  "en": "Open Harness in the Antigravity App"
+ },
+ {
+  "id": 3,
+  "en": "Open Harness plugin in Antigravity"
+ },
+ {
+  "id": 4,
+  "en": "Open Intercom in the Antigravity App"
+ },
+ {
+  "id": 5,
+  "en": "Open Intercom plugin in Antigravity"
+ },
+ {
+  "id": 6,
+  "en": "Open Keenable SELECT in the Antigravity App"
+ },
+ {
+  "id": 7,
+  "en": "Open Keenable SELECT plugin in Antigravity"
+ },
+ {
+  "id": 8,
+  "en": "Open Keenable in the Antigravity App"
+ },
+ {
+  "id": 9,
+  "en": "Open Keenable plugin in Antigravity"
+ },
+ {
+  "id": 10,
+  "en": "Open Kling AI in the Antigravity App"
+ },
+ {
+  "id": 11,
+  "en": "Open Kling AI plugin in Antigravity"
+ },
+ {
+  "id": 12,
+  "en": "Open Leapwork Play in the Antigravity App"
+ },
+ {
+  "id": 13,
+  "en": "Open Leapwork Play plugin in Antigravity"
+ },
+ {
+  "id": 14,
+  "en": "Open Levels.fyi in the Antigravity App"
+ },
+ {
+  "id": 15,
+  "en": "Open Levels.fyi plugin in Antigravity"
+ },
+ {
+  "id": 16,
+  "en": "Open Linear in the Antigravity App"
+ },
+ {
+  "id": 17,
+  "en": "Open Linear plugin in Antigravity"
+ },
+ {
+  "id": 18,
+  "en": "Open Looker in the Antigravity App"
+ },
+ {
+  "id": 19,
+  "en": "Open Looker plugin in Antigravity"
+ },
+ {
+  "id": 20,
+  "en": "Open Marketplace in Antigravity"
+ },
+ {
+  "id": 21,
+  "en": "Open Mass Spectrometry in the Antigravity App"
+ },
+ {
+  "id": 22,
+  "en": "Open Mass Spectrometry plugin in Antigravity"
+ },
+ {
+  "id": 23,
+  "en": "Open Meshy in the Antigravity App"
+ },
+ {
+  "id": 24,
+  "en": "Open Meshy plugin in Antigravity"
+ },
+ {
+  "id": 25,
+  "en": "Open Midpage Legal Research in the Antigravity App"
+ },
+ {
+  "id": 26,
+  "en": "Open Midpage Legal Research plugin in Antigravity"
+ },
+ {
+  "id": 27,
+  "en": "Open Mobbin in the Antigravity App"
+ },
+ {
+  "id": 28,
+  "en": "Open Mobbin plugin in Antigravity"
+ },
+ {
+  "id": 29,
+  "en": "Open Modern Web Guidance in the Antigravity App"
+ },
+ {
+  "id": 30,
+  "en": "Open Modern Web Guidance plugin in Antigravity"
+ },
+ {
+  "id": 31,
+  "en": "Open MongoDB Atlas (Managed MCP) in the Antigravity App"
+ },
+ {
+  "id": 32,
+  "en": "Open MongoDB Atlas (Managed MCP) plugin in Antigravity"
+ },
+ {
+  "id": 33,
+  "en": "Open Neo4j in the Antigravity App"
+ },
+ {
+  "id": 34,
+  "en": "Open Neo4j plugin in Antigravity"
+ },
+ {
+  "id": 35,
+  "en": "Open Netlify in the Antigravity App"
+ },
+ {
+  "id": 36,
+  "en": "Open Netlify plugin in Antigravity"
+ },
+ {
+  "id": 37,
+  "en": "Open Notion in the Antigravity App"
+ },
+ {
+  "id": 38,
+  "en": "Open Notion plugin in Antigravity"
+ },
+ {
+  "id": 39,
+  "en": "Open Orca Security in the Antigravity App"
+ },
+ {
+  "id": 40,
+  "en": "Open Orca Security plugin in Antigravity"
+ },
+ {
+  "id": 41,
+  "en": "Open PandaDoc in the Antigravity App"
+ },
+ {
+  "id": 42,
+  "en": "Open PandaDoc plugin in Antigravity"
+ },
+ {
+  "id": 43,
+  "en": "Open Parallel in the Antigravity App"
+ },
+ {
+  "id": 44,
+  "en": "Open Parallel plugin in Antigravity"
+ },
+ {
+  "id": 45,
+  "en": "Open Passim AI in the Antigravity App"
+ },
+ {
+  "id": 46,
+  "en": "Open Passim AI plugin in Antigravity"
+ },
+ {
+  "id": 47,
+  "en": "Open PingOne in the Antigravity App"
+ },
+ {
+  "id": 48,
+  "en": "Open PingOne plugin in Antigravity"
+ },
+ {
+  "id": 49,
+  "en": "Open Plugin Marketplace in Antigravity"
+ },
+ {
+  "id": 50,
+  "en": "Open Plugin in the Antigravity App"
+ },
+ {
+  "id": 51,
+  "en": "Open Plugin plugin in Antigravity"
+ },
+ {
+  "id": 52,
+  "en": "Open Postman in the Antigravity App"
+ },
+ {
+  "id": 53,
+  "en": "Open Postman plugin in Antigravity"
+ },
+ {
+  "id": 54,
+  "en": "Open Qodo in the Antigravity App"
+ },
+ {
+  "id": 55,
+  "en": "Open Qodo in the Antigravity Marketplace"
+ },
+ {
+  "id": 56,
+  "en": "Open Qodo plugin in Antigravity"
+ },
+ {
+  "id": 57,
+  "en": "Open Railway in the Antigravity App"
+ },
+ {
+  "id": 58,
+  "en": "Open Railway plugin in Antigravity"
+ },
+ {
+  "id": 59,
+  "en": "Open Robotics in the Antigravity App"
+ },
+ {
+  "id": 60,
+  "en": "Open Robotics plugin in Antigravity"
+ },
+ {
+  "id": 61,
+  "en": "Open Scandit SDK in the Antigravity App"
+ },
+ {
+  "id": 62,
+  "en": "Open Scandit SDK plugin in Antigravity"
+ },
+ {
+  "id": 63,
+  "en": "Open Science Overview in the Antigravity App"
+ },
+ {
+  "id": 64,
+  "en": "Open Science Overview plugin in Antigravity"
+ },
+ {
+  "id": 65,
+  "en": "Open Science in the Antigravity App"
+ },
+ {
+  "id": 66,
+  "en": "Open Science plugin in Antigravity"
+ },
+ {
+  "id": 67,
+  "en": "Open Scientific Literature in the Antigravity App"
+ },
+ {
+  "id": 68,
+  "en": "Open Scientific Literature plugin in Antigravity"
+ },
+ {
+  "id": 69,
+  "en": "Open Scriptivox in the Antigravity App"
+ },
+ {
+  "id": 70,
+  "en": "Open Scriptivox plugin in Antigravity"
+ },
+ {
+  "id": 71,
+  "en": "Open Semrush in the Antigravity App"
+ },
+ {
+  "id": 72,
+  "en": "Open Semrush plugin in Antigravity"
+ },
+ {
+  "id": 73,
+  "en": "Open SentinelOne Purple AI in the Antigravity App"
+ },
+ {
+  "id": 74,
+  "en": "Open SentinelOne Purple AI plugin in Antigravity"
+ },
+ {
+  "id": 75,
+  "en": "Open Sentry in the Antigravity App"
+ },
+ {
+  "id": 76,
+  "en": "Open Sentry plugin in Antigravity"
+ },
+ {
+  "id": 77,
+  "en": "Open SonarQube in the Antigravity App"
+ },
+ {
+  "id": 78,
+  "en": "Open SonarQube plugin in Antigravity"
+ },
+ {
+  "id": 79,
+  "en": "Open Spacefast in the Antigravity App"
+ },
+ {
+  "id": 80,
+  "en": "Open Spacefast plugin in Antigravity"
+ },
+ {
+  "id": 81,
+  "en": "Open Stripe in the Antigravity App"
+ },
+ {
+  "id": 82,
+  "en": "Open Stripe plugin in Antigravity"
+ },
+ {
+  "id": 83,
+  "en": "Open Structural Biology in the Antigravity App"
+ },
+ {
+  "id": 84,
+  "en": "Open Structural Biology plugin in Antigravity"
+ },
+ {
+  "id": 85,
+  "en": "Open Supabase in the Antigravity App"
+ },
+ {
+  "id": 86,
+  "en": "Open Supabase plugin in Antigravity"
+ },
+ {
+  "id": 87,
+  "en": "Open Superpowers in the Antigravity App"
+ },
+ {
+  "id": 88,
+  "en": "Open Superpowers plugin in Antigravity"
+ },
+ {
+  "id": 89,
+  "en": "Open Tavily in the Antigravity App"
+ },
+ {
+  "id": 90,
+  "en": "Open Tavily plugin in Antigravity"
+ },
+ {
+  "id": 91,
+  "en": "Open TestMu AI in the Antigravity App"
+ },
+ {
+  "id": 92,
+  "en": "Open TestMu AI plugin in Antigravity"
+ },
+ {
+  "id": 93,
+  "en": "Open Trello in the Antigravity App"
+ },
+ {
+  "id": 94,
+  "en": "Open Trello plugin in Antigravity"
+ },
+ {
+  "id": 95,
+  "en": "Open Unity in the Antigravity App"
+ },
+ {
+  "id": 96,
+  "en": "Open Unity plugin in Antigravity"
+ },
+ {
+  "id": 97,
+  "en": "Open Vercel in the Antigravity App"
+ },
+ {
+  "id": 98,
+  "en": "Open Vercel in the Antigravity Marketplace"
+ },
+ {
+  "id": 99,
+  "en": "Open Vercel plugin in Antigravity"
+ },
+ {
+  "id": 100,
+  "en": "Open VirusTotal in the Antigravity App"
+ },
+ {
+  "id": 101,
+  "en": "Open VirusTotal plugin in Antigravity"
+ },
+ {
+  "id": 102,
+  "en": "Open Why Won't AI in the Antigravity App"
+ },
+ {
+  "id": 103,
+  "en": "Open Why Won't AI plugin in Antigravity"
+ },
+ {
+  "id": 104,
+  "en": "Open Wispr Flow in the Antigravity App"
+ },
+ {
+  "id": 105,
+  "en": "Open Wispr Flow plugin in Antigravity"
+ },
+ {
+  "id": 106,
+  "en": "Open Wix in the Antigravity App"
+ },
+ {
+  "id": 107,
+  "en": "Open Wix plugin in Antigravity"
+ },
+ {
+  "id": 108,
+  "en": "Open WordPress in the Antigravity App"
+ },
+ {
+  "id": 109,
+  "en": "Open WordPress plugin in Antigravity"
+ },
+ {
+  "id": 110,
+  "en": "Open Zapier in the Antigravity App"
+ },
+ {
+  "id": 111,
+  "en": "Open Zapier plugin in Antigravity"
+ },
+ {
+  "id": 112,
+  "en": "Open Zoho Books in the Antigravity App"
+ },
+ {
+  "id": 113,
+  "en": "Open Zoho Books plugin in Antigravity"
+ },
+ {
+  "id": 114,
+  "en": "Open Zoho CRM in the Antigravity App"
+ },
+ {
+  "id": 115,
+  "en": "Open Zoho CRM plugin in Antigravity"
+ },
+ {
+  "id": 116,
+  "en": "Open Zoho Desk in the Antigravity App"
+ },
+ {
+  "id": 117,
+  "en": "Open Zoho Desk plugin in Antigravity"
+ },
+ {
+  "id": 118,
+  "en": "Open Zoho Projects in the Antigravity App"
+ },
+ {
+  "id": 119,
+  "en": "Open Zoho Projects plugin in Antigravity"
+ },
+ {
+  "id": 120,
+  "en": "Open build guide"
+ },
+ {
+  "id": 121,
+  "en": "Open in Antigravity"
+ },
+ {
+  "id": 122,
+  "en": "Open incident.io in the Antigravity App"
+ },
+ {
+  "id": 123,
+  "en": "Open incident.io plugin in Antigravity"
+ },
+ {
+  "id": 124,
+  "en": "Open invideo in the Antigravity App"
+ },
+ {
+  "id": 125,
+  "en": "Open invideo plugin in Antigravity"
+ },
+ {
+  "id": 126,
+  "en": "Open monday.com in the Antigravity App"
+ },
+ {
+  "id": 127,
+  "en": "Open monday.com in the Antigravity Marketplace"
+ },
+ {
+  "id": 128,
+  "en": "Open monday.com plugin in Antigravity"
+ },
+ {
+  "id": 129,
+  "en": "Open mumo in the Antigravity App"
+ },
+ {
+  "id": 130,
+  "en": "Open mumo plugin in Antigravity"
+ },
+ {
+  "id": 131,
+  "en": "Open n8n in the Antigravity App"
+ },
+ {
+  "id": 132,
+  "en": "Open n8n plugin in Antigravity"
+ },
+ {
+  "id": 133,
+  "en": "Open plugins with deep links"
+ },
+ {
+  "id": 134,
+  "en": "Orbit"
+ },
+ {
+  "id": 135,
+  "en": "Orca Security external documentation"
+ },
+ {
+  "id": 136,
+  "en": "Owned files"
+ },
+ {
+  "id": 137,
+  "en": "Packaged workflows for SCA remediation, AI SAST triage, CI/CD posture, malware response, findings review, Endor Labs setup, and more."
+ },
+ {
+  "id": 138,
+  "en": "Paid Pro, Ultra, Enterprise"
+ },
+ {
+  "id": 139,
+  "en": "Pair automated tests, live browser checks, permissions, hooks, and sandboxing to ship reliable code."
+ },
+ {
+  "id": 140,
+  "en": "Pair workers with"
+ },
+ {
+  "id": 141,
+  "en": "Pairs a planner model with a faster executor model inside one conversation."
+ },
+ {
+  "id": 142,
+  "en": "PandaDoc external documentation"
+ },
+ {
+  "id": 143,
+  "en": "Parallel agents and quota"
+ },
+ {
+  "id": 144,
+  "en": "Parallel external documentation"
+ },
+ {
+  "id": 145,
+  "en": "Partner"
+ },
+ {
+  "id": 146,
+  "en": "Partner plugin"
+ },
+ {
+  "id": 147,
+  "en": "Partner plugin (short link)"
+ },
+ {
+  "id": 148,
+  "en": "Partner plugin detail page"
+ },
+ {
+  "id": 149,
+  "en": "Partners"
+ },
+ {
+  "id": 150,
+  "en": "Passim AI external documentation"
+ },
+ {
+  "id": 151,
+  "en": "Pattern"
+ },
+ {
+  "id": 152,
+  "en": "Permissions ("
+ },
+ {
+  "id": 153,
+  "en": "PingOne external documentation"
+ },
+ {
+  "id": 154,
+  "en": "Plan and track work in monday.com from Antigravity: create, update and assign items, write docs, and build forms that turn requests into items."
+ },
+ {
+  "id": 155,
+  "en": "Plan approval ("
+ },
+ {
+  "id": 156,
+  "en": "Plan collision-free joint trajectories, train reinforcement learning locomotion policies in MuJoCo Playground, audit physics models, and run visual servoing loops."
+ },
+ {
+  "id": 157,
+  "en": "Play"
+ },
+ {
+  "id": 158,
+  "en": "Play 'Mustache Protocol', Henry Cavill's video game built on Googlebook"
+ },
+ {
+  "id": 159,
+  "en": "Play Mustache Protocol"
+ },
+ {
+  "id": 160,
+  "en": "Play the game"
+ },
+ {
+  "id": 161,
+  "en": "Play video: Episode 1: Watch Henry Cavill build a video game on his Googlebook"
+ },
+ {
+  "id": 162,
+  "en": "Play video: Episode 2: Watch Henry Cavill build a video game on his Googlebook"
+ },
+ {
+  "id": 163,
+  "en": "Play video: Play 'Mustache Protocol', Henry Cavill's video game built on Googlebook"
+ },
+ {
+  "id": 164,
+  "en": "Playable 3D browser world"
+ },
+ {
+  "id": 165,
+  "en": "Plugin Marketplace"
+ },
+ {
+  "id": 166,
+  "en": "Plugins that already have MCP Apps"
+ },
+ {
+  "id": 167,
+  "en": "Point to real workspace files,\npackage manifests ("
+ },
+ {
+  "id": 168,
+  "en": "Point to workspace manifests ("
+ },
+ {
+  "id": 169,
+  "en": "Port"
+ },
+ {
+  "id": 170,
+  "en": "Postman external documentation"
+ },
+ {
+  "id": 171,
+  "en": "Preview Deployment"
+ },
+ {
+  "id": 172,
+  "en": "Previous video"
+ },
+ {
+  "id": 173,
+  "en": "Prior to meeting Henry, I underestimated just how much of a gamer, and how tech savvy, Henry actually is. In our first meeting, I was fully prepared to deliver my standard ‘explain it like I’m five’ introduction to Antigravity. Instead, we skipped the intro and jumped straight into a deep-dive discussion about agent skills, slash commands, and model selection. Once Henry’s inner gamer came out to brainstorm game mechanics and easter eggs, it became increasingly apparent to me that the game was going to be both hilarious and genuinely fun to play."
+ },
+ {
+  "id": 174,
+  "en": "Procedural archipelago, animated ocean, instanced pines and rocks, 4 floating sky islands, clouds, and three sky presets toggled with"
+ },
+ {
+  "id": 175,
+  "en": "Prompt design strategies"
+ },
+ {
+  "id": 176,
+  "en": "Prompt failure modes"
+ },
+ {
+  "id": 177,
+  "en": "Prompting and instructions"
+ },
+ {
+  "id": 178,
+  "en": "Prompting and instructions  Learn"
+ },
+ {
+  "id": 179,
+  "en": "Prompting and instructions | Google Antigravity Docs"
+ },
+ {
+  "id": 180,
+  "en": "Prompting, context hygiene, and hands-on build guides you can run in the CLI."
+ },
+ {
+  "id": 181,
+  "en": "Prototype quickly and follow guided best practices to restrict API keys before shipping to production."
+ },
+ {
+  "id": 182,
+  "en": "Prototype, build"
+ },
+ {
+  "id": 183,
+  "en": "Pure math module ("
+ },
+ {
+  "id": 184,
+  "en": "Put it into practice"
+ },
+ {
+  "id": 185,
+  "en": "Qodo"
+ },
+ {
+  "id": 186,
+  "en": "Qodo external documentation"
+ },
+ {
+  "id": 187,
+  "en": "Quality"
+ },
+ {
+  "id": 188,
+  "en": "Query Arize AX projects, traces, datasets, and experiments from Antigravity, with skills for tracing, evals, and prompt optimization."
+ },
+ {
+  "id": 189,
+  "en": "Query Grafana Cloud metrics, logs, traces and profiles, manage dashboards, alerts and incidents, and ask Grafana Assistant through the hosted MCP server."
+ },
+ {
+  "id": 190,
+  "en": "Query your SentinelOne Singularity Console from Antigravity through a self-hosted, read-only Purple AI MCP server. Requires an active console deployment, your console URL, and an API token."
+ },
+ {
+  "id": 191,
+  "en": "Quick tangential question while the agent works"
+ },
+ {
+  "id": 192,
+  "en": "RDKit cheminformatics, reaction and property tools, plus ChEMBL and PubChem, to work with molecules, their properties, and bioactivity data."
+ },
+ {
+  "id": 193,
+  "en": "Railway external documentation"
+ },
+ {
+  "id": 194,
+  "en": "Rainstorm mode (Quick tweak)"
+ },
+ {
+  "id": 195,
+  "en": "Read result"
+ },
+ {
+  "id": 196,
+  "en": "Read the MCP Apps docs"
+ },
+ {
+  "id": 197,
+  "en": "Read, draft, and edit docs."
+ },
+ {
+  "id": 198,
+  "en": "Read, edit, and export presentations."
+ },
+ {
+  "id": 199,
+  "en": "Read, write, and format spreadsheets."
+ },
+ {
+  "id": 200,
+  "en": "Read-only marketing analytics: report spend, conversions, CPA and ROAS across ad platforms, GA4 and Search Console. It never changes your accounts."
+ },
+ {
+  "id": 201,
+  "en": "Ready to go deeper?"
+ },
+ {
+  "id": 202,
+  "en": "Real-time multimodal workflows:"
+ },
+ {
+  "id": 203,
+  "en": "Reference codebase"
+ },
+ {
+  "id": 204,
+  "en": "Reference files with"
+ },
+ {
+  "id": 205,
+  "en": "Reference specific files, folders, and quoted passages directly inside your prompt."
+ },
+ {
+  "id": 206,
+  "en": "Reilly"
+ },
+ {
+  "id": 207,
+  "en": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer"
+ },
+ {
+  "id": 208,
+  "en": "Remote OAuth redirect URI"
+ },
+ {
+  "id": 209,
+  "en": "Remote plugins using OAuth allowlist"
+ },
+ {
+  "id": 210,
+  "en": "Repeating project conventions in every prompt wastes time and context. Place\neach instruction at the right layer so Antigravity loads it automatically:"
+ },
+ {
+  "id": 211,
+  "en": "Repo conventions and repeatable workflows."
+ },
+ {
+  "id": 212,
+  "en": "Requirement"
+ },
+ {
+  "id": 213,
+  "en": "Research U.S. case law, statutes, regulations, and court rules. Find authorities, check quotations against opinions, and see how later courts cite a case."
+ },
+ {
+  "id": 214,
+  "en": "Research US case law, statutes, and regulations, plus live dockets from federal and state courts. A Midpage account is required."
+ },
+ {
+  "id": 215,
+  "en": "Respond to and investigate incidents, manage on-call schedules and escalations, and write runbooks and skills. Bundles the official incident.io MCP server."
+ },
+ {
+  "id": 216,
+  "en": "Resume conversations after restart, auto-opening plugin panels, and compressed diagnostic uploads"
+ },
+ {
+  "id": 217,
+  "en": "Retry"
+ },
+ {
+  "id": 218,
+  "en": "Reusable skills ("
+ },
+ {
+  "id": 219,
+  "en": "Revert or fork"
+ },
+ {
+  "id": 220,
+  "en": "Review pane"
+ },
+ {
+  "id": 221,
+  "en": "Review plans and diffs"
+ },
+ {
+  "id": 222,
+  "en": "Review test diffs alongside implementation diffs so a\nfailing assertion is fixed at the root cause, never deleted or loosened."
+ },
+ {
+  "id": 223,
+  "en": "Review test diffs first in"
+ },
+ {
+  "id": 224,
+  "en": "Review the Implementation Plan"
+ },
+ {
+  "id": 225,
+  "en": "Review the prompt anatomy and constraint patterns behind this build."
+ },
+ {
+  "id": 226,
+  "en": "Rewind, fork, or clear"
+ },
+ {
+  "id": 227,
+  "en": "Robotics guide in Build with Google"
+ },
+ {
+  "id": 228,
+  "en": "Robotics skills for 3D perception, collision-free motion planning, visual servoing, MuJoCo simulation, and sim-to-real transfer."
+ },
+ {
+  "id": 229,
+  "en": "Robotics skills for any robot: 3D perception, collision-free motion planning, visual servoing, robot bring-up, sim2real, agent iteration, MuJoCo simulation, SimReady 3D asset authoring and physics…"
+ },
+ {
+  "id": 230,
+  "en": "Rule activation modes"
+ },
+ {
+  "id": 231,
+  "en": "Run Zoho Books from Antigravity: invoicing, bills, banking, journals, projects, items, taxes, customization and automation."
+ },
+ {
+  "id": 232,
+  "en": "Run a visual check anytime you edit the scene."
+ },
+ {
+  "id": 233,
+  "en": "Run compact-and-continue right after finishing codebase exploration:"
+ },
+ {
+  "id": 234,
+  "en": "Run parallel named workers and an independent verifier on a shared board."
+ },
+ {
+  "id": 235,
+  "en": "Run static analysis, manage packages with pub, format code, fix layout overflows, and execute widget tests."
+ },
+ {
+  "id": 236,
+  "en": "Run targeted tests (one test file or"
+ },
+ {
+  "id": 237,
+  "en": "Run the starter prompt."
+ },
+ {
+  "id": 238,
+  "en": "Run the tests and launch the island locally:"
+ },
+ {
+  "id": 239,
+  "en": "Run, debug and triage tests on the TestMu AI cloud, plus Kane CLI for browser and mobile test automation and Rook CLI for testing AI agents."
+ },
+ {
+  "id": 240,
+  "en": "SEO workflows on live Semrush data: keyword research, site audits, backlinks, competitor, traffic and market analytics, PPC, and AI brand visibility."
+ },
+ {
+  "id": 241,
+  "en": "SEP-1865 specification"
+ },
+ {
+  "id": 242,
+  "en": "SQL, ML"
+ },
+ {
+  "id": 243,
+  "en": "Salaries, jobs"
+ },
+ {
+  "id": 244,
+  "en": "Save as a 3D file (Export)"
+ },
+ {
+  "id": 245,
+  "en": "Scaffold Python agents, configure models, register custom tools and MCP servers, and author declarative safety policies."
+ },
+ {
+  "id": 246,
+  "en": "Scaffold new Android projects and build adaptive Compose layouts."
+ },
+ {
+  "id": 247,
+  "en": "Scaling existing workflows"
+ },
+ {
+  "id": 248,
+  "en": "Scandit SDK external documentation"
+ },
+ {
+  "id": 249,
+  "en": "Science Overview guide in Build with Google"
+ },
+ {
+  "id": 250,
+  "en": "Science Overview plugin plus dedicated domain plugins for Genomics, Structural Biology, Scientific Literature, and Chemistry."
+ },
+ {
+  "id": 251,
+  "en": "Science Skills Repository"
+ },
+ {
+  "id": 252,
+  "en": "Scientific Literature guide in Build with Google"
+ },
+ {
+  "id": 253,
+  "en": "Scope and inputs"
+ },
+ {
+  "id": 254,
+  "en": "Scoping interview followed by milestone orchestration ("
+ },
+ {
+  "id": 255,
+  "en": "Scriptivox external documentation"
+ },
+ {
+  "id": 256,
+  "en": "Search European procurement data and manage your tender pipeline."
+ },
+ {
+  "id": 257,
+  "en": "Search Google plugins..."
+ },
+ {
+  "id": 258,
+  "en": "Search Intercom conversations, contacts, and companies, spot support trends, and install the Intercom Messenger with secure identity verification."
+ },
+ {
+  "id": 259,
+  "en": "Search Marketplace plugins"
+ },
+ {
+  "id": 260,
+  "en": "Search and read your Wispr Flow meeting notes, transcripts, scratchpad notes, and calendar events. Read-only access to your own account."
+ },
+ {
+  "id": 261,
+  "en": "Search and retrieve official Google Health API documentation on developers.google.com/health through the Google Health Developer MCP server."
+ },
+ {
+  "id": 262,
+  "en": "Search and retrieve official Google Health API documentation through the Google Health Developer MCP server."
+ },
+ {
+  "id": 263,
+  "en": "Search and retrieve official documentation across Google Cloud, Gemini, Android, Firebase, Flutter, and Web. Requires Google Cloud credentials (ADC) or an API key."
+ },
+ {
+  "id": 264,
+  "en": "Search and retrieve official, up-to-date documentation across Google Cloud, Gemini, Android, Firebase, Flutter, Google Maps Platform, Web, and Antigravity."
+ },
+ {
+  "id": 265,
+  "en": "Search official Google Home, Matter, and OpenThread documentation and query Cloud-to-cloud integration diagnostics."
+ },
+ {
+  "id": 266,
+  "en": "Search official Google Home, Matter, and OpenThread documentation and query Cloud-to-cloud user feedback integration diagnostics through the Google Home Developer MCP server."
+ },
+ {
+  "id": 267,
+  "en": "Search plugins..."
+ },
+ {
+  "id": 268,
+  "en": "Search scientific papers, clinical trials, FDA records, and historical texts."
+ },
+ {
+  "id": 269,
+  "en": "Search the live web and fetch page content with Parallel"
+ },
+ {
+  "id": 270,
+  "en": "Search the web and read any page as clean markdown with Keenable, a search engine built for AI agents. Keyless: no signup or API key needed."
+ },
+ {
+  "id": 271,
+  "en": "Search, filter, and open all curated Google and partner plugins directly in Antigravity."
+ },
+ {
+  "id": 272,
+  "en": "Search, read, draft, and send emails in Gmail."
+ },
+ {
+  "id": 273,
+  "en": "Search, upload, download, and share files."
+ },
+ {
+  "id": 274,
+  "en": "Section titled “60-second ring race (Intermediate)”"
+ },
+ {
+  "id": 275,
+  "en": "Section titled “AI foundations”"
+ },
+ {
+  "id": 276,
+  "en": "Section titled “Active working set vs. on-demand search”"
+ },
+ {
+  "id": 277,
+  "en": "Section titled “Before you start”"
+ },
+ {
+  "id": 278,
+  "en": "Section titled “Browse Marketplace plugins”"
+ },
+ {
+  "id": 279,
+  "en": "Section titled “Build a layered verification loop”"
+ },
+ {
+  "id": 280,
+  "en": "Section titled “Build a playable 3D browser world”"
+ },
+ {
+  "id": 281,
+  "en": "Section titled “Build guides”"
+ },
+ {
+  "id": 282,
+  "en": "Section titled “Build it step by step”"
+ },
+ {
+  "id": 283,
+  "en": "Section titled “Catch hallucinations before they ship”"
+ },
+ {
+  "id": 284,
+  "en": "Section titled “Choose an agent pattern”"
+ },
+ {
+  "id": 285,
+  "en": "Section titled “Choose the right context tool”"
+ },
+ {
+  "id": 286,
+  "en": "Section titled “Choose your path”"
+ },
+ {
+  "id": 287,
+  "en": "Section titled “Context windows and tokens”"
+ },
+ {
+  "id": 288,
+  "en": "Section titled “Example Deny rules”"
+ },
+ {
+  "id": 289,
+  "en": "Section titled “Example: one bug fix through the loop”"
+ },
+ {
+  "id": 290,
+  "en": "Section titled “Failure modes unit tests miss”"
+ },
+ {
+  "id": 291,
+  "en": "Section titled “Four parts of an effective prompt”"
+ },
+ {
+  "id": 292,
+  "en": "Section titled “Guardrails by surface”"
+ },
+ {
+  "id": 293,
+  "en": "Section titled “Guardrails that protect your machine”"
+ },
+ {
+  "id": 294,
+  "en": "Section titled “How AI agents work”"
+ },
+ {
+  "id": 295,
+  "en": "Section titled “Keep long sessions sharp in Antigravity”"
+ },
+ {
+  "id": 296,
+  "en": "Section titled “Layer your instructions”"
+ },
+ {
+  "id": 297,
+  "en": "Section titled “Learn with Antigravity”"
+ },
+ {
+  "id": 298,
+  "en": "Section titled “Make it yours”"
+ },
+ {
+  "id": 299,
+  "en": "Section titled “Open plugins with deep links”"
+ },
+ {
+  "id": 300,
+  "en": "Section titled “Prompt failure modes”"
+ },
+ {
+  "id": 301,
+  "en": "Section titled “Prompting and instructions”"
+ },
+ {
+  "id": 302,
+  "en": "Section titled “Rainstorm mode (Quick tweak)”"
+ },
+ {
+  "id": 303,
+  "en": "Section titled “Ready to go deeper?”"
+ },
+ {
+  "id": 304,
+  "en": "Section titled “Save as a 3D file (Export)”"
+ },
+ {
+  "id": 305,
+  "en": "Section titled “Share deep links to your plugin”"
+ },
+ {
+  "id": 306,
+  "en": "Section titled “The agent loop”"
+ },
+ {
+  "id": 307,
+  "en": "Section titled “Tools, MCP, and hooks”"
+ },
+ {
+  "id": 308,
+  "en": "Section titled “Vague prompt vs. concrete specification”"
+ },
+ {
+  "id": 309,
+  "en": "Section titled “Verification and guardrails”"
+ },
+ {
+  "id": 310,
+  "en": "Section titled “What is a token?”"
+ },
+ {
+  "id": 311,
+  "en": "Section titled “What you’ll practice”"
+ },
+ {
+  "id": 312,
+  "en": "Section titled “Where you stay in control”"
+ },
+ {
+  "id": 313,
+  "en": "Section titled “Why /swarm and /browser fit this build”"
+ },
+ {
+  "id": 314,
+  "en": "Section titled “Why stuffing the context backfires”"
+ },
+ {
+  "id": 315,
+  "en": "Section titled “Why this prompt works”"
+ },
+ {
+  "id": 316,
+  "en": "Section titled “Write constraints and feedback loops”"
+ },
+ {
+  "id": 317,
+  "en": "See how a well-scoped single prompt coordinates four parallel agents."
+ },
+ {
+  "id": 318,
+  "en": "See how agents plan, call tools, connect via MCP, and split work across parallel swarms."
+ },
+ {
+  "id": 319,
+  "en": "See how prompt size, file mentions, and long sessions affect accuracy and speed."
+ },
+ {
+  "id": 320,
+  "en": "See it in action"
+ },
+ {
+  "id": 321,
+  "en": "See unit tests, a dedicated @verifier worker, and /browser visual checks working together."
+ },
+ {
+  "id": 322,
+  "en": "See what GPTBot, ClaudeBot, PerplexityBot and other AI crawlers get from a website. Skills and a remote MCP server for robots.txt checks, AI visibility scans and agent directory listings."
+ },
+ {
+  "id": 323,
+  "en": "Semrush external documentation"
+ },
+ {
+  "id": 324,
+  "en": "SentinelOne Purple AI external documentation"
+ },
+ {
+  "id": 325,
+  "en": "Sentry external documentation"
+ },
+ {
+  "id": 326,
+  "en": "Set up Qodo, explore code and repository history, review local changes, and resolve pull-request findings directly from Antigravity."
+ },
+ {
+  "id": 327,
+  "en": "Set up Sentry monitoring, investigate production errors, and configure alerts and releases with expert skills and live context from your Sentry projects."
+ },
+ {
+  "id": 328,
+  "en": "Share deep links to your plugin"
+ },
+ {
+  "id": 329,
+  "en": "Show all plugins"
+ },
+ {
+  "id": 330,
+  "en": "Show one concrete example for custom formats."
+ },
+ {
+  "id": 331,
+  "en": "Single agent"
+ },
+ {
+  "id": 332,
+  "en": "Single starter prompt + live visual check"
+ },
+ {
+  "id": 333,
+  "en": "Site approval prompt for"
+ },
+ {
+  "id": 334,
+  "en": "Skills for integrating the Scandit Data Capture SDK: product selection, docs and implementation guides for barcode scanning, ID capture and smart label capture."
+ },
+ {
+  "id": 335,
+  "en": "Skycrest Archipelago"
+ },
+ {
+  "id": 336,
+  "en": "Skycrest Archipelago at Golden Sunset showing a low-poly pine island, floating sky islands with glowing crystals, and a flying glider."
+ },
+ {
+  "id": 337,
+  "en": "Skycrest Archipelago walkthrough: run one /swarm prompt, watch four parallel agents build and test the 3D world, and inspect three sky presets in /browser. The video has sound. Parts of the video are sped up."
+ },
+ {
+  "id": 338,
+  "en": "SonarQube external documentation"
+ },
+ {
+  "id": 339,
+  "en": "SonarQube is the AI code quality and security verification platform used by millions of developers to catch bugs, vulnerabilities, and leaked secrets."
+ },
+ {
+  "id": 340,
+  "en": "Spacefast external documentation"
+ },
+ {
+  "id": 341,
+  "en": "Specialized suite of skills and tools for data engineers building end-to-end analytics, ETL, and AI workflows on Google Cloud."
+ },
+ {
+  "id": 342,
+  "en": "Stale assumptions"
+ },
+ {
+  "id": 343,
+  "en": "Standardized external tools"
+ },
+ {
+  "id": 344,
+  "en": "Standing convention stuck in chat"
+ },
+ {
+  "id": 345,
+  "en": "Starlight"
+ },
+ {
+  "id": 346,
+  "en": "Start complex tasks with a plan"
+ },
+ {
+  "id": 347,
+  "en": "Start here to sharpen your mental models for prompting, context hygiene,\nmulti-agent coordination, and verification guardrails. These fundamentals apply\nacross every Antigravity surface and any frontier model."
+ },
+ {
+  "id": 348,
+  "en": "Starts a clean thread with empty history."
+ },
+ {
+  "id": 349,
+  "en": "State negative constraints explicitly."
+ },
+ {
+  "id": 350,
+  "en": "Stop a drifting turn rather than waiting for it to\nfinish. In the Antigravity CLI, press"
+ }
+]

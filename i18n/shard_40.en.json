@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 15097,
+  "en": "(ACP) support."
+ },
+ {
+  "id": 15098,
+  "en": "(default where available)"
+ },
+ {
+  "id": 15099,
+  "en": "(or install it from"
+ },
+ {
+  "id": 15100,
+  "en": "(the default since"
+ },
+ {
+  "id": 15101,
+  "en": ") IAM role on the project, or another role that\nincludes the"
+ },
+ {
+  "id": 15102,
+  "en": ") in the project."
+ },
+ {
+  "id": 15103,
+  "en": ") in the side panel and search for the side question.\nMatches appear under"
+ },
+ {
+  "id": 15104,
+  "en": ") in the side panel, and then click"
+ },
+ {
+  "id": 15105,
+  "en": ") otherwise, unless you choose another mode."
+ },
+ {
+  "id": 15106,
+  "en": ") role, and check\nthat billing and the Gemini Enterprise API are turned on. Refer to"
+ },
+ {
+  "id": 15107,
+  "en": ") turned on. If you’re the only person in your company, you’re usually also\nthe administrator, and you can set this up in the"
+ },
+ {
+  "id": 15108,
+  "en": "), Antigravity CLI pauses before applying any file writes to disk and renders an inline, syntax-highlighted diff preview. Since"
+ },
+ {
+  "id": 15109,
+  "en": "), and optional\nsession recordings when interacting with a page (MP4 in Antigravity CLI"
+ },
+ {
+  "id": 15110,
+  "en": "), because the CLI now falls back to your saved login; prompts no longer fail when the ACP client passes an MCP server whose name contains spaces or other special characters; a failed turn now reports its specific error, such as a model or quota error, instead of \"Agent execution terminated due to error.\"; and the diffs sent for completed edits no longer carry an extra trailing newline in"
+ },
+ {
+  "id": 15111,
+  "en": "), each side question opens as a"
+ },
+ {
+  "id": 15112,
+  "en": "), otherwise"
+ },
+ {
+  "id": 15113,
+  "en": "), type"
+ },
+ {
+  "id": 15114,
+  "en": "). Gemini Enterprise authentication for Eclipse is currently in"
+ },
+ {
+  "id": 15115,
+  "en": ",\nside questions can’t call tools. The answer opens in a floating"
+ },
+ {
+  "id": 15116,
+  "en": ",\nthat are managed through Google Workspace or Cloud Identity, including\none-person companies. Google Workspace plans don’t currently include\nAntigravity plans, higher rate limits, or AI credits, even if your organization\nsubscribes to a Workspace plan with Gemini features. By default, a Workspace account signed in with"
+ },
+ {
+  "id": 15117,
+  "en": ", Antigravity does the following:"
+ },
+ {
+  "id": 15118,
+  "en": ", Antigravity is available directly via the"
+ },
+ {
+  "id": 15119,
+  "en": ", CLI,"
+ },
+ {
+  "id": 15120,
+  "en": ", MCP servers, and administrator policies as\nyour main conversation. Read-only is an instruction to the model on top of\nthese controls, not a separate sandbox, so if you ask a side question to make\na change, such as"
+ },
+ {
+  "id": 15121,
+  "en": ", and Python SDK"
+ },
+ {
+  "id": 15122,
+  "en": ", and pay per token at Google Cloud API pricing."
+ },
+ {
+  "id": 15123,
+  "en": ", and scheduled tasks"
+ },
+ {
+  "id": 15124,
+  "en": ", choose how you pay:"
+ },
+ {
+  "id": 15125,
+  "en": ", click the\nside question in the"
+ },
+ {
+  "id": 15126,
+  "en": ", default where available in"
+ },
+ {
+  "id": 15127,
+  "en": ", enter your project ID."
+ },
+ {
+  "id": 15128,
+  "en": ", it can do so within your permissions."
+ },
+ {
+  "id": 15129,
+  "en": ", otherwise"
+ },
+ {
+  "id": 15130,
+  "en": ", that are managed through Google Workspace or\nCloud Identity. This includes companies with only one person. It explains how\nto get access to Google Antigravity and what each option costs."
+ },
+ {
+  "id": 15131,
+  "en": ", the CLI starts in"
+ },
+ {
+  "id": 15132,
+  "en": ".\nTo sign in with a Gemini Enterprise license, follow"
+ },
+ {
+  "id": 15133,
+  "en": ".\nYou don’t need a Gemini Enterprise license."
+ },
+ {
+  "id": 15134,
+  "en": ". If those commands need approval in your setup, the card denies them and\nthe side question can’t finish its search. To let side questions run them, add\nallow rules such as"
+ },
+ {
+  "id": 15135,
+  "en": ". If your Workspace administrator has\nturned off access for individuals, Antigravity shows that your account is\nineligible instead. The starter quota doesn’t support higher rate limits or AI\ncredits, and you can’t upgrade it with a Workspace subscription. For more usage,\nchoose one of the"
+ },
+ {
+  "id": 15136,
+  "en": ". If you’re already signed in, run"
+ },
+ {
+  "id": 15137,
+  "en": ". If you’ve\nsigned in before, select"
+ },
+ {
+  "id": 15138,
+  "en": ". If you’ve signed in before, select"
+ },
+ {
+  "id": 15139,
+  "en": ". In the Antigravity CLI, run"
+ },
+ {
+  "id": 15140,
+  "en": ". It’s separate from the"
+ },
+ {
+  "id": 15141,
+  "en": ". No organization admin controls. You can turn off telemetry yourself."
+ },
+ {
+  "id": 15142,
+  "en": ". This option is available once the main conversation has a\nmessage."
+ },
+ {
+  "id": 15143,
+  "en": "7 IDEs"
+ },
+ {
+  "id": 15144,
+  "en": ": An Android Studio release with"
+ },
+ {
+  "id": 15145,
+  "en": ": Anthropic Claude models are available only if they’re enabled for\nyour project. Antigravity hides partner models that your project can’t\naccess."
+ },
+ {
+  "id": 15146,
+  "en": ": Antigravity creates a new conversation that\nstarts with a copy of your conversation history. The main agent keeps\nrunning, and nothing in the fork is written back to the main conversation."
+ },
+ {
+  "id": 15147,
+  "en": ": Antigravity only shows partner models that\nyour project can access. Enable the model for your project in"
+ },
+ {
+  "id": 15148,
+  "en": ": Capture screenshots, console and network logs, performance traces, Lighthouse audits, and optional MP4 session recordings."
+ },
+ {
+  "id": 15149,
+  "en": ": Choose an existing Google Cloud project or"
+ },
+ {
+  "id": 15150,
+  "en": ": Enable the"
+ },
+ {
+  "id": 15151,
+  "en": ": Enter your Google Cloud Project ID and choose a region to pay per token without a Gemini Enterprise license (refer to"
+ },
+ {
+  "id": 15152,
+  "en": ": Grant each developer the"
+ },
+ {
+  "id": 15153,
+  "en": ": Licenses are assigned by your organization’s Google Cloud administrator. If no licenses appear when you sign in, contact your administrator to ensure your account has been granted access to a Gemini Enterprise Standard or Plus license and that"
+ },
+ {
+  "id": 15154,
+  "en": ": Make sure the project is linked to an active"
+ },
+ {
+  "id": 15155,
+  "en": ": No seat license. Usage is billed to an eligible Cloud Billing account linked to your Google Cloud project (an invoiced account, or a self-serve account with prepaid credits), and each user needs the"
+ },
+ {
+  "id": 15156,
+  "en": ": Personal accounts use the"
+ },
+ {
+  "id": 15157,
+  "en": ": Select text in the conversation, and then click"
+ },
+ {
+  "id": 15158,
+  "en": ": Select the Gemini Enterprise license linked to your project. If it isn’t listed, select"
+ },
+ {
+  "id": 15159,
+  "en": ": Sign in with a personal account and use the free\nplan or a Google AI Pro or Google AI Ultra subscription."
+ },
+ {
+  "id": 15160,
+  "en": ": Sign in with your Workspace account, choose"
+ },
+ {
+  "id": 15161,
+  "en": ": Some models\naren’t available in every region. Sign out and sign in again with a different\nregion, or choose another model. Refer to"
+ },
+ {
+  "id": 15162,
+  "en": ": The free plan works without a subscription. For higher rate\nlimits, more models, and AI credits, subscribe to Google AI Pro or Google AI\nUltra with your personal account. Refer to"
+ },
+ {
+  "id": 15163,
+  "en": ": To use Anthropic Claude models,"
+ },
+ {
+  "id": 15164,
+  "en": ": Usage is covered by the Google Cloud Terms of Service, and\nAntigravity doesn’t collect telemetry."
+ },
+ {
+  "id": 15165,
+  "en": ": Work or school accounts managed by an organization, such as\nGoogle Workspace accounts, aren’t personal Google Accounts. Refer to"
+ },
+ {
+  "id": 15166,
+  "en": ": You can turn off telemetry at any time. In the\nAntigravity App, go to"
+ },
+ {
+  "id": 15167,
+  "en": ": You need a Google Cloud project with billing and the Gemini Enterprise\nAPI ("
+ },
+ {
+  "id": 15168,
+  "en": ": You pay API pricing for every request instead of a flat\nsubscription, and there are no included quotas."
+ },
+ {
+  "id": 15169,
+  "en": ": Your account doesn’t\nhave access to Agent Platform in the project. Ask a project administrator to\ngrant you the"
+ },
+ {
+  "id": 15170,
+  "en": ": Your administrator sets up Gemini Enterprise licenses\nfor your organization."
+ },
+ {
+  "id": 15171,
+  "en": ": a tool call that would ask for your approval, such as\na shell command that isn’t already allowed, is denied. If a side question\nstill ends up waiting for an approval, it stops and tells you to ask in the\nmain conversation instead."
+ },
+ {
+  "id": 15172,
+  "en": ": control which tool calls the agent, and\nany side question, can make without asking."
+ },
+ {
+  "id": 15173,
+  "en": ": each"
+ },
+ {
+  "id": 15174,
+  "en": ": if you ask another side question before the first\nfinishes, the CLI asks you to wait or press"
+ },
+ {
+  "id": 15175,
+  "en": ": it can read files, search your workspace, and run\nread-only commands instead of answering from memory."
+ },
+ {
+  "id": 15176,
+  "en": ": it starts from everything said and done in the\nconversation so far."
+ },
+ {
+  "id": 15177,
+  "en": ": open side questions and\nother tabs next to your conversation in the Antigravity App."
+ },
+ {
+  "id": 15178,
+  "en": ": select"
+ },
+ {
+  "id": 15179,
+  "en": ": the collapse hint now stays on the same line as the expand hint, and in low verbosity the token summary line no longer disappears from the expanded view."
+ },
+ {
+  "id": 15180,
+  "en": ": the conversation picker no longer fetches the full history of every open conversation, so it no longer stalls on \"Loading conversations...\" in long sessions, and"
+ },
+ {
+  "id": 15181,
+  "en": ": the fork uses the same model,"
+ },
+ {
+  "id": 15182,
+  "en": ": the model calls tools until it finishes its\nanswer or you stop it. Like a normal turn, it has no time limit."
+ },
+ {
+  "id": 15183,
+  "en": ": the model is told it’s answering a side\nquestion. It can read files, search code, and read external context, but it\ndoesn’t edit files, change your workspace or external state, start subagents\nor workflows, or schedule background tasks unless you explicitly ask it to."
+ },
+ {
+  "id": 15184,
+  "en": ": the prompt is now sent to the resumed conversation after its history loads, instead of starting a new conversation, and it is handled like typed input, so it shows right away, waits behind a running turn, and reports a failed send."
+ },
+ {
+  "id": 15185,
+  "en": ": the question, its tool calls, and its answer\nstay out of the main conversation."
+ },
+ {
+  "id": 15186,
+  "en": ": you can ask while the agent is responding,\nrunning tests, or using long-running tools."
+ },
+ {
+  "id": 15187,
+  "en": "; earlier versions save WebM). Chrome must already be\nrunning on the same machine with remote debugging enabled; refer to"
+ },
+ {
+  "id": 15188,
+  "en": "; omit"
+ },
+ {
+  "id": 15189,
+  "en": "A Claude model is missing"
+ },
+ {
+  "id": 15190,
+  "en": "A Google Cloud project with billing"
+ },
+ {
+  "id": 15191,
+  "en": "A few minutes"
+ },
+ {
+  "id": 15192,
+  "en": "A project owner or administrator completes these steps once. You can sign in to\nthe"
+ },
+ {
+  "id": 15193,
+  "en": "ACP Registry"
+ },
+ {
+  "id": 15194,
+  "en": "AI credit overages"
+ },
+ {
+  "id": 15195,
+  "en": "Access Gemini models alongside leading third-party models in one workflow so developers always have the best model for the task. Administrators control which models are enabled and consolidate all usage onto a single Google Cloud bill."
+ },
+ {
+  "id": 15196,
+  "en": "Access across the"
+ },
+ {
+  "id": 15197,
+  "en": "Added Cloudflare, Grafana Cloud, SonarQube, incident.io, Better Stack, Tavily, and Levels.fyi to the partner plugin marketplace, and updated the Gemini API plugin and 15 partner plugins."
+ },
+ {
+  "id": 15198,
+  "en": "Added run_workflow tool, admin pluginControls, faster Auto mode reviews, and MCP security fixes"
+ },
+ {
+  "id": 15199,
+  "en": "Added syntax highlighting for R and R Markdown (.R, .Rmd, .Rprofile, .Renviron, and NAMESPACE), including YAML frontmatter and inline or fenced R code chunks."
+ },
+ {
+  "id": 15200,
+  "en": "Administrator setup, license assignment, sign-in, and network requirements for Gemini Enterprise."
+ },
+ {
+  "id": 15201,
+  "en": "Agent Platform User"
+ },
+ {
+  "id": 15202,
+  "en": "Agent Platform generative AI pricing"
+ },
+ {
+  "id": 15203,
+  "en": "Agentic coding with Google Antigravity inside the Android Studio Agent tool window via the ACP Registry."
+ },
+ {
+  "id": 15204,
+  "en": "Alongside leading third-party models, developers can choose across the Gemini model family to complete everyday tasks or solve their most challenging problems. Every Antigravity surface runs on a shared agent harness co-optimized with Gemini models."
+ },
+ {
+  "id": 15205,
+  "en": "An Android Studio release with"
+ },
+ {
+  "id": 15206,
+  "en": "An administrator sets up Gemini Enterprise"
+ },
+ {
+  "id": 15207,
+  "en": "Android Studio - IDE Extensions"
+ },
+ {
+  "id": 15208,
+  "en": "Android Studio - IDE Extensions IDE Extensions Get Started"
+ },
+ {
+  "id": 15209,
+  "en": "Android Studio - IDE Extensions | Google Antigravity Docs"
+ },
+ {
+  "id": 15210,
+  "en": "Android Studio Guide"
+ },
+ {
+  "id": 15211,
+  "en": "Android Studio guide"
+ },
+ {
+  "id": 15212,
+  "en": "Antigravity Starter Quota"
+ },
+ {
+  "id": 15213,
+  "en": "Antigravity Terms of Service"
+ },
+ {
+  "id": 15214,
+  "en": "Antigravity app"
+ },
+ {
+  "id": 15215,
+  "en": "Antigravity for Android Studio"
+ },
+ {
+  "id": 15216,
+  "en": "Antigravity for Google Workspace accounts"
+ },
+ {
+  "id": 15217,
+  "en": "Antigravity for business"
+ },
+ {
+  "id": 15218,
+  "en": "Antigravity in Android Studio"
+ },
+ {
+  "id": 15219,
+  "en": "Antigravity meets developers across the surfaces they use most while preserving all context and history. Developers can use Antigravity via the Antigravity App, Antigravity CLI, popular IDEs and mobile development platforms."
+ },
+ {
+  "id": 15220,
+  "en": "Appear as live lines on the card, then one summary line."
+ },
+ {
+  "id": 15221,
+  "en": "Appear as steps in the tab, like in a conversation."
+ },
+ {
+  "id": 15222,
+  "en": "Ask /btw"
+ },
+ {
+  "id": 15223,
+  "en": "Asks a side question in a fork of the conversation without interrupting or\npausing the primary agent’s active execution. The side question can call\nread-only tools, such as reading files or searching your workspace, to check its\nanswer, and neither the question nor the answer is added to your main\nconversation."
+ },
+ {
+  "id": 15224,
+  "en": "Asks a side question in a read-only fork of the conversation without pausing work."
+ },
+ {
+  "id": 15225,
+  "en": "Asks the model to stay read-only"
+ },
+ {
+  "id": 15226,
+  "en": "Assign licenses, turn on AI developer tools, and sign in with your organization's Gemini Enterprise subscription."
+ },
+ {
+  "id": 15227,
+  "en": "Available across developer surfaces"
+ },
+ {
+  "id": 15228,
+  "en": "Available on Google AI Pro for non-trial subscriptions only. To cancel your trial and switch to a paid Google AI Pro plan, submit a request."
+ },
+ {
+  "id": 15229,
+  "en": "Available with paid Google AI Pro plans or on trial with eligible premium devices. To switch to a paid Google AI Pro plan, submit a request."
+ },
+ {
+  "id": 15230,
+  "en": "Baseline agent quota refreshed weekly"
+ },
+ {
+  "id": 15231,
+  "en": "Built for developers and engineering teams"
+ },
+ {
+  "id": 15232,
+  "en": "Business and enterprise accounts can now use /swarm and open UI plugin panels from the side panel, Overview, New Tab, and title bar when allowed by organization admin settings."
+ },
+ {
+  "id": 15233,
+  "en": "By default, Antigravity gives your Workspace account a limited starter quota,\nshown as"
+ },
+ {
+  "id": 15234,
+  "en": "Can I use Antigravity with my Google Workspace account?"
+ },
+ {
+  "id": 15235,
+  "en": "Capabilities are tailored to each surface's execution target. Enterprise features under IDE Ext. apply to Antigravity IDE extensions (GA in VS Code, Visual Studio, JetBrains, Zed, and Xcode; Preview in Eclipse)."
+ },
+ {
+  "id": 15236,
+  "en": "Capture accessibility snapshots and screenshots, list console messages and network requests, and record optional interaction videos (MP4 in Antigravity CLI"
+ },
+ {
+  "id": 15237,
+  "en": "Centralized governance and cost control under one Gemini subscription"
+ },
+ {
+  "id": 15238,
+  "en": "Centralized usage tracking provides visibility into token consumption, API calls, and developer activity, enabling organizations to continuously optimize their AI investments."
+ },
+ {
+  "id": 15239,
+  "en": "Check whether you have a Google Workspace account"
+ },
+ {
+  "id": 15240,
+  "en": "Checks your code"
+ },
+ {
+  "id": 15241,
+  "en": "Choose an option"
+ },
+ {
+  "id": 15242,
+  "en": "Choose per-seat Gemini for business subscriptions or pay-as-you-go pricing to fit how your teams work. With eligible subscriptions, share pooled quotas across Antigravity and Android Studio so engineers get high-burst capacity for heavy refactors and unused quota never goes to waste."
+ },
+ {
+  "id": 15243,
+  "en": "Clear prompt and return to default view"
+ },
+ {
+  "id": 15244,
+  "en": "Closing a"
+ },
+ {
+  "id": 15245,
+  "en": "Cloud Billing account"
+ },
+ {
+  "id": 15246,
+  "en": "Compare a personal Google Account, Pay As You Go, and Gemini Enterprise for Workspace accounts."
+ },
+ {
+  "id": 15247,
+  "en": "Compare plans and pricing"
+ },
+ {
+  "id": 15248,
+  "en": "Configurable security policies and workspace sandboxing"
+ },
+ {
+  "id": 15249,
+  "en": "Connect a Google Cloud project"
+ },
+ {
+  "id": 15250,
+  "en": "Connect over SSH and GitHub pull request integration"
+ },
+ {
+  "id": 15251,
+  "en": "Consumer access to"
+ },
+ {
+  "id": 15252,
+  "en": "Continue with Google"
+ },
+ {
+  "id": 15253,
+  "en": "Data collection"
+ },
+ {
+  "id": 15254,
+  "en": "Deep reasoning with"
+ },
+ {
+  "id": 15255,
+  "en": "Delete Side Question"
+ },
+ {
+  "id": 15256,
+  "en": "Denied automatically, because the card can’t show approval prompts."
+ },
+ {
+  "id": 15257,
+  "en": "Device management policies in admin_settings.json can now lock sign-in and project settings, enforce permission ceilings, disable remote control, and restrict plugins or marketplace access."
+ },
+ {
+  "id": 15258,
+  "en": "Dismiss the card. Answers stay in the card’s history for the session."
+ },
+ {
+  "id": 15259,
+  "en": "During a long task, you often need a quick fact: where a function is defined,\nwhich value a setting uses, or what the agent decided earlier. Asking in the\nmain conversation interrupts the agent and adds turns that every later turn\npays for. A side question avoids both:"
+ },
+ {
+  "id": 15260,
+  "en": "Enable partner models (optional)"
+ },
+ {
+  "id": 15261,
+  "en": "End-to-end Google Cloud integration"
+ },
+ {
+  "id": 15262,
+  "en": "Enforce project spend caps"
+ },
+ {
+  "id": 15263,
+  "en": "Ensure that you meet the following prerequisites before installing the agent:"
+ },
+ {
+  "id": 15264,
+  "en": "Enter your project ID, then choose a region:"
+ },
+ {
+  "id": 15265,
+  "en": "Enterprise setup"
+ },
+ {
+  "id": 15266,
+  "en": "Enterprise-grade data privacy under Google Cloud Terms of Service"
+ },
+ {
+  "id": 15267,
+  "en": "Existing Gemini Enterprise customers with an invoiced or upgraded self-serve Cloud billing account can visit the"
+ },
+ {
+  "id": 15268,
+  "en": "Finished /btw side-question answers now include an Insert into main conversation action, and you can start a side question from selected subagent text or promote a subagent tab to Full View when running /btw."
+ },
+ {
+  "id": 15269,
+  "en": "First-party Gemini models are enabled by default in Gemini Enterprise and draw from pooled edition seat credits ($10/month Standard, $15/month Plus) or pay-as-you-go billing."
+ },
+ {
+  "id": 15270,
+  "en": "Fixed MCP server and plugin OAuth sign-in on machines without an IPv4 loopback address, such as IPv6-only VMs; the sign-in callback now falls back to"
+ },
+ {
+  "id": 15271,
+  "en": "Fixed a race where reloading MCP servers while several subagents were starting could launch duplicate MCP server processes, leaving some subagents with broken MCP tools or failed sign-ins."
+ },
+ {
+  "id": 15272,
+  "en": "Fixed a security issue where custom headers configured for an HTTP MCP server, such as API keys, could be forwarded to a different host when the server responded with a redirect; they are now sent only to the configured server's own origin."
+ },
+ {
+  "id": 15273,
+  "en": "Fixed an issue that could truncate diagnostic logs."
+ },
+ {
+  "id": 15274,
+  "en": "Fixed an issue where @ and / menus in a split-view new-conversation pane were cut off at the top edge, and where pressing Ctrl+D on Windows or Linux split the pane instead of canceling an active turn or prompt."
+ },
+ {
+  "id": 15275,
+  "en": "Fixed an issue where Mark all as read failed if an older conversation file was missing on disk, where files opened in the side panel were missing from Recent Files, and where renaming a conversation in the sidebar lost keyboard focus."
+ },
+ {
+  "id": 15276,
+  "en": "Fixed an issue where Workforce Identity Federation (SSO) accounts had to re-enter their sign-in configuration after token expiry or an app restart."
+ },
+ {
+  "id": 15277,
+  "en": "Fixed an issue where attaching an empty text, Markdown, JSON, or HTML file caused that turn and every later message in the conversation to fail."
+ },
+ {
+  "id": 15278,
+  "en": "Fixed an issue where built-in browser approval prompts from the browser agent timed out after 60 seconds while you were away, where Comment and Quote missed text in same-origin iframes, and where the desktop app opened a local debug port on startup."
+ },
+ {
+  "id": 15279,
+  "en": "Fixed an issue where custom file viewers from plugins and MCP apps still showed non-working Preview, Raw, Word Wrap, and Export as PDF controls in the side panel."
+ },
+ {
+  "id": 15280,
+  "en": "Fixed an issue where dragging a file onto the edge padding of the message box failed with an editor error, and where moving up to another choice in a single-select question card erased your custom Other answer."
+ },
+ {
+  "id": 15281,
+  "en": "Fixed an issue where empty internal plugin projects appeared in project pickers, where Create with Prompt on the Automations page could target a remote project instead of This Computer, and where /learn appended past rule file size limits."
+ },
+ {
+  "id": 15282,
+  "en": "Fixed an issue where long reasoning turns timed out after five minutes of thinking, where stale pooled network connections failed retries, and where a corrupt queued message file could block later messages in a conversation."
+ },
+ {
+  "id": 15283,
+  "en": "Fixed an issue where macOS could repeatedly show Keychain Not Found dialogs every hour after a keychain write failed."
+ },
+ {
+  "id": 15284,
+  "en": "Fixed an issue where opening Antigravity offline or hitting a temporary network failure signed you out instead of keeping your saved session."
+ },
+ {
+  "id": 15285,
+  "en": "Fixed an issue where organization file-access policies reset Always Proceed terminal settings on admin-managed accounts, and where hooks or wildcard rules could bypass enforced command or outside-project file review."
+ },
+ {
+  "id": 15286,
+  "en": "Fixed an issue where refreshing models or restarting after an enterprise license was revoked left the model selector empty instead of reopening subscription selection, and where top-tier Google AI plans still showed Upgrade links."
+ },
+ {
+  "id": 15287,
+  "en": "Fixed an issue where remote MCP servers using OAuth signed you out after an hour when tokens refreshed, where configured MCP headers were sent across cross-origin redirects, and where OAuth sign-in callbacks failed on IPv6-only machines."
+ },
+ {
+  "id": 15288,
+  "en": "Fixed an issue where sent voice memos and audio attachments showed 0:00 without playing, and where removing an audio attachment in the composer transferred its playback state to the next recording."
+ },
+ {
+  "id": 15289,
+  "en": "Fixed an issue where switching between View File and View Diff could leave the diff pane blank, where files over 500 KB showed a false trailing change, and where resizing the side panel briefly shifted Markdown scroll position."
+ },
+ {
+  "id": 15290,
+  "en": "Fixed an issue where the Continue button on the Terms of Service dialog could be pushed off screen in shorter windows and where the Creating a Project tip overlapped the welcome dialog on first launch."
+ },
+ {
+  "id": 15291,
+  "en": "Fixed an issue where unanswered microphone permission prompts in Voice mode waited indefinitely instead of timing out with a retryable error."
+ },
+ {
+  "id": 15292,
+  "en": "Fixed an issue where, in remote conversations, post-clone setup scripts left the status stuck on Cloning repositories or Copying files instead of showing Setting up environment."
+ },
+ {
+  "id": 15293,
+  "en": "Fixed an issue where, on Windows, custom agent, rule, and hooks.json files saved with a UTF-8 byte order mark were ignored, command hooks with quoted paths failed, and multi-line scheduled automation prompts were truncated to the first line."
+ },
+ {
+  "id": 15294,
+  "en": "Fixed an issue where, on Windows, timed-out Git status checks could leave background git.exe processes running and consuming gigabytes of memory."
+ },
+ {
+  "id": 15295,
+  "en": "Fixed more cases of files saved with a UTF-8 byte order mark (BOM) being mishandled:"
+ },
+ {
+  "id": 15296,
+  "en": "Fixed scheduled automations on Windows receiving only the first line of a multi-line prompt; each scheduled or manually triggered run now gets the full prompt."
+ },
+ {
+  "id": 15297,
+  "en": "Fixed signing in to a plugin from"
+ },
+ {
+  "id": 15298,
+  "en": "Fixed the macOS \"Keychain Not Found\" dialog reappearing about once an hour: after a keychain write fails, the CLI now saves your sign-in token to its file-based storage for the rest of the session instead of retrying the keychain on every token refresh."
+ },
+ {
+  "id": 15299,
+  "en": "Fixed the model selector in the Remote Control browser view on phones, where the list could not be scrolled by touch past the first screen, so models near the end of the list could not be selected."
+ },
+ {
+  "id": 15300,
+  "en": "Fixed the terminal UI accepting malformed or implausible window-size reports, such as negative or extremely large dimensions from stray escape sequences, which could make the CLI freeze or use excessive memory; these reports are now ignored."
+ },
+ {
+  "id": 15301,
+  "en": "Fixed tool groups jumping around when expanded with"
+ },
+ {
+  "id": 15302,
+  "en": "Flexible plans and dynamic pooled quotas"
+ },
+ {
+  "id": 15303,
+  "en": "Follow-up questions"
+ },
+ {
+  "id": 15304,
+  "en": "For Builders"
+ },
+ {
+  "id": 15305,
+  "en": "For a comparison and setup steps, refer to"
+ },
+ {
+  "id": 15306,
+  "en": "For how side questions use tools and permissions, the Antigravity App’s"
+ },
+ {
+  "id": 15307,
+  "en": "For project setup and sign-in steps, refer to"
+ },
+ {
+  "id": 15308,
+  "en": "Forks the conversation"
+ },
+ {
+  "id": 15309,
+  "en": "Free, or a Google AI Pro or Google AI Ultra subscription"
+ },
+ {
+  "id": 15310,
+  "en": "Full access to third-party partner models and"
+ },
+ {
+  "id": 15311,
+  "en": "Gemini 4 Hydrogen when you sign in with Google Cloud credentials"
+ },
+ {
+  "id": 15312,
+  "en": "Gemini Enterprise Pay-as-you-go"
+ },
+ {
+  "id": 15313,
+  "en": "Gemini Enterprise Standard or Plus license"
+ },
+ {
+  "id": 15314,
+  "en": "Gemini Enterprise authentication for Android Studio is currently in"
+ },
+ {
+  "id": 15315,
+  "en": "Gemini Enterprise customers"
+ },
+ {
+  "id": 15316,
+  "en": "Gemini Enterprise licenses, administrator setup, BYOID, and network requirements."
+ },
+ {
+  "id": 15317,
+  "en": "Gemini Enterprise seat licenses or the pay-as-you-go edition"
+ },
+ {
+  "id": 15318,
+  "en": "Gemini Model Family"
+ },
+ {
+  "id": 15319,
+  "en": "Generous agent quota refreshed every 5 hours and higher weekly limits"
+ },
+ {
+  "id": 15320,
+  "en": "GitHub pull request links in chat and URL artifact cards now render as live status pills with hover cards, alongside a new Pull Requests section in the Overview panel and an optional conversation sidebar indicator."
+ },
+ {
+  "id": 15321,
+  "en": "Go to Android Studio"
+ },
+ {
+  "id": 15322,
+  "en": "Google AI Pro and Google AI Ultra"
+ },
+ {
+  "id": 15323,
+  "en": "Google Account"
+ },
+ {
+  "id": 15324,
+  "en": "Google Antigravity - Enterprise"
+ },
+ {
+  "id": 15325,
+  "en": "Google Antigravity uses a single sign-on (SSO) flow for business accounts. You can use a Gemini Enterprise license or pay as you go with your own Google Cloud project:"
+ },
+ {
+  "id": 15326,
+  "en": "Google Cloud Terms of Service with centralized admin controls"
+ },
+ {
+  "id": 15327,
+  "en": "Google Cloud Terms of Service. Telemetry is always off."
+ },
+ {
+  "id": 15328,
+  "en": "Google Cloud console"
+ },
+ {
+  "id": 15329,
+  "en": "Google Cloud customers can now access the Antigravity app, CLI, and"
+ },
+ {
+  "id": 15330,
+  "en": "Google Cloud is the only provider to co-design every layer of the AI stack—from chips to frontier models up to agents and applications. With Antigravity built directly on this unified foundation, organizations get reliable performance, cost-efficiency, and enterprise-grade security at scale."
+ },
+ {
+  "id": 15331,
+  "en": "Google OAuth"
+ },
+ {
+  "id": 15332,
+  "en": "Google Workspace account"
+ },
+ {
+  "id": 15333,
+  "en": "Google Workspace accounts Antigravity App Get Started"
+ },
+ {
+  "id": 15334,
+  "en": "Google Workspace accounts | Google Antigravity Docs"
+ },
+ {
+  "id": 15335,
+  "en": "Google Workspace plans don’t include Antigravity plans. To compare your options, including paying as you go with your own Google Cloud project, refer to"
+ },
+ {
+  "id": 15336,
+  "en": "Grant access"
+ },
+ {
+  "id": 15337,
+  "en": "High-performance, native agentic editing in the Zed editor."
+ },
+ {
+  "id": 15338,
+  "en": "Highest agent quota refreshed every 5 hours and maximum weekly limits"
+ },
+ {
+  "id": 15339,
+  "en": "How side questions work"
+ },
+ {
+  "id": 15340,
+  "en": "How you pay"
+ },
+ {
+  "id": 15341,
+  "en": "Identity and Access Management (IAM) role. When you sign in, select it as your license under"
+ },
+ {
+  "id": 15342,
+  "en": "If you created a personal Google Account with an existing non-Gmail address,\nand your domain doesn’t use Google Workspace, you have a personal account. You\ncan use"
+ },
+ {
+  "id": 15343,
+  "en": "If you use Antigravity through a Gemini Enterprise subscription, your\norganization’s administrator must give your account access before you can sign\nin. If sign-in fails, check the following:"
+ },
+ {
+  "id": 15344,
+  "en": "If you use remote agents, editing env-setup.sh now shows Saved setup routine with an Open in settings link, project setup scripts are labeled Environment, and multiple open windows share a single cloud polling loop."
+ },
+ {
+  "id": 15345,
+  "en": "If your organization uses Google Workspace without Gemini Enterprise, refer to"
+ },
+ {
+  "id": 15346,
+  "en": "If your organization wants seat-based licensing, included quotas, and\ncentralized administrative controls, an administrator can set up Antigravity\nthrough a Gemini Enterprise subscription. This option takes the most setup: an\nadministrator must purchase Gemini Enterprise, turn on AI developer tools, and\nassign licenses before developers can sign in."
+ },
+ {
+  "id": 15347,
+  "en": "Improved Auto mode's review of commands that would leave the terminal sandbox, so it decides faster and times out less often: the reviewer can now search the conversation, list directories, and search files directly instead of starting a sandboxed command for each check."
+ },
+ {
+  "id": 15348,
+  "en": "Improved performance when switching conversations, typing in long chats, scrolling large file diffs in Review, reverting turns, and playing the welcome intro."
+ },
+ {
+  "id": 15349,
+  "en": "In Android Studio, Antigravity is available directly via the ACP Registry. Ensure that you meet the following prerequisites before installing the agent…"
+ },
+ {
+  "id": 15350,
+  "en": "In Android Studio, Antigravity is available via the ACP Registry. For installation, setup, and authentication instructions, refer to the dedicated"
+ },
+ {
+  "id": 15351,
+  "en": "In Antigravity, start a business sign-in: select"
+ },
+ {
+  "id": 15352,
+  "en": "In a conversation where you’ve already sent at least one message, type"
+ },
+ {
+  "id": 15353,
+  "en": "In remote conversations and in Antigravity App versions earlier than"
+ },
+ {
+  "id": 15354,
+  "en": "In the Antigravity App, /btw opens a Side Question tab that searches the code, reads two files, and answers while the main task keeps running. Sped-up parts show a speed badge."
+ },
+ {
+  "id": 15355,
+  "en": "In the Antigravity App, side questions are saved with the conversation until\nyou delete them. In the Antigravity CLI,"
+ },
+ {
+  "id": 15356,
+  "en": "In the Antigravity CLI ("
+ },
+ {
+  "id": 15357,
+  "en": "In the Antigravity CLI, the /btw card shows each tool call as it runs, then a Called 4 tools summary and the answer, while the main task keeps running. Sped-up parts show a speed badge."
+ },
+ {
+  "id": 15358,
+  "en": "Included during Google AI Pro trial subscriptions; paid Google AI Pro subscriptions include Claude Sonnet 5.5 and Claude Opus 5.5 instead."
+ },
+ {
+  "id": 15359,
+  "en": "Install and configure Google Antigravity in Android Studio from the ACP registry."
+ },
+ {
+  "id": 15360,
+  "en": "Integrated with the Google ecosystem"
+ },
+ {
+  "id": 15361,
+  "en": "Interactive sessions only"
+ },
+ {
+  "id": 15362,
+  "en": "Keep or discard"
+ },
+ {
+  "id": 15363,
+  "en": "Keep the following in mind:"
+ },
+ {
+  "id": 15364,
+  "en": "Keeps your history clean"
+ },
+ {
+  "id": 15365,
+  "en": "Keeps your settings"
+ },
+ {
+  "id": 15366,
+  "en": "Knows your conversation"
+ },
+ {
+  "id": 15367,
+  "en": "Launch the Antigravity App and select"
+ },
+ {
+  "id": 15368,
+  "en": "Maintain complete ownership and control of your data and intellectual property. All agent activity executes strictly within your secure cloud boundary under Google Cloud’s Terms of Service."
+ },
+ {
+  "id": 15369,
+  "en": "Manage side questions"
+ },
+ {
+  "id": 15370,
+  "en": "Maximize your AI investment with developer metrics"
+ },
+ {
+  "id": 15371,
+  "en": "Messages sent immediately while the agent is working now appear as sent without pulsing and keep the turn above them steady on delivery. Agent response actions are now left-aligned below the status line, and a single running subagent opens from the status line in one step."
+ },
+ {
+  "id": 15372,
+  "en": "Model Garden"
+ },
+ {
+  "id": 15373,
+  "en": "Model details"
+ },
+ {
+  "id": 15374,
+  "en": "Model flexibility across every task and team"
+ },
+ {
+  "id": 15375,
+  "en": "Models included:"
+ },
+ {
+  "id": 15376,
+  "en": "Multi-turn /btw side-question tabs and diagnostic logging fix"
+ },
+ {
+  "id": 15377,
+  "en": "Native Google Workspace Integration"
+ },
+ {
+  "id": 15378,
+  "en": "Native agentic development inside Xcode for macOS, iOS, iPadOS, watchOS, and visionOS."
+ },
+ {
+  "id": 15379,
+  "en": "New tab"
+ },
+ {
+  "id": 15380,
+  "en": "No Gemini Enterprise license?"
+ },
+ {
+  "id": 15381,
+  "en": "No approval prompts"
+ },
+ {
+  "id": 15382,
+  "en": "Not supported. Each"
+ },
+ {
+  "id": 15383,
+  "en": "Not the same as the Gemini Enterprise Pay-as-you-go edition"
+ },
+ {
+  "id": 15384,
+  "en": "November 14, 2026"
+ },
+ {
+  "id": 15385,
+  "en": "November 16, 2026"
+ },
+ {
+  "id": 15386,
+  "en": "November 17, 2026"
+ },
+ {
+  "id": 15387,
+  "en": "One at a time"
+ },
+ {
+  "id": 15388,
+  "en": "One question per card"
+ },
+ {
+  "id": 15389,
+  "en": "One-click installation for IntelliJ IDEA, PyCharm, WebStorm, GoLand, CLion, Rider, and more."
+ },
+ {
+  "id": 15390,
+  "en": "Open web app"
+ },
+ {
+  "id": 15391,
+  "en": "Option 1: Use a personal Google Account"
+ },
+ {
+  "id": 15392,
+  "en": "Option 2: Connect a Google Cloud project"
+ },
+ {
+  "id": 15393,
+  "en": "Option 3: Use Gemini Enterprise"
+ },
+ {
+  "id": 15394,
+  "en": "Optional: To ask a follow-up, type in the composer at the bottom of the tab.\nFollow-ups continue the side question, not the main conversation."
+ },
+ {
+  "id": 15395,
+  "en": "Options for using Google Antigravity with a Google Workspace work or school account, including a personal Google Account, your own Google Cloud project, or Gemini Enterprise."
+ },
+ {
+  "id": 15396,
+  "en": "Orchestrate multiple background agents from the Antigravity App to clear backlogs and research large codebases."
+ },
+ {
+  "id": 15397,
+  "en": "Other sign-in options"
+ },
+ {
+  "id": 15398,
+  "en": "Parallel background agents,"
+ },
+ {
+  "id": 15399,
+  "en": "Pay As You Go"
+ },
+ {
+  "id": 15400,
+  "en": "Pay As You Go Antigravity App Get Started"
+ },
+ {
+  "id": 15401,
+  "en": "Pay As You Go with a Google Cloud project"
+ },
+ {
+  "id": 15402,
+  "en": "Pay As You Go | Google Antigravity Docs"
+ },
+ {
+  "id": 15403,
+  "en": "Pay as you go, per token, at Google Cloud API pricing"
+ },
+ {
+  "id": 15404,
+  "en": "Plan and model footnotes"
+ },
+ {
+  "id": 15405,
+  "en": "Pricing sections"
+ },
+ {
+  "id": 15406,
+  "en": "Promote or delete a side question"
+ },
+ {
+  "id": 15407,
+  "en": "Promote the side question to a conversation, or delete it."
+ },
+ {
+  "id": 15408,
+  "en": "Promote to Conversation"
+ },
+ {
+  "id": 15409,
+  "en": "Provide Google Cloud Project"
+ },
+ {
+  "id": 15410,
+  "en": "Rate limits and AI credit pools vary by plan and task complexity."
+ },
+ {
+  "id": 15411,
+  "en": "Rate limits and AI credit pools vary by plan and task complexity. See plans for details."
+ },
+ {
+  "id": 15412,
+  "en": "Reach out to your cloud administrator for your GCP Project ID and Region (Enterprise support for Eclipse is currently in Preview):"
+ },
+ {
+  "id": 15413,
+  "en": "Read-only fork of the conversation that can check files without interrupting the agent."
+ },
+ {
+  "id": 15414,
+  "en": "Reopen or rename a side question"
+ },
+ {
+  "id": 15415,
+  "en": "Reset prompt preview"
+ },
+ {
+  "id": 15416,
+  "en": "Run Antigravity as your daily driver across every surface with our highest quotas and flagship Gemini 4 Carbon models."
+ },
+ {
+  "id": 15417,
+  "en": "Runs alongside the agent"
+ },
+ {
+  "id": 15418,
+  "en": "Runs one agentic turn"
+ },
+ {
+  "id": 15419,
+  "en": "Scale agentic coding across your developers and engineering teams with Google Antigravity on Google Cloud. Combine your choice of leading models with built-in spend controls and enterprise security guardrails."
+ },
+ {
+  "id": 15420,
+  "en": "Scale multi-workspace agent workflows across the app, CLI, and IDE Extensions with higher 5-hour refreshed quotas."
+ },
+ {
+  "id": 15421,
+  "en": "Section titled “Antigravity for Google Workspace accounts”"
+ },
+ {
+  "id": 15422,
+  "en": "Section titled “Can I use Antigravity with my Google Workspace account?”"
+ },
+ {
+  "id": 15423,
+  "en": "Section titled “Check whether you have a Google Workspace account”"
+ },
+ {
+  "id": 15424,
+  "en": "Section titled “Choose an option”"
+ },
+ {
+  "id": 15425,
+  "en": "Section titled “How side questions work”"
+ },
+ {
+  "id": 15426,
+  "en": "Section titled “Manage side questions”"
+ },
+ {
+  "id": 15427,
+  "en": "Section titled “Option 1: Use a personal Google Account”"
+ },
+ {
+  "id": 15428,
+  "en": "Section titled “Option 2: Connect a Google Cloud project”"
+ },
+ {
+  "id": 15429,
+  "en": "Section titled “Option 3: Use Gemini Enterprise”"
+ },
+ {
+  "id": 15430,
+  "en": "Section titled “Pay As You Go with a Google Cloud project”"
+ },
+ {
+  "id": 15431,
+  "en": "Section titled “Promote or delete a side question”"
+ },
+ {
+  "id": 15432,
+  "en": "Section titled “Reopen or rename a side question”"
+ },
+ {
+  "id": 15433,
+  "en": "Section titled “Set up your Google Cloud project”"
+ },
+ {
+  "id": 15434,
+  "en": "Section titled “Sign in with your project”"
+ },
+ {
+  "id": 15435,
+  "en": "Section titled “What happens if I sign in with my Workspace account using Continue with Google?”"
+ },
+ {
+  "id": 15436,
+  "en": "Section titled “What to expect”"
+ },
+ {
+  "id": 15437,
+  "en": "Section titled “Which Antigravity products does this page cover?”"
+ },
+ {
+  "id": 15438,
+  "en": "See what's included in each individual plan and the business plan through Google Cloud."
+ },
+ {
+  "id": 15439,
+  "en": "Select Billing Model"
+ },
+ {
+  "id": 15440,
+  "en": "Select a billing model and a license, as described in the Google Cloud SSO steps."
+ },
+ {
+  "id": 15441,
+  "en": "Select billing model"
+ },
+ {
+  "id": 15442,
+  "en": "Select login method"
+ },
+ {
+  "id": 15443,
+  "en": "Select or create a project"
+ },
+ {
+  "id": 15444,
+  "en": "Select the license linked to your Google Cloud project. If your license isn’t listed, select"
+ },
+ {
+  "id": 15445,
+  "en": "Selected conversations now have stronger contrast in light themes, disabled Download and Export actions stay visible with a reason when a file cannot load, and shell commands run in the first listed project folder."
+ },
+ {
+  "id": 15446,
+  "en": "Selected model is not supported in the selected location"
+ }
+]

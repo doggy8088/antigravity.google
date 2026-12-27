@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "en": "opt-in"
+ },
+ {
+  "id": 1,
+  "en": "options and keybindings."
+ },
+ {
+  "id": 2,
+  "en": "or CLI"
+ },
+ {
+  "id": 3,
+  "en": "or a faster model ("
+ },
+ {
+  "id": 4,
+  "en": "or browse the"
+ },
+ {
+  "id": 5,
+  "en": "or click"
+ },
+ {
+  "id": 6,
+  "en": "or in the cloud using"
+ },
+ {
+  "id": 7,
+  "en": "or later for work accounts):"
+ },
+ {
+  "id": 8,
+  "en": "output, and steer agent turns in VS Code, Visual Studio, Eclipse, and Antigravity IDE."
+ },
+ {
+  "id": 9,
+  "en": "overlay (a checklist menu with approval statuses, inline previews, and a collapsible media drawer) and the"
+ },
+ {
+  "id": 10,
+  "en": "override saved settings for the current session without modifying"
+ },
+ {
+  "id": 11,
+  "en": "package custom UI color palettes and\nwallpapers for Antigravity App or terminal color schemes for Antigravity CLI."
+ },
+ {
+  "id": 12,
+  "en": "package."
+ },
+ {
+  "id": 13,
+  "en": "page where you pick\nboth. To switch schemes, or to import and create your own, refer to"
+ },
+ {
+  "id": 14,
+  "en": "panel displays:"
+ },
+ {
+  "id": 15,
+  "en": "panel in the CLI for eligible personal"
+ },
+ {
+  "id": 16,
+  "en": "paste JSON or the"
+ },
+ {
+  "id": 17,
+  "en": "pay-as-you-go"
+ },
+ {
+  "id": 18,
+  "en": "permissions.allow vs. PreToolUse hooks"
+ },
+ {
+  "id": 19,
+  "en": "personal plans. Eligible accounts get a no-cost"
+ },
+ {
+  "id": 20,
+  "en": "picks the external program that"
+ },
+ {
+  "id": 21,
+  "en": "plan review policy"
+ },
+ {
+  "id": 22,
+  "en": "plans and quotas"
+ },
+ {
+  "id": 23,
+  "en": "poses, Snowy Holiday decor toggles ("
+ },
+ {
+  "id": 24,
+  "en": "postcard PNG export, shareable"
+ },
+ {
+  "id": 25,
+  "en": "precedence, implicit rules, exact-match rules, and interactive prompt scope editing documented under"
+ },
+ {
+  "id": 26,
+  "en": "privacy and usage policies"
+ },
+ {
+  "id": 27,
+  "en": "project with up to 10 live apps on Cloud Run,"
+ },
+ {
+  "id": 28,
+  "en": "prompt offers per-run, conversation, or\nalways-allow choices for that domain ("
+ },
+ {
+  "id": 29,
+  "en": "prompting and interaction"
+ },
+ {
+  "id": 30,
+  "en": "puts your neighborhood at a real"
+ },
+ {
+  "id": 31,
+  "en": "query."
+ },
+ {
+  "id": 32,
+  "en": "quotas and full model availability right away,"
+ },
+ {
+  "id": 33,
+  "en": "recipes"
+ },
+ {
+  "id": 34,
+  "en": "renders."
+ },
+ {
+  "id": 35,
+  "en": "requires\na personal Google Account on"
+ },
+ {
+  "id": 36,
+  "en": "requires the terminal sandbox. It is available on personal accounts,"
+ },
+ {
+  "id": 37,
+  "en": "resource share and update one tab in place."
+ },
+ {
+  "id": 38,
+  "en": "resource with"
+ },
+ {
+  "id": 39,
+  "en": "reviewing artifacts in the CLI"
+ },
+ {
+  "id": 40,
+  "en": "reviewing changes"
+ },
+ {
+  "id": 41,
+  "en": "row."
+ },
+ {
+  "id": 42,
+  "en": "rule directly). See"
+ },
+ {
+  "id": 43,
+  "en": "rule syntax,"
+ },
+ {
+  "id": 44,
+  "en": "rules are layered on top of the preset and always take precedence ("
+ },
+ {
+  "id": 45,
+  "en": "rules unless you fully trust the prompt and environment. Refer to"
+ },
+ {
+  "id": 46,
+  "en": "run pauses after retries or on a tighter account\nallowance, ask Antigravity to finish the remaining images later in the same\nchat, or download"
+ },
+ {
+  "id": 47,
+  "en": "run so you know your remaining quota and when your next refresh arrives."
+ },
+ {
+  "id": 48,
+  "en": "runs commands in the sandbox when available and asks\noutside (or asks before every command if the sandbox isn’t available)."
+ },
+ {
+  "id": 49,
+  "en": "runs with no iteration cap, run"
+ },
+ {
+  "id": 50,
+  "en": "runs."
+ },
+ {
+  "id": 51,
+  "en": "section shows a notice instead of\nthese controls."
+ },
+ {
+  "id": 52,
+  "en": "see pricing"
+ },
+ {
+  "id": 53,
+  "en": "session first. In a non-interactive environment with no terminal (for example, CI), a run that isn’t already authenticated exits with an"
+ },
+ {
+  "id": 54,
+  "en": "session."
+ },
+ {
+  "id": 55,
+  "en": "setting: after the current step instead of queued until the turn ends, or queued instead of mid-turn."
+ },
+ {
+  "id": 56,
+  "en": "shares a single live Chrome connection and your\nactive Chrome profile, run one browser session at a time; refer to"
+ },
+ {
+  "id": 57,
+  "en": "sign-in and accounts"
+ },
+ {
+  "id": 58,
+  "en": "sign-in domains, and owner-only shop edits before sharing your\nlink."
+ },
+ {
+  "id": 59,
+  "en": "so each visitor can own, edit, or delete their own shop without custom\npasswords or login forms."
+ },
+ {
+  "id": 60,
+  "en": "so multiple tools pointing to the same"
+ },
+ {
+  "id": 61,
+  "en": "so the run\ndoesn’t pause waiting for approval. For recurring jobs that survive restarts or\nrun while your laptop is offline, use"
+ },
+ {
+  "id": 62,
+  "en": "start under"
+ },
+ {
+  "id": 63,
+  "en": "starter asset pack"
+ },
+ {
+  "id": 64,
+  "en": "stdio server so ACP editors can run Antigravity CLI."
+ },
+ {
+  "id": 65,
+  "en": "storybook art) and deploys\nthe finished site to a custom"
+ },
+ {
+  "id": 66,
+  "en": "subagent can navigate pages, click and\nfill in forms, inspect console messages and network requests, run performance\ntraces and Lighthouse audits, take screenshots, and optionally record page\ninteractions. Because"
+ },
+ {
+  "id": 67,
+  "en": "subagent interacts with a page—such as clicking, typing, or\nfilling in a form—Antigravity IDE can record those actions as a WebM video.\nRecording isn’t guaranteed: sessions that only open pages or take screenshots\ndon’t produce a recording, and a session that interacts with a page might not\nproduce one either."
+ },
+ {
+  "id": 68,
+  "en": "subscription. View local pricing on"
+ },
+ {
+  "id": 69,
+  "en": "support"
+ },
+ {
+  "id": 70,
+  "en": "syntax to show how rules are evaluated internally. When adding a rule in"
+ },
+ {
+  "id": 71,
+  "en": "tab first.\nYou can also attach"
+ },
+ {
+  "id": 72,
+  "en": "tab. Open"
+ },
+ {
+  "id": 73,
+  "en": "tells Antigravity to write a\nlightweight JavaScript web server that Cloud Run packages automatically with\nno container config."
+ },
+ {
+  "id": 74,
+  "en": "thinking level) or"
+ },
+ {
+  "id": 75,
+  "en": "to attach it (marked with"
+ },
+ {
+  "id": 76,
+  "en": "to bill token usage directly to your Gemini API account with no Google Cloud project setup. Usage is governed by the"
+ },
+ {
+  "id": 77,
+  "en": "to checkpoint earlier turns. Pass"
+ },
+ {
+  "id": 78,
+  "en": "to close the detail viewer and return to the picker."
+ },
+ {
+  "id": 79,
+  "en": "to configure allowed and denied\nsites for opening URLs and downloading files; refer to"
+ },
+ {
+  "id": 80,
+  "en": "to create a project-bound key) and pass"
+ },
+ {
+  "id": 81,
+  "en": "to create a standard Google Cloud API key bound to your project."
+ },
+ {
+  "id": 82,
+  "en": "to cycle Mermaid diagrams between"
+ },
+ {
+  "id": 83,
+  "en": "to expand it, then highlight an item and press"
+ },
+ {
+  "id": 84,
+  "en": "to install Node.js packages,\nand the starter asset pack also needs"
+ },
+ {
+  "id": 85,
+  "en": "to jump to the bottom,"
+ },
+ {
+  "id": 86,
+  "en": "to jump to the top,"
+ },
+ {
+  "id": 87,
+  "en": "to launch the"
+ },
+ {
+  "id": 88,
+  "en": "to manage both the\nbuilt-in browser and the browser subagent:"
+ },
+ {
+  "id": 89,
+  "en": "to minimize outputs from tool calls"
+ },
+ {
+  "id": 90,
+  "en": "to monitor, search, and triage parallel CLI conversations ("
+ },
+ {
+  "id": 91,
+  "en": "to open a read-only"
+ },
+ {
+  "id": 92,
+  "en": "to open it in your operating system’s native viewer."
+ },
+ {
+  "id": 93,
+  "en": "to open or expand its URL, and press"
+ },
+ {
+  "id": 94,
+  "en": "to open the Markdown heading outline overlay."
+ },
+ {
+  "id": 95,
+  "en": "to open the inline comment editor, type your feedback, and press"
+ },
+ {
+  "id": 96,
+  "en": "to pair a frontier planner with a faster executor ("
+ },
+ {
+  "id": 97,
+  "en": "to replace the output the agent sees."
+ },
+ {
+  "id": 98,
+  "en": "to return to the prompt."
+ },
+ {
+  "id": 99,
+  "en": "to rewind conversation history and files, or press"
+ },
+ {
+  "id": 100,
+  "en": "to see quota and"
+ },
+ {
+  "id": 101,
+  "en": "to stop repeated MCP or build-tool prompts, allowlist specific trusted servers and commands in"
+ },
+ {
+  "id": 102,
+  "en": "to stop repeated MCP or build-tool prompts, allowlist specific trusted servers and commands. Rules saved in"
+ },
+ {
+  "id": 103,
+  "en": "to stop updating the title while keeping the command in"
+ },
+ {
+  "id": 104,
+  "en": "to test local development sites, read\ndocumentation, and verify visual changes. Plain-language prompts don’t\nauto-launch the browser subagent in the IDE—type"
+ },
+ {
+  "id": 105,
+  "en": "to toggle line numbers, and"
+ },
+ {
+  "id": 106,
+  "en": "to use your\nGoogle-managed no-cost Starter Tier project (shared across supported Google\ntools such as Google AI Studio and Antigravity Remote Agents, sharing its\nno-cost quotas)."
+ },
+ {
+  "id": 107,
+  "en": "together in"
+ },
+ {
+  "id": 108,
+  "en": "together."
+ },
+ {
+  "id": 109,
+  "en": "toggle."
+ },
+ {
+  "id": 110,
+  "en": "tokens."
+ },
+ {
+  "id": 111,
+  "en": "triggers one-click Google Sign-In, lets\neach account own, edit, or delete 1 shop, and registers your"
+ },
+ {
+  "id": 112,
+  "en": "troubleshooting."
+ },
+ {
+  "id": 113,
+  "en": "twice on an empty prompt to rewind only the conversation"
+ },
+ {
+  "id": 114,
+  "en": "update to the latest version from the"
+ },
+ {
+  "id": 115,
+  "en": "v0.1.1 · May 29, 2026"
+ },
+ {
+  "id": 116,
+  "en": "v0.1.10 · August 4, 2026"
+ },
+ {
+  "id": 117,
+  "en": "v0.1.11 · August 11, 2026"
+ },
+ {
+  "id": 118,
+  "en": "v0.1.12 · August 13, 2026"
+ },
+ {
+  "id": 119,
+  "en": "v0.1.13 · August 18, 2026"
+ },
+ {
+  "id": 120,
+  "en": "v0.1.14 · August 21, 2026"
+ },
+ {
+  "id": 121,
+  "en": "v0.1.15 · August 25, 2026"
+ },
+ {
+  "id": 122,
+  "en": "v0.1.16 · August 31, 2026"
+ },
+ {
+  "id": 123,
+  "en": "v0.1.17 · September 14, 2026"
+ },
+ {
+  "id": 124,
+  "en": "v0.1.18 · September 21, 2026"
+ },
+ {
+  "id": 125,
+  "en": "v0.1.2 · June 4, 2026"
+ },
+ {
+  "id": 126,
+  "en": "v0.1.21 · October 5, 2026"
+ },
+ {
+  "id": 127,
+  "en": "v0.1.22 · October 12, 2026"
+ },
+ {
+  "id": 128,
+  "en": "v0.1.23 · October 26, 2026"
+ },
+ {
+  "id": 129,
+  "en": "v0.1.24 · November 16, 2026"
+ },
+ {
+  "id": 130,
+  "en": "v0.1.3 · June 11, 2026"
+ },
+ {
+  "id": 131,
+  "en": "v0.1.4 · June 18, 2026"
+ },
+ {
+  "id": 132,
+  "en": "v0.1.5 · June 25, 2026"
+ },
+ {
+  "id": 133,
+  "en": "v0.1.6 · July 9, 2026"
+ },
+ {
+  "id": 134,
+  "en": "v0.1.7 · July 14, 2026"
+ },
+ {
+  "id": 135,
+  "en": "v0.1.8 · July 21, 2026"
+ },
+ {
+  "id": 136,
+  "en": "v0.1.9 · July 27, 2026"
+ },
+ {
+  "id": 137,
+  "en": "v1.0.0 · January 1, 2026"
+ },
+ {
+  "id": 138,
+  "en": "v1.0.1 · January 1, 2026"
+ },
+ {
+  "id": 139,
+  "en": "v1.0.10 · June 19, 2026"
+ },
+ {
+  "id": 140,
+  "en": "v1.0.11 · June 24, 2026"
+ },
+ {
+  "id": 141,
+  "en": "v1.0.12 · June 24, 2026"
+ },
+ {
+  "id": 142,
+  "en": "v1.0.13 · June 27, 2026"
+ },
+ {
+  "id": 143,
+  "en": "v1.0.14 · June 30, 2026"
+ },
+ {
+  "id": 144,
+  "en": "v1.0.15 · July 1, 2026"
+ },
+ {
+  "id": 145,
+  "en": "v1.0.16 · July 2, 2026"
+ },
+ {
+  "id": 146,
+  "en": "v1.0.2 · January 1, 2026"
+ },
+ {
+  "id": 147,
+  "en": "v1.0.3 · January 1, 2026"
+ },
+ {
+  "id": 148,
+  "en": "v1.0.4 · June 1, 2026"
+ },
+ {
+  "id": 149,
+  "en": "v1.0.5 · June 3, 2026"
+ },
+ {
+  "id": 150,
+  "en": "v1.0.6 · June 6, 2026"
+ },
+ {
+  "id": 151,
+  "en": "v1.0.7 · June 9, 2026"
+ },
+ {
+  "id": 152,
+  "en": "v1.0.8 · June 12, 2026"
+ },
+ {
+  "id": 153,
+  "en": "v1.0.9 · June 17, 2026"
+ },
+ {
+  "id": 154,
+  "en": "v1.1.0 · July 8, 2026"
+ },
+ {
+  "id": 155,
+  "en": "v1.1.1 · July 10, 2026"
+ },
+ {
+  "id": 156,
+  "en": "v1.1.10 · August 3, 2026"
+ },
+ {
+  "id": 157,
+  "en": "v1.1.11 · August 7, 2026"
+ },
+ {
+  "id": 158,
+  "en": "v1.1.12 · August 11, 2026"
+ },
+ {
+  "id": 159,
+  "en": "v1.1.13 · August 14, 2026"
+ },
+ {
+  "id": 160,
+  "en": "v1.1.14 · August 18, 2026"
+ },
+ {
+  "id": 161,
+  "en": "v1.1.15 · August 19, 2026"
+ },
+ {
+  "id": 162,
+  "en": "v1.1.16 · August 20, 2026"
+ },
+ {
+  "id": 163,
+  "en": "v1.1.17 · August 20, 2026"
+ },
+ {
+  "id": 164,
+  "en": "v1.1.18 · August 22, 2026"
+ },
+ {
+  "id": 165,
+  "en": "v1.1.19 · August 22, 2026"
+ },
+ {
+  "id": 166,
+  "en": "v1.1.2 · July 13, 2026"
+ },
+ {
+  "id": 167,
+  "en": "v1.1.20 · August 25, 2026"
+ },
+ {
+  "id": 168,
+  "en": "v1.1.21 · August 26, 2026"
+ },
+ {
+  "id": 169,
+  "en": "v1.1.22 · August 27, 2026"
+ },
+ {
+  "id": 170,
+  "en": "v1.1.23 · September 1, 2026"
+ },
+ {
+  "id": 171,
+  "en": "v1.1.24 · September 2, 2026"
+ },
+ {
+  "id": 172,
+  "en": "v1.1.25 · September 3, 2026"
+ },
+ {
+  "id": 173,
+  "en": "v1.1.26 · September 4, 2026"
+ },
+ {
+  "id": 174,
+  "en": "v1.1.27 · September 5, 2026"
+ },
+ {
+  "id": 175,
+  "en": "v1.1.28 · September 9, 2026"
+ },
+ {
+  "id": 176,
+  "en": "v1.1.3 · July 16, 2026"
+ },
+ {
+  "id": 177,
+  "en": "v1.1.4 · July 18, 2026"
+ },
+ {
+  "id": 178,
+  "en": "v1.1.5 · July 21, 2026"
+ },
+ {
+  "id": 179,
+  "en": "v1.1.6 · July 24, 2026"
+ },
+ {
+  "id": 180,
+  "en": "v1.1.7 · July 24, 2026"
+ },
+ {
+  "id": 181,
+  "en": "v1.1.8 · July 28, 2026"
+ },
+ {
+  "id": 182,
+  "en": "v1.1.9 · July 31, 2026"
+ },
+ {
+  "id": 183,
+  "en": "v1.11.14 · December 4, 2025"
+ },
+ {
+  "id": 184,
+  "en": "v1.11.17 · December 8, 2025"
+ },
+ {
+  "id": 185,
+  "en": "v1.11.2 · November 18, 2025"
+ },
+ {
+  "id": 186,
+  "en": "v1.11.3 · November 18, 2025"
+ },
+ {
+  "id": 187,
+  "en": "v1.11.5 · November 20, 2025"
+ },
+ {
+  "id": 188,
+  "en": "v1.11.9 · November 26, 2025"
+ },
+ {
+  "id": 189,
+  "en": "v1.12.4 · December 17, 2025"
+ },
+ {
+  "id": 190,
+  "en": "v1.13.3 · December 19, 2025"
+ },
+ {
+  "id": 191,
+  "en": "v1.14.2 · January 13, 2026"
+ },
+ {
+  "id": 192,
+  "en": "v1.15.6 · January 23, 2026"
+ },
+ {
+  "id": 193,
+  "en": "v1.15.8 · January 24, 2026"
+ },
+ {
+  "id": 194,
+  "en": "v1.16.5 · February 3, 2026"
+ },
+ {
+  "id": 195,
+  "en": "v1.18.3 · February 19, 2026"
+ },
+ {
+  "id": 196,
+  "en": "v1.18.4 · February 21, 2026"
+ },
+ {
+  "id": 197,
+  "en": "v1.19.4 · February 25, 2026"
+ },
+ {
+  "id": 198,
+  "en": "v1.19.5 · February 26, 2026"
+ },
+ {
+  "id": 199,
+  "en": "v1.19.6 · February 26, 2026"
+ },
+ {
+  "id": 200,
+  "en": "v1.2.0 · September 10, 2026"
+ },
+ {
+  "id": 201,
+  "en": "v1.2.1 · September 11, 2026"
+ },
+ {
+  "id": 202,
+  "en": "v1.2.10 · September 24, 2026"
+ },
+ {
+  "id": 203,
+  "en": "v1.2.11 · September 25, 2026"
+ },
+ {
+  "id": 204,
+  "en": "v1.2.12 · September 27, 2026"
+ },
+ {
+  "id": 205,
+  "en": "v1.2.13 · September 29, 2026"
+ },
+ {
+  "id": 206,
+  "en": "v1.2.14 · September 30, 2026"
+ },
+ {
+  "id": 207,
+  "en": "v1.2.15 · October 2, 2026"
+ },
+ {
+  "id": 208,
+  "en": "v1.2.16 · October 3, 2026"
+ },
+ {
+  "id": 209,
+  "en": "v1.2.17 · October 5, 2026"
+ },
+ {
+  "id": 210,
+  "en": "v1.2.2 · September 12, 2026"
+ },
+ {
+  "id": 211,
+  "en": "v1.2.3 · September 15, 2026"
+ },
+ {
+  "id": 212,
+  "en": "v1.2.4 · September 16, 2026"
+ },
+ {
+  "id": 213,
+  "en": "v1.2.5 · September 17, 2026"
+ },
+ {
+  "id": 214,
+  "en": "v1.2.6 · September 18, 2026"
+ },
+ {
+  "id": 215,
+  "en": "v1.2.7 · September 19, 2026"
+ },
+ {
+  "id": 216,
+  "en": "v1.2.8 · September 22, 2026"
+ },
+ {
+  "id": 217,
+  "en": "v1.2.9 · September 23, 2026"
+ },
+ {
+  "id": 218,
+  "en": "v1.20.5 · March 9, 2026"
+ },
+ {
+  "id": 219,
+  "en": "v1.20.6 · March 17, 2026"
+ },
+ {
+  "id": 220,
+  "en": "v1.21.6 · March 25, 2026"
+ },
+ {
+  "id": 221,
+  "en": "v1.21.9 · March 30, 2026"
+ },
+ {
+  "id": 222,
+  "en": "v1.22.2 · April 7, 2026"
+ },
+ {
+  "id": 223,
+  "en": "v1.23.2 · April 16, 2026"
+ },
+ {
+  "id": 224,
+  "en": "v1.3.0 · October 6, 2026"
+ },
+ {
+  "id": 225,
+  "en": "v1.3.1 · October 7, 2026"
+ },
+ {
+  "id": 226,
+  "en": "v1.3.2 · October 8, 2026"
+ },
+ {
+  "id": 227,
+  "en": "v1.3.3 · October 10, 2026"
+ },
+ {
+  "id": 228,
+  "en": "v1.3.4 · October 13, 2026"
+ },
+ {
+  "id": 229,
+  "en": "v1.3.5 · October 14, 2026"
+ },
+ {
+  "id": 230,
+  "en": "v1.3.6 · October 15, 2026"
+ },
+ {
+  "id": 231,
+  "en": "v1.4.0 · October 16, 2026"
+ },
+ {
+  "id": 232,
+  "en": "v1.4.1 · October 17, 2026"
+ },
+ {
+  "id": 233,
+  "en": "v1.4.10 · October 29, 2026"
+ },
+ {
+  "id": 234,
+  "en": "v1.4.11 · October 30, 2026"
+ },
+ {
+  "id": 235,
+  "en": "v1.4.12 · October 30, 2026"
+ },
+ {
+  "id": 236,
+  "en": "v1.4.2 · October 18, 2026"
+ },
+ {
+  "id": 237,
+  "en": "v1.4.3 · October 20, 2026"
+ },
+ {
+  "id": 238,
+  "en": "v1.4.4 · October 21, 2026"
+ },
+ {
+  "id": 239,
+  "en": "v1.4.5 · October 22, 2026"
+ },
+ {
+  "id": 240,
+  "en": "v1.4.6 · October 23, 2026"
+ },
+ {
+  "id": 241,
+  "en": "v1.4.7 · October 24, 2026"
+ },
+ {
+  "id": 242,
+  "en": "v1.4.8 · October 27, 2026"
+ },
+ {
+  "id": 243,
+  "en": "v1.4.9 · October 28, 2026"
+ },
+ {
+  "id": 244,
+  "en": "v1.5.0 · November 4, 2026"
+ },
+ {
+  "id": 245,
+  "en": "v1.5.1 · November 5, 2026"
+ },
+ {
+  "id": 246,
+  "en": "v1.5.10 · November 17, 2026"
+ },
+ {
+  "id": 247,
+  "en": "v1.5.11 · November 18, 2026"
+ },
+ {
+  "id": 248,
+  "en": "v1.5.12 · November 19, 2026"
+ },
+ {
+  "id": 249,
+  "en": "v1.5.13 · November 19, 2026"
+ },
+ {
+  "id": 250,
+  "en": "v1.5.14 · November 21, 2026"
+ },
+ {
+  "id": 251,
+  "en": "v1.5.15 · November 23, 2026"
+ },
+ {
+  "id": 252,
+  "en": "v1.5.16 · November 24, 2026"
+ },
+ {
+  "id": 253,
+  "en": "v1.5.17 · November 25, 2026"
+ },
+ {
+  "id": 254,
+  "en": "v1.5.18 · November 26, 2026"
+ },
+ {
+  "id": 255,
+  "en": "v1.5.19 · November 28, 2026"
+ },
+ {
+  "id": 256,
+  "en": "v1.5.2 · November 6, 2026"
+ },
+ {
+  "id": 257,
+  "en": "v1.5.20 · November 29, 2026"
+ },
+ {
+  "id": 258,
+  "en": "v1.5.21 · December 1, 2026"
+ },
+ {
+  "id": 259,
+  "en": "v1.5.22 · December 2, 2026"
+ },
+ {
+  "id": 260,
+  "en": "v1.5.23 · December 3, 2026"
+ },
+ {
+  "id": 261,
+  "en": "v1.5.24 · December 4, 2026"
+ },
+ {
+  "id": 262,
+  "en": "v1.5.25 · December 5, 2026"
+ },
+ {
+  "id": 263,
+  "en": "v1.5.26 · December 8, 2026"
+ },
+ {
+  "id": 264,
+  "en": "v1.5.27 · December 9, 2026"
+ },
+ {
+  "id": 265,
+  "en": "v1.5.28 · December 10, 2026"
+ },
+ {
+  "id": 266,
+  "en": "v1.5.29 · December 11, 2026"
+ },
+ {
+  "id": 267,
+  "en": "v1.5.3 · November 7, 2026"
+ },
+ {
+  "id": 268,
+  "en": "v1.5.30 · December 12, 2026"
+ },
+ {
+  "id": 269,
+  "en": "v1.5.4 · November 10, 2026"
+ },
+ {
+  "id": 270,
+  "en": "v1.5.5 · November 10, 2026"
+ },
+ {
+  "id": 271,
+  "en": "v1.5.6 · November 11, 2026"
+ },
+ {
+  "id": 272,
+  "en": "v1.5.7 · November 12, 2026"
+ },
+ {
+  "id": 273,
+  "en": "v1.5.8 · November 13, 2026"
+ },
+ {
+  "id": 274,
+  "en": "v1.5.9 · November 14, 2026"
+ },
+ {
+  "id": 275,
+  "en": "v2.0.1 · May 19, 2026"
+ },
+ {
+  "id": 276,
+  "en": "v2.0.10 · May 28, 2026"
+ },
+ {
+  "id": 277,
+  "en": "v2.0.11 · June 3, 2026"
+ },
+ {
+  "id": 278,
+  "en": "v2.0.2 · May 21, 2026"
+ },
+ {
+  "id": 279,
+  "en": "v2.0.3 · May 21, 2026"
+ },
+ {
+  "id": 280,
+  "en": "v2.0.4 · June 2, 2026"
+ },
+ {
+  "id": 281,
+  "en": "v2.0.6 · May 22, 2026"
+ },
+ {
+  "id": 282,
+  "en": "v2.1.1 · June 22, 2026"
+ },
+ {
+  "id": 283,
+  "en": "v2.1.4 · June 11, 2026"
+ },
+ {
+  "id": 284,
+  "en": "v2.10.0 · August 24, 2026"
+ },
+ {
+  "id": 285,
+  "en": "v2.10.0 · December 4, 2026"
+ },
+ {
+  "id": 286,
+  "en": "v2.11.0 · August 26, 2026"
+ },
+ {
+  "id": 287,
+  "en": "v2.12.0 · September 2, 2026"
+ },
+ {
+  "id": 288,
+  "en": "v2.12.2 · September 3, 2026"
+ },
+ {
+  "id": 289,
+  "en": "v2.13.0 · September 9, 2026"
+ },
+ {
+  "id": 290,
+  "en": "v2.14.0 · September 15, 2026"
+ },
+ {
+  "id": 291,
+  "en": "v2.15.0 · September 18, 2026"
+ },
+ {
+  "id": 292,
+  "en": "v2.15.1 · September 19, 2026"
+ },
+ {
+  "id": 293,
+  "en": "v2.16.0 · September 22, 2026"
+ },
+ {
+  "id": 294,
+  "en": "v2.17.0 · September 22, 2026"
+ },
+ {
+  "id": 295,
+  "en": "v2.18.1 · September 28, 2026"
+ },
+ {
+  "id": 296,
+  "en": "v2.19.1 · September 30, 2026"
+ },
+ {
+  "id": 297,
+  "en": "v2.2.1 · June 25, 2026"
+ },
+ {
+  "id": 298,
+  "en": "v2.21.1 · October 7, 2026"
+ },
+ {
+  "id": 299,
+  "en": "v2.22.0 · October 8, 2026"
+ },
+ {
+  "id": 300,
+  "en": "v2.23.0 · October 12, 2026"
+ },
+ {
+  "id": 301,
+  "en": "v2.23.1 · October 13, 2026"
+ },
+ {
+  "id": 302,
+  "en": "v2.24.0 · October 15, 2026"
+ },
+ {
+  "id": 303,
+  "en": "v2.25.0 · October 20, 2026"
+ },
+ {
+  "id": 304,
+  "en": "v2.26.0 · October 22, 2026"
+ },
+ {
+  "id": 305,
+  "en": "v2.27.0 · October 26, 2026"
+ },
+ {
+  "id": 306,
+  "en": "v2.28.0 · October 27, 2026"
+ },
+ {
+  "id": 307,
+  "en": "v2.28.1 · October 28, 2026"
+ },
+ {
+  "id": 308,
+  "en": "v2.28.2 · October 29, 2026"
+ },
+ {
+  "id": 309,
+  "en": "v2.29.0 · November 3, 2026"
+ },
+ {
+  "id": 310,
+  "en": "v2.29.1 · November 7, 2026"
+ },
+ {
+  "id": 311,
+  "en": "v2.3.0 · July 13, 2026"
+ },
+ {
+  "id": 312,
+  "en": "v2.3.1 · July 16, 2026"
+ },
+ {
+  "id": 313,
+  "en": "v2.30.0 · November 9, 2026"
+ },
+ {
+  "id": 314,
+  "en": "v2.31.0 · November 9, 2026"
+ },
+ {
+  "id": 315,
+  "en": "v2.31.1 · November 11, 2026"
+ },
+ {
+  "id": 316,
+  "en": "v2.31.2 · November 11, 2026"
+ },
+ {
+  "id": 317,
+  "en": "v2.32.0 · November 13, 2026"
+ },
+ {
+  "id": 318,
+  "en": "v2.32.1 · November 13, 2026"
+ },
+ {
+  "id": 319,
+  "en": "v2.32.2 · November 16, 2026"
+ },
+ {
+  "id": 320,
+  "en": "v2.33.0 · November 17, 2026"
+ },
+ {
+  "id": 321,
+  "en": "v2.34.0 · November 20, 2026"
+ },
+ {
+  "id": 322,
+  "en": "v2.35.0 · November 23, 2026"
+ },
+ {
+  "id": 323,
+  "en": "v2.35.1 · November 24, 2026"
+ },
+ {
+  "id": 324,
+  "en": "v2.35.2 · November 25, 2026"
+ },
+ {
+  "id": 325,
+  "en": "v2.36.0 · November 27, 2026"
+ },
+ {
+  "id": 326,
+  "en": "v2.37.0 · November 30, 2026"
+ },
+ {
+  "id": 327,
+  "en": "v2.38.0 · December 3, 2026"
+ },
+ {
+  "id": 328,
+  "en": "v2.39.0 · December 8, 2026"
+ },
+ {
+  "id": 329,
+  "en": "v2.4.3 · July 28, 2026"
+ },
+ {
+  "id": 330,
+  "en": "v2.40.0 · December 11, 2026"
+ },
+ {
+  "id": 331,
+  "en": "v2.40.1 · December 14, 2026"
+ },
+ {
+  "id": 332,
+  "en": "v2.41.1 · December 15, 2026"
+ },
+ {
+  "id": 333,
+  "en": "v2.41.2 · December 15, 2026"
+ },
+ {
+  "id": 334,
+  "en": "v2.41.3 · December 17, 2026"
+ },
+ {
+  "id": 335,
+  "en": "v2.42.0 · December 17, 2026"
+ },
+ {
+  "id": 336,
+  "en": "v2.43.0 · December 22, 2026"
+ },
+ {
+  "id": 337,
+  "en": "v2.43.1 · December 24, 2026"
+ },
+ {
+  "id": 338,
+  "en": "v2.5.0 · July 31, 2026"
+ },
+ {
+  "id": 339,
+  "en": "v2.5.2 · August 12, 2026"
+ },
+ {
+  "id": 340,
+  "en": "v2.5.5 · August 13, 2026"
+ },
+ {
+  "id": 341,
+  "en": "v2.6.0 · August 7, 2026"
+ },
+ {
+  "id": 342,
+  "en": "v2.6.0 · October 26, 2026"
+ },
+ {
+  "id": 343,
+  "en": "v2.7.0 · November 12, 2026"
+ },
+ {
+  "id": 344,
+  "en": "v2.7.1 · August 11, 2026"
+ },
+ {
+  "id": 345,
+  "en": "v2.8.0 · August 12, 2026"
+ },
+ {
+  "id": 346,
+  "en": "v2.8.0 · November 19, 2026"
+ },
+ {
+  "id": 347,
+  "en": "v2.8.1 · August 13, 2026"
+ },
+ {
+  "id": 348,
+  "en": "v2.9.0 · November 25, 2026"
+ },
+ {
+  "id": 349,
+  "en": "v2.9.1 · August 20, 2026"
+ }
+]

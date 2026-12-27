@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "new_08_0000",
+  "en": "Workflow Args ("
+ },
+ {
+  "id": "new_08_0001",
+  "en": "Workflow Execution"
+ },
+ {
+  "id": "new_08_0002",
+  "en": "Working directory used when spawning a local"
+ },
+ {
+  "id": "new_08_0003",
+  "en": "Workload"
+ },
+ {
+  "id": "new_08_0004",
+  "en": "Workspace configuration"
+ },
+ {
+  "id": "new_08_0005",
+  "en": "Workspace file edits"
+ },
+ {
+  "id": "new_08_0006",
+  "en": "Workspace folders and parent directories"
+ },
+ {
+  "id": "new_08_0007",
+  "en": "Write-in…"
+ },
+ {
+  "id": "new_08_0008",
+  "en": "X (Twitter)"
+ },
+ {
+  "id": "new_08_0009",
+  "en": "XML tags rather than the generic"
+ },
+ {
+  "id": "new_08_0010",
+  "en": "Yes, accept this change"
+ },
+ {
+  "id": "new_08_0011",
+  "en": "Yes, and always allow non-workspace access"
+ },
+ {
+  "id": "new_08_0012",
+  "en": "You add"
+ },
+ {
+  "id": "new_08_0013",
+  "en": "You can also install custom or local plugins by placing their directories in\neither of the following locations:"
+ },
+ {
+  "id": "new_08_0014",
+  "en": "You can also open the"
+ },
+ {
+  "id": "new_08_0015",
+  "en": "You can also pipe live agent metadata (JSON that contains the current working directory, active model, token usage, state, and more) into your own shell scripts to generate a custom"
+ },
+ {
+  "id": "new_08_0016",
+  "en": "You can also resume a conversation when you start the CLI:"
+ },
+ {
+  "id": "new_08_0017",
+  "en": "You can also validate your manifest and all bundled components from your\nterminal using"
+ },
+ {
+  "id": "new_08_0018",
+  "en": "You can change the preset in three places:"
+ },
+ {
+  "id": "new_08_0019",
+  "en": "You can change your preset in three places:"
+ },
+ {
+  "id": "new_08_0020",
+  "en": "You can enable or disable sandboxing in Antigravity user settings. Toggle\n“Enable Terminal Sandbox” to turn sandboxing on or off. When enabled, you can\nalso control network access separately using the “Sandbox Allow Network” toggle."
+ },
+ {
+  "id": "new_08_0021",
+  "en": "You can now attach files of any type, such as videos, design files, or programs, up to 20 MB. Files that used to be rejected as an unsupported format are attached as files, and the agent reads them from where they are saved."
+ },
+ {
+  "id": "new_08_0022",
+  "en": "You can now manage notification preferences, toggle completion sounds, and adjust agent sound volume from the new Notifications page in Settings."
+ },
+ {
+  "id": "new_08_0023",
+  "en": "You can now move the open conversation up or down in the sidebar with Alt+Shift+Up and Alt+Shift+Down (Option+Shift on macOS), including into Pinned and other sections."
+ },
+ {
+  "id": "new_08_0024",
+  "en": "You can now reopen side panel tabs you closed, at their previous position and scroll point, with Cmd+Shift+T on macOS or Ctrl+Shift+T on Windows and Linux."
+ },
+ {
+  "id": "new_08_0025",
+  "en": "You can package"
+ },
+ {
+  "id": "new_08_0026",
+  "en": "You can set a preset for all projects, override it for a single project, or switch presets from the message box."
+ },
+ {
+  "id": "new_08_0027",
+  "en": "You can stage, unstage, and discard files only in the"
+ },
+ {
+  "id": "new_08_0028",
+  "en": "Your comment appears below the lines it refers to, where you can edit or delete\nit:"
+ },
+ {
+  "id": "new_08_0029",
+  "en": "Your download has started"
+ },
+ {
+  "id": "new_08_0030",
+  "en": "Your fine-grained"
+ },
+ {
+  "id": "new_08_0031",
+  "en": "Your personal"
+ },
+ {
+  "id": "new_08_0032",
+  "en": "Your personal folder inside the repository, if the repository sets one up.\nFor details, see"
+ },
+ {
+  "id": "new_08_0033",
+  "en": "Your prompts."
+ },
+ {
+  "id": "new_08_0034",
+  "en": "Your repository’s commit history. Press"
+ },
+ {
+  "id": "new_08_0035",
+  "en": "Your saved settings aren’t changed, so they take effect once the sandbox is available."
+ },
+ {
+  "id": "new_08_0036",
+  "en": "Your workspace folder is the folder you work in:"
+ },
+ {
+  "id": "new_08_0037",
+  "en": "Zapier (Business)"
+ },
+ {
+  "id": "new_08_0038",
+  "en": "Zapier logo"
+ },
+ {
+  "id": "new_08_0039",
+  "en": "Zero Remote CPU Overhead"
+ },
+ {
+  "id": "new_08_0040",
+  "en": "Zero-Float-Residual Backward Pass ("
+ },
+ {
+  "id": "new_08_0041",
+  "en": "Zero-Mock Adversarial Verification"
+ },
+ {
+  "id": "new_08_0042",
+  "en": "Zoho Books (Business)"
+ },
+ {
+  "id": "new_08_0043",
+  "en": "Zoho Books logo"
+ },
+ {
+  "id": "new_08_0044",
+  "en": "Zoho CRM (Business)"
+ },
+ {
+  "id": "new_08_0045",
+  "en": "Zoho CRM logo"
+ },
+ {
+  "id": "new_08_0046",
+  "en": "Zoho Desk (Business)"
+ },
+ {
+  "id": "new_08_0047",
+  "en": "Zoho Desk logo"
+ },
+ {
+  "id": "new_08_0048",
+  "en": "Zoho Projects (Business)"
+ },
+ {
+  "id": "new_08_0049",
+  "en": "Zoho Projects logo"
+ },
+ {
+  "id": "new_08_0050",
+  "en": "across 64 targets (2.31 GB/node,"
+ },
+ {
+  "id": "new_08_0051",
+  "en": "across both"
+ },
+ {
+  "id": "new_08_0052",
+  "en": "across functional, scale, stress, and failure-recovery tiers."
+ },
+ {
+  "id": "new_08_0053",
+  "en": "action in chat, bundles the extension changelog with a"
+ },
+ {
+  "id": "new_08_0054",
+  "en": "action."
+ },
+ {
+  "id": "new_08_0055",
+  "en": "actionable starter prompts displayed as clickable chips on the plugin detail page."
+ },
+ {
+  "id": "new_08_0056",
+  "en": "addresses) can use Google\nAntigravity on any plan, including the free tier. If sign-in fails, check the\nfollowing:"
+ },
+ {
+  "id": "new_08_0057",
+  "en": "adds, edits, and\nturns hooks on or off, and saves new hooks to the global file. Hooks don’t go\nin"
+ },
+ {
+  "id": "new_08_0058",
+  "en": "after its process exited unexpectedly, which left later tool calls failing with"
+ },
+ {
+  "id": "new_08_0059",
+  "en": "after the agent viewed a corrupt image or one with text in front of its header, such as a screenshot captured with"
+ },
+ {
+  "id": "new_08_0060",
+  "en": "against single-machine GBBS."
+ },
+ {
+  "id": "new_08_0061",
+  "en": "agent decides"
+ },
+ {
+  "id": "new_08_0062",
+  "en": "agent skill, which tells the agent which tool to pick and how to fall back to the"
+ },
+ {
+  "id": "new_08_0063",
+  "en": "allow or deny rule)."
+ },
+ {
+  "id": "new_08_0064",
+  "en": "allow rule (an"
+ },
+ {
+  "id": "new_08_0065",
+  "en": "allow rule for business and enterprise accounts)."
+ },
+ {
+  "id": "new_08_0066",
+  "en": "allow rule for this instead."
+ },
+ {
+  "id": "new_08_0067",
+  "en": "allow rule lets a matching command run without prompting, inside or outside the sandbox. This is useful for tools that can’t work inside the isolation boundary, such as Docker or commands that talk to system services. Business and enterprise accounts use an"
+ },
+ {
+  "id": "new_08_0068",
+  "en": "allow you to\ncustomize the CLI’s behavior across several categories. Each option lists its"
+ },
+ {
+  "id": "new_08_0069",
+  "en": "also works). The legacy HTTP+SSE transport and the"
+ },
+ {
+  "id": "new_08_0070",
+  "en": "always proceeds"
+ },
+ {
+  "id": "new_08_0071",
+  "en": "always-on"
+ },
+ {
+  "id": "new_08_0072",
+  "en": "and\nwrite a JSON response object to"
+ },
+ {
+  "id": "new_08_0073",
+  "en": "and a subagent’s name to send that subagent a message directly. For details, see"
+ },
+ {
+  "id": "new_08_0074",
+  "en": "and a subagent’s name to send that subagent a message."
+ },
+ {
+  "id": "new_08_0075",
+  "en": "and adds"
+ },
+ {
+  "id": "new_08_0076",
+  "en": "and applies to your session immediately."
+ },
+ {
+  "id": "new_08_0077",
+  "en": "and automatic Eclipse update site registration."
+ },
+ {
+  "id": "new_08_0078",
+  "en": "and automatic compaction to retain tool declarations on summarization requests so the model API reuses its cached prompt prefix."
+ },
+ {
+  "id": "new_08_0079",
+  "en": "and can’t display widgets."
+ },
+ {
+  "id": "new_08_0080",
+  "en": "and choose"
+ },
+ {
+  "id": "new_08_0081",
+  "en": "and custom"
+ },
+ {
+  "id": "new_08_0082",
+  "en": "and each rule file in"
+ },
+ {
+  "id": "new_08_0083",
+  "en": "and explains why, and first-run setup with"
+ },
+ {
+  "id": "new_08_0084",
+  "en": "and filter by"
+ },
+ {
+  "id": "new_08_0085",
+  "en": "and finish the installation wizard."
+ },
+ {
+  "id": "new_08_0086",
+  "en": "and in the"
+ },
+ {
+  "id": "new_08_0087",
+  "en": "and includes a complete"
+ },
+ {
+  "id": "new_08_0088",
+  "en": "and its closed session is removed."
+ },
+ {
+  "id": "new_08_0089",
+  "en": "and its keyboard\nshortcut:"
+ },
+ {
+  "id": "new_08_0090",
+  "en": "and keeps it when it saves the file."
+ },
+ {
+  "id": "new_08_0091",
+  "en": "and on the"
+ },
+ {
+  "id": "new_08_0092",
+  "en": "and optional"
+ },
+ {
+  "id": "new_08_0093",
+  "en": "and part of the name"
+ },
+ {
+  "id": "new_08_0094",
+  "en": "and part of the path"
+ },
+ {
+  "id": "new_08_0095",
+  "en": "and per-server"
+ },
+ {
+  "id": "new_08_0096",
+  "en": "and print the response."
+ },
+ {
+  "id": "new_08_0097",
+  "en": "and require approval to run outside it. With the"
+ },
+ {
+  "id": "new_08_0098",
+  "en": "and resets every\nsetting to its default, including the permission rules in the file."
+ },
+ {
+  "id": "new_08_0099",
+  "en": "and restricted MCP tools failing to start with"
+ },
+ {
+  "id": "new_08_0100",
+  "en": "and select a subagent to follow its conversation."
+ },
+ {
+  "id": "new_08_0101",
+  "en": "and show the built-in status line instead. The command stays in"
+ },
+ {
+  "id": "new_08_0102",
+  "en": "and start a session directly with a bundled agent using"
+ },
+ {
+  "id": "new_08_0103",
+  "en": "and switch to a paid"
+ },
+ {
+  "id": "new_08_0104",
+  "en": "and the active task list to show durations in days, hours, minutes, and seconds, such as"
+ },
+ {
+  "id": "new_08_0105",
+  "en": "and the bookmarks router to the\ndatabase. A toggle switches between a valid and an invalid API key. With a\nvalid key, the request reaches the database and gets a"
+ },
+ {
+  "id": "new_08_0106",
+  "en": "and the inline diff preview, and being cut off with"
+ },
+ {
+  "id": "new_08_0107",
+  "en": "and the prompt for that turn. To return to\nall changes, click"
+ },
+ {
+  "id": "new_08_0108",
+  "en": "and the prompt input displays"
+ },
+ {
+  "id": "new_08_0109",
+  "en": "and the prompt placeholder reads"
+ },
+ {
+  "id": "new_08_0110",
+  "en": "and the regional"
+ },
+ {
+  "id": "new_08_0111",
+  "en": "and the subagent’s name"
+ },
+ {
+  "id": "new_08_0112",
+  "en": "and then"
+ },
+ {
+  "id": "new_08_0113",
+  "en": "and turn on"
+ },
+ {
+  "id": "new_08_0114",
+  "en": "and, if it isn’t set, falls back to"
+ },
+ {
+  "id": "new_08_0115",
+  "en": "antigravity-support@google.com"
+ },
+ {
+  "id": "new_08_0116",
+  "en": "appear as soon as tracked changes are ready, showing"
+ },
+ {
+  "id": "new_08_0117",
+  "en": "appears above the message box. Hover over the chip to preview your comments.\nSend the message, with or without more text, and the agent receives each\ncomment with its file and line numbers."
+ },
+ {
+  "id": "new_08_0118",
+  "en": "are blocked, and network access is limited to domains you’ve approved. On macOS and Linux, anything not explicitly mounted is invisible inside the sandbox. On Windows, folders outside your user profile are readable but not writable inside the sandbox, and other files in your user profile and other users’ profiles stay hidden."
+ },
+ {
+  "id": "new_08_0119",
+  "en": "are blocked, and network access is limited to domains you’ve approved. On macOS and Linux, anything not explicitly mounted is invisible inside the sandbox. On Windows, the sandbox requires Windows 11 24H2 or later with the August 2026 update or later, and folders outside your user profile are readable but not writable inside it."
+ },
+ {
+  "id": "new_08_0120",
+  "en": "are custom-engineered for the dense matrix multiplications (MXU) and contiguous memory access patterns of Transformers. GNN message passing ("
+ },
+ {
+  "id": "new_08_0121",
+  "en": "are loaded into context; the full"
+ },
+ {
+  "id": "new_08_0122",
+  "en": "are mounted read-only, on top of the default system mounts. Denied paths are blocked, and everything else is inaccessible, except that on Windows, folders outside your user profile stay readable."
+ },
+ {
+  "id": "new_08_0123",
+  "en": "are mounted read-write, on top of the default system mounts. Everything else is inaccessible, except that on Windows, folders outside your user profile stay readable."
+ },
+ {
+  "id": "new_08_0124",
+  "en": "are not duplicated in"
+ },
+ {
+  "id": "new_08_0125",
+  "en": "aren’t loaded."
+ },
+ {
+  "id": "new_08_0126",
+  "en": "aren’t offered, and Sandbox Mode has no effect. To learn more, refer to"
+ },
+ {
+  "id": "new_08_0127",
+  "en": "argument ordering in"
+ },
+ {
+  "id": "new_08_0128",
+  "en": "as Markdown\nfiles under"
+ },
+ {
+  "id": "new_08_0129",
+  "en": "as a single path string, such as"
+ },
+ {
+  "id": "new_08_0130",
+  "en": "as the second choice."
+ },
+ {
+  "id": "new_08_0131",
+  "en": "as their working directory ("
+ },
+ {
+  "id": "new_08_0132",
+  "en": "as typed instead of running slash commands or skills. Same as"
+ },
+ {
+  "id": "new_08_0133",
+  "en": "asks for review"
+ },
+ {
+  "id": "new_08_0134",
+  "en": "at the plugin root instead of in"
+ },
+ {
+  "id": "new_08_0135",
+  "en": "at the top of the file. For details, refer to"
+ },
+ {
+  "id": "new_08_0136",
+  "en": "at the top of the page to start a\nguided task immediately:"
+ },
+ {
+  "id": "new_08_0137",
+  "en": "at the top of the pane. The"
+ },
+ {
+  "id": "new_08_0138",
+  "en": "at the top right of the conversation, or press"
+ },
+ {
+  "id": "new_08_0139",
+  "en": "at the top right of the pane."
+ },
+ {
+  "id": "new_08_0140",
+  "en": "attachments as"
+ },
+ {
+  "id": "new_08_0141",
+  "en": "authentication method support ("
+ },
+ {
+  "id": "new_08_0142",
+  "en": "authentication, and per-session built-in tool filtering."
+ },
+ {
+  "id": "new_08_0143",
+  "en": "auto-execution policy) on macOS Seatbelt, Windows, and Linux user namespaces, automatically falling back to interactive confirmation when OS sandboxing is unavailable."
+ },
+ {
+  "id": "new_08_0144",
+  "en": "available in the prompt box. If you\nadd a skill while the CLI is running, run"
+ },
+ {
+  "id": "new_08_0145",
+  "en": "backward / end-to-end training passes (8×–12×)"
+ },
+ {
+  "id": "new_08_0146",
+  "en": "badge\nand appear at the top of their lists. Other skills, rules, and custom agents,\nincluding the rules in"
+ },
+ {
+  "id": "new_08_0147",
+  "en": "badge. The following example\nshows the"
+ },
+ {
+  "id": "new_08_0148",
+  "en": "badge. To\nnarrow the list first, click"
+ },
+ {
+  "id": "new_08_0149",
+  "en": "bar during inline diff reviews."
+ },
+ {
+  "id": "new_08_0150",
+  "en": "bar for the view that has focus: the\ncurrent conversation, or the file, artifact, or diff that’s open in the side\npanel. As you type, matches are highlighted and the bar shows which match is\nselected, such as"
+ },
+ {
+  "id": "new_08_0151",
+  "en": "bar in chat to stay synchronized with per-file line insertion and deletion counts as agent file edits are proposed, accepted, or rejected."
+ },
+ {
+  "id": "new_08_0152",
+  "en": "based on your answers. Unless\nyour"
+ },
+ {
+  "id": "new_08_0153",
+  "en": "because each is nested one level too deep:"
+ },
+ {
+  "id": "new_08_0154",
+  "en": "before the first model response)."
+ },
+ {
+  "id": "new_08_0155",
+  "en": "behaves like"
+ },
+ {
+  "id": "new_08_0156",
+  "en": "being rejected as unsupported."
+ },
+ {
+  "id": "new_08_0157",
+  "en": "block accepts these properties:"
+ },
+ {
+  "id": "new_08_0158",
+  "en": "block an action in every mode:"
+ },
+ {
+  "id": "new_08_0159",
+  "en": "body is loaded on demand when the agent triggers the skill or the user runs"
+ },
+ {
+  "id": "new_08_0160",
+  "en": "branding"
+ },
+ {
+  "id": "new_08_0161",
+  "en": "browser subagent with non-fatal"
+ },
+ {
+  "id": "new_08_0162",
+  "en": "build and publish your own plugins"
+ },
+ {
+  "id": "new_08_0163",
+  "en": "but\nkeeps it in"
+ },
+ {
+  "id": "new_08_0164",
+  "en": "button in"
+ },
+ {
+  "id": "new_08_0165",
+  "en": "button on the Gemini Enterprise license auto-assign form remaining enabled when the Google Cloud project input is empty, and improved responsive layout styling for narrow sidebar panes."
+ },
+ {
+  "id": "new_08_0166",
+  "en": "button to the"
+ },
+ {
+  "id": "new_08_0167",
+  "en": "buttons also appear to show 10 lines at a time."
+ },
+ {
+  "id": "new_08_0168",
+  "en": "by\ndefault for safety."
+ },
+ {
+  "id": "new_08_0169",
+  "en": "by default)."
+ },
+ {
+  "id": "new_08_0170",
+  "en": "by default). User enable or disable choices take precedence."
+ },
+ {
+  "id": "new_08_0171",
+  "en": "by default, and automatically evaluates\ncommands that need to run outside the sandbox so safe, reversible commands\nrun without prompting while risky or irreversible commands pause for\napproval (shown as"
+ },
+ {
+  "id": "new_08_0172",
+  "en": "by default, and automatically evaluates commands that need to run outside the sandbox so safe, reversible commands run without prompting while risky or irreversible commands pause for approval. When active, the bottom-right status bar shows"
+ },
+ {
+  "id": "new_08_0173",
+  "en": "by default, and enabled automatically in"
+ },
+ {
+  "id": "new_08_0174",
+  "en": "by default. When a command needs to run outside the sandbox, Antigravity CLI automatically evaluates it so safe, reversible commands run without prompting, while risky or irreversible commands still pause for your approval. When active, the bottom-right status bar displays"
+ },
+ {
+  "id": "new_08_0175",
+  "en": "caching, reconciled single-row permission and execution updates, structured file diffs and affected locations,"
+ },
+ {
+  "id": "new_08_0176",
+  "en": "calls during"
+ },
+ {
+  "id": "new_08_0177",
+  "en": "can also add MCP servers (defined in a plugin’s"
+ },
+ {
+  "id": "new_08_0178",
+  "en": "canceling when the target character is a space, so"
+ },
+ {
+  "id": "new_08_0179",
+  "en": "cancels."
+ },
+ {
+  "id": "new_08_0180",
+  "en": "card in standalone"
+ },
+ {
+  "id": "new_08_0181",
+  "en": "card. To jump to one file, click the card to list its files,\nand then click the file."
+ },
+ {
+  "id": "new_08_0182",
+  "en": "carrying over after you submit a prompt."
+ },
+ {
+  "id": "new_08_0183",
+  "en": "categories. As you type, the\nmenu narrows to matching categories, files, and folders from your project, and\nto matching artifacts in the current conversation, such as an implementation\nplan. Matching is fuzzy, so"
+ },
+ {
+  "id": "new_08_0184",
+  "en": "category by clicking"
+ },
+ {
+  "id": "new_08_0185",
+  "en": "category matches file names and paths, not file contents. To find\ntext inside a file, open the file and press"
+ },
+ {
+  "id": "new_08_0186",
+  "en": "category, the"
+ },
+ {
+  "id": "new_08_0187",
+  "en": "certificate mismatch or connection error, ensure"
+ },
+ {
+  "id": "new_08_0188",
+  "en": "characters) that"
+ },
+ {
+  "id": "new_08_0189",
+  "en": "characters)."
+ },
+ {
+  "id": "new_08_0190",
+  "en": "chat view"
+ },
+ {
+  "id": "new_08_0191",
+  "en": "clears it. In an open option list,"
+ },
+ {
+  "id": "new_08_0192",
+  "en": "clears the history."
+ },
+ {
+  "id": "new_08_0193",
+  "en": "client notifications when an enterprise-allowed or retired model is withdrawn mid-session or on session restore."
+ },
+ {
+  "id": "new_08_0194",
+  "en": "closes the picker and returns you to the prompt."
+ },
+ {
+  "id": "new_08_0195",
+  "en": "closing the Antigravity chat panel when pressed inside the integrated terminal by restricting the toggle-close keybinding ("
+ },
+ {
+  "id": "new_08_0196",
+  "en": "color scheme now use box-drawing borders instead of ASCII"
+ },
+ {
+  "id": "new_08_0197",
+  "en": "color scheme), and an untinted line-number gutter."
+ },
+ {
+  "id": "new_08_0198",
+  "en": "combine it with"
+ },
+ {
+  "id": "new_08_0199",
+  "en": "comma-separated string"
+ },
+ {
+  "id": "new_08_0200",
+  "en": "command asks the agent to settle those decisions with you\nbefore it starts work. The interview changes only how the agent gathers\nrequirements. Your"
+ },
+ {
+  "id": "new_08_0201",
+  "en": "command is for the Antigravity CLI. To review diffs, comment on lines, and commit changes in the Antigravity App, see"
+ },
+ {
+  "id": "new_08_0202",
+  "en": "command menu ("
+ },
+ {
+  "id": "new_08_0203",
+  "en": "command opens a full-screen diff viewer\nfor the changes in your workspace and conversation."
+ },
+ {
+  "id": "new_08_0204",
+  "en": "command opens an interactive conversation picker TUI panel to browse and load your history. You can also resume sessions directly from your host terminal using command-line flags."
+ },
+ {
+  "id": "new_08_0205",
+  "en": "command support."
+ },
+ {
+  "id": "new_08_0206",
+  "en": "command, and unifies telemetry settings alongside initialization, diff tracking, and feedback reporting fixes."
+ },
+ {
+  "id": "new_08_0207",
+  "en": "command, the CLI doesn’t change the window title."
+ },
+ {
+  "id": "new_08_0208",
+  "en": "command, the CLI sets your terminal window title from the command’s output, so you can follow the agent’s progress even when the terminal window is minimized or unfocused. Without a"
+ },
+ {
+  "id": "new_08_0209",
+  "en": "commenting gutters on local, remote, Git, and diff documents along with"
+ },
+ {
+  "id": "new_08_0210",
+  "en": "compared to MapReduce + Remote KV pipelines."
+ },
+ {
+  "id": "new_08_0211",
+  "en": "compatibility."
+ },
+ {
+  "id": "new_08_0212",
+  "en": "compressing months of low-level RDMA networking and custom TPU kernel development into hours."
+ },
+ {
+  "id": "new_08_0213",
+  "en": "configuration ("
+ },
+ {
+  "id": "new_08_0214",
+  "en": "configuration in"
+ },
+ {
+  "id": "new_08_0215",
+  "en": "confirmation button."
+ },
+ {
+  "id": "new_08_0216",
+  "en": "confirmation prompt appears next to the title."
+ },
+ {
+  "id": "new_08_0217",
+  "en": "connection for the CLI session on startup."
+ },
+ {
+  "id": "new_08_0218",
+  "en": "connections (for example,"
+ },
+ {
+  "id": "new_08_0219",
+  "en": "contains a colon."
+ },
+ {
+  "id": "new_08_0220",
+  "en": "context integration in chat to reference open Visual Studio integrated terminals (such as Developer PowerShell and Developer Command Prompt) with up to 8 KB of recent terminal output, as well as non-empty"
+ },
+ {
+  "id": "new_08_0221",
+  "en": "context mentions and context-menu actions for Visual Studio's integrated terminal and"
+ },
+ {
+  "id": "new_08_0222",
+  "en": "controls whether the sandbox is used:"
+ },
+ {
+  "id": "new_08_0223",
+  "en": "cumulative memory by up to 55.9×"
+ },
+ {
+  "id": "new_08_0224",
+  "en": "cursor and selection color as"
+ },
+ {
+  "id": "new_08_0225",
+  "en": "custom agents and subagents"
+ },
+ {
+  "id": "new_08_0226",
+  "en": "customModelsConfig and gcp"
+ },
+ {
+  "id": "new_08_0227",
+  "en": "cycling or"
+ },
+ {
+  "id": "new_08_0228",
+  "en": "default,"
+ },
+ {
+  "id": "new_08_0229",
+  "en": "define persistent coding standards or domain guardrails in"
+ },
+ {
+  "id": "new_08_0230",
+  "en": "definitions using the standard"
+ },
+ {
+  "id": "new_08_0231",
+  "en": "delegated tasks by the main\nagent ("
+ },
+ {
+  "id": "new_08_0232",
+  "en": "denies the file creation."
+ },
+ {
+  "id": "new_08_0233",
+  "en": "dialog for one staged file:"
+ },
+ {
+  "id": "new_08_0234",
+  "en": "dialog shows how many\nfile changes will be committed and to which branch."
+ },
+ {
+  "id": "new_08_0235",
+  "en": "diffs so multiple edits to a file in one turn appear as a single combined diff."
+ },
+ {
+  "id": "new_08_0236",
+  "en": "directly inside your user or project configuration file ("
+ },
+ {
+  "id": "new_08_0237",
+  "en": "directory."
+ },
+ {
+  "id": "new_08_0238",
+  "en": "directory—in your workspace folder and in any parent folder up to the\nrepository root. Antigravity loads rules at each of these levels:"
+ },
+ {
+  "id": "new_08_0239",
+  "en": "doesn't match its folder, when the body is over the 24 KB limit, or when a skill in"
+ },
+ {
+  "id": "new_08_0240",
+  "en": "doesn’t appear in"
+ },
+ {
+  "id": "new_08_0241",
+  "en": "doesn’t dismiss it."
+ },
+ {
+  "id": "new_08_0242",
+  "en": "doesn’t match"
+ },
+ {
+  "id": "new_08_0243",
+  "en": "domains are allowlisted, and that the regional domains are routed through a Private Service Connect regional endpoint (with"
+ },
+ {
+  "id": "new_08_0244",
+  "en": "during"
+ },
+ {
+  "id": "new_08_0245",
+  "en": "end-to-end tests"
+ },
+ {
+  "id": "new_08_0246",
+  "en": "endpoint discovery, and built-in catalog fallback) with per-model context window size reporting."
+ },
+ {
+  "id": "new_08_0247",
+  "en": "entries in"
+ },
+ {
+  "id": "new_08_0248",
+  "en": "environment\nvariable ("
+ },
+ {
+  "id": "new_08_0249",
+  "en": "environment\nvariables for every plugin MCP server process, and expands"
+ },
+ {
+  "id": "new_08_0250",
+  "en": "environment overrides) with policy-enforced authentication selection, custom model catalog allowlists ("
+ },
+ {
+  "id": "new_08_0251",
+  "en": "errors and"
+ },
+ {
+  "id": "new_08_0252",
+  "en": "except"
+ },
+ {
+  "id": "new_08_0253",
+  "en": "executable ("
+ },
+ {
+  "id": "new_08_0254",
+  "en": "executables"
+ },
+ {
+  "id": "new_08_0255",
+  "en": "execution mode"
+ },
+ {
+  "id": "new_08_0256",
+  "en": "exit codes and combined output, and inline base64 image previews for"
+ },
+ {
+  "id": "new_08_0257",
+  "en": "exits with"
+ },
+ {
+  "id": "new_08_0258",
+  "en": "expands to your home directory."
+ },
+ {
+  "id": "new_08_0259",
+  "en": "extension, available on the"
+ },
+ {
+  "id": "new_08_0260",
+  "en": "failed during server startup or when the CLI shut down while a server was connecting."
+ },
+ {
+  "id": "new_08_0261",
+  "en": "fails with an"
+ },
+ {
+  "id": "new_08_0262",
+  "en": "field aren’t supported."
+ },
+ {
+  "id": "new_08_0263",
+  "en": "field as follows:"
+ },
+ {
+  "id": "new_08_0264",
+  "en": "fields in"
+ },
+ {
+  "id": "new_08_0265",
+  "en": "file (which isn't read), list entries with no path or with a path missing from the plugin,"
+ },
+ {
+  "id": "new_08_0266",
+  "en": "file at the repository root:"
+ },
+ {
+  "id": "new_08_0267",
+  "en": "file can't be parsed, and warns about unknown hook events, hook matchers that aren't valid regular expressions and so never match, a"
+ },
+ {
+  "id": "new_08_0268",
+  "en": "file fallback, and in-app"
+ },
+ {
+  "id": "new_08_0269",
+  "en": "file in its folder or in its"
+ },
+ {
+  "id": "new_08_0270",
+  "en": "file list and file view: matches are highlighted as you type, the search prompt shows how many matches the diff and each file contain,"
+ },
+ {
+  "id": "new_08_0271",
+  "en": "file or retaining stale in-memory project settings across subsequent sign-ins."
+ },
+ {
+  "id": "new_08_0272",
+  "en": "file to identify the directory as a plugin\nand define its metadata, presentation fields, and attribution:"
+ },
+ {
+  "id": "new_08_0273",
+  "en": "file view to count matches inside folded unchanged lines, such as"
+ },
+ {
+  "id": "new_08_0274",
+  "en": "file view, with syntax highlighting for your color scheme, background tints on added and removed lines (picked from your terminal's light or dark background when using the"
+ },
+ {
+  "id": "new_08_0275",
+  "en": "file works the same way; for example,"
+ },
+ {
+  "id": "new_08_0276",
+  "en": "file, that it follows when working on specific tasks."
+ },
+ {
+  "id": "new_08_0277",
+  "en": "file. While tools give an agent raw access to an external system, skills teach the agent how to sequence those tools reliably for complex workflows such as incident triage, schema migration, or design-to-code translation. To keep the agent’s context window focused, Antigravity uses progressive disclosure: only each skill’s name and short description are loaded at startup, and the full instructions, reference docs, and scripts are pulled into context on demand when relevant to your prompt or invoked via a"
+ },
+ {
+  "id": "new_08_0278",
+  "en": "file; see"
+ },
+ {
+  "id": "new_08_0279",
+  "en": "files (each listed as"
+ },
+ {
+  "id": "new_08_0280",
+  "en": "files, which the CLI ignores; and for rules, it errors on a rule with invalid frontmatter or without a valid"
+ },
+ {
+  "id": "new_08_0281",
+  "en": "files. Commit these files to share them with your team."
+ },
+ {
+  "id": "new_08_0282",
+  "en": "filtering, and an administrator-gated"
+ },
+ {
+  "id": "new_08_0283",
+  "en": "finds"
+ },
+ {
+  "id": "new_08_0284",
+  "en": "finds conversations about pagination. Other words must\nmatch whole words."
+ },
+ {
+  "id": "new_08_0285",
+  "en": "finds conversations that mention\nthat status code, including ones where it appears only in a prompt or in a\ncode block in the agent’s response:"
+ },
+ {
+  "id": "new_08_0286",
+  "en": "finds past conversations and"
+ },
+ {
+  "id": "new_08_0287",
+  "en": "flag."
+ },
+ {
+  "id": "new_08_0288",
+  "en": "focus return from the chat input to the active editor."
+ },
+ {
+  "id": "new_08_0289",
+  "en": "folder (for example,"
+ },
+ {
+  "id": "new_08_0290",
+  "en": "folder at the repository root."
+ },
+ {
+  "id": "new_08_0291",
+  "en": "folder between the workspace folder and the repository root,\nso a manifest at the repository root also applies when you start in a\nsubfolder."
+ },
+ {
+  "id": "new_08_0292",
+  "en": "folder for one project, or in"
+ },
+ {
+  "id": "new_08_0293",
+  "en": "folder in your home directory, plus"
+ },
+ {
+  "id": "new_08_0294",
+  "en": "folder in your project, plus"
+ },
+ {
+  "id": "new_08_0295",
+  "en": "folder inside it, such as"
+ },
+ {
+  "id": "new_08_0296",
+  "en": "folder,\nits relative paths start at the folder that contains that"
+ },
+ {
+  "id": "new_08_0297",
+  "en": "folder, and matching files:"
+ },
+ {
+  "id": "new_08_0298",
+  "en": "folder, in\nthis case"
+ },
+ {
+  "id": "new_08_0299",
+  "en": "folder, including personal manifests."
+ },
+ {
+  "id": "new_08_0300",
+  "en": "folder, such as the repository root for"
+ },
+ {
+  "id": "new_08_0301",
+  "en": "folder. For example, if you\nstart the CLI in"
+ },
+ {
+  "id": "new_08_0302",
+  "en": "folder. Relative paths in the manifests in that folder start at the repository\nroot."
+ },
+ {
+  "id": "new_08_0303",
+  "en": "folders and"
+ },
+ {
+  "id": "new_08_0304",
+  "en": "folders, and they take priority over skills with\nthe same name in other folders. The Antigravity App doesn’t read these folders.\nTo use a personal skill in both the Antigravity App and the Antigravity CLI,\nput it in"
+ },
+ {
+  "id": "new_08_0305",
+  "en": "folders."
+ },
+ {
+  "id": "new_08_0306",
+  "en": "followed by a space are no longer shown incorrectly, and a file deleted while"
+ },
+ {
+  "id": "new_08_0307",
+  "en": "followed by the item’s location, or"
+ },
+ {
+  "id": "new_08_0308",
+  "en": "followed by the manifest that lists it:"
+ },
+ {
+  "id": "new_08_0309",
+  "en": "followed by the subagent’s name and your message,\nfor example:"
+ },
+ {
+  "id": "new_08_0310",
+  "en": "followed by the subagent’s name and your message, such as"
+ },
+ {
+  "id": "new_08_0311",
+  "en": "followed by the subagent’s name and your message. A subagent that already\nfinished picks up the message and continues with the context from its earlier\nwork. The name must match a listed subagent exactly (case doesn’t matter);\notherwise, the CLI sends the prompt to the parent agent. If you send only the\nname, the CLI asks you to enter a message."
+ },
+ {
+  "id": "new_08_0312",
+  "en": "followed by the task you want to discuss. Describe the outcome\nyou want; the interview fills in the details."
+ },
+ {
+  "id": "new_08_0313",
+  "en": "follows a standardized JSON schema. The root object contains an"
+ },
+ {
+  "id": "new_08_0314",
+  "en": "for\nmulti-provider repositories that also ship"
+ },
+ {
+  "id": "new_08_0315",
+  "en": "for Gemini Enterprise,"
+ },
+ {
+  "id": "new_08_0316",
+  "en": "for JetBrains, Zed, Xcode, and Eclipse) when prompted in the Antigravity panel or settings."
+ },
+ {
+  "id": "new_08_0317",
+  "en": "for JetBrains, Zed, Xcode, and Eclipse):"
+ },
+ {
+  "id": "new_08_0318",
+  "en": "for a local"
+ },
+ {
+  "id": "new_08_0319",
+  "en": "for a remote Streamable HTTP server) and can include any of the optional properties below:"
+ },
+ {
+  "id": "new_08_0320",
+  "en": "for administrators and"
+ },
+ {
+  "id": "new_08_0321",
+  "en": "for all Cloud Developer Environment sessions."
+ },
+ {
+  "id": "new_08_0322",
+  "en": "for all workspaces, or"
+ },
+ {
+  "id": "new_08_0323",
+  "en": "for all workspaces, which\nyou can manage with"
+ },
+ {
+  "id": "new_08_0324",
+  "en": "for all your projects. Antigravity reads the manifests in\nevery"
+ },
+ {
+  "id": "new_08_0325",
+  "en": "for anyone using Antigravity, including administrators), follow the official"
+ },
+ {
+  "id": "new_08_0326",
+  "en": "for browser-based sign-in."
+ },
+ {
+  "id": "new_08_0327",
+  "en": "for compatibility with Xcode and other ACP clients."
+ },
+ {
+  "id": "new_08_0328",
+  "en": "for details on switching modes with"
+ },
+ {
+  "id": "new_08_0329",
+  "en": "for more actions:"
+ },
+ {
+  "id": "new_08_0330",
+  "en": "for new projects."
+ },
+ {
+  "id": "new_08_0331",
+  "en": "for one\nworkspace. Use names that differ from your global servers: when two files use\nthe same name, the server that is already running keeps it. Refer to"
+ },
+ {
+  "id": "new_08_0332",
+  "en": "for one workspace."
+ },
+ {
+  "id": "new_08_0333",
+  "en": "for one workspace. Each plugin can\nhave a"
+ },
+ {
+  "id": "new_08_0334",
+  "en": "for post-turn checks."
+ },
+ {
+  "id": "new_08_0335",
+  "en": "for standalone Antigravity\nplugins, or inside"
+ },
+ {
+  "id": "new_08_0336",
+  "en": "for the\ncurrent conversation, such as files that the agent changed."
+ },
+ {
+  "id": "new_08_0337",
+  "en": "for the current CLI session ("
+ },
+ {
+  "id": "new_08_0338",
+  "en": "for this session:"
+ },
+ {
+  "id": "new_08_0339",
+  "en": "for your region ("
+ },
+ {
+  "id": "new_08_0340",
+  "en": "format"
+ },
+ {
+  "id": "new_08_0341",
+  "en": "forward passes (10.5×–14.7×)"
+ },
+ {
+  "id": "new_08_0342",
+  "en": "from its menu, or select"
+ },
+ {
+  "id": "new_08_0343",
+  "en": "from the"
+ },
+ {
+  "id": "new_08_0344",
+  "en": "from the MCP Store as described in"
+ },
+ {
+  "id": "new_08_0345",
+  "en": "from the drop-down menu."
+ },
+ {
+  "id": "new_08_0346",
+  "en": "from the forward pass—retaining only integer edge indices and swapping"
+ },
+ {
+  "id": "new_08_0347",
+  "en": "from the menu."
+ },
+ {
+  "id": "new_08_0348",
+  "en": "from the terminal."
+ },
+ {
+  "id": "new_08_0349",
+  "en": "from the workstation environment ("
+ }
+]

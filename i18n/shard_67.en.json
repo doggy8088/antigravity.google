@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "Synchronous tools execute in a worker thread using"
+ },
+ {
+  "id": 2,
+  "en": "System instructions"
+ },
+ {
+  "id": 3,
+  "en": "Systems and platform architecture"
+ },
+ {
+  "id": 4,
+  "en": "TPU and GPU kernel acceleration:"
+ },
+ {
+  "id": 5,
+  "en": "TPU colocation scheduler throughput:"
+ },
+ {
+  "id": 6,
+  "en": "TPU colocation scheduling policy:"
+ },
+ {
+  "id": 7,
+  "en": "TPU kernel optimization results"
+ },
+ {
+  "id": 8,
+  "en": "Table 1: Aggregate agent scale, token usage, and estimated API cost across all five DeepSeek-V4 TPU kernel optimization campaigns. Note: Prompt cache hit rates also affected realized cost (85.7% on Hydrogen vs. 48.4% on Carbon, where uncached input is priced 20× higher than cached reads; normalized to an equal 85.7% cache hit rate, the five Carbon runs would total roughly $5,016)."
+ },
+ {
+  "id": 9,
+  "en": "Target region"
+ },
+ {
+  "id": 10,
+  "en": "Target-specific yardstick"
+ },
+ {
+  "id": 11,
+  "en": "Targeting Borg’s core host scheduler under saturated peak-load replays averaging ~2.7 hours per evaluation, the agents identified candidate optimizations across 26 files yielding"
+ },
+ {
+  "id": 12,
+  "en": "Targeting a declared subagent ("
+ },
+ {
+  "id": 13,
+  "en": "Targeting execution speed in the same TPU colocation subsystem under exact placement invariance, the agents eliminated redundant work when evaluating candidate placements across 24 C++ files (hoisting invariant checks, caching tree lookups, removing hot-path allocations, and fusing multi-pass traversals), cutting colocation subsystem CPU usage by"
+ },
+ {
+  "id": 14,
+  "en": "Task"
+ },
+ {
+  "id": 15,
+  "en": "Team-aligned Go pre-review skill"
+ },
+ {
+  "id": 16,
+  "en": "Technical debt and"
+ },
+ {
+  "id": 17,
+  "en": "Technical debt and backlog burndown"
+ },
+ {
+  "id": 18,
+  "en": "Technical decision records"
+ },
+ {
+  "id": 19,
+  "en": "Technical program management"
+ },
+ {
+  "id": 20,
+  "en": "Telemetry, status, errors, and beta"
+ },
+ {
+  "id": 21,
+  "en": "Template auditing and copy QA"
+ },
+ {
+  "id": 22,
+  "en": "TensorFlow to JAX model porting"
+ },
+ {
+  "id": 23,
+  "en": "Terminal agent commands and flag updates"
+ },
+ {
+  "id": 24,
+  "en": "Terminal agent loop error (including"
+ },
+ {
+  "id": 25,
+  "en": "Terminal confirmation utilities"
+ },
+ {
+  "id": 26,
+  "en": "Terminal stop reason for the turn ("
+ },
+ {
+  "id": 27,
+  "en": "Territory and capacity modeling"
+ },
+ {
+  "id": 28,
+  "en": "Territory capacity planning scripts"
+ },
+ {
+  "id": 29,
+  "en": "Test alternative algorithms"
+ },
+ {
+  "id": 30,
+  "en": "Test flakiness root-cause analysis"
+ },
+ {
+  "id": 31,
+  "en": "Testing and verification"
+ },
+ {
+  "id": 32,
+  "en": "Text model"
+ },
+ {
+  "id": 33,
+  "en": "The Antigravity App composer showing the runtime switcher open with This Computer and Remote options"
+ },
+ {
+  "id": 34,
+  "en": "The Antigravity CLI /config panel with the Remote Agent tab selected, showing Agent Mode, Permission Preset, and Plan Review Policy"
+ },
+ {
+  "id": 35,
+  "en": "The Antigravity CLI New Project Connections screen showing Google Drive, GitHub, and Upload Files resource options"
+ },
+ {
+  "id": 36,
+  "en": "The Antigravity enterprise experience"
+ },
+ {
+  "id": 37,
+  "en": "The Create Project dialog in the Antigravity App with the Remote tab selected and the Add Resource button"
+ },
+ {
+  "id": 38,
+  "en": "The Environment settings screen showing Network secrets with an Add secret button and Environment variables with an Add variable button"
+ },
+ {
+  "id": 39,
+  "en": "The Google Antigravity SDK ("
+ },
+ {
+  "id": 40,
+  "en": "The Google Antigravity SDK supports four authentication paths: the Gemini\nDeveloper API, Gemini Enterprise Agent Platform (formerly Vertex AI) in Express\nMode or Standard Mode, and offline local model inference with no credentials.\nYou can configure credentials through environment variables, shorthand arguments\non"
+ },
+ {
+  "id": 41,
+  "en": "The Permissions section in Antigravity App Settings showing separate This computer and Remote permission presets"
+ },
+ {
+  "id": 42,
+  "en": "The Python SDK runs the Antigravity agent harness as a local process under your\napplication’s control. If you need a managed cloud REST or gRPC endpoint\ninstead, see the"
+ },
+ {
+  "id": 43,
+  "en": "The SDK configures MCP servers exclusively in Python through"
+ },
+ {
+  "id": 44,
+  "en": "The SDK does not install a standalone CLI binary, but it includes"
+ },
+ {
+  "id": 45,
+  "en": "The SDK exports 10 public lifecycle hooks from"
+ },
+ {
+  "id": 46,
+  "en": "The SDK exposes two accessors for the parsed JSON value:"
+ },
+ {
+  "id": 47,
+  "en": "The SDK identifies built-in tools through the"
+ },
+ {
+  "id": 48,
+  "en": "The SDK logs under the standard Python"
+ },
+ {
+  "id": 49,
+  "en": "The SDK organizes its public surface into three layers so you can start with a\nsingle context manager and drop down only when you need custom session or\ntransport control:"
+ },
+ {
+  "id": 50,
+  "en": "The SDK reports token consumption through"
+ },
+ {
+  "id": 51,
+  "en": "The SDK repository ships an official"
+ },
+ {
+  "id": 52,
+  "en": "The SDK validates every attachment’s MIME type against the supported set for its\nmedia class:"
+ },
+ {
+  "id": 53,
+  "en": "The Teamwork sprint: Building FarArray in hours"
+ },
+ {
+  "id": 54,
+  "en": "The Teamwork sprint: Custom O(N)-memory Pallas TPU kernels"
+ },
+ {
+  "id": 55,
+  "en": "The agent team uses a lightweight"
+ },
+ {
+  "id": 56,
+  "en": "The bottleneck: Sparse message passing on dense accelerators"
+ },
+ {
+  "id": 57,
+  "en": "The bottleneck: The distributed graph tax"
+ },
+ {
+  "id": 58,
+  "en": "The first time you run"
+ },
+ {
+  "id": 59,
+  "en": "The following CLI features aren’t available in"
+ },
+ {
+  "id": 60,
+  "en": "The following configuration enables command sandboxing, verifies"
+ },
+ {
+  "id": 61,
+  "en": "The limitations of standard agent loops for codebase optimization"
+ },
+ {
+  "id": 62,
+  "en": "The official"
+ },
+ {
+  "id": 63,
+  "en": "The parent model decides at runtime when and which specialist to call."
+ },
+ {
+  "id": 64,
+  "en": "The policy builders"
+ },
+ {
+  "id": 65,
+  "en": "The primitive functions on"
+ },
+ {
+  "id": 66,
+  "en": "The repository also includes a reusable"
+ },
+ {
+  "id": 67,
+  "en": "The repository does not contain the compiled"
+ },
+ {
+  "id": 68,
+  "en": "The results: Up to 185× less HBM and 8–15× faster GNN passes"
+ },
+ {
+  "id": 69,
+  "en": "The root package exports 39 symbols directly using"
+ },
+ {
+  "id": 70,
+  "en": "The runtime automatically retries transient model API failures and malformed\nmodel outputs when"
+ },
+ {
+  "id": 71,
+  "en": "The table below lists all 8 environment variables read directly by the Python\nSDK (in addition to standard Google Cloud ADC variables such as"
+ },
+ {
+  "id": 72,
+  "en": "The two are discovered together because a target is only practical to search aggressively if a fast, faithful proxy can be built for it, and a yardstick is only worth climbing if its target can move the overall true objective. Crucially, a yardstick does not need to match the true benchmark’s absolute scale, it only needs to rank candidate edits in the same order as the true evaluation."
+ },
+ {
+  "id": 73,
+  "en": "The two-loop search: fast yardsticks and slow true evaluations"
+ },
+ {
+  "id": 74,
+  "en": "The workers independently profile the code for bottlenecks, build fast local yardsticks, iterate on parameter tweaks and alternative algorithms in the inner loop, and submit promising milestones to the Evaluator. Each worker runs in its own branched copy of the codebase, so concurrent refactors never collide."
+ },
+ {
+  "id": 75,
+  "en": "The workflow behind these results is based on the research behind our paper"
+ },
+ {
+  "id": 76,
+  "en": "Theme"
+ },
+ {
+  "id": 77,
+  "en": "These multi-feature examples combine hooks, policies, custom tools, MCP servers, multimodal pipelines, and concurrent agents into complete workflows:"
+ },
+ {
+  "id": 78,
+  "en": "This\ncomputer"
+ },
+ {
+  "id": 79,
+  "en": "This approach works with any existing codebase that already has a runnable correctness test and a quantitative benchmark command, and you want to push a measurable metric as far as possible without breaking functionality. Typical workloads include:"
+ },
+ {
+  "id": 80,
+  "en": "This command registers the checkpoint at"
+ },
+ {
+  "id": 81,
+  "en": "This installs"
+ },
+ {
+  "id": 82,
+  "en": "This release introduces a"
+ },
+ {
+  "id": 83,
+  "en": "This release lets scheduled automations continue in the same conversation, adds a Hide name and email toggle for screen-sharing, and enables the context and quota indicator setting on personal plans. It also adds built-in browser tab muting and per-site cookie controls, and includes 12 improvements and 23 fixes."
+ },
+ {
+  "id": 84,
+  "en": "Thread-safe lookup returning the stored value or"
+ },
+ {
+  "id": 85,
+  "en": "Thread-safe write storing"
+ },
+ {
+  "id": 86,
+  "en": "Three-layer architecture"
+ },
+ {
+  "id": 87,
+  "en": "Threshold"
+ },
+ {
+  "id": 88,
+  "en": "To also stream"
+ },
+ {
+  "id": 89,
+  "en": "To assign a different model ID to a specific subagent (running on the parent\nagent’s endpoint), set"
+ },
+ {
+  "id": 90,
+  "en": "To connect to a local server that exposes an OpenAI-compatible Chat Completions\nAPI ("
+ },
+ {
+  "id": 91,
+  "en": "To control disk spillover for large MCP tool responses and resource reads, set"
+ },
+ {
+  "id": 92,
+  "en": "To create a project with resources from the CLI:"
+ },
+ {
+  "id": 93,
+  "en": "To create a remote project with attached repositories or files:"
+ },
+ {
+  "id": 94,
+  "en": "To enforce proactive limits on model calls, tool calls, or tokens, configure"
+ },
+ {
+  "id": 95,
+  "en": "To filter inherited skills, attach extra skill directories, or disable skills entirely on individual child agents, configure"
+ },
+ {
+  "id": 96,
+  "en": "To protect your credentials, Antigravity only attaches Google Application Default Credentials when"
+ },
+ {
+  "id": 97,
+  "en": "To route Gemini Enterprise traffic through an enterprise API gateway or proxy,\npass"
+ },
+ {
+  "id": 98,
+  "en": "To run agents completely offline without cloud API keys or Google Cloud\ncredentials, use one of the local configuration classes:"
+ },
+ {
+  "id": 99,
+  "en": "To run offline without an API key, use"
+ },
+ {
+  "id": 100,
+  "en": "To save a conversation to disk and resume it in a later process using"
+ },
+ {
+  "id": 101,
+  "en": "To share per-conversation state across tool calls or turns, add a parameter annotated as"
+ },
+ {
+  "id": 102,
+  "en": "To supply the key directly in code (for example, after fetching it from a secret\nmanager), pass"
+ },
+ {
+  "id": 103,
+  "en": "To test this approach in Google Antigravity on frontier accelerator workloads, we ran it on five"
+ },
+ {
+  "id": 104,
+  "en": "To update resources on an existing project, run"
+ },
+ {
+  "id": 105,
+  "en": "To use Poetry or uv, or to include optional OpenTelemetry tracing dependencies:"
+ },
+ {
+  "id": 106,
+  "en": "Together, these results (spanning frontier TPU kernels, large-scale cluster schedulers, and CPU microarchitecture design) show that this codebase optimization approach generalizes across the computing stack, uncovering promising algorithmic improvements and deep execution speedups across dozens of files even when true evaluations take hours or days."
+ },
+ {
+  "id": 107,
+  "en": "Token usage delta for the most recent turn, or"
+ },
+ {
+  "id": 108,
+  "en": "Token usage tracking"
+ },
+ {
+  "id": 109,
+  "en": "Token usage, retries, and error handling"
+ },
+ {
+  "id": 110,
+  "en": "Tokens consumed by internal model reasoning/thinking."
+ },
+ {
+  "id": 111,
+  "en": "Tool\nPermission"
+ },
+ {
+  "id": 112,
+  "en": "Tool group helpers"
+ },
+ {
+  "id": 113,
+  "en": "Tool invocations associated with the step."
+ },
+ {
+  "id": 114,
+  "en": "Tools and structured tool outputs"
+ },
+ {
+  "id": 115,
+  "en": "Tools the agent never needs, saving context tokens and preventing attempted calls."
+ },
+ {
+  "id": 116,
+  "en": "Tools, skills, MCP, subagents, and workflows"
+ },
+ {
+  "id": 117,
+  "en": "Top-level"
+ },
+ {
+  "id": 118,
+  "en": "Top-level google.antigravity.__all__"
+ },
+ {
+  "id": 119,
+  "en": "Top-level registration in"
+ },
+ {
+  "id": 120,
+  "en": "Total LLM calls"
+ },
+ {
+  "id": 121,
+  "en": "Total agents (root + subagents)"
+ },
+ {
+  "id": 122,
+  "en": "Total prompt tokens (cache hit rate)"
+ },
+ {
+  "id": 123,
+  "en": "Track UsageMetadata, export OpenTelemetry spans, standardize benchmarks with .eval(), and handle SDK exceptions."
+ },
+ {
+  "id": 124,
+  "en": "Transform tool failures ("
+ },
+ {
+  "id": 125,
+  "en": "Transform tool failures (@hooks.on_tool_error)"
+ },
+ {
+  "id": 126,
+  "en": "Transport and backend abstraction that launches the bundled Go"
+ },
+ {
+  "id": 127,
+  "en": "Transport discriminator (fixed to"
+ },
+ {
+  "id": 128,
+  "en": "Transport type ("
+ },
+ {
+  "id": 129,
+  "en": "Trigger callable type alias."
+ },
+ {
+  "id": 130,
+  "en": "Triggers ("
+ },
+ {
+  "id": 131,
+  "en": "Triggers (google.antigravity.triggers)"
+ },
+ {
+  "id": 132,
+  "en": "Triggers in"
+ },
+ {
+  "id": 133,
+  "en": "True score"
+ },
+ {
+  "id": 134,
+  "en": "True scores · Fidelity verdicts"
+ },
+ {
+  "id": 135,
+  "en": "Truncate large tool outputs ("
+ },
+ {
+  "id": 136,
+  "en": "Truncate large tool outputs (ToolOutputTruncationConfig)"
+ },
+ {
+  "id": 137,
+  "en": "Trust boundary"
+ },
+ {
+  "id": 138,
+  "en": "Tune automatic schema validation retries"
+ },
+ {
+  "id": 139,
+  "en": "Tune parameters"
+ },
+ {
+  "id": 140,
+  "en": "Turn cancellation, idle/wakeup synchronization, and transport shutdown."
+ },
+ {
+  "id": 141,
+  "en": "Turn or subagent span"
+ },
+ {
+  "id": 142,
+  "en": "Turn stop reason, such as budget or quota termination (inherited from"
+ },
+ {
+  "id": 143,
+  "en": "Turning lower per-token cost into stronger search: Carbon vs. Hydrogen"
+ },
+ {
+  "id": 144,
+  "en": "Two-agent generator and discriminator pipeline that produces an image using"
+ },
+ {
+  "id": 145,
+  "en": "Typed Pydantic model"
+ },
+ {
+  "id": 146,
+  "en": "Types"
+ },
+ {
+  "id": 147,
+  "en": "Typical use"
+ },
+ {
+  "id": 148,
+  "en": "URIs, and resolves relative paths against"
+ },
+ {
+  "id": 149,
+  "en": "URL string (or"
+ },
+ {
+  "id": 150,
+  "en": "UX design and prototyping"
+ },
+ {
+  "id": 151,
+  "en": "UX rubric comparison and interactive report"
+ },
+ {
+  "id": 152,
+  "en": "Unavailable at preflight"
+ },
+ {
+  "id": 153,
+  "en": "Unchanged"
+ },
+ {
+  "id": 154,
+  "en": "Unchanged ("
+ },
+ {
+  "id": 155,
+  "en": "Underlying Layer 3 transport for advanced integrations."
+ },
+ {
+  "id": 156,
+  "en": "Undo"
+ },
+ {
+  "id": 157,
+  "en": "Unexpanded"
+ },
+ {
+  "id": 158,
+  "en": "Unexpected WebSocket transport closure/reader failure, or non-retryable HTTP"
+ },
+ {
+  "id": 159,
+  "en": "Unfiltered stream of items ("
+ },
+ {
+  "id": 160,
+  "en": "Unified business intelligence"
+ },
+ {
+  "id": 161,
+  "en": "Unified tool experience"
+ },
+ {
+  "id": 162,
+  "en": "Unique identifier used by"
+ },
+ {
+  "id": 163,
+  "en": "Unique server identifier matching"
+ },
+ {
+  "id": 164,
+  "en": "Unique skill identifier (for example,"
+ },
+ {
+  "id": 165,
+  "en": "Updated Cmd+F on macOS and Ctrl+F on Windows and Linux inside Settings to focus the search box and select any existing query so you can start typing immediately."
+ },
+ {
+  "id": 166,
+  "en": "Updated Workspace and Gemini Enterprise SaaS licenses to display your owning organization's name in Settings under Account and in the license picker instead of internal project IDs."
+ },
+ {
+  "id": 167,
+  "en": "Updated large-file attachments so dragging, pasting, or picking a local file larger than the attachment size limit inserts it as a path mention in your message for the agent to read directly from disk instead of rejecting it. Images, audio, and video files keep their existing size limits."
+ },
+ {
+  "id": 168,
+  "en": "Updated plugin theme previews to save as an overlay without overwriting your regular theme, so disabling or uninstalling the plugin restores your previous appearance."
+ },
+ {
+  "id": 169,
+  "en": "UsageMetadata fields"
+ },
+ {
+  "id": 170,
+  "en": "Use Remote Agents without installing a local app:"
+ },
+ {
+  "id": 171,
+  "en": "Use a machine with at least 24 GB of VRAM or unified memory to run the Gemma 4\n26B A4B checkpoint with a 64k KV cache. Importing the checkpoint downloads about\n16.8 GB of weights."
+ },
+ {
+  "id": 172,
+  "en": "Use cases"
+ },
+ {
+  "id": 173,
+  "en": "Use the built-in preset functions to configure common security postures without enumerating every tool:"
+ },
+ {
+  "id": 174,
+  "en": "Use the fluent"
+ },
+ {
+  "id": 175,
+  "en": "Use the following keyboard controls inside"
+ },
+ {
+  "id": 176,
+  "en": "Used by"
+ },
+ {
+  "id": 177,
+  "en": "User Prompt"
+ },
+ {
+  "id": 178,
+  "en": "User feedback"
+ },
+ {
+  "id": 179,
+  "en": "User journey and experience research"
+ },
+ {
+  "id": 180,
+  "en": "Using .eval() with sandboxed, pre-configured, or local models"
+ },
+ {
+  "id": 181,
+  "en": "Utilities ("
+ },
+ {
+  "id": 182,
+  "en": "Utilities (google.antigravity.utils)"
+ },
+ {
+  "id": 183,
+  "en": "VS Code, JetBrains, Visual Studio, Zed, and Xcode updates"
+ },
+ {
+  "id": 184,
+  "en": "Validated · Keep"
+ },
+ {
+  "id": 185,
+  "en": "Validated:"
+ },
+ {
+  "id": 186,
+  "en": "Validates a single-argument"
+ },
+ {
+  "id": 187,
+  "en": "Validation at config time"
+ },
+ {
+  "id": 188,
+  "en": "Verifiable audit artifacts"
+ },
+ {
+  "id": 189,
+  "en": "Verified Best Code"
+ },
+ {
+  "id": 190,
+  "en": "Verified remediation artifacts"
+ },
+ {
+  "id": 191,
+  "en": "Verified solution snapshots"
+ },
+ {
+  "id": 192,
+  "en": "Verifies provenance"
+ },
+ {
+  "id": 193,
+  "en": "Verify sandbox enforcement at runtime"
+ },
+ {
+  "id": 194,
+  "en": "Victory Auditor"
+ },
+ {
+  "id": 195,
+  "en": "Victory Auditor (trust boundary):"
+ },
+ {
+  "id": 196,
+  "en": "Video and streaming infrastructure"
+ },
+ {
+  "id": 197,
+  "en": "View Antigravity App changelog"
+ },
+ {
+  "id": 198,
+  "en": "View Antigravity CLI changelog"
+ },
+ {
+  "id": 199,
+  "en": "View Antigravity IDE changelog"
+ },
+ {
+  "id": 200,
+  "en": "View Antigravity SDK changelog"
+ },
+ {
+  "id": 201,
+  "en": "View release 2.38.0"
+ },
+ {
+  "id": 202,
+  "en": "Visible to model"
+ },
+ {
+  "id": 203,
+  "en": "Vision requirements"
+ },
+ {
+  "id": 204,
+  "en": "Visual Studio - IDE extensions"
+ },
+ {
+  "id": 205,
+  "en": "Visual Studio - IDE extensions IDE extensions Get started"
+ },
+ {
+  "id": 206,
+  "en": "Visual Studio - IDE extensions | Google Antigravity Docs"
+ },
+ {
+  "id": 207,
+  "en": "Visual Studio Code - IDE extensions"
+ },
+ {
+  "id": 208,
+  "en": "Visual Studio Code - IDE extensions IDE extensions Get started"
+ },
+ {
+  "id": 209,
+  "en": "Visual Studio Code - IDE extensions | Google Antigravity Docs"
+ },
+ {
+  "id": 210,
+  "en": "Visual browser and viewport inspection"
+ },
+ {
+  "id": 211,
+  "en": "Visual feedback"
+ },
+ {
+  "id": 212,
+  "en": "Visualizations and artifacts"
+ },
+ {
+  "id": 213,
+  "en": "Voice Dictation Endings: Fixed the last spoken words being cut off when sending or stopping dictation immediately after speaking."
+ },
+ {
+  "id": 214,
+  "en": "Voice mode ("
+ },
+ {
+  "id": 215,
+  "en": "Watch case: Auto-playing pinball machine"
+ },
+ {
+  "id": 216,
+  "en": "Watch case: Collaborative whiteboard app"
+ },
+ {
+  "id": 217,
+  "en": "Watch case: Flight tracker app"
+ },
+ {
+  "id": 218,
+  "en": "Watch case: Inverted pendulum controller"
+ },
+ {
+  "id": 219,
+  "en": "Watch filesystem paths with"
+ },
+ {
+  "id": 220,
+  "en": "Watches"
+ },
+ {
+  "id": 221,
+  "en": "Web applications"
+ },
+ {
+  "id": 222,
+  "en": "Web platform engineering"
+ },
+ {
+  "id": 223,
+  "en": "Web search and URL fetching"
+ },
+ {
+  "id": 224,
+  "en": "Web tools and image generation"
+ },
+ {
+  "id": 225,
+  "en": "What"
+ },
+ {
+  "id": 226,
+  "en": "What .eval() configures"
+ },
+ {
+  "id": 227,
+  "en": "What it measures"
+ },
+ {
+  "id": 228,
+  "en": "What sets Antigravity apart"
+ },
+ {
+  "id": 229,
+  "en": "When a built-in, custom, or MCP tool fails. A non-empty"
+ },
+ {
+  "id": 230,
+  "en": "When a custom or built-in tool raises an exception, the turn does not crash: the runtime catches the failure, dispatches any registered"
+ },
+ {
+  "id": 231,
+  "en": "When a prompt is ambiguous, an interactive agent can pause mid-turn and ask the\nuser structured multiple-choice or freeform questions with the"
+ },
+ {
+  "id": 232,
+  "en": "When a session exits due to"
+ },
+ {
+  "id": 233,
+  "en": "When a turn is aborted programmatically, active consumers of"
+ },
+ {
+  "id": 234,
+  "en": "When an MCP tool call or resource read returns more than"
+ },
+ {
+  "id": 235,
+  "en": "When building directly on Layer 2 ("
+ },
+ {
+  "id": 236,
+  "en": "When conversation history is compacted after exceeding the token threshold."
+ },
+ {
+  "id": 237,
+  "en": "When generating skills dynamically or distributing an agent without extra files on disk, pass"
+ },
+ {
+  "id": 238,
+  "en": "When it fires"
+ },
+ {
+  "id": 239,
+  "en": "When multiple"
+ },
+ {
+  "id": 240,
+  "en": "When raised"
+ },
+ {
+  "id": 241,
+  "en": "When rank correlation clears the fidelity threshold (τ ≥ 0.5), the yardstick is trusted to track the true objective. The worker keeps climbing, and confirmed gains that clear the noise threshold are promoted to the campaign’s verified best solution and shared with the rest of the fleet."
+ },
+ {
+  "id": 242,
+  "en": "When talking to an OpenAI-compatible server ("
+ },
+ {
+  "id": 243,
+  "en": "When the agent invokes"
+ },
+ {
+  "id": 244,
+  "en": "When the agent session closes."
+ },
+ {
+  "id": 245,
+  "en": "When the agent session opens."
+ },
+ {
+  "id": 246,
+  "en": "When the root trajectory reaches idle. Return"
+ },
+ {
+  "id": 247,
+  "en": "When traffic on"
+ },
+ {
+  "id": 248,
+  "en": "When wrapping dynamically generated functions or external tool adapters without static Python annotations, wrap the callable in"
+ },
+ {
+  "id": 249,
+  "en": "When you create"
+ },
+ {
+  "id": 250,
+  "en": "When you initialize"
+ },
+ {
+  "id": 251,
+  "en": "When you need direct Layer 2 session control without the Layer 1"
+ },
+ {
+  "id": 252,
+  "en": "When you need it"
+ },
+ {
+  "id": 253,
+  "en": "When you pass a plain"
+ },
+ {
+  "id": 254,
+  "en": "When you prefer to buffer every chunk for post-processing rather than handling\ndeltas incrementally, call"
+ },
+ {
+  "id": 255,
+  "en": "Whenever"
+ },
+ {
+  "id": 256,
+  "en": "Whenever a worker reaches a milestone on its yardstick, it triggers the"
+ },
+ {
+  "id": 257,
+  "en": "Whether limits apply to cumulative spend from step 0 ("
+ },
+ {
+  "id": 258,
+  "en": "While"
+ },
+ {
+  "id": 259,
+  "en": "While project"
+ },
+ {
+  "id": 260,
+  "en": "Whole-fleet blindspot diagnosis"
+ },
+ {
+  "id": 261,
+  "en": "Why marketers choose Google Antigravity"
+ },
+ {
+  "id": 262,
+  "en": "Wire name"
+ },
+ {
+  "id": 263,
+  "en": "Wire value"
+ },
+ {
+  "id": 264,
+  "en": "Wiring all 10 lifecycle hook decorators ("
+ },
+ {
+  "id": 265,
+  "en": "Wordmark - full color white text"
+ },
+ {
+  "id": 266,
+  "en": "Work in natural language"
+ },
+ {
+  "id": 267,
+  "en": "Work with the"
+ },
+ {
+  "id": 268,
+  "en": "Work with the Conversation API"
+ },
+ {
+  "id": 269,
+  "en": "Worker 1"
+ },
+ {
+  "id": 270,
+  "en": "Worker schema caching and race fix"
+ },
+ {
+  "id": 271,
+  "en": "Workers 2 … N"
+ },
+ {
+  "id": 272,
+  "en": "Workers and the Orchestrator can summon a"
+ },
+ {
+  "id": 273,
+  "en": "Workers can never write to the evaluation ledger or declare victory. Only the isolated"
+ },
+ {
+  "id": 274,
+  "en": "Workflow automation"
+ },
+ {
+  "id": 275,
+  "en": "Workflow primitives reference"
+ },
+ {
+  "id": 276,
+  "en": "Workflow results"
+ },
+ {
+  "id": 277,
+  "en": "Workflow script primitives (compile-time typed stubs; calling directly outside a workflow run raises"
+ },
+ {
+  "id": 278,
+  "en": "Workflow syntax/AST validation failures (arguments on"
+ },
+ {
+  "id": 279,
+  "en": "Workflows - Antigravity SDK"
+ },
+ {
+  "id": 280,
+  "en": "Workflows - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 281,
+  "en": "Workflows - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 282,
+  "en": "Workflows to skills migration Antigravity App Get started"
+ },
+ {
+  "id": 283,
+  "en": "Workload and benchmark"
+ },
+ {
+  "id": 284,
+  "en": "Workspace and MCP data connectors"
+ },
+ {
+  "id": 285,
+  "en": "Workspace directories accessible to the agent. Expands"
+ },
+ {
+  "id": 286,
+  "en": "Workspace directories. Expands"
+ },
+ {
+  "id": 287,
+  "en": "Workspace isolation ("
+ },
+ {
+  "id": 288,
+  "en": "Workspace path containment is active"
+ },
+ {
+  "id": 289,
+  "en": "Workspace rules and team conventions"
+ },
+ {
+  "id": 290,
+  "en": "Workspaces and resources"
+ },
+ {
+  "id": 291,
+  "en": "Wraps"
+ },
+ {
+  "id": 292,
+  "en": "Writable directory for engine compilation cache."
+ },
+ {
+  "id": 293,
+  "en": "Xcode - IDE extensions"
+ },
+ {
+  "id": 294,
+  "en": "Xcode - IDE extensions IDE extensions Get started"
+ },
+ {
+  "id": 295,
+  "en": "Xcode - IDE extensions | Google Antigravity Docs"
+ },
+ {
+  "id": 296,
+  "en": "Yardstick"
+ },
+ {
+  "id": 297,
+  "en": "Yes (rejected or gated per call)"
+ },
+ {
+  "id": 298,
+  "en": "Yields"
+ },
+ {
+  "id": 299,
+  "en": "Yields and records"
+ },
+ {
+  "id": 300,
+  "en": "Yields semantic"
+ },
+ {
+  "id": 301,
+  "en": "You can also add, inspect, enable, disable, or remove MCP servers in"
+ },
+ {
+  "id": 302,
+  "en": "You can also analyze image attachments completely offline on-device using"
+ },
+ {
+  "id": 303,
+  "en": "You can also attach"
+ },
+ {
+  "id": 304,
+  "en": "You can also configure Standard Mode through environment variables (explicit"
+ },
+ {
+  "id": 305,
+  "en": "You can also inspect workflow execution metadata directly on trajectory steps in"
+ },
+ {
+  "id": 306,
+  "en": "You can also load a local checkout of"
+ },
+ {
+  "id": 307,
+  "en": "You can also pass a single"
+ },
+ {
+  "id": 308,
+  "en": "You can also redirect empty"
+ },
+ {
+  "id": 309,
+  "en": "You can also run validation and source extraction directly in tests or CI pipelines:"
+ },
+ {
+  "id": 310,
+  "en": "You can author hooks in two ways and mix them freely in"
+ },
+ {
+  "id": 311,
+  "en": "You can author workflows either as typed Python functions decorated with"
+ },
+ {
+  "id": 312,
+  "en": "You can combine"
+ },
+ {
+  "id": 313,
+  "en": "You can combine multiple"
+ },
+ {
+  "id": 314,
+  "en": "You can construct media primitives in four ways:"
+ },
+ {
+  "id": 315,
+  "en": "You can either capture the runtime-assigned"
+ },
+ {
+  "id": 316,
+  "en": "You can inspect or import both constants directly from"
+ },
+ {
+  "id": 317,
+  "en": "You can observe compaction events both in real time with"
+ },
+ {
+  "id": 318,
+  "en": "You can prepend a structured"
+ },
+ {
+  "id": 319,
+  "en": "You can restrict tools at two distinct layers depending on whether the model should see the tool definition:"
+ },
+ {
+  "id": 320,
+  "en": "You can try Google Antigravity today, and run this optimization workflow on your own codebase with the next update:"
+ },
+ {
+  "id": 321,
+  "en": "Your active"
+ },
+ {
+  "id": 322,
+  "en": "Your host application creates multiple top-level"
+ },
+ {
+  "id": 323,
+  "en": "Zed - IDE extensions"
+ },
+ {
+  "id": 324,
+  "en": "Zed - IDE extensions IDE extensions Get started"
+ },
+ {
+  "id": 325,
+  "en": "Zed - IDE extensions | Google Antigravity Docs"
+ },
+ {
+  "id": 326,
+  "en": "Zero or more"
+ },
+ {
+  "id": 327,
+  "en": "Zero remote CPU overhead"
+ },
+ {
+  "id": 328,
+  "en": "Zero-based index of the step within its trajectory."
+ },
+ {
+  "id": 329,
+  "en": "Zero-float-residual backward pass ("
+ },
+ {
+  "id": 330,
+  "en": "Zero-mock adversarial verification"
+ },
+ {
+  "id": 331,
+  "en": "absolute path"
+ },
+ {
+  "id": 332,
+  "en": "accept any"
+ },
+ {
+  "id": 333,
+  "en": "accept keyword-only parameters and share these base options (see"
+ },
+ {
+  "id": 334,
+  "en": "accept the same"
+ },
+ {
+  "id": 335,
+  "en": "accepts a model name string rather than a"
+ },
+ {
+  "id": 336,
+  "en": "accepts bound instance methods,"
+ },
+ {
+  "id": 337,
+  "en": "accepts the following flags before"
+ },
+ {
+  "id": 338,
+  "en": "accepts three formats ("
+ },
+ {
+  "id": 339,
+  "en": "accessible at"
+ },
+ {
+  "id": 340,
+  "en": "accompanies a terminal backend quota failure that\nraises"
+ },
+ {
+  "id": 341,
+  "en": "achieves a"
+ },
+ {
+  "id": 342,
+  "en": "across"
+ },
+ {
+  "id": 343,
+  "en": "across\nthe Google Antigravity App and the Antigravity CLI (on business and enterprise\naccounts, when allowed by organization admin settings), and in"
+ },
+ {
+  "id": 344,
+  "en": "across Free, Plus, Google\nAI Pro, and Google AI Ultra plans. No separate browser install or setup is\nrequired. Not yet available for business or enterprise accounts or SSH\nworkspace windows. For browser automation inside remote environments, see"
+ },
+ {
+  "id": 345,
+  "en": "across an agent and its subagents, assign a distinct"
+ },
+ {
+  "id": 346,
+  "en": "across custom tool calls and delegated subagents."
+ },
+ {
+  "id": 347,
+  "en": "across multiple turns. The agent retains its conversation history across calls; pass a non-empty"
+ },
+ {
+  "id": 348,
+  "en": "active, pass"
+ },
+ {
+  "id": 349,
+  "en": "active."
+ },
+ {
+  "id": 350,
+  "en": "acts as an async context manager that starts"
+ }
+]

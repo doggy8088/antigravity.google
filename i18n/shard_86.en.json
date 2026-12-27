@@ -1,0 +1,1174 @@
+[
+ {
+  "id": 1,
+  "en": "Chain multiple commands"
+ },
+ {
+  "id": 2,
+  "en": "Removed from Antigravity CLI; ask the agent to search your workspace instead."
+ },
+ {
+  "id": 3,
+  "en": "Section titled “Custom and plugin skill commands”"
+ },
+ {
+  "id": 4,
+  "en": "User, workspace, and installed plugin"
+ },
+ {
+  "id": 5,
+  "en": "automatically\nappear in the"
+ },
+ {
+  "id": 6,
+  "en": "menu as"
+ },
+ {
+  "id": 7,
+  "en": ". Plugin skills use their skill name\ndirectly ("
+ },
+ {
+  "id": 8,
+  "en": "), without a"
+ },
+ {
+  "id": 9,
+  "en": "prefix."
+ },
+ {
+  "id": 10,
+  "en": ", Antigravity directs the agent to read and\nfollow that skill’s"
+ },
+ {
+  "id": 11,
+  "en": "instructions. Skills can’t override built-in\nsystem commands or"
+ },
+ {
+  "id": 12,
+  "en": "To hide a skill from the"
+ },
+ {
+  "id": 13,
+  "en": "menu and"
+ },
+ {
+  "id": 14,
+  "en": "resolution while keeping\nit available for the agent to discover and use on its own, set"
+ },
+ {
+  "id": 15,
+  "en": "in its"
+ },
+ {
+  "id": 16,
+  "en": "frontmatter:"
+ },
+ {
+  "id": 17,
+  "en": "Section titled “Chain multiple commands”"
+ },
+ {
+  "id": 18,
+  "en": "You can combine multiple leading slash commands—including both built-in\ncommands and skills—in a single prompt by separating them with spaces or\nnewlines. Antigravity parses and activates each consecutive command in the\norder you type it, and treats everything starting at the first non-command word\nas your prompt:"
+ },
+ {
+  "id": 19,
+  "en": "Download or print a one-page cheat sheet with every built-in slash command. It\nfollows the site’s dark or light theme:"
+ },
+ {
+  "id": 20,
+  "en": "Slash commands cheat sheet"
+ },
+ {
+  "id": 21,
+  "en": "Every built-in slash command across the Antigravity App, CLI, and IDE extensions"
+ },
+ {
+  "id": 22,
+  "en": "Plan and delegate"
+ },
+ {
+  "id": 23,
+  "en": "Draft a plan before editing"
+ },
+ {
+  "id": 24,
+  "en": "Clarify requirements first"
+ },
+ {
+  "id": 25,
+  "en": "Work toward a verified goal"
+ },
+ {
+  "id": 26,
+  "en": "Deep multi-agent research"
+ },
+ {
+  "id": 27,
+  "en": "Parallel agents on a board"
+ },
+ {
+  "id": 28,
+  "en": "Multi-agent review pipeline"
+ },
+ {
+  "id": 29,
+  "en": "Run a Python workflow script"
+ },
+ {
+  "id": 30,
+  "en": "Automate a real browser"
+ },
+ {
+  "id": 31,
+  "en": "Schedule recurring tasks"
+ },
+ {
+  "id": 32,
+  "en": "Run a timer or cron job"
+ },
+ {
+  "id": 33,
+  "en": "Help and sessions"
+ },
+ {
+  "id": 34,
+  "en": "Ask a quick side question"
+ },
+ {
+  "id": 35,
+  "en": "Search workspace code"
+ },
+ {
+  "id": 36,
+  "en": "Start voice mode or dictation"
+ },
+ {
+  "id": 37,
+  "en": "Render an interactive widget"
+ },
+ {
+  "id": 38,
+  "en": "Ask Antigravity docs"
+ },
+ {
+  "id": 39,
+  "en": "Review uncommitted changes"
+ },
+ {
+  "id": 40,
+  "en": "Summarize conversation context"
+ },
+ {
+  "id": 41,
+  "en": "Inspect context window usage"
+ },
+ {
+  "id": 42,
+  "en": "Reopen a past conversation"
+ },
+ {
+  "id": 43,
+  "en": "Manage background agents"
+ },
+ {
+  "id": 44,
+  "en": "Customize and CLI"
+ },
+ {
+  "id": 45,
+  "en": "Save reusable rules or skills"
+ },
+ {
+  "id": 46,
+  "en": "Author skills and hooks"
+ },
+ {
+  "id": 47,
+  "en": "Build an interactive MCP App"
+ },
+ {
+  "id": 48,
+  "en": "Install or manage plugins"
+ },
+ {
+  "id": 49,
+  "en": "Configure CLI tool permissions"
+ },
+ {
+  "id": 50,
+  "en": "Set model reasoning effort"
+ },
+ {
+  "id": 51,
+  "en": "Customize the CLI status bar"
+ },
+ {
+  "id": 52,
+  "en": "Toggle terminal window titles"
+ },
+ {
+  "id": 53,
+  "en": "Check token and quota usage"
+ },
+ {
+  "id": 54,
+  "en": "View remaining AI credits"
+ },
+ {
+  "id": 55,
+  "en": "Read recent CLI releases"
+ },
+ {
+  "id": 56,
+  "en": "Manage your WordPress website with AI: create drafts, update WooCommerce products, improve SEO and work with supported page builders."
+ },
+ {
+  "id": 57,
+  "en": "Open AI Puffer plugin in Antigravity"
+ },
+ {
+  "id": 58,
+  "en": "Open AI Puffer in the Antigravity App"
+ },
+ {
+  "id": 59,
+  "en": "Copy CLI install command: agy plugin install ai-puffer@antigravity-plugins-partners"
+ },
+ {
+  "id": 60,
+  "en": "Copy: agy plugin install ai-puffer@antigravity-plugins-partners"
+ },
+ {
+  "id": 61,
+  "en": "AI Puffer external documentation"
+ },
+ {
+  "id": 62,
+  "en": "Bird is the communications infrastructure AI agents operate: email, SMS, and WhatsApp Business, with a delivery timestamp or the exact failure reason."
+ },
+ {
+  "id": 63,
+  "en": "Open Bird plugin in Antigravity"
+ },
+ {
+  "id": 64,
+  "en": "Open Bird in the Antigravity App"
+ },
+ {
+  "id": 65,
+  "en": "Copy CLI install command: agy plugin install bird@antigravity-plugins-partners"
+ },
+ {
+  "id": 66,
+  "en": "Copy: agy plugin install bird@antigravity-plugins-partners"
+ },
+ {
+  "id": 67,
+  "en": "Bird external documentation"
+ },
+ {
+  "id": 68,
+  "en": "Run your comethru workspace: events, tickets, guests, parties, contacts, messages, conferences, door, venues, promoters and sales reports, within your role."
+ },
+ {
+  "id": 69,
+  "en": "Open comethru plugin in Antigravity"
+ },
+ {
+  "id": 70,
+  "en": "Open comethru in the Antigravity App"
+ },
+ {
+  "id": 71,
+  "en": "Copy CLI install command: agy plugin install comethru@antigravity-plugins-partners"
+ },
+ {
+  "id": 72,
+  "en": "Copy: agy plugin install comethru@antigravity-plugins-partners"
+ },
+ {
+  "id": 73,
+  "en": "comethru external documentation"
+ },
+ {
+  "id": 74,
+  "en": "Use files, terminal and processes on your own computers from Antigravity, through Desktop Commander"
+ },
+ {
+  "id": 75,
+  "en": "s hosted remote MCP server."
+ },
+ {
+  "id": 76,
+  "en": "Open Remote Desktop Commander plugin in Antigravity"
+ },
+ {
+  "id": 77,
+  "en": "Open Remote Desktop Commander in the Antigravity App"
+ },
+ {
+  "id": 78,
+  "en": "Copy CLI install command: agy plugin install remote-desktop-commander@antigravity-plugins-partners"
+ },
+ {
+  "id": 79,
+  "en": "Copy: agy plugin install remote-desktop-commander@antigravity-plugins-partners"
+ },
+ {
+  "id": 80,
+  "en": "Remote Desktop Commander external documentation"
+ },
+ {
+  "id": 81,
+  "en": "Open Solve Intelligence (US) plugin in Antigravity"
+ },
+ {
+  "id": 82,
+  "en": "Open Solve Intelligence (US) in the Antigravity App"
+ },
+ {
+  "id": 83,
+  "en": "Copy CLI install command: agy plugin install solve-us@antigravity-plugins-partners"
+ },
+ {
+  "id": 84,
+  "en": "Copy: agy plugin install solve-us@antigravity-plugins-partners"
+ },
+ {
+  "id": 85,
+  "en": "Solve Intelligence (US) external documentation"
+ },
+ {
+  "id": 86,
+  "en": "Design pages, components, and snippets in Subframe, a visual design tool built on HTML and CSS. Find inspiration in real websites and manage your theme and tokens."
+ },
+ {
+  "id": 87,
+  "en": "Open Subframe plugin in Antigravity"
+ },
+ {
+  "id": 88,
+  "en": "Open Subframe in the Antigravity App"
+ },
+ {
+  "id": 89,
+  "en": "Copy CLI install command: agy plugin install subframe@antigravity-plugins-partners"
+ },
+ {
+  "id": 90,
+  "en": "Copy: agy plugin install subframe@antigravity-plugins-partners"
+ },
+ {
+  "id": 91,
+  "en": "Subframe external documentation"
+ },
+ {
+  "id": 92,
+  "en": "Create images and videos from your store"
+ },
+ {
+  "id": 93,
+  "en": "s products, manage your media library and read store analytics with Tolstoy."
+ },
+ {
+  "id": 94,
+  "en": "Open Tolstoy plugin in Antigravity"
+ },
+ {
+  "id": 95,
+  "en": "Open Tolstoy in the Antigravity App"
+ },
+ {
+  "id": 96,
+  "en": "Copy CLI install command: agy plugin install tolstoy@antigravity-plugins-partners"
+ },
+ {
+  "id": 97,
+  "en": "Copy: agy plugin install tolstoy@antigravity-plugins-partners"
+ },
+ {
+  "id": 98,
+  "en": "Tolstoy external documentation"
+ },
+ {
+  "id": 99,
+  "en": "Generate and edit 3D models from text or images, including texturing, segmentation, rigging and animation, for games, apps and 3D printing with the Tripo API."
+ },
+ {
+  "id": 100,
+  "en": "Open Tripo 3D plugin in Antigravity"
+ },
+ {
+  "id": 101,
+  "en": "Open Tripo 3D in the Antigravity App"
+ },
+ {
+  "id": 102,
+  "en": "Copy CLI install command: agy plugin install tripo-3d@antigravity-plugins-partners"
+ },
+ {
+  "id": 103,
+  "en": "Copy: agy plugin install tripo-3d@antigravity-plugins-partners"
+ },
+ {
+  "id": 104,
+  "en": "Tripo 3D external documentation"
+ },
+ {
+  "id": 105,
+  "en": "Create images, logos, slide decks, videos, ads, game art and documents with Wixel, the AI design studio by Wix, without leaving your editor."
+ },
+ {
+  "id": 106,
+  "en": "Open Wixel plugin in Antigravity"
+ },
+ {
+  "id": 107,
+  "en": "Open Wixel in the Antigravity App"
+ },
+ {
+  "id": 108,
+  "en": "Copy CLI install command: agy plugin install wixel@antigravity-plugins-partners"
+ },
+ {
+  "id": 109,
+  "en": "Copy: agy plugin install wixel@antigravity-plugins-partners"
+ },
+ {
+  "id": 110,
+  "en": "Wixel external documentation"
+ },
+ {
+  "id": 111,
+  "en": "Package reusable agent instructions, references, and scripts in SKILL.md bundles using progressive disclosure across App, CLI, and IDE surfaces."
+ },
+ {
+  "id": 112,
+  "en": "Boolean (default"
+ },
+ {
+  "id": 113,
+  "en": "). When set to"
+ },
+ {
+  "id": 114,
+  "en": ", hides the skill from the"
+ },
+ {
+  "id": 115,
+  "en": "slash command menu and disables"
+ },
+ {
+  "id": 116,
+  "en": "invocation while keeping the skill discoverable and usable by the agent automatically."
+ },
+ {
+  "id": 117,
+  "en": "All active user skills share a 20,000-token customization budget with custom subagents, workflows, and MCP tools (separate from the 20,000-token"
+ },
+ {
+  "id": 118,
+  "en": "). Built-in skills don’t count against this budget. Each user skill counts its name, path, and"
+ },
+ {
+  "id": 119,
+  "en": "The Antigravity App loads skills from the following locations:"
+ },
+ {
+  "id": 120,
+  "en": "Global (all workspaces; takes precedence over"
+ },
+ {
+  "id": 121,
+  "en": "Global (cross-tool Agent Skills location; all workspaces)"
+ },
+ {
+  "id": 122,
+  "en": "in each parent folder up to the repository root (including"
+ },
+ {
+  "id": 123,
+  "en": "and non-colocated"
+ },
+ {
+  "id": 124,
+  "en": "repositories)."
+ },
+ {
+  "id": 125,
+  "en": ": Available across all projects on your workstation. Skills\nin"
+ },
+ {
+  "id": 126,
+  "en": "win over skills with the same name in"
+ },
+ {
+  "id": 127,
+  "en": "Antigravity scans"
+ },
+ {
+  "id": 128,
+  "en": "one level deep, so each skill folder sits directly\ninside"
+ },
+ {
+  "id": 129,
+  "en": ". You can also organize skills in versioned directories\n("
+ },
+ {
+  "id": 130,
+  "en": "is a SemVer directory name\nsuch as"
+ },
+ {
+  "id": 131,
+  "en": "); Antigravity automatically resolves the"
+ },
+ {
+  "id": 132,
+  "en": "channel when defined or the highest SemVer version otherwise. To load skills\nfrom other directories or deeper subfolders, register them in"
+ },
+ {
+  "id": 133,
+  "en": "(global),\nwhich support leading"
+ },
+ {
+  "id": 134,
+  "en": "on Windows) home-directory expansion.\nShared repositories can also set"
+ },
+ {
+  "id": 135,
+  "en": "at the repository root (with a"
+ },
+ {
+  "id": 136,
+  "en": "placeholder) to\nload per-user skills from a repository folder. Refer to"
+ },
+ {
+  "id": 137,
+  "en": "for manifest syntax and precedence rules, or run"
+ },
+ {
+  "id": 138,
+  "en": "to load the built-in\ncustomization reference in chat."
+ },
+ {
+  "id": 139,
+  "en": "Invoked and referenced skills appear as clickable skill pills in the\nconversation. Hover over a pill to preview the skill’s name and description, or\nclick it to open its"
+ },
+ {
+  "id": 140,
+  "en": "file directly."
+ },
+ {
+  "id": 141,
+  "en": "Global (all workspaces, shared with the Antigravity App; takes precedence over"
+ },
+ {
+  "id": 142,
+  "en": "in each parent folder up to the\nrepository root (including"
+ },
+ {
+  "id": 143,
+  "en": "repositories) and\nsupports versioned skill directories ("
+ },
+ {
+  "id": 144,
+  "en": ", resolving\nthe"
+ },
+ {
+  "id": 145,
+  "en": "channel or highest SemVer version). The Antigravity CLI also loads\nskills from"
+ },
+ {
+  "id": 146,
+  "en": ", which\nthe Antigravity App doesn’t read. Antigravity scans"
+ },
+ {
+  "id": 147,
+  "en": "one level deep; to\ninclude skills from other directories or nested subfolders, add a"
+ },
+ {
+  "id": 148,
+  "en": "discovery manifest (with\nleading"
+ },
+ {
+  "id": 149,
+  "en": "expansion, or"
+ },
+ {
+  "id": 150,
+  "en": "on Windows), or configure"
+ },
+ {
+  "id": 151,
+  "en": "at the repository root for\nper-user folders in a shared repository. For details, see"
+ },
+ {
+  "id": 152,
+  "en": "Whenever you define a skill (unless it sets"
+ },
+ {
+  "id": 153,
+  "en": "), the\nCLI"
+ },
+ {
+  "id": 154,
+  "en": "automatically converts it into a slash command"
+ },
+ {
+  "id": 155,
+  "en": "inside the interactive\nTUI. For example, creating a skill named"
+ },
+ {
+  "id": 156,
+  "en": "available in the prompt box. If you add, edit, or remove\nskills while the CLI is running, run"
+ },
+ {
+  "id": 157,
+  "en": "to reload skills from\ndisk without restarting your session (the CLI prints a summary of added,\nupdated, and removed skills), or start a new conversation."
+ },
+ {
+  "id": 158,
+  "en": ": Learn about one-level scan depth, discovery manifests ("
+ },
+ {
+  "id": 159,
+  "en": "), personal repository folders, and precedence rules."
+ },
+ {
+  "id": 160,
+  "en": ": Load the built-in customization guide in chat to create or troubleshoot skills and manifests."
+ },
+ {
+  "id": 161,
+  "en": "Configure lifecycle hooks in hooks.json to run custom scripts and shell commands during agent execution for linting, checks, and logging."
+ },
+ {
+  "id": 162,
+  "en": "Timeouts and failure behavior"
+ },
+ {
+  "id": 163,
+  "en": "Section titled “Timeouts and failure behavior”"
+ },
+ {
+  "id": 164,
+  "en": "Every hook handler is bounded by its"
+ },
+ {
+  "id": 165,
+  "en": "seconds). Antigravity handles policy decisions and execution failures differently:"
+ },
+ {
+  "id": 166,
+  "en": "Policy decisions (exit"
+ },
+ {
+  "id": 167,
+  "en": ": To block a tool call in"
+ },
+ {
+  "id": 168,
+  "en": ", stop a turn in"
+ },
+ {
+  "id": 169,
+  "en": ", or keep the loop running in"
+ },
+ {
+  "id": 170,
+  "en": ", your hook must exit with code"
+ },
+ {
+  "id": 171,
+  "en": "and write a valid JSON decision to"
+ },
+ {
+  "id": 172,
+  "en": "Execution failures (fail open)"
+ },
+ {
+  "id": 173,
+  "en": ": For user and workspace"
+ },
+ {
+  "id": 174,
+  "en": "hooks across all event types (including"
+ },
+ {
+  "id": 175,
+  "en": "), execution failures are logged and ignored so the agent continues as if the hook produced no output. Execution failures include a missing or non-executable binary, a non-zero exit code, a timeout, invalid JSON output, or an unrecognized"
+ },
+ {
+  "id": 176,
+  "en": "string in"
+ },
+ {
+  "id": 177,
+  "en": "Safety gates must exit"
+ },
+ {
+  "id": 178,
+  "en": "Because user and workspace"
+ },
+ {
+  "id": 179,
+  "en": "hooks fail open on execution errors, a crashing or timed-out script does not block the tool call. If your hook enforces a safety gate, wrap it so that internal errors or missing dependencies still exit"
+ },
+ {
+  "id": 180,
+  "en": "and print"
+ },
+ {
+  "id": 181,
+  "en": ". Organization-required"
+ },
+ {
+  "id": 182,
+  "en": "hooks configured by enterprise administrators remain fail-closed."
+ },
+ {
+  "id": 183,
+  "en": "The ID of the top-level conversation. In a subagent, this is the ID of the top-level conversation it belongs to, so you can treat a conversation and all of its subagents as one unit. Equal to"
+ },
+ {
+  "id": 184,
+  "en": "in a top-level conversation. Sent by Antigravity App"
+ },
+ {
+  "id": 185,
+  "en": "Defaults to"
+ },
+ {
+  "id": 186,
+  "en": "when omitted (for example,"
+ },
+ {
+  "id": 187,
+  "en": "or a payload setting only"
+ },
+ {
+  "id": 188,
+  "en": "). Controls how the tool call is gated:"
+ },
+ {
+  "id": 189,
+  "en": ": Allows the tool call to proceed, delegating to remaining hooks and normal permission checks."
+ },
+ {
+  "id": 190,
+  "en": "The text output of the tool call, or empty for tools that return no text. If an earlier"
+ },
+ {
+  "id": 191,
+  "en": "hook replaced the output, this is the replaced text. Sent by Antigravity App"
+ },
+ {
+  "id": 192,
+  "en": ": Return an empty JSON object"
+ },
+ {
+  "id": 193,
+  "en": "to leave the tool output unchanged."
+ },
+ {
+  "id": 194,
+  "en": "Replaces the tool output before the agent sees it, for example to redact a secret. Set it to"
+ },
+ {
+  "id": 195,
+  "en": "to remove the output entirely. If several"
+ },
+ {
+  "id": 196,
+  "en": "hooks match the same tool call, each one receives the current output and the last hook that sets this field wins. Supported in Antigravity App"
+ },
+ {
+  "id": 197,
+  "en": "to keep the output as is, or replace it:"
+ },
+ {
+  "id": 198,
+  "en": "Download or print a one-page Vim editor mode card. It follows the site’s dark\nor light theme:"
+ },
+ {
+  "id": 199,
+  "en": "Antigravity CLI Vim mode cheat sheet"
+ },
+ {
+  "id": 200,
+  "en": "Modal navigation, operators, text objects, and prompt submission keys"
+ },
+ {
+  "id": 201,
+  "en": "Modes and submit"
+ },
+ {
+  "id": 202,
+  "en": "Modal"
+ },
+ {
+  "id": 203,
+  "en": "Return to NORMAL mode"
+ },
+ {
+  "id": 204,
+  "en": "Insert before / after cursor"
+ },
+ {
+  "id": 205,
+  "en": "Insert at line start / end"
+ },
+ {
+  "id": 206,
+  "en": "Open line below / above"
+ },
+ {
+  "id": 207,
+  "en": "Character / line visual select"
+ },
+ {
+  "id": 208,
+  "en": "Start slash or shell command"
+ },
+ {
+  "id": 209,
+  "en": "Submit in NORMAL mode"
+ },
+ {
+  "id": 210,
+  "en": "Submit in NORMAL / INSERT"
+ },
+ {
+  "id": 211,
+  "en": "Submit in NORMAL / VISUAL"
+ },
+ {
+  "id": 212,
+  "en": "Open shortcuts overlay"
+ },
+ {
+  "id": 213,
+  "en": "Cursor motions"
+ },
+ {
+  "id": 214,
+  "en": "Left, down, up, right"
+ },
+ {
+  "id": 215,
+  "en": "Start / end of line"
+ },
+ {
+  "id": 216,
+  "en": "First non-blank on line"
+ },
+ {
+  "id": 217,
+  "en": "Next, previous, end of word"
+ },
+ {
+  "id": 218,
+  "en": "Same for whitespace chunks"
+ },
+ {
+  "id": 219,
+  "en": "Start / end of prompt"
+ },
+ {
+  "id": 220,
+  "en": "Jump onto next / prior char"
+ },
+ {
+  "id": 221,
+  "en": "Stop before next / prior char"
+ },
+ {
+  "id": 222,
+  "en": "Repeat last find forward / back"
+ },
+ {
+  "id": 223,
+  "en": "Repeat motion or edit n times"
+ },
+ {
+  "id": 224,
+  "en": "Edits and text objects"
+ },
+ {
+  "id": 225,
+  "en": "Operators"
+ },
+ {
+  "id": 226,
+  "en": "Delete motion / whole line"
+ },
+ {
+  "id": 227,
+  "en": "Change motion / whole line"
+ },
+ {
+  "id": 228,
+  "en": "Yank motion / whole line"
+ },
+ {
+  "id": 229,
+  "en": "Delete / replace character"
+ },
+ {
+  "id": 230,
+  "en": "Delete / change to line end"
+ },
+ {
+  "id": 231,
+  "en": "Paste after / before cursor"
+ },
+ {
+  "id": 232,
+  "en": "Undo / redo in NORMAL mode"
+ },
+ {
+  "id": 233,
+  "en": "Inside / around word"
+ },
+ {
+  "id": 234,
+  "en": "Inside double / single quotes"
+ },
+ {
+  "id": 235,
+  "en": "Inside parens, brackets, braces"
+ },
+ {
+  "id": 236,
+  "en": "Toggle / lower / upper (VISUAL)"
+ },
+ {
+  "id": 237,
+  "en": "Control agent tool access with Deny, Ask, and Allow policy rules across local workspaces, CLI sessions, and Remote Agents in Antigravity."
+ },
+ {
+  "id": 238,
+  "en": "Plugin permissions and trusted CLIs"
+ },
+ {
+  "id": 239,
+  "en": "Workspace, temp dirs, safe VCS repos, and non-replacing additions"
+ },
+ {
+  "id": 240,
+  "en": "): Commands also run inside the terminal sandbox by default. When a command needs to run outside the sandbox, Antigravity automatically evaluates it so safe, reversible commands run without prompting, while risky or irreversible commands still ask for your approval. For file edits outside your project,"
+ },
+ {
+  "id": 241,
+  "en": "also automatically approves safe edits inside other version-controlled repositories and non-replacing additions (creating new files, appending, or pure insertions that don’t delete or replace existing content) on safe, non-hidden, non-system paths; overwriting non-VCS files or modifying hidden, system, or configuration paths (such as"
+ },
+ {
+  "id": 242,
+  "en": ") still prompts for approval."
+ },
+ {
+  "id": 243,
+  "en": "Picking a preset from the message box applies to the"
+ },
+ {
+  "id": 244,
+  "en": "(or the next conversation started from the home screen) without changing your global or project default. The picker marks your configured default with"
+ },
+ {
+  "id": 245,
+  "en": "and switches its header to"
+ },
+ {
+  "id": 246,
+  "en": "This Conversation"
+ },
+ {
+  "id": 247,
+  "en": "while overridden. To return the conversation to your configured default, select the preset marked"
+ },
+ {
+  "id": 248,
+  "en": "), non-literal command names, network or file descriptor redirections, developer-tool flags that execute subcommands (such as"
+ },
+ {
+  "id": 249,
+  "en": "), and commands on POSIX shells that set or export execution-hijacking environment variables (such as"
+ },
+ {
+  "id": 250,
+  "en": ") directly or through wrappers such as"
+ },
+ {
+  "id": 251,
+  "en": ". All commands executed in Windows shells ("
+ },
+ {
+  "id": 252,
+  "en": "chains, quoted literals, benign environment variable assignments, plain"
+ },
+ {
+  "id": 253,
+  "en": ", whose inner command is evaluated on its own unless it sets an execution-hijacking variable). For example, with"
+ },
+ {
+  "id": 254,
+  "en": "Section titled “Plugin permissions and trusted CLIs”"
+ },
+ {
+  "id": 255,
+  "en": "Antigravity scopes plugin permissions to avoid unnecessary prompts while isolating plugin credentials:"
+ },
+ {
+  "id": 256,
+  "en": "Marketplace plugin upgrades"
+ },
+ {
+  "id": 257,
+  "en": ": Upgrading an installed Marketplace plugin only re-prompts for setup or permission review if the updated version adds or modifies"
+ },
+ {
+  "id": 258,
+  "en": ", declares additional MCP server environment variables, or changes declared sidecar permissions (arguments, argument types or defaults, workspaces, or access grants)."
+ },
+ {
+  "id": 259,
+  "en": "Pinned trusted CLIs for personal Google Accounts"
+ },
+ {
+  "id": 260,
+  "en": ": On macOS, Linux, and Windows ("
+ },
+ {
+  "id": 261,
+  "en": ") with the terminal sandbox enabled, authenticated plugins—including Google Workspace plugins—run their pinned, digest-verified CLIs as"
+ },
+ {
+  "id": 262,
+  "en": "trusted CLIs"
+ },
+ {
+  "id": 263,
+  "en": ". Each trusted CLI runs in its own isolated sandbox with access only to that plugin’s credentials, while the main terminal sandbox is denied direct access to those credentials and provider domains. If a pinned binary is missing or fails its digest check, Antigravity withholds its credentials and hosts. Granular permission rules control the operations these trusted CLIs perform."
+ },
+ {
+  "id": 264,
+  "en": ": Reading and writing files inside your active project directory is allowed without prompting. Non-workspace files require approval, except under"
+ },
+ {
+  "id": 265,
+  "en": ", which also approves safe edits in other version-controlled repositories and non-replacing additions on safe, non-hidden, non-system paths."
+ },
+ {
+  "id": 266,
+  "en": "On POSIX shells, prefix allow rules require a full-line exact match whenever a\ncommand sets or exports execution-hijacking environment variables (such as"
+ },
+ {
+  "id": 267,
+  "en": ") directly or\nthrough wrappers such as"
+ },
+ {
+  "id": 268,
+  "en": ", while benign variable assignments continue to\nprefix-match normally."
+ },
+ {
+  "id": 269,
+  "en": "), automatically approves safe outside-workspace edits inside other version-controlled repositories and non-replacing additions (creating new files, appending, or pure insertions) on safe, non-hidden, non-system paths (overwriting non-VCS files, touching hidden or protected paths such as"
+ },
+ {
+  "id": 270,
+  "en": ", accessing other projects’ conversations, or triggering organization review policies still asks for approval), and runs terminal commands inside the"
+ },
+ {
+  "id": 271,
+  "en": "Delegate parallel builds, research sweeps, and multi-file edits to concurrent background subagents with isolated context and workspaces."
+ },
+ {
+  "id": 272,
+  "en": ": To steer a running or idle local subagent directly without going through the parent agent, select it in the conversation or in the"
+ },
+ {
+  "id": 273,
+  "en": "list in the Overview panel to open its conversation (in the side panel or full view), then type in its message box. Sending a message to an idle subagent wakes it up with its prior context while preserving its invoked configuration. Killed subagents and subagents in remote conversations can’t be messaged. Refer to"
+ },
+ {
+  "id": 274,
+  "en": ": Invoked automatically when the main agent delegates an image generation or editing request from a brief; checks each result against the brief (up to three attempts per image), saves generated images directly into the conversation’s artifact directory, and replies with the final file paths."
+ },
+ {
+  "id": 275,
+  "en": "one level deep, loading"
+ },
+ {
+  "id": 276,
+  "en": "without descending into deeper folders. To register custom agents stored outside"
+ },
+ {
+  "id": 277,
+  "en": "or nested deeper in subdirectories, add a"
+ },
+ {
+  "id": 278,
+  "en": "(global) discovery manifest. Shared repositories can also configure"
+ },
+ {
+  "id": 279,
+  "en": "at the repository root to load per-user customizations from a repository folder. Refer to"
+ },
+ {
+  "id": 280,
+  "en": "for manifest syntax and precedence rules."
+ },
+ {
+  "id": 281,
+  "en": ", omits the default system prompt sections and default tools (including the default tool set when"
+ },
+ {
+  "id": 282,
+  "en": "is omitted and the auto-provisioned"
+ },
+ {
+  "id": 283,
+  "en": "tool for subagents) so only your Markdown body and explicit"
+ },
+ {
+  "id": 284,
+  "en": "list apply. Include"
+ },
+ {
+  "id": 285,
+  "en": "if the subagent needs to reply to its parent."
+ },
+ {
+  "id": 286,
+  "en": "Paths to customizations this agent depends on. Relative paths (for example,"
+ },
+ {
+  "id": 287,
+  "en": ") resolve from the directory containing the agent"
+ },
+ {
+  "id": 288,
+  "en": "file; paths starting with"
+ },
+ {
+  "id": 289,
+  "en": "resolve from the repository root (or the workspace folder if it isn’t in a repository), and paths starting with"
+ },
+ {
+  "id": 290,
+  "en": "are absolute paths."
+ },
+ {
+  "id": 291,
+  "en": "). By default, Antigravity appends its standard system prompt sections after your custom sections; set"
+ },
+ {
+  "id": 292,
+  "en": "in frontmatter to omit them."
+ },
+ {
+  "id": 293,
+  "en": "(global) to load agents stored outside"
+ }
+]

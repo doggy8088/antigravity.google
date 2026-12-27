@@ -1,0 +1,1184 @@
+[
+ {
+  "path": "/docs/learn/build-cozy-main-street/",
+  "type": "新增",
+  "title": "打造並代管您自己的可分享主街道 | Google Antigravity 文件",
+  "new_strings": 292
+ },
+ {
+  "path": "/blog/holiday-virtual-fireplace-with-antigravity-apps/",
+  "type": "新增",
+  "title": "用 Antigravity Apps 打造節日虛擬壁爐 | Google Antigravity 部落格",
+  "new_strings": 54
+ },
+ {
+  "path": "/docs/changelog/",
+  "type": "更新",
+  "title": "更新日誌｜Google Antigravity 文件",
+  "new_strings": 265
+ },
+ {
+  "path": "/docs/gemini-api/",
+  "type": "更新",
+  "title": "依用量付費（Gemini API）| Google Antigravity 文件",
+  "new_strings": 155
+ },
+ {
+  "path": "/docs/plans/",
+  "type": "更新",
+  "title": "方案與 AI 點數 | Google Antigravity 文件",
+  "new_strings": 144
+ },
+ {
+  "path": "/docs/permissions/",
+  "type": "更新",
+  "title": "權限 | Google Antigravity 文件",
+  "new_strings": 141
+ },
+ {
+  "path": "/docs/features/",
+  "type": "更新",
+  "title": "功能概覽 | Google Antigravity 文件",
+  "new_strings": 98
+ },
+ {
+  "path": "/docs/browser/",
+  "type": "更新",
+  "title": "瀏覽器使用 | Google Antigravity 文件",
+  "new_strings": 87
+ },
+ {
+  "path": "/docs/business/",
+  "type": "更新",
+  "title": "商務總覽 | Google Antigravity 文件",
+  "new_strings": 83
+ },
+ {
+  "path": "/docs/artifacts/",
+  "type": "更新",
+  "title": "產出物 | Google Antigravity 文件",
+  "new_strings": 75
+ },
+ {
+  "path": "/docs/settings/",
+  "type": "更新",
+  "title": "設定 | Google Antigravity 文件",
+  "new_strings": 70
+ },
+ {
+  "path": "/docs/cli/using/",
+  "type": "更新",
+  "title": "CLI 設定與快速提示 - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 64
+ },
+ {
+  "path": "/docs/overview/",
+  "type": "更新",
+  "title": "選擇您的 Antigravity｜Google Antigravity 文件",
+  "new_strings": 61
+ },
+ {
+  "path": "/docs/cli/commands/credits/",
+  "type": "更新",
+  "title": "AI 點數指令 (/credits) - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 60
+ },
+ {
+  "path": "/docs/cli/commands/title/",
+  "type": "更新",
+  "title": "視窗標題指令（/title）- Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 49
+ },
+ {
+  "path": "/docs/faq/",
+  "type": "更新",
+  "title": "常見問題 | Google Antigravity 文件",
+  "new_strings": 48
+ },
+ {
+  "path": "/docs/cli/reference/",
+  "type": "更新",
+  "title": "CLI 指令 - Antigravity CLI｜Google Antigravity 文件",
+  "new_strings": 46
+ },
+ {
+  "path": "/docs/commands/automation/",
+  "type": "更新",
+  "title": "自動化指令（/automation）| Google Antigravity 文件",
+  "new_strings": 45
+ },
+ {
+  "path": "/docs/implementation-plan/",
+  "type": "更新",
+  "title": "實作計畫 | Google Antigravity 文件",
+  "new_strings": 43
+ },
+ {
+  "path": "/docs/models/",
+  "type": "更新",
+  "title": "選擇模型｜Google Antigravity 文件",
+  "new_strings": 39
+ },
+ {
+  "path": "/docs/cli/headless/",
+  "type": "更新",
+  "title": "無頭模式 - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 38
+ },
+ {
+  "path": "/docs/cheatsheet/",
+  "type": "更新",
+  "title": "指令與鍵盤快捷鍵速查表 | Google Antigravity 文件",
+  "new_strings": 38
+ },
+ {
+  "path": "/docs/sandbox/",
+  "type": "更新",
+  "title": "終端機沙箱 | Google Antigravity 文件",
+  "new_strings": 37
+ },
+ {
+  "path": "/docs/hooks/",
+  "type": "更新",
+  "title": "掛鉤 | Google Antigravity 文件",
+  "new_strings": 37
+ },
+ {
+  "path": "/docs/migration/claude-code/",
+  "type": "更新",
+  "title": "從 Claude Code 遷移 | Google Antigravity 文件",
+  "new_strings": 36
+ },
+ {
+  "path": "/docs/learn/",
+  "type": "更新",
+  "title": "學習總覽 | Google Antigravity 文件",
+  "new_strings": 36
+ },
+ {
+  "path": "/docs/learn/knowledge-work/",
+  "type": "更新",
+  "title": "Knowledge Work 入門指南 | Google Antigravity 文件",
+  "new_strings": 34
+ },
+ {
+  "path": "/docs/ide/extensions/",
+  "type": "更新",
+  "title": "IDE 擴充功能 | Google Antigravity 文件",
+  "new_strings": 34
+ },
+ {
+  "path": "/docs/commands/browser/",
+  "type": "更新",
+  "title": "瀏覽器指令（/browser）｜Google Antigravity 文件",
+  "new_strings": 34
+ },
+ {
+  "path": "/docs/remote-agents/",
+  "type": "更新",
+  "title": "遠端代理 | Google Antigravity 文件",
+  "new_strings": 32
+ },
+ {
+  "path": "/docs/remote-control/",
+  "type": "更新",
+  "title": "遠端控制 | Google Antigravity 文件",
+  "new_strings": 31
+ },
+ {
+  "path": "/docs/mcp-apps/",
+  "type": "更新",
+  "title": "MCP Apps | Google Antigravity 文件",
+  "new_strings": 31
+ },
+ {
+  "path": "/docs/commands/goal/",
+  "type": "更新",
+  "title": "目標指令（/goal）| Google Antigravity 文件",
+  "new_strings": 31
+ },
+ {
+  "path": "/docs/troubleshooting/",
+  "type": "更新",
+  "title": "App 疑難排解 | Google Antigravity 文件",
+  "new_strings": 30
+ },
+ {
+  "path": "/docs/marketplace/",
+  "type": "更新",
+  "title": "市集 | Google Antigravity 文件",
+  "new_strings": 30
+ },
+ {
+  "path": "/docs/getting-started/",
+  "type": "更新",
+  "title": "開始使用 | Google Antigravity 文件",
+  "new_strings": 30
+ },
+ {
+  "path": "/docs/cli/modes/",
+  "type": "更新",
+  "title": "選擇執行模式 - Antigravity CLI｜Google Antigravity 文件",
+  "new_strings": 30
+ },
+ {
+  "path": "/docs/build-plugins/",
+  "type": "更新",
+  "title": "建置外掛 | Google Antigravity 文件",
+  "new_strings": 30
+ },
+ {
+  "path": "/docs/themes/",
+  "type": "更新",
+  "title": "自訂主題 | Google Antigravity 文件",
+  "new_strings": 29
+ },
+ {
+  "path": "/docs/swarm/",
+  "type": "更新",
+  "title": "群體（/swarm）| Google Antigravity 文件",
+  "new_strings": 29
+ },
+ {
+  "path": "/docs/side-panel/",
+  "type": "更新",
+  "title": "App 面板與分割檢視 | Google Antigravity 文件",
+  "new_strings": 29
+ },
+ {
+  "path": "/docs/learn/verification-and-guardrails/",
+  "type": "更新",
+  "title": "驗證與防護機制 | Google Antigravity 文件",
+  "new_strings": 29
+ },
+ {
+  "path": "/docs/learn/build-interactive-quarterly-review/",
+  "type": "更新",
+  "title": "建置互動式季度回顧中心 | Google Antigravity 文件",
+  "new_strings": 29
+ },
+ {
+  "path": "/docs/commands/schedule/",
+  "type": "更新",
+  "title": "排程指令（/schedule）| Google Antigravity 文件",
+  "new_strings": 29
+ },
+ {
+  "path": "/docs/cli/vim-editor-mode/",
+  "type": "更新",
+  "title": "Vim 編輯器模式 - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 29
+ },
+ {
+  "path": "/docs/business/authentication/",
+  "type": "更新",
+  "title": "企業驗證 | Google Antigravity 文件",
+  "new_strings": 29
+ },
+ {
+  "path": "/docs/voice-mode/",
+  "type": "更新",
+  "title": "語音模式 | Google Antigravity 文件",
+  "new_strings": 28
+ },
+ {
+  "path": "/docs/mobile/workflows/",
+  "type": "更新",
+  "title": "行動工作流程與 UI - Antigravity Mobile | Google Antigravity 文件",
+  "new_strings": 28
+ },
+ {
+  "path": "/docs/mobile/overview/",
+  "type": "更新",
+  "title": "Antigravity Mobile 總覽 | Google Antigravity 文件",
+  "new_strings": 28
+ },
+ {
+  "path": "/docs/learn/permissions-and-unattended-runs/",
+  "type": "更新",
+  "title": "權限與無人值守執行 | Google Antigravity 文件",
+  "new_strings": 28
+ },
+ {
+  "path": "/docs/learn/draft-a-launch-brief/",
+  "type": "更新",
+  "title": "從雜亂檔案草擬上市簡報 | Google Antigravity 文件",
+  "new_strings": 28
+ },
+ {
+  "path": "/docs/ide/agent-side-panel/",
+  "type": "更新",
+  "title": "編輯器代理側邊面板 | Google Antigravity 文件",
+  "new_strings": 28
+ },
+ {
+  "path": "/docs/cli/statusline/",
+  "type": "更新",
+  "title": "狀態列自訂 - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 28
+ },
+ {
+  "path": "/docs/cli/gcli-migration/",
+  "type": "更新",
+  "title": "從 Gemini CLI 遷移 - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 28
+ },
+ {
+  "path": "/docs/business/gemini-admin-console/",
+  "type": "更新",
+  "title": "Gemini Admin Console | Google Antigravity 文件",
+  "new_strings": 28
+ },
+ {
+  "path": "/docs/build-mcp-servers/",
+  "type": "更新",
+  "title": "建置 MCP 伺服器 | Google Antigravity 文件",
+  "new_strings": 28
+ },
+ {
+  "path": "/docs/apps/",
+  "type": "更新",
+  "title": "部署並託管 App | Google Antigravity 文件",
+  "new_strings": 28
+ },
+ {
+  "path": "/docs/subagents/",
+  "type": "更新",
+  "title": "自訂子代理｜Google Antigravity 文件",
+  "new_strings": 27
+ },
+ {
+  "path": "/docs/search/",
+  "type": "更新",
+  "title": "搜尋與指令面板 | Google Antigravity 文件",
+  "new_strings": 27
+ },
+ {
+  "path": "/docs/plan/",
+  "type": "更新",
+  "title": "計畫（/plan）| Google Antigravity 文件",
+  "new_strings": 27
+ },
+ {
+  "path": "/docs/learn/working-remotely/",
+  "type": "更新",
+  "title": "遠端工作 | Google Antigravity 文件",
+  "new_strings": 27
+ },
+ {
+  "path": "/docs/learn/extending-antigravity/",
+  "type": "更新",
+  "title": "擴充 Antigravity | Google Antigravity 文件",
+  "new_strings": 27
+ },
+ {
+  "path": "/docs/learn/context-and-tokens/",
+  "type": "更新",
+  "title": "情境視窗與權杖 | Google Antigravity 文件",
+  "new_strings": 27
+ },
+ {
+  "path": "/docs/commands/btw/",
+  "type": "更新",
+  "title": "側邊問題指令 (/btw) | Google Antigravity 文件",
+  "new_strings": 27
+ },
+ {
+  "path": "/docs/cli/agent-view/",
+  "type": "更新",
+  "title": "Agent View - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 27
+ },
+ {
+  "path": "/docs/at-mentions/",
+  "type": "更新",
+  "title": "提及與引用 | Google Antigravity 文件",
+  "new_strings": 27
+ },
+ {
+  "path": "/docs/workspace/",
+  "type": "更新",
+  "title": "Google Workspace 帳戶 | Google Antigravity 文件",
+  "new_strings": 26
+ },
+ {
+  "path": "/docs/teams/",
+  "type": "更新",
+  "title": "Gemini Team 方案 | Google Antigravity 文件",
+  "new_strings": 26
+ },
+ {
+  "path": "/docs/mobile/getting-started/",
+  "type": "更新",
+  "title": "開始使用 Antigravity Mobile | Google Antigravity 文件",
+  "new_strings": 26
+ },
+ {
+  "path": "/docs/migration/workflows-to-skills/",
+  "type": "更新",
+  "title": "工作流程轉技能遷移 | Google Antigravity 文件",
+  "new_strings": 26
+ },
+ {
+  "path": "/docs/install/",
+  "type": "更新",
+  "title": "驗證 | Google Antigravity 文件",
+  "new_strings": 26
+ },
+ {
+  "path": "/docs/firebase-studio-migration/",
+  "type": "更新",
+  "title": "Firebase Studio 移轉 | Google Antigravity 文件",
+  "new_strings": 26
+ },
+ {
+  "path": "/docs/commands/compact/",
+  "type": "更新",
+  "title": "壓縮指令 (/compact) | Google Antigravity 文件",
+  "new_strings": 26
+ },
+ {
+  "path": "/docs/cli/hub/",
+  "type": "更新",
+  "title": "Web UI（--hub）- Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 26
+ },
+ {
+  "path": "/docs/ssh/",
+  "type": "更新",
+  "title": "透過 SSH 連線 | Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/sidecars/",
+  "type": "更新",
+  "title": "Sidecar | Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/sdk/overview/",
+  "type": "更新",
+  "title": "Antigravity SDK 總覽 | Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/projects/",
+  "type": "更新",
+  "title": "專案 | Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/migration/cursor/",
+  "type": "更新",
+  "title": "從 Cursor 遷移 | Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/migration/codex/",
+  "type": "更新",
+  "title": "從 Codex 遷移 | Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/learn/build-live-bouncing-ball-odds-game/",
+  "type": "更新",
+  "title": "建置即時彈跳球賠率遊戲 | Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/learn/build-3d-browser-world/",
+  "type": "更新",
+  "title": "建置可遊玩的 3D 瀏覽器世界 | Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/ide/workflows/",
+  "type": "更新",
+  "title": "工作流程 | Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/ide/extensions/vscode/",
+  "type": "更新",
+  "title": "Visual Studio Code - IDE 擴充功能 | Google Antigravity Docs",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/enterprise/",
+  "type": "更新",
+  "title": "Gemini Enterprise 方案 | Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/commands/grill-me/",
+  "type": "更新",
+  "title": "Grill me 指令 (/grill-me) | Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/cli/troubleshooting/",
+  "type": "更新",
+  "title": "CLI 疑難排解 - Antigravity CLI｜Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/business/security/",
+  "type": "更新",
+  "title": "Google Cloud 主控台 | Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/business/models/",
+  "type": "更新",
+  "title": "模型與混合執行 | Google Antigravity 文件",
+  "new_strings": 25
+ },
+ {
+  "path": "/docs/workspace-trust/",
+  "type": "更新",
+  "title": "Workspace 信任 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/walkthrough/",
+  "type": "更新",
+  "title": "導覽 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/teamwork/",
+  "type": "更新",
+  "title": "Teamwork 代理團隊（/teamwork）| Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/slash-commands/",
+  "type": "更新",
+  "title": "斜線指令總覽 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/skills/",
+  "type": "更新",
+  "title": "代理技能 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/workflows/",
+  "type": "更新",
+  "title": "工作流程 - Antigravity SDK | Google Antigravity Docs",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/tools/",
+  "type": "更新",
+  "title": "工具與技能 - Antigravity SDK | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/subagents/",
+  "type": "更新",
+  "title": "子代理 - Antigravity SDK | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/structured-output/",
+  "type": "更新",
+  "title": "結構化輸出 - Antigravity SDK | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/streaming/",
+  "type": "更新",
+  "title": "串流與多模態 - Antigravity SDK | Google Antigravity Docs",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/sessions/",
+  "type": "更新",
+  "title": "工作階段與內容 - Antigravity SDK | Google Antigravity Docs",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/reference/",
+  "type": "更新",
+  "title": "API 參考資料 - Antigravity SDK | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/quickstart/",
+  "type": "更新",
+  "title": "快速入門 - Antigravity SDK | Google Antigravity Docs",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/policies/",
+  "type": "更新",
+  "title": "政策與沙箱機制 - Antigravity SDK | Google Antigravity Docs",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/personas/",
+  "type": "更新",
+  "title": "角色與指示 - Antigravity SDK | Google Antigravity Docs",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/observability/",
+  "type": "更新",
+  "title": "可觀察性、評估與錯誤 - Antigravity SDK | Google Antigravity Docs",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/models/",
+  "type": "更新",
+  "title": "模型與設定 - Antigravity SDK | Google Antigravity Docs",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/mcp/",
+  "type": "更新",
+  "title": "MCP - Antigravity SDK | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/local-models/",
+  "type": "更新",
+  "title": "本機模型 - Antigravity SDK | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/lifecycle/",
+  "type": "更新",
+  "title": "生命週期掛鉤與觸發器 - Antigravity SDK | Google Antigravity Docs",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/examples/",
+  "type": "更新",
+  "title": "範例 - Antigravity SDK | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/sdk/authentication/",
+  "type": "更新",
+  "title": "驗證 - Antigravity SDK | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/screenshots/",
+  "type": "更新",
+  "title": "螢幕截圖 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/rules/",
+  "type": "更新",
+  "title": "規則 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/review-changes/",
+  "type": "更新",
+  "title": "審查變更 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/plugins/",
+  "type": "更新",
+  "title": "外掛程式 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/migration/jules/",
+  "type": "更新",
+  "title": "從 Jules 遷移 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/mcp/",
+  "type": "更新",
+  "title": "MCP | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/learn/prompting/",
+  "type": "更新",
+  "title": "提示與指示 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/learn/how-agents-work/",
+  "type": "更新",
+  "title": "AI 代理如何運作 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/learn/choosing-an-agent-pattern/",
+  "type": "更新",
+  "title": "選擇代理模式 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/learn/choosing-a-surface/",
+  "type": "更新",
+  "title": "選擇介面 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/learn/build-3d-pop-out-poster-studio/",
+  "type": "更新",
+  "title": "建立 3D 立體彈出海報工作室 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/jupyter-notebooks/",
+  "type": "更新",
+  "title": "Jupyter 筆記本 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/ide/tab/",
+  "type": "更新",
+  "title": "Tab | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/ide/review-changes-editor/",
+  "type": "更新",
+  "title": "在編輯器中檢視變更 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/ide/extensions/zed/",
+  "type": "更新",
+  "title": "Zed - IDE 擴充功能 | Google Antigravity Docs",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/ide/extensions/xcode/",
+  "type": "更新",
+  "title": "Xcode - IDE 擴充功能 | Google Antigravity Docs",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/ide/extensions/visual-studio/",
+  "type": "更新",
+  "title": "Visual Studio - IDE 擴充功能 | Google Antigravity Docs",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/ide/extensions/jetbrains/",
+  "type": "更新",
+  "title": "IntelliJ 式 IDE - IDE 擴充功能 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/ide/extensions/eclipse/",
+  "type": "更新",
+  "title": "Eclipse - IDE 擴充功能 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/ide/extensions/android-studio/",
+  "type": "更新",
+  "title": "Android Studio - IDE 擴充功能 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/ide/extensions/acp/",
+  "type": "更新",
+  "title": "Agent Client Protocol (ACP) - IDE 擴充功能 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/fork/",
+  "type": "更新",
+  "title": "分叉對話 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/dynamic-workflows/",
+  "type": "更新",
+  "title": "動態工作流程 (/run-workflow) | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/customization-discovery/",
+  "type": "更新",
+  "title": "自訂項目探索 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/commands/mcp-app-development/",
+  "type": "更新",
+  "title": "MCP Apps 開發指令 (/mcp-app-development) | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/commands/learn/",
+  "type": "更新",
+  "title": "Learn 指令（/learn）| Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/commands/generative-ui/",
+  "type": "更新",
+  "title": "Generative UI 指令 (/generative_ui) | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/commands/antigravity-guide/",
+  "type": "更新",
+  "title": "Antigravity 指南指令（/antigravity-guide）| Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/commands/agy-customizations/",
+  "type": "更新",
+  "title": "自訂指令（/agy-customizations）| Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/cli/prompting/",
+  "type": "更新",
+  "title": "提示與互動 — Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/cli/conversations/",
+  "type": "更新",
+  "title": "管理對話 - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/cli/commands/voice/",
+  "type": "更新",
+  "title": "語音模式與聽寫 (/voice) - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/cli/commands/usage/",
+  "type": "更新",
+  "title": "模型配額 (/usage) - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/cli/commands/statusline/",
+  "type": "更新",
+  "title": "狀態列指令 (/statusline) - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/cli/commands/resume/",
+  "type": "更新",
+  "title": "恢復指令（/resume）— Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/cli/commands/permissions/",
+  "type": "更新",
+  "title": "權限指令（/permissions）— Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/cli/commands/effort/",
+  "type": "更新",
+  "title": "Effort 指令（/effort） - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/cli/commands/diff/",
+  "type": "更新",
+  "title": "差異指令（/diff） - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/cli/commands/context/",
+  "type": "更新",
+  "title": "情境指令（/context） - Antigravity CLI｜Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/cli/commands/changelog/",
+  "type": "更新",
+  "title": "更新日誌指令（/changelog） - Antigravity CLI｜Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/cli/commands/agents/",
+  "type": "更新",
+  "title": "代理指令 (/agents) - Antigravity CLI | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/cli/best-practices/",
+  "type": "更新",
+  "title": "CLI 最佳實務 - Antigravity CLI｜Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/business/troubleshooting/",
+  "type": "更新",
+  "title": "商務疑難排解 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/business/networking/",
+  "type": "更新",
+  "title": "網路與端點 | Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/build-with-google/",
+  "type": "更新",
+  "title": "與 Google 攜手建置｜Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/docs/boost/",
+  "type": "更新",
+  "title": "提升深度推理（/boost）｜Google Antigravity 文件",
+  "new_strings": 24
+ },
+ {
+  "path": "/blog/accelerating-simulation-engines-with-gemini/",
+  "type": "更新",
+  "title": "加速科學'的模擬引擎（以 Gemini 4 加速） | Google Antigravity 部落格",
+  "new_strings": 11
+ },
+ {
+  "path": "/press/",
+  "type": "更新",
+  "title": "Google Antigravity - 媒體素材",
+  "new_strings": 3
+ },
+ {
+  "path": "/use-cases/specialized-engineering/",
+  "type": "更新",
+  "title": "Google Antigravity - 使用案例：專門工程與複雜基礎架構",
+  "new_strings": 2
+ },
+ {
+  "path": "/download/",
+  "type": "更新",
+  "title": "下載適用於 macOS、Windows、Linux、Android、iOS 的 Google Antigravity & IDE",
+  "new_strings": 2
+ },
+ {
+  "path": "/blog/",
+  "type": "更新",
+  "title": "Google Antigravity - 部落格",
+  "new_strings": 2
+ },
+ {
+  "path": "/blog/visualizing-with-the-help-of-antigravity/",
+  "type": "更新",
+  "title": "在 Antigravity 協助下進行視覺化 | Google Antigravity 部落格",
+  "new_strings": 2
+ },
+ {
+  "path": "/blog/nano-banana-3/",
+  "type": "更新",
+  "title": "Google Antigravity 中的 Nano Banana 3 | Google Antigravity 部落格",
+  "new_strings": 2
+ },
+ {
+  "path": "/blog/modernizing-40-year-old-scientific-code-with-gemini-4-argon/",
+  "type": "更新",
+  "title": "使用 Gemini 4 Argon 將 40 年歷史的科學程式碼現代化 | Google Antigravity 部落格",
+  "new_strings": 2
+ },
+ {
+  "path": "/blog/leveling-up-game-development-for-a-good-cause/",
+  "type": "更新",
+  "title": "為公益提升遊戲開發水準 | Google Antigravity 部落格",
+  "new_strings": 2
+ },
+ {
+  "path": "/blog/google-antigravity-for-enterprises/",
+  "type": "更新",
+  "title": "Gemini 企業版中的 Google Antigravity | Google Antigravity 部落格",
+  "new_strings": 2
+ },
+ {
+  "path": "/blog/google-antigravity-built-an-os/",
+  "type": "更新",
+  "title": "Google Antigravity 建構了一個作業系統（以及更多） | Google Antigravity 部落格",
+  "new_strings": 2
+ },
+ {
+  "path": "/blog/gemini-4-argon-trillion-edge-graphs-and-tpu-kernels/",
+  "type": "更新",
+  "title": "Gemini 4 Argon 如何提升 Antigravity 上的代理：兆級邊緣圖形與自訂 TPU 核心 | Google Antigravity 部落格",
+  "new_strings": 2
+ },
+ {
+  "path": "/blog/custom-agents-in-google-plugins/",
+  "type": "更新",
+  "title": "Google 外掛程式中的自訂代理｜Google Antigravity 部落格",
+  "new_strings": 2
+ },
+ {
+  "path": "/blog/antigravity-mobile/",
+  "type": "更新",
+  "title": "介紹 Android 與 iOS 上的 Google Antigravity | Google Antigravity 部落格",
+  "new_strings": 2
+ },
+ {
+  "path": "/blog/antigravity-enterprise/",
+  "type": "更新",
+  "title": "將 Antigravity 帶入 Gemini Enterprise：為每位開發者提供代理式工作流程｜Google Antigravity 部落格",
+  "new_strings": 2
+ },
+ {
+  "path": "/",
+  "type": "更新",
+  "title": "Google Antigravity — 用於程式撰寫的 AI 代理平台 & 工作",
+  "new_strings": 1
+ },
+ {
+  "path": "/use-cases/technical-program-management/",
+  "type": "更新",
+  "title": "Google Antigravity - 使用案例：適用於技術專案管理的 Google Antigravity",
+  "new_strings": 1
+ },
+ {
+  "path": "/use-cases/sales-gtm/",
+  "type": "更新",
+  "title": "Google Antigravity - 使用案例：適用於銷售與 GTM 的 Google Antigravity",
+  "new_strings": 1
+ },
+ {
+  "path": "/use-cases/onboarding-architecture/",
+  "type": "更新",
+  "title": "Google Antigravity - 使用案例：開發者入門、架構與知識傳承",
+  "new_strings": 1
+ },
+ {
+  "path": "/use-cases/enterprise-architecture/",
+  "type": "更新",
+  "title": "Google Antigravity - 使用案例：企業架構與競爭策略",
+  "new_strings": 1
+ },
+ {
+  "path": "/product/antigravity-sdk/",
+  "type": "更新",
+  "title": "Google Antigravity - Antigravity SDK",
+  "new_strings": 1
+ },
+ {
+  "path": "/product/antigravity-ide/",
+  "type": "更新",
+  "title": "Google Antigravity - Antigravity IDE",
+  "new_strings": 1
+ },
+ {
+  "path": "/product/antigravity-cli/",
+  "type": "更新",
+  "title": "Google Antigravity - Antigravity CLI",
+  "new_strings": 1
+ },
+ {
+  "path": "/product/antigravity-2/",
+  "type": "更新",
+  "title": "Google Antigravity - Antigravity 應用程式",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/introducing-google-antigravity-2/",
+  "type": "更新",
+  "title": "推出 Google Antigravity 2.0 | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/google-io-2026/",
+  "type": "更新",
+  "title": "Google Antigravity @ I/O 2026 | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/google-io-2026-feature-deep-dive/",
+  "type": "更新",
+  "title": "子代理、掛鉤、排程工作、代理管理、語音等 | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/gemini-helium-in-google-antigravity/",
+  "type": "更新",
+  "title": "Google Antigravity 中的 Gemini Helium | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/gemini-4-neon-in-google-antigravity/",
+  "type": "更新",
+  "title": "Google Antigravity 中的 Gemini 4 Neon | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/gemini-4-hydrogen-in-google-antigravity/",
+  "type": "更新",
+  "title": "Gemini 4 Hydrogen 與 Orchestrator | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/gemini-4-carbon-in-google-antigravity/",
+  "type": "更新",
+  "title": "Gemini 4 Carbon 與 /swarm | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/gemini-4-argon-in-google-antigravity/",
+  "type": "更新",
+  "title": "Google Antigravity 中的 Gemini 4 Argon | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/gemini-3-flash-in-google-antigravity/",
+  "type": "更新",
+  "title": "Google Antigravity 中的 Gemini 3 Flash：以思考的速度進行代理程式撰寫 | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/gemini-3-8-flash-in-google-antigravity/",
+  "type": "更新",
+  "title": "Google Antigravity 中的 Gemini 3.8 Flash | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/gemini-3-7-flash-in-google-antigravity/",
+  "type": "更新",
+  "title": "Google Antigravity 中的 Gemini 3.7 Flash | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/gemini-3-6-flash-in-google-antigravity/",
+  "type": "更新",
+  "title": "Google Antigravity 中的 Gemini 3.6 Flash | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/gemini-3-5-flash-in-google-antigravity/",
+  "type": "更新",
+  "title": "Google Antigravity 中的 Gemini 3.5 Flash | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/gemini-3-1-pro-in-google-antigravity/",
+  "type": "更新",
+  "title": "Google Antigravity 中以進階智慧建置的 Gemini 3.1 Pro | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/autonomous-codebase-optimization-with-teamwork/",
+  "type": "更新",
+  "title": "使用 Antigravity 與 Gemini 進行自主程式碼庫最佳化 | Google Antigravity 部落格",
+  "new_strings": 1
+ },
+ {
+  "path": "/blog/agent-view-in-antigravity-cli/",
+  "type": "更新",
+  "title": "介紹 Antigravity CLI 中的 Agent View | Google Antigravity 部落格",
+  "new_strings": 1
+ }
+]

@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "zh": "ClickUp 外部文件"
+ },
+ {
+  "id": 2,
+  "zh": "雲端原生部署："
+ },
+ {
+  "id": 3,
+  "zh": "Cloudflare 外部文件"
+ },
+ {
+  "id": 4,
+  "zh": "Cobrief 外部文件"
+ },
+ {
+  "id": 5,
+  "zh": "CodeRabbit"
+ },
+ {
+  "id": 6,
+  "zh": "CodeRabbit 外部文件"
+ },
+ {
+  "id": 7,
+  "zh": "CodeRabbit 是代理式軟體開發的治理與管控層，協助開發人員信任 AI 撰寫的程式碼。"
+ },
+ {
+  "id": 8,
+  "zh": "串聯質譜 (MS/MS) 分析工具集合，包括光譜前處理、GNPS 與 MoNA 光譜資料庫搜尋、SIRIUS 分子式預測，以及 MetFrag 與 MAGMa 碎片…"
+ },
+ {
+  "id": 9,
+  "zh": "結合快速的確定性檢查與實際的執行階段檢查，讓代理在您開啟 diff 之前就發現錯誤："
+ },
+ {
+  "id": 10,
+  "zh": "結合"
+ },
+ {
+  "id": 11,
+  "zh": "壓縮 (/compact)"
+ },
+ {
+  "id": 12,
+  "zh": "隨需壓縮"
+ },
+ {
+  "id": 13,
+  "zh": "比較聚焦的單一代理提示詞與平行"
+ },
+ {
+  "id": 14,
+  "zh": "比較各方案的前沿模型、Orchestrator 模式與推理投入程度控制項。"
+ },
+ {
+  "id": 15,
+  "zh": "在檔案、終端機指令與 MCP 工具之間設定拒絕、詢問與允許規則。"
+ },
+ {
+  "id": 16,
+  "zh": "將 Antigravity 連接至 Dropbox，以搜尋、檢視、摘要、分享、收集上傳檔案、整理資料夾及清理檔案，寫入操作需經確認。"
+ },
+ {
+  "id": 17,
+  "zh": "將 Antigravity 連接至您的 ClickUp 工作區 — 管理工作、追蹤時間，並與團隊協作，無需切換情境。"
+ },
+ {
+  "id": 18,
+  "zh": "透過 Notion MCP 伺服器將 Antigravity 連接至您的 Notion 工作區，另附研究、文件、會議準備、規格、追蹤器與專案更新等技能。"
+ },
+ {
+  "id": 19,
+  "zh": "將 Zoho Projects 連接至 Antigravity，把工作與問題轉化為可運作的程式碼。存取專案情境、調查錯誤，並在開發過程中更新工作項目。"
+ },
+ {
+  "id": 20,
+  "zh": "連接至您管理的 Looker MCP 伺服器，以探索語意資料模型、執行已儲存的 Look、建立資訊主頁，並驗證 LookML。"
+ },
+ {
+  "id": 21,
+  "zh": "將您的代理連接至 invideo"
+ },
+ {
+  "id": 22,
+  "zh": "透過官方 Google Workspace 外掛程式，將您的代理連接至文件、試算表、簡報、檔案、行事曆與收件匣—點選下方任一外掛程式，即可在 Antigravity App 中開啟其詳細資訊頁面，或透過終端機安裝："
+ },
+ {
+  "id": 23,
+  "zh": "限制條件"
+ },
+ {
+  "id": 24,
+  "zh": "情境層"
+ },
+ {
+  "id": 25,
+  "zh": "情境視窗與權杖"
+ },
+ {
+  "id": 26,
+  "zh": "情境視窗與權杖 深入了解"
+ },
+ {
+  "id": 27,
+  "zh": "情境視窗與權杖 | Google Antigravity 文件"
+ },
+ {
+  "id": 28,
+  "zh": "Context7 外部文件"
+ },
+ {
+  "id": 29,
+  "zh": "對話式 BI"
+ },
+ {
+  "id": 30,
+  "zh": "複製 CLI"
+ },
+ {
+  "id": 31,
+  "zh": "複製 CLI 安裝指令：agy plugin install adspirer-analytics@antigravity-plugins-partners"
+ },
+ {
+  "id": 32,
+  "zh": "複製 CLI 安裝指令：agy plugin install android-cli-plugin"
+ },
+ {
+  "id": 33,
+  "zh": "複製 CLI 安裝指令：agy plugin install anydo@antigravity-plugins-partners"
+ },
+ {
+  "id": 34,
+  "zh": "複製 CLI 安裝指令：agy plugin install arize-skills@antigravity-plugins-partners"
+ },
+ {
+  "id": 35,
+  "zh": "複製 CLI 安裝指令：agy plugin install atlassian-twg-cli@antigravity-plugins-partners"
+ },
+ {
+  "id": 36,
+  "zh": "複製 CLI 安裝指令：agy plugin install auth0@antigravity-plugins-partners"
+ },
+ {
+  "id": 37,
+  "zh": "複製 CLI 安裝指令：agy plugin install base44@antigravity-plugins-partners"
+ },
+ {
+  "id": 38,
+  "zh": "複製 CLI 安裝指令：agy plugin install betterstack@antigravity-plugins-partners"
+ },
+ {
+  "id": 39,
+  "zh": "複製 CLI 安裝指令：agy plugin install browse@antigravity-plugins-partners"
+ },
+ {
+  "id": 40,
+  "zh": "複製 CLI 安裝指令：agy plugin install canva@antigravity-plugins-partners"
+ },
+ {
+  "id": 41,
+  "zh": "複製 CLI 安裝指令：agy plugin install chemistry"
+ },
+ {
+  "id": 42,
+  "zh": "複製 CLI 安裝指令：agy plugin install chrome-devtools-plugin"
+ },
+ {
+  "id": 43,
+  "zh": "複製 CLI 安裝指令：agy plugin install clerk@antigravity-plugins-partners"
+ },
+ {
+  "id": 44,
+  "zh": "複製 CLI 安裝指令：agy plugin install clickup@antigravity-plugins-partners"
+ },
+ {
+  "id": 45,
+  "zh": "複製 CLI 安裝指令：agy plugin install cloudflare@antigravity-plugins-partners"
+ },
+ {
+  "id": 46,
+  "zh": "複製 CLI 安裝指令：agy plugin install cobrief@antigravity-plugins-partners"
+ },
+ {
+  "id": 47,
+  "zh": "複製 CLI 安裝指令：agy plugin install coderabbit@antigravity-plugins-partners"
+ },
+ {
+  "id": 48,
+  "zh": "複製 CLI 安裝指令：agy plugin install context7@antigravity-plugins-partners"
+ },
+ {
+  "id": 49,
+  "zh": "複製 CLI 安裝指令：agy plugin install crowdstrike@antigravity-plugins-partners"
+ },
+ {
+  "id": 50,
+  "zh": "複製 CLI 安裝指令：agy plugin install data-agent-kit-plugin"
+ },
+ {
+  "id": 51,
+  "zh": "複製 CLI 安裝指令：agy plugin install databricks@antigravity-plugins-partners"
+ },
+ {
+  "id": 52,
+  "zh": "複製 CLI 安裝指令：agy plugin install datadog@antigravity-plugins-partners"
+ },
+ {
+  "id": 53,
+  "zh": "複製 CLI 安裝指令：agy plugin install descrybe-legal-engine@antigravity-plugins-partners"
+ },
+ {
+  "id": 54,
+  "zh": "複製 CLI 安裝指令：agy plugin install docusign@antigravity-plugins-partners"
+ },
+ {
+  "id": 55,
+  "zh": "複製 CLI 安裝指令：agy plugin install dropbox@antigravity-plugins-partners"
+ },
+ {
+  "id": 56,
+  "zh": "複製 CLI 安裝指令：agy plugin install dynatrace@antigravity-plugins-partners"
+ },
+ {
+  "id": 57,
+  "zh": "複製 CLI 安裝指令：agy plugin install egm"
+ },
+ {
+  "id": 58,
+  "zh": "複製 CLI 安裝指令：agy plugin install endor-labs-agent-kit@antigravity-plugins-partners"
+ },
+ {
+  "id": 59,
+  "zh": "複製 CLI 安裝指令：agy plugin install figma@antigravity-plugins-partners"
+ },
+ {
+  "id": 60,
+  "zh": "複製 CLI 安裝指令：agy plugin install firebase"
+ },
+ {
+  "id": 61,
+  "zh": "複製 CLI 安裝指令：agy plugin install flutter"
+ },
+ {
+  "id": 62,
+  "zh": "複製 CLI 安裝指令：agy plugin install gcalendar"
+ },
+ {
+  "id": 63,
+  "zh": "複製 CLI 安裝指令：agy plugin install gdocs"
+ },
+ {
+  "id": 64,
+  "zh": "複製 CLI 安裝指令：agy plugin install gdrive"
+ },
+ {
+  "id": 65,
+  "zh": "複製 CLI 安裝指令：agy plugin install gemini-api"
+ },
+ {
+  "id": 66,
+  "zh": "複製 CLI 安裝指令：agy plugin install genomics"
+ },
+ {
+  "id": 67,
+  "zh": "複製 CLI 安裝指令：agy plugin install gmail"
+ },
+ {
+  "id": 68,
+  "zh": "複製 CLI 安裝指令：agy plugin install google-antigravity-sdk"
+ },
+ {
+  "id": 69,
+  "zh": "複製 CLI 安裝指令：agy plugin install google-cloud-developer"
+ },
+ {
+  "id": 70,
+  "zh": "複製 CLI 安裝指令：agy plugin install google-developer-knowledge"
+ },
+ {
+  "id": 71,
+  "zh": "複製 CLI 安裝指令：agy plugin install google-health-developer"
+ },
+ {
+  "id": 72,
+  "zh": "複製 CLI 安裝指令：agy plugin install google-home-developer"
+ },
+ {
+  "id": 73,
+  "zh": "複製 CLI 安裝指令：agy plugin install google_maps_platform"
+ },
+ {
+  "id": 74,
+  "zh": "複製 CLI 安裝指令：agy plugin install grafana-cloud-mcp@antigravity-plugins-partners"
+ },
+ {
+  "id": 75,
+  "zh": "複製 CLI 安裝指令：agy plugin install granola@antigravity-plugins-partners"
+ },
+ {
+  "id": 76,
+  "zh": "複製 CLI 安裝指令：agy plugin install gsheets"
+ },
+ {
+  "id": 77,
+  "zh": "複製 CLI 安裝指令：agy plugin install gslides"
+ },
+ {
+  "id": 78,
+  "zh": "複製 CLI 安裝指令：agy plugin install harness-antigravity@antigravity-plugins-partners"
+ },
+ {
+  "id": 79,
+  "zh": "複製 CLI 安裝指令：agy plugin install incident-io@antigravity-plugins-partners"
+ },
+ {
+  "id": 80,
+  "zh": "複製 CLI 安裝指令：agy plugin install intercom@antigravity-plugins-partners"
+ },
+ {
+  "id": 81,
+  "zh": "複製 CLI 安裝指令：agy plugin install invideo@antigravity-plugins-partners"
+ },
+ {
+  "id": 82,
+  "zh": "複製 CLI 安裝指令：agy plugin install keenable-select@antigravity-plugins-partners"
+ },
+ {
+  "id": 83,
+  "zh": "複製 CLI 安裝指令：agy plugin install keenable@antigravity-plugins-partners"
+ },
+ {
+  "id": 84,
+  "zh": "複製 CLI 安裝指令：agy plugin install kling-ai@antigravity-plugins-partners"
+ },
+ {
+  "id": 85,
+  "zh": "複製 CLI 安裝指令：agy plugin install leapwork-play@antigravity-plugins-partners"
+ },
+ {
+  "id": 86,
+  "zh": "複製 CLI 安裝指令：agy plugin install levels-fyi@antigravity-plugins-partners"
+ },
+ {
+  "id": 87,
+  "zh": "複製 CLI 安裝指令：agy plugin install linear@antigravity-plugins-partners"
+ },
+ {
+  "id": 88,
+  "zh": "複製 CLI 安裝指令：agy plugin install looker"
+ },
+ {
+  "id": 89,
+  "zh": "複製 CLI 安裝指令：agy plugin install mass-spectrometry"
+ },
+ {
+  "id": 90,
+  "zh": "複製 CLI 安裝指令：agy plugin install meshy@antigravity-plugins-partners"
+ },
+ {
+  "id": 91,
+  "zh": "複製 CLI 安裝指令：agy plugin install midpage@antigravity-plugins-partners"
+ },
+ {
+  "id": 92,
+  "zh": "複製 CLI 安裝指令：agy plugin install mobbin@antigravity-plugins-partners"
+ },
+ {
+  "id": 93,
+  "zh": "複製 CLI 安裝指令：agy plugin install modern-web-guidance-plugin"
+ },
+ {
+  "id": 94,
+  "zh": "複製 CLI 安裝指令：agy plugin install monday@antigravity-plugins-partners"
+ },
+ {
+  "id": 95,
+  "zh": "複製 CLI 安裝指令：agy plugin install mongodb-atlas@antigravity-plugins-partners"
+ },
+ {
+  "id": 96,
+  "zh": "複製 CLI 安裝指令：agy plugin install mumo@antigravity-plugins-partners"
+ },
+ {
+  "id": 97,
+  "zh": "複製 CLI 安裝指令：agy plugin install n8n-skills@antigravity-plugins-partners"
+ },
+ {
+  "id": 98,
+  "zh": "複製 CLI 安裝指令：agy plugin install neo4j@antigravity-plugins-partners"
+ },
+ {
+  "id": 99,
+  "zh": "複製 CLI 安裝指令：agy plugin install netlify@antigravity-plugins-partners"
+ },
+ {
+  "id": 100,
+  "zh": "複製 CLI 安裝指令：agy plugin install notion@antigravity-plugins-partners"
+ },
+ {
+  "id": 101,
+  "zh": "複製 CLI 安裝指令：agy plugin install orca-security@antigravity-plugins-partners"
+ },
+ {
+  "id": 102,
+  "zh": "複製 CLI 安裝指令：agy plugin install pandadoc@antigravity-plugins-partners"
+ },
+ {
+  "id": 103,
+  "zh": "複製 CLI 安裝指令：agy plugin install parallel@antigravity-plugins-partners"
+ },
+ {
+  "id": 104,
+  "zh": "複製 CLI 安裝指令：agy plugin install passim@antigravity-plugins-partners"
+ },
+ {
+  "id": 105,
+  "zh": "複製 CLI 安裝指令：agy plugin install ping-identity-pingone@antigravity-plugins-partners"
+ },
+ {
+  "id": 106,
+  "zh": "複製 CLI 安裝指令：agy plugin install plugin"
+ },
+ {
+  "id": 107,
+  "zh": "複製 CLI 安裝指令：agy plugin install postman@antigravity-plugins-partners"
+ },
+ {
+  "id": 108,
+  "zh": "複製 CLI 安裝指令：agy plugin install qodo@antigravity-plugins-partners"
+ },
+ {
+  "id": 109,
+  "zh": "複製 CLI 安裝指令：agy plugin install railway@antigravity-plugins-partners"
+ },
+ {
+  "id": 110,
+  "zh": "複製 CLI 安裝指令：agy plugin install robotics"
+ },
+ {
+  "id": 111,
+  "zh": "複製 CLI 安裝指令：agy plugin install scandit-sdk@antigravity-plugins-partners"
+ },
+ {
+  "id": 112,
+  "zh": "複製 CLI 安裝指令：agy plugin install science-overview"
+ },
+ {
+  "id": 113,
+  "zh": "複製 CLI 安裝指令：agy plugin install scientific-literature"
+ },
+ {
+  "id": 114,
+  "zh": "複製 CLI 安裝指令：agy plugin install scriptivox@antigravity-plugins-partners"
+ },
+ {
+  "id": 115,
+  "zh": "複製 CLI 安裝指令：agy plugin install semrush@antigravity-plugins-partners"
+ },
+ {
+  "id": 116,
+  "zh": "複製 CLI 安裝指令：agy plugin install sentinelone-purple-mcp@antigravity-plugins-partners"
+ },
+ {
+  "id": 117,
+  "zh": "複製 CLI 安裝指令：agy plugin install sentry@antigravity-plugins-partners"
+ },
+ {
+  "id": 118,
+  "zh": "複製 CLI 安裝指令：agy plugin install soc@antigravity-plugins-partners"
+ },
+ {
+  "id": 119,
+  "zh": "複製 CLI 安裝指令：agy plugin install sonarqube@antigravity-plugins-partners"
+ },
+ {
+  "id": 120,
+  "zh": "複製 CLI 安裝指令：agy plugin install spacefast@antigravity-plugins-partners"
+ },
+ {
+  "id": 121,
+  "zh": "複製 CLI 安裝指令：agy plugin install stripe@antigravity-plugins-partners"
+ },
+ {
+  "id": 122,
+  "zh": "複製 CLI 安裝指令：agy plugin install structural-biology"
+ },
+ {
+  "id": 123,
+  "zh": "複製 CLI 安裝指令：agy plugin install supabase@antigravity-plugins-partners"
+ },
+ {
+  "id": 124,
+  "zh": "複製 CLI 安裝指令：agy plugin install superpowers@antigravity-plugins-partners"
+ },
+ {
+  "id": 125,
+  "zh": "複製 CLI 安裝指令：agy plugin install tavily@antigravity-plugins-partners"
+ },
+ {
+  "id": 126,
+  "zh": "複製 CLI 安裝指令：agy plugin install testmu-ai@antigravity-plugins-partners"
+ },
+ {
+  "id": 127,
+  "zh": "複製 CLI 安裝指令：agy plugin install trello@antigravity-plugins-partners"
+ },
+ {
+  "id": 128,
+  "zh": "複製 CLI 安裝指令：agy plugin install unity@antigravity-plugins-partners"
+ },
+ {
+  "id": 129,
+  "zh": "複製 CLI 安裝指令：agy plugin install vercel-plugin@antigravity-plugins-partners"
+ },
+ {
+  "id": 130,
+  "zh": "複製 CLI 安裝指令：agy plugin install virustotal@antigravity-plugins-partners"
+ },
+ {
+  "id": 131,
+  "zh": "複製 CLI 安裝指令：agy plugin install whywontai@antigravity-plugins-partners"
+ },
+ {
+  "id": 132,
+  "zh": "複製 CLI 安裝指令：agy plugin install wispr-flow@antigravity-plugins-partners"
+ },
+ {
+  "id": 133,
+  "zh": "複製 CLI 安裝指令：agy plugin install wix@antigravity-plugins-partners"
+ },
+ {
+  "id": 134,
+  "zh": "複製 CLI 安裝指令：agy plugin install wordpress@antigravity-plugins-partners"
+ },
+ {
+  "id": 135,
+  "zh": "複製 CLI 安裝指令：agy plugin install zapier@antigravity-plugins-partners"
+ },
+ {
+  "id": 136,
+  "zh": "複製 CLI 安裝指令：agy plugin install zoho-bigin@antigravity-plugins-partners"
+ },
+ {
+  "id": 137,
+  "zh": "複製 CLI 安裝指令：agy plugin install zoho-crm-plugin@antigravity-plugins-partners"
+ },
+ {
+  "id": 138,
+  "zh": "複製 CLI 安裝指令：agy plugin install zoho-desk-antigravity@antigravity-plugins-partners"
+ },
+ {
+  "id": 139,
+  "zh": "複製 CLI 安裝指令：agy plugin install zoho-projects@antigravity-plugins-partners"
+ },
+ {
+  "id": 140,
+  "zh": "複製 CLI 安裝指令：agy plugin install zohobooks-antigravity@antigravity-plugins-partners"
+ },
+ {
+  "id": 141,
+  "zh": "複製並貼上此提示詞\n到您的"
+ },
+ {
+  "id": 142,
+  "zh": "複製提示詞"
+ },
+ {
+  "id": 143,
+  "zh": "複製：agy plugin install adspirer-analytics@antigravity-plugins-partners"
+ },
+ {
+  "id": 144,
+  "zh": "複製：agy plugin install android-cli-plugin"
+ },
+ {
+  "id": 145,
+  "zh": "複製：agy plugin install anydo@antigravity-plugins-partners"
+ },
+ {
+  "id": 146,
+  "zh": "複製：agy plugin install arize-skills@antigravity-plugins-partners"
+ },
+ {
+  "id": 147,
+  "zh": "複製：agy plugin install atlassian-twg-cli@antigravity-plugins-partners"
+ },
+ {
+  "id": 148,
+  "zh": "複製：agy plugin install auth0@antigravity-plugins-partners"
+ },
+ {
+  "id": 149,
+  "zh": "複製：agy plugin install base44@antigravity-plugins-partners"
+ },
+ {
+  "id": 150,
+  "zh": "複製：agy plugin install betterstack@antigravity-plugins-partners"
+ },
+ {
+  "id": 151,
+  "zh": "複製：agy plugin install browse@antigravity-plugins-partners"
+ },
+ {
+  "id": 152,
+  "zh": "複製：agy plugin install canva@antigravity-plugins-partners"
+ },
+ {
+  "id": 153,
+  "zh": "複製：agy plugin install chemistry"
+ },
+ {
+  "id": 154,
+  "zh": "複製：agy plugin install chrome-devtools-plugin"
+ },
+ {
+  "id": 155,
+  "zh": "複製：agy plugin install clerk@antigravity-plugins-partners"
+ },
+ {
+  "id": 156,
+  "zh": "複製：agy plugin install clickup@antigravity-plugins-partners"
+ },
+ {
+  "id": 157,
+  "zh": "複製：agy plugin install cloudflare@antigravity-plugins-partners"
+ },
+ {
+  "id": 158,
+  "zh": "複製：agy plugin install cobrief@antigravity-plugins-partners"
+ },
+ {
+  "id": 159,
+  "zh": "複製：agy plugin install coderabbit@antigravity-plugins-partners"
+ },
+ {
+  "id": 160,
+  "zh": "複製：agy plugin install context7@antigravity-plugins-partners"
+ },
+ {
+  "id": 161,
+  "zh": "複製：agy plugin install crowdstrike@antigravity-plugins-partners"
+ },
+ {
+  "id": 162,
+  "zh": "複製：agy plugin install data-agent-kit-plugin"
+ },
+ {
+  "id": 163,
+  "zh": "複製：agy plugin install databricks@antigravity-plugins-partners"
+ },
+ {
+  "id": 164,
+  "zh": "複製：agy plugin install datadog@antigravity-plugins-partners"
+ },
+ {
+  "id": 165,
+  "zh": "複製：agy plugin install descrybe-legal-engine@antigravity-plugins-partners"
+ },
+ {
+  "id": 166,
+  "zh": "複製：agy plugin install docusign@antigravity-plugins-partners"
+ },
+ {
+  "id": 167,
+  "zh": "複製：agy plugin install dropbox@antigravity-plugins-partners"
+ },
+ {
+  "id": 168,
+  "zh": "複製：agy plugin install dynatrace@antigravity-plugins-partners"
+ },
+ {
+  "id": 169,
+  "zh": "複製：agy plugin install egm"
+ },
+ {
+  "id": 170,
+  "zh": "複製：agy plugin install endor-labs-agent-kit@antigravity-plugins-partners"
+ },
+ {
+  "id": 171,
+  "zh": "複製：agy plugin install figma@antigravity-plugins-partners"
+ },
+ {
+  "id": 172,
+  "zh": "複製：agy plugin install firebase"
+ },
+ {
+  "id": 173,
+  "zh": "複製：agy plugin install flutter"
+ },
+ {
+  "id": 174,
+  "zh": "複製：agy plugin install gcalendar"
+ },
+ {
+  "id": 175,
+  "zh": "複製：agy plugin install gdocs"
+ },
+ {
+  "id": 176,
+  "zh": "複製：agy plugin install gdrive"
+ },
+ {
+  "id": 177,
+  "zh": "複製：agy plugin install gemini-api"
+ },
+ {
+  "id": 178,
+  "zh": "複製：agy plugin install genomics"
+ },
+ {
+  "id": 179,
+  "zh": "複製：agy plugin install gmail"
+ },
+ {
+  "id": 180,
+  "zh": "複製：agy plugin install google-antigravity-sdk"
+ },
+ {
+  "id": 181,
+  "zh": "複製：agy plugin install google-cloud-developer"
+ },
+ {
+  "id": 182,
+  "zh": "複製：agy plugin install google-developer-knowledge"
+ },
+ {
+  "id": 183,
+  "zh": "複製：agy plugin install google-health-developer"
+ },
+ {
+  "id": 184,
+  "zh": "複製：agy plugin install google-home-developer"
+ },
+ {
+  "id": 185,
+  "zh": "複製：agy plugin install google_maps_platform"
+ },
+ {
+  "id": 186,
+  "zh": "複製：agy plugin install grafana-cloud-mcp@antigravity-plugins-partners"
+ },
+ {
+  "id": 187,
+  "zh": "複製：agy plugin install granola@antigravity-plugins-partners"
+ },
+ {
+  "id": 188,
+  "zh": "複製：agy plugin install gsheets"
+ },
+ {
+  "id": 189,
+  "zh": "複製：agy plugin install gslides"
+ },
+ {
+  "id": 190,
+  "zh": "複製：agy plugin install harness-antigravity@antigravity-plugins-partners"
+ },
+ {
+  "id": 191,
+  "zh": "複製：agy plugin install incident-io@antigravity-plugins-partners"
+ },
+ {
+  "id": 192,
+  "zh": "複製：agy plugin install intercom@antigravity-plugins-partners"
+ },
+ {
+  "id": 193,
+  "zh": "複製：agy plugin install invideo@antigravity-plugins-partners"
+ },
+ {
+  "id": 194,
+  "zh": "複製：agy plugin install keenable-select@antigravity-plugins-partners"
+ },
+ {
+  "id": 195,
+  "zh": "複製：agy plugin install keenable@antigravity-plugins-partners"
+ },
+ {
+  "id": 196,
+  "zh": "複製：agy plugin install kling-ai@antigravity-plugins-partners"
+ },
+ {
+  "id": 197,
+  "zh": "複製：agy plugin install leapwork-play@antigravity-plugins-partners"
+ },
+ {
+  "id": 198,
+  "zh": "複製：agy plugin install levels-fyi@antigravity-plugins-partners"
+ },
+ {
+  "id": 199,
+  "zh": "複製：agy plugin install linear@antigravity-plugins-partners"
+ },
+ {
+  "id": 200,
+  "zh": "複製：agy plugin install looker"
+ },
+ {
+  "id": 201,
+  "zh": "複製：agy plugin install mass-spectrometry"
+ },
+ {
+  "id": 202,
+  "zh": "複製：agy plugin install meshy@antigravity-plugins-partners"
+ },
+ {
+  "id": 203,
+  "zh": "複製：agy plugin install midpage@antigravity-plugins-partners"
+ },
+ {
+  "id": 204,
+  "zh": "複製：agy plugin install mobbin@antigravity-plugins-partners"
+ },
+ {
+  "id": 205,
+  "zh": "複製：agy plugin install modern-web-guidance-plugin"
+ },
+ {
+  "id": 206,
+  "zh": "複製：agy plugin install monday@antigravity-plugins-partners"
+ },
+ {
+  "id": 207,
+  "zh": "複製：agy plugin install mongodb-atlas@antigravity-plugins-partners"
+ },
+ {
+  "id": 208,
+  "zh": "複製：agy plugin install mumo@antigravity-plugins-partners"
+ },
+ {
+  "id": 209,
+  "zh": "複製：agy plugin install n8n-skills@antigravity-plugins-partners"
+ },
+ {
+  "id": 210,
+  "zh": "複製：agy plugin install neo4j@antigravity-plugins-partners"
+ },
+ {
+  "id": 211,
+  "zh": "複製：agy plugin install netlify@antigravity-plugins-partners"
+ },
+ {
+  "id": 212,
+  "zh": "複製：agy plugin install notion@antigravity-plugins-partners"
+ },
+ {
+  "id": 213,
+  "zh": "複製：agy plugin install orca-security@antigravity-plugins-partners"
+ },
+ {
+  "id": 214,
+  "zh": "複製：agy plugin install pandadoc@antigravity-plugins-partners"
+ },
+ {
+  "id": 215,
+  "zh": "複製：agy plugin install parallel@antigravity-plugins-partners"
+ },
+ {
+  "id": 216,
+  "zh": "複製：agy plugin install passim@antigravity-plugins-partners"
+ },
+ {
+  "id": 217,
+  "zh": "複製：agy plugin install ping-identity-pingone@antigravity-plugins-partners"
+ },
+ {
+  "id": 218,
+  "zh": "複製：agy plugin install plugin"
+ },
+ {
+  "id": 219,
+  "zh": "複製：agy plugin install postman@antigravity-plugins-partners"
+ },
+ {
+  "id": 220,
+  "zh": "複製：agy plugin install qodo@antigravity-plugins-partners"
+ },
+ {
+  "id": 221,
+  "zh": "複製：agy plugin install railway@antigravity-plugins-partners"
+ },
+ {
+  "id": 222,
+  "zh": "複製：agy plugin install robotics"
+ },
+ {
+  "id": 223,
+  "zh": "複製：agy plugin install scandit-sdk@antigravity-plugins-partners"
+ },
+ {
+  "id": 224,
+  "zh": "複製：agy plugin install science-overview"
+ },
+ {
+  "id": 225,
+  "zh": "複製：agy plugin install scientific-literature"
+ },
+ {
+  "id": 226,
+  "zh": "複製：agy plugin install scriptivox@antigravity-plugins-partners"
+ },
+ {
+  "id": 227,
+  "zh": "複製：agy plugin install semrush@antigravity-plugins-partners"
+ },
+ {
+  "id": 228,
+  "zh": "複製：agy plugin install sentinelone-purple-mcp@antigravity-plugins-partners"
+ },
+ {
+  "id": 229,
+  "zh": "複製：agy plugin install sentry@antigravity-plugins-partners"
+ },
+ {
+  "id": 230,
+  "zh": "複製：agy plugin install soc@antigravity-plugins-partners"
+ },
+ {
+  "id": 231,
+  "zh": "複製：agy plugin install sonarqube@antigravity-plugins-partners"
+ },
+ {
+  "id": 232,
+  "zh": "複製：agy plugin install spacefast@antigravity-plugins-partners"
+ },
+ {
+  "id": 233,
+  "zh": "複製：agy plugin install stripe@antigravity-plugins-partners"
+ },
+ {
+  "id": 234,
+  "zh": "複製：agy plugin install structural-biology"
+ },
+ {
+  "id": 235,
+  "zh": "複製：agy plugin install supabase@antigravity-plugins-partners"
+ },
+ {
+  "id": 236,
+  "zh": "複製：agy plugin install superpowers@antigravity-plugins-partners"
+ },
+ {
+  "id": 237,
+  "zh": "複製：agy plugin install tavily@antigravity-plugins-partners"
+ },
+ {
+  "id": 238,
+  "zh": "複製：agy plugin install testmu-ai@antigravity-plugins-partners"
+ },
+ {
+  "id": 239,
+  "zh": "複製：agy plugin install trello@antigravity-plugins-partners"
+ },
+ {
+  "id": 240,
+  "zh": "複製：agy plugin install unity@antigravity-plugins-partners"
+ },
+ {
+  "id": 241,
+  "zh": "複製：agy plugin install vercel-plugin@antigravity-plugins-partners"
+ },
+ {
+  "id": 242,
+  "zh": "複製：agy plugin install virustotal@antigravity-plugins-partners"
+ },
+ {
+  "id": 243,
+  "zh": "複製：agy plugin install whywontai@antigravity-plugins-partners"
+ },
+ {
+  "id": 244,
+  "zh": "複製：agy plugin install wispr-flow@antigravity-plugins-partners"
+ },
+ {
+  "id": 245,
+  "zh": "複製：agy plugin install wix@antigravity-plugins-partners"
+ },
+ {
+  "id": 246,
+  "zh": "複製：agy plugin install wordpress@antigravity-plugins-partners"
+ },
+ {
+  "id": 247,
+  "zh": "複製：agy plugin install zapier@antigravity-plugins-partners"
+ },
+ {
+  "id": 248,
+  "zh": "複製：agy plugin install zoho-bigin@antigravity-plugins-partners"
+ },
+ {
+  "id": 249,
+  "zh": "複製：agy plugin install zoho-crm-plugin@antigravity-plugins-partners"
+ },
+ {
+  "id": 250,
+  "zh": "複製：agy plugin install zoho-desk-antigravity@antigravity-plugins-partners"
+ },
+ {
+  "id": 251,
+  "zh": "複製：agy plugin install zoho-projects@antigravity-plugins-partners"
+ },
+ {
+  "id": 252,
+  "zh": "複製：agy plugin install zohobooks-antigravity@antigravity-plugins-partners"
+ },
+ {
+  "id": 253,
+  "zh": "提示詞、情境衛生、工具與驗證的核心心智模型。"
+ },
+ {
+  "id": 254,
+  "zh": "開發、執行與驗證 Android 應用程式所需的核心工具與知識。"
+ },
+ {
+  "id": 255,
+  "zh": "及早修正方向。"
+ },
+ {
+  "id": 256,
+  "zh": "建立空白工作區資料夾"
+ },
+ {
+  "id": 257,
+  "zh": "使用 Kling Image 4.0 建立與編輯圖片，以支援的 HDR 設定產生 Kling 4.0 與 Flash 影片、重複使用 Elements，並追蹤工作。"
+ },
+ {
+  "id": 258,
+  "zh": "建立並傳送提案、報價與合約以進行電子簽署。追蹤簽署進度，並找出需要跟進的文件。"
+ },
+ {
+  "id": 259,
+  "zh": "透過 Canva MCP 伺服器建立、編輯、檢閱、調整大小並進行品牌檢查 Canva 設計。"
+ },
+ {
+  "id": 260,
+  "zh": "建立、執行並偵錯 Leapwork Play 測試與執行清單、建置代理，並將工作交給 Play"
+ },
+ {
+  "id": 261,
+  "zh": "CrowdStrike Falcon 外部文件"
+ },
+ {
+  "id": 262,
+  "zh": "為運算研究工作流程精選的代理技能、科學資料庫與互動式檢視器集合。"
+ },
+ {
+  "id": 263,
+  "zh": "精選外掛程式組合"
+ },
+ {
+  "id": 264,
+  "zh": "精選的機器人與 MuJoCo 模擬技能、SimReady 3D 資產稽核工作流程，以及互動式 MuJoCo Studio 3D 網頁 sidecar。"
+ },
+ {
+  "id": 265,
+  "zh": "目前的 SDK 模式："
+ },
+ {
+  "id": 266,
+  "zh": "自訂 > Marketplace"
+ },
+ {
+  "id": 267,
+  "zh": "D at monday.com"
+ },
+ {
+  "id": 268,
+  "zh": "Build with Google 中的 Dart 與 Flutter 指南"
+ },
+ {
+  "id": 269,
+  "zh": "Data Agent Kit 存放庫"
+ },
+ {
+  "id": 270,
+  "zh": "Build with Google 中的 Data Agent Kit 指南"
+ },
+ {
+  "id": 271,
+  "zh": "Databricks 外部文件"
+ },
+ {
+  "id": 272,
+  "zh": "Databricks 技能，適用於 CLI、Apps、Lakebase、Model Serving、Lakeflow Jobs、Spark Declarative Pipelines、Declarative Automation Bundles (DABs)，以及傳統架構至無伺服器架構的遷移。"
+ },
+ {
+  "id": 273,
+  "zh": "Datadog 外部文件"
+ },
+ {
+  "id": 274,
+  "zh": "Daylight"
+ },
+ {
+  "id": 275,
+  "zh": "走入死胡同的偵錯岔路"
+ },
+ {
+  "id": 276,
+  "zh": "偵錯無障礙問題、稽核 Core Web Vitals（LCP、CLS 與 INP）、執行視覺檢查，並診斷執行階段錯誤或記憶體洩漏。"
+ },
+ {
+  "id": 277,
+  "zh": "深度程式碼庫研究、瀏覽器檢查，或可重複使用的稽核角色。"
+ },
+ {
+  "id": 278,
+  "zh": "深層連結 URL"
+ },
+ {
+  "id": 279,
+  "zh": "事先界定範圍"
+ },
+ {
+  "id": 280,
+  "zh": "使用自然語言在已連接的裝置或 Android 虛擬裝置上部署與測試應用程式。"
+ },
+ {
+  "id": 281,
+  "zh": "在 Antigravity 中部署、設定、監控並疑難排解 Railway 上的應用程式、資料庫與基礎架構。"
+ },
+ {
+  "id": 282,
+  "zh": "部署"
+ },
+ {
+  "id": 283,
+  "zh": "Descrybe Legal Engine 外部文件"
+ },
+ {
+  "id": 284,
+  "zh": "使用 Google Maps Platform，在 Web、Android、iOS 與後端服務中設計、建置並部署位置感知體驗。"
+ },
+ {
+  "id": 285,
+  "zh": "目的地"
+ },
+ {
+  "id": 286,
+  "zh": "確定性生命週期掛鉤"
+ },
+ {
+  "id": 287,
+  "zh": "開發人員工具"
+ },
+ {
+  "id": 288,
+  "zh": "在情境中發展想法，並以全新視角檢閱文件。"
+ },
+ {
+  "id": 289,
+  "zh": "與 Googlebook 合作開發，並受益於"
+ },
+ {
+  "id": 290,
+  "zh": "開發人員知識文件"
+ },
+ {
+  "id": 291,
+  "zh": "Didn"
+ },
+ {
+  "id": 292,
+  "zh": "Diff 檢閱 ("
+ },
+ {
+  "id": 293,
+  "zh": "注意力分散"
+ },
+ {
+  "id": 294,
+  "zh": "直接深層連結"
+ },
+ {
+  "id": 295,
+  "zh": "請勿新增 npm 相依性。回應請保持 JSON 格式。"
+ },
+ {
+  "id": 296,
+  "zh": "文件 / 存放庫"
+ },
+ {
+  "id": 297,
+  "zh": "Docusign 外部文件"
+ },
+ {
+  "id": 298,
+  "zh": "網域外掛程式："
+ },
+ {
+  "id": 299,
+  "zh": "BigQuery SQL 領域技能"
+ },
+ {
+  "id": 300,
+  "zh": "Dropbox 外部文件"
+ },
+ {
+  "id": 301,
+  "zh": "捨棄失敗的回合，避免過時的假設殘留。"
+ },
+ {
+  "id": 302,
+  "zh": "將數十個不相關的檔案塞進單一提示詞中，很少能提升品質："
+ },
+ {
+  "id": 303,
+  "zh": "持久規則"
+ },
+ {
+  "id": 304,
+  "zh": "動態工作流程 ("
+ },
+ {
+  "id": 305,
+  "zh": "Dynatrace 外部文件"
+ },
+ {
+  "id": 306,
+  "zh": "ETA、地理圍欄與環境 API。"
+ },
+ {
+  "id": 307,
+  "zh": "每個平行工作者都在自己全新的情境視窗中執行，避免情境\n膨脹。閒置"
+ },
+ {
+  "id": 308,
+  "zh": "有效的代理式開發始於您如何界定問題、管理\n情境並驗證輸出。使用"
+ },
+ {
+  "id": 309,
+  "zh": "Elephant-Goldfish Model 外部文件"
+ },
+ {
+  "id": 310,
+  "zh": "以可執行的檢查作結提示詞。"
+ },
+ {
+  "id": 311,
+  "zh": "以可執行的測試指令作結提示詞，或"
+ },
+ {
+  "id": 312,
+  "zh": "端對端資料管道："
+ },
+ {
+  "id": 313,
+  "zh": "Endor Labs Agent Kit 外部文件"
+ },
+ {
+  "id": 314,
+  "zh": "第 1 集：觀看 Henry Cavill 在他的 Googlebook 上打造電玩遊戲"
+ },
+ {
+  "id": 315,
+  "zh": "第 2 集：觀看 Henry Cavill 在他的 Googlebook 上打造電玩遊戲"
+ },
+ {
+  "id": 316,
+  "zh": "為 Antigravity 配備專門的 Postman 技能，涵蓋完整的 API 生命週期。透過對代理友善、以檔案系統為優先的工作流程，探索、設計、測試、記錄、模擬、監控並改善 API。"
+ },
+ {
+  "id": 317,
+  "zh": "為您的程式設計代理配備 Google Cloud 知識與工作流程，直接在 Antigravity 中設計、部署與管理雲端基礎架構。"
+ },
+ {
+  "id": 318,
+  "zh": "針對現代 HTML、CSS、JavaScript、Baseline API 與 Manifest V3 Chrome 擴充功能，經專家審核的常青技能。"
+ },
+ {
+  "id": 319,
+  "zh": "每個 MCP App 皆來自使用者安裝或建置的外掛程式或 MCP 伺服器，每個工具透過其中繼資料控制其顯示位置（完整說明請見"
+ },
+ {
+  "id": 320,
+  "zh": "每個語言模型以稱為"
+ },
+ {
+  "id": 321,
+  "zh": "每回合在系統指令、內建\n工具、MCP 工具結構描述與啟用規則之間共用一個情境視窗。對話記錄、檔案\n內容、指令輸出與模型推理權杖共用同一個視窗。"
+ },
+ {
+  "id": 322,
+  "zh": "日常功能開發與多檔案偵錯，延遲更低。"
+ },
+ {
+  "id": 323,
+  "zh": "Eviathar Moussaffi"
+ },
+ {
+  "id": 324,
+  "zh": "拒絕規則範例"
+ },
+ {
+  "id": 325,
+  "zh": "Antigravity 範例"
+ },
+ {
+  "id": 326,
+  "zh": "提示詞範例："
+ },
+ {
+  "id": 327,
+  "zh": "範例：透過迴圈修復一個錯誤"
+ },
+ {
+  "id": 328,
+  "zh": "探索內建瀏覽器代理、平行分頁與 Chrome DevTools 檢查。"
+ },
+ {
+  "id": 329,
+  "zh": "探索內建工作流程指令，包括 /plan、/swarm、/browser、/btw 與 /compact。"
+ },
+ {
+  "id": 330,
+  "zh": "將您的島嶼匯出為標準 3D 模型檔案，可在其他 3D 應用程式中開啟："
+ },
+ {
+  "id": 331,
+  "zh": "失敗模式"
+ },
+ {
+  "id": 332,
+  "zh": "單元測試遺漏的失敗模式"
+ },
+ {
+  "id": 333,
+  "zh": "跨多個檔案的扇出稽核，或可重複的分階段管道。"
+ },
+ {
+  "id": 334,
+  "zh": "功能指南"
+ },
+ {
+  "id": 335,
+  "zh": "精選外掛程式"
+ },
+ {
+  "id": 336,
+  "zh": "Figma 外部文件"
+ },
+ {
+  "id": 337,
+  "zh": "篩選精選的 Google ("
+ },
+ {
+  "id": 338,
+  "zh": "依發佈者篩選外掛程式"
+ },
+ {
+  "id": 339,
+  "zh": "依分類架篩選外掛程式"
+ },
+ {
+  "id": 340,
+  "zh": "Firebase 代理技能指南"
+ },
+ {
+  "id": 341,
+  "zh": "Build with Google 中的 Firebase 指南"
+ },
+ {
+  "id": 342,
+  "zh": "已修正 Windows 上的一項安全性問題：工作區權限規則中的網路 (UNC)、裝置與 NT 物件路徑，"
+ },
+ {
+  "id": 343,
+  "zh": "已修正背景診斷上傳未經壓縮且無批次大小上限的問題，該問題會耗用過多上傳頻寬，並導致過大的批次失敗。"
+ },
+ {
+  "id": 344,
+  "zh": "已修正回合執行期間模型選取器被鎖定的問題，該問題會導致您在傳送 /btw 旁支問題或後續訊息前無法切換模型。選取器現在會保持可互動，並以工具提示說明變更何時生效。"
+ },
+ {
+  "id": 345,
+  "zh": "已修正指令掛鉤，位於"
+ },
+ {
+  "id": 346,
+  "zh": "已修正失敗與逾時的 Shell 指令在"
+ },
+ {
+  "id": 347,
+  "zh": "已修正 Remote Control 瀏覽器檢視畫面側邊面板中，新增至程式碼與其他非 Markdown 產出物的行內註解導致"
+ },
+ {
+  "id": 348,
+  "zh": "已修正模型回應出錯、取消，或在執行不完整回應中的部分工具呼叫途中被截斷時，重試會重新傳送該損毀的嘗試，導致後續回合因思考簽章驗證錯誤而失敗的問題。"
+ },
+ {
+  "id": 349,
+  "zh": "已修正從對話返回 Remote Control 瀏覽器檢視畫面中的行動版主畫面時，專案與對話清單會重設至頂部，而非還原捲動位置的問題。"
+ },
+ {
+  "id": 350,
+  "zh": "已修正 Remote Control 瀏覽器檢視畫面中，在遠端對話裡開啟、播放或下載大於 20 MB（上限 200 MB）的音訊與影片檔案時失敗，原因為"
+ }
+]

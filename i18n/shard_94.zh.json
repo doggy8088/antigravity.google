@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "zh": "設定 Workspace 隨用隨付預付點數、檢查版本資格，並管理 Gemini Admin Console 設定。"
+ },
+ {
+  "id": 1,
+  "zh": "設定自動加值（選用）"
+ },
+ {
+  "id": 2,
+  "zh": "設定隨用隨付"
+ },
+ {
+  "id": 3,
+  "zh": "在 Remote Agents 中設定你的專案"
+ },
+ {
+  "id": 4,
+  "zh": "設定 > AI 開發人員工具"
+ },
+ {
+  "id": 5,
+  "zh": "設定 > 帳戶 > 管理"
+ },
+ {
+  "id": 6,
+  "zh": "設定 > 一般 > 全域權限"
+ },
+ {
+  "id": 7,
+  "zh": "設定 > 一般 > 介面版面配置"
+ },
+ {
+  "id": 8,
+  "zh": "設定 > 提供意見"
+ },
+ {
+  "id": 9,
+  "zh": "Antigravity 的共享程式碼庫上下文：搜尋已索引的程式碼、追蹤呼叫者與相依性、檢查變更影響，並回想團隊 Memory。"
+ },
+ {
+  "id": 10,
+  "zh": "共享即時狀態與更低的額外負荷："
+ },
+ {
+  "id": 11,
+  "zh": "共享每位使用者配額"
+ },
+ {
+  "id": 12,
+  "zh": "共享每週用量池"
+ },
+ {
+  "id": 13,
+  "zh": "Sheet，並在來源資料變更時重新整理小工具。"
+ },
+ {
+  "id": 14,
+  "zh": "我應該繼續使用"
+ },
+ {
+  "id": 15,
+  "zh": "我應該繼續使用 .cursor/rules/*.mdc，還是切換到 AGENTS.md？"
+ },
+ {
+  "id": 16,
+  "zh": "顯示所有 Agent View 快速鍵"
+ },
+ {
+  "id": 17,
+  "zh": "讓開發人員在 Antigravity App、CLI 和 IDE 擴充功能中登入。"
+ },
+ {
+  "id": 18,
+  "zh": "讓開發人員透過 Google Cloud SSO、Workforce Identity Federation (BYOID)、無頭 ADC 或 API 金鑰登入。"
+ },
+ {
+  "id": 19,
+  "zh": "直接從編輯器的 Antigravity 面板或 AI 代理設定，使用個人 Google 帳戶登入，"
+ },
+ {
+  "id": 20,
+  "zh": "登入 Antigravity"
+ },
+ {
+  "id": 21,
+  "zh": "登入"
+ },
+ {
+  "id": 22,
+  "zh": "登入 Antigravity App"
+ },
+ {
+  "id": 23,
+  "zh": "使用 Bring Your Own Identity (Workforce Identity Federation) 登入"
+ },
+ {
+  "id": 24,
+  "zh": "使用 Google Cloud SSO 登入"
+ },
+ {
+  "id": 25,
+  "zh": "使用 SSO 登入"
+ },
+ {
+  "id": 26,
+  "zh": "使用工作帳戶登入"
+ },
+ {
+  "id": 27,
+  "zh": "使用符合資格的個人 Google 帳戶（Google AI Pro 或 Google AI\nUltra）登入，或"
+ },
+ {
+  "id": 28,
+  "zh": "使用你的"
+ },
+ {
+  "id": 29,
+  "zh": "使用你的個人 Google 帳戶登入，"
+ },
+ {
+  "id": 30,
+  "zh": "登入與方案選擇"
+ },
+ {
+  "id": 31,
+  "zh": "登入未完成"
+ },
+ {
+  "id": 32,
+  "zh": "在採用 proxy 的工作網路上，登入或向 Antigravity 發出的請求逾時。"
+ },
+ {
+  "id": 33,
+  "zh": "在 proxy 後方登入逾時"
+ },
+ {
+  "id": 34,
+  "zh": "在工作網路上登入逾時"
+ },
+ {
+  "id": 35,
+  "zh": "使用個人帳戶或個人方案登入，而非企業方案"
+ },
+ {
+  "id": 36,
+  "zh": "模擬引擎加速結果"
+ },
+ {
+  "id": 37,
+  "zh": "僅提供單一方案"
+ },
+ {
+  "id": 38,
+  "zh": "六張 KPI 計分卡，未達標超過 5% 時以紅旗標示，並附可點擊的"
+ },
+ {
+  "id": 39,
+  "zh": "Google Slides 中的六頁領導階層簡報（快速調整）"
+ },
+ {
+  "id": 40,
+  "zh": "針對 BYOID / WIF 略過「Continue with Google」"
+ },
+ {
+  "id": 41,
+  "zh": "緩慢方式"
+ },
+ {
+  "id": 42,
+  "zh": "產生具有各自上下文與選用分支工作區的隔離子代理（"
+ },
+ {
+  "id": 43,
+  "zh": "加速百萬行程式碼庫"
+ },
+ {
+  "id": 44,
+  "zh": "將平行工作分配給具名工作者，並使用"
+ },
+ {
+  "id": 45,
+  "zh": "暫存一封安全的 Gmail 預讀草稿。"
+ },
+ {
+  "id": 46,
+  "zh": "獨立的 Gemini Team 方案（Team Standard 或 Team Premium）"
+ },
+ {
+  "id": 47,
+  "zh": "獨立 PR 涵蓋自成一體的加速，但更大的目標，例如 GPU 移植、資料結構重構與新的物理模型，應由維護者主導；他們了解邊界情況，也知道如何平衡原始速度與讓程式碼易於擴充以支援新科學。"
+ },
+ {
+  "id": 48,
+  "zh": "獨立的每日或每小時任務"
+ },
+ {
+  "id": 49,
+  "zh": "標準模式（"
+ },
+ {
+  "id": 50,
+  "zh": "開始 Team Standard 試用"
+ },
+ {
+  "id": 51,
+  "zh": "開始 Team Standard 試用 →"
+ },
+ {
+  "id": 52,
+  "zh": "開始新的登入"
+ },
+ {
+  "id": 53,
+  "zh": "在低風險任務上開始遠端對話（例如執行你的測試套件或修復小型 lint 問題）。確認你的設定指令碼順利完成，檢查"
+ },
+ {
+  "id": 54,
+  "zh": "使用以下方式開始工作階段"
+ },
+ {
+  "id": 55,
+  "zh": "開始建置"
+ },
+ {
+  "id": 56,
+  "zh": "開始付費服務"
+ },
+ {
+  "id": 57,
+  "zh": "立即開始付費服務"
+ },
+ {
+  "id": 58,
+  "zh": "在你的用戶端開始登入"
+ },
+ {
+  "id": 59,
+  "zh": "今天就開始你的 Antigravity 之旅"
+ },
+ {
+  "id": 60,
+  "zh": "開始你的第一個專案"
+ },
+ {
+  "id": 61,
+  "zh": "入門配額"
+ },
+ {
+  "id": 62,
+  "zh": "起價 $20 USD"
+ },
+ {
+  "id": 63,
+  "zh": "起價 $30 USD"
+ },
+ {
+  "id": 64,
+  "zh": "自 Antigravity CLI 1.6.0 起，我們推出"
+ },
+ {
+  "id": 65,
+  "zh": "維持受限狀態"
+ },
+ {
+  "id": 66,
+  "zh": "儲存並重複使用重複計算"
+ },
+ {
+  "id": 67,
+  "zh": "將提示詞、回應與權杖消耗記錄直接儲存在貴組織的 Google Cloud 專案中，以供安全與合規審查。"
+ },
+ {
+  "id": 68,
+  "zh": "子資料夾繼承自受信任的父項："
+ },
+ {
+  "id": 69,
+  "zh": "訂閱 Gemini Team Standard 或 Team Premium（最多 200 個席位），每位使用者用量與 Gemini 代理共享。"
+ },
+ {
+  "id": 70,
+  "zh": "訂閱 Team Standard 或 Team Premium"
+ },
+ {
+  "id": 71,
+  "zh": "Sukhdeep Singh"
+ },
+ {
+  "id": 72,
+  "zh": "將對話歷史摘要成檢查點，並使用"
+ },
+ {
+  "id": 73,
+  "zh": "將對話歷史摘要成壓縮檢查點以釋放上下文（"
+ },
+ {
+  "id": 74,
+  "zh": "補充付費點數條款"
+ },
+ {
+  "id": 75,
+  "zh": "支援的用戶端"
+ },
+ {
+  "id": 76,
+  "zh": "支援的版本"
+ },
+ {
+  "id": 77,
+  "zh": "支援的版本、合規範圍與區域資料駐留詳細資訊。"
+ },
+ {
+  "id": 78,
+  "zh": "企業與商務方案支援的模型"
+ },
+ {
+  "id": 79,
+  "zh": "支援的介面"
+ },
+ {
+  "id": 80,
+  "zh": "支援"
+ },
+ {
+  "id": 81,
+  "zh": "支援相同的啟用模式（"
+ },
+ {
+  "id": 82,
+  "zh": "在四種版面配置之間切換："
+ },
+ {
+  "id": 83,
+  "zh": "向左或向右切換版面配置"
+ },
+ {
+  "id": 84,
+  "zh": "稍後切換方案"
+ },
+ {
+  "id": 85,
+  "zh": "切換方案或專案"
+ },
+ {
+  "id": 86,
+  "zh": "在 Antigravity CLI 中於工作階段中途切換推理強度，使用"
+ },
+ {
+  "id": 87,
+  "zh": "切換至"
+ },
+ {
+  "id": 88,
+  "zh": "符號連結："
+ },
+ {
+  "id": 89,
+  "zh": "TLS 憑證不相符，位於"
+ },
+ {
+  "id": 90,
+  "zh": "TM-score 與實驗基準真相的比較：官方 CASP17 Baseline AF3（Model 1，灰色）與代理產生的 MSA + AF3（藍色），涵蓋截至 2026 年 11 月 29 日已公開發布實驗 3D 原子座標的 15 個 CASP17 目標。"
+ },
+ {
+  "id": 91,
+  "zh": "Team Premium"
+ },
+ {
+  "id": 92,
+  "zh": "Team Standard"
+ },
+ {
+  "id": 93,
+  "zh": "Team Standard 與 Team Premium 的用量受以下條款規範"
+ },
+ {
+  "id": 94,
+  "zh": "團隊成員安裝支援的用戶端，並使用以下方式登入"
+ },
+ {
+  "id": 95,
+  "zh": "終端機自動執行模式"
+ },
+ {
+  "id": 96,
+  "zh": "終端機指令、工作區外檔案存取，以及允許的 MCP 與瀏覽器動作會自動執行。"
+ },
+ {
+  "id": 97,
+  "zh": "條款與合規範圍"
+ },
+ {
+  "id": 98,
+  "zh": "條款與資料隱私"
+ },
+ {
+  "id": 99,
+  "zh": "條款與隱私"
+ },
+ {
+  "id": 100,
+  "zh": "Antigravity App 僅在新建專案至少有一個\n不受信任的資料夾，且 Restricted Mode 正在封鎖儲存庫\n自訂功能時才會提示你。沒有被封鎖的可執行自訂功能的乾淨資料夾會\n立即開啟，不會中斷你的工作流程。"
+ },
+ {
+  "id": 101,
+  "zh": "App 開啟後呈現空白或深色視窗，且永遠無法載入。"
+ },
+ {
+  "id": 102,
+  "zh": "App 會在你的電腦上執行背景服務。如果安全軟體封鎖該服務，或磁碟已滿，啟動可能會失敗。"
+ },
+ {
+  "id": 103,
+  "zh": "App 啟動時逾時，或在開啟後立即關閉。"
+ },
+ {
+  "id": 104,
+  "zh": "Antigravity App 訊息框上方 Restricted Mode 橫幅，其說明工具提示已開啟，右側有 Trust 按鈕"
+ },
+ {
+  "id": 105,
+  "zh": "Antigravity App 中尚未設定任何方案時的 Select plan 畫面，顯示 No plan found for this account、Get access through my organization 按鈕，以及 Use a Google Cloud project ID"
+ },
+ {
+  "id": 106,
+  "zh": "Antigravity App 的 Select plan 畫面，顯示 Your plans 下已選取 acme.com 的 Google Workspace Business Standard（Managed by acme.com），旁邊有 Gemini Enterprise Plus - acme-cloud-prod（Location: Global）與 Other plan options"
+ },
+ {
+  "id": 107,
+  "zh": "Antigravity App 的 Trust folders 對話框，說明 Restricted Mode、列出不受信任的資料夾路徑，並顯示 Stay restricted 與 Trust 按鈕"
+ },
+ {
+  "id": 108,
+  "zh": "Gemini Admin Console 中 Acme Corp 的 Usage &#x26; spend 頁面，顯示 Pay-as-you-go 用量已開啟、預付點數餘額 $100.00、自動加值已啟用，以及 Buy credits 動作"
+ },
+ {
+  "id": 109,
+  "zh": "Antigravity App 的 Use a Google Cloud project ID 畫面，已選取 Gemini platform API，顯示 Provide Google Cloud Project 設為 acme-cloud-prod，以及 Global、United States 與 Europe 的 Choose Region 選項"
+ },
+ {
+  "id": 110,
+  "zh": "Antigravity App 的 Welcome to Antigravity 畫面，Use enterprise SSO (Workforce Identity Federation) 已展開，顯示 Sign in with SSO 按鈕上方已輸入 Workforce Identity Federation URL"
+ },
+ {
+  "id": 111,
+  "zh": "Antigravity App 的 Welcome to Antigravity 畫面，顯示 Continue with Google 按鈕與 Use enterprise SSO (Workforce Identity Federation) 選項"
+ },
+ {
+  "id": 112,
+  "zh": "管理員的"
+ },
+ {
+  "id": 113,
+  "zh": "基準 MSA（標準 AlphaFold Server 設定）僅找到少數微小的序列片段（全部涵蓋蛋白質不到 30%）。Gemini 代理超越標準蛋白質目錄——挖掘褐藻基因組（Phaeoexplorer）與 petabase 規模的定序檔案庫（Logan SRA）——以找回 9 個獨特的褐藻近緣物種（"
+ },
+ {
+  "id": 114,
+  "zh": "基準 MSA 找到少於 100 個同源序列，其中 30% 是涵蓋蛋白質不到一半的短片段。與案例 1 不同，Gemini 代理保留單鏈結構搜尋命中結果，以免來自不同對稱性複合物的單體模糊三重三聚體介面。取而代之，他們優先處理 421 個新策劃的病毒與環境序列——結合環境 HMM 與 BFD profile 搜尋（232 與 153）、從 Logan SRA contig 挖掘的高鹽病毒序列（19）與轉譯的病毒基因組（17）——以及來自擴充 full-BFD/UniRef90/MGnify 池的 579 個多樣、經覆蓋率篩選的序列。該 1,000 序列比對將短片段從 30% 降至 0.3%，並將高覆蓋率（≥75%）深度從 50 個獨特蛋白質近乎加倍至 94 個——準確度從 TM-score 0.66 提升至 0.92。"
+ },
+ {
+  "id": 115,
+  "zh": "點擊登入時瀏覽器未開啟、瀏覽器顯示已登入後 App 仍停留在登入畫面，或 App 表示你的帳戶無法登入。"
+ },
+ {
+  "id": 116,
+  "zh": "前方挑戰"
+ },
+ {
+  "id": 117,
+  "zh": "下載中斷，或你網路上的防火牆或 proxy 封鎖了 App 用於檢查與下載更新的主機。當更新主機被封鎖時，App 會停止更新且不顯示錯誤。"
+ },
+ {
+  "id": 118,
+  "zh": "本頁範例使用 bash 語法。在 PowerShell 中，使用以下方式擷取回應"
+ },
+ {
+  "id": 119,
+  "zh": "模型暫時忙碌或連線短暫出問題，因此 Antigravity 會自動重試並顯示倒數計時。達到你的方案用量上限時，會改為顯示獨立的上限制訊息。如果重試持續失敗，請選取不同的模型再試一次。"
+ },
+ {
+  "id": 120,
+  "zh": "協調器依失敗模式將 Evolutionary MSA Agents 分派至三條路線之一：透過基因組挖掘與預測結構折疊橋接拯救極端分類學孤兒（T1331）；篩除短片段並豐富全長直系同源物，同時保留折疊橋（T2406、T2421、T2417）；或配對單基因前驅物，並重新平衡或篩選外觀相似的旁系同源物（H2423、H2422）。"
+ },
+ {
+  "id": 121,
+  "zh": "協調器保持基準 MSA 不變，並分派 Symmetric Assembly Agent（T2404）折疊較小、高信心度的子複合物，並以幾何方式組裝完整的 17 鏈環。"
+ },
+ {
+  "id": 122,
+  "zh": "本頁方案適用於個人 Google 帳戶。Google Workspace\n訂閱不包含 Antigravity 用量或更高的個人速率限制；\nWorkspace 組織可以訂閱"
+ },
+ {
+  "id": 123,
+  "zh": "下表列出所有"
+ },
+ {
+  "id": 124,
+  "zh": "該回合因 Antigravity 無法復原的錯誤而停止，例如連線中斷。請再次傳送你的訊息。如果在同一對話中持續發生，請開始新對話。當你"
+ },
+ {
+  "id": 125,
+  "zh": "依 ARR 與 pipeline 影響排名的主題長條；點擊任何長條可篩選逐字客戶引言，並附確切的 Sheet 列引用。"
+ },
+ {
+  "id": 126,
+  "zh": "這些案例研究凸顯 Gemini 代理透過演化比對策劃與多亞基複合物組裝推進結構生物學的潛力，作為一種選擇性的測試時計算方法，為高價值或特性不明的目標——例如病毒蛋白質與大型未特性化複合物——帶來實質效益。這些目標中有一個有趣的觀察：更深的 MSA 並不總是產生更好的結構。雖然結構生物學管線通常最佳化以收集更多同源物，我們的部分準確度提升來自減去序列，讓 AlphaFold 3 能專注於乾淨、全長的演化訊號。Gemini 代理並非強迫每個蛋白質通過單一固定管線，而是診斷每個蛋白質的挑戰，並打造具針對性、以生物學為基礎的假設。有時那意味著透過預測結構資料庫拯救海洋藻類孤兒；有時意味著保留折疊橋並修剪 96% 的片段雜訊；有時意味著利用單基因前驅物切割來拆解外觀相似的旁系同源物；有時則意味著讓比對保持不變，解決 17 鏈環的幾何問題。在 CASP17 上評估時，這種自主代理方法在具挑戰性的目標上帶來實質提升，同時在其他目標上保持相當的效能，在不修改 AF3 本身的情況下提升預測信心與結構準確度。"
+ },
+ {
+  "id": 127,
+  "zh": "第三方模型計費"
+ },
+ {
+  "id": 128,
+  "zh": "第三方模型"
+ },
+ {
+  "id": 129,
+  "zh": "工作與商務帳戶上的第三方模型"
+ },
+ {
+  "id": 130,
+  "zh": "第三方合作夥伴模型預設關閉，當管理員在 Gemini Admin Console 中啟用時，可作為隨用隨付並使用預付點數。試用期間不提供第三方模型。"
+ },
+ {
+  "id": 131,
+  "zh": "此方法針對結構預測中困難的長尾：因有效演化訊號弱與多亞基擴展限制，標準管線停滯的目標。數個實務與科學限制界定了代理方法在今日何處合理，以及何處可能無法改善現有方法的效能。對於大多數取樣良好的蛋白質，基準 AF3 已產生高信心度結構，此代理方法增益甚微。反覆挖掘 petabase 規模的序列檔案庫並執行自訂同源性與結構搜尋，比標準方法更昂貴且更慢，因此可能不適合蛋白質體規模篩選——在那裡成本與延遲考量占主導。"
+ },
+ {
+  "id": 132,
+  "zh": "此資料夾繼承自受信任的父\n目錄、儲存庫根目錄或連結的 Git worktree 的信任。將滑鼠停留在徽章上或聚焦徽章，以查看授予路徑，或點擊"
+ },
+ {
+  "id": 133,
+  "zh": "此資料夾不受信任。點擊"
+ },
+ {
+  "id": 134,
+  "zh": "本頁記錄 Antigravity 原生的"
+ },
+ {
+  "id": 135,
+  "zh": "此專案處於 Restricted Mode"
+ },
+ {
+  "id": 136,
+  "zh": "此版本在設定與選單中新增手動方案與配額重新整理、Overview 面板中的內建瀏覽器啟動器，以及 Marketplace 中四個新的合作夥伴外掛程式。它也強制執行企業瀏覽器 URL 允許清單、在 inline 小工具中新增 Add to Chat 引用，並減少背景磁碟寫入。包含 13 項改進與 26 項修復。"
+ },
+ {
+  "id": 137,
+  "zh": "此版本新增分區設定（組織為 Preferences、Agent 與 System）、來自內建瀏覽器挑選器的 Add to Chat 上下文、圖片上的觸控板捏合縮放、聊天內互動自動化卡片，以及 Marketplace 中十六個新的合作夥伴外掛程式。它也改善 Review Changes 與對話切換速度、強化瀏覽器安全與企業權限政策，並包含 17 項改進與 21 項修復。"
+ },
+ {
+  "id": 138,
+  "zh": "此工作是在 CASP17 提交期限後完成的，因此我們並未正式參加競賽。然而，自完成預測以來，已發表的 CASP17 參賽者摘要揭示了社群中令人振奮的趨同：各團隊獨立探索代理工作流程、深層總體基因組與定序檔案庫挖掘、結構引導的 MSA 豐富化，以及子複合物組裝。我們很高興看到這些共同方向在整個領域成形，並期待社群在此基礎上進一步發展。"
+ },
+ {
+  "id": 139,
+  "zh": "起始提示詞中的三個細節讓 hub 在第一回合就保持可靠："
+ },
+ {
+  "id": 140,
+  "zh": "透過我們與維護者的工作與對話，我們為任何使用程式碼代理貢獻的人整理出六項指引："
+ },
+ {
+  "id": 141,
+  "zh": "Tiiny Host 外部文件"
+ },
+ {
+  "id": 142,
+  "zh": "各模擬引擎節省的時間"
+ },
+ {
+  "id": 143,
+  "zh": "微小的浮點重排可能使最佳化器提早收斂並偽造加速；將領域輸出（力、應力、姿態）與未修改的建置比對，並個別基準測試每項變更。"
+ },
+ {
+  "id": 144,
+  "zh": "若要從全新資料夾建置並自訂你的 Quarterly Review Hub，請遵循\n以下步驟："
+ },
+ {
+  "id": 145,
+  "zh": "為了防禦噬菌體感染，"
+ },
+ {
+  "id": 146,
+  "zh": "若要檢查或變更個別本機資料夾的信任，請開啟"
+ },
+ {
+  "id": 147,
+  "zh": "為了維持平台可靠性、容量與安全，"
+ },
+ {
+  "id": 148,
+  "zh": "若要讓 Agent View 成為預設啟動工作流程的一部分，請開啟"
+ },
+ {
+  "id": 149,
+  "zh": "為了在序列空間中邁出更大步伐，Gemini 策劃了公開 Form II 序列、微調 pLM、產生與天然同源物具 82–96% 一致性的變體，並設計與校準溶解度與 AF3 篩選器以對照已知對照。整體而言，"
+ },
+ {
+  "id": 150,
+  "zh": "若要透過自訂 Gemini 相容端點或企業 LLM proxy 路由請求，也請匯出"
+ },
+ {
+  "id": 151,
+  "zh": "若要分享或封存 hub 的獨立\n副本，請點擊"
+ },
+ {
+  "id": 152,
+  "zh": "為了直接支援該工作，我們已為科學開源維護者提供免費存取"
+ },
+ {
+  "id": 153,
+  "zh": "若要稍後切換到不同專案或區域，請開啟"
+ },
+ {
+  "id": 154,
+  "zh": "為了測試該問題，我們開始使用來自以下來源的同二聚體細菌 Form II 酵素，繪製 Rubisco 的序列–功能景觀"
+ },
+ {
+  "id": 155,
+  "zh": "為了測試 Gemini 的預測器是否能泛化，我們要求模型設計並篩選新一輪（「Round 10」）180 個"
+ },
+ {
+  "id": 156,
+  "zh": "若要在離開辦公桌時於自己的機器上處理本機 checkout，請使用"
+ },
+ {
+  "id": 157,
+  "zh": "總體而言，這些活動闡明了 AI 輔助酵素設計的進展與限制。Gemini 在多樣折疊中可靠地設計了保留功能的本機編輯與序列空間的大步躍進，也學會了更好的"
+ },
+ {
+  "id": 158,
+  "zh": "開啟"
+ },
+ {
+  "id": 159,
+  "zh": "以基準 MSA 折疊的俯視圖進程，依每個殘基 pLDDT 著色："
+ },
+ {
+  "id": 160,
+  "zh": "4,471 殘基 T2404 17 鏈寡聚物的俯視圖進程，比較直接 17 鏈折疊、折疊的 4 鏈扇區，以及組裝的 17 鏈封閉對稱孔"
+ },
+ {
+  "id": 161,
+  "zh": "追蹤整個程式碼庫的後果。"
+ },
+ {
+  "id": 162,
+  "zh": "追蹤權杖消耗，並啟用自動超額或預付點數加值，讓工作流程永不中斷。"
+ },
+ {
+  "id": 163,
+  "zh": "在以下位置追蹤貴組織的點數餘額與支出"
+ },
+ {
+  "id": 164,
+  "zh": "也分流雲端工作階段："
+ },
+ {
+  "id": 165,
+  "zh": "並排分流平行代理"
+ },
+ {
+  "id": 166,
+  "zh": "Tristan Oliver Kwan"
+ },
+ {
+  "id": 167,
+  "zh": "疑難排解登入與存取"
+ },
+ {
+  "id": 168,
+  "zh": "跨機器與視窗的信任"
+ },
+ {
+  "id": 169,
+  "zh": "信任變更自對話中的下一則訊息起生效。如果你在\n工作區 MCP 伺服器已在執行時取消信任資料夾，代理會在下一則訊息停止使用它們，而那些伺服器會在你重新啟動 Antigravity App 時結束。"
+ },
+ {
+  "id": 170,
+  "zh": "在以下位置信任資料夾"
+ },
+ {
+  "id": 171,
+  "zh": "信任或取消信任專案資料夾"
+ },
+ {
+  "id": 172,
+  "zh": "信任更新以原子方式寫入，並在同一台電腦上開啟的\nAntigravity App 視窗間自動重新載入。"
+ },
+ {
+  "id": 173,
+  "zh": "受信任（繼承）："
+ },
+ {
+  "id": 174,
+  "zh": "受信任："
+ },
+ {
+  "id": 175,
+  "zh": "信任資料夾也會允許其父資料夾中的自訂功能，直到其\n儲存庫根目錄。僅信任來源與儲存庫內容\n值得你信任的資料夾。"
+ },
+ {
+  "id": 176,
+  "zh": "在以下位置開啟或關閉 Antigravity"
+ },
+ {
+  "id": 177,
+  "zh": "為你的區域開啟 AI 開發人員工具"
+ },
+ {
+  "id": 178,
+  "zh": "開啟隨用隨付"
+ },
+ {
+  "id": 179,
+  "zh": "自動將重複意見與團隊格式偏好轉化為已儲存的 Rules。"
+ },
+ {
+  "id": 180,
+  "zh": "開啟或關閉 Antigravity 由以下位置管理"
+ },
+ {
+  "id": 181,
+  "zh": "教學輸入與測試套件可能花一半時間在啟動上，且不代表多數研究工作，因此應從已發表論文的真實使用案例與公開 HPC 基準建立基準測試。"
+ },
+ {
+  "id": 182,
+  "zh": "TypeScript"
+ },
+ {
+  "id": 183,
+  "zh": "URL）。將伺服器切換至其 Streamable HTTP URL，或將其設定為透過以下方式橋接的 stdio 伺服器"
+ },
+ {
+  "id": 184,
+  "zh": "解除安裝 GitHub App"
+ },
+ {
+  "id": 185,
+  "zh": "大學實驗室與系所"
+ },
+ {
+  "id": 186,
+  "zh": "無限席位"
+ },
+ {
+  "id": 187,
+  "zh": "未受管理"
+ },
+ {
+  "id": 188,
+  "zh": "未讀"
+ },
+ {
+  "id": 189,
+  "zh": "未沙箱化的指令與工作區外檔案存取需要核准。"
+ },
+ {
+  "id": 190,
+  "zh": "未傳送草稿防護欄"
+ },
+ {
+  "id": 191,
+  "zh": "取消信任"
+ },
+ {
+  "id": 192,
+  "zh": "最多 200 個席位"
+ },
+ {
+  "id": 193,
+  "zh": "更新付款方式"
+ },
+ {
+  "id": 194,
+  "zh": "從以下位置更新至最新版本"
+ },
+ {
+  "id": 195,
+  "zh": "在啟用 AI 開發人員工具前，將 Google Cloud Free Trial 計費帳戶升級為付費 Cloud Billing 帳戶（免費試用 Gemini Enterprise 訂閱僅在連結至開立發票的計費帳戶時，才包含有限的 AI 開發人員工具配額）。"
+ },
+ {
+  "id": 196,
+  "zh": "上游 pull request："
+ },
+ {
+  "id": 197,
+  "zh": "依用量計費"
+ },
+ {
+  "id": 198,
+  "zh": "用量、支出與預付點數"
+ },
+ {
+  "id": 199,
+  "zh": "使用 Advanced SSO"
+ },
+ {
+  "id": 200,
+  "zh": "使用 Antigravity CLI"
+ },
+ {
+  "id": 201,
+  "zh": "透過 Gemini Admin Console 中的隨用隨付預付點數或 Gemini Team 方案，使用 Google Workspace @yourcompany.com 帳戶使用 Antigravity。"
+ },
+ {
+  "id": 202,
+  "zh": "透過 Gemini Platform API（Google Cloud 專案或 Cloud API 金鑰）或個人 Gemini API 金鑰（Google AI Studio），以 $0 席位費、依權杖計費的方式使用 Google Antigravity。"
+ },
+ {
+  "id": 203,
+  "zh": "使用你的 Google Workspace 使用 Antigravity"
+ },
+ {
+  "id": 204,
+  "zh": "使用 Python 3.9 或更新版本並重新登入"
+ },
+ {
+  "id": 205,
+  "zh": "當貴組織透過 Okta、Microsoft Entra ID 或 Ping\nIdentity 等外部身分提供者進行驗證時，使用 Workforce Identity Federation (WIF)："
+ },
+ {
+  "id": 206,
+  "zh": "直接從以下位置使用 Gemini Platform API 的 Google Cloud API 金鑰"
+ },
+ {
+  "id": 207,
+  "zh": "使用 Google Cloud 專案 ID"
+ },
+ {
+  "id": 208,
+  "zh": "透過 Google AI Studio 使用個人 Gemini API 金鑰，依 Gemini API 費率按權杖計費。"
+ },
+ {
+  "id": 209,
+  "zh": "使用企業 SSO (Workforce Identity\nFederation)"
+ },
+ {
+  "id": 210,
+  "zh": "使用企業 SSO (Workforce Identity Federation)"
+ },
+ {
+  "id": 211,
+  "zh": "使用本指南解決跨以下範圍的常見登入、方案選擇、計費、IAM、政策與區域網路問題"
+ },
+ {
+  "id": 212,
+  "zh": "使用統一的 Google 登入，適用於"
+ },
+ {
+  "id": 213,
+  "zh": "使用者全域、組織管理與內建的 MCP 設定"
+ },
+ {
+  "id": 214,
+  "zh": "使用者全域、組織管理與內建的掛鉤"
+ },
+ {
+  "id": 215,
+  "zh": "使用者全域、組織管理與內建的工作流程"
+ },
+ {
+  "id": 216,
+  "zh": "使用者全域、組織管理、內建與對話建立的代理"
+ },
+ {
+  "id": 217,
+  "zh": "使用"
+ },
+ {
+  "id": 218,
+  "zh": "使用 Google Cloud 管理的 Gemini Enterprise？"
+ },
+ {
+  "id": 219,
+  "zh": "使用 Google Workspace、Gemini Team 方案或 Gemini Enterprise？"
+ },
+ {
+  "id": 220,
+  "zh": "使用 Google Workspace？"
+ },
+ {
+  "id": 221,
+  "zh": "使用一個"
+ },
+ {
+  "id": 222,
+  "zh": "Verified Source Trace"
+ },
+ {
+  "id": 223,
+  "zh": "已驗證的工作帳戶"
+ },
+ {
+  "id": 224,
+  "zh": "驗證物理輸出，而不僅是測試通過率。"
+ },
+ {
+  "id": 225,
+  "zh": "驗證匯出摘要"
+ },
+ {
+  "id": 226,
+  "zh": "以小型試驗任務驗證"
+ },
+ {
+  "id": 227,
+  "zh": "驗證你的憑證檔案"
+ },
+ {
+  "id": 228,
+  "zh": "檢視 APBS / PDB2PQR 上游 pull request（23 個已合併）"
+ },
+ {
+  "id": 229,
+  "zh": "檢視 AutoDock Vina 上游 pull request（1 個已合併 · 1 個審查中）"
+ },
+ {
+  "id": 230,
+  "zh": "檢視 CESM 上游 pull request（2 個已合併 · 11 個審查中）"
+ },
+ {
+  "id": 231,
+  "zh": "檢視 CP2K 上游 pull request（19 個已合併）"
+ },
+ {
+  "id": 232,
+  "zh": "檢視 GROMACS 上游 merge request（4 個已合併 · 2 個審查中）"
+ },
+ {
+  "id": 233,
+  "zh": "檢視 LAMMPS 上游 pull request（1 個已合併 · 6 個審查中）"
+ },
+ {
+  "id": 234,
+  "zh": "檢視 SWAT+ 上游 pull request（6 個已合併 · 1 個審查中）"
+ },
+ {
+  "id": 235,
+  "zh": "檢視 WRF 上游 pull request（19 個審查中）"
+ },
+ {
+  "id": 236,
+  "zh": "檢視版本 2.41.1"
+ },
+ {
+  "id": 237,
+  "zh": "檢視版本 2.41.2"
+ },
+ {
+  "id": 238,
+  "zh": "檢視版本 2.42.0"
+ },
+ {
+  "id": 239,
+  "zh": "檢視 Dr. Celray James Chawanda 的推薦"
+ },
+ {
+  "id": 240,
+  "zh": "檢視 Dr. David Dubbeldam 的推薦"
+ },
+ {
+  "id": 241,
+  "zh": "檢視 Dr. Mikkel Ohm Sauer 的推薦"
+ },
+ {
+  "id": 242,
+  "zh": "檢視商務方案定價頁面"
+ },
+ {
+  "id": 243,
+  "zh": "檢視 xTB / tblite 上游 pull request（7 個已合併）"
+ },
+ {
+  "id": 244,
+  "zh": "WRF（區域天氣 &amp; 風暴預報）：平均節省 20% 時間，單一工作流程最高 29%（19 個審查中）"
+ },
+ {
+  "id": 245,
+  "zh": "WRF® 與 CESM® 是 UCAR 的註冊商標。"
+ },
+ {
+  "id": 246,
+  "zh": "WT（1.0×，虛線），推進至後續驗證的建構依設計方法著色（LigandMPNN，藍色；變體，綠色；pLM，橘色）。"
+ },
+ {
+  "id": 247,
+  "zh": "WT（圖 7C）。"
+ },
+ {
+  "id": 248,
+  "zh": "WT 周轉率（所有值相對於"
+ },
+ {
+  "id": 249,
+  "zh": "WT 周轉率。然而，雖然活性變體的多樣性令人驚艷，周轉率相對有限的提升凸顯了改善酵素天然功能活性的挑戰。"
+ },
+ {
+  "id": 250,
+  "zh": "希望每週 pulse 在重新啟動後持續存在"
+ },
+ {
+  "id": 251,
+  "zh": "我們也套用了"
+ },
+ {
+  "id": 252,
+  "zh": "我們要求 Gemini 改善兩種天然酯酶的活性，"
+ },
+ {
+  "id": 253,
+  "zh": "我們評估 15 個已發布實驗結構的 CASP17 目標，比較 Gemini 代理產生的 MSA（藍色）與基準 MSA（灰色）。在這組中，我們凸顯六個範例，涵蓋單鏈孤兒、多副本微生物與病毒複合物，以及四鏈細菌表面外殼。"
+ },
+ {
+  "id": 254,
+  "zh": "我們首先在易於量測的模型反應——4-methylumbelliferyl acetate (4MU-Ac) 的水解——上探索 Gemini 的設計能力。具體而言，我們指派 Gemini 提出更高活性的變體，來自"
+ },
+ {
+  "id": 255,
+  "zh": "我們首先在簡單模型反應上磨練方法，再將其應用於降解有毒塑膠添加劑。最後，我們朝酵素工程的長期目標邁出初步步伐：改善 Rubisco 酵素的催化活性——光合作用的主要瓶頸（圖 1C）。Gemini 成功引導本機編輯與大型序列修改，以提升模型反應的效率並提高 Rubisco 的羧化速率。然而，可靠預測更高活性、組合有益突變，或產生遠離自然的複雜折疊，仍具挑戰。"
+ },
+ {
+  "id": 256,
+  "zh": "我們進一步特性化最佳的 Gemini 識別設計，"
+ },
+ {
+  "id": 257,
+  "zh": "我們給 Gemini 先前 4MU-Ac 酯酶設計的序列、預測結構與量測活性（歷經九輪連續產生），並要求它預測保留集 310 個候選者的活性。其最佳預測器改善了平均精確率"
+ },
+ {
+  "id": 258,
+  "zh": "接著我們使用 Gemini 執行"
+ },
+ {
+  "id": 259,
+  "zh": "我們依引用次數選取頂尖引擎，並對照已發表的超級電腦使用資料與套件下載量，確認它們在實務上被大量使用。接著我們從已發表論文與公開 HPC 工作負載組裝真實基準套件，並盡可能與維護者審查。每個提出的修補程式都必須通過儲存庫的完整測試套件（CP2K 中 5,400 個迴歸測試、LAMMPS 中超過 1,000 個），而典型的已合併修補程式觸及兩個檔案、變更少於 200 行。"
+ },
+ {
+  "id": 260,
+  "zh": "我們著手加速科學家每天使用的軟體，修補程式小到維護者能審查與合併。全面重寫或 GPU 移植在紙面上可帶來大幅提升，但小團隊很少有時間採用與維護。"
+ },
+ {
+  "id": 261,
+  "zh": "我們感謝 John Moult 與 CASP17 主辦團隊，以及貢獻目標結構、使此基準成為可能的實驗結構生物學家。我們感謝 Sameer Velankar (EMBL-EBI)、Oleg Kovalevskiy、Maxwell L. Bileschi、Josh Abramson 與 Jue Wang 在此工作全程提供的寶貴討論與意見，並感謝 Fred Alcober、Adam Brown、Adriana Fernandez Lara、Pushmeet Kohli、Sebastian Nowozin、Zoi Tsangalidou 與 Yunhan Xu 對此工作的支援。"
+ },
+ {
+  "id": 262,
+  "zh": "我們感謝 Noam Prywes (University of Cambridge)、Julia Reisenbauer (Institute of Science and Technology Austria)、Ariane Mora (AITHYRA, Austrian Academy of Sciences) 與 Josh Abramson 在此工作全程提供的寶貴討論與意見。我們也感謝 Fred Alcober、Adam Brown、Adriana Fernandez Lara、Sebastian Nowozin、Yvette Righetti、Zoi Tsangalidou 與 Yunhan Xu 對此工作的支援。"
+ },
+ {
+  "id": 263,
+  "zh": "我們感謝維護者與外部研究人員的善意意見，包括 Ole Schütt、Thomas Kühne 與 Frederick Stein (CP2K)；Thomas Froitzheim、Stefan Grimme 與 Sebastian Ehlert (xTB、tblite 與 dftd4)；Axel Kohlmeyer (LAMMPS)；Diogo Santos-Martins (AutoDock Vina)；Brian Dobbins (CESM)；Wei Wang (WRF)；Celray James Chawanda (SWAT+)；Emma Wolpert (UCL)；以及 APBS 與 PDB2PQR 軟體套件的貢獻者與維護者。在 Google DeepMind，我們感謝 James Spencer、Charlie Beattie、Augustin Žídek、Zac Espinosa、Ankur Mahesh、Sukhdeep Singh、Yunhan Xu、Sebastian Nowozin 與 Pushmeet Kohli。"
+ },
+ {
+  "id": 264,
+  "zh": "弱或雜訊序列比對："
+ },
+ {
+  "id": 265,
+  "zh": "每週一 pulse 檢查，使用 /automation（中級）"
+ },
+ {
+  "id": 266,
+  "zh": "每週共享配額已耗盡"
+ },
+ {
+  "id": 267,
+  "zh": "哪些 Antigravity 工作流程超越 Gemini CLI？"
+ },
+ {
+  "id": 268,
+  "zh": "我在 Jules 中使用的 MCP 伺服器怎麼辦？"
+ },
+ {
+  "id": 269,
+  "zh": "哪些被封鎖、哪些被允許"
+ },
+ {
+  "id": 270,
+  "zh": "什麼是受限模式？"
+ },
+ {
+  "id": 271,
+  "zh": "Cursor plan mode 的 Antigravity 等效功能是什麼？"
+ },
+ {
+  "id": 272,
+  "zh": "什麼是以下功能的等效功能"
+ },
+ {
+  "id": 273,
+  "zh": "/btw 用於快速旁支問題的等效功能是什麼？"
+ },
+ {
+  "id": 274,
+  "zh": "codex exec 用於 CI 與指令碼的等效功能是什麼？"
+ },
+ {
+  "id": 275,
+  "zh": "什麼取代 GitHub issue 標籤、PR 留言回覆、CI Fixer 與 Render 掛鉤？"
+ },
+ {
+  "id": 276,
+  "zh": "你看到的內容"
+ },
+ {
+  "id": 277,
+  "zh": "下一季假設預測滑桿（快速調整）"
+ },
+ {
+  "id": 278,
+  "zh": "當專案包含至少一個不受信任的資料夾時，Antigravity App\n強制執行 Restricted Mode："
+ },
+ {
+  "id": 279,
+  "zh": "當兩者"
+ },
+ {
+  "id": 280,
+  "zh": "建立專案時"
+ },
+ {
+  "id": 281,
+  "zh": "點數耗盡時"
+ },
+ {
+  "id": 282,
+  "zh": "信任或取消信任變更何時生效？"
+ },
+ {
+  "id": 283,
+  "zh": "手動遷移遠端 HTTP MCP 伺服器時，使用 Streamable HTTP 並搭配"
+ },
+ {
+  "id": 284,
+  "zh": "當有多個選項可用時，"
+ },
+ {
+  "id": 285,
+  "zh": "當有多個方案可用時，"
+ },
+ {
+  "id": 286,
+  "zh": "何時使用 Google Cloud console"
+ },
+ {
+  "id": 287,
+  "zh": "當使用者使用以下方式登入時"
+ },
+ {
+  "id": 288,
+  "zh": "當你建立包含具有被封鎖\n自訂功能的不受信任資料夾的專案時，Antigravity App 會開啟"
+ },
+ {
+  "id": 289,
+  "zh": "當你希望以金鑰驗證、無需瀏覽器 OAuth 或本機"
+ },
+ {
+  "id": 290,
+  "zh": "只要開啟的專案處於 Restricted Mode 且有被封鎖的自訂功能，\nAntigravity App 就會顯示"
+ },
+ {
+  "id": 291,
+  "zh": "Google Workspace 使用者可在哪裡找到更多資訊？"
+ },
+ {
+  "id": 292,
+  "zh": "它在哪裡執行"
+ },
+ {
+  "id": 293,
+  "zh": "我應該把全域技能放在哪裡，才能讓 Antigravity App 與 Antigravity CLI 都找到它們？"
+ },
+ {
+  "id": 294,
+  "zh": "雖然 AI 模型每年變得更快更便宜，這些百萬行 Fortran、C 與 C++ 引擎的改進卻慢得多。在英國 ARCHER2 等國家超級電腦上，化學、材料與生物分子執行消耗了超過"
+ },
+ {
+  "id": 295,
+  "zh": "為什麼 Google Workspace 外掛程式，"
+ },
+ {
+  "id": 296,
+  "zh": "為什麼 Google Workspace 外掛程式、/generative_ui 與 /learn 適合此建置"
+ },
+ {
+  "id": 297,
+  "zh": "為什麼我的舊版 SSE MCP 伺服器在遷移後停止運作？"
+ },
+ {
+  "id": 298,
+  "zh": "為什麼建立專案時我沒有看到信任提示？"
+ },
+ {
+  "id": 299,
+  "zh": "為什麼更快的 AI 使模擬引擎成為瓶頸"
+ },
+ {
+  "id": 300,
+  "zh": "Windows 與 macOS："
+ },
+ {
+  "id": 301,
+  "zh": "使用 Google Cloud 專案時，Antigravity 直接將請求路由至"
+ },
+ {
+  "id": 302,
+  "zh": "在小幅編輯保持 100% 設計活性的情況下，我們接著挑戰 Gemini 設計與天然蛋白質約 60% 一致性的序列。Gemini 被禁止使用專門的蛋白質語言、擴散或逆折疊模型，建構了古典方法：比對超過 6,000 個同源物、鎖定催化基序，並使用單位點統計引導突變。出乎意料的是，該簡單方法在緊湊折疊上奏效：6 個緊湊酯酶中有 1 個（62% 序列一致性、與最近同源物相差 87 個突變）乾淨表現，並以與天然近緣物種相當的速率水解 4MU-Ac。然而，在較大的多結構域折疊上，全部 24 個受測設計都無法表現為可溶性蛋白質。"
+ },
+ {
+  "id": 303,
+  "zh": "在管理員設定的界限內，開發人員可疊加本機"
+ },
+ {
+  "id": 304,
+  "zh": "在不修改 AF3 神經權重的情況下，自主的 Gemini 代理群制定生物與幾何假設，並透過模組化 Python 指令碼迭代。範例提示詞要求 Gemini「從第一原理生物學想法自訂每個 MSA 搜尋——理想上至少為每個目標指派一個代理——並在你看到機會之處改善 MSA 產生管線」，並進行多輪迭代。"
+ },
+ {
+  "id": 305,
+  "zh": "Workforce Identity Federation (BYOID)"
+ },
+ {
+  "id": 306,
+  "zh": "Workforce Identity Federation URL"
+ },
+ {
+  "id": 307,
+  "zh": "工作中"
+ },
+ {
+  "id": 308,
+  "zh": "與維護者直接合作，我們在 Google Antigravity 中使用 Gemini 4 模型，加速 10 個最常被引用的開源模擬引擎中的 9 個"
+ },
+ {
+  "id": 309,
+  "zh": "與科學軟體社群合作"
+ },
+ {
+  "id": 310,
+  "zh": "運作於"
+ },
+ {
+  "id": 311,
+  "zh": "Workspace 資格"
+ },
+ {
+  "id": 312,
+  "zh": "Workspace 環境變數"
+ },
+ {
+  "id": 313,
+  "zh": "Workspace 檔案界限"
+ },
+ {
+  "id": 314,
+  "zh": "Workspace 隨用隨付"
+ },
+ {
+  "id": 315,
+  "zh": "Workspace 隨用隨付共享"
+ },
+ {
+  "id": 316,
+  "zh": "Workspace 預付點數不涵蓋"
+ },
+ {
+  "id": 317,
+  "zh": "Workspace 超級管理員"
+ },
+ {
+  "id": 318,
+  "zh": "Workspace 信任 Antigravity App 功能"
+ },
+ {
+  "id": 319,
+  "zh": "Workspace 信任適用於 Antigravity App 中的本機專案，跨\n個別、"
+ },
+ {
+  "id": 320,
+  "zh": "Workspace 信任決策儲存在你的電腦本機，不會跨\n裝置同步，因為受信任資料夾路徑是每台機器專屬的："
+ },
+ {
+  "id": 321,
+  "zh": "Workspace 信任在你在以下位置開啟不熟悉或第三方\n儲存庫時保護你的電腦"
+ },
+ {
+  "id": 322,
+  "zh": "Workspace 信任使用你的本機檔案系統階層與 Git 儲存庫版面，\n因此你不必逐一核准每個子資料夾："
+ },
+ {
+  "id": 323,
+  "zh": "Workspace 信任 | Google Antigravity 文件"
+ },
+ {
+  "id": 324,
+  "zh": "是的。Google Workspace 訂閱不包含 Antigravity 用量、更高的速率\n限制或 AI 點數——即使貴組織訂閱了具 Gemini 功能的 Workspace 方案。\n取而代之，Workspace 組織可透過兩種方式取得 Antigravity，\n無需 Google Cloud 專案："
+ },
+ {
+  "id": 325,
+  "zh": "是的。安裝"
+ },
+ {
+  "id": 326,
+  "zh": "然而，這些模擬方法不僅測試個別候選者。在整個科學社群中，它們也產生訓練快速、領域專屬 ML 模型的開放物理資料：從"
+ },
+ {
+  "id": 327,
+  "zh": "Yoel Sevi"
+ },
+ {
+  "id": 328,
+  "zh": "你也可以從以下位置開始"
+ },
+ {
+  "id": 329,
+  "zh": "你可隨時從 Antigravity App 的三個位置授予或撤銷信任：建立專案時、從 Restricted Mode 橫幅，或在 Project\nSettings 中。"
+ },
+ {
+  "id": 330,
+  "zh": "你不能在同一工作階段中使用 Gemini Admin Console 授權與 Google Cloud console 授權。"
+ },
+ {
+  "id": 331,
+  "zh": "你不需要 Gemini Enterprise 就能在工作中使用 Antigravity。最多 200 個席位的團隊可訂閱"
+ },
+ {
+  "id": 332,
+  "zh": "你明確信任了此資料夾。點擊"
+ },
+ {
+  "id": 333,
+  "zh": "你的管理員可為貴組織啟用 Gemini Team 方案或隨用隨付，讓你能使用 Workspace 使用 Antigravity"
+ },
+ {
+  "id": 334,
+  "zh": "你的程式碼，已提交"
+ },
+ {
+  "id": 335,
+  "zh": "你的本機電腦（或透過以下方式的 SSH Linux 主機"
+ },
+ {
+  "id": 336,
+  "zh": "你的正常系統與使用者環境"
+ },
+ {
+  "id": 337,
+  "zh": "你自己的全域自訂功能、\n內建功能、組織管理自訂功能，以及惰性儲存庫\n指示繼續運作。"
+ },
+ {
+  "id": 338,
+  "zh": "你的方案"
+ },
+ {
+  "id": 339,
+  "zh": "你的方案"
+ },
+ {
+  "id": 340,
+  "zh": "零 GCP 團隊或 Workspace 計費"
+ },
+ {
+  "id": 341,
+  "zh": "[default]），並以以下方式限制導覽"
+ },
+ {
+  "id": 342,
+  "zh": "[default]，或"
+ },
+ {
+  "id": 343,
+  "zh": "關於 Gemini Team 方案中的模型可用性。"
+ },
+ {
+  "id": 344,
+  "zh": "在\n聊天輸入上方。"
+ },
+ {
+  "id": 345,
+  "zh": "存取"
+ },
+ {
+  "id": 346,
+  "zh": "在以下位置開啟或關閉存取"
+ },
+ {
+  "id": 347,
+  "zh": "帳戶"
+ },
+ {
+  "id": 348,
+  "zh": "帳戶（包括 BYOID / Workforce Identity Federation）。"
+ },
+ {
+  "id": 349,
+  "zh": "帳戶（見"
+ }
+]

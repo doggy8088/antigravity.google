@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "Per-conversation presets"
+ },
+ {
+  "id": 2,
+  "en": "Per-trigger handle that pushes notifications into the active agent connection."
+ },
+ {
+  "id": 3,
+  "en": "Per-turn accumulated token usage (snapshotted on completion)."
+ },
+ {
+  "id": 4,
+  "en": "Per-turn stop reason (snapshotted on completion)."
+ },
+ {
+  "id": 5,
+  "en": "Periodic triggers ("
+ },
+ {
+  "id": 6,
+  "en": "Periodic triggers (triggers.every)"
+ },
+ {
+  "id": 7,
+  "en": "Permission Prompt Selections: Fixed permission prompts resetting a chosen scope or edited details after a connection refresh."
+ },
+ {
+  "id": 8,
+  "en": "Permissions and settings"
+ },
+ {
+  "id": 9,
+  "en": "Persist and resume sessions"
+ },
+ {
+  "id": 10,
+  "en": "Persistent-context triage and review agents"
+ },
+ {
+  "id": 11,
+  "en": "Personal skills"
+ },
+ {
+  "id": 12,
+  "en": "Personas and instructions"
+ },
+ {
+  "id": 13,
+  "en": "Personas and instructions - Antigravity SDK"
+ },
+ {
+  "id": 14,
+  "en": "Personas and instructions - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 15,
+  "en": "Personas and instructions - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 16,
+  "en": "Pipeline audit and SQL bug fix"
+ },
+ {
+  "id": 17,
+  "en": "Plain"
+ },
+ {
+  "id": 18,
+  "en": "Plain string (wrapped as"
+ },
+ {
+  "id": 19,
+  "en": "Plain string shorthand"
+ },
+ {
+  "id": 20,
+  "en": "Plan and model notes"
+ },
+ {
+  "id": 21,
+  "en": "Planet-scale distributed graph mining (FarArray)"
+ },
+ {
+  "id": 22,
+  "en": "Planet-scale results: Connected components and InstantEmbedding"
+ },
+ {
+  "id": 23,
+  "en": "Plans Antigravity App Get started"
+ },
+ {
+  "id": 24,
+  "en": "Platform wheels on PyPI include the pre-compiled Go runtime binary\n("
+ },
+ {
+  "id": 25,
+  "en": "Platforms and partner ecosystems"
+ },
+ {
+  "id": 26,
+  "en": "Platforms and robotics"
+ },
+ {
+  "id": 27,
+  "en": "Policies ("
+ },
+ {
+  "id": 28,
+  "en": "Policies (google.antigravity.policy)"
+ },
+ {
+  "id": 29,
+  "en": "Policies and sandboxing"
+ },
+ {
+  "id": 30,
+  "en": "Policies and sandboxing - Antigravity SDK"
+ },
+ {
+  "id": 31,
+  "en": "Policies and sandboxing - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 32,
+  "en": "Policies and sandboxing - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 33,
+  "en": "Policies decide whether"
+ },
+ {
+  "id": 34,
+  "en": "Policy builders, presets,"
+ },
+ {
+  "id": 35,
+  "en": "Policy evaluation precedence"
+ },
+ {
+  "id": 36,
+  "en": "Policy inheritance, hooks, and trajectory inspection"
+ },
+ {
+  "id": 37,
+  "en": "Policy rule builders"
+ },
+ {
+  "id": 38,
+  "en": "PolicyMate external documentation"
+ },
+ {
+  "id": 39,
+  "en": "Populates"
+ },
+ {
+  "id": 40,
+  "en": "Populates empty"
+ },
+ {
+  "id": 41,
+  "en": "Populates turn and session"
+ },
+ {
+  "id": 42,
+  "en": "Positions in"
+ },
+ {
+  "id": 43,
+  "en": "Postmortem and fix drafting"
+ },
+ {
+  "id": 44,
+  "en": "Prefer ADC in production and CI"
+ },
+ {
+  "id": 45,
+  "en": "Prerequisites and imports"
+ },
+ {
+  "id": 46,
+  "en": "Preserved"
+ },
+ {
+  "id": 47,
+  "en": "Preserved if explicitly set on"
+ },
+ {
+  "id": 48,
+  "en": "Preserved if you explicitly passed"
+ },
+ {
+  "id": 49,
+  "en": "Preserves native runtime workspace path containment when combined with"
+ },
+ {
+  "id": 50,
+  "en": "Preset tips"
+ },
+ {
+  "id": 51,
+  "en": "Presets"
+ },
+ {
+  "id": 52,
+  "en": "Press assets"
+ },
+ {
+  "id": 53,
+  "en": "Press guidelines"
+ },
+ {
+  "id": 54,
+  "en": "Preview APIs and dynamic workflows ("
+ },
+ {
+  "id": 55,
+  "en": "Previews"
+ },
+ {
+  "id": 56,
+  "en": "Primary agent reasoning, conversation, and tool orchestration."
+ },
+ {
+  "id": 57,
+  "en": "Primary guides"
+ },
+ {
+  "id": 58,
+  "en": "Primitive"
+ },
+ {
+  "id": 59,
+  "en": "Priority"
+ },
+ {
+  "id": 60,
+  "en": "Privacy Policies"
+ },
+ {
+  "id": 61,
+  "en": "Privacy policies and notices applicable to Google Antigravity."
+ },
+ {
+  "id": 62,
+  "en": "Product UX research"
+ },
+ {
+  "id": 63,
+  "en": "Product and design"
+ },
+ {
+  "id": 64,
+  "en": "Product management"
+ },
+ {
+  "id": 65,
+  "en": "Production Google Cloud workloads, IAM governance, and regional endpoints."
+ },
+ {
+  "id": 66,
+  "en": "Profile code"
+ },
+ {
+  "id": 67,
+  "en": "Profiles hotspots using Amdahl’s law / roofline headroom and builds a 20×–50× faster local proxy evaluator."
+ },
+ {
+  "id": 68,
+  "en": "Progress metadata for"
+ },
+ {
+  "id": 69,
+  "en": "Project setup script"
+ },
+ {
+  "id": 70,
+  "en": "Projects and resources"
+ },
+ {
+  "id": 71,
+  "en": "Promoted to best solution"
+ },
+ {
+  "id": 72,
+  "en": "Prompt a human for structured or freeform input. Requires explicit inclusion in"
+ },
+ {
+  "id": 73,
+  "en": "Prompt in the terminal with"
+ },
+ {
+  "id": 74,
+  "en": "Prompt in the terminal with AskQuestionHook"
+ },
+ {
+  "id": 75,
+  "en": "Prompt-to-architecture scaffolding"
+ },
+ {
+  "id": 76,
+  "en": "Prompts"
+ },
+ {
+  "id": 77,
+  "en": "Protocol"
+ },
+ {
+  "id": 78,
+  "en": "Provide Feedback Reliability: Fixed"
+ },
+ {
+  "id": 79,
+  "en": "Provide an explicit JSON schema ("
+ },
+ {
+  "id": 80,
+  "en": "Provide an explicit JSON schema (ToolWithSchema)"
+ },
+ {
+  "id": 81,
+  "en": "Provide strictly one of"
+ },
+ {
+  "id": 82,
+  "en": "Proxy score"
+ },
+ {
+  "id": 83,
+  "en": "Public modules"
+ },
+ {
+  "id": 84,
+  "en": "Published to workspace"
+ },
+ {
+  "id": 85,
+  "en": "PyPI package"
+ },
+ {
+  "id": 86,
+  "en": "Pydantic"
+ },
+ {
+  "id": 87,
+  "en": "Pydantic model"
+ },
+ {
+  "id": 88,
+  "en": "Pydantic model containing"
+ },
+ {
+  "id": 89,
+  "en": "Python 3.10 or later"
+ },
+ {
+  "id": 90,
+  "en": "Python 3.10+ (macOS, Linux, Windows wheels)"
+ },
+ {
+  "id": 91,
+  "en": "Python SDK ("
+ },
+ {
+  "id": 92,
+  "en": "Python code controls phases,"
+ },
+ {
+  "id": 93,
+  "en": "Python logger level (attach a standard logging handler to display output;"
+ },
+ {
+  "id": 94,
+  "en": "QA verification"
+ },
+ {
+  "id": 95,
+  "en": "Qualitative and log synthesis at scale"
+ },
+ {
+  "id": 96,
+  "en": "Quantitative metric (latency, throughput, memory, kernel speed)"
+ },
+ {
+  "id": 97,
+  "en": "Question Card Formatting: Fixed text containing dollar signs in agent questions rendering as math formulas."
+ },
+ {
+  "id": 98,
+  "en": "Queued Message Send Now: Fixed sending a queued message immediately clearing the chat input."
+ },
+ {
+  "id": 99,
+  "en": "Queued Message Status: Updated the queued messages card to show what a waiting message is blocked on, such as running tasks."
+ },
+ {
+  "id": 100,
+  "en": "Quick Gemini Enterprise setup without a Google Cloud project, region, or ADC."
+ },
+ {
+  "id": 101,
+  "en": "Quick GitHub start"
+ },
+ {
+  "id": 102,
+  "en": "Quick single-block rules or domain context."
+ },
+ {
+  "id": 103,
+  "en": "Quickstart - Antigravity SDK"
+ },
+ {
+  "id": 104,
+  "en": "Quickstart - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 105,
+  "en": "Quickstart - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 106,
+  "en": "Quota and credits"
+ },
+ {
+  "id": 107,
+  "en": "Quote Navigation: Fixed clicking quoted-text chips not jumping to the original passage in long conversations or math content."
+ },
+ {
+  "id": 108,
+  "en": "RSS feed"
+ },
+ {
+  "id": 109,
+  "en": "RTL and dataflow documentation"
+ },
+ {
+  "id": 110,
+  "en": "RTL and silicon verification"
+ },
+ {
+  "id": 111,
+  "en": "Rainstorm mode (quick tweak)"
+ },
+ {
+  "id": 112,
+  "en": "Raised inside a running workflow script when"
+ },
+ {
+  "id": 113,
+  "en": "Raises"
+ },
+ {
+  "id": 114,
+  "en": "Rapid review comment resolution"
+ },
+ {
+  "id": 115,
+  "en": "Rather than asking a human engineer to manually annotate mutable hot loops, or relying on a central planner to decompose the codebase up front, each worker agent explores the codebase bottom-up. The workers profile execution, estimate each region’s cost share and reducible gap to its analytical floor (such as"
+ },
+ {
+  "id": 116,
+  "en": "Re-runs full tests"
+ },
+ {
+  "id": 117,
+  "en": "Read file contents from disk."
+ },
+ {
+  "id": 118,
+  "en": "Read more"
+ },
+ {
+  "id": 119,
+  "en": "Read the Gemini Enterprise announcement"
+ },
+ {
+  "id": 120,
+  "en": "Read the Teamwork docs"
+ },
+ {
+  "id": 121,
+  "en": "Read turn token usage and stop reason"
+ },
+ {
+  "id": 122,
+  "en": "Real-time response token streaming ("
+ },
+ {
+  "id": 123,
+  "en": "Real-world codebase optimization presents a distinct challenge: progress is governed by a quantitative benchmark, and running that benchmark is often far slower than generating candidate edits. The agents behind these results solve this by jointly discovering"
+ },
+ {
+  "id": 124,
+  "en": "Reasoning depth enum for thinking-capable Gemini models."
+ },
+ {
+  "id": 125,
+  "en": "Rechecked after every true evaluation"
+ },
+ {
+  "id": 126,
+  "en": "Recommendation and intent modeling"
+ },
+ {
+  "id": 127,
+  "en": "Recommended for production agents that need a custom persona and structured guidelines."
+ },
+ {
+  "id": 128,
+  "en": "Recommended hardware"
+ },
+ {
+  "id": 129,
+  "en": "Records median score to evaluation ledger"
+ },
+ {
+  "id": 130,
+  "en": "Records the optimization contract and allowlisted paths, measures the untouched baseline and noise spread, and lets you steer priorities mid-run."
+ },
+ {
+  "id": 131,
+  "en": "Records the optimization contract, measures the untouched baseline and noise spread, and stays available throughout the campaign so you can inspect live progress or steer priorities mid-run."
+ },
+ {
+  "id": 132,
+  "en": "Redirecting generated artifacts, scratch files, and media storage to a custom absolute"
+ },
+ {
+  "id": 133,
+  "en": "Reduced inputs · Hot-loop harness · Filtered tests · Static cost model"
+ },
+ {
+  "id": 134,
+  "en": "Refactoring and migrations"
+ },
+ {
+  "id": 135,
+  "en": "Regardless of subscription type, all product analytics data (e.g., general usage patterns such as feature adoption and active user counts) is handled in accordance with the"
+ },
+ {
+  "id": 136,
+  "en": "Regardless of the order rules appear in"
+ },
+ {
+  "id": 137,
+  "en": "Region (for example,"
+ },
+ {
+  "id": 138,
+  "en": "Register an interaction hook"
+ },
+ {
+  "id": 139,
+  "en": "Registering Python functions as tools and persisting cross-turn session state with injected"
+ },
+ {
+  "id": 140,
+  "en": "Registering a custom tool whose name matches a built-in tool’s runtime declaration name (such as"
+ },
+ {
+  "id": 141,
+  "en": "Related examples"
+ },
+ {
+  "id": 142,
+  "en": "Related examples and next steps"
+ },
+ {
+  "id": 143,
+  "en": "Related lifecycle and preview features"
+ },
+ {
+  "id": 144,
+  "en": "Relative"
+ },
+ {
+  "id": 145,
+  "en": "Relative or"
+ },
+ {
+  "id": 146,
+  "en": "Release status"
+ },
+ {
+  "id": 147,
+  "en": "Relevant features for"
+ },
+ {
+  "id": 148,
+  "en": "Relevant stories"
+ },
+ {
+  "id": 149,
+  "en": "Remote\nConversations"
+ },
+ {
+  "id": 150,
+  "en": "Remote Agents automatically load customization files inside the remote\nenvironment:"
+ },
+ {
+  "id": 151,
+  "en": "Remote Agents include a built-in browser agent that runs inside the cloud\nenvironment so the agent can open web pages, interact with running apps, inspect\nconsole and network activity, and verify visual changes as part of a task. On\ndesktop browsers at"
+ },
+ {
+  "id": 152,
+  "en": "Remote Agents offer supported Marketplace plugins—including"
+ },
+ {
+  "id": 153,
+  "en": "Remote Agents option missing or conversations won’t start"
+ },
+ {
+  "id": 154,
+  "en": "Remote Agents use separate global permission settings\n("
+ },
+ {
+  "id": 155,
+  "en": "Remote Agents use their own permission settings separately from your local\nmachine. Unless you change it, the default permission preset for Remote Agents\nis"
+ },
+ {
+  "id": 156,
+  "en": "Remote agent CLI sessions run in their own remote environment rather than your\nlocal directory, and only open remote conversations (launch"
+ },
+ {
+  "id": 157,
+  "en": "Remote agent CLI sessions use your local"
+ },
+ {
+  "id": 158,
+  "en": "Remote streamable HTTP servers ("
+ },
+ {
+  "id": 159,
+  "en": "Remote streamable HTTP servers (McpStreamableHttpServer)"
+ },
+ {
+  "id": 160,
+  "en": "Remove a configured MCP server."
+ },
+ {
+  "id": 161,
+  "en": "Removing tools vs. denying calls"
+ },
+ {
+  "id": 162,
+  "en": "Repeatable audits, fan-out/fan-in pipelines, and deterministic multi-step orchestration with schema-typed intermediate outputs."
+ },
+ {
+  "id": 163,
+  "en": "Repeatable environments, credentials, and skills"
+ },
+ {
+  "id": 164,
+  "en": "Replaced completely"
+ },
+ {
+  "id": 165,
+  "en": "Repository setup ("
+ },
+ {
+  "id": 166,
+  "en": "Repository skills"
+ },
+ {
+  "id": 167,
+  "en": "Repository skills committed under"
+ },
+ {
+  "id": 168,
+  "en": "Repository-level performance engineering:"
+ },
+ {
+  "id": 169,
+  "en": "Request review"
+ },
+ {
+  "id": 170,
+  "en": "Required credentials"
+ },
+ {
+  "id": 171,
+  "en": "Research-to-deck synthesis artifacts"
+ },
+ {
+  "id": 172,
+  "en": "Reserved flag for automatic weight downloads (currently has no effect in"
+ },
+ {
+  "id": 173,
+  "en": "Reserved flag for automatic weight downloads (currently not enforced in"
+ },
+ {
+  "id": 174,
+  "en": "Resilient device test workflows"
+ },
+ {
+  "id": 175,
+  "en": "Resolved path to the"
+ },
+ {
+  "id": 176,
+  "en": "Responses, streaming, and conversations"
+ },
+ {
+  "id": 177,
+  "en": "Restricts built-in tools to"
+ },
+ {
+  "id": 178,
+  "en": "Resume a remote conversation by ID"
+ },
+ {
+  "id": 179,
+  "en": "Resumes an existing session in"
+ },
+ {
+  "id": 180,
+  "en": "Resumes the session if"
+ },
+ {
+  "id": 181,
+  "en": "Retire stalled"
+ },
+ {
+  "id": 182,
+  "en": "Retries"
+ },
+ {
+  "id": 183,
+  "en": "Retrieve and validate structured payloads"
+ },
+ {
+  "id": 184,
+  "en": "Retry and backoff configuration"
+ },
+ {
+  "id": 185,
+  "en": "Retry ceiling ("
+ },
+ {
+  "id": 186,
+  "en": "Return Pydantic models and multimodal media"
+ },
+ {
+  "id": 187,
+  "en": "Return a non-empty"
+ },
+ {
+  "id": 188,
+  "en": "Return multimodal media from custom tools"
+ },
+ {
+  "id": 189,
+  "en": "Return type"
+ },
+ {
+  "id": 190,
+  "en": "Returns"
+ },
+ {
+  "id": 191,
+  "en": "Returns a benchmark preset copy with"
+ },
+ {
+  "id": 192,
+  "en": "Returns a copy with"
+ },
+ {
+  "id": 193,
+  "en": "Returns the parsed structured output from the most recent root"
+ },
+ {
+  "id": 194,
+  "en": "Returns the underlying reentrant lock ("
+ },
+ {
+  "id": 195,
+  "en": "Reusable financial workflow skills"
+ },
+ {
+  "id": 196,
+  "en": "Reusable migration harnesses"
+ },
+ {
+  "id": 197,
+  "en": "Reusable workflows and workspace instructions"
+ },
+ {
+  "id": 198,
+  "en": "Review changes in the editor - IDE extensions"
+ },
+ {
+  "id": 199,
+  "en": "Review changes in the editor - IDE extensions IDE extensions Features"
+ },
+ {
+  "id": 200,
+  "en": "Review code, run terminal commands, preview, and browse"
+ },
+ {
+  "id": 201,
+  "en": "Review the implementation plan"
+ },
+ {
+  "id": 202,
+  "en": "Rich walkthrough and diagram artifacts"
+ },
+ {
+  "id": 203,
+  "en": "Roles and teams"
+ },
+ {
+  "id": 204,
+  "en": "Root"
+ },
+ {
+  "id": 205,
+  "en": "Root directory for runtime data,"
+ },
+ {
+  "id": 206,
+  "en": "Route multiple modalities with"
+ },
+ {
+  "id": 207,
+  "en": "Route multiple modalities with ModelTarget"
+ },
+ {
+  "id": 208,
+  "en": "Route through a custom gateway or proxy"
+ },
+ {
+  "id": 209,
+  "en": "Routes shorthand models to"
+ },
+ {
+  "id": 210,
+  "en": "Routes to Gemini Enterprise ("
+ },
+ {
+  "id": 211,
+  "en": "Rule-based code pre-reviews"
+ },
+ {
+  "id": 212,
+  "en": "Rules and skills"
+ },
+ {
+  "id": 213,
+  "en": "Run Antigravity agents on your own hardware using local models without a cloud\nAPI key or internet connection. Choose between two configuration classes based\non how you host your weights:"
+ },
+ {
+  "id": 214,
+  "en": "Run Google Antigravity SDK agents offline on local hardware with Gemma 4 and LiteRT (including on-device vision and prefix caching) or Ollama, LM Studio, and vLLM."
+ },
+ {
+  "id": 215,
+  "en": "Run Google Antigravity agent sessions in an isolated, Google-managed cloud environment from the Antigravity App, the Antigravity CLI, or any web browser."
+ },
+ {
+  "id": 216,
+  "en": "Run Google Search queries for live web information."
+ },
+ {
+  "id": 217,
+  "en": "Run agents offline with Gemma 4 and LiteRT (including on-device vision and KV prefix caching) or Ollama, LM Studio, and vLLM."
+ },
+ {
+  "id": 218,
+  "en": "Run an evaluation and inspect the trajectory"
+ },
+ {
+  "id": 219,
+  "en": "Run an interactive development REPL"
+ },
+ {
+  "id": 220,
+  "en": "Run an interactive terminal session"
+ },
+ {
+  "id": 221,
+  "en": "Run built-in slash commands programmatically"
+ },
+ {
+  "id": 222,
+  "en": "Run the agent script in your terminal:"
+ },
+ {
+  "id": 223,
+  "en": "Run the standalone script from your host application by passing"
+ },
+ {
+  "id": 224,
+  "en": "Run your first agent"
+ },
+ {
+  "id": 225,
+  "en": "Runnable tests + true benchmark"
+ },
+ {
+  "id": 226,
+  "en": "Running local shell commands with"
+ },
+ {
+  "id": 227,
+  "en": "Running periodic"
+ },
+ {
+  "id": 228,
+  "en": "Runs agents offline with on-device"
+ },
+ {
+  "id": 229,
+  "en": "Runs correctness-cheat"
+ },
+ {
+  "id": 230,
+  "en": "Runs full test suite"
+ },
+ {
+  "id": 231,
+  "en": "Runs shell commands inside the OS-level sandbox when supported on the host, reporting availability on"
+ },
+ {
+  "id": 232,
+  "en": "Runtime hook evaluation"
+ },
+ {
+  "id": 233,
+  "en": "Runtime identifier of the active conversation session."
+ },
+ {
+  "id": 234,
+  "en": "Runtime tool errors"
+ },
+ {
+  "id": 235,
+  "en": "Runtime-assigned session ID (populated once the first live step of a turn is received), or"
+ },
+ {
+  "id": 236,
+  "en": "SDK authentication"
+ },
+ {
+  "id": 237,
+  "en": "SDK quickstart"
+ },
+ {
+  "id": 238,
+  "en": "SLOW OUTER LOOP · MINUTES TO HOURS (CLEAN-ROOM)"
+ },
+ {
+  "id": 239,
+  "en": "SQL engineering"
+ },
+ {
+  "id": 240,
+  "en": "Safety, lifecycle hooks, triggers, and observability"
+ },
+ {
+  "id": 241,
+  "en": "Sales and GTM"
+ },
+ {
+  "id": 242,
+  "en": "Sample code and next steps"
+ },
+ {
+  "id": 243,
+  "en": "Samples"
+ },
+ {
+  "id": 244,
+  "en": "Sandboxed workspace isolation"
+ },
+ {
+  "id": 245,
+  "en": "Save as a 3D file (export)"
+ },
+ {
+  "id": 246,
+  "en": "Save the following script as"
+ },
+ {
+  "id": 247,
+  "en": "Saving a session trajectory with"
+ },
+ {
+  "id": 248,
+  "en": "Scale multi-workspace agent workflows across the app, CLI, and IDE extensions with higher 5-hour refreshed quotas."
+ },
+ {
+  "id": 249,
+  "en": "Scale: From single-machine graph mining to 1.14 trillion edges with FarArray"
+ },
+ {
+  "id": 250,
+  "en": "Schedule a one-shot timer or recurring cron job during a session."
+ },
+ {
+  "id": 251,
+  "en": "Schedule tasks and run agent swarms"
+ },
+ {
+  "id": 252,
+  "en": "Scheduled and CI/CD UI testing"
+ },
+ {
+  "id": 253,
+  "en": "Scheduled automations and cron agents"
+ },
+ {
+  "id": 254,
+  "en": "Scheduled content and site audits"
+ },
+ {
+  "id": 255,
+  "en": "Scheduled morning briefings"
+ },
+ {
+  "id": 256,
+  "en": "Scheduled operations and anomaly cron"
+ },
+ {
+  "id": 257,
+  "en": "Scheduled status and drift monitors"
+ },
+ {
+  "id": 258,
+  "en": "Schema-aware query optimization"
+ },
+ {
+  "id": 259,
+  "en": "Schema-validated SQL migration"
+ },
+ {
+  "id": 260,
+  "en": "Schemas"
+ },
+ {
+  "id": 261,
+  "en": "Science and research"
+ },
+ {
+  "id": 262,
+  "en": "Scientific computing and AI research"
+ },
+ {
+  "id": 263,
+  "en": "Scope custom tools to a subagent"
+ },
+ {
+  "id": 264,
+  "en": "Scoped custom tools and model overrides"
+ },
+ {
+  "id": 265,
+  "en": "Scopes contract"
+ },
+ {
+  "id": 266,
+  "en": "Screen Reader Accessibility: Fixed duplicate link announcements and added screen reader announcements when copying content."
+ },
+ {
+  "id": 267,
+  "en": "Screens out"
+ },
+ {
+  "id": 268,
+  "en": "Script"
+ },
+ {
+  "id": 269,
+  "en": "Scripted 3D scene prototyping"
+ },
+ {
+  "id": 270,
+  "en": "Scroll Position After Approval: Fixed the conversation jumping after approving a command or permission request."
+ },
+ {
+  "id": 271,
+  "en": "Seamless access to DeepMind models"
+ },
+ {
+  "id": 272,
+  "en": "Search file contents within directories (grep). Legacy tool; off by default."
+ },
+ {
+  "id": 273,
+  "en": "Search legislation, regulation, hearings and transcripts, and read your PolicyMate feed, daily briefings and upcoming events."
+ },
+ {
+  "id": 274,
+  "en": "Section titled “/schedule compared with automations”"
+ },
+ {
+  "id": 275,
+  "en": "Section titled “60-second ring race (intermediate)”"
+ },
+ {
+  "id": 276,
+  "en": "Section titled “API reference”"
+ },
+ {
+  "id": 277,
+  "en": "Section titled “AST validation rules and source helpers”"
+ },
+ {
+  "id": 278,
+  "en": "Section titled “Advanced endpoint options with GeminiAPIEndpoint”"
+ },
+ {
+  "id": 279,
+  "en": "Section titled “Agent configuration classes”"
+ },
+ {
+  "id": 280,
+  "en": "Section titled “AgentConfig preset methods and DebugConfig”"
+ },
+ {
+  "id": 281,
+  "en": "Section titled “Allowlist or denylist server tools”"
+ },
+ {
+  "id": 282,
+  "en": "Section titled “Antigravity SDK overview”"
+ },
+ {
+  "id": 283,
+  "en": "Section titled “Authenticate with ADC”"
+ },
+ {
+  "id": 284,
+  "en": "Section titled “Authoring modes”"
+ },
+ {
+  "id": 285,
+  "en": "Section titled “Automated safety assessment (policy.auto)”"
+ },
+ {
+  "id": 286,
+  "en": "Section titled “Automatic lightweight preset and compaction”"
+ },
+ {
+  "id": 287,
+  "en": "Section titled “Automations and Swarm”"
+ },
+ {
+  "id": 288,
+  "en": "Section titled “Background triggers”"
+ },
+ {
+  "id": 289,
+  "en": "Section titled “Beta namespace and workflows (google.antigravity.beta)”"
+ },
+ {
+  "id": 290,
+  "en": "Section titled “Boundary types (google.antigravity.types)”"
+ },
+ {
+  "id": 291,
+  "en": "Section titled “Browse and manage plugins in the app”"
+ },
+ {
+  "id": 292,
+  "en": "Section titled “Built-in policy presets”"
+ },
+ {
+  "id": 293,
+  "en": "Section titled “Cancel in-flight turns”"
+ },
+ {
+  "id": 294,
+  "en": "Section titled “Capabilities and BuiltinTools”"
+ },
+ {
+  "id": 295,
+  "en": "Section titled “Catching SDK exceptions and cancellation”"
+ },
+ {
+  "id": 296,
+  "en": "Section titled “ChatResponse and stream chunks (google.antigravity.types)”"
+ },
+ {
+  "id": 297,
+  "en": "Section titled “Choose a BudgetScope for resumed sessions”"
+ },
+ {
+  "id": 298,
+  "en": "Section titled “Choose a multi-agent pattern”"
+ },
+ {
+  "id": 299,
+  "en": "Section titled “Choose a system instructions format”"
+ },
+ {
+  "id": 300,
+  "en": "Section titled “Combine with streaming and multimodal inputs”"
+ },
+ {
+  "id": 301,
+  "en": "Section titled “Common fields (AgentConfig and local configs)”"
+ },
+ {
+  "id": 302,
+  "en": "Section titled “Common hook patterns”"
+ },
+ {
+  "id": 303,
+  "en": "Section titled “Compare authentication paths”"
+ },
+ {
+  "id": 304,
+  "en": "Section titled “Conditional predicates with when”"
+ },
+ {
+  "id": 305,
+  "en": "Section titled “Configuration reference”"
+ },
+ {
+  "id": 306,
+  "en": "Section titled “Configure authentication”"
+ },
+ {
+  "id": 307,
+  "en": "Section titled “Configure built-in capabilities”"
+ },
+ {
+  "id": 308,
+  "en": "Section titled “Configure context compaction”"
+ },
+ {
+  "id": 309,
+  "en": "Section titled “Configure shell execution (RunCommandConfig)”"
+ },
+ {
+  "id": 310,
+  "en": "Section titled “Configure with Python arguments or environment variables”"
+ },
+ {
+  "id": 311,
+  "en": "Section titled “Configure workspaces, environment, and default safety”"
+ },
+ {
+  "id": 312,
+  "en": "Section titled “Connect MCP servers”"
+ },
+ {
+  "id": 313,
+  "en": "Section titled “Consume ChatResponse streams”"
+ },
+ {
+  "id": 314,
+  "en": "Section titled “Consume multiple cursors concurrently”"
+ },
+ {
+  "id": 315,
+  "en": "Section titled “Continue execution at idle (@hooks.stop)”"
+ },
+ {
+  "id": 316,
+  "en": "Section titled “Control interaction style with AgentBehavior”"
+ },
+ {
+  "id": 317,
+  "en": "Section titled “Control large MCP output spillover (mcp_max_output_bytes)”"
+ },
+ {
+  "id": 318,
+  "en": "Section titled “Control reconnection with SessionContinuationMode”"
+ },
+ {
+  "id": 319,
+  "en": "Section titled “Conversation (google.antigravity.conversation.conversation)”"
+ },
+ {
+  "id": 320,
+  "en": "Section titled “Conversation methods and properties”"
+ },
+ {
+  "id": 321,
+  "en": "Section titled “Core foundations, authentication, and models”"
+ },
+ {
+  "id": 322,
+  "en": "Section titled “Current limitations”"
+ },
+ {
+  "id": 323,
+  "en": "Section titled “Custom Python tools”"
+ },
+ {
+  "id": 324,
+  "en": "Section titled “Custom conversation IDs”"
+ },
+ {
+  "id": 325,
+  "en": "Section titled “Custom long-lived triggers (@triggers.trigger)”"
+ },
+ {
+  "id": 326,
+  "en": "Section titled “Declare in-memory skills (InlineSkill)”"
+ },
+ {
+  "id": 327,
+  "en": "Section titled “Decorated Python functions (@workflows.define)”"
+ },
+ {
+  "id": 328,
+  "en": "Section titled “Deep-dive examples (examples/deep_dives/)”"
+ },
+ {
+  "id": 329,
+  "en": "Section titled “Default models and merge precedence”"
+ },
+ {
+  "id": 330,
+  "en": "Section titled “Default security posture”"
+ },
+ {
+  "id": 331,
+  "en": "Section titled “Direct tool calls and ToolError handling”"
+ },
+ {
+  "id": 332,
+  "en": "Section titled “Disable subagent delegation”"
+ },
+ {
+  "id": 333,
+  "en": "Section titled “Dynamic self-delegation”"
+ },
+ {
+  "id": 334,
+  "en": "Section titled “Dynamic tool updates”"
+ },
+ {
+  "id": 335,
+  "en": "Section titled “Enforce a response schema”"
+ },
+ {
+  "id": 336,
+  "en": "Section titled “Enforce execution budgets and handle stop reasons”"
+ },
+ {
+  "id": 337,
+  "en": "Section titled “Enforce safety policies on MCP tools”"
+ },
+ {
+  "id": 338,
+  "en": "Section titled “Environment and credentials”"
+ },
+ {
+  "id": 339,
+  "en": "Section titled “Environment variables reference”"
+ },
+ {
+  "id": 340,
+  "en": "Section titled “Environment variables”"
+ },
+ {
+  "id": 341,
+  "en": "Section titled “Error handling”"
+ },
+ {
+  "id": 342,
+  "en": "Section titled “Evaluations and benchmarks”"
+ },
+ {
+  "id": 343,
+  "en": "Section titled “Examples”"
+ },
+ {
+  "id": 344,
+  "en": "Section titled “Exception hierarchy”"
+ },
+ {
+  "id": 345,
+  "en": "Section titled “Execute workflows and inspect results”"
+ },
+ {
+  "id": 346,
+  "en": "Section titled “Explore the SDK documentation”"
+ },
+ {
+  "id": 347,
+  "en": "Section titled “Extend”"
+ },
+ {
+  "id": 348,
+  "en": "Section titled “External .py workflow scripts (script_path)”"
+ },
+ {
+  "id": 349,
+  "en": "Section titled “External OpenAI-compatible servers (LocalOpenAIAgentConfig)”"
+ },
+ {
+  "id": 350,
+  "en": "Section titled “Extract typed data from images and documents”"
+ }
+]

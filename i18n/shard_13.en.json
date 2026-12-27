@@ -1,0 +1,3846 @@
+[
+ {
+  "id": 12493,
+  "en": "features-square.png"
+ },
+ {
+  "id": 12494,
+  "en": "fence attached to the formula on the same line now renders, and no longer swallows the markdown that follows it. Row spacing like"
+ },
+ {
+  "id": 12495,
+  "en": "field"
+ },
+ {
+  "id": 12496,
+  "en": "field accepts either a standard string or a list of text blocks. The following two formats are equivalent:"
+ },
+ {
+  "id": 12497,
+  "en": "field in"
+ },
+ {
+  "id": 12498,
+  "en": "field in the ADC file"
+ },
+ {
+  "id": 12499,
+  "en": "field is now mandatory in MCP server configurations and validated as a proper Python identifier."
+ },
+ {
+  "id": 12500,
+  "en": "field names its type:"
+ },
+ {
+  "id": 12501,
+  "en": "field reports the terminal state of the run:"
+ },
+ {
+  "id": 12502,
+  "en": "field to"
+ },
+ {
+  "id": 12503,
+  "en": "field to get the text for the current turn."
+ },
+ {
+  "id": 12504,
+  "en": "field to specify which tools trigger the hook:"
+ },
+ {
+  "id": 12505,
+  "en": "field to the JSON payload passed to custom status line and window title scripts, so they can show the active conversation's name and pick up renames immediately."
+ },
+ {
+  "id": 12506,
+  "en": "field to the status line data model, exposing unrounded estimated session costs to track running token spend."
+ },
+ {
+  "id": 12507,
+  "en": "field when calculating per-turn usage deltas."
+ },
+ {
+  "id": 12508,
+  "en": "field. Legacy fields like"
+ },
+ {
+  "id": 12509,
+  "en": "field. Wait until you receive the"
+ },
+ {
+  "id": 12510,
+  "en": "fields ("
+ },
+ {
+  "id": 12511,
+  "en": "fields as the"
+ },
+ {
+  "id": 12512,
+  "en": "fields."
+ },
+ {
+  "id": 12513,
+  "en": "file"
+ },
+ {
+  "id": 12514,
+  "en": "file (located at"
+ },
+ {
+  "id": 12515,
+  "en": "file and may also contain other helper files such as scripts to run. The sidecar’s directory also acts as the current working directory for the sidecar’s command."
+ },
+ {
+  "id": 12516,
+  "en": "file at its root to identify the directory\nas a plugin and define its metadata:"
+ },
+ {
+  "id": 12517,
+  "en": "file at your workspace root to outline specific directory standards, styling paradigms, test command parameters, and deprecation warnings. The agent automatically parses these rules on startup and consults them before suggesting changes."
+ },
+ {
+  "id": 12518,
+  "en": "file begins with YAML frontmatter defining its name and\ntriggering criteria:"
+ },
+ {
+  "id": 12519,
+  "en": "file completion, and standard audio attachments alongside reliability and terminal layout fixes."
+ },
+ {
+  "id": 12520,
+  "en": "file failing as an unsupported media type, by normalizing non-canonical MIME types such as"
+ },
+ {
+  "id": 12521,
+  "en": "file has no effect"
+ },
+ {
+  "id": 12522,
+  "en": "file inside"
+ },
+ {
+  "id": 12523,
+  "en": "file links instead of rich artifact cards when the CLI's application data directory differs from the default bundle name."
+ },
+ {
+  "id": 12524,
+  "en": "file located in your\ncustomization directory:"
+ },
+ {
+  "id": 12525,
+  "en": "file maps hook names to their event configurations:"
+ },
+ {
+  "id": 12526,
+  "en": "file mentions,"
+ },
+ {
+  "id": 12527,
+  "en": "file path autocompletion by indexing empty directories alongside files in ripgrep search results, enabling directory-only and unpopulated structures to be traversed."
+ },
+ {
+  "id": 12528,
+  "en": "file path completion in large workspaces by running the lookup through the bundled"
+ },
+ {
+  "id": 12529,
+  "en": "file path completion powered by bundled"
+ },
+ {
+  "id": 12530,
+  "en": "file path completion showing files that were in your"
+ },
+ {
+  "id": 12531,
+  "en": "file path completion with a typo-tolerant fallback, so a query with a transposed or mistyped character still finds the file without outranking exact matches."
+ },
+ {
+  "id": 12532,
+  "en": "file supports the following configuration fields:"
+ },
+ {
+  "id": 12533,
+  "en": "file view header to show where you are: it now ends with a right-aligned"
+ },
+ {
+  "id": 12534,
+  "en": "file view navigation with preserved cursor positions, cross-file"
+ },
+ {
+  "id": 12535,
+  "en": "file view to move the line cursor like the up and down arrow keys, matching the file list and Vim, instead of jumping to the next or previous file; use the left and right arrow keys to switch files."
+ },
+ {
+  "id": 12536,
+  "en": "file view with standard line-by-line cursor movement, smooths trackpad and mouse-wheel scrolling over SSH and"
+ },
+ {
+  "id": 12537,
+  "en": "file view, with token colors for each color scheme and a background tint on added and removed lines. With the"
+ },
+ {
+  "id": 12538,
+  "en": "file view:"
+ },
+ {
+  "id": 12539,
+  "en": "file view: each hunk header now shows how many unchanged lines are hidden above it,"
+ },
+ {
+  "id": 12540,
+  "en": "file with YAML frontmatter:"
+ },
+ {
+  "id": 12541,
+  "en": "file with instructions\nthat the agent can follow when working on specific tasks."
+ },
+ {
+  "id": 12542,
+  "en": "file with instructions for\nthe agent."
+ },
+ {
+  "id": 12543,
+  "en": "file with your custom"
+ },
+ {
+  "id": 12544,
+  "en": "file, as well as parent directories\ncontaining multiple skill subdirectories."
+ },
+ {
+  "id": 12545,
+  "en": "file, eliminating repository clutter and speeding up project discovery to a single-map lookup."
+ },
+ {
+  "id": 12546,
+  "en": "file-locking errors during backend binary upgrades by staging running executables aside before replacement, retrying locked file operations with exponential backoff, and cleaning up stale"
+ },
+ {
+  "id": 12547,
+  "en": "file-mention dropdown staying open after a newline in a multi-line prompt, where it took over"
+ },
+ {
+  "id": 12548,
+  "en": "file."
+ },
+ {
+  "id": 12549,
+  "en": "file. For dedicated documentation and examples, refer to the"
+ },
+ {
+  "id": 12550,
+  "en": "file. Tab ignores gitignored files only if Git is installed."
+ },
+ {
+  "id": 12551,
+  "en": "file:"
+ },
+ {
+  "id": 12552,
+  "en": "files"
+ },
+ {
+  "id": 12553,
+  "en": "files are syntax-highlighted as C++ and get the code file icon."
+ },
+ {
+  "id": 12554,
+  "en": "files don’t use frontmatter and are\nalways active. For the full discovery rules and precedence, refer to the"
+ },
+ {
+  "id": 12555,
+  "en": "files in the following locations:"
+ },
+ {
+  "id": 12556,
+  "en": "files in the worktree; subagent worktrees now live under a"
+ },
+ {
+  "id": 12557,
+  "en": "files saved with a UTF-8 byte-order mark now load, and installing from a marketplace no longer overwrites an existing plugin folder that came from a different source."
+ },
+ {
+  "id": 12558,
+  "en": "files."
+ },
+ {
+  "id": 12559,
+  "en": "file—or a"
+ },
+ {
+  "id": 12560,
+  "en": "filling the unnamed register for"
+ },
+ {
+  "id": 12561,
+  "en": "fine-grained permissions engine"
+ },
+ {
+  "id": 12562,
+  "en": "first"
+ },
+ {
+  "id": 12563,
+  "en": "first announced at Google I/O"
+ },
+ {
+  "id": 12564,
+  "en": "first rather than reading the entire source code. This keeps the agent’s context\nfocused on the task."
+ },
+ {
+  "id": 12565,
+  "en": "first."
+ },
+ {
+  "id": 12566,
+  "en": "flag"
+ },
+ {
+  "id": 12567,
+  "en": "flag ("
+ },
+ {
+  "id": 12568,
+  "en": "flag (or"
+ },
+ {
+  "id": 12569,
+  "en": "flag accepting"
+ },
+ {
+  "id": 12570,
+  "en": "flag and"
+ },
+ {
+  "id": 12571,
+  "en": "flag applies\nonly to the current invocation and doesn’t change the default saved in your\nsettings. You can also pass it when starting an interactive session (for\nexample,"
+ },
+ {
+  "id": 12572,
+  "en": "flag controls the shape of"
+ },
+ {
+  "id": 12573,
+  "en": "flag for a skill's"
+ },
+ {
+  "id": 12574,
+  "en": "flag for reasoning effort selection, stable model slugs, subagent model config, redesigned"
+ },
+ {
+  "id": 12575,
+  "en": "flag in the"
+ },
+ {
+  "id": 12576,
+  "en": "flag propagation in headless print mode ("
+ },
+ {
+  "id": 12577,
+  "en": "flag resolution, and multi-select spacebar toggling."
+ },
+ {
+  "id": 12578,
+  "en": "flag to"
+ },
+ {
+  "id": 12579,
+  "en": "flag to enforce a custom JSON schema on the structured output, accepting either an inline schema string or a path to a schema file; for"
+ },
+ {
+  "id": 12580,
+  "en": "flag to select a model's reasoning-effort variant when launching the CLI."
+ },
+ {
+  "id": 12581,
+  "en": "flag to temporarily override your persistent default mode for a single terminal run:"
+ },
+ {
+  "id": 12582,
+  "en": "flag to the"
+ },
+ {
+  "id": 12583,
+  "en": "flag when running a\nprompt from your shell:"
+ },
+ {
+  "id": 12584,
+  "en": "flag with the target project ID:"
+ },
+ {
+  "id": 12585,
+  "en": "flag, in-file keyword search for artifacts, recursive subagent updates, and Jujutsu workspace diff fixes."
+ },
+ {
+  "id": 12586,
+  "en": "flag, subagent-specific interaction timeouts, and TUI fixes."
+ },
+ {
+  "id": 12587,
+  "en": "flag, the CLI automatically prepends the"
+ },
+ {
+  "id": 12588,
+  "en": "flag, the CLI resolves the target session using a local workspace-keyed cache."
+ },
+ {
+  "id": 12589,
+  "en": "flag. The tunnel stays open only for the lifetime of that CLI instance."
+ },
+ {
+  "id": 12590,
+  "en": "flag:"
+ },
+ {
+  "id": 12591,
+  "en": "flags with the"
+ },
+ {
+  "id": 12592,
+  "en": "folder name."
+ },
+ {
+  "id": 12593,
+  "en": "folder that the agent can run by name."
+ },
+ {
+  "id": 12594,
+  "en": "folder,"
+ },
+ {
+  "id": 12595,
+  "en": "folder, instead of recursively loading everything beneath it; to load a nested item, name it in"
+ },
+ {
+  "id": 12596,
+  "en": "folder, list skills in"
+ },
+ {
+  "id": 12597,
+  "en": "folder, remote MCP servers start correctly once their settings are filled in, and a plugin's subagents can use the plugin's own MCP servers."
+ },
+ {
+  "id": 12598,
+  "en": "folder. If you are upgrading an existing installation, select"
+ },
+ {
+  "id": 12599,
+  "en": "folders"
+ },
+ {
+  "id": 12600,
+  "en": "followed by the objective you want the agent to pursue. Write the\nobjective with explicit, verifiable completion criteria, so the agent knows\nwhat evidence to check before it concludes."
+ },
+ {
+  "id": 12601,
+  "en": "followed by the task. Describe a clear end condition so the\nsubagent knows when to return, such as “report whether X renders” or “capture\na screenshot of Y.”"
+ },
+ {
+  "id": 12602,
+  "en": "followed by when the agent should wake up and what it should\ndo. The agent interprets natural language, a duration, or a five-field cron\nexpression and fills in the tool parameters for you."
+ },
+ {
+  "id": 12603,
+  "en": "followed by your goal in the prompt input:"
+ },
+ {
+  "id": 12604,
+  "en": "followed by your query in the prompt box."
+ },
+ {
+  "id": 12605,
+  "en": "followed by your question in the composer:"
+ },
+ {
+  "id": 12606,
+  "en": "followed by your question in the prompt box. If you haven’t\nstarted a conversation yet, the CLI creates one for you:"
+ },
+ {
+  "id": 12607,
+  "en": "followed by your task prompt in any conversation turn:"
+ },
+ {
+  "id": 12608,
+  "en": "follows a mandatory proposal workflow:"
+ },
+ {
+  "id": 12609,
+  "en": "for"
+ },
+ {
+  "id": 12610,
+  "en": "for\ndetails."
+ },
+ {
+  "id": 12611,
+  "en": "for\nfree space, and"
+ },
+ {
+  "id": 12612,
+  "en": "for\nquick tangential questions so the question and answer aren’t added to your\nmain conversation history."
+ },
+ {
+  "id": 12613,
+  "en": "for Antigravity CLI"
+ },
+ {
+  "id": 12614,
+  "en": "for Antigravity IDE"
+ },
+ {
+  "id": 12615,
+  "en": "for Apple Silicon\nMetal and NVIDIA CUDA, or"
+ },
+ {
+  "id": 12616,
+  "en": "for Bring Your Own Identity / Workforce Identity Federation)."
+ },
+ {
+  "id": 12617,
+  "en": "for Google Application Default Credentials (ADC)."
+ },
+ {
+  "id": 12618,
+  "en": "for JetBrains and Zed):"
+ },
+ {
+  "id": 12619,
+  "en": "for JetBrains, Zed, and Xcode) when prompted in the Antigravity panel or settings."
+ },
+ {
+  "id": 12620,
+  "en": "for LM Studio)."
+ },
+ {
+  "id": 12621,
+  "en": "for LiteRT-LM (supporting local Gemma execution),"
+ },
+ {
+  "id": 12622,
+  "en": "for Ollama or"
+ },
+ {
+  "id": 12623,
+  "en": "for OpenAI-compatible APIs (supporting Ollama and LM Studio), and a background loopback HTTP translation server."
+ },
+ {
+  "id": 12624,
+  "en": "for SSH sessions):"
+ },
+ {
+  "id": 12625,
+  "en": "for X11 environments, and prioritized copied files (from file managers) over raw image data."
+ },
+ {
+  "id": 12626,
+  "en": "for a breakdown of model availability."
+ },
+ {
+  "id": 12627,
+  "en": "for a human-readable summary\nof installed plugins and their component counts, or pass"
+ },
+ {
+  "id": 12628,
+  "en": "for a machine-readable report in CI."
+ },
+ {
+  "id": 12629,
+  "en": "for a terminal that supports it but doesn't answer the check, or"
+ },
+ {
+  "id": 12630,
+  "en": "for about two and a half minutes and then showing the generic \"Agent execution terminated due to error.\", the CLI now immediately says \"Your AI credits balance is too low to continue.\""
+ },
+ {
+  "id": 12631,
+  "en": "for agent commands, so they fail right away instead."
+ },
+ {
+  "id": 12632,
+  "en": "for anything the agent should do while you’re still working in\nthe conversation. For unattended, recurring jobs that should keep running when\nno conversation is open, create a scheduled sidecar as described in the"
+ },
+ {
+  "id": 12633,
+  "en": "for architecture, preset configurations, and security details."
+ },
+ {
+  "id": 12634,
+  "en": "for artifacts whose name contains a space, so the list row, the inline preview and the detail header all spell the name the same way."
+ },
+ {
+  "id": 12635,
+  "en": "for clearer terminal output and debugging inspection."
+ },
+ {
+  "id": 12636,
+  "en": "for clearer workspace identification."
+ },
+ {
+  "id": 12637,
+  "en": "for content."
+ },
+ {
+  "id": 12638,
+  "en": "for conversation rows,"
+ },
+ {
+  "id": 12639,
+  "en": "for creating binary and multimodal content payloads."
+ },
+ {
+  "id": 12640,
+  "en": "for custom agent Markdown definitions, adds automated exponential backoff retries for transient model API errors, improves MCP open object schema validation, and fixes issues with"
+ },
+ {
+  "id": 12641,
+  "en": "for custom endpoints. The banner and"
+ },
+ {
+  "id": 12642,
+  "en": "for custom instance labels and"
+ },
+ {
+  "id": 12643,
+  "en": "for customizable tool response payload limits."
+ },
+ {
+  "id": 12644,
+  "en": "for declarative control over subagent skills."
+ },
+ {
+  "id": 12645,
+  "en": "for depth-first reasoning with rigorous self-checking at every step. Expanding on our"
+ },
+ {
+  "id": 12646,
+  "en": "for details on advanced setup, proxy configuration, and writing your first prompt."
+ },
+ {
+  "id": 12647,
+  "en": "for details on schemas and expected file locations."
+ },
+ {
+  "id": 12648,
+  "en": "for developers."
+ },
+ {
+  "id": 12649,
+  "en": "for enhanced reasoning capabilities, introduces a"
+ },
+ {
+  "id": 12650,
+  "en": "for event routing."
+ },
+ {
+  "id": 12651,
+  "en": "for every five minutes."
+ },
+ {
+  "id": 12652,
+  "en": "for exact matching and"
+ },
+ {
+  "id": 12653,
+  "en": "for extending agent\ncapabilities. A skill is a folder containing a"
+ },
+ {
+  "id": 12654,
+  "en": "for file, URL, or MCP permissions, you can directly edit the target string in the prompt card to expand the granted scope (for example, broadening a single file request like"
+ },
+ {
+  "id": 12655,
+  "en": "for full administrator setup, BYOID/WIF, and VPC Service Controls details."
+ },
+ {
+  "id": 12656,
+  "en": "for full details on custom agent discovery and panel keybindings."
+ },
+ {
+  "id": 12657,
+  "en": "for headless automation commands."
+ },
+ {
+  "id": 12658,
+  "en": "for high-performance, agentic editing within your native workflow, available through a one-click install directly inside the editor (Enterprise support is currently in Preview)."
+ },
+ {
+  "id": 12659,
+  "en": "for live skill discovery, introduces fuzzy search and autocomplete for"
+ },
+ {
+  "id": 12660,
+  "en": "for long-horizon projects (paid plans)."
+ },
+ {
+  "id": 12661,
+  "en": "for machine-readable output, and fixed the command showing only imported plugins: it now lists every installed plugin, including ones installed from a marketplace, with its version and whether it is enabled."
+ },
+ {
+  "id": 12662,
+  "en": "for manual adjustments."
+ },
+ {
+  "id": 12663,
+  "en": "for modal\nediting. Refer to"
+ },
+ {
+  "id": 12664,
+  "en": "for model calls."
+ },
+ {
+  "id": 12665,
+  "en": "for more complex patterns. Full API documentation is available now:"
+ },
+ {
+  "id": 12666,
+  "en": "for more detail on each preset."
+ },
+ {
+  "id": 12667,
+  "en": "for open-ended problem solving through competitive strategy search, and"
+ },
+ {
+  "id": 12668,
+  "en": "for process isolation."
+ },
+ {
+  "id": 12669,
+  "en": "for reliable cross-platform terminal compatibility on macOS."
+ },
+ {
+  "id": 12670,
+  "en": "for remapping any of it."
+ },
+ {
+  "id": 12671,
+  "en": "for running one-off prompts with alternative models, adds conversation_title metadata to status line scripts, adds subagent dependency declarations in custom agent Markdown frontmatter, and delivers fixes for MCP argument schema validation, headless permission handling, Vim normal mode shortcuts, and cross-conversation artifact access prompts."
+ },
+ {
+  "id": 12672,
+  "en": "for single-feature walkthroughs, and"
+ },
+ {
+  "id": 12673,
+  "en": "for the\nsystem prompt, system tools, system overhead, and customization rows,"
+ },
+ {
+  "id": 12674,
+  "en": "for the Antigravity App"
+ },
+ {
+  "id": 12675,
+  "en": "for the Antigravity App, Antigravity CLI ("
+ },
+ {
+  "id": 12676,
+  "en": "for the Antigravity agent to recognize them as active slash commands."
+ },
+ {
+  "id": 12677,
+  "en": "for the agent-first era"
+ },
+ {
+  "id": 12678,
+  "en": "for the checkpoint buffer."
+ },
+ {
+  "id": 12679,
+  "en": "for the complete property list."
+ },
+ {
+  "id": 12680,
+  "en": "for the current request:"
+ },
+ {
+  "id": 12681,
+  "en": "for the exact same target path."
+ },
+ {
+  "id": 12682,
+  "en": "for the first time in an environment containing legacy configurations, the CLI automatically detects your existing profiles. An interactive checklist prompts you to choose which assets to migrate:"
+ },
+ {
+  "id": 12683,
+  "en": "for the full preset behavior, including file access, MCP tools, and web page reads."
+ },
+ {
+  "id": 12684,
+  "en": "for the full rule syntax."
+ },
+ {
+  "id": 12685,
+  "en": "for the latest in product and model updates."
+ },
+ {
+  "id": 12686,
+  "en": "for the modern installer."
+ },
+ {
+  "id": 12687,
+  "en": "for the other modes."
+ },
+ {
+  "id": 12688,
+  "en": "for the selected scope. You can use"
+ },
+ {
+  "id": 12689,
+  "en": "for uniform tool result access."
+ },
+ {
+  "id": 12690,
+  "en": "for validation,” “Never import"
+ },
+ {
+  "id": 12691,
+  "en": "for validation” or “Never import"
+ },
+ {
+  "id": 12692,
+  "en": "for your favorite code editors."
+ },
+ {
+  "id": 12693,
+  "en": "for your favorite development environments:"
+ },
+ {
+  "id": 12694,
+  "en": "forever), including after a terminal resize or session reload."
+ },
+ {
+  "id": 12695,
+  "en": "form so you can trade latency for depth on the fly."
+ },
+ {
+  "id": 12696,
+  "en": "format (for example,"
+ },
+ {
+  "id": 12697,
+  "en": "format and how skills\nbecome slash commands."
+ },
+ {
+  "id": 12698,
+  "en": "formatted as"
+ },
+ {
+  "id": 12699,
+  "en": "forward, backward"
+ },
+ {
+  "id": 12700,
+  "en": "fragments\nso"
+ },
+ {
+  "id": 12701,
+  "en": "fragments before its final"
+ },
+ {
+  "id": 12702,
+  "en": "from"
+ },
+ {
+  "id": 12703,
+  "en": "from Default Tools"
+ },
+ {
+  "id": 12704,
+  "en": "from a single prompt"
+ },
+ {
+  "id": 12705,
+  "en": "from a specific directory, the agent only displays and resumes sessions associated with that specific local repository or subdirectory."
+ },
+ {
+  "id": 12706,
+  "en": "from an elevated prompt for start-at-boot."
+ },
+ {
+  "id": 12707,
+  "en": "from incoming tool calls to local connection execution steps."
+ },
+ {
+  "id": 12708,
+  "en": "from switching itself off under someone who was already running it and stops a shipped-default change from moving every user on the next release."
+ },
+ {
+  "id": 12709,
+  "en": "from the first turn’s context. Notice that a single"
+ },
+ {
+  "id": 12710,
+  "en": "from the hooks package root."
+ },
+ {
+  "id": 12711,
+  "en": "from the main prompt to inspect inline diffs."
+ },
+ {
+  "id": 12712,
+  "en": "from your host shell."
+ },
+ {
+  "id": 12713,
+  "en": "frontmatter across the"
+ },
+ {
+  "id": 12714,
+  "en": "frontmatter fields for fine-grained control over agent behavior. Dynamically defined subagents (using"
+ },
+ {
+  "id": 12715,
+  "en": "frontmatter fields. The description should clearly explain"
+ },
+ {
+  "id": 12716,
+  "en": "frontmatter, which hides that skill from the"
+ },
+ {
+  "id": 12717,
+  "en": "function:"
+ },
+ {
+  "id": 12718,
+  "en": "gRPC Record-and-Replay Mocking"
+ },
+ {
+  "id": 12719,
+  "en": "generation."
+ },
+ {
+  "id": 12720,
+  "en": "getting_started directory"
+ },
+ {
+  "id": 12721,
+  "en": "glibc"
+ },
+ {
+  "id": 12722,
+  "en": "glibc >= 2.28, glibcxx >= 3.4.25 (Ubuntu 20+, Debian 10+, Fedora 36+, RHEL 8+)"
+ },
+ {
+  "id": 12723,
+  "en": "globs to include or exclude paths."
+ },
+ {
+  "id": 12724,
+  "en": "goal is verified complete"
+ },
+ {
+  "id": 12725,
+  "en": "goal mode"
+ },
+ {
+  "id": 12726,
+  "en": "goal stop hook"
+ },
+ {
+  "id": 12727,
+  "en": "goes back to interrupting or exiting."
+ },
+ {
+  "id": 12728,
+  "en": "grant."
+ },
+ {
+  "id": 12729,
+  "en": "grants."
+ },
+ {
+  "id": 12730,
+  "en": "graph nodes."
+ },
+ {
+  "id": 12731,
+  "en": "guide."
+ },
+ {
+  "id": 12732,
+  "en": "handlers and"
+ },
+ {
+  "id": 12733,
+  "en": "handling when switching between editor tab groups."
+ },
+ {
+  "id": 12734,
+  "en": "handling."
+ },
+ {
+  "id": 12735,
+  "en": "hands off the\nproject to the"
+ },
+ {
+  "id": 12736,
+  "en": "hanging when run inside a shell script or subprocess by no longer reading stdin when a prompt is provided using a flag."
+ },
+ {
+  "id": 12737,
+  "en": "hanging with"
+ },
+ {
+  "id": 12738,
+  "en": "hangs, fails to apply upgrades, or returns an advisory lock warning:"
+ },
+ {
+  "id": 12739,
+  "en": "has no effect because there is no stored session to clear."
+ },
+ {
+  "id": 12740,
+  "en": "header and explicit allow/deny prompts:"
+ },
+ {
+  "id": 12741,
+  "en": "header indicator, while fixing"
+ },
+ {
+  "id": 12742,
+  "en": "header row and press"
+ },
+ {
+  "id": 12743,
+  "en": "header support), offline fallback to an existing valid binary when network downloads fail, and a 3-second fast-path startup check so unresponsive update servers do not block extension startup."
+ },
+ {
+  "id": 12744,
+  "en": "headless execution"
+ },
+ {
+  "id": 12745,
+  "en": "helper in top-level"
+ },
+ {
+  "id": 12746,
+  "en": "here"
+ },
+ {
+  "id": 12747,
+  "en": "hint completion, artifact filesystem event coalescing, and fixes for transient HTTP 502 retries, CPU redraw utilization, and Windows path resolution."
+ },
+ {
+  "id": 12748,
+  "en": "hint in the shortcut bar even when a tab is empty."
+ },
+ {
+  "id": 12749,
+  "en": "hint only appearing when Esc was pressed locally in the terminal; it now appears whenever the current turn is actually cancelled, including when it is stopped from a connected remote session."
+ },
+ {
+  "id": 12750,
+  "en": "hint says, and added"
+ },
+ {
+  "id": 12751,
+  "en": "hint to complete typed text dynamically instead of displaying a static placeholder."
+ },
+ {
+  "id": 12752,
+  "en": "hint to go back."
+ },
+ {
+  "id": 12753,
+  "en": "hint to name the content and the mode it switches to, such as"
+ },
+ {
+  "id": 12754,
+  "en": "hint."
+ },
+ {
+  "id": 12755,
+  "en": "holds"
+ },
+ {
+  "id": 12756,
+  "en": "holds an unrecognized value"
+ },
+ {
+  "id": 12757,
+  "en": "holds the same payload serialized as a string:"
+ },
+ {
+  "id": 12758,
+  "en": "hook dispatching multiple times per compaction event and resolved over-counting in"
+ },
+ {
+  "id": 12759,
+  "en": "hooks"
+ },
+ {
+  "id": 12760,
+  "en": "hooks firing on non-tool steps such as user input and model responses, which also caused them to ignore their configured matchers."
+ },
+ {
+  "id": 12761,
+  "en": "hooks observe the final invocation of a turn and lets"
+ },
+ {
+  "id": 12762,
+  "en": "hooks run at all instead of sitting unreachable behind the built-ins."
+ },
+ {
+  "id": 12763,
+  "en": "how you are using Remote Control."
+ },
+ {
+  "id": 12764,
+  "en": "human-in-the-loop"
+ },
+ {
+  "id": 12765,
+  "en": "iManage"
+ },
+ {
+  "id": 12766,
+  "en": "icon (folder with a plus sign) in the left sidebar."
+ },
+ {
+  "id": 12767,
+  "en": "icon appears, offering to move your cursor to your next logical edit location. Press"
+ },
+ {
+  "id": 12768,
+  "en": "icon at the top of the window to reopen it."
+ },
+ {
+  "id": 12769,
+  "en": "ide"
+ },
+ {
+  "id": 12770,
+  "en": "if active background tasks are still running."
+ },
+ {
+  "id": 12771,
+  "en": "if the agent is completely finished and all background commands or asynchronous tasks have completed."
+ },
+ {
+  "id": 12772,
+  "en": "if you need to temporarily bypass the containment boundary for a single trusted command."
+ },
+ {
+  "id": 12773,
+  "en": "if you want plans and other artifacts to proceed automatically."
+ },
+ {
+  "id": 12774,
+  "en": "if you want to force a specific, potentially risky command to execute within the safety boundary."
+ },
+ {
+  "id": 12775,
+  "en": "image MIME handling."
+ },
+ {
+  "id": 12776,
+  "en": "images being reported with the wrong file type and silently converted to PNG when the agent viewed them."
+ },
+ {
+  "id": 12777,
+  "en": "immediately makes"
+ },
+ {
+  "id": 12778,
+  "en": "immediately to interrupt the turn and regain focus of a clean prompt."
+ },
+ {
+  "id": 12779,
+  "en": "immediately."
+ },
+ {
+  "id": 12780,
+  "en": "in"
+ },
+ {
+  "id": 12781,
+  "en": "in\nAntigravity, your selected third-party model executes all primary reasoning,\nplanning, tool orchestration, and code generation turns."
+ },
+ {
+  "id": 12782,
+  "en": "in Allow, the Ask rule takes precedence and prompts before every command."
+ },
+ {
+  "id": 12783,
+  "en": "in Antigravity 2.0, where agents are invoked on pre-specified cron schedules with your pre-specified tasks."
+ },
+ {
+  "id": 12784,
+  "en": "in Antigravity on all paid plans, Teamwork organizes agents into teams that actively challenge each other’s work, look for flaws before building further, and combine the strongest pieces into working solutions — autonomously, over hours or days."
+ },
+ {
+  "id": 12785,
+  "en": "in Antigravity over the next few weeks. If you are working on frontier innovation tasks, where any increment in intelligence could make a difference, try"
+ },
+ {
+  "id": 12786,
+  "en": "in Antigravity."
+ },
+ {
+  "id": 12787,
+  "en": "in Ask and"
+ },
+ {
+  "id": 12788,
+  "en": "in Gemini platform. Update to the latest version of Antigravity to try it on your most complex workflows. We’d love to hear what you build and where we can make the experience better."
+ },
+ {
+  "id": 12789,
+  "en": "in Git repositories."
+ },
+ {
+  "id": 12790,
+  "en": "in Git, Mercurial, and Jujutsu repositories configured to always color output, for example with"
+ },
+ {
+  "id": 12791,
+  "en": "in Google Antigravity 2.0 today:"
+ },
+ {
+  "id": 12792,
+  "en": "in NORMAL mode to open the shortcuts overlay, or run"
+ },
+ {
+  "id": 12793,
+  "en": "in NORMAL mode. The CLI inserts the character and switches to INSERT mode, so slash commands and shell commands work without pressing"
+ },
+ {
+  "id": 12794,
+  "en": "in Vim Normal mode opening the shortcuts panel while the prompt already contained text, so character-search and replace operators such as"
+ },
+ {
+  "id": 12795,
+  "en": "in Vim Normal mode recalling the last history entry instead of your queued messages when pressed on the top line, which could send a queued message twice;"
+ },
+ {
+  "id": 12796,
+  "en": "in Visual Studio, or select Antigravity in JetBrains AI, Zed External Agents, or Xcode Intelligence)."
+ },
+ {
+  "id": 12797,
+  "en": "in Visual mode leaving Visual mode instead of extending the selection, and"
+ },
+ {
+  "id": 12798,
+  "en": "in Xcode Settings"
+ },
+ {
+  "id": 12799,
+  "en": "in Xcode) and click"
+ },
+ {
+  "id": 12800,
+  "en": "in any chat input or terminal prompt to open the\ninteractive command autocompletion menu."
+ },
+ {
+  "id": 12801,
+  "en": "in chat, just like legacy workflows."
+ },
+ {
+  "id": 12802,
+  "en": "in colocated repos, fixing commit hash regex boundaries, and correctly highlighting active"
+ },
+ {
+  "id": 12803,
+  "en": "in comment mode with unsaved modifications to prevent users from accidentally discarding their work in review views."
+ },
+ {
+  "id": 12804,
+  "en": "in custom agent Markdown frontmatter, allowing custom agents to opt out of default prompt sections and built-in tools while preserving post-invocation hooks."
+ },
+ {
+  "id": 12805,
+  "en": "in external environments missing internal protobuf definitions by resolving descriptor types dynamically at runtime."
+ },
+ {
+  "id": 12806,
+  "en": "in favor of consolidated turn-level ("
+ },
+ {
+  "id": 12807,
+  "en": "in headless mode ("
+ },
+ {
+  "id": 12808,
+  "en": "in hook\npayloads resolves to"
+ },
+ {
+  "id": 12809,
+  "en": "in hook payloads resolves to"
+ },
+ {
+  "id": 12810,
+  "en": "in plugins, so a plugin can declare its subagents the same way it declares skills and rules with"
+ },
+ {
+  "id": 12811,
+  "en": "in quotes so YAML does not treat"
+ },
+ {
+  "id": 12812,
+  "en": "in the"
+ },
+ {
+  "id": 12813,
+  "en": "in the ADC file, (2)"
+ },
+ {
+  "id": 12814,
+  "en": "in the Agent Manager, or by clicking the trash icon in the editor’s Agent panel."
+ },
+ {
+  "id": 12815,
+  "en": "in the Antigravity chat panel."
+ },
+ {
+  "id": 12816,
+  "en": "in the CLI and conversational plugin management."
+ },
+ {
+  "id": 12817,
+  "en": "in the CLI), or pass"
+ },
+ {
+  "id": 12818,
+  "en": "in the CLI)."
+ },
+ {
+  "id": 12819,
+  "en": "in the CLI."
+ },
+ {
+  "id": 12820,
+  "en": "in the Google Cloud Console and are billed by token consumption. First-party Gemini models are enabled by default and draw from pooled edition seat credits ($10/month Standard, $15/month Plus)."
+ },
+ {
+  "id": 12821,
+  "en": "in the Google Cloud Console."
+ },
+ {
+  "id": 12822,
+  "en": "in the JSON output."
+ },
+ {
+  "id": 12823,
+  "en": "in the TUI or headless mode."
+ },
+ {
+  "id": 12824,
+  "en": "in the activity bar to run commands like"
+ },
+ {
+  "id": 12825,
+  "en": "in the agent config."
+ },
+ {
+  "id": 12826,
+  "en": "in the artifact header to examine all comments and submit a message as feedback instead of proceeding directly."
+ },
+ {
+  "id": 12827,
+  "en": "in the chat composer and select your preferred model (third-party models appear under"
+ },
+ {
+  "id": 12828,
+  "en": "in the docs and try defining your first custom agent in your workspace today."
+ },
+ {
+  "id": 12829,
+  "en": "in the environment, and does not load"
+ },
+ {
+  "id": 12830,
+  "en": "in the following scenarios:"
+ },
+ {
+  "id": 12831,
+  "en": "in the input field:"
+ },
+ {
+  "id": 12832,
+  "en": "in the interactive prompt box."
+ },
+ {
+  "id": 12833,
+  "en": "in the prompt and press"
+ },
+ {
+  "id": 12834,
+  "en": "in the prompt box and press"
+ },
+ {
+  "id": 12835,
+  "en": "in the prompt box."
+ },
+ {
+  "id": 12836,
+  "en": "in the prompt input or select from the command menu."
+ },
+ {
+  "id": 12837,
+  "en": "in the prompt panel to\nexplicitly invoke a skill."
+ },
+ {
+  "id": 12838,
+  "en": "in the prompt to open the subagents panel."
+ },
+ {
+  "id": 12839,
+  "en": "in the setup modal to boot up your agent:"
+ },
+ {
+  "id": 12840,
+  "en": "in the subagent panel (or pressing"
+ },
+ {
+  "id": 12841,
+  "en": "in the subagent's view opens a question picker that sends your answer to that agent. Headless"
+ },
+ {
+  "id": 12842,
+  "en": "in the workspace dropdown menu, the"
+ },
+ {
+  "id": 12843,
+  "en": "in the workspace or a subdirectory, or"
+ },
+ {
+  "id": 12844,
+  "en": "in their configuration:"
+ },
+ {
+  "id": 12845,
+  "en": "in their tools now receive the roster of available subagents and usage instructions in their system prompt, so they can actually delegate to the subagents they declared."
+ },
+ {
+  "id": 12846,
+  "en": "in trajectory parsing."
+ },
+ {
+  "id": 12847,
+  "en": "in unified diff review mode to allow users to easily cycle backwards through diff blocks."
+ },
+ {
+  "id": 12848,
+  "en": "in very long conversations listing older messages as"
+ },
+ {
+  "id": 12849,
+  "en": "in your"
+ },
+ {
+  "id": 12850,
+  "en": "in your\nworkspace root or any project subdirectory."
+ },
+ {
+  "id": 12851,
+  "en": "in your Allow list,"
+ },
+ {
+  "id": 12852,
+  "en": "in your Terminal Preferences profile."
+ },
+ {
+  "id": 12853,
+  "en": "in your agent definition, you can invoke it directly from the\nterminal prior to cutting a release branch:"
+ },
+ {
+  "id": 12854,
+  "en": "in your configuration profile:"
+ },
+ {
+  "id": 12855,
+  "en": "in your open project."
+ },
+ {
+  "id": 12856,
+  "en": "in your project\nroot."
+ },
+ {
+  "id": 12857,
+  "en": "in your remote terminal session."
+ },
+ {
+  "id": 12858,
+  "en": "in your shell or shell profile"
+ },
+ {
+  "id": 12859,
+  "en": "in your workspace root."
+ },
+ {
+  "id": 12860,
+  "en": "includes)."
+ },
+ {
+  "id": 12861,
+  "en": "incorrectly resolving against"
+ },
+ {
+  "id": 12862,
+  "en": "indicator appears above the composer while the goal is\nrunning. Earlier goals from the conversation are listed in the side panel\nwith their"
+ },
+ {
+  "id": 12863,
+  "en": "indicator."
+ },
+ {
+  "id": 12864,
+  "en": "infrastructure management:"
+ },
+ {
+  "id": 12865,
+  "en": "inject steps)."
+ },
+ {
+  "id": 12866,
+  "en": "inline file contents.\nInstead, it resolves the path (relative to the rule file, or as a\nworkspace-relative/absolute path) and rewrites it to a canonical absolute\nworkspace path ("
+ },
+ {
+  "id": 12867,
+  "en": "input fields ("
+ },
+ {
+  "id": 12868,
+  "en": "insert entries, the"
+ },
+ {
+  "id": 12869,
+  "en": "inserts a newline,"
+ },
+ {
+  "id": 12870,
+  "en": "inside Visual Studio or visit the"
+ },
+ {
+  "id": 12871,
+  "en": "inside a cases block no longer turns into a stray dollar sign, inline maths followed immediately by a digit stays maths, and comma-separated numeric spans no longer swallow the prose after them."
+ },
+ {
+  "id": 12872,
+  "en": "inside the TUI, follow these steps:"
+ },
+ {
+  "id": 12873,
+  "en": "inside the empty prompt panel."
+ },
+ {
+  "id": 12874,
+  "en": "inside the interactive TUI. For example, creating a skill named"
+ },
+ {
+  "id": 12875,
+  "en": "inside the main prompt panel to immediately jump from your current conversation directly into the Detail View of the next subagent awaiting your approval."
+ },
+ {
+  "id": 12876,
+  "en": "inside the new\nfolder:"
+ },
+ {
+  "id": 12877,
+  "en": "inside the prompt box to attach it. The agent consults the media file to diagnose the issue."
+ },
+ {
+  "id": 12878,
+  "en": "inside the prompt box to cycle through the active sequence:"
+ },
+ {
+  "id": 12879,
+  "en": "inside the prompt box to open the full-screen"
+ },
+ {
+  "id": 12880,
+  "en": "inside the prompt box to open the typeahead command selection menu."
+ },
+ {
+  "id": 12881,
+  "en": "inside the prompt panel and press"
+ },
+ {
+  "id": 12882,
+  "en": "inside third-party coding agents or applications, or automating account rotation, is not supported under consumer plans."
+ },
+ {
+  "id": 12883,
+  "en": "inside your shell profile ("
+ },
+ {
+  "id": 12884,
+  "en": "installer and follow the guided setup wizard."
+ },
+ {
+  "id": 12885,
+  "en": "installer for your platform from"
+ },
+ {
+  "id": 12886,
+  "en": "instances."
+ },
+ {
+  "id": 12887,
+  "en": "instantly cancels any active agent turn, closes overlay panels, and returns focus to a clean prompt box."
+ },
+ {
+  "id": 12888,
+  "en": "instead of"
+ },
+ {
+  "id": 12889,
+  "en": "instead of Pydantic validation failures when media MIME types cannot be inferred from file extensions."
+ },
+ {
+  "id": 12890,
+  "en": "instead of blocking until the whole search finishes."
+ },
+ {
+  "id": 12891,
+  "en": "instead of restarting repeatedly."
+ },
+ {
+  "id": 12892,
+  "en": "instead of the plugin root, and adds"
+ },
+ {
+  "id": 12893,
+  "en": "instead of the process working directory."
+ },
+ {
+  "id": 12894,
+  "en": "instead of the real cause, such as a corrupt index, when the fallback"
+ },
+ {
+  "id": 12895,
+  "en": "instead of the shared"
+ },
+ {
+  "id": 12896,
+  "en": "instead of truncating the front of the path, so the interesting end of a long path stays on screen."
+ },
+ {
+  "id": 12897,
+  "en": "instead of your account email:"
+ },
+ {
+  "id": 12898,
+  "en": "instead so the SDK manages the LiteRT server\nlifecycle for you."
+ },
+ {
+  "id": 12899,
+  "en": "instead to open it in your external editor."
+ },
+ {
+  "id": 12900,
+  "en": "instead, listing each subagent under"
+ },
+ {
+  "id": 12901,
+  "en": "instead."
+ },
+ {
+  "id": 12902,
+  "en": "instruction prefix to analyze and outline steps before writing code."
+ },
+ {
+  "id": 12903,
+  "en": "instruction prefix to your prompts. The agent investigates relevant files using read-only tools ("
+ },
+ {
+  "id": 12904,
+  "en": "int"
+ },
+ {
+  "id": 12905,
+  "en": "integer"
+ },
+ {
+  "id": 12906,
+  "en": "integration check failures by making the example check for error message substrings instead of strict exception types."
+ },
+ {
+  "id": 12907,
+  "en": "interactive diff viewer"
+ },
+ {
+  "id": 12908,
+  "en": "interactive prompt with Left/Right arrow navigation between questions, inline previews of confirmed write-in answers, check marks on answered options, and single-step submission on the final question."
+ },
+ {
+  "id": 12909,
+  "en": "interactive release notes viewer"
+ },
+ {
+  "id": 12910,
+  "en": "interactive, high-intensity\ndeveloper productivity"
+ },
+ {
+  "id": 12911,
+  "en": "interrupt and exit handling, parallel"
+ },
+ {
+  "id": 12912,
+  "en": "interrupts."
+ },
+ {
+  "id": 12913,
+  "en": "into a number of the new features in Antigravity 2.0."
+ },
+ {
+  "id": 12914,
+  "en": "into the agentic chat panel."
+ },
+ {
+  "id": 12915,
+  "en": "into the stream"
+ },
+ {
+  "id": 12916,
+  "en": "into your"
+ },
+ {
+  "id": 12917,
+  "en": "introduced"
+ },
+ {
+  "id": 12918,
+  "en": "introduces an intentional planning phase that explores\nthe workspace, identifies dependencies, and surfaces architectural decisions for\nyour review."
+ },
+ {
+  "id": 12919,
+  "en": "introducing custom agents"
+ },
+ {
+  "id": 12920,
+  "en": "is"
+ },
+ {
+  "id": 12921,
+  "en": "is a built-in scheduler for running recurring commands:"
+ },
+ {
+  "id": 12922,
+  "en": "is a configuration of folders defining the environment and the scope of your agent. Instead of forcing an agent to operate within a single folder, a project can work with one folder or multiple folders (for example, a frontend and a backend repository), providing your agents with all of the context required for your codebase. All projects have their own isolated agent settings, allowing you to customize each project’s security settings independently."
+ },
+ {
+  "id": 12923,
+  "en": "is a highly-optimized C++ template library for linear algebra, widely used inside Google and across the broader community. We gave Teamwork instructions to run Eigen microbenchmark suites with no restrictions on implementation — only the benchmark itself had to remain intact."
+ },
+ {
+  "id": 12924,
+  "en": "is a new workhorse model that delivers better coding, knowledge work, and multimodal performance while reducing token usage by up to 17%"
+ },
+ {
+  "id": 12925,
+  "en": "is a structured deliverable created by the agent to accomplish its task and communicate its progress and thinking to you. Artifacts include rich Markdown outlines (such as implementation plans), code diffs, architecture diagrams, and visual media files."
+ },
+ {
+  "id": 12926,
+  "en": "is a structured deliverable created by the agent to accomplish its task and communicate its progress and thinking to you. Artifacts include rich Markdown plans (implementation plans), code diffs, architecture diagrams, images, and browser recordings."
+ },
+ {
+  "id": 12927,
+  "en": "is accurate and the"
+ },
+ {
+  "id": 12928,
+  "en": "is active, allowing background task lifecycle management."
+ },
+ {
+  "id": 12929,
+  "en": "is already occupied, specify the"
+ },
+ {
+  "id": 12930,
+  "en": "is also supported)"
+ },
+ {
+  "id": 12931,
+  "en": "is also supported.)"
+ },
+ {
+  "id": 12932,
+  "en": "is an OS containment permission setting, not an execution mode"
+ },
+ {
+  "id": 12933,
+  "en": "is available as a research preview to use with Gemini models by Antigravity users on the Google AI Ultra $200/mo plans."
+ },
+ {
+  "id": 12934,
+  "en": "is available today in preview for developers to build custom agents using the Antigravity agent harness that has been co-optimized with Gemini, all with complete control over their deployment."
+ },
+ {
+  "id": 12935,
+  "en": "is available today inside Google Antigravity. 3.8 Flash is designed to be a daily workhorse, delivering improvements across agentic development workflows at the familiar speed and cost of Flash ($0.75/1M input tokens and $3.75/1M output tokens)."
+ },
+ {
+  "id": 12936,
+  "en": "is bold, so hashes, timestamps, and descriptions no longer run together."
+ },
+ {
+  "id": 12937,
+  "en": "is closed. If your script waits for an exit signal, it hangs."
+ },
+ {
+  "id": 12938,
+  "en": "is compiled directly into the container’s outbound network allowlist ("
+ },
+ {
+  "id": 12939,
+  "en": "is compiled directly into the sandbox’s outbound network allowlist, permitting commands like"
+ },
+ {
+  "id": 12940,
+  "en": "is disabled ("
+ },
+ {
+  "id": 12941,
+  "en": "is enabled."
+ },
+ {
+  "id": 12942,
+  "en": "is left out when only one file changed, and the position is hidden on narrow terminals)."
+ },
+ {
+  "id": 12943,
+  "en": "is machine-readable, so"
+ },
+ {
+  "id": 12944,
+  "en": "is mapped to a non-default action, clarifying that the system always intercepts"
+ },
+ {
+  "id": 12945,
+  "en": "is no longer read — move any"
+ },
+ {
+  "id": 12946,
+  "en": "is not forwarded; the CLI now uses full 24-bit color when"
+ },
+ {
+  "id": 12947,
+  "en": "is not set"
+ },
+ {
+  "id": 12948,
+  "en": "is now available for programmatic querying of the agent."
+ },
+ {
+  "id": 12949,
+  "en": "is now available using the latest Gemini Audio models because talking is a lot faster than typing."
+ },
+ {
+  "id": 12950,
+  "en": "is now enabled by default across standard tool suites."
+ },
+ {
+  "id": 12951,
+  "en": "is now found by"
+ },
+ {
+  "id": 12952,
+  "en": "is now respected whenever there are no running shell commands in the conversation."
+ },
+ {
+  "id": 12953,
+  "en": "is on the allowed applications list."
+ },
+ {
+  "id": 12954,
+  "en": "is only sent once."
+ },
+ {
+  "id": 12955,
+  "en": "is passed explicitly, and enabled daemon background commands in headless"
+ },
+ {
+  "id": 12956,
+  "en": "is reached, the agent\nis notified that the schedule completed."
+ },
+ {
+  "id": 12957,
+  "en": "is read-only and takes no arguments. Running"
+ },
+ {
+  "id": 12958,
+  "en": "is requested on an environment or OS backend where sandbox isolation cannot be enforced."
+ },
+ {
+  "id": 12959,
+  "en": "is run. To keep a machine reachable when no terminal is open, run"
+ },
+ {
+  "id": 12960,
+  "en": "is set to"
+ },
+ {
+  "id": 12961,
+  "en": "is set, unless"
+ },
+ {
+  "id": 12962,
+  "en": "is supported. Defaults to"
+ },
+ {
+  "id": 12963,
+  "en": "is the Antigravity editor on the same machine; in the Antigravity App, you can edit this directly in"
+ },
+ {
+  "id": 12964,
+  "en": "is the one that controls\nmodal editing inside the CLI prompt itself."
+ },
+ {
+  "id": 12965,
+  "en": "is the only accepted value. Check the spelling and restart the CLI"
+ },
+ {
+  "id": 12966,
+  "en": "is the only place enablement lives, seeded once from each plugin's manifest, which stops a plugin that later ships"
+ },
+ {
+  "id": 12967,
+  "en": "is the only supported block type. Submitting any other block type ends the session with an error message rather than silently dropping the block. This ensures the agent never answers a prompt you didn’t explicitly send."
+ },
+ {
+  "id": 12968,
+  "en": "is this service—the one you want."
+ },
+ {
+  "id": 12969,
+  "en": "is toggled on in the Antigravity App settings on your host machine."
+ },
+ {
+  "id": 12970,
+  "en": "is turned off in"
+ },
+ {
+  "id": 12971,
+  "en": "is typed after"
+ },
+ {
+  "id": 12972,
+  "en": "is typed without preceding whitespace, streamlining mention workflows."
+ },
+ {
+  "id": 12973,
+  "en": "is unrelated to the"
+ },
+ {
+  "id": 12974,
+  "en": "is:"
+ },
+ {
+  "id": 12975,
+  "en": "isn’t available in headless mode ("
+ },
+ {
+  "id": 12976,
+  "en": "it could not parse with default settings, which silently reverted every setting the next time anything was saved; a refused save now leaves the file byte-identical so you can repair it by hand, and the status line names the file."
+ },
+ {
+  "id": 12977,
+  "en": "item."
+ },
+ {
+  "id": 12978,
+  "en": "just"
+ },
+ {
+  "id": 12979,
+  "en": "keeps the tab and diff review open."
+ },
+ {
+  "id": 12980,
+  "en": "keeps your agent."
+ },
+ {
+  "id": 12981,
+  "en": "key acts as a global escape hatch. Pressing"
+ },
+ {
+  "id": 12982,
+  "en": "key in custom markdown agent frontmatter to bind specific rule files directly to an agent."
+ },
+ {
+  "id": 12983,
+  "en": "key in the artifact viewer triggering duplicate review submission confirmations for previously completed reviews."
+ },
+ {
+  "id": 12984,
+  "en": "key is remappable. Use"
+ },
+ {
+  "id": 12985,
+  "en": "key pointing to the official schema URL:"
+ },
+ {
+  "id": 12986,
+  "en": "key specifies the message type (matching the output stream format). A prompt is represented as a"
+ },
+ {
+  "id": 12987,
+  "en": "key to control how and when a rule is loaded into\ncontext:"
+ },
+ {
+  "id": 12988,
+  "en": "key to markdown agent frontmatter, so an agent can name rule files directly instead of inheriting your whole rule tree; a rule named this way always applies."
+ },
+ {
+  "id": 12989,
+  "en": "key."
+ },
+ {
+  "id": 12990,
+  "en": "keybindings for the conversation picker's rename and delete actions, allowing"
+ },
+ {
+  "id": 12991,
+  "en": "keybindings such as"
+ },
+ {
+  "id": 12992,
+  "en": "keyboard shortcut."
+ },
+ {
+  "id": 12993,
+  "en": "keys that submit from Normal mode, an"
+ },
+ {
+  "id": 12994,
+  "en": "keystrokes being swallowed while the path-suggestion popup was loading, which previously sent the prompt and popped results open above it."
+ },
+ {
+  "id": 12995,
+  "en": "landed in the upstream ParlayHash library"
+ },
+ {
+  "id": 12996,
+  "en": "launch flag, interactive"
+ },
+ {
+  "id": 12997,
+  "en": "launch flags to allow users to explicitly set or create projects, and updated the project resolution logic to default regardless of the active workspace."
+ },
+ {
+  "id": 12998,
+  "en": "launch flags, dynamic OSC8 terminal hyperlinks, reverse diff cycling, and permission priorities."
+ },
+ {
+  "id": 12999,
+  "en": "launch your first agent"
+ },
+ {
+  "id": 13000,
+  "en": "launches a three-tier multi-agent reasoning\nhierarchy ("
+ },
+ {
+  "id": 13001,
+  "en": "launches, so setting"
+ },
+ {
+  "id": 13002,
+  "en": "lean:"
+ },
+ {
+  "id": 13003,
+  "en": "learn how to manage third-party subscriptions"
+ },
+ {
+  "id": 13004,
+  "en": "lets sandboxed commands run automatically, while commands that need to run outside the sandbox still prompt for review. Refer to"
+ },
+ {
+  "id": 13005,
+  "en": "level"
+ },
+ {
+  "id": 13006,
+  "en": "lifecycle hook for observing context checkpointing, expands platform compatibility with Alpine Linux musl wheels, resolves workspace path normalization and custom Vertex endpoint routing, and adds universal JSON Schema normalization for custom Python tools when targeting local OpenAI-compatible LLM endpoints."
+ },
+ {
+  "id": 13007,
+  "en": "lifecycle hook to accurately capture compaction events and summaries when long-running conversations trigger checkpointing."
+ },
+ {
+  "id": 13008,
+  "en": "lifecycle hook, triggered when an agent's execution is externally stopped, enabling custom cleanup and resource logging actions:"
+ },
+ {
+  "id": 13009,
+  "en": "line by line and dispatch logic based on the"
+ },
+ {
+  "id": 13010,
+  "en": "line or line-range fragments (such as"
+ },
+ {
+  "id": 13011,
+  "en": "line, and JSON error output includes the partial response, while multi-turn"
+ },
+ {
+  "id": 13012,
+  "en": "lines) and hunk separators, capped inline preview height with truncation hints, and added a comment confirmation prompt when exiting the diff view with unsent comments."
+ },
+ {
+  "id": 13013,
+  "en": "list after enabled-only customization queries, and hardened plugin ID path validation on uninstall."
+ },
+ {
+  "id": 13014,
+  "en": "list and"
+ },
+ {
+  "id": 13015,
+  "en": "list and detail views for better alignment and readability, placing start times on the left, right-aligning status, and capping the panel height."
+ },
+ {
+  "id": 13016,
+  "en": "list may cause the subagent process to hang during\nexecution. Double-check exact tool names (such as"
+ },
+ {
+  "id": 13017,
+  "en": "list to custom agent Markdown frontmatter, letting an agent declare the subagents it depends on using the same workspace-relative, absolute, and agent-relative path rules as"
+ },
+ {
+  "id": 13018,
+  "en": "list, the"
+ },
+ {
+  "id": 13019,
+  "en": "list."
+ },
+ {
+  "id": 13020,
+  "en": "listens on"
+ },
+ {
+  "id": 13021,
+  "en": "listing exactly the commands print mode answers and"
+ },
+ {
+  "id": 13022,
+  "en": "listing under"
+ },
+ {
+  "id": 13023,
+  "en": "lists, the system falls back to secure system defaults:"
+ },
+ {
+  "id": 13024,
+  "en": "load-failure notifications for repeated occurrences of the same error, with a"
+ },
+ {
+  "id": 13025,
+  "en": "loading performance by implementing a persistent metadata cache and parallel loader, eliminating severe latency with large conversation histories and preventing background loading log spam."
+ },
+ {
+  "id": 13026,
+  "en": "locations (in-country regions are not supported; see Anthropic’s"
+ },
+ {
+  "id": 13027,
+  "en": "locations."
+ },
+ {
+  "id": 13028,
+  "en": "log lines appearing in"
+ },
+ {
+  "id": 13029,
+  "en": "long proof"
+ },
+ {
+  "id": 13030,
+  "en": "low"
+ },
+ {
+  "id": 13031,
+  "en": "mabl"
+ },
+ {
+  "id": 13032,
+  "en": "macOS"
+ },
+ {
+  "id": 13033,
+  "en": "macOS / Linux / Googlebook"
+ },
+ {
+  "id": 13034,
+  "en": "macOS 12 (Monterey) or later (Apple Silicon or 64-bit Intel)"
+ },
+ {
+  "id": 13035,
+  "en": "macOS 12 (Monterey) or later (Apple Silicon or Intel)"
+ },
+ {
+  "id": 13036,
+  "en": "macOS 12 (Monterey)+, Windows 10 (64-bit)+, or Linux / Googlebook (glibc >= 2.28, glibcxx >= 3.4.25)."
+ },
+ {
+  "id": 13037,
+  "en": "macOS Terminal fallback"
+ },
+ {
+  "id": 13038,
+  "en": "macOS and\nLinux"
+ },
+ {
+  "id": 13039,
+  "en": "macOS and Linux"
+ },
+ {
+  "id": 13040,
+  "en": "makes them automatically available to every teammate who checks out the repository—giving your entire team standardized, instant workflow assistants out of the box without requiring manual setup."
+ },
+ {
+  "id": 13041,
+  "en": "management subcommands ("
+ },
+ {
+  "id": 13042,
+  "en": "manifest with a"
+ },
+ {
+  "id": 13043,
+  "en": "manifests and package your own plugins."
+ },
+ {
+  "id": 13044,
+  "en": "marker exclusively for the actual current commit in the VCS history rather than the synthetic \"Working Copy\" entry, helping users easily identify the working copy parent."
+ },
+ {
+  "id": 13045,
+  "en": "markers and adding truncation notifications."
+ },
+ {
+  "id": 13046,
+  "en": "matched a skipped path component such as"
+ },
+ {
+  "id": 13047,
+  "en": "matchers, you can match against standard tool names, grouped by category."
+ },
+ {
+  "id": 13048,
+  "en": "matches all files on the system."
+ },
+ {
+  "id": 13049,
+  "en": "matches all targets within that entire action namespace."
+ },
+ {
+  "id": 13050,
+  "en": "matches any domain."
+ },
+ {
+  "id": 13051,
+  "en": "matches any tool."
+ },
+ {
+  "id": 13052,
+  "en": "matching files instead:"
+ },
+ {
+  "id": 13053,
+  "en": "math expansion desynced from the Markdown parser and mangled fenced shell snippets such as"
+ },
+ {
+  "id": 13054,
+  "en": "media flags for images, video, PDF, and audio."
+ },
+ {
+  "id": 13055,
+  "en": "mention only)"
+ },
+ {
+  "id": 13056,
+  "en": "mentions in chat."
+ },
+ {
+  "id": 13057,
+  "en": "menu and from"
+ },
+ {
+  "id": 13058,
+  "en": "menu at the top of the\neditor’s Agent panel."
+ },
+ {
+  "id": 13059,
+  "en": "menu at the top of the agent side panel."
+ },
+ {
+  "id": 13060,
+  "en": "menu commands when focus is inside the Antigravity tool window."
+ },
+ {
+  "id": 13061,
+  "en": "menu displays a\nwarning indicator alongside the modified setting:"
+ },
+ {
+  "id": 13062,
+  "en": "menu for easy troubleshooting."
+ },
+ {
+  "id": 13063,
+  "en": "menu in the agent\nside panel."
+ },
+ {
+  "id": 13064,
+  "en": "menu in the agent side panel. For Antigravity IDE,"
+ },
+ {
+  "id": 13065,
+  "en": "menu in the left sidebar."
+ },
+ {
+  "id": 13066,
+  "en": "menu listing built-in skills that the current agent does not enable, which inserted instructions for tools the agent could not use when selected."
+ },
+ {
+  "id": 13067,
+  "en": "menu when multiple workspaces were active."
+ },
+ {
+  "id": 13068,
+  "en": "menu, or use the search tool for diffs."
+ },
+ {
+  "id": 13069,
+  "en": "menu."
+ },
+ {
+  "id": 13070,
+  "en": "message instead."
+ },
+ {
+  "id": 13071,
+  "en": "message queueing, and resolves background process crashes and subdirectory manifest loading."
+ },
+ {
+  "id": 13072,
+  "en": "message serialization in webview communication."
+ },
+ {
+  "id": 13073,
+  "en": "metadata across all"
+ },
+ {
+  "id": 13074,
+  "en": "metadata caching, and expanded AltScreen tool confirmations."
+ },
+ {
+  "id": 13075,
+  "en": "method on agent configs for small and local models, adds Vertex AI Express mode with API keys, and expands tool runner support for callable classes and dataclass functors."
+ },
+ {
+  "id": 13076,
+  "en": "method on agent configurations (including"
+ },
+ {
+  "id": 13077,
+  "en": "mid-session, requires"
+ },
+ {
+  "id": 13078,
+  "en": "mistakes such as unknown fields (with \"did you mean\" suggestions), invalid names, and components placed inside"
+ },
+ {
+  "id": 13079,
+  "en": "mode ("
+ },
+ {
+  "id": 13080,
+  "en": "mode (full-screen buffer) or"
+ },
+ {
+  "id": 13081,
+  "en": "mode (previously"
+ },
+ {
+  "id": 13082,
+  "en": "mode (sequential output in terminal history)."
+ },
+ {
+  "id": 13083,
+  "en": "mode and approve all pending file modifications."
+ },
+ {
+  "id": 13084,
+  "en": "mode cycling and the"
+ },
+ {
+  "id": 13085,
+  "en": "mode is active through"
+ },
+ {
+  "id": 13086,
+  "en": "mode prefix"
+ },
+ {
+  "id": 13087,
+  "en": "mode to replace legacy"
+ },
+ {
+  "id": 13088,
+  "en": "mode when taking on complex refactoring, multi-file architectural changes, or unfamiliar codebase investigations."
+ },
+ {
+  "id": 13089,
+  "en": "mode when you want Antigravity CLI to work in longer, uninterrupted stretches across your filesystem without pausing for each file modification."
+ },
+ {
+  "id": 13090,
+  "en": "mode), an interactive card appears in your editor. Before clicking"
+ },
+ {
+  "id": 13091,
+  "en": "mode), an interactive prompt card appears in your TUI."
+ },
+ {
+  "id": 13092,
+  "en": "mode,\nand the"
+ },
+ {
+  "id": 13093,
+  "en": "mode, or queue a message while in"
+ },
+ {
+  "id": 13094,
+  "en": "mode, requiring your approval before execution. You can allow specific tools or entire servers in your policy configuration:"
+ },
+ {
+  "id": 13095,
+  "en": "mode, you can press"
+ },
+ {
+  "id": 13096,
+  "en": "mode."
+ },
+ {
+  "id": 13097,
+  "en": "mode: the flag now only skips tool permission prompts, so plans wait for your review again. Set"
+ },
+ {
+  "id": 13098,
+  "en": "model and"
+ },
+ {
+  "id": 13099,
+  "en": "model checkpoints (such as"
+ },
+ {
+  "id": 13100,
+  "en": "model file in"
+ },
+ {
+  "id": 13101,
+  "en": "model file."
+ },
+ {
+  "id": 13102,
+  "en": "model, which is designed for speed and efficiency in high-volume transformation tasks like file conversion:"
+ },
+ {
+  "id": 13103,
+  "en": "modes, the failure also appears in the"
+ },
+ {
+  "id": 13104,
+  "en": "module with orchestration primitives ("
+ },
+ {
+  "id": 13105,
+  "en": "module, enabling access to preview and experimental features on class and instance namespaces without polluting the stable API surface."
+ },
+ {
+  "id": 13106,
+  "en": "motions, the"
+ },
+ {
+  "id": 13107,
+  "en": "multi-step workflows"
+ },
+ {
+  "id": 13108,
+  "en": "multiple folders"
+ },
+ {
+  "id": 13109,
+  "en": "must be at least 32\ncharacters long and consist only of alphanumeric characters and hyphens\n(underscores are not allowed)."
+ },
+ {
+  "id": 13110,
+  "en": "must be set."
+ },
+ {
+  "id": 13111,
+  "en": "must start with YAML frontmatter"
+ },
+ {
+  "id": 13112,
+  "en": "name"
+ },
+ {
+  "id": 13113,
+  "en": "names an unknown model. It exits non-zero with an"
+ },
+ {
+  "id": 13114,
+  "en": "names are safely skipped with a warning. This ensures that applications built against newer versions of the streaming protocol don’t crash when running on older CLI versions:"
+ },
+ {
+  "id": 13115,
+  "en": "namespaces, granular skills configuration for subagents, and bulk hook registration during agent initialization. It also expands typing support for tool context annotations, refines"
+ },
+ {
+  "id": 13116,
+  "en": "naming the tool and how to allow it. Reading and writing files inside your active workspace is auto-allowed; actions such as shell commands default to"
+ },
+ {
+  "id": 13117,
+  "en": "native Git worktree support"
+ },
+ {
+  "id": 13118,
+  "en": "never"
+ },
+ {
+  "id": 13119,
+  "en": "newly available in Antigravity today"
+ },
+ {
+  "id": 13120,
+  "en": "next to"
+ },
+ {
+  "id": 13121,
+  "en": "next to the server."
+ },
+ {
+  "id": 13122,
+  "en": "no longer flickers between the old and new sizes."
+ },
+ {
+  "id": 13123,
+  "en": "no longer triggers exit prompts) and added"
+ },
+ {
+  "id": 13124,
+  "en": "no network access"
+ },
+ {
+  "id": 13125,
+  "en": "nodes, showing as raw source instead of rendering in agent responses and the artifact viewer."
+ },
+ {
+  "id": 13126,
+  "en": "none"
+ },
+ {
+  "id": 13127,
+  "en": "not"
+ },
+ {
+  "id": 13128,
+  "en": "not being found or selectable in workspaces created in the Desktop App, in already-trusted workspaces, under execution with"
+ },
+ {
+  "id": 13129,
+  "en": "not loading after trusting a folder by reloading hooks whenever workspaces change."
+ },
+ {
+  "id": 13130,
+  "en": "not opening an active background task or subagent while the prompt was in Vim insert mode."
+ },
+ {
+  "id": 13131,
+  "en": "not working with the macOS Option key in terminals that don't treat Option as Meta, such as Terminal.app and VS Code-based terminals."
+ },
+ {
+  "id": 13132,
+  "en": "not-found warning, the"
+ },
+ {
+  "id": 13133,
+  "en": "notification for older background reviews after 5 turns."
+ },
+ {
+  "id": 13134,
+  "en": "notification when a one-shot timer with an early-termination condition is cancelled, and by naming both the condition and the exact sender whose message satisfied it in the step result."
+ },
+ {
+  "id": 13135,
+  "en": "now appears in your allowlist:"
+ },
+ {
+  "id": 13136,
+  "en": "now automatically applies optimized lightweight presets—including reduced prompt overhead and synchronous context compaction—without requiring an explicit call to"
+ },
+ {
+  "id": 13137,
+  "en": "now inspects and executes tools defined as callable class instances (functors) and dataclass methods, enhancing flexibility for custom tool implementations:"
+ },
+ {
+  "id": 13138,
+  "en": "now offers to allow that subcommand with any arguments, while"
+ },
+ {
+  "id": 13139,
+  "en": "now open the next or previous file at its first change with the hunk header and leading context in view, each file remembers its cursor and scroll position when you switch files or go back to the file list,"
+ },
+ {
+  "id": 13140,
+  "en": "now pulls queued messages back into the editor like the"
+ },
+ {
+  "id": 13141,
+  "en": "now reports token accounting including"
+ },
+ {
+  "id": 13142,
+  "en": "now resolves and applies the skill instead of sending it as literal text, with"
+ },
+ {
+  "id": 13143,
+  "en": "now resolves relative directory paths and tilde ("
+ },
+ {
+  "id": 13144,
+  "en": "now stop only on lines that show a highlight."
+ },
+ {
+  "id": 13145,
+  "en": "now supports routing requests to custom"
+ },
+ {
+  "id": 13146,
+  "en": "now work in any case instead of failing with"
+ },
+ {
+  "id": 13147,
+  "en": "number"
+ },
+ {
+  "id": 13148,
+  "en": "object"
+ },
+ {
+  "id": 13149,
+  "en": "object for each tool call (canonical tool name, parameters, and output) and a"
+ },
+ {
+  "id": 13150,
+  "en": "object where you define each server you want to connect to:"
+ },
+ {
+  "id": 13151,
+  "en": "object with"
+ },
+ {
+  "id": 13152,
+  "en": "object. For example:"
+ },
+ {
+  "id": 13153,
+  "en": "object:"
+ },
+ {
+  "id": 13154,
+  "en": "objects within the SDK, enabling richer multimodal interactions."
+ },
+ {
+  "id": 13155,
+  "en": "observability:"
+ },
+ {
+  "id": 13156,
+  "en": "of $0.75/1M input tokens and $3.75/1M output tokens — half the original 3.6 Flash cost per million tokens. This price combined with the enhanced model performance enables developers and customers to scale production-ready agents cost effectively."
+ },
+ {
+  "id": 13157,
+  "en": "of a simple agent:"
+ },
+ {
+  "id": 13158,
+  "en": "of larger models, the real metric that matters here is flow. It allows the autonomous planning and execution features of Antigravity to feel like a natural extension of your own thought process."
+ },
+ {
+  "id": 13159,
+  "en": "of the active model."
+ },
+ {
+  "id": 13160,
+  "en": "of your project. Whenever Antigravity reads or\nedits a file, it walks up the directory tree from that file’s folder to the\nworkspace root, loading rules at each level:"
+ },
+ {
+  "id": 13161,
+  "en": "off"
+ },
+ {
+  "id": 13162,
+  "en": "off:"
+ },
+ {
+  "id": 13163,
+  "en": "official announcement"
+ },
+ {
+  "id": 13164,
+  "en": "omits frontmatter or specifies an unrecognized"
+ },
+ {
+  "id": 13165,
+  "en": "on"
+ },
+ {
+  "id": 13166,
+  "en": "on\nan installed plugin to uninstall it."
+ },
+ {
+  "id": 13167,
+  "en": "on ChromeOS, Windows, or Linux) and run the"
+ },
+ {
+  "id": 13168,
+  "en": "on GitHub:"
+ },
+ {
+  "id": 13169,
+  "en": "on Linux and Windows), or click"
+ },
+ {
+  "id": 13170,
+  "en": "on Linux and Windows)."
+ },
+ {
+  "id": 13171,
+  "en": "on Linux machines without a systemd user service manager, such as most containers: instead of failing, it now starts the daemon as a background process and warns that it will not restart after a crash or start at boot;"
+ },
+ {
+  "id": 13172,
+  "en": "on Linux or macOS or"
+ },
+ {
+  "id": 13173,
+  "en": "on Linux systems without systemd, accelerates resuming long conversation transcripts, factors attachments into automatic thread titles, hardens"
+ },
+ {
+  "id": 13174,
+  "en": "on Linux), or use read-only plan mode ("
+ },
+ {
+  "id": 13175,
+  "en": "on Linux,"
+ },
+ {
+  "id": 13176,
+  "en": "on Linux/Windows,"
+ },
+ {
+  "id": 13177,
+  "en": "on Mac), complete with draggable divider resizing and tree indicators in the terminal list."
+ },
+ {
+  "id": 13178,
+  "en": "on Unix, or"
+ },
+ {
+  "id": 13179,
+  "en": "on Windows and Linux,"
+ },
+ {
+  "id": 13180,
+  "en": "on Windows do."
+ },
+ {
+  "id": 13181,
+  "en": "on Windows failing while one of the plugin's MCP servers was running: the CLI now stops the plugin's MCP servers before replacing or deleting its folder and restarts them afterwards, and if another Antigravity process such as another"
+ },
+ {
+  "id": 13182,
+  "en": "on Windows when PowerShell 7 was installed from the Microsoft Store; the agent now falls back to Windows PowerShell in that case."
+ },
+ {
+  "id": 13183,
+  "en": "on Windows) to enforce strict containment boundaries with zero startup overhead."
+ },
+ {
+  "id": 13184,
+  "en": "on Windows)."
+ },
+ {
+  "id": 13185,
+  "en": "on Windows, change the value of"
+ },
+ {
+  "id": 13186,
+  "en": "on Windows/Linux), search for"
+ },
+ {
+  "id": 13187,
+  "en": "on Windows/Linux):"
+ },
+ {
+  "id": 13188,
+  "en": "on a file to open its"
+ },
+ {
+  "id": 13189,
+  "en": "on a highlighted parameter to toggle its state or open a text\ninsertion field."
+ },
+ {
+  "id": 13190,
+  "en": "on a path automatically grants"
+ },
+ {
+  "id": 13191,
+  "en": "on a path immediately blocks"
+ },
+ {
+  "id": 13192,
+  "en": "on a plugin to expand its details view (includes description, components such as MCP and skills, marketplace, and version)."
+ },
+ {
+  "id": 13193,
+  "en": "on a subagent group header ("
+ },
+ {
+  "id": 13194,
+  "en": "on an\nuninstalled plugin to install it, or press"
+ },
+ {
+  "id": 13195,
+  "en": "on an empty prompt to dismiss the current card permanently and show the next one, and sending a message hides the card for the rest of the session."
+ },
+ {
+  "id": 13196,
+  "en": "on an installed plugin to\nexpand its details view. The details view displays the following information:"
+ },
+ {
+  "id": 13197,
+  "en": "on an installed plugin to\nuninstall it."
+ },
+ {
+  "id": 13198,
+  "en": "on an installed plugin to expand its details view (includes description, skills if applicable, MCP if applicable, marketplace, local installation path, and version)."
+ },
+ {
+  "id": 13199,
+  "en": "on an installed plugin to toggle\nit between enabled and disabled."
+ },
+ {
+  "id": 13200,
+  "en": "on an installed plugin to uninstall it)."
+ },
+ {
+  "id": 13201,
+  "en": "on an uninstalled plugin to install it (or"
+ },
+ {
+  "id": 13202,
+  "en": "on any active\nsurface inside the application."
+ },
+ {
+  "id": 13203,
+  "en": "on compacted messages, Windows"
+ },
+ {
+  "id": 13204,
+  "en": "on completed subagents"
+ },
+ {
+  "id": 13205,
+  "en": "on initial inserts with 64 threads"
+ },
+ {
+  "id": 13206,
+  "en": "on it in their"
+ },
+ {
+  "id": 13207,
+  "en": "on its own summarizes the conversation and ends the turn, and"
+ },
+ {
+  "id": 13208,
+  "en": "on keyboards without function keys."
+ },
+ {
+  "id": 13209,
+  "en": "on long trajectories."
+ },
+ {
+  "id": 13210,
+  "en": "on macOS or"
+ },
+ {
+  "id": 13211,
+  "en": "on macOS when Option is set to act as Alt) to send a message using the opposite of your"
+ },
+ {
+  "id": 13212,
+  "en": "on macOS) or visit the"
+ },
+ {
+  "id": 13213,
+  "en": "on macOS) to the terminal right-click context menu, with automatic clipboard fallback."
+ },
+ {
+  "id": 13214,
+  "en": "on macOS,"
+ },
+ {
+  "id": 13215,
+  "en": "on macOS, and"
+ },
+ {
+  "id": 13216,
+  "en": "on startup, with real-time synchronization so changes take effect immediately."
+ },
+ {
+  "id": 13217,
+  "en": "on that path."
+ },
+ {
+  "id": 13218,
+  "en": "on the artifact view to open $EDITOR. Also added a warning confirmation prompt before opening the editor in the artifact detail view if there are unsent comments, and ensured these comments are preserved upon reload if the artifact content was not modified."
+ },
+ {
+  "id": 13219,
+  "en": "on the configuration to apply the tool and prompt\noptimizations designed for local models if needed."
+ },
+ {
+  "id": 13220,
+  "en": "on the plugin card to install it."
+ },
+ {
+  "id": 13221,
+  "en": "on the preserved streams so child processes do not keep the caller's pipes open."
+ },
+ {
+  "id": 13222,
+  "en": "on tool hook payloads for chat thread context tracing."
+ },
+ {
+  "id": 13223,
+  "en": "on validation errors)."
+ },
+ {
+  "id": 13224,
+  "en": "on your local machine and the"
+ },
+ {
+  "id": 13225,
+  "en": "on your local machine for detailed error diagnostics."
+ },
+ {
+  "id": 13226,
+  "en": "on your local machine, the CLI attempts to access your operating system’s native secure keyring (such as Apple Keychain, Linux Secret Service/dbus, or Windows Credential Manager). If a valid token profile is found, the CLI authenticates your session silently without opening a browser."
+ },
+ {
+  "id": 13227,
+  "en": "one license per project and location"
+ },
+ {
+  "id": 13228,
+  "en": "one-shot timer or recurring cron schedule"
+ },
+ {
+  "id": 13229,
+  "en": "only\nsupports the official marketplace,"
+ },
+ {
+  "id": 13230,
+  "en": "only for an independent standing job. Non-daemon schedules are\ntied to the task that created them. When"
+ },
+ {
+  "id": 13231,
+  "en": "only if your Google Cloud project can use them."
+ },
+ {
+  "id": 13232,
+  "en": "only supports the official marketplace,"
+ },
+ {
+  "id": 13233,
+  "en": "only when"
+ },
+ {
+  "id": 13234,
+  "en": "open"
+ },
+ {
+  "id": 13235,
+  "en": "open standard"
+ },
+ {
+  "id": 13236,
+  "en": "open, press"
+ },
+ {
+  "id": 13237,
+  "en": "opening below the fold instead of the active workspace when running the CLI from a subdirectory."
+ },
+ {
+  "id": 13238,
+  "en": "opens Vim in a separate\nwindow and does nothing to the prompt."
+ },
+ {
+  "id": 13239,
+  "en": "opens that commit, the view fills the terminal height, and it shows the latest 100 commits (previously 10) with scrolling."
+ },
+ {
+  "id": 13240,
+  "en": "opens."
+ },
+ {
+  "id": 13241,
+  "en": "operators alongside"
+ },
+ {
+  "id": 13242,
+  "en": "option appears in"
+ },
+ {
+  "id": 13243,
+  "en": "option for Queued Messages in"
+ },
+ {
+  "id": 13244,
+  "en": "option naming the authentication method they last used."
+ },
+ {
+  "id": 13245,
+  "en": "option on the Google Cloud sign-in screen, so organizations that federate identity through an external provider can authenticate with their own identity provider."
+ },
+ {
+  "id": 13246,
+  "en": "option to"
+ },
+ {
+  "id": 13247,
+  "en": "option to custom agent frontmatter so an agent runs at a chosen model tier (such as"
+ },
+ {
+  "id": 13248,
+  "en": "option to the"
+ },
+ {
+  "id": 13249,
+  "en": "option, and"
+ },
+ {
+  "id": 13250,
+  "en": "option, which enforces certain settings to prevent the agent from autonomously running targeted exploits and requires human review for all agent actions. Various security fixes."
+ },
+ {
+  "id": 13251,
+  "en": "options along with these connection parameters:"
+ },
+ {
+  "id": 13252,
+  "en": "options for enhanced connection debugging and logging."
+ },
+ {
+  "id": 13253,
+  "en": "options with a unified, repeated"
+ },
+ {
+  "id": 13254,
+  "en": "or"
+ },
+ {
+  "id": 13255,
+  "en": "or GNU"
+ },
+ {
+  "id": 13256,
+  "en": "or a"
+ },
+ {
+  "id": 13257,
+  "en": "or a Google Workspace subscription on the Google Cloud Pre-GA Offering Terms, or with a Gemini Enterprise API Key, then you are subject to the terms of use accepted or signed by your administrator applicable to such service (including its applicable terms for downloadable software) and the terms below do not apply to you."
+ },
+ {
+  "id": 13258,
+  "en": "or a custom agent) under"
+ },
+ {
+  "id": 13259,
+  "en": "or a file in the chat and review panes so past turns without an active review open as read-only diffs without reopening or auto-accepting other files' pending reviews, and normalized file URIs on Windows."
+ },
+ {
+  "id": 13260,
+  "en": "or background"
+ },
+ {
+  "id": 13261,
+  "en": "or check"
+ },
+ {
+  "id": 13262,
+  "en": "or closing the session automatically tears down the tunnel and unregisters the device from the active Remote Control session list."
+ },
+ {
+  "id": 13263,
+  "en": "or connect to a local OpenAI-compatible server ("
+ },
+ {
+  "id": 13264,
+  "en": "or construct from raw bytes."
+ },
+ {
+  "id": 13265,
+  "en": "or during a session using"
+ },
+ {
+  "id": 13266,
+  "en": "or expanding touch boundaries). Learn more at"
+ },
+ {
+  "id": 13267,
+  "en": "or explicit"
+ },
+ {
+  "id": 13268,
+  "en": "or external formatters) clear stale inline diff controls within a second and provide"
+ },
+ {
+  "id": 13269,
+  "en": "or from the effort gauge in"
+ },
+ {
+  "id": 13270,
+  "en": "or ignoring"
+ },
+ {
+  "id": 13271,
+  "en": "or inside your primary"
+ },
+ {
+  "id": 13272,
+  "en": "or later) to set the reasoning level ("
+ },
+ {
+  "id": 13273,
+  "en": "or manages and creates plugins."
+ },
+ {
+  "id": 13274,
+  "en": "or modifying the JSON file directly:"
+ },
+ {
+  "id": 13275,
+  "en": "or passing"
+ },
+ {
+  "id": 13276,
+  "en": "or print CLI changes in headless mode."
+ },
+ {
+  "id": 13277,
+  "en": "or resuming a conversation no longer re-renders every step already on screen."
+ },
+ {
+  "id": 13278,
+  "en": "or run"
+ },
+ {
+  "id": 13279,
+  "en": "or run inline"
+ },
+ {
+  "id": 13280,
+  "en": "or start it in a new instance by launching the CLI with the"
+ },
+ {
+  "id": 13281,
+  "en": "or string, optional): Hardware backend for\ninference ("
+ },
+ {
+  "id": 13282,
+  "en": "or switch mid-session with the"
+ },
+ {
+  "id": 13283,
+  "en": "or switching conversations."
+ },
+ {
+  "id": 13284,
+  "en": "or the"
+ },
+ {
+  "id": 13285,
+  "en": "or to include nested\nsubdirectories of rules while preserving their YAML frontmatter and triggers,\ncreate"
+ },
+ {
+  "id": 13286,
+  "en": "or use"
+ },
+ {
+  "id": 13287,
+  "en": "or user-globally under"
+ },
+ {
+  "id": 13288,
+  "en": "or your environment’s"
+ },
+ {
+  "id": 13289,
+  "en": "orchestration logic is decoupled from agent descriptions"
+ },
+ {
+  "id": 13290,
+  "en": "organizations"
+ },
+ {
+  "id": 13291,
+  "en": "our docs"
+ },
+ {
+  "id": 13292,
+  "en": "out of"
+ },
+ {
+  "id": 13293,
+  "en": "out-of-order (OoO) pipelines"
+ },
+ {
+  "id": 13294,
+  "en": "outcome in the tab title and mark rejected changes inline with a"
+ },
+ {
+  "id": 13295,
+  "en": "output channels, and streamlined extension settings."
+ },
+ {
+  "id": 13296,
+  "en": "output format: a strongly-typed NDJSON event stream that emits typed"
+ },
+ {
+  "id": 13297,
+  "en": "output on stderr, improves word-wise navigation in the prompt editor, and fixes Remote Control workspace permission inheritance, oversized file edit storage limits, full-screen artifact text selection, queued"
+ },
+ {
+  "id": 13298,
+  "en": "output still use UTC timestamps, so existing scripts are unaffected."
+ },
+ {
+  "id": 13299,
+  "en": "output when dictating, test whether the\nforwarded port is reachable by capturing a raw audio sample on the remote host. For example:"
+ },
+ {
+  "id": 13300,
+  "en": "outputs a summary of installed plugins and component\ncounts:"
+ },
+ {
+  "id": 13301,
+  "en": "outputs the full details in JSON format:"
+ },
+ {
+  "id": 13302,
+  "en": "outputs:"
+ },
+ {
+  "id": 13303,
+  "en": "over"
+ },
+ {
+  "id": 13304,
+  "en": "over SSH connections by disabling unsupported hyperlink sequences."
+ },
+ {
+  "id": 13305,
+  "en": "overages section."
+ },
+ {
+  "id": 13306,
+  "en": "overall with a single thread"
+ },
+ {
+  "id": 13307,
+  "en": "overlay opens at the bottom:"
+ },
+ {
+  "id": 13308,
+  "en": "overlay. Highlighting and selecting a path imports the absolute workspace file path directly into your prompt. This helps the agent target its code searches."
+ },
+ {
+  "id": 13309,
+  "en": "package:"
+ },
+ {
+  "id": 13310,
+  "en": "page (including the free tier)."
+ },
+ {
+  "id": 13311,
+  "en": "page."
+ },
+ {
+  "id": 13312,
+  "en": "page. If this is the wrong country, you can"
+ },
+ {
+  "id": 13313,
+  "en": "paid\nplans"
+ },
+ {
+  "id": 13314,
+  "en": "paid plans"
+ },
+ {
+  "id": 13315,
+  "en": "paired with execution policies."
+ },
+ {
+  "id": 13316,
+  "en": "pane, or a separate terminal window."
+ },
+ {
+  "id": 13317,
+  "en": "pane. Choose between two policies:"
+ },
+ {
+  "id": 13318,
+  "en": "panel"
+ },
+ {
+  "id": 13319,
+  "en": "panel above the composer and\nisn’t added to your conversation. From the panel you can:"
+ },
+ {
+  "id": 13320,
+  "en": "panel and highlight the target agent using"
+ },
+ {
+  "id": 13321,
+  "en": "panel and in the status line’s task count."
+ },
+ {
+  "id": 13322,
+  "en": "panel and task detail views by converting agent-initiated background task timestamps ("
+ },
+ {
+  "id": 13323,
+  "en": "panel arrow key navigation and action cycling, adds support for comments and trailing commas in"
+ },
+ {
+  "id": 13324,
+  "en": "panel by pressing"
+ },
+ {
+  "id": 13325,
+  "en": "panel by removing the duplicate remaining-quota percentage line beneath each progress bar."
+ },
+ {
+  "id": 13326,
+  "en": "panel continuing to show background tasks that had already finished."
+ },
+ {
+  "id": 13327,
+  "en": "panel displays template locations for creating new custom agents:"
+ },
+ {
+  "id": 13328,
+  "en": "panel dropping"
+ },
+ {
+  "id": 13329,
+  "en": "panel from the application menu or project settings."
+ },
+ {
+  "id": 13330,
+  "en": "panel groups them correctly."
+ },
+ {
+  "id": 13331,
+  "en": "panel in the\nAntigravity CLI. It displays a proportional visual grid of your model’s total\ncontext window alongside a category-by-category token breakdown, compaction\ncheckpoints, and tracked workspace files."
+ },
+ {
+  "id": 13332,
+  "en": "panel lists active session state:"
+ },
+ {
+  "id": 13333,
+  "en": "panel menu."
+ },
+ {
+  "id": 13334,
+  "en": "panel navigation so up and down arrow keys strictly navigate between MCP servers and plugins, left and right arrow keys cycle available actions, and"
+ },
+ {
+  "id": 13335,
+  "en": "panel on Windows where host path separators ("
+ },
+ {
+  "id": 13336,
+  "en": "panel opens at the bottom:"
+ },
+ {
+  "id": 13337,
+  "en": "panel opens with the results grouped by file. The header shows your query and the number of matches, and each match is displayed with one line of context above and below. The matched text is highlighted:"
+ },
+ {
+  "id": 13338,
+  "en": "panel renders a proportional cell grid\non the left and a token summary on the right. On narrower terminals, the summary\nstacks above the grid so every metric remains readable."
+ },
+ {
+  "id": 13339,
+  "en": "panel so each Verbosity option explains itself as you highlight it, describing whether tool calls, commands, and thoughts are shown in full or collapsed into a token metrics table."
+ },
+ {
+  "id": 13340,
+  "en": "panel so users can set and persist a default execution mode ("
+ },
+ {
+  "id": 13341,
+  "en": "panel that provides an in-CLI interface with a direct link to purchase additional G1 credits."
+ },
+ {
+  "id": 13342,
+  "en": "panel that runs a\nsearch across your current workspace and shows the matches grouped by file, with\nsurrounding context and the matched text highlighted. It’s handy for quickly\nlocating a symbol, string, or pattern and then jumping straight to the file at\nthe matching line."
+ },
+ {
+  "id": 13343,
+  "en": "panel to dynamically reload configurations from disk and prevent accidental overwrites."
+ },
+ {
+  "id": 13344,
+  "en": "panel under"
+ },
+ {
+  "id": 13345,
+  "en": "panel using the"
+ },
+ {
+  "id": 13346,
+  "en": "panel's"
+ },
+ {
+  "id": 13347,
+  "en": "panel,"
+ },
+ {
+  "id": 13348,
+  "en": "panel, and click"
+ },
+ {
+  "id": 13349,
+  "en": "panel, and prompt input fixes."
+ },
+ {
+  "id": 13350,
+  "en": "panel, and the sign-in and MCP authentication screens clipping text on narrow terminals of around 40 columns; long lines and navigation hints now wrap, and the"
+ },
+ {
+  "id": 13351,
+  "en": "panel, and various MCP and background task fixes."
+ },
+ {
+  "id": 13352,
+  "en": "panel, click the"
+ },
+ {
+  "id": 13353,
+  "en": "panel, follow these steps:"
+ },
+ {
+  "id": 13354,
+  "en": "panel, making it scrollable and dynamically sized to the terminal, with"
+ },
+ {
+  "id": 13355,
+  "en": "panel, the following keyboard shortcuts apply:"
+ },
+ {
+  "id": 13356,
+  "en": "panel, which now read \"Found 1 result\", \"1 match\", \"1 file\", and \"Wrote 1 line\" instead of \"1 results\", and the file-creation step reporting one line too many."
+ },
+ {
+  "id": 13357,
+  "en": "panel."
+ },
+ {
+  "id": 13358,
+  "en": "panel. This interface serves two distinct purposes:"
+ },
+ {
+  "id": 13359,
+  "en": "panel. You can press"
+ },
+ {
+  "id": 13360,
+  "en": "panel:"
+ },
+ {
+  "id": 13361,
+  "en": "panels, unified"
+ },
+ {
+  "id": 13362,
+  "en": "parameter across"
+ },
+ {
+  "id": 13363,
+  "en": "parameters, and introduced TypeAdapter caching to accelerate tool call execution."
+ },
+ {
+  "id": 13364,
+  "en": "parses, activates, and renders every command in the order you typed them."
+ },
+ {
+  "id": 13365,
+  "en": "pass,” “"
+ },
+ {
+  "id": 13366,
+  "en": "pastes onto a new line below ("
+ },
+ {
+  "id": 13367,
+  "en": "path completion, auto-approves workspace-scoped read access in review mode, and fixes headless print mode error handling."
+ },
+ {
+  "id": 13368,
+  "en": "path instead of the migrated"
+ },
+ {
+  "id": 13369,
+  "en": "path, ensuring custom MCP servers can now be successfully disabled and unloaded."
+ },
+ {
+  "id": 13370,
+  "en": "paths."
+ },
+ {
+  "id": 13371,
+  "en": "pattern"
+ },
+ {
+  "id": 13372,
+  "en": "pattern — which significantly strengthens and generalizes the reasoning workflow used in our"
+ },
+ {
+  "id": 13373,
+  "en": "pattern, which iteratively generates, verifies, and revises mathematical arguments. This pattern is inspired by the"
+ },
+ {
+  "id": 13374,
+  "en": "pattern:"
+ },
+ {
+  "id": 13375,
+  "en": "payload abbreviated):"
+ },
+ {
+  "id": 13376,
+  "en": "payload describes one step. Observed"
+ },
+ {
+  "id": 13377,
+  "en": "payload for delegated subagents (including"
+ },
+ {
+  "id": 13378,
+  "en": "payload records the run configuration."
+ },
+ {
+  "id": 13379,
+  "en": "per element"
+ },
+ {
+  "id": 13380,
+  "en": "performance on very large files by rendering only the rows on screen, so scrolling, expanding folds, and opening the whole file no longer freeze the CLI. Expanding folds and showing the whole file are turned off for files over 100,000 lines or 10 MB, and the footer says why."
+ },
+ {
+  "id": 13381,
+  "en": "performance: optimized lazy loading of conversation details, filtered out empty conversations, and added support for scanning SQLite database files ("
+ },
+ {
+  "id": 13382,
+  "en": "permission governs outbound web connectivity across three distinct areas of Antigravity:"
+ },
+ {
+  "id": 13383,
+  "en": "permission mode to auto-approve MCP tool calls and page reads without prompting."
+ },
+ {
+  "id": 13384,
+  "en": "permission preset"
+ },
+ {
+  "id": 13385,
+  "en": "permission preset, following your global permission settings, with read and write access to all of your project’s folders. On macOS and Linux under the"
+ },
+ {
+  "id": 13386,
+  "en": "permission resource"
+ },
+ {
+  "id": 13387,
+  "en": "permission rules across CLI, shared, and project configuration files to list each affected file path, up to five offending rules, and step-by-step instructions for migrating them to"
+ },
+ {
+  "id": 13388,
+  "en": "permissions system"
+ },
+ {
+  "id": 13389,
+  "en": "pick a file instead of inserting the newline."
+ },
+ {
+  "id": 13390,
+  "en": "picker after switching tabs, and preserved the"
+ },
+ {
+  "id": 13391,
+  "en": "picker and are accepted by"
+ },
+ {
+  "id": 13392,
+  "en": "picker by clearly relabeling its second tab."
+ },
+ {
+  "id": 13393,
+  "en": "picker by dynamically adjusting input box width and padding, and right-aligning metadata columns ("
+ },
+ {
+  "id": 13394,
+  "en": "picker by remapping the shortcut from"
+ },
+ {
+  "id": 13395,
+  "en": "picker cutting off models, and its own header, on terminals too short to show every model; the list now scrolls."
+ },
+ {
+  "id": 13396,
+  "en": "picker for Business sign-in with a Google Cloud project on pay-as-you-go: third-party models your project can't access are now hidden instead of failing when you send a message."
+ },
+ {
+  "id": 13397,
+  "en": "picker misaligning its columns for model names that are not plain ASCII, by measuring column widths in display cells rather than bytes."
+ },
+ {
+  "id": 13398,
+  "en": "picker to default to medium reasoning effort instead of low."
+ },
+ {
+  "id": 13399,
+  "en": "picker to filter models by name or ID."
+ },
+ {
+  "id": 13400,
+  "en": "picker to group models by their base model and choose reasoning effort from a timeline gauge navigable with Left and Right, and added an effort badge to the status line for models that expose multiple effort variants."
+ },
+ {
+  "id": 13401,
+  "en": "picker when an agent with the same name is discovered across multiple configuration sources or plugins."
+ },
+ {
+  "id": 13402,
+  "en": "picker with"
+ },
+ {
+  "id": 13403,
+  "en": "picker, scrollable"
+ },
+ {
+  "id": 13404,
+  "en": "pickers overflowing on narrow terminals, where it is now omitted so the gauge stays readable."
+ },
+ {
+  "id": 13405,
+  "en": "picks the external program\nthat"
+ },
+ {
+  "id": 13406,
+  "en": "pill in the composer footer; select it to reopen the\npanel."
+ },
+ {
+  "id": 13407,
+  "en": "pipe open in a script. This allows your application to evaluate the model’s answer before submitting the next prompt."
+ },
+ {
+  "id": 13408,
+  "en": "placeholder instead of the pasted content when its argument was pasted into the prompt."
+ },
+ {
+  "id": 13409,
+  "en": "placeholder to keep the viewport clean."
+ },
+ {
+  "id": 13410,
+  "en": "plan on"
+ },
+ {
+  "id": 13411,
+  "en": "plan with $0 seat fee and consumption based pricing"
+ },
+ {
+  "id": 13412,
+  "en": "plan, or upgrade directly to a paid"
+ },
+ {
+  "id": 13413,
+  "en": "plan. Refer to"
+ },
+ {
+  "id": 13414,
+  "en": "plans"
+ },
+ {
+  "id": 13415,
+  "en": "plans across the Antigravity App and the Antigravity CLI."
+ },
+ {
+  "id": 13416,
+  "en": "plans page"
+ },
+ {
+  "id": 13417,
+  "en": "plans starting at $30 USD per seat per month"
+ },
+ {
+  "id": 13418,
+  "en": "plugin details leaving out subagents a plugin declares in its root"
+ },
+ {
+  "id": 13419,
+  "en": "plugins"
+ },
+ {
+  "id": 13420,
+  "en": "plugins directly from\nthe prompt without opening the plugin manager UI:"
+ },
+ {
+  "id": 13421,
+  "en": "plugins or creates and configures custom plugin bundles."
+ },
+ {
+  "id": 13422,
+  "en": "policies, including"
+ },
+ {
+  "id": 13423,
+  "en": "policy checks) every 80ms. The active spinner is now explicitly cleared ("
+ },
+ {
+  "id": 13424,
+  "en": "policy — most tools work without friction, but shell access is denied by default. To enable fully autonomous execution, pass"
+ },
+ {
+  "id": 13425,
+  "en": "position, counting the block of added or removed lines under the cursor and the file's place in the file list ("
+ },
+ {
+  "id": 13426,
+  "en": "powered by the latest Gemini models"
+ },
+ {
+  "id": 13427,
+  "en": "prefix (each whitespace-separated token is evaluated as an anchored regular expression"
+ },
+ {
+  "id": 13428,
+  "en": "prefix (for example,"
+ },
+ {
+  "id": 13429,
+  "en": "presents the finished\nproject to you."
+ },
+ {
+  "id": 13430,
+  "en": "preservation."
+ },
+ {
+  "id": 13431,
+  "en": "preset when\ninitialized. This preset restricts built-in tools to core coding operations,\ntrims system instructions for smaller context windows, and sets a default\ncontext compaction threshold sized for the 64k LiteRT KV-cache."
+ },
+ {
+  "id": 13432,
+  "en": "preset, commands run without prompting inside the sandbox and require approval to run outside it."
+ },
+ {
+  "id": 13433,
+  "en": "preset, terminal commands run without prompting inside the"
+ },
+ {
+  "id": 13434,
+  "en": "preset, the agent runs terminal commands inside an isolated"
+ },
+ {
+  "id": 13435,
+  "en": "previous work"
+ },
+ {
+  "id": 13436,
+  "en": "pricing"
+ },
+ {
+  "id": 13437,
+  "en": "printing the release notes."
+ },
+ {
+  "id": 13438,
+  "en": "prints, and marketplace previews in the"
+ },
+ {
+  "id": 13439,
+  "en": "process logs a confirmation when the CLI initiates an audio connection. For example:"
+ },
+ {
+  "id": 13440,
+  "en": "processes and remote host MCP server configurations. The simplest path to installing an MCP server on Antigravity CLI is by using the"
+ },
+ {
+  "id": 13441,
+  "en": "profile:"
+ },
+ {
+  "id": 13442,
+  "en": "progress label that you can cancel with"
+ },
+ {
+  "id": 13443,
+  "en": "progressive disclosure"
+ },
+ {
+  "id": 13444,
+  "en": "project"
+ },
+ {
+  "id": 13445,
+  "en": "projects"
+ },
+ {
+  "id": 13446,
+  "en": "projects on your workstation:"
+ },
+ {
+  "id": 13447,
+  "en": "projects, worktree support, and new sidebar management"
+ },
+ {
+  "id": 13448,
+  "en": "prompt\nartifact"
+ },
+ {
+  "id": 13449,
+  "en": "prompt syntax to send a message directly to a subagent conversation, with autocomplete listing running and completed subagents."
+ },
+ {
+  "id": 13450,
+  "en": "prompt syntax with interactive autocomplete, adds Vim count multipliers across Normal and Visual modes, enhances headless execution lifecycle and task timeout handling, and fixes file-lock concurrency issues in conversation history databases along with streaming response stability fixes."
+ },
+ {
+  "id": 13451,
+  "en": "prompts for approval even when the command would otherwise run without prompting in the sandbox."
+ },
+ {
+  "id": 13452,
+  "en": "prompts for approval."
+ },
+ {
+  "id": 13453,
+  "en": "property, deprecating legacy context token limits and interval dials. To configure context compaction, specify"
+ }
+]

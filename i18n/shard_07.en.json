@@ -1,0 +1,3846 @@
+[
+ {
+  "id": 6727,
+  "en": "Jump page (Left/Right arrows)"
+ },
+ {
+  "id": 6728,
+  "en": "Jump to next / previous diff hunk"
+ },
+ {
+  "id": 6729,
+  "en": "Jump to the previous / next file group"
+ },
+ {
+  "id": 6730,
+  "en": "Jump to the top or bottom of the changelog."
+ },
+ {
+  "id": 6731,
+  "en": "Jump to the top or bottom of the list."
+ },
+ {
+  "id": 6732,
+  "en": "Jump to the top or bottom of the panel."
+ },
+ {
+  "id": 6733,
+  "en": "June 1, 2026"
+ },
+ {
+  "id": 6734,
+  "en": "June 11, 2026"
+ },
+ {
+  "id": 6735,
+  "en": "June 12, 2026"
+ },
+ {
+  "id": 6736,
+  "en": "June 17, 2026"
+ },
+ {
+  "id": 6737,
+  "en": "June 18, 2026"
+ },
+ {
+  "id": 6738,
+  "en": "June 19, 2026"
+ },
+ {
+  "id": 6739,
+  "en": "June 2, 2026"
+ },
+ {
+  "id": 6740,
+  "en": "June 22, 2026"
+ },
+ {
+  "id": 6741,
+  "en": "June 24, 2026"
+ },
+ {
+  "id": 6742,
+  "en": "June 25, 2026"
+ },
+ {
+  "id": 6743,
+  "en": "June 27, 2026"
+ },
+ {
+  "id": 6744,
+  "en": "June 3, 2026"
+ },
+ {
+  "id": 6745,
+  "en": "June 30, 2026"
+ },
+ {
+  "id": 6746,
+  "en": "June 4, 2026"
+ },
+ {
+  "id": 6747,
+  "en": "June 6, 2026"
+ },
+ {
+  "id": 6748,
+  "en": "June 9, 2026"
+ },
+ {
+  "id": 6749,
+  "en": "Just like with artifacts, you can comment on any of the file diffs to communicate with the agent."
+ },
+ {
+  "id": 6750,
+  "en": "Kazakhstan"
+ },
+ {
+  "id": 6751,
+  "en": "Keep"
+ },
+ {
+  "id": 6752,
+  "en": "Keep Both"
+ },
+ {
+  "id": 6753,
+  "en": "Keep skills focused"
+ },
+ {
+  "id": 6754,
+  "en": "Keep the built-in line and stack your script underneath it:"
+ },
+ {
+  "id": 6755,
+  "en": "Keep the following behavior in mind when running the daemon on Windows:"
+ },
+ {
+  "id": 6756,
+  "en": "Keep this process running while dictating. By default,"
+ },
+ {
+  "id": 6757,
+  "en": "Keep your coding agent up to date with the latest web best practices."
+ },
+ {
+  "id": 6758,
+  "en": "Keeps running after you sign out"
+ },
+ {
+  "id": 6759,
+  "en": "Kenya"
+ },
+ {
+  "id": 6760,
+  "en": "Kepler's Laws & Physics"
+ },
+ {
+  "id": 6761,
+  "en": "Kernel Optimization"
+ },
+ {
+  "id": 6762,
+  "en": "Kernel namespaces isolate the filesystem, hide host processes, and cut off networking."
+ },
+ {
+  "id": 6763,
+  "en": "Key"
+ },
+ {
+  "id": 6764,
+  "en": "Key Benefits:"
+ },
+ {
+  "id": 6765,
+  "en": "Key Capability"
+ },
+ {
+  "id": 6766,
+  "en": "Key capabilities"
+ },
+ {
+  "id": 6767,
+  "en": "Key capabilities of Generative UI in Antigravity"
+ },
+ {
+  "id": 6768,
+  "en": "Key differences: workspace vs. projects"
+ },
+ {
+  "id": 6769,
+  "en": "Key features"
+ },
+ {
+  "id": 6770,
+  "en": "Key use cases"
+ },
+ {
+  "id": 6771,
+  "en": "Keybindings"
+ },
+ {
+  "id": 6772,
+  "en": "Keybindings configuration"
+ },
+ {
+  "id": 6773,
+  "en": "Keybindings file location"
+ },
+ {
+  "id": 6774,
+  "en": "Keyboard ergonomics"
+ },
+ {
+  "id": 6775,
+  "en": "Keyboard shortcut"
+ },
+ {
+  "id": 6776,
+  "en": "Keyboard shortcuts"
+ },
+ {
+  "id": 6777,
+  "en": "Keyboard shortcuts reference"
+ },
+ {
+  "id": 6778,
+  "en": "Keychain Access"
+ },
+ {
+  "id": 6779,
+  "en": "Keyring storage"
+ },
+ {
+  "id": 6780,
+  "en": "Keys"
+ },
+ {
+  "id": 6781,
+  "en": "Kill Active Subagent"
+ },
+ {
+  "id": 6782,
+  "en": "Killed"
+ },
+ {
+  "id": 6783,
+  "en": "Kiribati"
+ },
+ {
+  "id": 6784,
+  "en": "Kitty graphics image"
+ },
+ {
+  "id": 6785,
+  "en": "Knowledge"
+ },
+ {
+  "id": 6786,
+  "en": "Knowledge Systems"
+ },
+ {
+  "id": 6787,
+  "en": "Knowledge Transfer"
+ },
+ {
+  "id": 6788,
+  "en": "Knowledge files"
+ },
+ {
+  "id": 6789,
+  "en": "Known issue (tool validation)"
+ },
+ {
+  "id": 6790,
+  "en": "Kosovo"
+ },
+ {
+  "id": 6791,
+  "en": "Kuwait"
+ },
+ {
+  "id": 6792,
+  "en": "Kyrgyzstan"
+ },
+ {
+  "id": 6793,
+  "en": "LEARN"
+ },
+ {
+  "id": 6794,
+  "en": "LM Studio"
+ },
+ {
+  "id": 6795,
+  "en": "LSEG"
+ },
+ {
+  "id": 6796,
+  "en": "Lab"
+ },
+ {
+  "id": 6797,
+  "en": "Lack of specialization"
+ },
+ {
+  "id": 6798,
+  "en": "Laos"
+ },
+ {
+  "id": 6799,
+  "en": "Large binary attachments returned by connected MCP tools — images, PDFs, and audio — are now saved to a file and referenced in the conversation instead of being pasted inline, where they could previously overflow the conversation and break the turn."
+ },
+ {
+  "id": 6800,
+  "en": "Large codebase migrations often stall on cross-file dependencies and repetitive updates. Google Antigravity helps teams plan and execute large-scale refactoring by tracking type safety, updating interfaces, and validating changes across stacked pull requests."
+ },
+ {
+  "id": 6801,
+  "en": "Large files and diffs no longer freeze the app."
+ },
+ {
+  "id": 6802,
+  "en": "Large tool output handling"
+ },
+ {
+  "id": 6803,
+  "en": "Large-scale refactoring and migrations"
+ },
+ {
+  "id": 6804,
+  "en": "Latest"
+ },
+ {
+  "id": 6805,
+  "en": "Latest Blogs"
+ },
+ {
+  "id": 6806,
+  "en": "Latvia"
+ },
+ {
+  "id": 6807,
+  "en": "Launch"
+ },
+ {
+  "id": 6808,
+  "en": "Launch Day Feedback"
+ },
+ {
+  "id": 6809,
+  "en": "Launch Google Antigravity from your applications launcher or menu."
+ },
+ {
+  "id": 6810,
+  "en": "Launch Remote Control"
+ },
+ {
+  "id": 6811,
+  "en": "Launch directly with Remote Control ("
+ },
+ {
+  "id": 6812,
+  "en": "Launch directly with Remote Control (--remote-control)"
+ },
+ {
+  "id": 6813,
+  "en": "Launch from a terminal with"
+ },
+ {
+  "id": 6814,
+  "en": "Launch staging environments in a headless or interactive browser, execute user flows, and capture visual recordings for review."
+ },
+ {
+  "id": 6815,
+  "en": "Launch the"
+ },
+ {
+  "id": 6816,
+  "en": "Launch the TUI"
+ },
+ {
+  "id": 6817,
+  "en": "Launch the updated side panel from the overview button during an active conversation, use /compact command for long conversations, and you can now choose a specific model for your automations."
+ },
+ {
+  "id": 6818,
+  "en": "Launches a sandboxed browser subagent for web research and UI inspection."
+ },
+ {
+  "id": 6819,
+  "en": "Launches a session with an initial prompt."
+ },
+ {
+  "id": 6820,
+  "en": "Launches the interactive TUI in the current directory."
+ },
+ {
+  "id": 6821,
+  "en": "Launches your default"
+ },
+ {
+  "id": 6822,
+  "en": "Launching"
+ },
+ {
+  "id": 6823,
+  "en": "Launching sessions with projects"
+ },
+ {
+  "id": 6824,
+  "en": "Layer custom Python callables, Model Context Protocol (MCP) servers, and reusable agent skills over our built-in filesystem and terminal tools under a single pipeline."
+ },
+ {
+  "id": 6825,
+  "en": "Learn"
+ },
+ {
+  "id": 6826,
+  "en": "Learn (/learn)"
+ },
+ {
+  "id": 6827,
+  "en": "Learn More"
+ },
+ {
+  "id": 6828,
+  "en": "Learn about the two-layer security model (denylist and allowlist) used to control URL access."
+ },
+ {
+  "id": 6829,
+  "en": "Learn command ("
+ },
+ {
+  "id": 6830,
+  "en": "Learn command (/learn)"
+ },
+ {
+  "id": 6831,
+  "en": "Learn command (/learn) Antigravity App Features"
+ },
+ {
+  "id": 6832,
+  "en": "Learn command (/learn) | Google Antigravity Docs"
+ },
+ {
+  "id": 6833,
+  "en": "Learn command guide"
+ },
+ {
+  "id": 6834,
+  "en": "Learn how OS-level sandboxing isolates shell commands and network access."
+ },
+ {
+  "id": 6835,
+  "en": "Learn how enterprise developers and administrators configure sign-in with Google Cloud credentials and IAM policies."
+ },
+ {
+  "id": 6836,
+  "en": "Learn how sign-in and account entitlements work across the Antigravity App and developer surfaces."
+ },
+ {
+  "id": 6837,
+  "en": "Learn how to configure settings and customize visual layouts:"
+ },
+ {
+  "id": 6838,
+  "en": "Learn how to migrate your legacy Antigravity workflows to modern, standard"
+ },
+ {
+  "id": 6839,
+  "en": "Learn how to migrate your legacy Antigravity workflows to modern, standard Agent skills."
+ },
+ {
+  "id": 6840,
+  "en": "Learn how to navigate Antigravity"
+ },
+ {
+  "id": 6841,
+  "en": "Learn how to safely deploy permission policies, sandboxes, and customize plugins:"
+ },
+ {
+  "id": 6842,
+  "en": "Learn more"
+ },
+ {
+  "id": 6843,
+  "en": "Learn more about Antigravity App Remote Control"
+ },
+ {
+  "id": 6844,
+  "en": "Learn more about enterprise deployment, IAM role mapping, VPC Service Controls, and data residency."
+ },
+ {
+  "id": 6845,
+  "en": "Learn more about enterprise privacy and compliance in"
+ },
+ {
+  "id": 6846,
+  "en": "Learn more about the features of Antigravity in"
+ },
+ {
+  "id": 6847,
+  "en": "Leave comments and feedback on any Artifact to better guide the Agent."
+ },
+ {
+  "id": 6848,
+  "en": "Leave inline comments directly on agent plans and code diffs to steer revisions without context-switching."
+ },
+ {
+  "id": 6849,
+  "en": "Leaving a line comment in the file viewer opened from Code Search"
+ },
+ {
+  "id": 6850,
+  "en": "Lebanon"
+ },
+ {
+  "id": 6851,
+  "en": "Ledger Reconciliation Scripts"
+ },
+ {
+  "id": 6852,
+  "en": "Left, right"
+ },
+ {
+  "id": 6853,
+  "en": "Legacy"
+ },
+ {
+  "id": 6854,
+  "en": "Legacy Dependency Decoupling"
+ },
+ {
+  "id": 6855,
+  "en": "Legacy Gemini config"
+ },
+ {
+  "id": 6856,
+  "en": "Legacy Linux Package Repositories (v1.x)"
+ },
+ {
+  "id": 6857,
+  "en": "Legacy Workflows ("
+ },
+ {
+  "id": 6858,
+  "en": "Legacy schema keys"
+ },
+ {
+  "id": 6859,
+  "en": "Legal Troubleshooter"
+ },
+ {
+  "id": 6860,
+  "en": "LegalZoom"
+ },
+ {
+  "id": 6861,
+  "en": "Lenient. Flags only fabricated outputs and facade implementations; code reuse, libraries, and pre-built frameworks are all permitted. (Default.)"
+ },
+ {
+  "id": 6862,
+  "en": "Lesotho"
+ },
+ {
+  "id": 6863,
+  "en": "Let desktop apps access your microphone"
+ },
+ {
+  "id": 6864,
+  "en": "Let the agent work while you move"
+ },
+ {
+  "id": 6865,
+  "en": "Let us walk through the high level of the new features and capabilities. For more demos and deep dives, check out"
+ },
+ {
+  "id": 6866,
+  "en": "Let’s break down our approach to orchestrating these agent teams. We won’t pretend that this was just a couple lines of prompts (it ended up being many thousands of lines), but the critically exciting piece to note is that we only ended up reusing core agent primitives that are available today in Antigravity 2.0, such as parallel-running subagents, asynchronous tasks, and hooks. There was no special version of the product used to do this."
+ },
+ {
+  "id": 6867,
+  "en": "Let’s dive into the benefits of Remote Control and explore how we can make the most of the feature."
+ },
+ {
+  "id": 6868,
+  "en": "Level up your entire team"
+ },
+ {
+  "id": 6869,
+  "en": "Leverage Antigravity as your daily driver with higher access to our latest Gemini models"
+ },
+ {
+  "id": 6870,
+  "en": "Leverage static analysis tools, package management routines via pub, code formatting, and automated code-renaming capabilities."
+ },
+ {
+  "id": 6871,
+  "en": "Leveraging Flutter’s declarative UI model, the accessibility agent audits your\napplication directly from your development\nworkspace. It identifies missing semantic labels, flags touch targets that fall\nbelow the recommended 48x48 dp standard, detects color contrast violations, and\nmore. Rather than just surfacing lint errors, the agent generates a thorough\nreport and applies idiomatic Flutter code fixes (like wrapping widgets in"
+ },
+ {
+  "id": 6872,
+  "en": "Liberia"
+ },
+ {
+  "id": 6873,
+  "en": "Libya"
+ },
+ {
+  "id": 6874,
+  "en": "License Selector"
+ },
+ {
+  "id": 6875,
+  "en": "Licenses or Pay-as-you-go"
+ },
+ {
+  "id": 6876,
+  "en": "Liechtenstein"
+ },
+ {
+  "id": 6877,
+  "en": "Lifecycle"
+ },
+ {
+  "id": 6878,
+  "en": "Lifecycle and hooks"
+ },
+ {
+  "id": 6879,
+  "en": "Lifecycle and hooks - Antigravity SDK"
+ },
+ {
+  "id": 6880,
+  "en": "Lifecycle and hooks - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 6881,
+  "en": "Lifecycle and hooks - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 6882,
+  "en": "Lifecycle hook routing"
+ },
+ {
+  "id": 6883,
+  "en": "Lifecycle hooks"
+ },
+ {
+  "id": 6884,
+  "en": "Lifecycle hooks and cost auditing"
+ },
+ {
+  "id": 6885,
+  "en": "Lifecycle hooks, triggers, and session persistence"
+ },
+ {
+  "id": 6886,
+  "en": "Lifetime"
+ },
+ {
+  "id": 6887,
+  "en": "Light"
+ },
+ {
+  "id": 6888,
+  "en": "Lightweight extension in the VS Code Marketplace for macOS, Linux, and Windows."
+ },
+ {
+  "id": 6889,
+  "en": "Lightweight out-of-band query executed in the background."
+ },
+ {
+  "id": 6890,
+  "en": "Like you probably are right now, we were not fully convinced. There are plenty of publicly-available implementations of barebones functional operating systems. It is a common project in most undergraduate computer science programs. Is this real intelligence or just regurgitation?"
+ },
+ {
+  "id": 6891,
+  "en": "Linear"
+ },
+ {
+  "id": 6892,
+  "en": "LinkedIn"
+ },
+ {
+  "id": 6893,
+  "en": "Linux"
+ },
+ {
+  "id": 6894,
+  "en": "Linux Sandboxing and MCP Improvements"
+ },
+ {
+  "id": 6895,
+  "en": "Linux support for sandboxing"
+ },
+ {
+  "id": 6896,
+  "en": "Linux support for sandboxing, improved MCP authentication, and deprecations in Manager."
+ },
+ {
+  "id": 6897,
+  "en": "List directory contents."
+ },
+ {
+  "id": 6898,
+  "en": "List installed plugins"
+ },
+ {
+  "id": 6899,
+  "en": "List of steps to inject after the invocation completes (same schema as"
+ },
+ {
+  "id": 6900,
+  "en": "List of steps to inject into the conversation trajectory at the start of the session (same schema as"
+ },
+ {
+  "id": 6901,
+  "en": "List of steps to inject into the conversation trajectory before the model is called."
+ },
+ {
+  "id": 6902,
+  "en": "List the available model slugs, then pin one for the run:"
+ },
+ {
+  "id": 6903,
+  "en": "LiteRT"
+ },
+ {
+  "id": 6904,
+  "en": "LiteRT and local model examples"
+ },
+ {
+  "id": 6905,
+  "en": "LiteRT configuration options"
+ },
+ {
+  "id": 6906,
+  "en": "LiteRT connection engine"
+ },
+ {
+  "id": 6907,
+  "en": "LiteRT early client disconnects"
+ },
+ {
+  "id": 6908,
+  "en": "LiteRT log noise"
+ },
+ {
+  "id": 6909,
+  "en": "LiteRT model configurations, dynamic GCP environment hydration, and performance updates"
+ },
+ {
+  "id": 6910,
+  "en": "LiteRT token output limit"
+ },
+ {
+  "id": 6911,
+  "en": "LiteRT warm-up timeout scaling"
+ },
+ {
+  "id": 6912,
+  "en": "Literal (fixed-string) matching"
+ },
+ {
+  "id": 6913,
+  "en": "Lithuania"
+ },
+ {
+  "id": 6914,
+  "en": "Live Browser"
+ },
+ {
+  "id": 6915,
+  "en": "Live Browser Recordings"
+ },
+ {
+  "id": 6916,
+  "en": "Live Browser Visual Polish"
+ },
+ {
+  "id": 6917,
+  "en": "Live Voice Transcription"
+ },
+ {
+  "id": 6918,
+  "en": "Live bidirectional synchronization"
+ },
+ {
+  "id": 6919,
+  "en": "Live skill reloading, interactive model search, mid-session thought signature fixes, and self-correcting tool validation"
+ },
+ {
+  "id": 6920,
+  "en": "Live token usage reporting"
+ },
+ {
+  "id": 6921,
+  "en": "Live view"
+ },
+ {
+  "id": 6922,
+  "en": "Live voice transcription"
+ },
+ {
+  "id": 6923,
+  "en": "Live voice transcription."
+ },
+ {
+  "id": 6924,
+  "en": "Live width of the interactive terminal."
+ },
+ {
+  "id": 6925,
+  "en": "Living Architecture Artifacts"
+ },
+ {
+  "id": 6926,
+  "en": "Load"
+ },
+ {
+  "id": 6927,
+  "en": "Load diff for the selected commit"
+ },
+ {
+  "id": 6928,
+  "en": "Loading releases..."
+ },
+ {
+  "id": 6929,
+  "en": "Loading your Google Antigravity preferences."
+ },
+ {
+  "id": 6930,
+  "en": "Local"
+ },
+ {
+  "id": 6931,
+  "en": "Local Gemma model documentation"
+ },
+ {
+  "id": 6932,
+  "en": "Local Git checkout"
+ },
+ {
+  "id": 6933,
+  "en": "Local Mode"
+ },
+ {
+  "id": 6934,
+  "en": "Local OpenAI tool schema validation"
+ },
+ {
+  "id": 6935,
+  "en": "Local WebSocket connections"
+ },
+ {
+  "id": 6936,
+  "en": "Local context retained"
+ },
+ {
+  "id": 6937,
+  "en": "Local environment control"
+ },
+ {
+  "id": 6938,
+  "en": "Local folders"
+ },
+ {
+  "id": 6939,
+  "en": "Local installation path"
+ },
+ {
+  "id": 6940,
+  "en": "Local mode"
+ },
+ {
+  "id": 6941,
+  "en": "Local model connectivity"
+ },
+ {
+  "id": 6942,
+  "en": "Local model support with LiteRT and LocalOpenAI, standardized evaluation presets, and custom subagent models"
+ },
+ {
+  "id": 6943,
+  "en": "Local models"
+ },
+ {
+  "id": 6944,
+  "en": "Local models (offline, no API key required)"
+ },
+ {
+  "id": 6945,
+  "en": "Local models - Antigravity SDK"
+ },
+ {
+  "id": 6946,
+  "en": "Local models - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 6947,
+  "en": "Local models - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 6948,
+  "en": "Local security boundaries, sandboxing, and execution gates."
+ },
+ {
+  "id": 6949,
+  "en": "Local silent keyring sign-in"
+ },
+ {
+  "id": 6950,
+  "en": "Local step trajectory tracking"
+ },
+ {
+  "id": 6951,
+  "en": "Local verification"
+ },
+ {
+  "id": 6952,
+  "en": "Locate the line"
+ },
+ {
+  "id": 6953,
+  "en": "Location"
+ },
+ {
+  "id": 6954,
+  "en": "Location ID"
+ },
+ {
+  "id": 6955,
+  "en": "Locked self-updater thread or read-only directory paths."
+ },
+ {
+  "id": 6956,
+  "en": "Lockup - Full Color"
+ },
+ {
+  "id": 6957,
+  "en": "Lockup - Full Color Reverse"
+ },
+ {
+  "id": 6958,
+  "en": "Locofy"
+ },
+ {
+  "id": 6959,
+  "en": "Log Correlation"
+ },
+ {
+  "id": 6960,
+  "en": "Log Synthesis at Scale"
+ },
+ {
+  "id": 6961,
+  "en": "Log out of your Google session and clear cached credentials."
+ },
+ {
+  "id": 6962,
+  "en": "Long Proof"
+ },
+ {
+  "id": 6963,
+  "en": "Long Proof Tournament Network"
+ },
+ {
+  "id": 6964,
+  "en": "Long Proof devotes substantial effort to strategy selection, not just proof writing. For open problems, many promising approaches eventually fail — and the flaw stays invisible until deep into the attempt. The pattern relies on the following core design principles:"
+ },
+ {
+  "id": 6965,
+  "en": "Long proof"
+ },
+ {
+  "id": 6966,
+  "en": "Long-horizon campaigns"
+ },
+ {
+  "id": 6967,
+  "en": "Long-horizon campaigns, repository migrations, and open-ended research"
+ },
+ {
+  "id": 6968,
+  "en": "Long-horizon navigation"
+ },
+ {
+  "id": 6969,
+  "en": "Long-running projects without context bloat"
+ },
+ {
+  "id": 6970,
+  "en": "Look at the inline status notification displayed right above your active prompt box. It summarizes the pending action (for example,"
+ },
+ {
+  "id": 6971,
+  "en": "Looker"
+ },
+ {
+  "id": 6972,
+  "en": "Looking ahead"
+ },
+ {
+  "id": 6973,
+  "en": "Looking for the open-source customizations?"
+ },
+ {
+  "id": 6974,
+  "en": "Looking forward"
+ },
+ {
+  "id": 6975,
+  "en": "Lookup"
+ },
+ {
+  "id": 6976,
+  "en": "Lovable MCP"
+ },
+ {
+  "id": 6977,
+  "en": "Low quota alert"
+ },
+ {
+  "id": 6978,
+  "en": "Low-friction prototyping:"
+ },
+ {
+  "id": 6979,
+  "en": "Lowercase, uppercase"
+ },
+ {
+  "id": 6980,
+  "en": "Lowered the volume of the task completion sound to match the action-required notification chime."
+ },
+ {
+  "id": 6981,
+  "en": "Luxembourg"
+ },
+ {
+  "id": 6982,
+  "en": "MCP"
+ },
+ {
+  "id": 6983,
+  "en": "MCP - Antigravity SDK"
+ },
+ {
+  "id": 6984,
+  "en": "MCP - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 6985,
+  "en": "MCP - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 6986,
+  "en": "MCP Antigravity App Features"
+ },
+ {
+  "id": 6987,
+  "en": "MCP Data Connectors"
+ },
+ {
+  "id": 6988,
+  "en": "MCP Lazy Loading Opt-Out"
+ },
+ {
+  "id": 6989,
+  "en": "MCP Manager Overlay"
+ },
+ {
+  "id": 6990,
+  "en": "MCP Output Byte Limit"
+ },
+ {
+  "id": 6991,
+  "en": "MCP Servers"
+ },
+ {
+  "id": 6992,
+  "en": "MCP Toolbox for Databases"
+ },
+ {
+  "id": 6993,
+  "en": "MCP acts as a universal bridge between Antigravity and your broader development environment. Instead of manually copying and pasting database schemas, logs, or API specifications into prompts or chat panels, MCP lets Antigravity fetch structured context directly or execute safe actions on your behalf when needed."
+ },
+ {
+  "id": 6994,
+  "en": "MCP and subagent support for local models (LiteRT and OpenAI)"
+ },
+ {
+  "id": 6995,
+  "en": "MCP authentication"
+ },
+ {
+  "id": 6996,
+  "en": "MCP config formatting changes"
+ },
+ {
+  "id": 6997,
+  "en": "MCP configuration properties"
+ },
+ {
+  "id": 6998,
+  "en": "MCP configuration structure"
+ },
+ {
+  "id": 6999,
+  "en": "MCP connections now refresh OAuth tokens instead of wiping credentials."
+ },
+ {
+  "id": 7000,
+  "en": "MCP dependency compatibility widening"
+ },
+ {
+  "id": 7001,
+  "en": "MCP documentation"
+ },
+ {
+  "id": 7002,
+  "en": "MCP panel navigation improvements, multi-line comment support in mcp_config.json, and headless stream cleanup"
+ },
+ {
+  "id": 7003,
+  "en": "MCP permissions and access control"
+ },
+ {
+  "id": 7004,
+  "en": "MCP server configuration"
+ },
+ {
+  "id": 7005,
+  "en": "MCP server environment variables"
+ },
+ {
+  "id": 7006,
+  "en": "MCP server example port binding"
+ },
+ {
+  "id": 7007,
+  "en": "MCP server lifecycle handling, relative paths in Markdown custom agents, subagent error states, and background task tracking."
+ },
+ {
+  "id": 7008,
+  "en": "MCP server schema compatibility: the mcp_config.json schema now accepts url in addition to serverUrl as a field."
+ },
+ {
+  "id": 7009,
+  "en": "MCP servers"
+ },
+ {
+  "id": 7010,
+  "en": "MCP servers (if applicable)"
+ },
+ {
+  "id": 7011,
+  "en": "MCP servers failed by ensuring child processes use"
+ },
+ {
+  "id": 7012,
+  "en": "MCP string prefix modernization"
+ },
+ {
+  "id": 7013,
+  "en": "MCP test server startup"
+ },
+ {
+  "id": 7014,
+  "en": "MCP tool filtering and simplified policies"
+ },
+ {
+  "id": 7015,
+  "en": "MCP tool prefixing and validation"
+ },
+ {
+  "id": 7016,
+  "en": "MCP tools"
+ },
+ {
+  "id": 7017,
+  "en": "MCP tools default to Ask"
+ },
+ {
+  "id": 7018,
+  "en": "MCP | Google Antigravity Docs"
+ },
+ {
+  "id": 7019,
+  "en": "ML code generation:"
+ },
+ {
+  "id": 7020,
+  "en": "ML, dbt transformations, Apache Spark, Dataflow, Cloud Spanner, BigLake Iceberg catalogs, and workflow orchestration."
+ },
+ {
+  "id": 7021,
+  "en": "MacOS users can now execute agent terminal commands within"
+ },
+ {
+  "id": 7022,
+  "en": "Machine Learning Engineer"
+ },
+ {
+  "id": 7023,
+  "en": "Machine does not appear in the web UI"
+ },
+ {
+  "id": 7024,
+  "en": "Machine doesn’t show up in the Antigravity Remote Control dashboard"
+ },
+ {
+  "id": 7025,
+  "en": "Machine-wide / All Projects"
+ },
+ {
+  "id": 7026,
+  "en": "Madagascar"
+ },
+ {
+  "id": 7027,
+  "en": "Main"
+ },
+ {
+  "id": 7028,
+  "en": "Make sure you meet the following prerequisites:"
+ },
+ {
+  "id": 7029,
+  "en": "Making Google Antigravity more accessible and affordable is just as important to\nus as the product advancements. While we would love to offer more generous\nquotas, the unprecedented demand for Antigravity and Gemini means we must\nbalance our enthusiasm with real-world compute constraints.\nUltimately, we hope these announcements give you the flexibility and clarity you\nneed to focus more on what matters—experiencing liftoff."
+ },
+ {
+  "id": 7030,
+  "en": "Malawi"
+ },
+ {
+  "id": 7031,
+  "en": "Malaysia"
+ },
+ {
+  "id": 7032,
+  "en": "Maldives"
+ },
+ {
+  "id": 7033,
+  "en": "Mali"
+ },
+ {
+  "id": 7034,
+  "en": "Malta"
+ },
+ {
+  "id": 7035,
+  "en": "Manage"
+ },
+ {
+  "id": 7036,
+  "en": "Manage Extensions"
+ },
+ {
+  "id": 7037,
+  "en": "Manage MCP Servers"
+ },
+ {
+  "id": 7038,
+  "en": "Manage TUI sessions proactively"
+ },
+ {
+  "id": 7039,
+  "en": "Manage active schedules"
+ },
+ {
+  "id": 7040,
+  "en": "Manage and authenticate"
+ },
+ {
+  "id": 7041,
+  "en": "Manage and list plugins inline"
+ },
+ {
+  "id": 7042,
+  "en": "Manage context growth"
+ },
+ {
+  "id": 7043,
+  "en": "Manage cookies"
+ },
+ {
+  "id": 7044,
+  "en": "Manage higher-level tasks for the Agent, not individual tool calls."
+ },
+ {
+  "id": 7045,
+  "en": "Manage how the agent interacts with your system and codebase:"
+ },
+ {
+  "id": 7046,
+  "en": "Manage installed plugins"
+ },
+ {
+  "id": 7047,
+  "en": "Manage permissions"
+ },
+ {
+  "id": 7048,
+  "en": "Manage plugins from your shell ("
+ },
+ {
+  "id": 7049,
+  "en": "Manage plugins from your shell (agy plugin)"
+ },
+ {
+  "id": 7050,
+  "en": "Manage plugins with"
+ },
+ {
+  "id": 7051,
+  "en": "Manage plugins with /plugin (Marketplace and installed)"
+ },
+ {
+  "id": 7052,
+  "en": "Manage preferences"
+ },
+ {
+  "id": 7053,
+  "en": "Manage usage, tips, and telemetry:"
+ },
+ {
+  "id": 7054,
+  "en": "Manage your comments"
+ },
+ {
+  "id": 7055,
+  "en": "Manage your fine-grained agent permission rules interactively within the TUI."
+ },
+ {
+  "id": 7056,
+  "en": "Manager to Editor handoffs"
+ },
+ {
+  "id": 7057,
+  "en": "Manages installed"
+ },
+ {
+  "id": 7058,
+  "en": "Manages installed plugins, browses the"
+ },
+ {
+  "id": 7059,
+  "en": "Managing agents: the"
+ },
+ {
+  "id": 7060,
+  "en": "Managing agents: the /agents panel"
+ },
+ {
+  "id": 7061,
+  "en": "Managing conversations"
+ },
+ {
+  "id": 7062,
+  "en": "Managing conversations - Antigravity CLI"
+ },
+ {
+  "id": 7063,
+  "en": "Managing conversations - Antigravity CLI Antigravity CLI Features"
+ },
+ {
+  "id": 7064,
+  "en": "Managing conversations - Antigravity CLI | Google Antigravity Docs"
+ },
+ {
+  "id": 7065,
+  "en": "Managing credits"
+ },
+ {
+  "id": 7066,
+  "en": "Managing hooks in Antigravity CLI"
+ },
+ {
+  "id": 7067,
+  "en": "Managing hooks in Antigravity IDE"
+ },
+ {
+  "id": 7068,
+  "en": "Managing hooks in the Antigravity App"
+ },
+ {
+  "id": 7069,
+  "en": "Managing permissions interactively"
+ },
+ {
+  "id": 7070,
+  "en": "Managing plugins by surface"
+ },
+ {
+  "id": 7071,
+  "en": "Managing rules in Antigravity CLI"
+ },
+ {
+  "id": 7072,
+  "en": "Managing rules in Antigravity IDE and extensions"
+ },
+ {
+  "id": 7073,
+  "en": "Managing rules in the Antigravity App"
+ },
+ {
+  "id": 7074,
+  "en": "Managing skills with plugins"
+ },
+ {
+  "id": 7075,
+  "en": "Managing the daemon"
+ },
+ {
+  "id": 7076,
+  "en": "Managing your session (logging out)"
+ },
+ {
+  "id": 7077,
+  "en": "Manifest file ("
+ },
+ {
+  "id": 7078,
+  "en": "Manifest file (plugin.json)"
+ },
+ {
+  "id": 7079,
+  "en": "Manifest format ("
+ },
+ {
+  "id": 7080,
+  "en": "Manifest format (SKILL.md)"
+ },
+ {
+  "id": 7081,
+  "en": "Manual migration guide"
+ },
+ {
+  "id": 7082,
+  "en": "Manual plugin installation"
+ },
+ {
+  "id": 7083,
+  "en": "Manual slash command"
+ },
+ {
+  "id": 7084,
+  "en": "Manually reload server configurations or inspect real-time connection logs."
+ },
+ {
+  "id": 7085,
+  "en": "Many development tasks end in a browser: confirming that a layout fix rendered,\nreproducing a console error, filling in a form end to end, or reading a page of\ndocumentation. The"
+ },
+ {
+  "id": 7086,
+  "en": "Many of us prefer using different machines for different types of work. With Antigravity Remote Control, you can easily dedicate specific machines to UI development while letting other machines (such as cloud environments) handle server-based tasks. Best of all, you can seamlessly switch between these instances, manage multiple environments and agents all at the same time."
+ },
+ {
+  "id": 7087,
+  "en": "Many research and engineering problems share a common structure: generate candidates, stress-test them, and combine the best ideas into a stronger candidate. Teamwork makes this loop concrete and configurable, automating the iteration while keeping humans in charge of objectives and final acceptance. The feature is built for problems that are too large, too uncertain, or too open-ended for a single agent loop. Available today as"
+ },
+ {
+  "id": 7088,
+  "en": "Map transitive dependencies across hundreds of source files, schemas, and RPC boundaries before touching a single line of code."
+ },
+ {
+  "id": 7089,
+  "en": "Mapping Applications"
+ },
+ {
+  "id": 7090,
+  "en": "Maps"
+ },
+ {
+  "id": 7091,
+  "en": "Maps model/bucket IDs to their quota status, containing"
+ },
+ {
+  "id": 7092,
+  "en": "March 17, 2026"
+ },
+ {
+  "id": 7093,
+  "en": "March 25, 2026"
+ },
+ {
+  "id": 7094,
+  "en": "March 30, 2026"
+ },
+ {
+  "id": 7095,
+  "en": "March 9, 2026"
+ },
+ {
+  "id": 7096,
+  "en": "Mark All as Read is now available from the command palette whenever you have unread conversations."
+ },
+ {
+  "id": 7097,
+  "en": "Markdown"
+ },
+ {
+  "id": 7098,
+  "en": "Markdown Options"
+ },
+ {
+  "id": 7099,
+  "en": "Markdown file previews and artifacts now cleanly format frontmatter metadata as a structured key-value summary."
+ },
+ {
+  "id": 7100,
+  "en": "Markdown format custom agents, /copy index support, progressive /codesearch streaming, default temp directory access, and stability fixes"
+ },
+ {
+  "id": 7101,
+  "en": "Marketer"
+ },
+ {
+  "id": 7102,
+  "en": "Marketers"
+ },
+ {
+  "id": 7103,
+  "en": "Marketing Specialist"
+ },
+ {
+  "id": 7104,
+  "en": "Marketing website localization:"
+ },
+ {
+  "id": 7105,
+  "en": "Marketplace"
+ },
+ {
+  "id": 7106,
+  "en": "Marketplace Antigravity App Features"
+ },
+ {
+  "id": 7107,
+  "en": "Marketplace and bundled plugins"
+ },
+ {
+  "id": 7108,
+  "en": "Marketplace guide"
+ },
+ {
+  "id": 7109,
+  "en": "Marketplace name"
+ },
+ {
+  "id": 7110,
+  "en": "Marketplace tab"
+ },
+ {
+  "id": 7111,
+  "en": "Marketplace | Google Antigravity Docs"
+ },
+ {
+  "id": 7112,
+  "en": "Marking our third Flash release in just six weeks, and building on the momentum of 3.7 Flash,"
+ },
+ {
+  "id": 7113,
+  "en": "Marking our third Flash release in just six weeks, and building on the momentum of 3.7 Flash, Gemini 3.8 Flash is available today inside Google Antigravity…"
+ },
+ {
+  "id": 7114,
+  "en": "Marshall Islands"
+ },
+ {
+  "id": 7115,
+  "en": "Master foundational concepts including Workspaces, Git Worktrees, and Sessions."
+ },
+ {
+  "id": 7116,
+  "en": "Master primary interaction patterns, multiline composition workflows, session interruption controls, and terminal media pasting."
+ },
+ {
+  "id": 7117,
+  "en": "Master the workflows, prompt architectures, and local configuration choices to maximize agent velocity while maintaining robust control."
+ },
+ {
+  "id": 7118,
+  "en": "Match Case"
+ },
+ {
+  "id": 7119,
+  "en": "Match Whole Word"
+ },
+ {
+  "id": 7120,
+  "en": "Matcher"
+ },
+ {
+  "id": 7121,
+  "en": "Matcher Target"
+ },
+ {
+  "id": 7122,
+  "en": "Matches absolute paths or paths relative to project workspace roots. Grants recursive read access to all contained files and folders. Using"
+ },
+ {
+  "id": 7123,
+  "en": "Matches absolute paths or paths relative to workspace roots. Grants recursive read access to all contained files and folders."
+ },
+ {
+  "id": 7124,
+  "en": "Matches by exact word or token prefix literally by default. To match by regular expression, start the target with the"
+ },
+ {
+  "id": 7125,
+  "en": "Matches command prefixes word-by-word literally by default (or with"
+ },
+ {
+  "id": 7126,
+  "en": "Matches command prefixes word-by-word literally by default. If you want to use a regular expression, add the"
+ },
+ {
+  "id": 7127,
+  "en": "Matches exact MCP tools or all tools on a specified server (applies equally to local and remote MCP servers). Using"
+ },
+ {
+  "id": 7128,
+  "en": "Matches exact MCP tools or all tools on a specified server (applies to local and remote MCP servers)."
+ },
+ {
+  "id": 7129,
+  "en": "Matches hostnames and subdomains (for example,"
+ },
+ {
+  "id": 7130,
+  "en": "Matching Behavior"
+ },
+ {
+  "id": 7131,
+  "en": "Math / Proof"
+ },
+ {
+  "id": 7132,
+  "en": "Math / Proof (Large Team)"
+ },
+ {
+  "id": 7133,
+  "en": "Math prompts (for example,"
+ },
+ {
+  "id": 7134,
+  "en": "Mathematical problem solving, formal bounds, and theorem proving."
+ },
+ {
+  "id": 7135,
+  "en": "Mathematical proofs and research"
+ },
+ {
+  "id": 7136,
+  "en": "Mathematics and computer science"
+ },
+ {
+  "id": 7137,
+  "en": "Maths renders in more cases."
+ },
+ {
+  "id": 7138,
+  "en": "Mauritania"
+ },
+ {
+  "id": 7139,
+  "en": "Mauritius"
+ },
+ {
+  "id": 7140,
+  "en": "Maximum strictness. Fully independent, from-scratch implementation; language standard library only."
+ },
+ {
+  "id": 7141,
+  "en": "Maximum time to wait for a response"
+ },
+ {
+  "id": 7142,
+  "en": "Meaning"
+ },
+ {
+  "id": 7143,
+  "en": "Media"
+ },
+ {
+  "id": 7144,
+  "en": "Media MIME type inference"
+ },
+ {
+  "id": 7145,
+  "en": "Medium default verbosity, Vim-style j/k line navigation in /diff, and smooth trackpad scrolling"
+ },
+ {
+  "id": 7146,
+  "en": "Medium verbosity mode, artifact viewer background rendering, sandbox improvements, and error handling fixes"
+ },
+ {
+  "id": 7147,
+  "en": "Menu"
+ },
+ {
+  "id": 7148,
+  "en": "Message missing the"
+ },
+ {
+  "id": 7149,
+  "en": "Message subagents directly, export Markdown as PDF, and conversation-only undo"
+ },
+ {
+  "id": 7150,
+  "en": "Messaging to distinguish particular users hitting their user quota limit from all users hitting the global capacity limits."
+ },
+ {
+  "id": 7151,
+  "en": "Metadata counters (like turns, duration, and usage) track the entire cumulative session, not just the active turn."
+ },
+ {
+  "id": 7152,
+  "en": "Method / Command"
+ },
+ {
+  "id": 7153,
+  "en": "Metric-to-Query Forensics"
+ },
+ {
+  "id": 7154,
+  "en": "Metrics Analysis"
+ },
+ {
+  "id": 7155,
+  "en": "Mexico"
+ },
+ {
+  "id": 7156,
+  "en": "Microarchitectural Validation Stats"
+ },
+ {
+  "id": 7157,
+  "en": "Micronesia"
+ },
+ {
+  "id": 7158,
+  "en": "Microphone"
+ },
+ {
+  "id": 7159,
+  "en": "Mid-conversation model execution, custom agent subagent dependencies, and MCP parameter validation fixes"
+ },
+ {
+  "id": 7160,
+  "en": "Migrate from workflows to skills"
+ },
+ {
+  "id": 7161,
+  "en": "Migrate to the latest versions of libraries and plugins."
+ },
+ {
+  "id": 7162,
+  "en": "Migrate your Firebase Studio project to Antigravity"
+ },
+ {
+  "id": 7163,
+  "en": "Migrating from Gemini CLI"
+ },
+ {
+  "id": 7164,
+  "en": "Migrating legacy code:"
+ },
+ {
+  "id": 7165,
+  "en": "Migration - Antigravity CLI"
+ },
+ {
+  "id": 7166,
+  "en": "Migration - Antigravity CLI Antigravity CLI Get Started"
+ },
+ {
+  "id": 7167,
+  "en": "Migration - Antigravity CLI | Google Antigravity Docs"
+ },
+ {
+  "id": 7168,
+  "en": "Migration flow from Antigravity 1.0"
+ },
+ {
+  "id": 7169,
+  "en": "Migration from Gemini CLI"
+ },
+ {
+  "id": 7170,
+  "en": "Migrations"
+ },
+ {
+  "id": 7171,
+  "en": "Minimize"
+ },
+ {
+  "id": 7172,
+  "en": "Minimum Requirements"
+ },
+ {
+  "id": 7173,
+  "en": "Minor improvements to Projects UX: you can now specify a project name during the creation flow and sort conversations in the left sidebar by worktree."
+ },
+ {
+  "id": 7174,
+  "en": "Minute-level precision"
+ },
+ {
+  "id": 7175,
+  "en": "Minutes"
+ },
+ {
+  "id": 7176,
+  "en": "Minutes to hours"
+ },
+ {
+  "id": 7177,
+  "en": "Miro"
+ },
+ {
+  "id": 7178,
+  "en": "Miscellaneous"
+ },
+ {
+  "id": 7179,
+  "en": "Missing BYOID sign-in option"
+ },
+ {
+  "id": 7180,
+  "en": "Missing frontmatter or invalid"
+ },
+ {
+  "id": 7181,
+  "en": "Missing system service permissions or active lockouts."
+ },
+ {
+  "id": 7182,
+  "en": "Mistake"
+ },
+ {
+  "id": 7183,
+  "en": "Mixed checkouts and local folders"
+ },
+ {
+  "id": 7184,
+  "en": "Mobbin MCP"
+ },
+ {
+  "id": 7185,
+  "en": "Mobile"
+ },
+ {
+  "id": 7186,
+  "en": "Mobile Client Engineering"
+ },
+ {
+  "id": 7187,
+  "en": "Mobile Developer Tooling"
+ },
+ {
+  "id": 7188,
+  "en": "Mobile Platform Engineering"
+ },
+ {
+  "id": 7189,
+  "en": "Mock Generation"
+ },
+ {
+  "id": 7190,
+  "en": "Modal navigation and keybindings within the terminal user interface."
+ },
+ {
+  "id": 7191,
+  "en": "Mode"
+ },
+ {
+  "id": 7192,
+  "en": "Model"
+ },
+ {
+  "id": 7193,
+  "en": "Model API retry resilience, headless print optimizations, and detailed tool approval prompts"
+ },
+ {
+  "id": 7194,
+  "en": "Model Context Protocol"
+ },
+ {
+  "id": 7195,
+  "en": "Model Context Protocol (MCP)"
+ },
+ {
+  "id": 7196,
+  "en": "Model Context Protocol (MCP) and custom tool execution steps now display structured headers, expandable argument blocks, and formatted result previews."
+ },
+ {
+  "id": 7197,
+  "en": "Model Context Protocol (MCP) clients"
+ },
+ {
+  "id": 7198,
+  "en": "Model Context Protocol (MCP) integration"
+ },
+ {
+  "id": 7199,
+  "en": "Model Context Protocol guide"
+ },
+ {
+  "id": 7200,
+  "en": "Model Quotas"
+ },
+ {
+  "id": 7201,
+  "en": "Model autocompletion improvements, subagent streaming optimizations, and MCP tool resolution fixes"
+ },
+ {
+  "id": 7202,
+  "en": "Model in use, when overridden"
+ },
+ {
+  "id": 7203,
+  "en": "Model picker"
+ },
+ {
+  "id": 7204,
+  "en": "Model quota screen and agent security fixes"
+ },
+ {
+  "id": 7205,
+  "en": "Model quotas"
+ },
+ {
+  "id": 7206,
+  "en": "Model quotas (/usage)"
+ },
+ {
+  "id": 7207,
+  "en": "Model quotas (/usage) - Antigravity CLI"
+ },
+ {
+  "id": 7208,
+  "en": "Model quotas (/usage) - Antigravity CLI Antigravity CLI Features"
+ },
+ {
+  "id": 7209,
+  "en": "Model quotas (/usage) - Antigravity CLI | Google Antigravity Docs"
+ },
+ {
+  "id": 7210,
+  "en": "Model quotas command"
+ },
+ {
+  "id": 7211,
+  "en": "Model reasoning effort level controls, unconfigured plugin handling, and terminal rendering and selection fixes"
+ },
+ {
+  "id": 7212,
+  "en": "Model selection command arguments, reasoning effort autocompletion, transient retry handling, and UI performance fixes"
+ },
+ {
+  "id": 7213,
+  "en": "Model selection flags, in-CLI permissions editor, and URL MCP servers"
+ },
+ {
+  "id": 7214,
+  "en": "Model selector dropdown, Artifact review panel, Visual diff viewer."
+ },
+ {
+  "id": 7215,
+  "en": "Model slug for this run (refer to"
+ },
+ {
+  "id": 7216,
+  "en": "Model specifications"
+ },
+ {
+  "id": 7217,
+  "en": "Model specs and limits"
+ },
+ {
+  "id": 7218,
+  "en": "Model tier used when invoked ("
+ },
+ {
+  "id": 7219,
+  "en": "Model usage"
+ },
+ {
+  "id": 7220,
+  "en": "Model-call retry and backoff configuration"
+ },
+ {
+  "id": 7221,
+  "en": "Model-call retry/backoff configuration, LiteRT warm-up scaling, and tool execution error handling"
+ },
+ {
+  "id": 7222,
+  "en": "Models"
+ },
+ {
+  "id": 7223,
+  "en": "Models guide"
+ },
+ {
+  "id": 7224,
+  "en": "Moderate. Adds: no copying core logic from open source, no delegating core work to external tools, and no reading test source to reverse-engineer expected behavior."
+ },
+ {
+  "id": 7225,
+  "en": "Modern Web Guidance"
+ },
+ {
+  "id": 7226,
+  "en": "Modern schema key"
+ },
+ {
+  "id": 7227,
+  "en": "Modern software development involves problems spanning a wide spectrum of\ncomplexity:"
+ },
+ {
+  "id": 7228,
+  "en": "Modern software development requires different modes of agent interaction\ndepending on the complexity and scope of the task:"
+ },
+ {
+  "id": 7229,
+  "en": "Modify the"
+ },
+ {
+  "id": 7230,
+  "en": "Modify the text to"
+ },
+ {
+  "id": 7231,
+  "en": "Modular Stacked Pull Requests"
+ },
+ {
+  "id": 7232,
+  "en": "Modular global rules"
+ },
+ {
+  "id": 7233,
+  "en": "Module re-exports"
+ },
+ {
+  "id": 7234,
+  "en": "MongoDB"
+ },
+ {
+  "id": 7235,
+  "en": "Mongolia"
+ },
+ {
+  "id": 7236,
+  "en": "Monitor, view logs for, or terminate active background tasks."
+ },
+ {
+  "id": 7237,
+  "en": "Monitoring"
+ },
+ {
+  "id": 7238,
+  "en": "Monitoring background tasks with"
+ },
+ {
+  "id": 7239,
+  "en": "Monitoring background tasks with /tasks"
+ },
+ {
+  "id": 7240,
+  "en": "Monitoring progress, tools, and token usage"
+ },
+ {
+  "id": 7241,
+  "en": "Montenegro"
+ },
+ {
+  "id": 7242,
+  "en": "Montserrat"
+ },
+ {
+  "id": 7243,
+  "en": "More"
+ },
+ {
+  "id": 7244,
+  "en": "More actions"
+ },
+ {
+  "id": 7245,
+  "en": "More commit actions"
+ },
+ {
+  "id": 7246,
+  "en": "More rate limits"
+ },
+ {
+  "id": 7247,
+  "en": "Morocco"
+ },
+ {
+  "id": 7248,
+  "en": "Most developers only need"
+ },
+ {
+  "id": 7249,
+  "en": "Most products today live in one of two extremes: either they show the user every single action and tool call the agent has made or they only show the final code change with no context on how the agent got there, and with no easy way to verify the work. Neither engenders user trust in the work that the agent undertook. Antigravity provides context on agentic work at a more natural task-level abstraction, with the necessary and sufficient set of artifacts and verification results, for the user to gain that trust. There is a concerted emphasis for the agent to thoroughly think through verification of its work, not just the work itself."
+ },
+ {
+  "id": 7250,
+  "en": "Motion"
+ },
+ {
+  "id": 7251,
+  "en": "Motions, operators, and text objects are fixed and can’t be remapped."
+ },
+ {
+  "id": 7252,
+  "en": "Move"
+ },
+ {
+  "id": 7253,
+  "en": "Move between individual matches"
+ },
+ {
+  "id": 7254,
+  "en": "Move beyond static mocks by building interactive, accessible web and spatial prototypes wired to real APIs and design tokens."
+ },
+ {
+  "id": 7255,
+  "en": "Move definition to"
+ },
+ {
+  "id": 7256,
+  "en": "Move now"
+ },
+ {
+  "id": 7257,
+  "en": "Move prompt cursor left"
+ },
+ {
+  "id": 7258,
+  "en": "Move prompt cursor right"
+ },
+ {
+  "id": 7259,
+  "en": "Move selection (Up/Down arrows)"
+ },
+ {
+  "id": 7260,
+  "en": "Move the cursor"
+ },
+ {
+  "id": 7261,
+  "en": "Move the cursor ("
+ },
+ {
+  "id": 7262,
+  "en": "Move the cursor between headers, subagents, and available agents."
+ },
+ {
+  "id": 7263,
+  "en": "Move to previous or next conversation in history"
+ },
+ {
+  "id": 7264,
+  "en": "Move your existing workflow Markdown file to"
+ },
+ {
+  "id": 7265,
+  "en": "Moved VCS detection out of the synchronous CLI startup path to prevent slow initialization."
+ },
+ {
+  "id": 7266,
+  "en": "Moves the"
+ },
+ {
+  "id": 7267,
+  "en": "Moves the prompt insertion cursor to the beginning of the line."
+ },
+ {
+  "id": 7268,
+  "en": "Moves the prompt insertion cursor to the end of the line."
+ },
+ {
+  "id": 7269,
+  "en": "Moving conversations between projects ("
+ },
+ {
+  "id": 7270,
+  "en": "Moving conversations between projects (/fork)"
+ },
+ {
+  "id": 7271,
+  "en": "Mozambique"
+ },
+ {
+  "id": 7272,
+  "en": "Multi-Document Audit Artifacts"
+ },
+ {
+  "id": 7273,
+  "en": "Multi-File Dependency Tracking"
+ },
+ {
+  "id": 7274,
+  "en": "Multi-Perspective Subagent Review"
+ },
+ {
+  "id": 7275,
+  "en": "Multi-Service RPC Migration"
+ },
+ {
+  "id": 7276,
+  "en": "Multi-Source Data"
+ },
+ {
+  "id": 7277,
+  "en": "Multi-Tier Log Correlation"
+ },
+ {
+  "id": 7278,
+  "en": "Multi-agent architecture and roles"
+ },
+ {
+  "id": 7279,
+  "en": "Multi-agent deep reasoning"
+ },
+ {
+  "id": 7280,
+  "en": "Multi-agent deep reasoning for complex bugs, race conditions, and algorithms."
+ },
+ {
+  "id": 7281,
+  "en": "Multi-agent deep reasoning with isolated verification loops."
+ },
+ {
+  "id": 7282,
+  "en": "Multi-agent orchestrators"
+ },
+ {
+  "id": 7283,
+  "en": "Multi-agent subagent delegation"
+ },
+ {
+  "id": 7284,
+  "en": "Multi-agent swarms (/teamwork-preview)"
+ },
+ {
+  "id": 7285,
+  "en": "Multi-agent teamwork ("
+ },
+ {
+  "id": 7286,
+  "en": "Multi-agent teamwork (/teamwork-preview)"
+ },
+ {
+  "id": 7287,
+  "en": "Multi-agent workspace & desktop updates"
+ },
+ {
+  "id": 7288,
+  "en": "Multi-angle critique and synthesis of papers, RFCs, and design docs."
+ },
+ {
+  "id": 7289,
+  "en": "Multi-day project, repository migration, or research"
+ },
+ {
+  "id": 7290,
+  "en": "Multi-file SWE, large-scale refactoring, systems simulation, and research."
+ },
+ {
+  "id": 7291,
+  "en": "Multi-file directory bundling"
+ },
+ {
+  "id": 7292,
+  "en": "Multi-folder access"
+ },
+ {
+  "id": 7293,
+  "en": "Multi-instance management"
+ },
+ {
+  "id": 7294,
+  "en": "Multi-interface hook registration"
+ },
+ {
+  "id": 7295,
+  "en": "Multi-role agent teams"
+ },
+ {
+  "id": 7296,
+  "en": "Multi-round independent verification"
+ },
+ {
+  "id": 7297,
+  "en": "Multi-threaded hook and tool state handling"
+ },
+ {
+  "id": 7298,
+  "en": "Multi-threaded state handling, subprocess isolation, extra high thinking, and local model MCP"
+ },
+ {
+  "id": 7299,
+  "en": "Multiline composition"
+ },
+ {
+  "id": 7300,
+  "en": "Multimodal Design"
+ },
+ {
+  "id": 7301,
+  "en": "Multimodal Ingestion"
+ },
+ {
+  "id": 7302,
+  "en": "Multimodal attachments"
+ },
+ {
+  "id": 7303,
+  "en": "Multimodal input"
+ },
+ {
+  "id": 7304,
+  "en": "Multimodal tool outputs"
+ },
+ {
+  "id": 7305,
+  "en": "Multiplatform development:"
+ },
+ {
+  "id": 7306,
+  "en": "Multiple CLI instances listed for the same machine"
+ },
+ {
+  "id": 7307,
+  "en": "Multiple concurrent terminal sessions supported per machine"
+ },
+ {
+  "id": 7308,
+  "en": "Mute"
+ },
+ {
+  "id": 7309,
+  "en": "Mute video"
+ },
+ {
+  "id": 7310,
+  "en": "N Side Question(s)"
+ },
+ {
+  "id": 7311,
+  "en": "N/A (matcher ignored)"
+ },
+ {
+  "id": 7312,
+  "en": "NORMAL"
+ },
+ {
+  "id": 7313,
+  "en": "NORMAL mode"
+ },
+ {
+  "id": 7314,
+  "en": "Name"
+ },
+ {
+  "id": 7315,
+  "en": "Name is required."
+ },
+ {
+  "id": 7316,
+  "en": "Name the evidence"
+ },
+ {
+  "id": 7317,
+  "en": "Names of all available tools"
+ },
+ {
+  "id": 7318,
+  "en": "Namespaces"
+ },
+ {
+  "id": 7319,
+  "en": "Namibia"
+ },
+ {
+  "id": 7320,
+  "en": "Naming your machine (headless daemon)"
+ },
+ {
+  "id": 7321,
+  "en": "Nano Banana 2"
+ },
+ {
+  "id": 7322,
+  "en": "Nano Banana Pro"
+ },
+ {
+  "id": 7323,
+  "en": "Nano Banana Pro (Gemini 3 Pro Image) is rolling out now to Google Antigravity. This higher-fidelity model built on Gemini 3 Pro, is an advancement across…"
+ },
+ {
+  "id": 7324,
+  "en": "Nano Banana Pro (incrementally rolling out)"
+ },
+ {
+  "id": 7325,
+  "en": "Nano Banana Pro 2 availability."
+ },
+ {
+  "id": 7326,
+  "en": "Nano Banana Pro in Google Antigravity"
+ },
+ {
+  "id": 7327,
+  "en": "Nano Banana Pro in Google Antigravity - Blog"
+ },
+ {
+  "id": 7328,
+  "en": "Nano Banana Pro in Google Antigravity | Google Antigravity Blog"
+ },
+ {
+  "id": 7329,
+  "en": "Nano Banana Pro is rolling out incrementally to Google Antigravity users. Agents still leverage the original Nano Banana for image generation steps if the user is yet to receive access to Nano Banana Pro."
+ },
+ {
+  "id": 7330,
+  "en": "Native Android Termux binaries, lower-memory streaming redraws, and SSH and quota fixes"
+ },
+ {
+  "id": 7331,
+  "en": "Native Git worktrees can be created easily when starting a new conversation."
+ },
+ {
+  "id": 7332,
+  "en": "Native Windows desktop notifications, undo/redo and side-by-side actions for diff reviews, Cloud Workstations authentication, and inline diff stability fixes"
+ },
+ {
+  "id": 7333,
+  "en": "Native agentic development inside Xcode for macOS, iOS, iPadOS, watchOS, and visionOS (Enterprise support in Preview)."
+ },
+ {
+  "id": 7334,
+  "en": "Native audio support for the agent."
+ },
+ {
+  "id": 7335,
+  "en": "Native usage accumulation"
+ },
+ {
+  "id": 7336,
+  "en": "Nauru"
+ },
+ {
+  "id": 7337,
+  "en": "Navigate"
+ },
+ {
+  "id": 7338,
+  "en": "Navigate and manage tabs"
+ },
+ {
+  "id": 7339,
+  "en": "Navigate and position your cursor on the target line."
+ },
+ {
+  "id": 7340,
+  "en": "Navigate between available options using"
+ },
+ {
+  "id": 7341,
+  "en": "Navigate commit history"
+ },
+ {
+  "id": 7342,
+  "en": "Navigate down"
+ },
+ {
+  "id": 7343,
+  "en": "Navigate file list"
+ },
+ {
+  "id": 7344,
+  "en": "Navigate left"
+ },
+ {
+  "id": 7345,
+  "en": "Navigate right"
+ },
+ {
+  "id": 7346,
+  "en": "Navigate to"
+ },
+ {
+  "id": 7347,
+  "en": "Navigate to adjacent branches in the graph"
+ },
+ {
+  "id": 7348,
+  "en": "Navigate to any codebase directory in your terminal and start a session:"
+ },
+ {
+  "id": 7349,
+  "en": "Navigate to the"
+ },
+ {
+  "id": 7350,
+  "en": "Navigate to the newly created"
+ },
+ {
+  "id": 7351,
+  "en": "Navigate up"
+ },
+ {
+  "id": 7352,
+  "en": "Navigate your entire workflow via standard terminal shortcuts: adjust permissions, themes, and preferences via /config and type /keybindings to customize every shortcut."
+ },
+ {
+  "id": 7353,
+  "en": "Navigating Conversations"
+ },
+ {
+  "id": 7354,
+  "en": "Navigating and searching conversations"
+ },
+ {
+  "id": 7355,
+  "en": "Navigating the commit tree (Commit mode)"
+ },
+ {
+  "id": 7356,
+  "en": "Navigation"
+ },
+ {
+  "id": 7357,
+  "en": "Navigation and Management"
+ },
+ {
+  "id": 7358,
+  "en": "Navigation and controls"
+ },
+ {
+  "id": 7359,
+  "en": "Navigation and scrolling"
+ },
+ {
+  "id": 7360,
+  "en": "Navigation controls"
+ },
+ {
+  "id": 7361,
+  "en": "Navigation shortcuts"
+ },
+ {
+  "id": 7362,
+  "en": "Near-optimal lower bound for prefix-matrix factorizations"
+ },
+ {
+  "id": 7363,
+  "en": "Nearly closes the gap in complexity for Chamfer similarity for single and multi-vector embeddings"
+ },
+ {
+  "id": 7364,
+  "en": "Need help?"
+ },
+ {
+  "id": 7365,
+  "en": "Need to install Antigravity first?"
+ },
+ {
+  "id": 7366,
+  "en": "Neo4j"
+ },
+ {
+  "id": 7367,
+  "en": "Neon"
+ },
+ {
+  "id": 7368,
+  "en": "Nepal"
+ },
+ {
+  "id": 7369,
+  "en": "Nested subagents in the overview pane: see all nested subagents belonging to the main conversation instead of only the subagents that are one level deep."
+ },
+ {
+  "id": 7370,
+  "en": "Nesting depth limit"
+ },
+ {
+  "id": 7371,
+  "en": "NetDocuments"
+ },
+ {
+  "id": 7372,
+  "en": "Netherlands"
+ },
+ {
+  "id": 7373,
+  "en": "Netlify"
+ },
+ {
+  "id": 7374,
+  "en": "Network"
+ },
+ {
+  "id": 7375,
+  "en": "Network access"
+ },
+ {
+  "id": 7376,
+  "en": "Network allowlists and mTLS endpoints"
+ },
+ {
+  "id": 7377,
+  "en": "Never"
+ },
+ {
+  "id": 7378,
+  "en": "New"
+ },
+ {
+  "id": 7379,
+  "en": "New Caledonia"
+ },
+ {
+  "id": 7380,
+  "en": "New Google AI Ultra tier"
+ },
+ {
+  "id": 7381,
+  "en": "New Model (Project)"
+ },
+ {
+  "id": 7382,
+  "en": "New Permissions System"
+ },
+ {
+  "id": 7383,
+  "en": "New Project"
+ },
+ {
+  "id": 7384,
+  "en": "New Settings to allow disabling conversation history and knowledge."
+ },
+ {
+  "id": 7385,
+  "en": "New Worktree Mode"
+ },
+ {
+  "id": 7386,
+  "en": "New Zealand"
+ },
+ {
+  "id": 7387,
+  "en": "New agent permissions system accessible in settings."
+ },
+ {
+  "id": 7388,
+  "en": "New announcement"
+ },
+ {
+  "id": 7389,
+  "en": "New built-in Antigravity Guide skill, audio file rendering, improved substring file search, performance optimizations, and critical bug fixes."
+ },
+ {
+  "id": 7390,
+  "en": "New conversation"
+ },
+ {
+  "id": 7391,
+  "en": "New entries in the sensitive paths list: .vscode and .cache are now recognized as sensitive paths that require explicit user confirmation before the agent can access them in strict mode."
+ },
+ {
+  "id": 7392,
+  "en": "New entries in the sensitive paths list: .vscode and .cache are now recognized as sensitive paths that require explicit user confirmation before the agent can access them."
+ },
+ {
+  "id": 7393,
+  "en": "New file creation previews"
+ },
+ {
+  "id": 7394,
+  "en": "New interactive status bar for subagents and background tasks, clipboard image pasting improvements, and Windows fixes."
+ },
+ {
+  "id": 7395,
+  "en": "New model quota screen, agent permission and security fixes, and MCP stability improvements"
+ },
+ {
+  "id": 7396,
+  "en": "New settings screens for models and terminal integration, artifact download support, and various stability and UI fixes across platforms."
+ },
+ {
+  "id": 7397,
+  "en": "New to Gemini Enterprise Agent Platform?"
+ },
+ {
+  "id": 7398,
+  "en": "New unified"
+ },
+ {
+  "id": 7399,
+  "en": "New versions roll out gradually and may take a few days to reach all users."
+ },
+ {
+  "id": 7400,
+  "en": "New worktree mode"
+ },
+ {
+  "id": 7401,
+  "en": "Newline-delimited JSON (NDJSON) events"
+ },
+ {
+  "id": 7402,
+  "en": "Newsletter"
+ },
+ {
+  "id": 7403,
+  "en": "Newsletter update topics"
+ },
+ {
+  "id": 7404,
+  "en": "Next"
+ },
+ {
+  "id": 7405,
+  "en": "Next IDE"
+ },
+ {
+  "id": 7406,
+  "en": "Next Match (Enter)"
+ },
+ {
+  "id": 7407,
+  "en": "Next slide"
+ },
+ {
+  "id": 7408,
+  "en": "Next steps"
+ },
+ {
+  "id": 7409,
+  "en": "Next testimonial"
+ },
+ {
+  "id": 7410,
+  "en": "Next word, previous word, end of word"
+ },
+ {
+  "id": 7411,
+  "en": "Nicaragua"
+ },
+ {
+  "id": 7412,
+  "en": "Nickname"
+ },
+ {
+  "id": 7413,
+  "en": "Niger"
+ },
+ {
+  "id": 7414,
+  "en": "Nigeria"
+ },
+ {
+  "id": 7415,
+  "en": "Nikunj Shanti"
+ },
+ {
+  "id": 7416,
+  "en": "Niue"
+ },
+ {
+  "id": 7417,
+  "en": "No"
+ },
+ {
+  "id": 7418,
+  "en": "No Google bundles match your filter. Try clearing the search or selecting"
+ },
+ {
+  "id": 7419,
+  "en": "No conversation history growth"
+ },
+ {
+  "id": 7420,
+  "en": "No licenses appear during setup"
+ },
+ {
+  "id": 7421,
+  "en": "No matching use cases found"
+ },
+ {
+  "id": 7422,
+  "en": "No premature stops"
+ },
+ {
+  "id": 7423,
+  "en": "No, back at next login."
+ },
+ {
+  "id": 7424,
+  "en": "No. Current workflows remain operational in Antigravity until"
+ },
+ {
+  "id": 7425,
+  "en": "Node.js"
+ },
+ {
+  "id": 7426,
+  "en": "Nohe"
+ },
+ {
+  "id": 7427,
+  "en": "Non-Workspace Access ("
+ },
+ {
+  "id": 7428,
+  "en": "Non-blocking"
+ },
+ {
+  "id": 7429,
+  "en": "Non-trivial refactoring"
+ },
+ {
+  "id": 7430,
+  "en": "None of the presets turn the sandbox on. Enabling"
+ },
+ {
+  "id": 7431,
+  "en": "Norfolk Island"
+ },
+ {
+  "id": 7432,
+  "en": "North Macedonia"
+ },
+ {
+  "id": 7433,
+  "en": "Northern Mariana Islands"
+ },
+ {
+  "id": 7434,
+  "en": "Norway"
+ },
+ {
+  "id": 7435,
+  "en": "Not available"
+ },
+ {
+  "id": 7436,
+  "en": "Not available in Antigravity IDE. Available in the Antigravity App, Antigravity CLI, and IDE extensions."
+ },
+ {
+  "id": 7437,
+  "en": "Not supported (everything must fit in one prompt)"
+ },
+ {
+  "id": 7438,
+  "en": "Note"
+ },
+ {
+  "id": 7439,
+  "en": "Note:"
+ },
+ {
+  "id": 7440,
+  "en": "Notebook, dashboard (Streamlit), and semantic modeling guidance."
+ },
+ {
+  "id": 7441,
+  "en": "Nothing is transcribed and the recording is silent"
+ },
+ {
+  "id": 7442,
+  "en": "Notification toasts now appear in the bottom-right corner and collapse into a compact stack that expands on hover, so they no longer cover the screen."
+ },
+ {
+  "id": 7443,
+  "en": "Notifications ("
+ },
+ {
+  "id": 7444,
+  "en": "Notion"
+ },
+ {
+  "id": 7445,
+  "en": "November 18, 2025"
+ },
+ {
+  "id": 7446,
+  "en": "November 20, 2025"
+ },
+ {
+  "id": 7447,
+  "en": "November 26, 2025"
+ },
+ {
+  "id": 7448,
+  "en": "Now Available!"
+ },
+ {
+  "id": 7449,
+  "en": "Now that you configured your environment, review security controls and\nextensibility options:"
+ },
+ {
+  "id": 7450,
+  "en": "Now you can drag-and-drop conversations to organize threads across the sidebar and conversation timestamps now use localized month names. This release also supports UI extensions that Antigravity shows in the side pane next to a conversation."
+ },
+ {
+  "id": 7451,
+  "en": "Now, you might have read this and thought: aren’t these issues addressed by skills and dynamic subagents? To a large degree, yes! Custom agents don’t replace skills and dynamic subagents; they simply provide even more customizability for another level of optimization:"
+ },
+ {
+  "id": 7452,
+  "en": "Number of artifacts produced in the conversation."
+ },
+ {
+  "id": 7453,
+  "en": "Number of queued user messages."
+ },
+ {
+  "id": 7454,
+  "en": "Number of running background tasks."
+ },
+ {
+  "id": 7455,
+  "en": "Number of user turns in the conversation"
+ },
+ {
+  "id": 7456,
+  "en": "OAuth"
+ },
+ {
+  "id": 7457,
+  "en": "OS root CA certificate and proxy inheritance, refreshed initialization UI, faster startup and Settings load, and Git index and focus fixes"
+ },
+ {
+  "id": 7458,
+  "en": "OS sandbox opt-in for commands"
+ },
+ {
+  "id": 7459,
+  "en": "OSC 7501 terminal status reporting, alt+m message queue toggle, and enhanced agy plugin validate diagnostics"
+ },
+ {
+  "id": 7460,
+  "en": "OTel trace warnings"
+ },
+ {
+  "id": 7461,
+  "en": "Object"
+ },
+ {
+  "id": 7462,
+  "en": "Observability"
+ },
+ {
+  "id": 7463,
+  "en": "Observe the status bar indicator below the prompt input to confirm your active mode ("
+ },
+ {
+  "id": 7464,
+  "en": "Oceania and Antarctica (27 countries and territories)"
+ },
+ {
+  "id": 7465,
+  "en": "October 10, 2026"
+ },
+ {
+  "id": 7466,
+  "en": "October 12, 2026"
+ },
+ {
+  "id": 7467,
+  "en": "October 13, 2026"
+ },
+ {
+  "id": 7468,
+  "en": "October 14, 2026"
+ },
+ {
+  "id": 7469,
+  "en": "October 15, 2026"
+ },
+ {
+  "id": 7470,
+  "en": "October 16, 2026"
+ },
+ {
+  "id": 7471,
+  "en": "October 19, 2026"
+ },
+ {
+  "id": 7472,
+  "en": "October 2, 2026"
+ },
+ {
+  "id": 7473,
+  "en": "October 3, 2026"
+ },
+ {
+  "id": 7474,
+  "en": "October 5, 2026"
+ },
+ {
+  "id": 7475,
+  "en": "October 6, 2026"
+ },
+ {
+  "id": 7476,
+  "en": "October 7, 2026"
+ },
+ {
+  "id": 7477,
+  "en": "October 8, 2026"
+ },
+ {
+  "id": 7478,
+  "en": "Of course this OS is not perfect, as it was generated off a single prompt and had no additional guidance or corrections from a human. The code is not immediately at the same high quality as would be expected from veteran developers. It doesn’t have support for floating math, hardware acceleration, complex multi-threading, sandboxing, JIT compilation, complex audio/video decoding, and a number of other components that would take this from a barebones functional OS to what people would consider to be in the ballpark of modern OSs."
+ },
+ {
+  "id": 7479,
+  "en": "Of course, there are many more new product features, including a slew of requested"
+ },
+ {
+  "id": 7480,
+  "en": "Off"
+ },
+ {
+  "id": 7481,
+  "en": "Official VSIX extension for Visual Studio 2026 and .NET solution architectures."
+ },
+ {
+  "id": 7482,
+  "en": "Offline Replay"
+ },
+ {
+  "id": 7483,
+  "en": "Offload research, sourcing, and drafting to specialized subagents running in parallel to accelerate work."
+ },
+ {
+  "id": 7484,
+  "en": "Often, the agent creates a plan that differs slightly from what you want. Antigravity supports commenting on these artifacts so you can provide feedback to the agent for any reason, such as reducing the scope of changes, using a different tech stack, or correcting any discrepancies."
+ },
+ {
+  "id": 7485,
+  "en": "Ollama"
+ },
+ {
+  "id": 7486,
+  "en": "Oman"
+ },
+ {
+  "id": 7487,
+  "en": "On"
+ },
+ {
+  "id": 7488,
+  "en": "On Windows and Linux, a left-click on the tray icon now reopens or focuses the Antigravity window."
+ },
+ {
+  "id": 7489,
+  "en": "On Windows and Linux, selecting the Antigravity icon in the top-left corner of the window now starts a new conversation."
+ },
+ {
+  "id": 7490,
+  "en": "On Windows shells like PowerShell or Command Prompt, commands that can’t be\ncleanly split into separate words require an exact match by default. To match a\ncommand and its subcommands on Windows, use the"
+ },
+ {
+  "id": 7491,
+  "en": "On demand only"
+ },
+ {
+  "id": 7492,
+  "en": "On macOS, if"
+ },
+ {
+  "id": 7493,
+  "en": "On macOS, if privacy settings block Antigravity from reading a file or folder you drop into a conversation, the message box now explains how to allow access in System Settings > Privacy"
+ },
+ {
+  "id": 7494,
+  "en": "On this page"
+ },
+ {
+  "id": 7495,
+  "en": "On tool steps,"
+ },
+ {
+  "id": 7496,
+  "en": "On wide terminals, the"
+ },
+ {
+  "id": 7497,
+  "en": "On your first launch, the TUI will walk you through a brief interactive setup to configure your color scheme, rendering mode, and workspace trust."
+ },
+ {
+  "id": 7498,
+  "en": "On-Call Ticket Triage"
+ },
+ {
+  "id": 7499,
+  "en": "On-demand"
+ },
+ {
+  "id": 7500,
+  "en": "On-device execution with LiteRT"
+ },
+ {
+  "id": 7501,
+  "en": "Onboarding"
+ },
+ {
+  "id": 7502,
+  "en": "Onboarding Fix"
+ },
+ {
+  "id": 7503,
+  "en": "Onboarding now shows what Antigravity can do between signing in and accepting the terms, in place of the theme step. The sign-in screens also keep one layout, so nothing shifts while you sign in."
+ },
+ {
+  "id": 7504,
+  "en": "Once a conversation is active (that is, after you’ve sent your first message),\ntype"
+ },
+ {
+  "id": 7505,
+  "en": "Once a plugin is installed, the interface updates as follows:"
+ },
+ {
+  "id": 7506,
+  "en": "Once all tests and requirements pass, the pipeline delivers a concise summary\nwith verified changes."
+ },
+ {
+  "id": 7507,
+  "en": "Once approved,"
+ },
+ {
+  "id": 7508,
+  "en": "Once authenticated, the"
+ },
+ {
+  "id": 7509,
+  "en": "Once authenticated, the browser redirects back to Antigravity App and initializes your workspace."
+ },
+ {
+  "id": 7510,
+  "en": "Once authenticated, the server reconnects automatically."
+ },
+ {
+  "id": 7511,
+  "en": "Once enabled for your project, models appear in your client shortly after your administrator enables them:"
+ },
+ {
+  "id": 7512,
+  "en": "Once installed, resources and tools from the server are automatically available to the editor."
+ },
+ {
+  "id": 7513,
+  "en": "Once staged and loaded, you can interact with the plugin components inside the\nCLI using slash commands."
+ },
+ {
+  "id": 7514,
+  "en": "Once the agent proposes code, instruct it to run the local test command to verify its work."
+ },
+ {
+  "id": 7515,
+  "en": "Once you exhaust the baseline quota for a particular model, credit usage is controlled by the"
+ },
+ {
+  "id": 7516,
+  "en": "Once you have configured LiteRT, run a local LiteRT agent by passing the"
+ },
+ {
+  "id": 7517,
+  "en": "Once you have extracted your project and opened it within Antigravity, you can view your application locally:"
+ },
+ {
+  "id": 7518,
+  "en": "Once you leave comments on the implementation plan, you can still click"
+ },
+ {
+  "id": 7519,
+  "en": "Once you proceed or submit a review, the agent continues its work, either iterating on the implementation plan and requesting another review or beginning implementation."
+ },
+ {
+  "id": 7520,
+  "en": "Once you’re satisfied, you can approve the plan to let the agent proceed."
+ },
+ {
+  "id": 7521,
+  "en": "Once, at stream start"
+ },
+ {
+  "id": 7522,
+  "en": "Once, at the end (same shape as"
+ },
+ {
+  "id": 7523,
+  "en": "One JSON object printed on completion"
+ },
+ {
+  "id": 7524,
+  "en": "One daemon service per machine"
+ },
+ {
+  "id": 7525,
+  "en": "One favorite new feature is that the voice input (mic icon next to text input boxes) now does live transcription of your words, as opposed to collecting the raw audio file to pass into the model:"
+ },
+ {
+  "id": 7526,
+  "en": "One framework, many patterns"
+ },
+ {
+  "id": 7527,
+  "en": "One of"
+ },
+ {
+  "id": 7528,
+  "en": "One of our personal favorites?"
+ },
+ {
+  "id": 7529,
+  "en": "One of the most encouraging things we’ve observed internally is how quickly teams outside core software engineering have adapted Argon in Antigravity for their own use cases. Monthly active usage outside of core engineering is soaring, with over half of Cloud sales, almost half of finance, and over a third of business and operations Googlers using Antigravity. Plugins, skills, and MCP integrations make it straightforward to connect the agent to specialized data sources and workflows. Using these customizations with Argon makes it easier to integrate with deep verticalized work, such as:"
+ },
+ {
+  "id": 7530,
+  "en": "One self-contained change—a bug fix, a small feature, or a contained refactor. This path cannot decompose the task."
+ },
+ {
+  "id": 7531,
+  "en": "One thing we knew for certain: Gemini is quite a smart model. Every benchmark and internal A/B test supported that. This raised a simple question to us: how far could we push a system of Antigravity agents, with distinct roles and communication, working in parallel, and running on Gemini? And what does that mean for the future productionization of multi-agent teams working asynchronously on more meaty, challenging tasks?"
+ },
+ {
+  "id": 7532,
+  "en": "One-click chat archival"
+ },
+ {
+  "id": 7533,
+  "en": "One-click installation for IntelliJ IDEA, PyCharm, WebStorm, GoLand, CLion, Rider, and more (Enterprise support in Preview)."
+ },
+ {
+  "id": 7534,
+  "en": "One-shot countdown timer or recurring background schedule"
+ },
+ {
+  "id": 7535,
+  "en": "One-shot timers"
+ },
+ {
+  "id": 7536,
+  "en": "Only one goal is active at a time in a conversation. Starting a new"
+ },
+ {
+  "id": 7537,
+  "en": "Only targets active ("
+ },
+ {
+  "id": 7538,
+  "en": "Open"
+ },
+ {
+  "id": 7539,
+  "en": "Open Agent Skills Standard ("
+ },
+ {
+  "id": 7540,
+  "en": "Open Agent settings to configure"
+ },
+ {
+  "id": 7541,
+  "en": "Open Chat"
+ },
+ {
+  "id": 7542,
+  "en": "Open Editor"
+ },
+ {
+  "id": 7543,
+  "en": "Open Extensions sidebar to install or manage"
+ },
+ {
+  "id": 7544,
+  "en": "Open Folder"
+ },
+ {
+  "id": 7545,
+  "en": "Open Google Cloud Billing Console"
+ },
+ {
+  "id": 7546,
+  "en": "Open Visual Studio 2026."
+ },
+ {
+  "id": 7547,
+  "en": "Open Visual Studio Code."
+ },
+ {
+  "id": 7548,
+  "en": "Open Zed."
+ },
+ {
+  "id": 7549,
+  "en": "Open a PowerShell terminal as an Administrator and execute the following command:"
+ },
+ {
+  "id": 7550,
+  "en": "Open a URL, create or close pages, switch between tabs, wait for an element or text to appear."
+ },
+ {
+  "id": 7551,
+  "en": "Open a fresh terminal window, navigate to your target project directory, and execute the launcher command to start your first session."
+ },
+ {
+  "id": 7552,
+  "en": "Open a line above and insert"
+ },
+ {
+  "id": 7553,
+  "en": "Open a line below and insert"
+ },
+ {
+  "id": 7554,
+  "en": "Open a new line below or above and enter INSERT mode"
+ },
+ {
+  "id": 7555,
+  "en": "Open a result"
+ },
+ {
+  "id": 7556,
+  "en": "Open a reverse tunnel"
+ },
+ {
+  "id": 7557,
+  "en": "Open a terminal window and verify the installation:"
+ },
+ {
+  "id": 7558,
+  "en": "Open ecosystem standard"
+ },
+ {
+  "id": 7559,
+  "en": "Open editor"
+ },
+ {
+  "id": 7560,
+  "en": "Open editor to edit proposed terminal command"
+ },
+ {
+  "id": 7561,
+  "en": "Open iTerm2 Preferences ("
+ },
+ {
+  "id": 7562,
+  "en": "Open problem:"
+ },
+ {
+  "id": 7563,
+  "en": "Open project_review.md"
+ },
+ {
+  "id": 7564,
+  "en": "Open review"
+ },
+ {
+  "id": 7565,
+  "en": "Open selected file’s Detail View"
+ },
+ {
+  "id": 7566,
+  "en": "Open the"
+ },
+ {
+  "id": 7567,
+  "en": "Open the Agent Manager from the Antigravity IDE editor"
+ },
+ {
+  "id": 7568,
+  "en": "Open the Agent Manager from the editor using the button on the top bar or"
+ },
+ {
+  "id": 7569,
+  "en": "Open the Antigravity App."
+ },
+ {
+  "id": 7570,
+  "en": "Open the Antigravity panel or agent view in your IDE (for example, click the Antigravity icon in the VS Code Activity Bar, press"
+ },
+ {
+  "id": 7571,
+  "en": "Open the Antigravity tool window"
+ },
+ {
+  "id": 7572,
+  "en": "Open the Artifact Review panel."
+ },
+ {
+  "id": 7573,
+  "en": "Open the Command Palette ("
+ },
+ {
+  "id": 7574,
+  "en": "Open the Extensions sidebar ("
+ },
+ {
+  "id": 7575,
+  "en": "Open the Extensions view in Visual Studio Code ("
+ },
+ {
+  "id": 7576,
+  "en": "Open the Model Context Protocol (MCP) server manager."
+ },
+ {
+  "id": 7577,
+  "en": "Open the Status Bar customization overlay."
+ },
+ {
+  "id": 7578,
+  "en": "Open the Task Manager panel to monitor background shell execution logs."
+ },
+ {
+  "id": 7579,
+  "en": "Open the comment input"
+ },
+ {
+  "id": 7580,
+  "en": "Open the context usage panel"
+ },
+ {
+  "id": 7581,
+  "en": "Open the conversation picker to resume or switch sessions."
+ },
+ {
+  "id": 7582,
+  "en": "Open the downloaded"
+ },
+ {
+  "id": 7583,
+  "en": "Open the editor from the Agent Manager in Antigravity IDE"
+ },
+ {
+  "id": 7584,
+  "en": "Open the feedback submission panel."
+ },
+ {
+  "id": 7585,
+  "en": "Open the help panel showing commands and shortcuts."
+ },
+ {
+  "id": 7586,
+  "en": "Open the highlighted result in the file viewer at the matching line"
+ },
+ {
+  "id": 7587,
+  "en": "Open the highlighted result in your external editor at the matching line"
+ },
+ {
+  "id": 7588,
+  "en": "Open the interactive"
+ },
+ {
+  "id": 7589,
+  "en": "Open the interactive Keyboard Shortcut Editor."
+ },
+ {
+  "id": 7590,
+  "en": "Open the interactive Settings Editor overlay."
+ },
+ {
+  "id": 7591,
+  "en": "Open the interactive keyboard shortcut editor."
+ },
+ {
+  "id": 7592,
+  "en": "Open the interactive settings panel mid-session to inspect or update your default configuration:"
+ },
+ {
+  "id": 7593,
+  "en": "Open the interactive tool permissions manager panel."
+ },
+ {
+  "id": 7594,
+  "en": "Open the panel to configure and manage Model Context Protocol servers."
+ },
+ {
+  "id": 7595,
+  "en": "Open the plugin manager in the CLI"
+ },
+ {
+  "id": 7596,
+  "en": "Open the printed URL in any web browser (on your laptop, tablet, or phone) signed in to the same Google Account to interact with the session using the Antigravity desktop UI."
+ },
+ {
+  "id": 7597,
+  "en": "Open your IntelliJ-based IDE."
+ },
+ {
+  "id": 7598,
+  "en": "Open your project in Antigravity."
+ },
+ {
+  "id": 7599,
+  "en": "Open your shell configuration file ("
+ },
+ {
+  "id": 7600,
+  "en": "Open your terminal and run the following command, replacing"
+ },
+ {
+  "id": 7601,
+  "en": "Open your web browser on any device and navigate to the"
+ },
+ {
+  "id": 7602,
+  "en": "Open your workspace folder, repository, or solution in your preferred editor."
+ },
+ {
+  "id": 7603,
+  "en": "Open-source engineering contributions"
+ },
+ {
+  "id": 7604,
+  "en": "Open-source software"
+ },
+ {
+  "id": 7605,
+  "en": "OpenTelemetry optional dependency guard"
+ },
+ {
+  "id": 7606,
+  "en": "OpenTelemetry tracing support"
+ },
+ {
+  "id": 7607,
+  "en": "Opening a file and commenting on lines"
+ },
+ {
+  "id": 7608,
+  "en": "Opening a session in a specific project"
+ },
+ {
+  "id": 7609,
+  "en": "Opening long conversations is now dramatically faster."
+ },
+ {
+  "id": 7610,
+  "en": "Opening the panel"
+ },
+ {
+  "id": 7611,
+  "en": "Opens the Artifact Review panel."
+ },
+ {
+  "id": 7612,
+  "en": "Opens the interactive"
+ },
+ {
+  "id": 7613,
+  "en": "Opens with a single"
+ },
+ {
+  "id": 7614,
+  "en": "Operates under your existing Google Cloud Terms of Service with centralized administrative controls."
+ },
+ {
+  "id": 7615,
+  "en": "Operating System"
+ },
+ {
+  "id": 7616,
+  "en": "Operating at Google-scale forced us to build Antigravity to be enterprise-ready from Day 1, transforming our day-to-day development across Google. By streamlining routine tasks that every enterprise development team faces, from refactoring legacy codebases to automating test coverage and resolving build breakages, Argon is freeing engineers to focus on higher-level architecture and product innovation:"
+ },
+ {
+  "id": 7617,
+  "en": "Operating system telemetry"
+ },
+ {
+  "id": 7618,
+  "en": "Operating under Google Cloud terms of service."
+ },
+ {
+  "id": 7619,
+  "en": "Operational Pipeline Diagnostics"
+ },
+ {
+  "id": 7620,
+  "en": "Operations"
+ },
+ {
+  "id": 7621,
+  "en": "Operations Lead"
+ },
+ {
+  "id": 7622,
+  "en": "Operator"
+ },
+ {
+  "id": 7623,
+  "en": "Operators and motions"
+ },
+ {
+  "id": 7624,
+  "en": "Opsera AI Agents"
+ },
+ {
+  "id": 7625,
+  "en": "Opt out or disable auto-updates"
+ },
+ {
+  "id": 7626,
+  "en": "Optimistic slash command rendering, strict non-regex permission matching, and unified undo/redo prompt history."
+ },
+ {
+  "id": 7627,
+  "en": "Optimistic slash commands, strict permission matching, and multiline undo"
+ },
+ {
+  "id": 7628,
+  "en": "Optimize your local workstation rules and security boundaries to match your engineering flow."
+ },
+ {
+  "id": 7629,
+  "en": "Optimized ToolRunner coercion"
+ },
+ {
+  "id": 7630,
+  "en": "Optimized customizations permissions: Automatically grants read-only access to the builtin customizations directory, eliminating redundant permission prompts on startup."
+ },
+ {
+  "id": 7631,
+  "en": "Optimized file watching notifications to prevent visual flickering and improve performance during high-frequency file writes."
+ },
+ {
+  "id": 7632,
+  "en": "Optimized lightweight agent configuration"
+ },
+ {
+  "id": 7633,
+  "en": "Optimized scroll performance in conversation lists and panels, especially during long chats."
+ },
+ {
+  "id": 7634,
+  "en": "Optimized the packaged extension JavaScript bundle, reducing the VSIX bundle size by ~70% for faster installation and startup."
+ },
+ {
+  "id": 7635,
+  "en": "Option 1: Automated migration"
+ },
+ {
+  "id": 7636,
+  "en": "Option 2: Manual export"
+ },
+ {
+  "id": 7637,
+  "en": "Option Key Name"
+ },
+ {
+  "id": 7638,
+  "en": "Optional cap on the number of triggers. Defaults to unlimited."
+ },
+ {
+  "id": 7639,
+  "en": "Optional early-cancel condition:"
+ },
+ {
+  "id": 7640,
+  "en": "Optional."
+ },
+ {
+  "id": 7641,
+  "en": "Optional. Currently only"
+ },
+ {
+  "id": 7642,
+  "en": "Optional. Set to"
+ },
+ {
+  "id": 7643,
+  "en": "Optional. The detailed runtime error message if the tool call failed. Empty if successful."
+ },
+ {
+  "id": 7644,
+  "en": "Optional. The error message if termination was caused by a system error."
+ },
+ {
+  "id": 7645,
+  "en": "Optional. Timeout in seconds. Defaults to"
+ },
+ {
+  "id": 7646,
+  "en": "Optional. When"
+ },
+ {
+  "id": 7647,
+  "en": "Options"
+ },
+ {
+  "id": 7648,
+  "en": "Or configure Gemini Enterprise via environment variables and Application Default Credentials:"
+ },
+ {
+  "id": 7649,
+  "en": "Or enable the"
+ },
+ {
+  "id": 7650,
+  "en": "Or render the mode yourself. When"
+ },
+ {
+  "id": 7651,
+  "en": "Orchestrate complex tasks across specialized subagents with isolated toolsets\nand execution contexts."
+ },
+ {
+  "id": 7652,
+  "en": "Orchestrate complex tasks across specialized subagents with isolated toolsets and execution contexts."
+ },
+ {
+  "id": 7653,
+  "en": "Orchestrate multiple background agents from the Agent Manager command center to clear backlogs and research large codebases."
+ },
+ {
+  "id": 7654,
+  "en": "Organization Scope"
+ },
+ {
+  "id": 7655,
+  "en": "Organizational tiers through a custom contract"
+ },
+ {
+  "id": 7656,
+  "en": "Original Model (Workspace)"
+ },
+ {
+  "id": 7657,
+  "en": "Other"
+ },
+ {
+  "id": 7658,
+  "en": "Other Models"
+ },
+ {
+  "id": 7659,
+  "en": "Other Roles"
+ },
+ {
+  "id": 7660,
+  "en": "Otherwise, open the Command Palette ("
+ },
+ {
+  "id": 7661,
+  "en": "Our most honest proving ground is our engineering teams. Before bringing Argon to developers in Antigravity, we put it to work inside Google."
+ },
+ {
+  "id": 7662,
+  "en": "Out of the box,"
+ },
+ {
+  "id": 7663,
+  "en": "Output (stdout)"
+ },
+ {
+  "id": 7664,
+  "en": "Output fields (stdout)"
+ },
+ {
+  "id": 7665,
+  "en": "Output format:"
+ },
+ {
+  "id": 7666,
+  "en": "Output formats"
+ },
+ {
+  "id": 7667,
+  "en": "Output window pane for live backend log streaming alongside the"
+ },
+ {
+  "id": 7668,
+  "en": "Outputs, inputs, and streaming"
+ },
+ {
+  "id": 7669,
+  "en": "Outside an interactive TUI session, the Antigravity CLI exposes the"
+ },
+ {
+  "id": 7670,
+  "en": "Outside an interactive TUI session, you can install and manage plugins directly\nfrom your shell using"
+ },
+ {
+  "id": 7671,
+  "en": "Outside an interactive TUI session, you can install and manage plugins from your terminal using"
+ },
+ {
+  "id": 7672,
+  "en": "Outside of folder file access policy"
+ },
+ {
+  "id": 7673,
+  "en": "Outside-of-folders file access"
+ },
+ {
+  "id": 7674,
+  "en": "Over the past few weeks, Google Antigravity has started to change how we think about development. Building with a more capable agent is moving us from simple code completion to an era where agents autonomously plan, execute, and debug end-to-end across the editor, terminal, and browser tackling more complex, long-running tasks. Today, we are accelerating that shift by bringing"
+ },
+ {
+  "id": 7675,
+  "en": "Over the past few weeks, Google Antigravity has started to change how we think about development. Building with a more capable agent is moving us from…"
+ },
+ {
+  "id": 7676,
+  "en": "Overage controls"
+ },
+ {
+  "id": 7677,
+  "en": "Overages"
+ },
+ {
+  "id": 7678,
+  "en": "Overnight Scheduled Test Agents"
+ },
+ {
+  "id": 7679,
+  "en": "Override effort for one run"
+ },
+ {
+  "id": 7680,
+  "en": "Overrides"
+ },
+ {
+  "id": 7681,
+  "en": "Overview"
+ },
+ {
+  "id": 7682,
+  "en": "Overview and key benefits"
+ },
+ {
+  "id": 7683,
+  "en": "Overview and quickstart"
+ },
+ {
+  "id": 7684,
+  "en": "Overview of /artifact"
+ },
+ {
+  "id": 7685,
+  "en": "P Global"
+ },
+ {
+  "id": 7686,
+  "en": "PEP 656 musllinux wheel support"
+ },
+ {
+  "id": 7687,
+  "en": "PR Validation"
+ }
+]

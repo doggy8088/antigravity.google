@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 1,
+    "zh": "在 Antigravity 中開啟 Granola 外掛程式"
+  },
+  {
+    "id": 2,
+    "zh": "在 Antigravity 應用程式中開啟 Harness"
+  },
+  {
+    "id": 3,
+    "zh": "在 Antigravity 中開啟 Harness 外掛程式"
+  },
+  {
+    "id": 4,
+    "zh": "在 Antigravity 應用程式中開啟 Intercom"
+  },
+  {
+    "id": 5,
+    "zh": "在 Antigravity 中開啟 Intercom 外掛程式"
+  },
+  {
+    "id": 6,
+    "zh": "在 Antigravity 應用程式中開啟 Keenable SELECT"
+  },
+  {
+    "id": 7,
+    "zh": "在 Antigravity 中開啟 Keenable SELECT 外掛程式"
+  },
+  {
+    "id": 8,
+    "zh": "在 Antigravity 應用程式中開啟 Keenable"
+  },
+  {
+    "id": 9,
+    "zh": "在 Antigravity 中開啟 Keenable 外掛程式"
+  },
+  {
+    "id": 10,
+    "zh": "在 Antigravity 應用程式中開啟 Kling AI"
+  },
+  {
+    "id": 11,
+    "zh": "在 Antigravity 中開啟 Kling AI 外掛程式"
+  },
+  {
+    "id": 12,
+    "zh": "在 Antigravity 應用程式中開啟 Leapwork Play"
+  },
+  {
+    "id": 13,
+    "zh": "在 Antigravity 中開啟 Leapwork Play 外掛程式"
+  },
+  {
+    "id": 14,
+    "zh": "在 Antigravity 應用程式中開啟 Levels.fyi"
+  },
+  {
+    "id": 15,
+    "zh": "在 Antigravity 中開啟 Levels.fyi 外掛程式"
+  },
+  {
+    "id": 16,
+    "zh": "在 Antigravity 應用程式中開啟 Linear"
+  },
+  {
+    "id": 17,
+    "zh": "在 Antigravity 中開啟 Linear 外掛程式"
+  },
+  {
+    "id": 18,
+    "zh": "在 Antigravity 應用程式中開啟 Looker"
+  },
+  {
+    "id": 19,
+    "zh": "在 Antigravity 中開啟 Looker 外掛程式"
+  },
+  {
+    "id": 20,
+    "zh": "在 Antigravity 中開啟市集"
+  },
+  {
+    "id": 21,
+    "zh": "在 Antigravity 應用程式中開啟 Mass Spectrometry"
+  },
+  {
+    "id": 22,
+    "zh": "在 Antigravity 中開啟 Mass Spectrometry 外掛程式"
+  },
+  {
+    "id": 23,
+    "zh": "在 Antigravity 應用程式中開啟 Meshy"
+  },
+  {
+    "id": 24,
+    "zh": "在 Antigravity 中開啟 Meshy 外掛程式"
+  },
+  {
+    "id": 25,
+    "zh": "在 Antigravity 應用程式中開啟 Midpage Legal Research"
+  },
+  {
+    "id": 26,
+    "zh": "在 Antigravity 中開啟 Midpage Legal Research 外掛程式"
+  },
+  {
+    "id": 27,
+    "zh": "在 Antigravity 應用程式中開啟 Mobbin"
+  },
+  {
+    "id": 28,
+    "zh": "在 Antigravity 中開啟 Mobbin 外掛程式"
+  },
+  {
+    "id": 29,
+    "zh": "在 Antigravity 應用程式中開啟 Modern Web Guidance"
+  },
+  {
+    "id": 30,
+    "zh": "在 Antigravity 中開啟 Modern Web Guidance 外掛程式"
+  },
+  {
+    "id": 31,
+    "zh": "在 Antigravity 應用程式中開啟 MongoDB Atlas (Managed MCP)"
+  },
+  {
+    "id": 32,
+    "zh": "在 Antigravity 中開啟 MongoDB Atlas (Managed MCP) 外掛程式"
+  },
+  {
+    "id": 33,
+    "zh": "在 Antigravity 應用程式中開啟 Neo4j"
+  },
+  {
+    "id": 34,
+    "zh": "在 Antigravity 中開啟 Neo4j 外掛程式"
+  },
+  {
+    "id": 35,
+    "zh": "在 Antigravity 應用程式中開啟 Netlify"
+  },
+  {
+    "id": 36,
+    "zh": "在 Antigravity 中開啟 Netlify 外掛程式"
+  },
+  {
+    "id": 37,
+    "zh": "在 Antigravity 應用程式中開啟 Notion"
+  },
+  {
+    "id": 38,
+    "zh": "在 Antigravity 中開啟 Notion 外掛程式"
+  },
+  {
+    "id": 39,
+    "zh": "在 Antigravity 應用程式中開啟 Orca Security"
+  },
+  {
+    "id": 40,
+    "zh": "在 Antigravity 中開啟 Orca Security 外掛程式"
+  },
+  {
+    "id": 41,
+    "zh": "在 Antigravity 應用程式中開啟 PandaDoc"
+  },
+  {
+    "id": 42,
+    "zh": "在 Antigravity 中開啟 PandaDoc 外掛程式"
+  },
+  {
+    "id": 43,
+    "zh": "在 Antigravity 應用程式中開啟 Parallel"
+  },
+  {
+    "id": 44,
+    "zh": "在 Antigravity 中開啟 Parallel 外掛程式"
+  },
+  {
+    "id": 45,
+    "zh": "在 Antigravity 應用程式中開啟 Passim AI"
+  },
+  {
+    "id": 46,
+    "zh": "在 Antigravity 中開啟 Passim AI 外掛程式"
+  },
+  {
+    "id": 47,
+    "zh": "在 Antigravity 應用程式中開啟 PingOne"
+  },
+  {
+    "id": 48,
+    "zh": "在 Antigravity 中開啟 PingOne 外掛程式"
+  },
+  {
+    "id": 49,
+    "zh": "在 Antigravity 中開啟外掛程式市集"
+  },
+  {
+    "id": 50,
+    "zh": "在 Antigravity 應用程式中開啟外掛程式"
+  },
+  {
+    "id": 51,
+    "zh": "在 Antigravity 中開啟 Plugin 外掛程式"
+  },
+  {
+    "id": 52,
+    "zh": "在 Antigravity 應用程式中開啟 Postman"
+  },
+  {
+    "id": 53,
+    "zh": "在 Antigravity 中開啟 Postman 外掛程式"
+  },
+  {
+    "id": 54,
+    "zh": "在 Antigravity 應用程式中開啟 Qodo"
+  },
+  {
+    "id": 55,
+    "zh": "在 Antigravity 市集開啟 Qodo"
+  },
+  {
+    "id": 56,
+    "zh": "在 Antigravity 中開啟 Qodo 外掛程式"
+  },
+  {
+    "id": 57,
+    "zh": "在 Antigravity 應用程式中開啟 Railway"
+  },
+  {
+    "id": 58,
+    "zh": "在 Antigravity 中開啟 Railway 外掛程式"
+  },
+  {
+    "id": 59,
+    "zh": "在 Antigravity 應用程式中開啟 Robotics"
+  },
+  {
+    "id": 60,
+    "zh": "在 Antigravity 中開啟 Robotics 外掛程式"
+  },
+  {
+    "id": 61,
+    "zh": "在 Antigravity 應用程式中開啟 Scandit SDK"
+  },
+  {
+    "id": 62,
+    "zh": "在 Antigravity 中開啟 Scandit SDK 外掛程式"
+  },
+  {
+    "id": 63,
+    "zh": "在 Antigravity 應用程式中開啟 Science Overview"
+  },
+  {
+    "id": 64,
+    "zh": "在 Antigravity 中開啟 Science Overview 外掛程式"
+  },
+  {
+    "id": 65,
+    "zh": "在 Antigravity 應用程式中開啟 Science"
+  },
+  {
+    "id": 66,
+    "zh": "在 Antigravity 中開啟 Science 外掛程式"
+  },
+  {
+    "id": 67,
+    "zh": "在 Antigravity 應用程式中開啟 Scientific Literature"
+  },
+  {
+    "id": 68,
+    "zh": "在 Antigravity 中開啟 Scientific Literature 外掛程式"
+  },
+  {
+    "id": 69,
+    "zh": "在 Antigravity 應用程式中開啟 Scriptivox"
+  },
+  {
+    "id": 70,
+    "zh": "在 Antigravity 中開啟 Scriptivox 外掛程式"
+  },
+  {
+    "id": 71,
+    "zh": "在 Antigravity 應用程式中開啟 Semrush"
+  },
+  {
+    "id": 72,
+    "zh": "在 Antigravity 中開啟 Semrush 外掛程式"
+  },
+  {
+    "id": 73,
+    "zh": "在 Antigravity 應用程式中開啟 SentinelOne Purple AI"
+  },
+  {
+    "id": 74,
+    "zh": "在 Antigravity 中開啟 SentinelOne Purple AI 外掛程式"
+  },
+  {
+    "id": 75,
+    "zh": "在 Antigravity 應用程式中開啟 Sentry"
+  },
+  {
+    "id": 76,
+    "zh": "在 Antigravity 中開啟 Sentry 外掛程式"
+  },
+  {
+    "id": 77,
+    "zh": "在 Antigravity 應用程式中開啟 SonarQube"
+  },
+  {
+    "id": 78,
+    "zh": "在 Antigravity 中開啟 SonarQube 外掛程式"
+  },
+  {
+    "id": 79,
+    "zh": "在 Antigravity 應用程式中開啟 Spacefast"
+  },
+  {
+    "id": 80,
+    "zh": "在 Antigravity 中開啟 Spacefast 外掛程式"
+  },
+  {
+    "id": 81,
+    "zh": "在 Antigravity 應用程式中開啟 Stripe"
+  },
+  {
+    "id": 82,
+    "zh": "在 Antigravity 中開啟 Stripe 外掛程式"
+  },
+  {
+    "id": 83,
+    "zh": "在 Antigravity 應用程式中開啟 Structural Biology"
+  },
+  {
+    "id": 84,
+    "zh": "在 Antigravity 中開啟 Structural Biology 外掛程式"
+  },
+  {
+    "id": 85,
+    "zh": "在 Antigravity 應用程式中開啟 Supabase"
+  },
+  {
+    "id": 86,
+    "zh": "在 Antigravity 中開啟 Supabase 外掛程式"
+  },
+  {
+    "id": 87,
+    "zh": "在 Antigravity 應用程式中開啟 Superpowers"
+  },
+  {
+    "id": 88,
+    "zh": "在 Antigravity 中開啟 Superpowers 外掛程式"
+  },
+  {
+    "id": 89,
+    "zh": "在 Antigravity 應用程式中開啟 Tavily"
+  },
+  {
+    "id": 90,
+    "zh": "在 Antigravity 中開啟 Tavily 外掛程式"
+  },
+  {
+    "id": 91,
+    "zh": "在 Antigravity 應用程式中開啟 TestMu AI"
+  },
+  {
+    "id": 92,
+    "zh": "在 Antigravity 中開啟 TestMu AI 外掛程式"
+  },
+  {
+    "id": 93,
+    "zh": "在 Antigravity 應用程式中開啟 Trello"
+  },
+  {
+    "id": 94,
+    "zh": "在 Antigravity 中開啟 Trello 外掛程式"
+  },
+  {
+    "id": 95,
+    "zh": "在 Antigravity 應用程式中開啟 Unity"
+  },
+  {
+    "id": 96,
+    "zh": "在 Antigravity 中開啟 Unity 外掛程式"
+  },
+  {
+    "id": 97,
+    "zh": "在 Antigravity 應用程式中開啟 Vercel"
+  },
+  {
+    "id": 98,
+    "zh": "在 Antigravity 市集開啟 Vercel"
+  },
+  {
+    "id": 99,
+    "zh": "在 Antigravity 中開啟 Vercel 外掛程式"
+  },
+  {
+    "id": 100,
+    "zh": "在 Antigravity 應用程式中開啟 VirusTotal"
+  },
+  {
+    "id": 101,
+    "zh": "在 Antigravity 中開啟 VirusTotal 外掛程式"
+  },
+  {
+    "id": 102,
+    "zh": "在 Antigravity 應用程式中開啟 Why Won't AI"
+  },
+  {
+    "id": 103,
+    "zh": "在 Antigravity 中開啟 Why Won't AI 外掛程式"
+  },
+  {
+    "id": 104,
+    "zh": "在 Antigravity 應用程式中開啟 Wispr Flow"
+  },
+  {
+    "id": 105,
+    "zh": "在 Antigravity 中開啟 Wispr Flow 外掛程式"
+  },
+  {
+    "id": 106,
+    "zh": "在 Antigravity 應用程式中開啟 Wix"
+  },
+  {
+    "id": 107,
+    "zh": "在 Antigravity 中開啟 Wix 外掛程式"
+  },
+  {
+    "id": 108,
+    "zh": "在 Antigravity 應用程式中開啟 WordPress"
+  },
+  {
+    "id": 109,
+    "zh": "在 Antigravity 中開啟 WordPress 外掛程式"
+  },
+  {
+    "id": 110,
+    "zh": "在 Antigravity 應用程式中開啟 Zapier"
+  },
+  {
+    "id": 111,
+    "zh": "在 Antigravity 中開啟 Zapier 外掛程式"
+  },
+  {
+    "id": 112,
+    "zh": "在 Antigravity 應用程式中開啟 Zoho Books"
+  },
+  {
+    "id": 113,
+    "zh": "在 Antigravity 中開啟 Zoho Books 外掛程式"
+  },
+  {
+    "id": 114,
+    "zh": "在 Antigravity 應用程式中開啟 Zoho CRM"
+  },
+  {
+    "id": 115,
+    "zh": "在 Antigravity 中開啟 Zoho CRM 外掛程式"
+  },
+  {
+    "id": 116,
+    "zh": "在 Antigravity 應用程式中開啟 Zoho Desk"
+  },
+  {
+    "id": 117,
+    "zh": "在 Antigravity 中開啟 Zoho Desk 外掛程式"
+  },
+  {
+    "id": 118,
+    "zh": "在 Antigravity 應用程式中開啟 Zoho Projects"
+  },
+  {
+    "id": 119,
+    "zh": "在 Antigravity 中開啟 Zoho Projects 外掛程式"
+  },
+  {
+    "id": 120,
+    "zh": "開啟建置指南"
+  },
+  {
+    "id": 121,
+    "zh": "在 Antigravity 中開啟"
+  },
+  {
+    "id": 122,
+    "zh": "在 Antigravity 應用程式中開啟 incident.io"
+  },
+  {
+    "id": 123,
+    "zh": "在 Antigravity 中開啟 incident.io 外掛程式"
+  },
+  {
+    "id": 124,
+    "zh": "在 Antigravity 應用程式中開啟 invideo"
+  },
+  {
+    "id": 125,
+    "zh": "在 Antigravity 中開啟 invideo 外掛程式"
+  },
+  {
+    "id": 126,
+    "zh": "在 Antigravity 應用程式中開啟 monday.com"
+  },
+  {
+    "id": 127,
+    "zh": "在 Antigravity 市集開啟 monday.com"
+  },
+  {
+    "id": 128,
+    "zh": "在 Antigravity 中開啟 monday.com 外掛程式"
+  },
+  {
+    "id": 129,
+    "zh": "在 Antigravity 應用程式中開啟 mumo"
+  },
+  {
+    "id": 130,
+    "zh": "在 Antigravity 中開啟 mumo 外掛程式"
+  },
+  {
+    "id": 131,
+    "zh": "在 Antigravity 應用程式中開啟 n8n"
+  },
+  {
+    "id": 132,
+    "zh": "在 Antigravity 中開啟 n8n 外掛程式"
+  },
+  {
+    "id": 133,
+    "zh": "使用深層連結開啟外掛程式"
+  },
+  {
+    "id": 134,
+    "zh": "Orbit"
+  },
+  {
+    "id": 135,
+    "zh": "Orca Security 外部文件"
+  },
+  {
+    "id": 136,
+    "zh": "擁有的檔案"
+  },
+  {
+    "id": 137,
+    "zh": "適用於 SCA 修復、AI SAST 分流、CI/CD 安全態勢、惡意軟體應變、發現項目審查、Endor Labs 設定等場景的打包工作流程。"
+  },
+  {
+    "id": 138,
+    "zh": "付費 Pro、Ultra、企業版"
+  },
+  {
+    "id": 139,
+    "zh": "搭配自動化測試、即時瀏覽器檢查、權限、掛鉤與沙箱機制，交付可靠的程式碼。"
+  },
+  {
+    "id": 140,
+    "zh": "將工作者與以下項目搭配"
+  },
+  {
+    "id": 141,
+    "zh": "在同一個對話中，將規劃模型與速度更快的執行模型搭配使用。"
+  },
+  {
+    "id": 142,
+    "zh": "PandaDoc 外部文件"
+  },
+  {
+    "id": 143,
+    "zh": "平行代理與配額"
+  },
+  {
+    "id": 144,
+    "zh": "Parallel 外部文件"
+  },
+  {
+    "id": 145,
+    "zh": "合作夥伴"
+  },
+  {
+    "id": 146,
+    "zh": "合作夥伴外掛程式"
+  },
+  {
+    "id": 147,
+    "zh": "合作夥伴外掛程式（短連結）"
+  },
+  {
+    "id": 148,
+    "zh": "合作夥伴外掛程式詳細資訊頁面"
+  },
+  {
+    "id": 149,
+    "zh": "合作夥伴"
+  },
+  {
+    "id": 150,
+    "zh": "Passim AI 外部文件"
+  },
+  {
+    "id": 151,
+    "zh": "模式"
+  },
+  {
+    "id": 152,
+    "zh": "權限（"
+  },
+  {
+    "id": 153,
+    "zh": "PingOne 外部文件"
+  },
+  {
+    "id": 154,
+    "zh": "在 Antigravity 中規劃與追蹤 monday.com 的工作：建立、更新並指派項目、撰寫文件，以及建立可將需求轉為項目的表單。"
+  },
+  {
+    "id": 155,
+    "zh": "計畫核准（"
+  },
+  {
+    "id": 156,
+    "zh": "規劃無碰撞的關節軌跡、在 MuJoCo Playground 中訓練強化學習運動策略、稽核物理模型，並執行視覺伺服迴圈。"
+  },
+  {
+    "id": 157,
+    "zh": "播放"
+  },
+  {
+    "id": 158,
+    "zh": "遊玩《Mustache Protocol》，Henry Cavill 在 Googlebook 上打造的電玩遊戲"
+  },
+  {
+    "id": 159,
+    "zh": "遊玩 Mustache Protocol"
+  },
+  {
+    "id": 160,
+    "zh": "開始遊玩"
+  },
+  {
+    "id": 161,
+    "zh": "播放影片：第 1 集：看 Henry Cavill 在 Googlebook 上打造電玩遊戲"
+  },
+  {
+    "id": 162,
+    "zh": "播放影片：第 2 集：看 Henry Cavill 在 Googlebook 上打造電玩遊戲"
+  },
+  {
+    "id": 163,
+    "zh": "播放影片：遊玩《Mustache Protocol》，Henry Cavill 在 Googlebook 上打造的電玩遊戲"
+  },
+  {
+    "id": 164,
+    "zh": "可遊玩的 3D 瀏覽器世界"
+  },
+  {
+    "id": 165,
+    "zh": "外掛程式市集"
+  },
+  {
+    "id": 166,
+    "zh": "已有 MCP Apps 的外掛程式"
+  },
+  {
+    "id": 167,
+    "zh": "指向真實的工作區檔案、\n套件資訊清單（"
+  },
+  {
+    "id": 168,
+    "zh": "指向工作區資訊清單（"
+  },
+  {
+    "id": 169,
+    "zh": "連接埠"
+  },
+  {
+    "id": 170,
+    "zh": "Postman 外部文件"
+  },
+  {
+    "id": 171,
+    "zh": "預覽部署"
+  },
+  {
+    "id": 172,
+    "zh": "上一部影片"
+  },
+  {
+    "id": 173,
+    "zh": "在見到 Henry 之前，我大大低估了他有多愛打遊戲、也多懂科技。第一次見面時，我本來準備好要做標準的「像對五歲小孩解釋」那套 Antigravity 介紹。結果我們直接跳過介紹，深入討論代理技能、斜線指令與模型選擇。當 Henry 內心深處的遊戲玩家開始腦力激盪遊戲機制與彩蛋後，越來越明顯的是，這款遊戲既會非常好笑，也真的很好玩。"
+  },
+  {
+    "id": 174,
+    "zh": "程序化群島、動畫海洋、實例化松樹與岩石、4 座漂浮天空島、雲朵，以及三種可透過⋯⋯切換的天空預設"
+  },
+  {
+    "id": 175,
+    "zh": "提示詞設計策略"
+  },
+  {
+    "id": 176,
+    "zh": "提示詞失敗模式"
+  },
+  {
+    "id": 177,
+    "zh": "提示與指示"
+  },
+  {
+    "id": 178,
+    "zh": "提示與指示  學習"
+  },
+  {
+    "id": 179,
+    "zh": "提示與指示 | Google Antigravity 文件"
+  },
+  {
+    "id": 180,
+    "zh": "提示詞、脈絡管理，以及可在 CLI 中執行的實作建置指南。"
+  },
+  {
+    "id": 181,
+    "zh": "快速建立原型，並遵循引導式最佳做法，在發佈至正式環境前限制 API 金鑰。"
+  },
+  {
+    "id": 182,
+    "zh": "建立原型、建置"
+  },
+  {
+    "id": 183,
+    "zh": "純數學模組（"
+  },
+  {
+    "id": 184,
+    "zh": "實際運用"
+  },
+  {
+    "id": 185,
+    "zh": "Qodo"
+  },
+  {
+    "id": 186,
+    "zh": "Qodo 外部文件"
+  },
+  {
+    "id": 187,
+    "zh": "品質"
+  },
+  {
+    "id": 188,
+    "zh": "在 Antigravity 中查詢 Arize AX 專案、追蹤記錄、資料集與實驗，並使用追蹤、評估與提示詞最佳化技能。"
+  },
+  {
+    "id": 189,
+    "zh": "查詢 Grafana Cloud 指標、日誌、追蹤記錄與效能分析，管理資訊主頁、警示與事件，並透過代管 MCP 伺服器詢問 Grafana Assistant。"
+  },
+  {
+    "id": 190,
+    "zh": "透過自行架設的唯讀 Purple AI MCP 伺服器，在 Antigravity 中查詢 SentinelOne Singularity Console。需要已啟用的主控台部署、您的主控台 URL 與 API 權杖。"
+  },
+  {
+    "id": 191,
+    "zh": "在代理工作期間快速提出旁枝問題"
+  },
+  {
+    "id": 192,
+    "zh": "RDKit 化學資訊學、反應與性質工具，加上 ChEMBL 與 PubChem，可處理分子、其性質與生物活性資料。"
+  },
+  {
+    "id": 193,
+    "zh": "Railway 外部文件"
+  },
+  {
+    "id": 194,
+    "zh": "Rainstorm 模式（快速微調）"
+  },
+  {
+    "id": 195,
+    "zh": "讀取結果"
+  },
+  {
+    "id": 196,
+    "zh": "閱讀 MCP Apps 文件"
+  },
+  {
+    "id": 197,
+    "zh": "閱讀、起草與編輯文件。"
+  },
+  {
+    "id": 198,
+    "zh": "閱讀、編輯與匯出簡報。"
+  },
+  {
+    "id": 199,
+    "zh": "閱讀、撰寫與格式化試算表。"
+  },
+  {
+    "id": 200,
+    "zh": "唯讀行銷分析：跨廣告平台、GA4 與 Search Console 回報支出、轉換、CPA 與 ROAS。絕不會變更您的帳戶。"
+  },
+  {
+    "id": 201,
+    "zh": "準備好深入探索了嗎？"
+  },
+  {
+    "id": 202,
+    "zh": "即時多模態工作流程："
+  },
+  {
+    "id": 203,
+    "zh": "參考程式碼庫"
+  },
+  {
+    "id": 204,
+    "zh": "透過⋯⋯參照檔案"
+  },
+  {
+    "id": 205,
+    "zh": "直接在提示詞中參照特定檔案、資料夾與引用的段落。"
+  },
+  {
+    "id": 206,
+    "zh": "Reilly"
+  },
+  {
+    "id": 207,
+    "zh": "使用 Chrome DevTools 與 Puppeteer，在 Chrome 中實現可靠的自動化、深入除錯與效能分析"
+  },
+  {
+    "id": 208,
+    "zh": "遠端 OAuth 重新導向 URI"
+  },
+  {
+    "id": 209,
+    "zh": "使用 OAuth 允許清單的遠端外掛程式"
+  },
+  {
+    "id": 210,
+    "zh": "在每個提示詞中重複專案慣例會浪費時間與脈絡。將\n每項指示放在正確的層級，讓 Antigravity 自動載入："
+  },
+  {
+    "id": 211,
+    "zh": "存放區慣例與可重複使用的工作流程。"
+  },
+  {
+    "id": 212,
+    "zh": "需求"
+  },
+  {
+    "id": 213,
+    "zh": "研究美國判例法、法規、規章與法院規則。尋找權威依據、對照判決書核對引文，並查看後續法院如何引用某案例。"
+  },
+  {
+    "id": 214,
+    "zh": "研究美國判例法、法規與規章，以及聯邦與州法院的即時案件卷宗。需要 Midpage 帳戶。"
+  },
+  {
+    "id": 215,
+    "zh": "回應並調查事件、管理待命班表與升級流程，並撰寫操作手冊與技能。內含官方 incident.io MCP 伺服器。"
+  },
+  {
+    "id": 216,
+    "zh": "重新啟動後恢復對話、自動開啟外掛程式面板，以及壓縮的診斷上傳"
+  },
+  {
+    "id": 217,
+    "zh": "重試"
+  },
+  {
+    "id": 218,
+    "zh": "可重複使用的技能（"
+  },
+  {
+    "id": 219,
+    "zh": "還原或分叉"
+  },
+  {
+    "id": 220,
+    "zh": "審查窗格"
+  },
+  {
+    "id": 221,
+    "zh": "審查計畫與差異"
+  },
+  {
+    "id": 222,
+    "zh": "將測試差異與實作差異一併審查，讓\n失敗的斷言從根本原因修復，絕不刪除或放寬。"
+  },
+  {
+    "id": 223,
+    "zh": "先在⋯⋯中審查測試差異"
+  },
+  {
+    "id": 224,
+    "zh": "審查實作計畫"
+  },
+  {
+    "id": 225,
+    "zh": "審查此建置背後的提示詞結構與限制模式。"
+  },
+  {
+    "id": 226,
+    "zh": "倒回、分叉或清除"
+  },
+  {
+    "id": 227,
+    "zh": "Build with Google 中的機器人指南"
+  },
+  {
+    "id": 228,
+    "zh": "適用於 3D 感知、無碰撞動作規劃、視覺伺服、MuJoCo 模擬與模擬到真實轉移的機器人技能。"
+  },
+  {
+    "id": 229,
+    "zh": "適用於任何機器人的機器人技能：3D 感知、無碰撞動作規劃、視覺伺服、機器人啟用、sim2real、代理迭代、MuJoCo 模擬、SimReady 3D 資產製作與物理⋯⋯"
+  },
+  {
+    "id": 230,
+    "zh": "規則啟用模式"
+  },
+  {
+    "id": 231,
+    "zh": "在 Antigravity 中執行 Zoho Books：開立發票、帳單、銀行業務、日記帳、專案、項目、稅務、自訂與自動化。"
+  },
+  {
+    "id": 232,
+    "zh": "編輯場景時隨時執行視覺檢查。"
+  },
+  {
+    "id": 233,
+    "zh": "完成程式碼庫探索後立即執行壓縮並繼續："
+  },
+  {
+    "id": 234,
+    "zh": "在共用看板上執行平行具名工作者與獨立驗證者。"
+  },
+  {
+    "id": 235,
+    "zh": "執行靜態分析、使用 pub 管理套件、格式化程式碼、修復版面配置溢位，並執行小工具測試。"
+  },
+  {
+    "id": 236,
+    "zh": "執行目標測試（一個測試檔案或"
+  },
+  {
+    "id": 237,
+    "zh": "執行起始提示詞。"
+  },
+  {
+    "id": 238,
+    "zh": "執行測試並在本機啟動島嶼："
+  },
+  {
+    "id": 239,
+    "zh": "在 TestMu AI 雲端執行、除錯與分流測試，另有 Kane CLI 可用於瀏覽器與行動裝置測試自動化，以及 Rook CLI 可用於測試 AI 代理。"
+  },
+  {
+    "id": 240,
+    "zh": "基於即時 Semrush 資料的 SEO 工作流程：關鍵字研究、網站稽核、反向連結、競爭對手、流量與市場分析、PPC，以及 AI 品牌能見度。"
+  },
+  {
+    "id": 241,
+    "zh": "SEP-1865 規格"
+  },
+  {
+    "id": 242,
+    "zh": "SQL、ML"
+  },
+  {
+    "id": 243,
+    "zh": "薪資、工作"
+  },
+  {
+    "id": 244,
+    "zh": "另存為 3D 檔案（匯出）"
+  },
+  {
+    "id": 245,
+    "zh": "搭建 Python 代理、設定模型、註冊自訂工具與 MCP 伺服器，並撰寫宣告式安全政策。"
+  },
+  {
+    "id": 246,
+    "zh": "搭建新的 Android 專案並建置自適應 Compose 版面配置。"
+  },
+  {
+    "id": 247,
+    "zh": "擴展現有工作流程"
+  },
+  {
+    "id": 248,
+    "zh": "Scandit SDK 外部文件"
+  },
+  {
+    "id": 249,
+    "zh": "Build with Google 中的科學總覽指南"
+  },
+  {
+    "id": 250,
+    "zh": "科學總覽外掛程式，加上基因組學、結構生物學、科學文獻與化學專用的領域外掛程式。"
+  },
+  {
+    "id": 251,
+    "zh": "科學技能存放庫"
+  },
+  {
+    "id": 252,
+    "zh": "Build with Google 中的科學文獻指南"
+  },
+  {
+    "id": 253,
+    "zh": "範圍與輸入"
+  },
+  {
+    "id": 254,
+    "zh": "範圍界定訪談，隨後進行里程碑編排（"
+  },
+  {
+    "id": 255,
+    "zh": "Scriptivox 外部文件"
+  },
+  {
+    "id": 256,
+    "zh": "搜尋歐洲採購資料並管理投標管道。"
+  },
+  {
+    "id": 257,
+    "zh": "搜尋 Google 外掛程式⋯⋯"
+  },
+  {
+    "id": 258,
+    "zh": "搜尋 Intercom 對話、聯絡人與公司，掌握支援趨勢，並透過安全身分驗證安裝 Intercom Messenger。"
+  },
+  {
+    "id": 259,
+    "zh": "搜尋市集外掛程式"
+  },
+  {
+    "id": 260,
+    "zh": "搜尋並閱讀 Wispr Flow 會議記錄、逐字稿、便箋與行事曆活動。僅可唯讀存取您自己的帳戶。"
+  },
+  {
+    "id": 261,
+    "zh": "透過 Google Health Developer MCP 伺服器，在 developers.google.com/health 上搜尋並取得官方 Google Health API 文件。"
+  },
+  {
+    "id": 262,
+    "zh": "透過 Google Health Developer MCP 伺服器搜尋並取得官方 Google Health API 文件。"
+  },
+  {
+    "id": 263,
+    "zh": "搜尋並取得 Google Cloud、Gemini、Android、Firebase、Flutter 與 Web 的官方文件。需要 Google Cloud 憑證（ADC）或 API 金鑰。"
+  },
+  {
+    "id": 264,
+    "zh": "搜尋並取得 Google Cloud、Gemini、Android、Firebase、Flutter、Google Maps Platform、Web 與 Antigravity 的最新官方文件。"
+  },
+  {
+    "id": 265,
+    "zh": "搜尋官方 Google Home、Matter 與 OpenThread 文件，並查詢雲端對雲端整合診斷資訊。"
+  },
+  {
+    "id": 266,
+    "zh": "透過 Google Home Developer MCP 伺服器，搜尋官方 Google Home、Matter 與 OpenThread 文件，並查詢雲端對雲端使用者意見回饋整合診斷資訊。"
+  },
+  {
+    "id": 267,
+    "zh": "搜尋外掛程式⋯⋯"
+  },
+  {
+    "id": 268,
+    "zh": "搜尋科學論文、臨床試驗、FDA 記錄與歷史文獻。"
+  },
+  {
+    "id": 269,
+    "zh": "使用 Parallel 搜尋即時網路並擷取頁面內容"
+  },
+  {
+    "id": 270,
+    "zh": "使用 Keenable 搜尋網路並將任何頁面以乾淨的 Markdown 閱讀，Keenable 是為 AI 代理打造的搜尋引擎。無需金鑰：不需註冊或 API 金鑰。"
+  },
+  {
+    "id": 271,
+    "zh": "直接在 Antigravity 中搜尋、篩選並開啟所有精選的 Google 與合作夥伴外掛程式。"
+  },
+  {
+    "id": 272,
+    "zh": "在 Gmail 中搜尋、閱讀、起草與傳送電子郵件。"
+  },
+  {
+    "id": 273,
+    "zh": "搜尋、上傳、下載與分享檔案。"
+  },
+  {
+    "id": 274,
+    "zh": "標題為「60 秒環形競速（中級）」的章節"
+  },
+  {
+    "id": 275,
+    "zh": "標題為「AI 基礎」的章節"
+  },
+  {
+    "id": 276,
+    "zh": "標題為「作用中工作集與隨需搜尋」的章節"
+  },
+  {
+    "id": 277,
+    "zh": "標題為「開始之前」的章節"
+  },
+  {
+    "id": 278,
+    "zh": "標題為「瀏覽市集外掛程式」的章節"
+  },
+  {
+    "id": 279,
+    "zh": "標題為「建置分層驗證迴圈」的章節"
+  },
+  {
+    "id": 280,
+    "zh": "標題為「建置可遊玩的 3D 瀏覽器世界」的章節"
+  },
+  {
+    "id": 281,
+    "zh": "標題為「建置指南」的章節"
+  },
+  {
+    "id": 282,
+    "zh": "標題為「逐步建置」的章節"
+  },
+  {
+    "id": 283,
+    "zh": "標題為「在發佈前抓出幻覺」的章節"
+  },
+  {
+    "id": 284,
+    "zh": "標題為「選擇代理模式」的章節"
+  },
+  {
+    "id": 285,
+    "zh": "標題為「選擇合適的脈絡工具」的章節"
+  },
+  {
+    "id": 286,
+    "zh": "標題為「選擇您的路徑」的章節"
+  },
+  {
+    "id": 287,
+    "zh": "標題為「脈絡視窗與權杖」的章節"
+  },
+  {
+    "id": 288,
+    "zh": "標題為「Deny 規則範例」的章節"
+  },
+  {
+    "id": 289,
+    "zh": "標題為「範例：透過迴圈修復一個錯誤」的章節"
+  },
+  {
+    "id": 290,
+    "zh": "標題為「單元測試遺漏的失敗模式」的章節"
+  },
+  {
+    "id": 291,
+    "zh": "標題為「有效提示詞的四個部分」的章節"
+  },
+  {
+    "id": 292,
+    "zh": "標題為「依介面區分的防護機制」的章節"
+  },
+  {
+    "id": 293,
+    "zh": "標題為「保護您機器的防護機制」的章節"
+  },
+  {
+    "id": 294,
+    "zh": "標題為「AI 代理如何運作」的章節"
+  },
+  {
+    "id": 295,
+    "zh": "標題為「在 Antigravity 中保持長時間工作階段的效率」的章節"
+  },
+  {
+    "id": 296,
+    "zh": "標題為「分層設定指示」的章節"
+  },
+  {
+    "id": 297,
+    "zh": "標題為「與 Antigravity 一起學習」的章節"
+  },
+  {
+    "id": 298,
+    "zh": "標題為「讓它成為您的專屬工具」的章節"
+  },
+  {
+    "id": 299,
+    "zh": "標題為「使用深層連結開啟外掛程式」的章節"
+  },
+  {
+    "id": 300,
+    "zh": "標題為「提示詞失敗模式」的章節"
+  },
+  {
+    "id": 301,
+    "zh": "標題為「提示與指示」的章節"
+  },
+  {
+    "id": 302,
+    "zh": "標題為「Rainstorm 模式（快速微調）」的章節"
+  },
+  {
+    "id": 303,
+    "zh": "標題為「準備好深入探索了嗎？」的章節"
+  },
+  {
+    "id": 304,
+    "zh": "標題為「另存為 3D 檔案（匯出）」的章節"
+  },
+  {
+    "id": 305,
+    "zh": "標題為「分享外掛程式的深層連結」的章節"
+  },
+  {
+    "id": 306,
+    "zh": "標題為「代理迴圈」的章節"
+  },
+  {
+    "id": 307,
+    "zh": "標題為「工具、MCP 與掛鉤」的章節"
+  },
+  {
+    "id": 308,
+    "zh": "標題為「模糊提示詞與具體規格的比較」的章節"
+  },
+  {
+    "id": 309,
+    "zh": "標題為「驗證與防護機制」的章節"
+  },
+  {
+    "id": 310,
+    "zh": "標題為「什麼是權杖？」的章節"
+  },
+  {
+    "id": 311,
+    "zh": "標題為「您將練習的內容」的章節"
+  },
+  {
+    "id": 312,
+    "zh": "標題為「由您掌控之處」的章節"
+  },
+  {
+    "id": 313,
+    "zh": "標題為「為什麼 /swarm 與 /browser 適合此建置」的章節"
+  },
+  {
+    "id": 314,
+    "zh": "標題為「為什麼塞滿脈絡會適得其反」的章節"
+  },
+  {
+    "id": 315,
+    "zh": "標題為「為什麼這個提示詞有效」的章節"
+  },
+  {
+    "id": 316,
+    "zh": "標題為「撰寫限制條件與回饋迴圈」的章節"
+  },
+  {
+    "id": 317,
+    "zh": "看看一個範圍明確的單一提示詞如何協調四個平行代理。"
+  },
+  {
+    "id": 318,
+    "zh": "看看代理如何規劃、呼叫工具、透過 MCP 連線，並將工作分配給平行群組。"
+  },
+  {
+    "id": 319,
+    "zh": "看看提示詞大小、檔案提及與長時間工作階段如何影響準確度與速度。"
+  },
+  {
+    "id": 320,
+    "zh": "看看實際運作"
+  },
+  {
+    "id": 321,
+    "zh": "看看單元測試、專屬的 @verifier 工作者與 /browser 視覺檢查如何協同運作。"
+  },
+  {
+    "id": 322,
+    "zh": "看看 GPTBot、ClaudeBot、PerplexityBot 與其他 AI 爬蟲從網站取得什麼內容。提供技能與遠端 MCP 伺服器，可檢查 robots.txt、執行 AI 能見度掃描與代理目錄清單。"
+  },
+  {
+    "id": 323,
+    "zh": "Semrush 外部文件"
+  },
+  {
+    "id": 324,
+    "zh": "SentinelOne Purple AI 外部文件"
+  },
+  {
+    "id": 325,
+    "zh": "Sentry 外部文件"
+  },
+  {
+    "id": 326,
+    "zh": "設定 Qodo、探索程式碼與存放庫歷程、審查本機變更，並直接在 Antigravity 中解決提取請求的發現項目。"
+  },
+  {
+    "id": 327,
+    "zh": "設定 Sentry 監控、調查正式環境錯誤，並運用專家技能與 Sentry 專案的即時脈絡設定警示與版本。"
+  },
+  {
+    "id": 328,
+    "zh": "分享外掛程式的深層連結"
+  },
+  {
+    "id": 329,
+    "zh": "顯示所有外掛程式"
+  },
+  {
+    "id": 330,
+    "zh": "展示一個自訂格式的具體範例。"
+  },
+  {
+    "id": 331,
+    "zh": "單一代理"
+  },
+  {
+    "id": 332,
+    "zh": "單一起始提示詞＋即時視覺檢查"
+  },
+  {
+    "id": 333,
+    "zh": "網站核准提示詞，適用於"
+  },
+  {
+    "id": 334,
+    "zh": "整合 Scandit Data Capture SDK 的技能：條碼掃描、身分證件擷取與智慧標籤擷取的產品選擇、文件與實作指南。"
+  },
+  {
+    "id": 335,
+    "zh": "Skycrest Archipelago"
+  },
+  {
+    "id": 336,
+    "zh": "金色夕陽下的 Skycrest Archipelago，呈現低多邊形松樹島嶼、漂浮著發光水晶的天空島，以及一架飛行滑翔翼。"
+  },
+  {
+    "id": 337,
+    "zh": "Skycrest Archipelago 導覽：執行一個 /swarm 提示詞，觀看四個平行代理建置並測試 3D 世界，並在 /browser 中檢查三種天空預設。影片有聲音。部分影片已加速播放。"
+  },
+  {
+    "id": 338,
+    "zh": "SonarQube 外部文件"
+  },
+  {
+    "id": 339,
+    "zh": "SonarQube 是數百萬開發者用來抓出錯誤、弱點與外洩密鑰的 AI 程式碼品質與安全驗證平台。"
+  },
+  {
+    "id": 340,
+    "zh": "Spacefast 外部文件"
+  },
+  {
+    "id": 341,
+    "zh": "專為在 Google Cloud 上建置端對端分析、ETL 與 AI 工作流程的資料工程師設計的專門技能與工具套組。"
+  },
+  {
+    "id": 342,
+    "zh": "過時的假設"
+  },
+  {
+    "id": 343,
+    "zh": "標準化的外部工具"
+  },
+  {
+    "id": 344,
+    "zh": "卡在對話中的既定慣例"
+  },
+  {
+    "id": 345,
+    "zh": "Starlight"
+  },
+  {
+    "id": 346,
+    "zh": "以計畫開始複雜任務"
+  },
+  {
+    "id": 347,
+    "zh": "從這裡開始，磨練您對提示詞、脈絡管理、\n多代理協調與驗證防護機制的思維模型。這些基礎原則適用於\n每個 Antigravity 介面與任何前沿模型。"
+  },
+  {
+    "id": 348,
+    "zh": "以空白歷程開啟一個全新的對話串。"
+  },
+  {
+    "id": 349,
+    "zh": "明確陳述否定限制條件。"
+  },
+  {
+    "id": 350,
+    "zh": "在輪次偏離時立即停止，而非等它\n結束。在 Antigravity CLI 中，按下"
+  }
+]

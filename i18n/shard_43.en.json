@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 15991,
+  "en": "Choose how to work remotely"
+ },
+ {
+  "id": 15992,
+  "en": "Choose the right context command"
+ },
+ {
+  "id": 15993,
+  "en": "Chrome profile Antigravity App Features"
+ },
+ {
+  "id": 15994,
+  "en": "Claude Opus 5.5"
+ },
+ {
+  "id": 15995,
+  "en": "Claude Sonnet 5.5"
+ },
+ {
+  "id": 15996,
+  "en": "Clones the conversation up to that point into a separate session."
+ },
+ {
+  "id": 15997,
+  "en": "Close window"
+ },
+ {
+  "id": 15998,
+  "en": "Closes and disconnects SSH."
+ },
+ {
+  "id": 15999,
+  "en": "Closing the window leaves the remote server and agents running:"
+ },
+ {
+  "id": 16000,
+  "en": "Co-trained with Google DeepMind. Powering all local agents with frontier speed, configurable reasoning levels, and large context capacity across Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon, Gemini 4 Hydrogen, Gemini 3.8 Flash, and Gemini 3.1 Pro."
+ },
+ {
+  "id": 16001,
+  "en": "Code search command (/codesearch) - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 16002,
+  "en": "Command line"
+ },
+ {
+  "id": 16003,
+  "en": "Command or action"
+ },
+ {
+  "id": 16004,
+  "en": "Command palette"
+ },
+ {
+  "id": 16005,
+  "en": "Compact and continue"
+ },
+ {
+  "id": 16006,
+  "en": "Compact and stop"
+ },
+ {
+  "id": 16007,
+  "en": "Compact between milestones with"
+ },
+ {
+  "id": 16008,
+  "en": "Compact between milestones with /compact"
+ },
+ {
+  "id": 16009,
+  "en": "Compact command ("
+ },
+ {
+  "id": 16010,
+  "en": "Compact command (/compact)"
+ },
+ {
+  "id": 16011,
+  "en": "Compact command (/compact) Antigravity App Commands"
+ },
+ {
+  "id": 16012,
+  "en": "Compact command (/compact) | Google Antigravity Docs"
+ },
+ {
+  "id": 16013,
+  "en": "Compact on demand with"
+ },
+ {
+  "id": 16014,
+  "en": "Compacting long sessions with"
+ },
+ {
+  "id": 16015,
+  "en": "Compacting long sessions with /compact"
+ },
+ {
+  "id": 16016,
+  "en": "Compaction marker and token savings"
+ },
+ {
+  "id": 16017,
+  "en": "Configure Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon, Gemini 4 Hydrogen, Gemini 3.8 Flash, Gemini 3.1 Pro, Claude, and reasoning effort."
+ },
+ {
+  "id": 16018,
+  "en": "Configure OpenSSH"
+ },
+ {
+  "id": 16019,
+  "en": "Configure the CLI"
+ },
+ {
+  "id": 16020,
+  "en": "Connect over SSH"
+ },
+ {
+  "id": 16021,
+  "en": "Connect over SSH Antigravity App Features"
+ },
+ {
+  "id": 16022,
+  "en": "Connect over SSH | Google Antigravity Docs"
+ },
+ {
+  "id": 16023,
+  "en": "Connect the Antigravity App to a remote Linux machine over SSH in its own\nwindow. Antigravity sets up its remote server automatically over OpenSSH so your"
+ },
+ {
+  "id": 16024,
+  "en": "Connect the Google Antigravity App to a remote Linux machine over SSH so projects, agents, Git worktrees, and terminals run directly on the host."
+ },
+ {
+  "id": 16025,
+  "en": "Connect to SSH Host…"
+ },
+ {
+  "id": 16026,
+  "en": "Connect to an SSH host"
+ },
+ {
+  "id": 16027,
+  "en": "Connect to an SSH host from the Antigravity App sidebar, open a remote project folder, and switch or stop the remote server."
+ },
+ {
+  "id": 16028,
+  "en": "Connects to"
+ },
+ {
+  "id": 16029,
+  "en": "Context Menu Attachment: Added"
+ },
+ {
+  "id": 16030,
+  "en": "Context command (/context) - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 16031,
+  "en": "Context window"
+ },
+ {
+  "id": 16032,
+  "en": "Conversation Compaction Tracking"
+ },
+ {
+  "id": 16033,
+  "en": "Create New Project"
+ },
+ {
+  "id": 16034,
+  "en": "Custom config files ("
+ },
+ {
+  "id": 16035,
+  "en": "Custom file viewers and editors"
+ },
+ {
+  "id": 16036,
+  "en": "Customizations command (/agy-customizations) Antigravity App Commands"
+ },
+ {
+  "id": 16037,
+  "en": "Customize the agent"
+ },
+ {
+  "id": 16038,
+  "en": "Declared with"
+ },
+ {
+  "id": 16039,
+  "en": "Default Model ("
+ },
+ {
+  "id": 16040,
+  "en": "Default model gemini-4-hydrogen, LiteRT vision and prefix caching, and cancellation cleanup."
+ },
+ {
+  "id": 16041,
+  "en": "Delegate work"
+ },
+ {
+  "id": 16042,
+  "en": "Deprecated."
+ },
+ {
+  "id": 16043,
+  "en": "Design interview"
+ },
+ {
+  "id": 16044,
+  "en": "Deterministic session snapshots"
+ },
+ {
+  "id": 16045,
+  "en": "Diagram Downloads: Fixed downloading agent-generated images and diagrams from the chat preview modal."
+ },
+ {
+  "id": 16046,
+  "en": "Diff command (/diff) - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 16047,
+  "en": "Diff views now use a single-column line-number gutter with color-coded change strips, giving code more horizontal room before wrapping."
+ },
+ {
+  "id": 16048,
+  "en": "Differences from a local window"
+ },
+ {
+  "id": 16049,
+  "en": "Drag-to-mention subagents, native Vim undo behavior, and remote plugin validation"
+ },
+ {
+  "id": 16050,
+  "en": "During MCP"
+ },
+ {
+  "id": 16051,
+  "en": "Dynamic Workflows (/run-workflow) Antigravity App Commands"
+ },
+ {
+  "id": 16052,
+  "en": "Dynamic workflows"
+ },
+ {
+  "id": 16053,
+  "en": "Each host opens in its own window, marked"
+ },
+ {
+  "id": 16054,
+  "en": "Each message you send starts with a\nread-only planning phase in which the planner explores the codebase, resolves\nambiguities, and writes a concrete implementation plan, including the\nconditions that should trigger re-planning. If your message is a question,\nreview, or explanation that doesn’t need changes, the planner answers it\ndirectly; for small follow-ups whose steps are already settled, it hands off a\nshort plan right away."
+ },
+ {
+  "id": 16055,
+  "en": "Each planner and executor model is also available as a standalone option in the\nmodel selector, depending on your plan. Orchestrator coordinates them\nautomatically, so you get top-tier planning quality while finishing faster and\nusing fewer tokens than running the planner alone."
+ },
+ {
+  "id": 16056,
+  "en": "Earlier messages stay visible in your conversation scrollback and saved session\nhistory; compaction only shortens what’s sent in future model requests."
+ },
+ {
+  "id": 16057,
+  "en": "Eclipse 2026-06 or later on macOS, Linux, or Windows."
+ },
+ {
+  "id": 16058,
+  "en": "Editor Find Shortcuts: Fixed"
+ },
+ {
+  "id": 16059,
+  "en": "Effort command (/effort) - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 16060,
+  "en": "Empty conversations"
+ },
+ {
+  "id": 16061,
+  "en": "Enabled immediate startup on installed backend binaries without blocking editor activation on release checks."
+ },
+ {
+  "id": 16062,
+  "en": "Enables multi-token prediction for faster generation."
+ },
+ {
+  "id": 16063,
+  "en": "Error Classification"
+ },
+ {
+  "id": 16064,
+  "en": "Error code"
+ },
+ {
+  "id": 16065,
+  "en": "Even with this model sweet spot, not every step in a multi-step task needs the same level of reasoning intelligence. Alongside Neon,"
+ },
+ {
+  "id": 16066,
+  "en": "Every MCP App comes from a"
+ },
+ {
+  "id": 16067,
+  "en": "Executor Model"
+ },
+ {
+  "id": 16068,
+  "en": "Existing expanded directory path or"
+ },
+ {
+  "id": 16069,
+  "en": "Explores the codebase, clarifies requirements, and drafts a reviewable implementation plan before any edits."
+ },
+ {
+  "id": 16070,
+  "en": "Explores the codebase, writes the plan, and reviews progress"
+ },
+ {
+  "id": 16071,
+  "en": "External File Reverts: Fixed inline diff reviews staying active and causing save conflicts after reverting files externally."
+ },
+ {
+  "id": 16072,
+  "en": "Extra fields"
+ },
+ {
+  "id": 16073,
+  "en": "Falls back to"
+ },
+ {
+  "id": 16074,
+  "en": "File viewer"
+ },
+ {
+  "id": 16075,
+  "en": "Find the right slash command in the Google Antigravity App and the Antigravity CLI, grouped by what you want to do: plan, delegate work, get help, manage sessions, customize the agent, configure the CLI, and check your account."
+ },
+ {
+  "id": 16076,
+  "en": "Finds and reopens a past conversation."
+ },
+ {
+  "id": 16077,
+  "en": "Fixed Auto mode asking for approval to read files outside the workspace even when"
+ },
+ {
+  "id": 16078,
+  "en": "Fixed OSC 7501 terminal status showing the session as done while the agent was paused waiting for background subagents or tasks to finish; the terminal's tab or window now shows it as working until that work ends, and daemon tasks such as dev servers don't count."
+ },
+ {
+  "id": 16079,
+  "en": "Fixed Remote Control,"
+ },
+ {
+  "id": 16080,
+  "en": "Fixed a rare race that could leave a new conversation unusable, with every message failing with"
+ },
+ {
+  "id": 16081,
+  "en": "Fixed agent turns stopping with an error after a brief connection problem, such as a connection the server reset, a model response that broke off partway through, or the network not being ready yet right after your computer wakes from sleep; the CLI now retries these requests automatically."
+ },
+ {
+  "id": 16082,
+  "en": "Fixed an issue where Settings > General could show an empty Advanced Settings toggle when no nested options were visible."
+ },
+ {
+  "id": 16083,
+  "en": "Fixed an issue where Trello and Zoho Books plugin icons appeared tiny or low-contrast in dark themes."
+ },
+ {
+  "id": 16084,
+  "en": "Fixed an issue where a fade gradient in the title bar painted over the overview button even when the side panel was closed."
+ },
+ {
+  "id": 16085,
+  "en": "Fixed an issue where a failed step update or subagent wakeup could cause the turn step checklist to flash or disappear."
+ },
+ {
+  "id": 16086,
+  "en": "Fixed an issue where a transient background status poll error could clear your loaded account state and display No Model Selected."
+ },
+ {
+  "id": 16087,
+  "en": "Fixed an issue where canceled agent responses kept animating indefinitely and retried stream errors could show discarded partial text."
+ },
+ {
+  "id": 16088,
+  "en": "Fixed an issue where closing Antigravity on Windows while an update was staged could corrupt the installation, and ensured background processes shut down before installing updates."
+ },
+ {
+  "id": 16089,
+  "en": "Fixed an issue where desktop Antigravity sessions missing a required authentication scope were not signed out when idle so you could sign back in with the required permissions."
+ },
+ {
+  "id": 16090,
+  "en": "Fixed an issue where exiting an IME composition without a standard end event could cause follow-up keystrokes in the message box to be ignored."
+ },
+ {
+  "id": 16091,
+  "en": "Fixed an issue where loading older messages in long conversations showed no loading indicator or error feedback."
+ },
+ {
+  "id": 16092,
+  "en": "Fixed an issue where maximizing, restoring, or entering full screen on Linux could leave window content sized incorrectly and cut off the bottom of the sidebar."
+ },
+ {
+  "id": 16093,
+  "en": "Fixed an issue where network paths in project customization files on Windows could be probed instead of rejected immediately."
+ },
+ {
+  "id": 16094,
+  "en": "Fixed an issue where newly opened file and artifact tabs showed their inner sidebar expanded by default."
+ },
+ {
+  "id": 16095,
+  "en": "Fixed an issue where number or arrow keys could select disabled options in permission and question prompts."
+ },
+ {
+  "id": 16096,
+  "en": "Fixed an issue where opening multiple editor windows on shared release channels could cause unintended backend binary downgrades."
+ },
+ {
+  "id": 16097,
+  "en": "Fixed an issue where overflowing tabs in the side panel on macOS could make the window title bar undraggable."
+ },
+ {
+  "id": 16098,
+  "en": "Fixed an issue where plugins whose manifest file started with a UTF-8 byte order mark installed without error but failed to load."
+ },
+ {
+  "id": 16099,
+  "en": "Fixed an issue where scrolling up past the top of a long agent response could bounce the view back down."
+ },
+ {
+  "id": 16100,
+  "en": "Fixed an issue where selecting a quote chip did not scroll to the quoted message in longer paginated conversations."
+ },
+ {
+  "id": 16101,
+  "en": "Fixed an issue where skills without a name field in their frontmatter could collide with each other instead of taking their folder name."
+ },
+ {
+  "id": 16102,
+  "en": "Fixed an issue where stopping voice dictation immediately after starting it could leave the microphone active."
+ },
+ {
+  "id": 16103,
+  "en": "Fixed an issue where streamed Chinese, Japanese, and other spaceless-script text appeared in abrupt chunks instead of fading in word by word."
+ },
+ {
+  "id": 16104,
+  "en": "Fixed an issue where the Learn more link in the Google Cloud project picker pointed to a broken page."
+ },
+ {
+  "id": 16105,
+  "en": "Fixed an issue where the focus outline around the search bar in Settings > Shortcuts was cut off on the sides."
+ },
+ {
+  "id": 16106,
+  "en": "Fixed an issue where transient recovery timeouts could wipe local metadata and trigger unnecessary binary re-downloads."
+ },
+ {
+  "id": 16107,
+  "en": "Fixed an issue where window minimize, maximize, and close icons on Windows and Linux rendered brighter than adjacent header icons."
+ },
+ {
+  "id": 16108,
+  "en": "Fixed background recovery loops attempting doomed restarts during Windows desktop logoff or system shutdown."
+ },
+ {
+  "id": 16109,
+  "en": "Fixed bold text next to Chinese, Japanese, or Korean text showing its"
+ },
+ {
+  "id": 16110,
+  "en": "Fixed clicking a quote in one of your messages in the Remote Control browser view doing nothing when the quoted passage was too far back in a long conversation to have loaded yet; the view now loads that part of the conversation and scrolls to the passage."
+ },
+ {
+  "id": 16111,
+  "en": "Fixed copying a long prompt with the mouse in the"
+ },
+ {
+  "id": 16112,
+  "en": "Fixed files larger than a few megabytes, such as photos and videos, failing to upload when you attach them in the Remote Control browser view; attachments up to 20 MB now upload."
+ },
+ {
+  "id": 16113,
+  "en": "Fixed installing the CLI printing routine progress messages as lines starting with"
+ },
+ {
+  "id": 16114,
+  "en": "Fixed long, high-effort model responses being canceled and restarted from scratch when the model went more than 5 minutes without sending anything while it was still thinking; the CLI now waits up to 10 minutes before it treats a silent response as stalled."
+ },
+ {
+  "id": 16115,
+  "en": "Fixed plugins running while your organization turns them off with"
+ },
+ {
+  "id": 16116,
+  "en": "Fixed plugins whose"
+ },
+ {
+  "id": 16117,
+  "en": "Fixed scrolling up through a long agent turn in the Remote Control browser view, where the view could jump back down instead of reaching your prompt."
+ },
+ {
+  "id": 16118,
+  "en": "Fixed signing in to a plugin right after installing it from"
+ },
+ {
+  "id": 16119,
+  "en": "Fixed skills whose"
+ },
+ {
+  "id": 16120,
+  "en": "Fixed task completion notifications on Windows focusing the incorrect window across multi-window workspaces."
+ },
+ {
+  "id": 16121,
+  "en": "Fixed the Remote Control browser view crashing on a conversation that contains"
+ },
+ {
+  "id": 16122,
+  "en": "Fixed the agent writing LF line endings when it appends to a file that uses CRLF line endings, as is common on Windows, which left the file with mixed line endings and made later multi-line edits to it fail with"
+ },
+ {
+  "id": 16123,
+  "en": "Fixed the model selector in the Remote Control browser view switching to"
+ },
+ {
+  "id": 16124,
+  "en": "Fixed the permission prompt in the Remote Control browser view letting the number or arrow keys select and submit an unavailable \"always allow\" option when one of your ask rules or a hook requires you to confirm each time; the keyboard now skips those options, as clicking already did."
+ },
+ {
+  "id": 16125,
+  "en": "Fixed the status line showing a red"
+ },
+ {
+  "id": 16126,
+  "en": "Fixed turns failing with"
+ },
+ {
+  "id": 16127,
+  "en": "Fixed typing in the Remote Control browser view: with Chrome on Android,"
+ },
+ {
+  "id": 16128,
+  "en": "Follow these steps to open a remote host:"
+ },
+ {
+  "id": 16129,
+  "en": "Follow-Up Message Delivery: Fixed follow-up messages in new workspace conversations queuing instead of sending immediately."
+ },
+ {
+  "id": 16130,
+  "en": "For every CLI command, including utilities such as"
+ },
+ {
+  "id": 16131,
+  "en": "For the full protocol specification, iframe bridge lifecycle, theming tokens, and SDK reference, see the"
+ },
+ {
+  "id": 16132,
+  "en": "Frees up context on your schedule"
+ },
+ {
+  "id": 16133,
+  "en": "Frontier-level coding and agentic performance:"
+ },
+ {
+  "id": 16134,
+  "en": "Full page"
+ },
+ {
+  "id": 16135,
+  "en": "Gemini 4 Hydrogen brings cutting-edge intelligence for everyday coding and agentic workflows. When you want frontier planning paired with speed without managing model switches, Orchestrator puts both Gemini 4 Carbon and Gemini 4 Hydrogen behind one prompt. Starting today, Gemini 4 Hydrogen is rolling out across paid Google AI Pro and Ultra subscribers. Orchestrator is available in the model selector for Google AI Ultra and Google AI Pro subscribers, letting you pair Gemini 4 Hydrogen execution with frontier planning models. Enterprises can access both in"
+ },
+ {
+  "id": 16136,
+  "en": "Gemini 4 Neon and Orchestrator (Neon) are now available for eligible paid consumer plans, and Gemini 4 Neon is available with Gemini API keys and Application Default Credentials. Enterprise and Application Default Credentials accounts also now support the Orchestrator."
+ },
+ {
+  "id": 16137,
+  "en": "Gemini 4 Neon and Orchestrator now in Google Antigravity"
+ },
+ {
+  "id": 16138,
+  "en": "Gemini 4 Neon brings frontier-level intelligence and speed to demanding daily coding and agentic workflows. When you want Neon’s planning paired with Hydrogen’s speed without managing model switches, Orchestrator puts both models behind one prompt. Starting today, Gemini 4 Neon is rolling out across paid"
+ },
+ {
+  "id": 16139,
+  "en": "Gemini 4 Neon in Google Antigravity"
+ },
+ {
+  "id": 16140,
+  "en": "Gemini 4 Neon in Google Antigravity - Blog"
+ },
+ {
+  "id": 16141,
+  "en": "Gemini 4 Neon in Google Antigravity | Google Antigravity Blog"
+ },
+ {
+  "id": 16142,
+  "en": "Gemini 4 Neon is now available on Google AI Ultra, Google AI Pro, and Gemini Enterprise, and it's the default model if you haven't chosen one, with four thinking levels and Orchestrator (Neon) for planning with Gemini 4 Neon and implementing with Gemini 4 Hydrogen."
+ },
+ {
+  "id": 16143,
+  "en": "Gemini 4 Neon, Gemini 4 Carbon, or Gemini 4 Argon"
+ },
+ {
+  "id": 16144,
+  "en": "Gemini 4 Neon, MCP Apps, and more"
+ },
+ {
+  "id": 16145,
+  "en": "Gemini 4 Neon:"
+ },
+ {
+  "id": 16146,
+  "en": "Generative UI ("
+ },
+ {
+  "id": 16147,
+  "en": "Generative UI command (/generative_ui) Antigravity App Commands"
+ },
+ {
+  "id": 16148,
+  "en": "Get help"
+ },
+ {
+  "id": 16149,
+  "en": "Give the agent more autonomy, deeper reasoning, more agents, a browser, or a\nschedule."
+ },
+ {
+  "id": 16150,
+  "en": "Goal command (/goal) Antigravity App Commands"
+ },
+ {
+  "id": 16151,
+  "en": "Google-IO---Square.png"
+ },
+ {
+  "id": 16152,
+  "en": "Google-managed environment"
+ },
+ {
+  "id": 16153,
+  "en": "Grill me command (/grill-me) Antigravity App Commands"
+ },
+ {
+  "id": 16154,
+  "en": "HTML and file size"
+ },
+ {
+  "id": 16155,
+  "en": "HTML documents and"
+ },
+ {
+  "id": 16156,
+  "en": "HTML resource ("
+ },
+ {
+  "id": 16157,
+  "en": "HTML resource on the same server so the Antigravity App renders an interactive view inline in chat, in the side panel, full-page from the left sidebar, or as a custom file viewer. Non-UI surfaces such as the Antigravity CLI run the same tools using their plain-text"
+ },
+ {
+  "id": 16158,
+  "en": "HTML resources ("
+ },
+ {
+  "id": 16159,
+  "en": "Hands UI testing, screenshots, and web checks to a browser subagent, in the App’s built-in browser or in Chrome."
+ },
+ {
+  "id": 16160,
+  "en": "Hardware backend override for audio processing."
+ },
+ {
+  "id": 16161,
+  "en": "Hardware backend override for vision processing. When"
+ },
+ {
+  "id": 16162,
+  "en": "Hardware backend used for model inference."
+ },
+ {
+  "id": 16163,
+  "en": "Hidden background frames"
+ },
+ {
+  "id": 16164,
+  "en": "Hide from this list"
+ },
+ {
+  "id": 16165,
+  "en": "Host behavior"
+ },
+ {
+  "id": 16166,
+  "en": "Host isn’t 64-bit Linux ("
+ },
+ {
+  "id": 16167,
+  "en": "Host setup"
+ },
+ {
+  "id": 16168,
+  "en": "How it opens and behaves"
+ },
+ {
+  "id": 16169,
+  "en": "If a background connection fails, click"
+ },
+ {
+  "id": 16170,
+  "en": "If the executor runs\ninto friction, such as a verification step that fails twice, an interface that\nbehaves differently than expected, or a design choice the plan didn’t settle,\nit hands control back to the planner, which inspects the conversation state,\nrepairs the plan, and hands execution back to the executor."
+ },
+ {
+  "id": 16171,
+  "en": "Implementation plans"
+ },
+ {
+  "id": 16172,
+  "en": "Improved Auto mode's review of commands that would leave the terminal sandbox so it decides faster, times out less often, and asks you to approve safe commands less often: when the review runs on Gemini 4 Hydrogen, it now uses medium instead of high thinking."
+ },
+ {
+  "id": 16173,
+  "en": "Improved Git status refresh speed in large repositories by reusing recent status checks and limiting diffs to changed files."
+ },
+ {
+  "id": 16174,
+  "en": "Improved Markdown headings in agent responses and artifacts, which now show only their text, set apart by bold, italic, or underline, instead of starting with"
+ },
+ {
+  "id": 16175,
+  "en": "Improved click-to-expand in the"
+ },
+ {
+  "id": 16176,
+  "en": "Improved memory use in long sessions: the CLI now keeps only recently used conversation steps in memory and reloads older ones from disk when it needs them, instead of holding every step for as long as the conversation is open, and it no longer loads every earlier subagent's full history at the start of each turn, which could take several GiB in sessions that ran many subagents."
+ },
+ {
+  "id": 16177,
+  "en": "Improved rate-limit handling: when the model API asks the CLI to wait before retrying, the CLI now waits and retries for delays of up to 4 minutes instead of stopping the turn when the delay is longer than 30 seconds, so per-minute rate and capacity limits no longer end your turn, while spend-cap, prepaid-balance, and weekly quota errors now stop the turn right away."
+ },
+ {
+  "id": 16178,
+  "en": "Improved scrolling back through a long conversation in the Remote Control browser view:"
+ },
+ {
+  "id": 16179,
+  "en": "Improved switching to a conversation that's already open in long sessions:"
+ },
+ {
+  "id": 16180,
+  "en": "Improved the side panel in the Remote Control browser view: files and reviews open in tabs that come back when you reload the page, and a new Overview Panel, opened from the title bar or with"
+ },
+ {
+  "id": 16181,
+  "en": "Improved undo in Vim mode to work like Vim:"
+ },
+ {
+  "id": 16182,
+  "en": "In Gemini Enterprise, Orchestrator only runs Gemini 4 Carbon (High) as the planner paired with Gemini 4 Hydrogen (High) as the executor (requires both models to be available); custom planner and executor selection (such as Gemini 4 Neon, Gemini 4 Argon, or Claude models) is available on Google AI Pro and Google AI Ultra only."
+ },
+ {
+  "id": 16183,
+  "en": "In Gemini Enterprise, Orchestrator only runs Gemini 4 Carbon (planner) paired with Gemini 4 Hydrogen (executor); custom planner and executor selection is available on Google AI Pro and Google AI Ultra only."
+ },
+ {
+  "id": 16184,
+  "en": "In-IDE Feedback Reporting: Added direct issue reporting and retry actions to error views across chat, settings, and artifact panels."
+ },
+ {
+  "id": 16185,
+  "en": "In-IDE issue reporting and retry actions, improved mid-session crash recovery, and sign-in flow reliability improvements"
+ },
+ {
+  "id": 16186,
+  "en": "Increased the default backend startup readiness timeout from 30 to 60 seconds to improve startup reliability on Windows."
+ },
+ {
+  "id": 16187,
+  "en": "Inline Diff Review: Fixed an issue where rejecting suggested code changes in the editor could fail."
+ },
+ {
+  "id": 16188,
+  "en": "Inline card height"
+ },
+ {
+  "id": 16189,
+  "en": "Inline in chat"
+ },
+ {
+  "id": 16190,
+  "en": "Inspect current token usage by category (CLI)"
+ },
+ {
+  "id": 16191,
+  "en": "Inspect updated usage"
+ },
+ {
+  "id": 16192,
+  "en": "Install and sign in to the App or CLI"
+ },
+ {
+  "id": 16193,
+  "en": "Install in"
+ },
+ {
+  "id": 16194,
+  "en": "Instead of manually switching models mid-task, Orchestrator uses Neon for upfront planning, architecture, and complex reasoning while handing off routine code edits, package updates, and test runs to Hydrogen. If Hydrogen hits friction, it hands back to Neon to inspect state, repair the plan, and resume execution. You get Neon’s judgment where it matters and Hydrogen’s speed and token efficiency everywhere else, stretching your quota further on every run."
+ },
+ {
+  "id": 16195,
+  "en": "Integration Sign-In Links: Fixed authentication links for extensions and MCP servers failing to open in the system browser."
+ },
+ {
+  "id": 16196,
+  "en": "Interviews you one question at a time, with a recommended answer for each, before the agent starts work."
+ },
+ {
+  "id": 16197,
+  "en": "Introduces a keybinding scheme selector in"
+ },
+ {
+  "id": 16198,
+  "en": "Introduces in-IDE issue reporting and recovery actions on error panels alongside reliability fixes for browser authentication and session stability."
+ },
+ {
+  "id": 16199,
+  "en": "Introduces microphone-based voice dictation in the chat interface and improves inline diff review reliability across editor sessions."
+ },
+ {
+  "id": 16200,
+  "en": "Invalid host format or unbracketed IPv6 port. Use"
+ },
+ {
+  "id": 16201,
+  "en": "Isolated iframe with no persistent browser storage. Allowlist bare origins only in resource"
+ },
+ {
+  "id": 16202,
+  "en": "Isolation and CSP"
+ },
+ {
+  "id": 16203,
+  "en": "Iterating on local plugins"
+ },
+ {
+  "id": 16204,
+  "en": "Keep running and reattach when back online."
+ },
+ {
+  "id": 16205,
+  "en": "Keep running on"
+ },
+ {
+  "id": 16206,
+  "en": "Keep running unless restarted for an update."
+ },
+ {
+  "id": 16207,
+  "en": "Keep these details in mind:"
+ },
+ {
+  "id": 16208,
+  "en": "Keep working on the same task with a smaller context window"
+ },
+ {
+  "id": 16209,
+  "en": "Keeps working, without pausing for confirmation, until the goal is verified complete."
+ },
+ {
+  "id": 16210,
+  "en": "Keybinding Scheme Selector: Added a"
+ },
+ {
+  "id": 16211,
+  "en": "Keybinding scheme selector, standardized shortcuts, voice dictation, file attachments, and inline diff fixes"
+ },
+ {
+  "id": 16212,
+  "en": "Leaner tokens and four thinking levels (Low to Extra High):"
+ },
+ {
+  "id": 16213,
+  "en": "Learn command (/learn) Antigravity App Commands"
+ },
+ {
+  "id": 16214,
+  "en": "Learn more about MCP Apps"
+ },
+ {
+  "id": 16215,
+  "en": "Learn more about connecting over SSH"
+ },
+ {
+  "id": 16216,
+  "en": "Like any other model, Orchestrator stays selected for the rest of the\nconversation until you choose a different model. Custom orchestrator and\nexecutor model selection in the App applies to local conversations."
+ },
+ {
+  "id": 16217,
+  "en": "Links and built-in browser"
+ },
+ {
+  "id": 16218,
+  "en": "Linux\n(such as Alpine) aren’t supported."
+ },
+ {
+  "id": 16219,
+  "en": "LiteRT Multi-Turn Prefix Caching"
+ },
+ {
+  "id": 16220,
+  "en": "LiteRT Thought Channel Streaming"
+ },
+ {
+  "id": 16221,
+  "en": "LiteRT-LM persists compiled model graphs next to"
+ },
+ {
+  "id": 16222,
+  "en": "Live progress and cancel"
+ },
+ {
+  "id": 16223,
+  "en": "Live status"
+ },
+ {
+  "id": 16224,
+  "en": "Load the built-in MCP Apps development guide into the agent’s context before you ask it to build, theme, package, or debug an interactive"
+ },
+ {
+  "id": 16225,
+  "en": "Loads the MCP Apps development guide so the agent can build, theme, package, or debug interactive MCP App plugins."
+ },
+ {
+  "id": 16226,
+  "en": "Local computer"
+ },
+ {
+  "id": 16227,
+  "en": "Local file actions"
+ },
+ {
+  "id": 16228,
+  "en": "Local loopback port for the managed LiteRT server ("
+ },
+ {
+  "id": 16229,
+  "en": "MCP App"
+ },
+ {
+  "id": 16230,
+  "en": "MCP App views render in the"
+ },
+ {
+  "id": 16231,
+  "en": "MCP App views."
+ },
+ {
+  "id": 16232,
+  "en": "MCP Apps"
+ },
+ {
+  "id": 16233,
+  "en": "MCP Apps Antigravity App Features"
+ },
+ {
+  "id": 16234,
+  "en": "MCP Apps development command (/mcp-app-development)"
+ },
+ {
+  "id": 16235,
+  "en": "MCP Apps development command (/mcp-app-development) Antigravity App Commands"
+ },
+ {
+  "id": 16236,
+  "en": "MCP Apps development command (/mcp-app-development) | Google Antigravity Docs"
+ },
+ {
+  "id": 16237,
+  "en": "MCP Apps guide"
+ },
+ {
+  "id": 16238,
+  "en": "MCP Apps in the Antigravity App: inspect an inline deployment card in chat, open the side panel release board to promote a canary rollout, switch to the full-page view from Plugins in the sidebar, and edit a custom file type in a file viewer tab."
+ },
+ {
+  "id": 16239,
+  "en": "MCP Apps overview"
+ },
+ {
+  "id": 16240,
+  "en": "MCP Apps specification"
+ },
+ {
+  "id": 16241,
+  "en": "MCP Apps | Google Antigravity Docs"
+ },
+ {
+  "id": 16242,
+  "en": "Makes no workspace changes"
+ },
+ {
+  "id": 16243,
+  "en": "Manages the agent’s permission rules in an interactive panel."
+ },
+ {
+  "id": 16244,
+  "en": "Manages your plugins and browses the Marketplace."
+ },
+ {
+  "id": 16245,
+  "en": "Mention Menu Positioning: Fixed"
+ },
+ {
+  "id": 16246,
+  "en": "Migrate to Antigravity"
+ },
+ {
+  "id": 16247,
+  "en": "Missing or changed entry in"
+ },
+ {
+  "id": 16248,
+  "en": "Model quotas (/usage) - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 16249,
+  "en": "Most coding and knowledge work sits right in the middle: complex enough to need frontier-level reasoning, yet frequent enough to demand speed and efficiency on every turn. Gemini 4 Neon is engineered for real-world AI coding and agent harnesses, handling repo-level edits, debugging, refactoring, secure code generation, grounded enterprise analysis, and STEM reasoning with reliable multi-step instruction following and our lowest fabrication rate yet in internal Google Antigravity testing."
+ },
+ {
+  "id": 16250,
+  "en": "Narrow Sidebar Layout: Fixed header controls, greeting text, and the chat input clipping in narrow sidebars."
+ },
+ {
+  "id": 16251,
+  "en": "Neon ranks #3 overall with a score of 61 on the"
+ },
+ {
+  "id": 16252,
+  "en": "New\nworktree mode"
+ },
+ {
+  "id": 16253,
+  "en": "No notification"
+ },
+ {
+  "id": 16254,
+  "en": "None (attach repos or files)"
+ },
+ {
+  "id": 16255,
+  "en": "None (automatic over OpenSSH)"
+ },
+ {
+  "id": 16256,
+  "en": "Notifications now skip the banner and sound when you are already viewing the conversation that finished or asked for input."
+ },
+ {
+  "id": 16257,
+  "en": "Nov 18, 2026"
+ },
+ {
+  "id": 16258,
+  "en": "November 18, 2026"
+ },
+ {
+  "id": 16259,
+  "en": "November 19, 2026"
+ },
+ {
+  "id": 16260,
+  "en": "November 20, 2026"
+ },
+ {
+  "id": 16261,
+  "en": "Offline Sign-In Persistence: Fixed an issue where transient offline startups could sign out saved sessions."
+ },
+ {
+  "id": 16262,
+  "en": "Offloads routine steps to a faster executor. Same quality, fewer tokens used."
+ },
+ {
+  "id": 16263,
+  "en": "On longer tasks, and whenever you\nsend a message while the executor is working, the executor reports its\nprogress to the planner, which checks what was done against the plan and then\nwraps up the completed task, continues the remaining steps, or updates the\nplan."
+ },
+ {
+  "id": 16264,
+  "en": "On-Device Vision Support ("
+ },
+ {
+  "id": 16265,
+  "en": "On-device vision requires"
+ },
+ {
+  "id": 16266,
+  "en": "Once the plan is ready, the executor\n(such as"
+ },
+ {
+  "id": 16267,
+  "en": "Only a leading"
+ },
+ {
+  "id": 16268,
+  "en": "Open a file in the side panel"
+ },
+ {
+  "id": 16269,
+  "en": "Open a remote 64-bit Linux machine in a dedicated"
+ },
+ {
+  "id": 16270,
+  "en": "Open in side pane"
+ },
+ {
+  "id": 16271,
+  "en": "Open the SSH dialog:"
+ },
+ {
+  "id": 16272,
+  "en": "Opens beside the conversation when the agent finishes calling the tool, from"
+ },
+ {
+  "id": 16273,
+  "en": "Opens full-width from"
+ },
+ {
+  "id": 16274,
+  "en": "Opens full-width outside any conversation from"
+ },
+ {
+  "id": 16275,
+  "en": "Opens the Antigravity CLI release notes in your terminal."
+ },
+ {
+  "id": 16276,
+  "en": "Opens the Context Usage grid, token breakdown, and checkpoint count without modifying history."
+ },
+ {
+  "id": 16277,
+  "en": "Orchestrator Model"
+ },
+ {
+  "id": 16278,
+  "en": "Orchestrator Settings"
+ },
+ {
+  "id": 16279,
+  "en": "Orchestrator Settings under Settings > Models in the Antigravity App, showing default Orchestrator Model and Executor Model selectors."
+ },
+ {
+  "id": 16280,
+  "en": "Overrides the default context compaction threshold derived from the 64k LiteRT KV-cache."
+ },
+ {
+  "id": 16281,
+  "en": "Overrides the default on-disk compilation cache location (when"
+ },
+ {
+  "id": 16282,
+  "en": "Package your server inside a"
+ },
+ {
+  "id": 16283,
+  "en": "Pair Neon and Hydrogen with Orchestrator"
+ },
+ {
+  "id": 16284,
+  "en": "Path Traversal Normalization"
+ },
+ {
+  "id": 16285,
+  "en": "Path to the local"
+ },
+ {
+  "id": 16286,
+  "en": "Permissions command (/permissions) - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 16287,
+  "en": "Persisted tool result"
+ },
+ {
+  "id": 16288,
+  "en": "Persistent agents"
+ },
+ {
+  "id": 16289,
+  "en": "Plan (/plan) Antigravity App Commands"
+ },
+ {
+  "id": 16290,
+  "en": "Plans and billing"
+ },
+ {
+  "id": 16291,
+  "en": "Plugin packaging and debugging"
+ },
+ {
+  "id": 16292,
+  "en": "Plugins and MCP servers can attach interactive HTML views to MCP tools using the open MCP Apps extension (SEP-1865). Views render inline in chat, in the side panel beside your conversation, full-page from the left sidebar, or as custom file viewers and editors for specific file extensions, while running inside an isolated iframe with a strict Content Security Policy."
+ },
+ {
+  "id": 16293,
+  "en": "Port forwarding disabled. Set"
+ },
+ {
+  "id": 16294,
+  "en": "Prefix caching"
+ },
+ {
+  "id": 16295,
+  "en": "Preserves working state"
+ },
+ {
+  "id": 16296,
+  "en": "Projects and worktrees"
+ },
+ {
+  "id": 16297,
+  "en": "Proxy Certificate Fallback: Added fallback support for standard Node.js trusted certificate environment variables during extension sign-in and proxy connections."
+ },
+ {
+  "id": 16298,
+  "en": "Question Input Drafts: Fixed custom text entered in single-select prompts clearing when switching between options."
+ },
+ {
+  "id": 16299,
+  "en": "Reach out to your cloud administrator for your GCP Project ID and Region:"
+ },
+ {
+  "id": 16300,
+  "en": "Reconnecting to"
+ },
+ {
+  "id": 16301,
+  "en": "Reliable Subprocess and Transport Cleanup on Cancellation"
+ },
+ {
+  "id": 16302,
+  "en": "Remote Control split view, Gemini 4 Neon API key support, and faster conversation forking."
+ },
+ {
+  "id": 16303,
+  "en": "Remote OS"
+ },
+ {
+  "id": 16304,
+  "en": "Remote SSH OAuth"
+ },
+ {
+  "id": 16305,
+  "en": "Remote agent accept-edits mode, Orchestrator for Enterprise/ADC, and Remote Control updates"
+ },
+ {
+  "id": 16306,
+  "en": "Remote execution"
+ },
+ {
+  "id": 16307,
+  "en": "Remote server and agents"
+ },
+ {
+  "id": 16308,
+  "en": "Remote server failed to start or exited. Check"
+ },
+ {
+  "id": 16309,
+  "en": "Remove from Recent"
+ },
+ {
+  "id": 16310,
+  "en": "Reopens open SSH windows and reconnects; prompts"
+ },
+ {
+  "id": 16311,
+  "en": "Replaces the built-in viewer for files matching a claimed extension. Uses the plugin’s"
+ },
+ {
+  "id": 16312,
+  "en": "Replaces the collapsed MCP tool step card directly in the conversation stream. Auto-resizes up to"
+ },
+ {
+  "id": 16313,
+  "en": "Restart or update App"
+ },
+ {
+  "id": 16314,
+  "en": "Resume command (/resume) - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 16315,
+  "en": "Retries automatically ("
+ },
+ {
+  "id": 16316,
+  "en": "Reveal in Finder"
+ },
+ {
+  "id": 16317,
+  "en": "Review agent work"
+ },
+ {
+  "id": 16318,
+  "en": "Review and manage sessions"
+ },
+ {
+  "id": 16319,
+  "en": "Review changes in the editor - IDE Extensions"
+ },
+ {
+  "id": 16320,
+  "en": "Review changes in the editor - IDE Extensions IDE Extensions Features"
+ },
+ {
+  "id": 16321,
+  "en": "Rolls the conversation back to an earlier message instead of keeping failed attempts in context."
+ },
+ {
+  "id": 16322,
+  "en": "Run /compact"
+ },
+ {
+  "id": 16323,
+  "en": "Run /mcp-app-development"
+ },
+ {
+  "id": 16324,
+  "en": "Run Antigravity as your daily driver across every surface with our highest quotas and flagship Gemini 4 Neon and Gemini 4 Carbon models."
+ },
+ {
+  "id": 16325,
+  "en": "Run and build interactive MCP Apps in the Google Antigravity App inline in chat, in the side panel, full-page from the left sidebar, or as custom file viewers."
+ },
+ {
+  "id": 16326,
+  "en": "Runs multi-agent deep reasoning on hard bugs, race conditions, and algorithms. Paid plans only."
+ },
+ {
+  "id": 16327,
+  "en": "SSH\nConfig"
+ },
+ {
+  "id": 16328,
+  "en": "SSH Config"
+ },
+ {
+  "id": 16329,
+  "en": "SSH Host"
+ },
+ {
+  "id": 16330,
+  "en": "SSH Host…"
+ },
+ {
+  "id": 16331,
+  "en": "SSH authentication failed. Test"
+ },
+ {
+  "id": 16332,
+  "en": "SSH port forwarding"
+ },
+ {
+  "id": 16333,
+  "en": "SSH window"
+ },
+ {
+  "id": 16334,
+  "en": "Schedule command (/schedule) Antigravity App Commands"
+ },
+ {
+  "id": 16335,
+  "en": "Scoped strictly to the view’s owning MCP server; in-flight calls abort on close."
+ },
+ {
+  "id": 16336,
+  "en": "Screen Reader Accessibility: Fixed UI freezes on Markdown dividers and restored native link announcements for inline entities."
+ },
+ {
+  "id": 16337,
+  "en": "Screenshots in subagent steps and optional session recordings (MP4 in Antigravity CLI"
+ },
+ {
+  "id": 16338,
+  "en": "Searches the code in your workspace without leaving the session."
+ },
+ {
+  "id": 16339,
+  "en": "Searches, edits files, runs builds and tests"
+ },
+ {
+  "id": 16340,
+  "en": "Section titled “Account and updates”"
+ }
+]

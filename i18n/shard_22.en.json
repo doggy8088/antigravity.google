@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "new_07_0000",
+  "en": "The All Changes view of /diff listing one changed file, file1.txt, with one added line"
+ },
+ {
+  "id": "new_07_0001",
+  "en": "The Antigravity"
+ },
+ {
+  "id": "new_07_0002",
+  "en": "The Antigravity &amp; Google Research Team"
+ },
+ {
+  "id": "new_07_0003",
+  "en": "The Antigravity App and the Antigravity CLI run the same agent, so most features work on both. This page starts with the features they share, and then covers the features that are specific to the"
+ },
+ {
+  "id": "new_07_0004",
+  "en": "The Antigravity App provides a Git-native"
+ },
+ {
+  "id": "new_07_0005",
+  "en": "The Antigravity App refreshes the customization lists in"
+ },
+ {
+  "id": "new_07_0006",
+  "en": "The Antigravity App with a conversation on the left, where the agent answers with a localhost link to a Bookmarks web app, and the built-in browser in the side panel on the right showing that app"
+ },
+ {
+  "id": "new_07_0007",
+  "en": "The Antigravity CLI prompt box with @ typed, showing a suggestions list: a research subagent marked done, followed by the src and test directories and the README.md and src/db.js files, each with the start of its full path"
+ },
+ {
+  "id": "new_07_0008",
+  "en": "The Bottleneck: Sparse Message Passing on Dense Accelerators"
+ },
+ {
+  "id": "new_07_0009",
+  "en": "The Bottleneck: The Distributed Graph Tax"
+ },
+ {
+  "id": "new_07_0010",
+  "en": "The CLI allocates a new unique session ID and copies the conversation history and context up to that point while keeping the existing workspace."
+ },
+ {
+  "id": "new_07_0011",
+  "en": "The CLI ignores"
+ },
+ {
+  "id": "new_07_0012",
+  "en": "The CLI ignores keys it doesn’t recognize, such as"
+ },
+ {
+  "id": "new_07_0013",
+  "en": "The CLI running in auto mode showing the auto status bar indicator and prompt placeholder"
+ },
+ {
+  "id": "new_07_0014",
+  "en": "The CLI runs your script at most once every 300 ms and stops any run that takes longer than 5 seconds. After 30 failed runs in a row, it stops running the script for the rest of the session and shows"
+ },
+ {
+  "id": "new_07_0015",
+  "en": "The CLI summarizes what changed—for example,"
+ },
+ {
+  "id": "new_07_0016",
+  "en": "The CLI supports the following sandbox and execution flags:"
+ },
+ {
+  "id": "new_07_0017",
+  "en": "The CLI tab of the conversation picker listing five past conversations, each with its step count and when it was last updated. The cursor is on the second conversation, and the keyboard hints show Navigate, Page, Select, Rename (F2), Delete (F4), Switch Tab, and Go back or Clear search."
+ },
+ {
+  "id": "new_07_0018",
+  "en": "The Commands category of the command palette filtered by the word conversation, listing commands such as New Conversation, Open Conversation Picker, and Open Conversation History, each with its keyboard shortcut on the right."
+ },
+ {
+  "id": "new_07_0019",
+  "en": "The Commit Tree view of /diff with the cursor on Working Copy (Uncommitted Changes), above three commits: Third commit (new file), Second commit (hunk modification), and Initial commit"
+ },
+ {
+  "id": "new_07_0020",
+  "en": "The Commit dialog in the Antigravity App, which reads Commit 1 file change to add-get-bookmark, with an unselected Include unstaged changes checkbox, an empty commit message field with the placeholder Describe your changes, or leave empty to auto-generate, and Cancel and Commit buttons"
+ },
+ {
+  "id": "new_07_0021",
+  "en": "The Conversations category of the command palette with the query 401, listing five conversations from the bookmarks-api project. Each result shows the conversation title, a snippet of the matching prompt or agent response with 401 highlighted, and when the conversation was last updated."
+ },
+ {
+  "id": "new_07_0022",
+  "en": "The Conversations palette (Cmd+P on macOS, Ctrl+P on Windows and Linux) now includes a filter and sort menu to sort by Last Updated or Last Prompt and filter by unread, automations, or archived conversations."
+ },
+ {
+  "id": "new_07_0023",
+  "en": "The Discover tab of the CLI plugin manager listing Marketplace plugins with their descriptions, the Install from local directory option at the top, and the details of the selected flutter plugin expanded"
+ },
+ {
+  "id": "new_07_0024",
+  "en": "The Figma MCP server brings Figma into your AI workflow. It gives AI agents the design context they need to generate code from your Figma files, and lets agents write native Figma content back to the canvas."
+ },
+ {
+  "id": "new_07_0025",
+  "en": "The Google Antigravity extension for Eclipse is currently in"
+ },
+ {
+  "id": "new_07_0026",
+  "en": "The Installed tab of the Customizations page in the Antigravity App, showing the Skills &#x26; Rules section with the All filter button, Built In badges on bundled skills, Global badges on personal skills and rules, and the tooltip Included by ~/.gemini/config/skills.json over the Global badge of fix-lint-errors"
+ },
+ {
+  "id": "new_07_0027",
+  "en": "The Marketplace has a new Featured spotlight that highlights plugins such as Firebase, Notion, Linear, and Stripe."
+ },
+ {
+  "id": "new_07_0028",
+  "en": "The Marketplace now includes plugins from partners such as Canva, Figma, Linear, Notion, Stripe, Supabase, and Vercel, on new shelves including Developer Tools, Productivity"
+ },
+ {
+  "id": "new_07_0029",
+  "en": "The Marketplace tab and the pages of plugins from third party developers now show a notice about third party developer tools, with a link to the Google Privacy Policy."
+ },
+ {
+  "id": "new_07_0030",
+  "en": "The Other tab of the conversation picker listing two conversations that were started in the Antigravity App. The selected conversation, Free Plan API Rate Limit, shows the Import this conversation? (y/n) prompt."
+ },
+ {
+  "id": "new_07_0031",
+  "en": "The Per Turn view of /diff showing the turn that added Line 4 to file1.txt, with one changed file, my-project/file1.txt"
+ },
+ {
+  "id": "new_07_0032",
+  "en": "The Plugin Marketplace in Antigravity is rolling out today across the Antigravity App and the Antigravity CLI. To explore the catalog and install your first plugin, open the"
+ },
+ {
+  "id": "new_07_0033",
+  "en": "The Results: Up to 185× Less HBM and 8–15× Faster GNN Passes"
+ },
+ {
+  "id": "new_07_0034",
+  "en": "The Review pane in the Antigravity App with Uncommitted selected. The diff of bookmarks.js, marked Staged with +12 -0, shows a new route in green below a +6 more lines button. The route returns one bookmark by ID, or a 404 not_found error if there&#x27;s no match. The sidebar lists bookmarks.js under Staged Changes and bookmarks.test.js under Changes, each with an M status letter"
+ },
+ {
+  "id": "new_07_0035",
+  "en": "The Settings Error screen for an unrecognized colorScheme value, with options to exit, continue with defaults, or overwrite the file"
+ },
+ {
+  "id": "new_07_0036",
+  "en": "The Settings dialog in the Antigravity App with bookmarks-api selected under Projects, showing the Skills list with fix-lint-errors and write-commit-message badged Global followed by the workspace skills add-endpoint, migrate-schema, and seed-data, and the Rules list with user_global badged Global followed by AGENTS.md, api-conventions.md, api-keys.md, and plain-language.md"
+ },
+ {
+  "id": "new_07_0037",
+  "en": "The TUI renders in one of two visual modes, set by the"
+ },
+ {
+  "id": "new_07_0038",
+  "en": "The Teamwork Sprint: Building FarArray in Hours"
+ },
+ {
+  "id": "new_07_0039",
+  "en": "The Teamwork Sprint: Custom O(N)-Memory Pallas TPU Kernels"
+ },
+ {
+  "id": "new_07_0040",
+  "en": "The Wide conversation width setting is now wider, at 960 pixels, so it makes better use of large screens."
+ },
+ {
+  "id": "new_07_0041",
+  "en": "The absolute path of a persistent, writable data directory created for the plugin outside your workspace. Expanded in"
+ },
+ {
+  "id": "new_07_0042",
+  "en": "The absolute path of the read-only plugin root directory ("
+ },
+ {
+  "id": "new_07_0043",
+  "en": "The agent can also request to run a command outside the sandbox on its own—for example, to retry a command that failed due to sandbox restrictions. On Windows, this includes some package installs and commands that connect to servers running outside the sandbox. How Antigravity CLI handles these requests depends on your mode:"
+ },
+ {
+  "id": "new_07_0044",
+  "en": "The agent explores the codebase."
+ },
+ {
+  "id": "new_07_0045",
+  "en": "The agent interviews you one question at a time, then writes an"
+ },
+ {
+  "id": "new_07_0046",
+  "en": "The agent receives"
+ },
+ {
+  "id": "new_07_0047",
+  "en": "The agent receives the full path of each file or folder that you mention, so it\nknows exactly which one you mean and reads it when it needs to."
+ },
+ {
+  "id": "new_07_0048",
+  "en": "The agent walks down each branch\nof the design, resolving dependencies between decisions one by one."
+ },
+ {
+  "id": "new_07_0049",
+  "en": "The agent's image generation tool now uses Nano Banana 2 to create UI mockups, images for web pages and apps, and system or architecture diagrams."
+ },
+ {
+  "id": "new_07_0050",
+  "en": "The agent’s responses."
+ },
+ {
+  "id": "new_07_0051",
+  "en": "The allowlist is a local text file ("
+ },
+ {
+  "id": "new_07_0052",
+  "en": "The bottom-right status bar shows"
+ },
+ {
+  "id": "new_07_0053",
+  "en": "The browser subagent drives Google Chrome to test and debug web pages:"
+ },
+ {
+  "id": "new_07_0054",
+  "en": "The built-in browser's address bar shows whether your connection to a site is secure, with its certificate details, or a Not secure warning. Its tabs also keep each site's icon as you move between pages."
+ },
+ {
+  "id": "new_07_0055",
+  "en": "The changes from each turn of the conversation."
+ },
+ {
+  "id": "new_07_0056",
+  "en": "The checkmark marks your current global preset."
+ },
+ {
+  "id": "new_07_0057",
+  "en": "The command palette searches your past conversations, project files, projects,\nand app commands. Each of these categories has its own keyboard shortcut:"
+ },
+ {
+  "id": "new_07_0058",
+  "en": "The conversation picker after pressing F2 on the second conversation. Its title is an editable field that now reads Integration test setup, with the text cursor at the end."
+ },
+ {
+  "id": "new_07_0059",
+  "en": "The conversation picker after pressing F4 on the last conversation, API Route Discovery, which shows the Delete? (y/n) confirmation prompt next to its title."
+ },
+ {
+  "id": "new_07_0060",
+  "en": "The conversation picker displays a list of past conversations sorted by recency (newest first). Use the following controls to interact with the list:"
+ },
+ {
+  "id": "new_07_0061",
+  "en": "The conversation that’s open in the current view doesn’t appear in the\nrecent conversations list, but it can appear in search results."
+ },
+ {
+  "id": "new_07_0062",
+  "en": "The conversation title, including a title that you renamed."
+ },
+ {
+  "id": "new_07_0063",
+  "en": "The conversation’s artifacts are also listed under"
+ },
+ {
+  "id": "new_07_0064",
+  "en": "The conversation’s project name and the name of its folder (the first\nfolder, if the project has several)."
+ },
+ {
+  "id": "new_07_0065",
+  "en": "The conversation’s title and ID. The agent reads that conversation’s saved transcript when it needs details."
+ },
+ {
+  "id": "new_07_0066",
+  "en": "The detail view of /diff showing the diff of file1.txt with the cursor on line 4, an added line, and the key hints below it"
+ },
+ {
+  "id": "new_07_0067",
+  "en": "The detail view of /diff with a comment input below line 4 of file1.txt that reads This looks good, but let&#x27;s add a unit test"
+ },
+ {
+  "id": "new_07_0068",
+  "en": "The diff viewer has three views, which you can switch between with"
+ },
+ {
+  "id": "new_07_0069",
+  "en": "The example project uses this"
+ },
+ {
+  "id": "new_07_0070",
+  "en": "The file is normalized at startup."
+ },
+ {
+  "id": "new_07_0071",
+  "en": "The file path and line numbers, not the selected text. The agent reads those lines when it needs to."
+ },
+ {
+  "id": "new_07_0072",
+  "en": "The files the agent modified in this conversation, whether or not they’re committed."
+ },
+ {
+  "id": "new_07_0073",
+  "en": "The first entry loads every skill in"
+ },
+ {
+  "id": "new_07_0074",
+  "en": "The following example lets each tool call on the"
+ },
+ {
+  "id": "new_07_0075",
+  "en": "The following example shows a pending file edit, with the diff and the prompt to accept or reject it:"
+ },
+ {
+  "id": "new_07_0076",
+  "en": "The following example shows the"
+ },
+ {
+  "id": "new_07_0077",
+  "en": "The following keys don’t have a"
+ },
+ {
+  "id": "new_07_0078",
+  "en": "The following table lists the supported permission actions in the previous permission settings, their target formats, and their default behavior:"
+ },
+ {
+  "id": "new_07_0079",
+  "en": "The following table lists the supported permission actions, their target formats, and their default behavior:"
+ },
+ {
+  "id": "new_07_0080",
+  "en": "The interactive settings panel with Agent Mode highlighted and showing the available modes"
+ },
+ {
+  "id": "new_07_0081",
+  "en": "The interview ends when you’re aligned."
+ },
+ {
+  "id": "new_07_0082",
+  "en": "The keyboard hints at the bottom of the picker show the available keys:"
+ },
+ {
+  "id": "new_07_0083",
+  "en": "The main agent can delegate work, such as research, builds, or test runs, to subagents. Each subagent starts with a clean context and runs in its own conversation, in parallel with your main conversation."
+ },
+ {
+  "id": "new_07_0084",
+  "en": "The main agent delegates specialized tasks (such as security reviews or accessibility audits) to bundled subagents automatically. You can also run a plugin’s custom agent directly as your primary session agent via the agent selector in the App,"
+ },
+ {
+  "id": "new_07_0085",
+  "en": "The matching algorithm for each action is as follows:"
+ },
+ {
+  "id": "new_07_0086",
+  "en": "The message box stays available while a question is open, so you can type a\nfollow-up and press"
+ },
+ {
+  "id": "new_07_0087",
+  "en": "The model you chose with"
+ },
+ {
+  "id": "new_07_0088",
+  "en": "The more-actions menu on conversations in the sidebar now includes Pin and Archive alongside their keyboard shortcuts, matching the context menu."
+ },
+ {
+  "id": "new_07_0089",
+  "en": "The new conversation navigator puts a rail at the left edge of each conversation with one dot per turn. Hover over a dot to see that turn's prompt, a preview of the reply, and when it was sent, and select it to jump there. Long conversations are grouped into chapters by date."
+ },
+ {
+  "id": "new_07_0090",
+  "en": "The official JSON schema is hosted at"
+ },
+ {
+  "id": "new_07_0091",
+  "en": "The output that you selected (up to the last 8 KB) and the terminal’s name."
+ },
+ {
+  "id": "new_07_0092",
+  "en": "The pane header shows"
+ },
+ {
+  "id": "new_07_0093",
+  "en": "The pane opens as a"
+ },
+ {
+  "id": "new_07_0094",
+  "en": "The picker changes your global preset, or the project’s preset if the project overrides it. To remove a project override, choose"
+ },
+ {
+  "id": "new_07_0095",
+  "en": "The project picker opens and responds much faster when you have hundreds of projects."
+ },
+ {
+  "id": "new_07_0096",
+  "en": "The quoted text appears as a chip in the message box, and the agent receives\nthe full quoted text along with your message."
+ },
+ {
+  "id": "new_07_0097",
+  "en": "The response ends with a card for the widget’s artifact, which shows its title\nand a short summary."
+ },
+ {
+  "id": "new_07_0098",
+  "en": "The rule’s full text."
+ },
+ {
+  "id": "new_07_0099",
+  "en": "The same request flow widget opened as an artifact in the side panel of the Antigravity App, with the toggle set to Invalid Key, so the requireApiKey stage shows 401 Rejected, the Bookmarks Router and Database stages show Skipped and Untouched, and the response bar shows 401 Unauthorized"
+ },
+ {
+  "id": "new_07_0100",
+  "en": "The screen offers three choices:"
+ },
+ {
+  "id": "new_07_0101",
+  "en": "The search boxes on the Marketplace and Installed tabs in Customizations now include a clear button that resets the search in one step."
+ },
+ {
+  "id": "new_07_0102",
+  "en": "The section shows how many tokens your customizations use, followed by lists of"
+ },
+ {
+  "id": "new_07_0103",
+  "en": "The sidebar and side panel buttons now appear filled while their panel is open, so you can tell at a glance which panels are showing."
+ },
+ {
+  "id": "new_07_0104",
+  "en": "The suggestions list shows each running or finished subagent by its"
+ },
+ {
+  "id": "new_07_0105",
+  "en": "The supported actions, target format specifications, and default fallbacks are listed in the following table:"
+ },
+ {
+  "id": "new_07_0106",
+  "en": "The text that you quoted."
+ },
+ {
+  "id": "new_07_0107",
+  "en": "The tooltip shows"
+ },
+ {
+  "id": "new_07_0108",
+  "en": "The two presets that use the sandbox work as follows:"
+ },
+ {
+  "id": "new_07_0109",
+  "en": "The unique, machine-readable lowercase"
+ },
+ {
+  "id": "new_07_0110",
+  "en": "The workspace, including the manifests in its"
+ },
+ {
+  "id": "new_07_0111",
+  "en": "There's no longer a separate Conversation History page. Search your conversations with the search button at the top left, and find archived conversations in the filter menu in the sidebar."
+ },
+ {
+  "id": "new_07_0112",
+  "en": "These are the rules in the"
+ },
+ {
+  "id": "new_07_0113",
+  "en": "These features are specific to the Antigravity App."
+ },
+ {
+  "id": "new_07_0114",
+  "en": "These features are specific to the Antigravity CLI."
+ },
+ {
+  "id": "new_07_0115",
+  "en": "These keys take a JSON object as their value."
+ },
+ {
+  "id": "new_07_0116",
+  "en": "This page"
+ },
+ {
+  "id": "new_07_0117",
+  "en": "This page covers the Antigravity IDE. To review diffs and commit changes in the Antigravity App or the Antigravity CLI, see"
+ },
+ {
+  "id": "new_07_0118",
+  "en": "This release adds a Notifications page in Settings with sound and volume controls, docks question and permission prompts above the message box so you can keep typing, and adds sort and filter options to the conversations palette. It includes 8 improvements and 15 fixes."
+ },
+ {
+  "id": "new_07_0119",
+  "en": "This release adds a built-in browser that opens web pages in the side panel, a built-in PDF viewer, attachments of any file type, and word and character highlighting in diffs. It also adds a shortcut to reopen closed side panel tabs. It includes 19 improvements and 14 fixes."
+ },
+ {
+  "id": "new_07_0120",
+  "en": "This release adds a conversation navigator for jumping between turns, a notice about third party developer tools on the Marketplace tab and on the pages of plugins from other developers, and each plugin's developer, version, and links on its page."
+ },
+ {
+  "id": "new_07_0121",
+  "en": "This release brings plugins from partners such as Figma, Linear, Notion, and Stripe to the Marketplace, with a new Featured spotlight. You can also sign in to a plugin's account right after you add it."
+ },
+ {
+  "id": "new_07_0122",
+  "en": "This release shows Markdown code blocks as a rendered preview with a Raw toggle and fills a new side panel tab with the conversation's overview sections. It includes 5 improvements and 14 fixes."
+ },
+ {
+  "id": "new_07_0123",
+  "en": "This release shows plugin badges on managed projects in the sidebar, hides empty plugin projects, and improves window shortcuts. It includes 3 improvements and 8 fixes."
+ },
+ {
+  "id": "new_07_0124",
+  "en": "This section lists every key you can set in"
+ },
+ {
+  "id": "new_07_0125",
+  "en": "This table compares the Antigravity App and the Antigravity CLI:"
+ },
+ {
+  "id": "new_07_0126",
+  "en": "Timeout, in seconds, for connecting to the server and listing its tools, and for each tool call. A negative value, such as"
+ },
+ {
+  "id": "new_07_0127",
+  "en": "Title of the active conversation (omitted until it has one)."
+ },
+ {
+  "id": "new_07_0128",
+  "en": "To answer a question:"
+ },
+ {
+  "id": "new_07_0129",
+  "en": "To change the preset for all projects, open"
+ },
+ {
+  "id": "new_07_0130",
+  "en": "To chart sample data in the agent’s response:"
+ },
+ {
+  "id": "new_07_0131",
+  "en": "To choose the placement yourself, say so in your request. For example, to get\nan inline widget:"
+ },
+ {
+  "id": "new_07_0132",
+  "en": "To collapse or expand a single file, click the arrow on the right side of its\nheader."
+ },
+ {
+  "id": "new_07_0133",
+  "en": "To commit from the Review pane, do the following:"
+ },
+ {
+  "id": "new_07_0134",
+  "en": "To eliminate that tax, the team designed"
+ },
+ {
+  "id": "new_07_0135",
+  "en": "To find a conversation that you started in the Antigravity App, press"
+ },
+ {
+  "id": "new_07_0136",
+  "en": "To get a standalone artifact:"
+ },
+ {
+  "id": "new_07_0137",
+  "en": "To get autocomplete and validation in editors such as VS Code, add"
+ },
+ {
+  "id": "new_07_0138",
+  "en": "To give a subagent new instructions without going through the parent agent,\nstart your prompt with"
+ },
+ {
+  "id": "new_07_0139",
+  "en": "To give a subagent new instructions without going through the parent agent, start your prompt with"
+ },
+ {
+  "id": "new_07_0140",
+  "en": "To give the agent context from an earlier conversation, type"
+ },
+ {
+  "id": "new_07_0141",
+  "en": "To give the agent feedback, open a file’s diff, move the cursor to a line,\npress"
+ },
+ {
+  "id": "new_07_0142",
+  "en": "To have the agent browse and test pages for you, use the"
+ },
+ {
+  "id": "new_07_0143",
+  "en": "To inspect or update your default mode mid-session:"
+ },
+ {
+  "id": "new_07_0144",
+  "en": "To learn how to build and package your own plugins for your team or the community, check out the"
+ },
+ {
+  "id": "new_07_0145",
+  "en": "To learn how to rename, delete, and import conversations, see"
+ },
+ {
+  "id": "new_07_0146",
+  "en": "To learn more, refer to"
+ },
+ {
+  "id": "new_07_0147",
+  "en": "To leave a review comment on the selection instead, click"
+ },
+ {
+  "id": "new_07_0148",
+  "en": "To load a nested item, move it up one level or name it in a discovery manifest.\nCustom agents follow the same rule: Antigravity loads"
+ },
+ {
+  "id": "new_07_0149",
+  "en": "To load shared skills in every project instead, list their folder in your\npersonal"
+ },
+ {
+  "id": "new_07_0150",
+  "en": "To mention a path outside your workspace, start the query with"
+ },
+ {
+  "id": "new_07_0151",
+  "en": "To monitor subagents and open their full conversations, use the"
+ },
+ {
+  "id": "new_07_0152",
+  "en": "To narrow the matches, turn on any of these options:"
+ },
+ {
+  "id": "new_07_0153",
+  "en": "To open or hide the"
+ },
+ {
+  "id": "new_07_0154",
+  "en": "To open the conversation picker inside the TUI, follow these steps:"
+ },
+ {
+  "id": "new_07_0155",
+  "en": "To override the global preset for a single project, change the project’s preset under"
+ },
+ {
+  "id": "new_07_0156",
+  "en": "To point the agent to part of a page, select text and click"
+ },
+ {
+  "id": "new_07_0157",
+  "en": "To prototype a screen before you build it:"
+ },
+ {
+  "id": "new_07_0158",
+  "en": "To reference lines without commenting, select them and click"
+ },
+ {
+  "id": "new_07_0159",
+  "en": "To reject the edit and tell the agent what to do differently, highlight"
+ },
+ {
+  "id": "new_07_0160",
+  "en": "To reuse customizations from a shared checkout, point a manifest at it with an\nabsolute path. To load a manifest that already exists in that checkout, add it\nto"
+ },
+ {
+  "id": "new_07_0161",
+  "en": "To see everything that applies to a project, do the following:"
+ },
+ {
+  "id": "new_07_0162",
+  "en": "To see how a request moves through your middleware, run the following command:"
+ },
+ {
+  "id": "new_07_0163",
+  "en": "To see only what the agent changed in one turn, click"
+ },
+ {
+  "id": "new_07_0164",
+  "en": "To see where a personal customization came from, do the following:"
+ },
+ {
+  "id": "new_07_0165",
+  "en": "To send a running or idle subagent a message directly, select the subagent in\nthe conversation to open it in the side panel, and then type in the subagent’s\nown message box. Your message goes to that subagent instead of the parent\nagent. Subagents don’t appear in the"
+ },
+ {
+  "id": "new_07_0166",
+  "en": "To set up Gemini Enterprise subscriptions, assign user licenses, and configure IAM permissions ("
+ },
+ {
+  "id": "new_07_0167",
+  "en": "To switch accounts, change authentication methods, or configure AI model and\nMCP server preferences later, select"
+ },
+ {
+  "id": "new_07_0168",
+  "en": "To switch to another category while the palette is open, do one of the\nfollowing:"
+ },
+ {
+  "id": "new_07_0169",
+  "en": "To turn on Remote Control:"
+ },
+ {
+  "id": "new_07_0170",
+  "en": "To turn your answers into a plan you can review, stack"
+ },
+ {
+  "id": "new_07_0171",
+  "en": "To turn your answers into a reviewable plan, stack it with"
+ },
+ {
+  "id": "new_07_0172",
+  "en": "To turn your custom title on or off from the TUI, refer to the"
+ },
+ {
+  "id": "new_07_0173",
+  "en": "To update the"
+ },
+ {
+  "id": "new_07_0174",
+  "en": "Today, we are launching the Plugin Marketplace in Antigravity, a centralized directory for discovering and installing third-party and Google-built plugins across the Antigravity App and the Antigravity CLI. Until now, connecting an agent to external systems meant manually configuring Model Context Protocol (MCP) endpoints, environment variables, domain skills, and custom subagents across individual repositories or local configuration files. The Plugin Marketplace packages these primitives into verified, shareable bundles that you can browse by category and install in a click. Instead of switching between browser tabs to look up a ticket, inspect a design spec, query production logs, or check a security alert, you can give your agent direct, scoped access to the systems where your team already works."
+ },
+ {
+  "id": "new_07_0175",
+  "en": "Today, we are launching the Plugin Marketplace in Antigravity, a centralized directory for discovering and installing third-party and Google-built plugins…"
+ },
+ {
+  "id": "new_07_0176",
+  "en": "Toggle Chat"
+ },
+ {
+  "id": "new_07_0177",
+  "en": "Toggle Overview Panel"
+ },
+ {
+  "id": "new_07_0178",
+  "en": "Toggle sidebar"
+ },
+ {
+  "id": "new_07_0179",
+  "en": "Toggle the"
+ },
+ {
+  "id": "new_07_0180",
+  "en": "Tool Execution"
+ },
+ {
+  "id": "new_07_0181",
+  "en": "Tool Responses"
+ },
+ {
+  "id": "new_07_0182",
+  "en": "Tool Schemas"
+ },
+ {
+  "id": "new_07_0183",
+  "en": "Tool name regex"
+ },
+ {
+  "id": "new_07_0184",
+  "en": "Tool name regex ("
+ },
+ {
+  "id": "new_07_0185",
+  "en": "Tools > Options > Antigravity > General"
+ },
+ {
+  "id": "new_07_0186",
+  "en": "Treats your search text as a regular expression."
+ },
+ {
+  "id": "new_07_0187",
+  "en": "Trello (Productivity &amp; Project Management)"
+ },
+ {
+  "id": "new_07_0188",
+  "en": "Trello logo"
+ },
+ {
+  "id": "new_07_0189",
+  "en": "True if the conversation context has exceeded 200,000 tokens ("
+ },
+ {
+  "id": "new_07_0190",
+  "en": "True when a tool confirmation dialog is showing (omitted otherwise)."
+ },
+ {
+  "id": "new_07_0191",
+  "en": "Try Teamwork via"
+ },
+ {
+  "id": "new_07_0192",
+  "en": "Turn navigation shortcuts and progressive loading in /diff, longer Auto mode review timeouts, and detailed plugin install summaries"
+ },
+ {
+  "id": "new_07_0193",
+  "en": "Turn on AI developer tools"
+ },
+ {
+  "id": "new_07_0194",
+  "en": "Type a commit message, or leave the box empty to have the agent write one\nbased on the conversation and the files you’re committing."
+ },
+ {
+  "id": "new_07_0195",
+  "en": "Type the command in the message box:"
+ },
+ {
+  "id": "new_07_0196",
+  "en": "Type to filter the list by conversation title, the first line of your first\nprompt, or conversation ID. The picker doesn’t search the full text of your\nconversations, so it doesn’t find words that appear only later in a\nconversation, such as in the agent’s responses. Press"
+ },
+ {
+  "id": "new_07_0197",
+  "en": "Type your feedback, and then click"
+ },
+ {
+  "id": "new_07_0198",
+  "en": "Type your follow-up in the message box and send it."
+ },
+ {
+  "id": "new_07_0199",
+  "en": "UI mockups and prototypes"
+ },
+ {
+  "id": "new_07_0200",
+  "en": "URL opened when the user clicks to create or look up the credential."
+ },
+ {
+  "id": "new_07_0201",
+  "en": "URL pointing to the plugin’s documentation or product landing page."
+ },
+ {
+  "id": "new_07_0202",
+  "en": "Uncommitted changes in your workspace. This is the default."
+ },
+ {
+  "id": "new_07_0203",
+  "en": "Under an agent response that changed files, click"
+ },
+ {
+  "id": "new_07_0204",
+  "en": "Underspecified features"
+ },
+ {
+  "id": "new_07_0205",
+  "en": "Unique agent identifier ("
+ },
+ {
+  "id": "new_07_0206",
+  "en": "Unity"
+ },
+ {
+  "id": "new_07_0207",
+  "en": "Unity (Developer Tools)"
+ },
+ {
+  "id": "new_07_0208",
+  "en": "Unity logo"
+ },
+ {
+  "id": "new_07_0209",
+  "en": "Unknown keys are kept."
+ },
+ {
+  "id": "new_07_0210",
+  "en": "Unsent Comments"
+ },
+ {
+  "id": "new_07_0211",
+  "en": "Unsent Comments screen"
+ },
+ {
+  "id": "new_07_0212",
+  "en": "Unstage change"
+ },
+ {
+  "id": "new_07_0213",
+  "en": "Untracked (a new file that isn’t staged)"
+ },
+ {
+  "id": "new_07_0214",
+  "en": "Up to 185.8× HBM reduction"
+ },
+ {
+  "id": "new_07_0215",
+  "en": "Up to 3.56B vertices, 113.6B–128.7B edges"
+ },
+ {
+  "id": "new_07_0216",
+  "en": "Updated extension usage telemetry to follow the unified"
+ },
+ {
+  "id": "new_07_0217",
+  "en": "Updated permission settings"
+ },
+ {
+  "id": "new_07_0218",
+  "en": "Updated the"
+ },
+ {
+  "id": "new_07_0219",
+  "en": "Updated the Gemini Enterprise license picker to render licenses as radio-selectable cards with the first license pre-selected by default and a keyboard-accessible"
+ },
+ {
+  "id": "new_07_0220",
+  "en": "Updated the agent interface and architecture powered by the built-in Antigravity extension, delivering faster startup, automatic background updates, and seamless feature parity."
+ },
+ {
+  "id": "new_07_0221",
+  "en": "Updated the server implementation for Agent Client Protocol ("
+ },
+ {
+  "id": "new_07_0222",
+  "en": "Use Global Settings"
+ },
+ {
+  "id": "new_07_0223",
+  "en": "Use Regular Expression (.*)"
+ },
+ {
+  "id": "new_07_0224",
+  "en": "Use a Google Cloud project"
+ },
+ {
+  "id": "new_07_0225",
+  "en": "Use and manage installed plugins"
+ },
+ {
+  "id": "new_07_0226",
+  "en": "Use the /browser slash command in the Google Antigravity App and the Antigravity CLI to delegate web browsing, UI verification, and in-browser debugging to the browser subagent."
+ },
+ {
+  "id": "new_07_0227",
+  "en": "Use the /generative_ui slash command in the Google Antigravity App to have the agent build interactive HTML widgets, such as diagrams, charts, and explainers, as artifacts or inline in the conversation."
+ },
+ {
+  "id": "new_07_0228",
+  "en": "Use the /grill-me slash command in the Google Antigravity App and the Antigravity CLI to have the agent interview you one question at a time, with a recommended answer for each, before it starts work on a task."
+ },
+ {
+  "id": "new_07_0229",
+  "en": "Use the Agent side panel in the editor to work directly with the agent. From the panel header and prompt input, you can start new conversations, browse…"
+ },
+ {
+  "id": "new_07_0230",
+  "en": "Use the built-in browser to check your running app or read documentation in the side panel, next to your conversation, and to point the agent to exactly what you see on a page."
+ },
+ {
+  "id": "new_07_0231",
+  "en": "Use the menu next to"
+ },
+ {
+  "id": "new_07_0232",
+  "en": "Use the top segmented toggle to switch between"
+ },
+ {
+  "id": "new_07_0233",
+  "en": "Use these controls at the top of the Review pane to change how it shows diffs:"
+ },
+ {
+  "id": "new_07_0234",
+  "en": "Use these keys in the suggestions list:"
+ },
+ {
+  "id": "new_07_0235",
+  "en": "User-prompted credentials ("
+ },
+ {
+  "id": "new_07_0236",
+  "en": "Uses your AI credits for model requests after your plan’s quota runs out. Not available for business accounts."
+ },
+ {
+  "id": "new_07_0237",
+  "en": "Uses your terminal’s own cursor shape instead of a block cursor."
+ },
+ {
+  "id": "new_07_0238",
+  "en": "Using Teamwork in Google Antigravity, the team specified a"
+ },
+ {
+  "id": "new_07_0239",
+  "en": "Using installed plugins"
+ },
+ {
+  "id": "new_07_0240",
+  "en": "VS Code setting with a one-time"
+ },
+ {
+  "id": "new_07_0241",
+  "en": "VS Code, JetBrains, Visual Studio, Zed &amp; Xcode updates"
+ },
+ {
+  "id": "new_07_0242",
+  "en": "Validate a plugin directory"
+ },
+ {
+  "id": "new_07_0243",
+  "en": "Validate and install locally"
+ },
+ {
+  "id": "new_07_0244",
+  "en": "Validate and test locally ("
+ },
+ {
+  "id": "new_07_0245",
+  "en": "Validate and test locally (agy plugin validate)"
+ },
+ {
+  "id": "new_07_0246",
+  "en": "Validating and publishing plugins"
+ },
+ {
+  "id": "new_07_0247",
+  "en": "Validating locally ("
+ },
+ {
+  "id": "new_07_0248",
+  "en": "Validation"
+ },
+ {
+  "id": "new_07_0249",
+  "en": "Variable"
+ },
+ {
+  "id": "new_07_0250",
+  "en": "Variable field"
+ },
+ {
+  "id": "new_07_0251",
+  "en": "Variable identifier (for example,"
+ },
+ {
+  "id": "new_07_0252",
+  "en": "Vector Memory (VMEM) allocation from 16 MiB to 122 MiB"
+ },
+ {
+  "id": "new_07_0253",
+  "en": "Vercel (Cloud Hosting &amp; Deployment)"
+ },
+ {
+  "id": "new_07_0254",
+  "en": "Vercel logo"
+ },
+ {
+  "id": "new_07_0255",
+  "en": "Verify the following requirements before sharing or submitting your plugin:"
+ },
+ {
+  "id": "new_07_0256",
+  "en": "Version control"
+ },
+ {
+  "id": "new_07_0257",
+  "en": "Vertex AI / Gemini Enterprise API"
+ },
+ {
+  "id": "new_07_0258",
+  "en": "Vertex AI / Gemini Enterprise API — Global, US, EU"
+ },
+ {
+  "id": "new_07_0259",
+  "en": "View Eclipse Changelog"
+ },
+ {
+  "id": "new_07_0260",
+  "en": "View Eclipse extension docs"
+ },
+ {
+  "id": "new_07_0261",
+  "en": "View JetBrains Changelog"
+ },
+ {
+  "id": "new_07_0262",
+  "en": "View JetBrains extension docs"
+ },
+ {
+  "id": "new_07_0263",
+  "en": "View Split Diff"
+ },
+ {
+  "id": "new_07_0264",
+  "en": "View Stacked Diff"
+ },
+ {
+  "id": "new_07_0265",
+  "en": "View Xcode Changelog"
+ },
+ {
+  "id": "new_07_0266",
+  "en": "View Xcode extension docs"
+ },
+ {
+  "id": "new_07_0267",
+  "en": "View Zed Changelog"
+ },
+ {
+  "id": "new_07_0268",
+  "en": "View Zed extension docs"
+ },
+ {
+  "id": "new_07_0269",
+  "en": "View release 0.1.23"
+ },
+ {
+  "id": "new_07_0270",
+  "en": "View release 1.4.1"
+ },
+ {
+  "id": "new_07_0271",
+  "en": "View release 1.4.10"
+ },
+ {
+  "id": "new_07_0272",
+  "en": "View release 1.4.2"
+ },
+ {
+  "id": "new_07_0273",
+  "en": "View release 1.4.3"
+ },
+ {
+  "id": "new_07_0274",
+  "en": "View release 1.4.4"
+ },
+ {
+  "id": "new_07_0275",
+  "en": "View release 1.4.5"
+ },
+ {
+  "id": "new_07_0276",
+  "en": "View release 1.4.6"
+ },
+ {
+  "id": "new_07_0277",
+  "en": "View release 1.4.7"
+ },
+ {
+  "id": "new_07_0278",
+  "en": "View release 1.4.8"
+ },
+ {
+  "id": "new_07_0279",
+  "en": "View release 1.4.9"
+ },
+ {
+  "id": "new_07_0280",
+  "en": "View release 2.25.0"
+ },
+ {
+  "id": "new_07_0281",
+  "en": "View release 2.26.0"
+ },
+ {
+  "id": "new_07_0282",
+  "en": "View release 2.27.0"
+ },
+ {
+  "id": "new_07_0283",
+  "en": "View release 2.28.0"
+ },
+ {
+  "id": "new_07_0284",
+  "en": "View release 2.28.1"
+ },
+ {
+  "id": "new_07_0285",
+  "en": "View release 2.28.2"
+ },
+ {
+  "id": "new_07_0286",
+  "en": "VirusTotal (Developer Tools)"
+ },
+ {
+  "id": "new_07_0287",
+  "en": "VirusTotal logo"
+ },
+ {
+  "id": "new_07_0288",
+  "en": "Visual explanation, diagram, chart, or clickable prototype"
+ },
+ {
+  "id": "new_07_0289",
+  "en": "We use Interactions to evaluate, develop, and improve Google and Alphabet research, products, services and machine learning technologies."
+ },
+ {
+  "id": "new_07_0290",
+  "en": "Web addresses in notifications are now links you can open, such as the appeal form link in an account error message."
+ },
+ {
+  "id": "new_07_0291",
+  "en": "Web page reading"
+ },
+ {
+  "id": "new_07_0292",
+  "en": "What a plugin bundles"
+ },
+ {
+  "id": "new_07_0293",
+  "en": "What are the components of a plugin?"
+ },
+ {
+  "id": "new_07_0294",
+  "en": "What happens to a message you send while the agent is working:"
+ },
+ {
+  "id": "new_07_0295",
+  "en": "What it does"
+ },
+ {
+  "id": "new_07_0296",
+  "en": "What the agent receives"
+ },
+ {
+  "id": "new_07_0297",
+  "en": "What you can add"
+ },
+ {
+  "id": "new_07_0298",
+  "en": "What you can ask for"
+ },
+ {
+  "id": "new_07_0299",
+  "en": "When Antigravity CLI asks"
+ },
+ {
+  "id": "new_07_0300",
+  "en": "When Antigravity CLI creates a new file, the confirmation panel shows a"
+ },
+ {
+  "id": "new_07_0301",
+  "en": "When a flag overrides a setting,"
+ },
+ {
+  "id": "new_07_0302",
+  "en": "When a plugin declares MCP"
+ },
+ {
+  "id": "new_07_0303",
+  "en": "When a plugin would help with your task, the agent can now find it in the Marketplace and suggest it in the conversation with a card for adding it. This isn't available yet for business and enterprise accounts."
+ },
+ {
+  "id": "new_07_0304",
+  "en": "When an inherited manifest outside your project sits in a"
+ },
+ {
+  "id": "new_07_0305",
+  "en": "When changes take effect"
+ },
+ {
+  "id": "new_07_0306",
+  "en": "When installing a plugin that conflicts with an existing one, the conflict dialog now shows preview cards for both plugins and offers a single Replace action."
+ },
+ {
+  "id": "new_07_0307",
+  "en": "When no open questions remain,\nthe agent continues with the task using your answers. To review a written\nplan before any code changes,"
+ },
+ {
+  "id": "new_07_0308",
+  "en": "When nothing is left to commit but the branch has commits to push, the button\nchanges from"
+ },
+ {
+  "id": "new_07_0309",
+  "en": "When signed in with Application Default Credentials, the Account page in Settings now marks the plan with (ADC), hides license management, and explains how to switch accounts on the disabled Sign Out button."
+ },
+ {
+  "id": "new_07_0310",
+  "en": "When the CLI starts with a valid file,\nit rewrites the file in its own format, which also removes keys that are set\nto their default values."
+ },
+ {
+  "id": "new_07_0311",
+  "en": "When the code can answer a question,\nthe agent reads the code instead of asking you, so its questions build on\nwhat’s already there."
+ },
+ {
+  "id": "new_07_0312",
+  "en": "When the search box is empty, the palette shows"
+ },
+ {
+  "id": "new_07_0313",
+  "en": "When to use /grill-me"
+ },
+ {
+  "id": "new_07_0314",
+  "en": "When two skills or two custom agents have the same name, Antigravity keeps one\nof them, in this order of priority:"
+ },
+ {
+  "id": "new_07_0315",
+  "en": "When you change a setting with"
+ },
+ {
+  "id": "new_07_0316",
+  "en": "When you configure a"
+ },
+ {
+  "id": "new_07_0317",
+  "en": "When you exit"
+ },
+ {
+  "id": "new_07_0318",
+  "en": "When you pick a path from the list, it stays in your prompt as text, such as"
+ },
+ {
+  "id": "new_07_0319",
+  "en": "When you select text in a file or diff in the side panel, or in an artifact such\nas an"
+ },
+ {
+  "id": "new_07_0320",
+  "en": "When you select the"
+ },
+ {
+  "id": "new_07_0321",
+  "en": "When you use"
+ },
+ {
+  "id": "new_07_0322",
+  "en": "Whenever the agent state changes, the CLI runs your command with"
+ },
+ {
+  "id": "new_07_0323",
+  "en": "Where Antigravity looks"
+ },
+ {
+  "id": "new_07_0324",
+  "en": "Where a feature works differently in the App and the CLI, select your surface in the tabs. Your choice applies to every tab on this page and is remembered across the docs."
+ },
+ {
+  "id": "new_07_0325",
+  "en": "Where it appears"
+ },
+ {
+  "id": "new_07_0326",
+  "en": "Where it works"
+ },
+ {
+  "id": "new_07_0327",
+  "en": "Whether configuring custom servers for the Antigravity App, Antigravity IDE, or Antigravity CLI,"
+ },
+ {
+  "id": "new_07_0328",
+  "en": "Whether the agent waits for your review when it asks for feedback on an artifact, such as an implementation plan:"
+ },
+ {
+  "id": "new_07_0329",
+  "en": "Whether the plugin starts disabled when first installed ("
+ },
+ {
+  "id": "new_07_0330",
+  "en": "Which customization wins"
+ },
+ {
+  "id": "new_07_0331",
+  "en": "While Antigravity works, the button shows"
+ },
+ {
+  "id": "new_07_0332",
+  "en": "Why can’t I sign in with my enterprise account?"
+ },
+ {
+  "id": "new_07_0333",
+  "en": "Why can’t I sign in with my personal Google Account?"
+ },
+ {
+  "id": "new_07_0334",
+  "en": "Widgets have the following behavior and limits:"
+ },
+ {
+  "id": "new_07_0335",
+  "en": "Wildcards aren’t supported: a pattern such as"
+ },
+ {
+  "id": "new_07_0336",
+  "en": "Window > Preferences > Google Antigravity"
+ },
+ {
+  "id": "new_07_0337",
+  "en": "Windows 11 Auto mode, /diff whole-file toggle and hunk folding, and streaming performance optimizations"
+ },
+ {
+  "id": "new_07_0338",
+  "en": "Windows and Linux"
+ },
+ {
+  "id": "new_07_0339",
+  "en": "Wispr Flow (Business)"
+ },
+ {
+  "id": "new_07_0340",
+  "en": "Wispr Flow logo"
+ },
+ {
+  "id": "new_07_0341",
+  "en": "With Gemini 4 Argon, Teamwork crossed a capability threshold on these deep systems tasks: specialized sub-agents—spanning C++ RDMA verbs, Linux"
+ },
+ {
+  "id": "new_07_0342",
+  "en": "With the conversation picker open, press"
+ },
+ {
+  "id": "new_07_0343",
+  "en": "With the script configured, your status line replaces the built-in one below the prompt box:"
+ },
+ {
+  "id": "new_07_0344",
+  "en": "With the terminal sandbox enabled, Antigravity CLI executes commands inside an OS-level isolation boundary. Commands can write to your workspace, temporary directories, and common build caches, and read system directories (such as"
+ },
+ {
+  "id": "new_07_0345",
+  "en": "Wix (Cloud Hosting &amp; Deployment)"
+ },
+ {
+  "id": "new_07_0346",
+  "en": "Wix logo"
+ },
+ {
+  "id": "new_07_0347",
+  "en": "WordPress (Cloud Hosting &amp; Deployment)"
+ },
+ {
+  "id": "new_07_0348",
+  "en": "WordPress logo"
+ },
+ {
+  "id": "new_07_0349",
+  "en": "Work from any device"
+ }
+]

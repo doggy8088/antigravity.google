@@ -1,0 +1,3846 @@
+[
+ {
+  "id": 8649,
+  "en": "Section titled “/plugin”"
+ },
+ {
+  "id": 8650,
+  "en": "Section titled “/schedule compared with Automations”"
+ },
+ {
+  "id": 8651,
+  "en": "Section titled “/schedule”"
+ },
+ {
+  "id": 8652,
+  "en": "Section titled “/teamwork-preview”"
+ },
+ {
+  "id": 8653,
+  "en": "Section titled “ADC (Headless)”"
+ },
+ {
+  "id": 8654,
+  "en": "Section titled “AI credits and feedback”"
+ },
+ {
+  "id": 8655,
+  "en": "Section titled “AI credits command (/credits)”"
+ },
+ {
+  "id": 8656,
+  "en": "Section titled “Accessing settings”"
+ },
+ {
+  "id": 8657,
+  "en": "Section titled “Activation modes”"
+ },
+ {
+  "id": 8658,
+  "en": "Section titled “Add context”"
+ },
+ {
+  "id": 8659,
+  "en": "Section titled “Add custom tools”"
+ },
+ {
+  "id": 8660,
+  "en": "Section titled “Adding a permission rule”"
+ },
+ {
+  "id": 8661,
+  "en": "Section titled “Adding comments and steering the agent”"
+ },
+ {
+  "id": 8662,
+  "en": "Section titled “Additional models”"
+ },
+ {
+  "id": 8663,
+  "en": "Section titled “Additional resources”"
+ },
+ {
+  "id": 8664,
+  "en": "Section titled “Administrator setup guide”"
+ },
+ {
+  "id": 8665,
+  "en": "Section titled “Advanced customization using settings.json”"
+ },
+ {
+  "id": 8666,
+  "en": "Section titled “Advanced features and limits”"
+ },
+ {
+  "id": 8667,
+  "en": "Section titled “Adversarial verification gates”"
+ },
+ {
+  "id": 8668,
+  "en": "Section titled “After installation”"
+ },
+ {
+  "id": 8669,
+  "en": "Section titled “After: Modular agent skill package”"
+ },
+ {
+  "id": 8670,
+  "en": "Section titled “Agent collaboration”"
+ },
+ {
+  "id": 8671,
+  "en": "Section titled “Agent configuration (auth.type)”"
+ },
+ {
+  "id": 8672,
+  "en": "Section titled “Agent location and discovery”"
+ },
+ {
+  "id": 8673,
+  "en": "Section titled “Agent non-workspace file access”"
+ },
+ {
+  "id": 8674,
+  "en": "Section titled “Agent permissions”"
+ },
+ {
+  "id": 8675,
+  "en": "Section titled “Agent settings”"
+ },
+ {
+  "id": 8676,
+  "en": "Section titled “Agent side panel”"
+ },
+ {
+  "id": 8677,
+  "en": "Section titled “Agent skills”"
+ },
+ {
+  "id": 8678,
+  "en": "Section titled “Agent-generated workflows”"
+ },
+ {
+  "id": 8679,
+  "en": "Section titled “Agents command (/agents)”"
+ },
+ {
+  "id": 8680,
+  "en": "Section titled “Agent”"
+ },
+ {
+  "id": 8681,
+  "en": "Section titled “Algorithmic problem solving”"
+ },
+ {
+  "id": 8682,
+  "en": "Section titled “Allowlist and denylist”"
+ },
+ {
+  "id": 8683,
+  "en": "Section titled “Allowlist”"
+ },
+ {
+  "id": 8684,
+  "en": "Section titled “Alt-screen mode (always)”"
+ },
+ {
+  "id": 8685,
+  "en": "Section titled “Always proceed”"
+ },
+ {
+  "id": 8686,
+  "en": "Section titled “Analyze tasks before editing with plan mode”"
+ },
+ {
+  "id": 8687,
+  "en": "Section titled “Anatomy of a skill”"
+ },
+ {
+  "id": 8688,
+  "en": "Section titled “Antigravity App desktop”"
+ },
+ {
+  "id": 8689,
+  "en": "Section titled “Antigravity App features”"
+ },
+ {
+  "id": 8690,
+  "en": "Section titled “Antigravity App file locations”"
+ },
+ {
+  "id": 8691,
+  "en": "Section titled “Antigravity App skill locations”"
+ },
+ {
+  "id": 8692,
+  "en": "Section titled “Antigravity App”"
+ },
+ {
+  "id": 8693,
+  "en": "Section titled “Antigravity CLI features”"
+ },
+ {
+  "id": 8694,
+  "en": "Section titled “Antigravity CLI”"
+ },
+ {
+  "id": 8695,
+  "en": "Section titled “Antigravity IDE"
+ },
+ {
+  "id": 8696,
+  "en": "Section titled “Antigravity IDE and extensions file locations”"
+ },
+ {
+  "id": 8697,
+  "en": "Section titled “Antigravity IDE skill locations”"
+ },
+ {
+  "id": 8698,
+  "en": "Section titled “Antigravity IDE: Tab and navigation”"
+ },
+ {
+  "id": 8699,
+  "en": "Section titled “Antigravity IDE”"
+ },
+ {
+  "id": 8700,
+  "en": "Section titled “Antigravity in Gemini Enterprise”"
+ },
+ {
+  "id": 8701,
+  "en": "Section titled “Application Default Credentials (ADC)”"
+ },
+ {
+  "id": 8702,
+  "en": "Section titled “Architectural transparency: Hybrid execution”"
+ },
+ {
+  "id": 8703,
+  "en": "Section titled “Artifact review policy”"
+ },
+ {
+  "id": 8704,
+  "en": "Section titled “Artifact review”"
+ },
+ {
+  "id": 8705,
+  "en": "Section titled “Artifacts”"
+ },
+ {
+  "id": 8706,
+  "en": "Section titled “Ask a side question”"
+ },
+ {
+  "id": 8707,
+  "en": "Section titled “Asynchronous execution model”"
+ },
+ {
+  "id": 8708,
+  "en": "Section titled “Attaching media”"
+ },
+ {
+  "id": 8709,
+  "en": "Section titled “Attaching visual evidence”"
+ },
+ {
+  "id": 8710,
+  "en": "Section titled “Auditing and navigation”"
+ },
+ {
+  "id": 8711,
+  "en": "Section titled “Authenticate”"
+ },
+ {
+  "id": 8712,
+  "en": "Section titled “Authentication and licensing”"
+ },
+ {
+  "id": 8713,
+  "en": "Section titled “Authentication and sign-in”"
+ },
+ {
+  "id": 8714,
+  "en": "Section titled “Authentication configuration”"
+ },
+ {
+  "id": 8715,
+  "en": "Section titled “Authorize keyring permissions”"
+ },
+ {
+  "id": 8716,
+  "en": "Section titled “Auto-approve edits with accept-edits mode”"
+ },
+ {
+  "id": 8717,
+  "en": "Section titled “Automate and script”"
+ },
+ {
+  "id": 8718,
+  "en": "Section titled “Automatic migration”"
+ },
+ {
+  "id": 8719,
+  "en": "Section titled “Automatic validation”"
+ },
+ {
+  "id": 8720,
+  "en": "Section titled “Automation and scheduling”"
+ },
+ {
+  "id": 8721,
+  "en": "Section titled “Autonomous tool permissions and human-in-the-loop controls”"
+ },
+ {
+  "id": 8722,
+  "en": "Section titled “Availability”"
+ },
+ {
+  "id": 8723,
+  "en": "Section titled “Available JSON fields”"
+ },
+ {
+  "id": 8724,
+  "en": "Section titled “Available bundles”"
+ },
+ {
+  "id": 8725,
+  "en": "Section titled “Available modes”"
+ },
+ {
+  "id": 8726,
+  "en": "Section titled “BYOID and WIF”"
+ },
+ {
+  "id": 8727,
+  "en": "Section titled “Baseline quota”"
+ },
+ {
+  "id": 8728,
+  "en": "Section titled “Before and after migration example”"
+ },
+ {
+  "id": 8729,
+  "en": "Section titled “Before you begin”"
+ },
+ {
+  "id": 8730,
+  "en": "Section titled “Before: Legacy monolithic workflow”"
+ },
+ {
+  "id": 8731,
+  "en": "Section titled “Best practices”"
+ },
+ {
+  "id": 8732,
+  "en": "Section titled “Boost deep reasoning (/boost)”"
+ },
+ {
+  "id": 8733,
+  "en": "Section titled “Branch experiments with /fork”"
+ },
+ {
+  "id": 8734,
+  "en": "Section titled “Branching with /fork”"
+ },
+ {
+  "id": 8735,
+  "en": "Section titled “Browse and install plugins”"
+ },
+ {
+  "id": 8736,
+  "en": "Section titled “Browse and manage /btw cards in the CLI”"
+ },
+ {
+  "id": 8737,
+  "en": "Section titled “Browser URL allowlist and denylist”"
+ },
+ {
+  "id": 8738,
+  "en": "Section titled “Browser command (/browser)”"
+ },
+ {
+  "id": 8739,
+  "en": "Section titled “Browser overview”"
+ },
+ {
+  "id": 8740,
+  "en": "Section titled “Browser recordings”"
+ },
+ {
+  "id": 8741,
+  "en": "Section titled “Browser”"
+ },
+ {
+  "id": 8742,
+  "en": "Section titled “Build with Google”"
+ },
+ {
+  "id": 8743,
+  "en": "Section titled “Built-in subagents”"
+ },
+ {
+  "id": 8744,
+  "en": "Section titled “Built-in tools reference”"
+ },
+ {
+  "id": 8745,
+  "en": "Section titled “Built-in web tools”"
+ },
+ {
+  "id": 8746,
+  "en": "Section titled “CLI AI credits”"
+ },
+ {
+  "id": 8747,
+  "en": "Section titled “CLI best practices”"
+ },
+ {
+  "id": 8748,
+  "en": "Section titled “CLI commands”"
+ },
+ {
+  "id": 8749,
+  "en": "Section titled “CLI configuration examples”"
+ },
+ {
+  "id": 8750,
+  "en": "Section titled “CLI configuration”"
+ },
+ {
+  "id": 8751,
+  "en": "Section titled “CLI cross-platform command matching”"
+ },
+ {
+  "id": 8752,
+  "en": "Section titled “CLI cross-platform path normalization”"
+ },
+ {
+  "id": 8753,
+  "en": "Section titled “CLI filesystem location”"
+ },
+ {
+  "id": 8754,
+  "en": "Section titled “CLI fine-grained permissions”"
+ },
+ {
+  "id": 8755,
+  "en": "Section titled “CLI flags”"
+ },
+ {
+  "id": 8756,
+  "en": "Section titled “CLI global wildcard syntax”"
+ },
+ {
+  "id": 8757,
+  "en": "Section titled “CLI implicit permission rules”"
+ },
+ {
+  "id": 8758,
+  "en": "Section titled “CLI permissions integration”"
+ },
+ {
+  "id": 8759,
+  "en": "Section titled “CLI settings and tips”"
+ },
+ {
+  "id": 8760,
+  "en": "Section titled “CLI shell subcommands (agy plugin)”"
+ },
+ {
+  "id": 8761,
+  "en": "Section titled “CLI skill locations”"
+ },
+ {
+  "id": 8762,
+  "en": "Section titled “CLI slash commands reference”"
+ },
+ {
+  "id": 8763,
+  "en": "Section titled “CLI troubleshooting”"
+ },
+ {
+  "id": 8764,
+  "en": "Section titled “Can I still invoke my migrated skills using slash commands?”"
+ },
+ {
+  "id": 8765,
+  "en": "Section titled “Can I use Antigravity CLI headless mode in third-party coding agents or automate account switching?”"
+ },
+ {
+  "id": 8766,
+  "en": "Section titled “Cancel a goal”"
+ },
+ {
+  "id": 8767,
+  "en": "Section titled “Card navigation controls”"
+ },
+ {
+  "id": 8768,
+  "en": "Section titled “Cause”"
+ },
+ {
+  "id": 8769,
+  "en": "Section titled “Change effort interactively”"
+ },
+ {
+  "id": 8770,
+  "en": "Section titled “Changelog command (/changelog)”"
+ },
+ {
+  "id": 8771,
+  "en": "Section titled “Changelog”"
+ },
+ {
+  "id": 8772,
+  "en": "Section titled “Checkpoints and tracked files”"
+ },
+ {
+  "id": 8773,
+  "en": "Section titled “Choose a model”"
+ },
+ {
+  "id": 8774,
+  "en": "Section titled “Choose an execution mode”"
+ },
+ {
+  "id": 8775,
+  "en": "Section titled “Choose your Antigravity”"
+ },
+ {
+  "id": 8776,
+  "en": "Section titled “Choose your surface”"
+ },
+ {
+  "id": 8777,
+  "en": "Section titled “Code files and visual media”"
+ },
+ {
+  "id": 8778,
+  "en": "Section titled “Code search command (/codesearch)”"
+ },
+ {
+  "id": 8779,
+  "en": "Section titled “Collaboration and co-steering”"
+ },
+ {
+  "id": 8780,
+  "en": "Section titled “Command catalog”"
+ },
+ {
+  "id": 8781,
+  "en": "Section titled “Command execution and file access”"
+ },
+ {
+  "id": 8782,
+  "en": "Section titled “Command selection guide”"
+ },
+ {
+  "id": 8783,
+  "en": "Section titled “Command-line flag overrides”"
+ },
+ {
+  "id": 8784,
+  "en": "Section titled “Command-line overrides”"
+ },
+ {
+  "id": 8785,
+  "en": "Section titled “Command-line shortcuts”"
+ },
+ {
+  "id": 8786,
+  "en": "Section titled “Comment on a specific line”"
+ },
+ {
+  "id": 8787,
+  "en": "Section titled “Commit tree view (Commit mode)”"
+ },
+ {
+  "id": 8788,
+  "en": "Section titled “Common CLI commands”"
+ },
+ {
+  "id": 8789,
+  "en": "Section titled “Common SDK methods and configuration”"
+ },
+ {
+  "id": 8790,
+  "en": "Section titled “Common input fields”"
+ },
+ {
+  "id": 8791,
+  "en": "Section titled “Common mistakes”"
+ },
+ {
+  "id": 8792,
+  "en": "Section titled “Common sign-in and license issues”"
+ },
+ {
+  "id": 8793,
+  "en": "Section titled “Comparison of planning and reasoning modes”"
+ },
+ {
+  "id": 8794,
+  "en": "Section titled “Comparison: Workflows and skills”"
+ },
+ {
+  "id": 8795,
+  "en": "Section titled “Concurrency and race conditions”"
+ },
+ {
+  "id": 8796,
+  "en": "Section titled “Config schema (sidecar.json)”"
+ },
+ {
+  "id": 8797,
+  "en": "Section titled “Configuration by surface”"
+ },
+ {
+  "id": 8798,
+  "en": "Section titled “Configuration examples”"
+ },
+ {
+  "id": 8799,
+  "en": "Section titled “Configuration file location”"
+ },
+ {
+  "id": 8800,
+  "en": "Section titled “Configuration keys (settings.json)”"
+ },
+ {
+  "id": 8801,
+  "en": "Section titled “Configuration options reference”"
+ },
+ {
+  "id": 8802,
+  "en": "Section titled “Configuration”"
+ },
+ {
+  "id": 8803,
+  "en": "Section titled “Configure a custom command”"
+ },
+ {
+  "id": 8804,
+  "en": "Section titled “Configure your shell PATH”"
+ },
+ {
+  "id": 8805,
+  "en": "Section titled “Configure your workspace environment”"
+ },
+ {
+  "id": 8806,
+  "en": "Section titled “Configuring Bring Your Own Identity (BYOID)”"
+ },
+ {
+  "id": 8807,
+  "en": "Section titled “Connecting from a web browser”"
+ },
+ {
+  "id": 8808,
+  "en": "Section titled “Context command (/context)”"
+ },
+ {
+  "id": 8809,
+  "en": "Section titled “Context files and workspace rules”"
+ },
+ {
+  "id": 8810,
+  "en": "Section titled “Continue a conversation”"
+ },
+ {
+  "id": 8811,
+  "en": "Section titled “Continue your work”"
+ },
+ {
+  "id": 8812,
+  "en": "Section titled “Conversations outside of projects”"
+ },
+ {
+  "id": 8813,
+  "en": "Section titled “Converting extensions to plugins”"
+ },
+ {
+  "id": 8814,
+  "en": "Section titled “Copy a /btw response to the clipboard”"
+ },
+ {
+  "id": 8815,
+  "en": "Section titled “Core agent capabilities”"
+ },
+ {
+  "id": 8816,
+  "en": "Section titled “Core agent foundations”"
+ },
+ {
+  "id": 8817,
+  "en": "Section titled “Core components”"
+ },
+ {
+  "id": 8818,
+  "en": "Section titled “Core mechanisms”"
+ },
+ {
+  "id": 8819,
+  "en": "Section titled “Core orchestration and execution roles”"
+ },
+ {
+  "id": 8820,
+  "en": "Section titled “Core project concepts”"
+ },
+ {
+  "id": 8821,
+  "en": "Section titled “Core slash commands”"
+ },
+ {
+  "id": 8822,
+  "en": "Section titled “Course-correct early (esc)”"
+ },
+ {
+  "id": 8823,
+  "en": "Section titled “Create a schedule”"
+ },
+ {
+  "id": 8824,
+  "en": "Section titled “Create and populate SKILL.md”"
+ },
+ {
+  "id": 8825,
+  "en": "Section titled “Create the skill directory”"
+ },
+ {
+  "id": 8826,
+  "en": "Section titled “Creating a new project on startup”"
+ },
+ {
+  "id": 8827,
+  "en": "Section titled “Creating custom agents”"
+ },
+ {
+  "id": 8828,
+  "en": "Section titled “Cross-platform command and path matching”"
+ },
+ {
+  "id": 8829,
+  "en": "Section titled “Cross-surface compatibility”"
+ },
+ {
+  "id": 8830,
+  "en": "Section titled “Custom Mermaid diagram rendering”"
+ },
+ {
+  "id": 8831,
+  "en": "Section titled “Custom Python functions”"
+ },
+ {
+  "id": 8832,
+  "en": "Section titled “Custom agent selection and discovery”"
+ },
+ {
+  "id": 8833,
+  "en": "Section titled “Custom agents (Markdown format)”"
+ },
+ {
+  "id": 8834,
+  "en": "Section titled “Custom headers”"
+ },
+ {
+  "id": 8835,
+  "en": "Section titled “Custom status line scripting”"
+ },
+ {
+  "id": 8836,
+  "en": "Section titled “Custom status lines and terminal titles”"
+ },
+ {
+  "id": 8837,
+  "en": "Section titled “Custom subagents”"
+ },
+ {
+  "id": 8838,
+  "en": "Section titled “Custom system instructions”"
+ },
+ {
+  "id": 8839,
+  "en": "Section titled “Custom title scripting”"
+ },
+ {
+  "id": 8840,
+  "en": "Section titled “Custom tools and agent skills”"
+ },
+ {
+  "id": 8841,
+  "en": "Section titled “Customizations”"
+ },
+ {
+  "id": 8842,
+  "en": "Section titled “Customize the submit and newline keys”"
+ },
+ {
+  "id": 8843,
+  "en": "Section titled “Cycle execution modes during a session”"
+ },
+ {
+  "id": 8844,
+  "en": "Section titled “Data collection settings”"
+ },
+ {
+  "id": 8845,
+  "en": "Section titled “Declarative policy engine”"
+ },
+ {
+  "id": 8846,
+  "en": "Section titled “Deep dive”"
+ },
+ {
+  "id": 8847,
+  "en": "Section titled “Deep root-cause investigation”"
+ },
+ {
+  "id": 8848,
+  "en": "Section titled “Deep-dive monitoring”"
+ },
+ {
+  "id": 8849,
+  "en": "Section titled “Default CLI system behaviors and guardrails”"
+ },
+ {
+  "id": 8850,
+  "en": "Section titled “Default keybindings”"
+ },
+ {
+  "id": 8851,
+  "en": "Section titled “Default project execution”"
+ },
+ {
+  "id": 8852,
+  "en": "Section titled “Default system behaviors and guardrails”"
+ },
+ {
+  "id": 8853,
+  "en": "Section titled “Deleting a conversation”"
+ },
+ {
+  "id": 8854,
+  "en": "Section titled “Deleting a permission rule”"
+ },
+ {
+  "id": 8855,
+  "en": "Section titled “Denylist”"
+ },
+ {
+  "id": 8856,
+  "en": "Section titled “Desktop troubleshooting”"
+ },
+ {
+  "id": 8857,
+  "en": "Section titled “Detailed “teleport” navigation (Alt+J)”"
+ },
+ {
+  "id": 8858,
+  "en": "Section titled “Dictating a prompt”"
+ },
+ {
+  "id": 8859,
+  "en": "Section titled “Dictation controls”"
+ },
+ {
+  "id": 8860,
+  "en": "Section titled “Diff command (/diff)”"
+ },
+ {
+  "id": 8861,
+  "en": "Section titled “Directory mapping”"
+ },
+ {
+  "id": 8862,
+  "en": "Section titled “Directory structure”"
+ },
+ {
+  "id": 8863,
+  "en": "Section titled “Directory-scoped rules”"
+ },
+ {
+  "id": 8864,
+  "en": "Section titled “Discover tab”"
+ },
+ {
+  "id": 8865,
+  "en": "Section titled “Display and rendering”"
+ },
+ {
+  "id": 8866,
+  "en": "Section titled “Documentation pillars”"
+ },
+ {
+  "id": 8867,
+  "en": "Section titled “Does Google Antigravity currently support worktrees?”"
+ },
+ {
+  "id": 8868,
+  "en": "Section titled “Download and install”"
+ },
+ {
+  "id": 8869,
+  "en": "Section titled “Drive a session programmatically”"
+ },
+ {
+  "id": 8870,
+  "en": "Section titled “Dynamic self-cloning subagents”"
+ },
+ {
+  "id": 8871,
+  "en": "Section titled “Edit text”"
+ },
+ {
+  "id": 8872,
+  "en": "Section titled “Editing a permission rule”"
+ },
+ {
+  "id": 8873,
+  "en": "Section titled “Editing prompts in $EDITOR”"
+ },
+ {
+  "id": 8874,
+  "en": "Section titled “Editor and notifications”"
+ },
+ {
+  "id": 8875,
+  "en": "Section titled “Editor commands and shortcuts”"
+ },
+ {
+  "id": 8876,
+  "en": "Section titled “Effort command (/effort)”"
+ },
+ {
+  "id": 8877,
+  "en": "Section titled “Enable Remote Control in an active session (/remote-control)”"
+ },
+ {
+  "id": 8878,
+  "en": "Section titled “Enable Vim editor mode”"
+ },
+ {
+  "id": 8879,
+  "en": "Section titled “Enable emulator clipboard forwarding”"
+ },
+ {
+  "id": 8880,
+  "en": "Section titled “Enable or disable explicitly”"
+ },
+ {
+  "id": 8881,
+  "en": "Section titled “Enable the Gemini API key”"
+ },
+ {
+  "id": 8882,
+  "en": "Section titled “Enabling Remote Control in the Antigravity App”"
+ },
+ {
+  "id": 8883,
+  "en": "Section titled “Enabling sandboxing”"
+ },
+ {
+  "id": 8884,
+  "en": "Section titled “End a session”"
+ },
+ {
+  "id": 8885,
+  "en": "Section titled “Enrich your prompting context”"
+ },
+ {
+  "id": 8886,
+  "en": "Section titled “Enterprise teams and organizations”"
+ },
+ {
+  "id": 8887,
+  "en": "Section titled “Establish structured permissions”"
+ },
+ {
+  "id": 8888,
+  "en": "Section titled “Establish verification loops”"
+ },
+ {
+  "id": 8889,
+  "en": "Section titled “Example Markdown custom agent (code-auditor.md)”"
+ },
+ {
+  "id": 8890,
+  "en": "Section titled “Example script”"
+ },
+ {
+  "id": 8891,
+  "en": "Section titled “Example settings.json”"
+ },
+ {
+  "id": 8892,
+  "en": "Section titled “Example tasks”"
+ },
+ {
+  "id": 8893,
+  "en": "Section titled “Example: run the agent in CI”"
+ },
+ {
+  "id": 8894,
+  "en": "Section titled “Example”"
+ },
+ {
+  "id": 8895,
+  "en": "Section titled “Execution paths”"
+ },
+ {
+  "id": 8896,
+  "en": "Section titled “Exit confirmation screen”"
+ },
+ {
+  "id": 8897,
+  "en": "Section titled “Expected import output”"
+ },
+ {
+  "id": 8898,
+  "en": "Section titled “Explore, plan, then execute”"
+ },
+ {
+  "id": 8899,
+  "en": "Section titled “Export and initialize your app”"
+ },
+ {
+  "id": 8900,
+  "en": "Section titled “External OpenAI-compatible servers”"
+ },
+ {
+  "id": 8901,
+  "en": "Section titled “FAQ”"
+ },
+ {
+  "id": 8902,
+  "en": "Section titled “Fan out using parallel subagents”"
+ },
+ {
+  "id": 8903,
+  "en": "Section titled “Field reference”"
+ },
+ {
+  "id": 8904,
+  "en": "Section titled “File and directory operations”"
+ },
+ {
+  "id": 8905,
+  "en": "Section titled “File detail view”"
+ },
+ {
+  "id": 8906,
+  "en": "Section titled “File includes”"
+ },
+ {
+  "id": 8907,
+  "en": "Section titled “File list view (VCS and Turn modes)”"
+ },
+ {
+  "id": 8908,
+  "en": "Section titled “File system access”"
+ },
+ {
+  "id": 8909,
+  "en": "Section titled “Filtering by file path”"
+ },
+ {
+  "id": 8910,
+  "en": "Section titled “Firebase Studio migration”"
+ },
+ {
+  "id": 8911,
+  "en": "Section titled “First-launch onboarding”"
+ },
+ {
+  "id": 8912,
+  "en": "Section titled “Flag reference”"
+ },
+ {
+  "id": 8913,
+  "en": "Section titled “Folders”"
+ },
+ {
+  "id": 8914,
+  "en": "Section titled “Forking workflow”"
+ },
+ {
+  "id": 8915,
+  "en": "Section titled “Format and customization”"
+ },
+ {
+  "id": 8916,
+  "en": "Section titled “Frequently asked questions”"
+ },
+ {
+  "id": 8917,
+  "en": "Section titled “Frontier models and dynamic reasoning”"
+ },
+ {
+  "id": 8918,
+  "en": "Section titled “Frontmatter configuration (YAML)”"
+ },
+ {
+  "id": 8919,
+  "en": "Section titled “Frontmatter fields”"
+ },
+ {
+  "id": 8920,
+  "en": "Section titled “Full JSON schema”"
+ },
+ {
+  "id": 8921,
+  "en": "Section titled “Gemini Enterprise"
+ },
+ {
+  "id": 8922,
+  "en": "Section titled “Gemini Enterprise subscription setup”"
+ },
+ {
+  "id": 8923,
+  "en": "Section titled “Gemini Enterprise”"
+ },
+ {
+  "id": 8924,
+  "en": "Section titled “Get started”"
+ },
+ {
+  "id": 8925,
+  "en": "Section titled “Getting started by surface”"
+ },
+ {
+  "id": 8926,
+  "en": "Section titled “Global and workspace server configs”"
+ },
+ {
+  "id": 8927,
+  "en": "Section titled “Global controls”"
+ },
+ {
+  "id": 8928,
+  "en": "Section titled “Global rules”"
+ },
+ {
+  "id": 8929,
+  "en": "Section titled “Global settings”"
+ },
+ {
+  "id": 8930,
+  "en": "Section titled “Goal command (/goal)”"
+ },
+ {
+  "id": 8931,
+  "en": "Section titled “Google Antigravity SDK”"
+ },
+ {
+  "id": 8932,
+  "en": "Section titled “Google Cloud SSO”"
+ },
+ {
+  "id": 8933,
+  "en": "Section titled “Google Cloud project and API setup”"
+ },
+ {
+  "id": 8934,
+  "en": "Section titled “Google credentials”"
+ },
+ {
+  "id": 8935,
+  "en": "Section titled “Granular line commenting”"
+ },
+ {
+  "id": 8936,
+  "en": "Section titled “Handle exit codes and errors”"
+ },
+ {
+  "id": 8937,
+  "en": "Section titled “Headless daemon issues”"
+ },
+ {
+  "id": 8938,
+  "en": "Section titled “Headless mode”"
+ },
+ {
+  "id": 8939,
+  "en": "Section titled “Hook definition fields”"
+ },
+ {
+  "id": 8940,
+  "en": "Section titled “Hook handler configuration”"
+ },
+ {
+  "id": 8941,
+  "en": "Section titled “Hooks”"
+ },
+ {
+  "id": 8942,
+  "en": "Section titled “How /plan works”"
+ },
+ {
+  "id": 8943,
+  "en": "Section titled “How ADC resolves credentials, project, and location”"
+ },
+ {
+  "id": 8944,
+  "en": "Section titled “How Boost works”"
+ },
+ {
+  "id": 8945,
+  "en": "Section titled “How do I get support?”"
+ },
+ {
+  "id": 8946,
+  "en": "Section titled “How do I sign in with a Google Cloud project?”"
+ },
+ {
+  "id": 8947,
+  "en": "Section titled “How do I submit a legal notice or regulatory inquiry?”"
+ },
+ {
+  "id": 8948,
+  "en": "Section titled “How do I upgrade to a paid Google AI plan?”"
+ },
+ {
+  "id": 8949,
+  "en": "Section titled “How goal mode works”"
+ },
+ {
+  "id": 8950,
+  "en": "Section titled “How interactive Remote Control works”"
+ },
+ {
+  "id": 8951,
+  "en": "Section titled “How it works”"
+ },
+ {
+  "id": 8952,
+  "en": "Section titled “How the agent uses skills”"
+ },
+ {
+  "id": 8953,
+  "en": "Section titled “How the daemon runs”"
+ },
+ {
+  "id": 8954,
+  "en": "Section titled “How to enable”"
+ },
+ {
+  "id": 8955,
+  "en": "Section titled “How to use /boost”"
+ },
+ {
+  "id": 8956,
+  "en": "Section titled “How to use /plan”"
+ },
+ {
+  "id": 8957,
+  "en": "Section titled “How to use /teamwork-preview”"
+ },
+ {
+  "id": 8958,
+  "en": "Section titled “IDE extensions”"
+ },
+ {
+  "id": 8959,
+  "en": "Section titled “Idle”"
+ },
+ {
+  "id": 8960,
+  "en": "Section titled “Implementation plan”"
+ },
+ {
+  "id": 8961,
+  "en": "Section titled “Implicit permission rules”"
+ },
+ {
+  "id": 8962,
+  "en": "Section titled “Important API provisioning advisory”"
+ },
+ {
+  "id": 8963,
+  "en": "Section titled “Importing from the Antigravity App”"
+ },
+ {
+  "id": 8964,
+  "en": "Section titled “Include decision trees”"
+ },
+ {
+  "id": 8965,
+  "en": "Section titled “Individual developers”"
+ },
+ {
+  "id": 8966,
+  "en": "Section titled “Inline /plugin commands”"
+ },
+ {
+  "id": 8967,
+  "en": "Section titled “Inline mode (never)”"
+ },
+ {
+  "id": 8968,
+  "en": "Section titled “Inline tool approvals”"
+ },
+ {
+  "id": 8969,
+  "en": "Section titled “Input and output contract”"
+ },
+ {
+  "id": 8970,
+  "en": "Section titled “Inspect or override effort in headless mode”"
+ },
+ {
+  "id": 8971,
+  "en": "Section titled “Inspecting subagent progress”"
+ },
+ {
+  "id": 8972,
+  "en": "Section titled “Install from your shell (agy plugin)”"
+ },
+ {
+  "id": 8973,
+  "en": "Section titled “Installation and setup”"
+ },
+ {
+  "id": 8974,
+  "en": "Section titled “Installation flags”"
+ },
+ {
+  "id": 8975,
+  "en": "Section titled “Installed tab”"
+ },
+ {
+  "id": 8976,
+  "en": "Section titled “Integrated terminal”"
+ },
+ {
+  "id": 8977,
+  "en": "Section titled “Integrity modes”"
+ },
+ {
+  "id": 8978,
+  "en": "Section titled “IntelliJ-based IDEs”"
+ },
+ {
+  "id": 8979,
+  "en": "Section titled “Inter-agent communication and nesting limits”"
+ },
+ {
+  "id": 8980,
+  "en": "Section titled “Interacting with plan artifacts”"
+ },
+ {
+  "id": 8981,
+  "en": "Section titled “Interaction and media”"
+ },
+ {
+  "id": 8982,
+  "en": "Section titled “Interaction keybindings”"
+ },
+ {
+  "id": 8983,
+  "en": "Section titled “Interaction with strict mode”"
+ },
+ {
+  "id": 8984,
+  "en": "Section titled “Interactive CLI permission prompts”"
+ },
+ {
+  "id": 8985,
+  "en": "Section titled “Interactive MCP manager”"
+ },
+ {
+  "id": 8986,
+  "en": "Section titled “Interactive diff viewer panels”"
+ },
+ {
+  "id": 8987,
+  "en": "Section titled “Interactive loop with human approval”"
+ },
+ {
+  "id": 8988,
+  "en": "Section titled “Interactive mode issues”"
+ },
+ {
+  "id": 8989,
+  "en": "Section titled “Interactive mode vs. headless background daemon”"
+ },
+ {
+  "id": 8990,
+  "en": "Section titled “Interactive mode”"
+ },
+ {
+  "id": 8991,
+  "en": "Section titled “Interactive panel features”"
+ },
+ {
+  "id": 8992,
+  "en": "Section titled “Interactive permission prompts”"
+ },
+ {
+  "id": 8993,
+  "en": "Section titled “Interactive plugins manager (/plugin)”"
+ },
+ {
+  "id": 8994,
+  "en": "Section titled “Interactive prompts”"
+ },
+ {
+  "id": 8995,
+  "en": "Section titled “Interactive session picker”"
+ },
+ {
+  "id": 8996,
+  "en": "Section titled “Interactive steering and feedback”"
+ },
+ {
+  "id": 8997,
+  "en": "Section titled “Interactive toggling”"
+ },
+ {
+  "id": 8998,
+  "en": "Section titled “Interrupting active sessions”"
+ },
+ {
+  "id": 8999,
+  "en": "Section titled “Invoking skills in the Antigravity App”"
+ },
+ {
+  "id": 9000,
+  "en": "Section titled “Invoking subagents”"
+ },
+ {
+  "id": 9001,
+  "en": "Section titled “JSON hooks”"
+ },
+ {
+  "id": 9002,
+  "en": "Section titled “JSON payload example”"
+ },
+ {
+  "id": 9003,
+  "en": "Section titled “JSON state payload schema”"
+ },
+ {
+  "id": 9004,
+  "en": "Section titled “JSON”"
+ },
+ {
+  "id": 9005,
+  "en": "Section titled “Keep skills focused”"
+ },
+ {
+  "id": 9006,
+  "en": "Section titled “Key differences: workspace vs. projects”"
+ },
+ {
+  "id": 9007,
+  "en": "Section titled “Key use cases”"
+ },
+ {
+  "id": 9008,
+  "en": "Section titled “Keybindings configuration”"
+ },
+ {
+  "id": 9009,
+  "en": "Section titled “Keybindings file location”"
+ },
+ {
+  "id": 9010,
+  "en": "Section titled “Keybindings”"
+ },
+ {
+  "id": 9011,
+  "en": "Section titled “Keyboard ergonomics”"
+ },
+ {
+  "id": 9012,
+  "en": "Section titled “Keyboard shortcuts reference”"
+ },
+ {
+  "id": 9013,
+  "en": "Section titled “Keyboard shortcuts”"
+ },
+ {
+  "id": 9014,
+  "en": "Section titled “Killed”"
+ },
+ {
+  "id": 9015,
+  "en": "Section titled “Launch directly with Remote Control (--remote-control)”"
+ },
+ {
+  "id": 9016,
+  "en": "Section titled “Launching sessions with projects”"
+ },
+ {
+  "id": 9017,
+  "en": "Section titled “Learn command (/learn)”"
+ },
+ {
+  "id": 9018,
+  "en": "Section titled “Learn how to navigate Antigravity”"
+ },
+ {
+  "id": 9019,
+  "en": "Section titled “Lifecycle hooks and cost auditing”"
+ },
+ {
+  "id": 9020,
+  "en": "Section titled “Lifecycle hooks, triggers, and session persistence”"
+ },
+ {
+  "id": 9021,
+  "en": "Section titled “LiteRT configuration options”"
+ },
+ {
+  "id": 9022,
+  "en": "Section titled “Literal (fixed-string) matching”"
+ },
+ {
+  "id": 9023,
+  "en": "Section titled “Live bidirectional synchronization”"
+ },
+ {
+  "id": 9024,
+  "en": "Section titled “Local silent keyring sign-in”"
+ },
+ {
+  "id": 9025,
+  "en": "Section titled “MCP authentication”"
+ },
+ {
+  "id": 9026,
+  "en": "Section titled “MCP config formatting changes”"
+ },
+ {
+  "id": 9027,
+  "en": "Section titled “MCP configuration properties”"
+ },
+ {
+  "id": 9028,
+  "en": "Section titled “MCP configuration structure”"
+ },
+ {
+  "id": 9029,
+  "en": "Section titled “MCP permissions and access control”"
+ },
+ {
+  "id": 9030,
+  "en": "Section titled “Manage TUI sessions proactively”"
+ },
+ {
+  "id": 9031,
+  "en": "Section titled “Manage active schedules”"
+ },
+ {
+  "id": 9032,
+  "en": "Section titled “Manage context growth”"
+ },
+ {
+  "id": 9033,
+  "en": "Section titled “Manage installed plugins”"
+ },
+ {
+  "id": 9034,
+  "en": "Section titled “Manage plugins from your shell (agy plugin)”"
+ },
+ {
+  "id": 9035,
+  "en": "Section titled “Manage plugins with /plugin (Marketplace and installed)”"
+ },
+ {
+  "id": 9036,
+  "en": "Section titled “Managing agents: the /agents panel”"
+ },
+ {
+  "id": 9037,
+  "en": "Section titled “Managing conversations”"
+ },
+ {
+  "id": 9038,
+  "en": "Section titled “Managing hooks in Antigravity CLI”"
+ },
+ {
+  "id": 9039,
+  "en": "Section titled “Managing hooks in Antigravity IDE”"
+ },
+ {
+  "id": 9040,
+  "en": "Section titled “Managing hooks in the Antigravity App”"
+ },
+ {
+  "id": 9041,
+  "en": "Section titled “Managing permissions interactively”"
+ },
+ {
+  "id": 9042,
+  "en": "Section titled “Managing plugins by surface”"
+ },
+ {
+  "id": 9043,
+  "en": "Section titled “Managing rules in Antigravity CLI”"
+ },
+ {
+  "id": 9044,
+  "en": "Section titled “Managing rules in Antigravity IDE and extensions”"
+ },
+ {
+  "id": 9045,
+  "en": "Section titled “Managing rules in the Antigravity App”"
+ },
+ {
+  "id": 9046,
+  "en": "Section titled “Managing skills with plugins”"
+ },
+ {
+  "id": 9047,
+  "en": "Section titled “Managing the daemon”"
+ },
+ {
+  "id": 9048,
+  "en": "Section titled “Managing your session (logging out)”"
+ },
+ {
+  "id": 9049,
+  "en": "Section titled “Manifest file (plugin.json)”"
+ },
+ {
+  "id": 9050,
+  "en": "Section titled “Manifest format (SKILL.md)”"
+ },
+ {
+  "id": 9051,
+  "en": "Section titled “Manual migration guide”"
+ },
+ {
+  "id": 9052,
+  "en": "Section titled “Manual plugin installation”"
+ },
+ {
+  "id": 9053,
+  "en": "Section titled “Marketplace and bundled plugins”"
+ },
+ {
+  "id": 9054,
+  "en": "Section titled “Marketplace”"
+ },
+ {
+  "id": 9055,
+  "en": "Section titled “Matcher”"
+ },
+ {
+  "id": 9056,
+  "en": "Section titled “Migrate from workflows to skills”"
+ },
+ {
+  "id": 9057,
+  "en": "Section titled “Migrate your Firebase Studio project to Antigravity”"
+ },
+ {
+  "id": 9058,
+  "en": "Section titled “Migrating from Gemini CLI”"
+ },
+ {
+  "id": 9059,
+  "en": "Section titled “Miscellaneous”"
+ },
+ {
+  "id": 9060,
+  "en": "Section titled “Model Context Protocol (MCP) integration”"
+ },
+ {
+  "id": 9061,
+  "en": "Section titled “Model Context Protocol (MCP)”"
+ },
+ {
+  "id": 9062,
+  "en": "Section titled “Model quotas (/usage)”"
+ },
+ {
+  "id": 9063,
+  "en": "Section titled “Monitoring background tasks with /tasks”"
+ },
+ {
+  "id": 9064,
+  "en": "Section titled “Move the cursor”"
+ },
+ {
+  "id": 9065,
+  "en": "Section titled “Moving conversations between projects (/fork)”"
+ },
+ {
+  "id": 9066,
+  "en": "Section titled “Multi-agent architecture and roles”"
+ },
+ {
+  "id": 9067,
+  "en": "Section titled “Multi-agent orchestrators”"
+ },
+ {
+  "id": 9068,
+  "en": "Section titled “Multi-agent subagent delegation”"
+ },
+ {
+  "id": 9069,
+  "en": "Section titled “Multi-agent teamwork (/teamwork-preview)”"
+ },
+ {
+  "id": 9070,
+  "en": "Section titled “Multiline composition”"
+ },
+ {
+  "id": 9071,
+  "en": "Section titled “Multimodal attachments”"
+ },
+ {
+  "id": 9072,
+  "en": "Section titled “Naming your machine (headless daemon)”"
+ },
+ {
+  "id": 9073,
+  "en": "Section titled “Navigating and searching conversations”"
+ },
+ {
+  "id": 9074,
+  "en": "Section titled “Navigating the commit tree (Commit mode)”"
+ },
+ {
+  "id": 9075,
+  "en": "Section titled “Navigation and controls”"
+ },
+ {
+  "id": 9076,
+  "en": "Section titled “Navigation and scrolling”"
+ },
+ {
+  "id": 9077,
+  "en": "Section titled “Navigation controls”"
+ },
+ {
+  "id": 9078,
+  "en": "Section titled “Navigation shortcuts”"
+ },
+ {
+  "id": 9079,
+  "en": "Section titled “Need help?”"
+ },
+ {
+  "id": 9080,
+  "en": "Section titled “Network allowlists and mTLS endpoints”"
+ },
+ {
+  "id": 9081,
+  "en": "Section titled “New file creation previews”"
+ },
+ {
+  "id": 9082,
+  "en": "Section titled “Next steps”"
+ },
+ {
+  "id": 9083,
+  "en": "Section titled “Non-trivial refactoring”"
+ },
+ {
+  "id": 9084,
+  "en": "Section titled “OAuth”"
+ },
+ {
+  "id": 9085,
+  "en": "Section titled “On-device execution with LiteRT”"
+ },
+ {
+  "id": 9086,
+  "en": "Section titled “One-shot timers”"
+ },
+ {
+  "id": 9087,
+  "en": "Section titled “Open a result”"
+ },
+ {
+  "id": 9088,
+  "en": "Section titled “Open a reverse tunnel”"
+ },
+ {
+  "id": 9089,
+  "en": "Section titled “Open the context usage panel”"
+ },
+ {
+  "id": 9090,
+  "en": "Section titled “Open the plugin manager in the CLI”"
+ },
+ {
+  "id": 9091,
+  "en": "Section titled “Opening a file and commenting on lines”"
+ },
+ {
+  "id": 9092,
+  "en": "Section titled “Opening a session in a specific project”"
+ },
+ {
+  "id": 9093,
+  "en": "Section titled “Opening the panel”"
+ },
+ {
+  "id": 9094,
+  "en": "Section titled “Operators and motions”"
+ },
+ {
+  "id": 9095,
+  "en": "Section titled “Other”"
+ },
+ {
+  "id": 9096,
+  "en": "Section titled “Output formats”"
+ },
+ {
+  "id": 9097,
+  "en": "Section titled “Outputs, inputs, and streaming”"
+ },
+ {
+  "id": 9098,
+  "en": "Section titled “Overages”"
+ },
+ {
+  "id": 9099,
+  "en": "Section titled “Overview and key benefits”"
+ },
+ {
+  "id": 9100,
+  "en": "Section titled “Overview of /artifact”"
+ },
+ {
+  "id": 9101,
+  "en": "Section titled “Overview”"
+ },
+ {
+  "id": 9102,
+  "en": "Section titled “Panel keybindings reference”"
+ },
+ {
+  "id": 9103,
+  "en": "Section titled “Panel overview”"
+ },
+ {
+  "id": 9104,
+  "en": "Section titled “Parse output with jq”"
+ },
+ {
+  "id": 9105,
+  "en": "Section titled “Pending steps”"
+ },
+ {
+  "id": 9106,
+  "en": "Section titled “Permission presets”"
+ },
+ {
+  "id": 9107,
+  "en": "Section titled “Permission settings”"
+ },
+ {
+  "id": 9108,
+  "en": "Section titled “Permissions and configuration inheritance”"
+ },
+ {
+  "id": 9109,
+  "en": "Section titled “Permissions command (/permissions)”"
+ },
+ {
+  "id": 9110,
+  "en": "Section titled “Permissions in headless mode”"
+ },
+ {
+  "id": 9111,
+  "en": "Section titled “Permissions integration”"
+ },
+ {
+  "id": 9112,
+  "en": "Section titled “Persist or override your default mode”"
+ },
+ {
+  "id": 9113,
+  "en": "Section titled “Personal Google Account”"
+ },
+ {
+  "id": 9114,
+  "en": "Section titled “Personas and system instructions”"
+ },
+ {
+  "id": 9115,
+  "en": "Section titled “Phase 1: Goal and strategy formulation”"
+ },
+ {
+  "id": 9116,
+  "en": "Section titled “Phase 1: prompt crafting (scoping interview)”"
+ },
+ {
+  "id": 9117,
+  "en": "Section titled “Phase 2: Parallel execution and verification”"
+ },
+ {
+  "id": 9118,
+  "en": "Section titled “Phase 2: autonomous execution (structured handoffs)”"
+ },
+ {
+  "id": 9119,
+  "en": "Section titled “Phase 3: Synthesis and delivery”"
+ },
+ {
+  "id": 9120,
+  "en": "Section titled “Plan (/plan)”"
+ },
+ {
+  "id": 9121,
+  "en": "Section titled “Planning and requirements”"
+ },
+ {
+  "id": 9122,
+  "en": "Section titled “Plans”"
+ },
+ {
+  "id": 9123,
+  "en": "Section titled “Plugins”"
+ },
+ {
+  "id": 9124,
+  "en": "Section titled “Point the CLI to a custom endpoint”"
+ },
+ {
+  "id": 9125,
+  "en": "Section titled “PostInvocation”"
+ },
+ {
+  "id": 9126,
+  "en": "Section titled “PostToolUse”"
+ },
+ {
+  "id": 9127,
+  "en": "Section titled “PreInvocation”"
+ },
+ {
+  "id": 9128,
+  "en": "Section titled “PreToolUse”"
+ },
+ {
+  "id": 9129,
+  "en": "Section titled “Prerequisites”"
+ },
+ {
+  "id": 9130,
+  "en": "Section titled “Preview your app”"
+ },
+ {
+  "id": 9131,
+  "en": "Section titled “Print release notes in headless mode”"
+ },
+ {
+  "id": 9132,
+  "en": "Section titled “Product comparison”"
+ },
+ {
+  "id": 9133,
+  "en": "Section titled “Programmatic MCP server setup”"
+ },
+ {
+  "id": 9134,
+  "en": "Section titled “Programmatic authentication”"
+ },
+ {
+  "id": 9135,
+  "en": "Section titled “Project settings”"
+ },
+ {
+  "id": 9136,
+  "en": "Section titled “Projects”"
+ },
+ {
+  "id": 9137,
+  "en": "Section titled “Prompt focus keys”"
+ },
+ {
+  "id": 9138,
+  "en": "Section titled “Prompting and interaction”"
+ },
+ {
+  "id": 9139,
+  "en": "Section titled “Publish your app”"
+ },
+ {
+  "id": 9140,
+  "en": "Section titled “Query syntax”"
+ },
+ {
+  "id": 9141,
+  "en": "Section titled “Quick reference”"
+ },
+ {
+  "id": 9142,
+  "en": "Section titled “Quick resume last session (-c / --continue)”"
+ },
+ {
+  "id": 9143,
+  "en": "Section titled “Quick tips”"
+ },
+ {
+  "id": 9144,
+  "en": "Section titled “Quickstart”"
+ },
+ {
+  "id": 9145,
+  "en": "Section titled “Quota tracking”"
+ },
+ {
+  "id": 9146,
+  "en": "Section titled “Read the results”"
+ },
+ {
+  "id": 9147,
+  "en": "Section titled “Reasoning and autonomy”"
+ },
+ {
+  "id": 9148,
+  "en": "Section titled “Reasoning model”"
+ },
+ {
+  "id": 9149,
+  "en": "Section titled “Recurring cron schedules”"
+ },
+ {
+  "id": 9150,
+  "en": "Section titled “Reflect on the recent session”"
+ },
+ {
+  "id": 9151,
+  "en": "Section titled “Regional endpoints and network allowlists”"
+ },
+ {
+  "id": 9152,
+  "en": "Section titled “Regional endpoints”"
+ },
+ {
+  "id": 9153,
+  "en": "Section titled “Related documentation”"
+ },
+ {
+  "id": 9154,
+  "en": "Section titled “Related resources”"
+ },
+ {
+  "id": 9155,
+  "en": "Section titled “Remote Control headless daemon”"
+ },
+ {
+  "id": 9156,
+  "en": "Section titled “Remote Control”"
+ },
+ {
+  "id": 9157,
+  "en": "Section titled “Remote SSH OAuth flow”"
+ },
+ {
+  "id": 9158,
+  "en": "Section titled “Renaming a conversation”"
+ },
+ {
+  "id": 9159,
+  "en": "Section titled “Reopen previous /btw answers”"
+ },
+ {
+  "id": 9160,
+  "en": "Section titled “Request review (recommended)”"
+ },
+ {
+  "id": 9161,
+  "en": "Section titled “Required schema updates”"
+ },
+ {
+  "id": 9162,
+  "en": "Section titled “Resolution workflow”"
+ },
+ {
+  "id": 9163,
+  "en": "Section titled “Resolution”"
+ },
+ {
+  "id": 9164,
+  "en": "Section titled “Resolve self-updater locks and failures”"
+ },
+ {
+  "id": 9165,
+  "en": "Section titled “Restoring defaults”"
+ },
+ {
+  "id": 9166,
+  "en": "Section titled “Restrictions”"
+ },
+ {
+  "id": 9167,
+  "en": "Section titled “Resume command (/resume)”"
+ },
+ {
+  "id": 9168,
+  "en": "Section titled “Resume specific session (--conversation)”"
+ },
+ {
+  "id": 9169,
+  "en": "Section titled “Resuming an existing conversation”"
+ },
+ {
+  "id": 9170,
+  "en": "Section titled “Resuming sessions”"
+ },
+ {
+  "id": 9171,
+  "en": "Section titled “Revert to default authentication”"
+ },
+ {
+  "id": 9172,
+  "en": "Section titled “Revert to default”"
+ },
+ {
+  "id": 9173,
+  "en": "Section titled “Review and approve the proposal”"
+ },
+ {
+  "id": 9174,
+  "en": "Section titled “Review changes”"
+ },
+ {
+  "id": 9175,
+  "en": "Section titled “Review modifications in default mode”"
+ },
+ {
+  "id": 9176,
+  "en": "Section titled “Reviewing artifacts across surfaces”"
+ },
+ {
+  "id": 9177,
+  "en": "Section titled “Reviewing artifacts”"
+ },
+ {
+  "id": 9178,
+  "en": "Section titled “Reviewing turn history (Turn mode)”"
+ },
+ {
+  "id": 9179,
+  "en": "Section titled “Reviewing workspace changes (VCS mode)”"
+ },
+ {
+  "id": 9180,
+  "en": "Section titled “Rewind history with /rewind”"
+ },
+ {
+  "id": 9181,
+  "en": "Section titled “Rule or skill?”"
+ },
+ {
+  "id": 9182,
+  "en": "Section titled “Rules”"
+ },
+ {
+  "id": 9183,
+  "en": "Section titled “Run /learn”"
+ },
+ {
+  "id": 9184,
+  "en": "Section titled “Run a browser task”"
+ },
+ {
+  "id": 9185,
+  "en": "Section titled “Run a local LiteRT agent”"
+ },
+ {
+  "id": 9186,
+  "en": "Section titled “Run a single prompt”"
+ },
+ {
+  "id": 9187,
+  "en": "Section titled “Run agents with local models”"
+ },
+ {
+  "id": 9188,
+  "en": "Section titled “Run non-interactive commands (-p)”"
+ },
+ {
+  "id": 9189,
+  "en": "Section titled “Run slash and shell commands”"
+ },
+ {
+  "id": 9190,
+  "en": "Section titled “Running a search”"
+ },
+ {
+  "id": 9191,
+  "en": "Section titled “Running”"
+ },
+ {
+  "id": 9192,
+  "en": "Section titled “Runtime data”"
+ },
+ {
+  "id": 9193,
+  "en": "Section titled “Safety and permissions”"
+ },
+ {
+  "id": 9194,
+  "en": "Section titled “Safety policies and permissions”"
+ },
+ {
+  "id": 9195,
+  "en": "Section titled “Safety, workspaces, and isolation”"
+ },
+ {
+  "id": 9196,
+  "en": "Section titled “Sample code and examples”"
+ },
+ {
+  "id": 9197,
+  "en": "Section titled “Sample code”"
+ },
+ {
+  "id": 9198,
+  "en": "Section titled “Schedule command (/schedule)”"
+ },
+ {
+  "id": 9199,
+  "en": "Section titled “Schedule types”"
+ },
+ {
+  "id": 9200,
+  "en": "Section titled “Scheduled tasks”"
+ },
+ {
+  "id": 9201,
+  "en": "Section titled “Schema and file format”"
+ },
+ {
+  "id": 9202,
+  "en": "Section titled “Scoped settings and permissions”"
+ },
+ {
+  "id": 9203,
+  "en": "Section titled “Screenshots”"
+ },
+ {
+  "id": 9204,
+  "en": "Section titled “Search and research”"
+ },
+ {
+  "id": 9205,
+  "en": "Section titled “Secure by default”"
+ },
+ {
+  "id": 9206,
+  "en": "Section titled “Security and governance”"
+ },
+ {
+  "id": 9207,
+  "en": "Section titled “Security presets”"
+ },
+ {
+  "id": 9208,
+  "en": "Section titled “See also”"
+ },
+ {
+  "id": 9209,
+  "en": "Section titled “Select a model, effort, or agent”"
+ },
+ {
+  "id": 9210,
+  "en": "Section titled “Select a model”"
+ },
+ {
+  "id": 9211,
+  "en": "Section titled “Selecting a scope and viewing rules”"
+ },
+ {
+  "id": 9212,
+  "en": "Section titled “Selecting models and thinking levels”"
+ },
+ {
+  "id": 9213,
+  "en": "Section titled “Send a prompt”"
+ },
+ {
+  "id": 9214,
+  "en": "Section titled “Send your comments to the agent”"
+ },
+ {
+  "id": 9215,
+  "en": "Section titled “Separate Chrome profile”"
+ },
+ {
+  "id": 9216,
+  "en": "Section titled “Serve your local microphone”"
+ },
+ {
+  "id": 9217,
+  "en": "Section titled “Session lifecycle”"
+ },
+ {
+  "id": 9218,
+  "en": "Section titled “Session persistence”"
+ },
+ {
+  "id": 9219,
+  "en": "Section titled “SessionStart”"
+ },
+ {
+  "id": 9220,
+  "en": "Section titled “Set effort directly”"
+ },
+ {
+  "id": 9221,
+  "en": "Section titled “Set up LiteRT and Gemma 4 26B A4B”"
+ },
+ {
+  "id": 9222,
+  "en": "Section titled “Setting agentMode in settings.json”"
+ },
+ {
+  "id": 9223,
+  "en": "Section titled “Setting up Application Default Credentials (ADC)”"
+ },
+ {
+  "id": 9224,
+  "en": "Section titled “Setting up preferences”"
+ },
+ {
+  "id": 9225,
+  "en": "Section titled “Settings architecture”"
+ },
+ {
+  "id": 9226,
+  "en": "Section titled “Settings configuration”"
+ },
+ {
+  "id": 9227,
+  "en": "Section titled “Settings”"
+ },
+ {
+  "id": 9228,
+  "en": "Section titled “Sharing diagnostics with support”"
+ },
+ {
+  "id": 9229,
+  "en": "Section titled “Sharing rules across projects”"
+ },
+ {
+  "id": 9230,
+  "en": "Section titled “Shortcuts and commands”"
+ },
+ {
+  "id": 9231,
+  "en": "Section titled “Shorthand newline insertions”"
+ },
+ {
+  "id": 9232,
+  "en": "Section titled “Show help”"
+ },
+ {
+  "id": 9233,
+  "en": "Section titled “Show the mode in a custom status line”"
+ },
+ {
+  "id": 9234,
+  "en": "Section titled “Side question command (/btw)”"
+ },
+ {
+  "id": 9235,
+  "en": "Section titled “Sidecars”"
+ },
+ {
+  "id": 9236,
+  "en": "Section titled “Sign in and license selection”"
+ },
+ {
+  "id": 9237,
+  "en": "Section titled “Sign in by surface”"
+ },
+ {
+  "id": 9238,
+  "en": "Section titled “Sign-in workflow”"
+ },
+ {
+  "id": 9239,
+  "en": "Section titled “Sign-in”"
+ },
+ {
+  "id": 9240,
+  "en": "Section titled “Single-key commands”"
+ },
+ {
+  "id": 9241,
+  "en": "Section titled “Size limits and token budgets”"
+ },
+ {
+  "id": 9242,
+  "en": "Section titled “Skills by surface”"
+ },
+ {
+  "id": 9243,
+  "en": "Section titled “Slash command conversion”"
+ },
+ {
+  "id": 9244,
+  "en": "Section titled “Slash commands and managing balance”"
+ },
+ {
+  "id": 9245,
+  "en": "Section titled “Slash commands overview”"
+ },
+ {
+  "id": 9246,
+  "en": "Section titled “Standalone IDE plugin installation”"
+ },
+ {
+  "id": 9247,
+  "en": "Section titled “Standalone conversations”"
+ },
+ {
+  "id": 9248,
+  "en": "Section titled “Standardize the YAML frontmatter”"
+ },
+ {
+  "id": 9249,
+  "en": "Section titled “Start a goal”"
+ },
+ {
+  "id": 9250,
+  "en": "Section titled “Start a project”"
+ },
+ {
+  "id": 9251,
+  "en": "Section titled “Start in insert mode”"
+ },
+ {
+  "id": 9252,
+  "en": "Section titled “Start the CLI with ANTIGRAVITY_MIC”"
+ },
+ {
+  "id": 9253,
+  "en": "Section titled “Static custom subagents”"
+ },
+ {
+  "id": 9254,
+  "en": "Section titled “Status line command (/statusline)”"
+ },
+ {
+  "id": 9255,
+  "en": "Section titled “Status line customization”"
+ },
+ {
+  "id": 9256,
+  "en": "Section titled “Step-by-step walkthrough”"
+ },
+ {
+  "id": 9257,
+  "en": "Section titled “Stop”"
+ },
+ {
+  "id": 9258,
+  "en": "Section titled “Stream prompts from stdin”"
+ },
+ {
+  "id": 9259,
+  "en": "Section titled “Streaming JSON”"
+ },
+ {
+  "id": 9260,
+  "en": "Section titled “Streaming responses and reasoning”"
+ },
+ {
+  "id": 9261,
+  "en": "Section titled “Strict mode”"
+ },
+ {
+  "id": 9262,
+  "en": "Section titled “Structured output in the stream”"
+ },
+ {
+  "id": 9263,
+  "en": "Section titled “Structured output with Pydantic”"
+ },
+ {
+  "id": 9264,
+  "en": "Section titled “Structured output with a schema”"
+ },
+ {
+  "id": 9265,
+  "en": "Section titled “Subagent lifecycle and states”"
+ },
+ {
+  "id": 9266,
+  "en": "Section titled “Subagent monitoring and control”"
+ },
+ {
+  "id": 9267,
+  "en": "Section titled “Subagents in Antigravity CLI”"
+ },
+ {
+  "id": 9268,
+  "en": "Section titled “Submit with Enter in INSERT mode too”"
+ },
+ {
+  "id": 9269,
+  "en": "Section titled “Submit with Enter in NORMAL mode only”"
+ },
+ {
+  "id": 9270,
+  "en": "Section titled “Submit your prompt”"
+ },
+ {
+  "id": 9271,
+  "en": "Section titled “Submitting prompts”"
+ },
+ {
+  "id": 9272,
+  "en": "Section titled “Subtasks and progress updates”"
+ },
+ {
+  "id": 9273,
+  "en": "Section titled “Supercomplete”"
+ },
+ {
+  "id": 9274,
+  "en": "Section titled “Supported CLI actions and matching rules”"
+ },
+ {
+  "id": 9275,
+  "en": "Section titled “Supported IDEs and editors”"
+ },
+ {
+  "id": 9276,
+  "en": "Section titled “Supported MCP servers”"
+ },
+ {
+  "id": 9277,
+  "en": "Section titled “Supported actions and matching rules”"
+ },
+ {
+  "id": 9278,
+  "en": "Section titled “Supported components”"
+ },
+ {
+  "id": 9279,
+  "en": "Section titled “Supported effort levels”"
+ },
+ {
+  "id": 9280,
+  "en": "Section titled “Supported events”"
+ },
+ {
+  "id": 9281,
+  "en": "Section titled “Supported file types”"
+ },
+ {
+  "id": 9282,
+  "en": "Section titled “Supported frontmatter keys”"
+ },
+ {
+  "id": 9283,
+  "en": "Section titled “Supported models in Gemini Enterprise”"
+ },
+ {
+  "id": 9284,
+  "en": "Section titled “Supported tools”"
+ },
+ {
+  "id": 9285,
+  "en": "Section titled “Switch between modes”"
+ },
+ {
+  "id": 9286,
+  "en": "Section titled “Switching between agents”"
+ },
+ {
+  "id": 9287,
+  "en": "Section titled “Symptom”"
+ },
+ {
+  "id": 9288,
+  "en": "Section titled “System and execution”"
+ },
+ {
+  "id": 9289,
+  "en": "Section titled “System prompt and Markdown body”"
+ },
+ {
+  "id": 9290,
+  "en": "Section titled “Tab-to-Import”"
+ },
+ {
+  "id": 9291,
+  "en": "Section titled “Tab-to-Jump”"
+ },
+ {
+  "id": 9292,
+  "en": "Section titled “Target file autocompletion”"
+ },
+ {
+  "id": 9293,
+  "en": "Section titled “Task groups”"
+ },
+ {
+  "id": 9294,
+  "en": "Section titled “Teach a specific lesson”"
+ },
+ {
+  "id": 9295,
+  "en": "Section titled “Teamwork agent teams (/teamwork-preview)”"
+ },
+ {
+  "id": 9296,
+  "en": "Section titled “Templated system instructions”"
+ },
+ {
+  "id": 9297,
+  "en": "Section titled “Terminal command auto execution”"
+ },
+ {
+  "id": 9298,
+  "en": "Section titled “Terminal commands and the sandbox”"
+ },
+ {
+  "id": 9299,
+  "en": "Section titled “Terminal sandbox mode”"
+ },
+ {
+  "id": 9300,
+  "en": "Section titled “Terminal sandboxing (preview)”"
+ },
+ {
+  "id": 9301,
+  "en": "Section titled “Terminal sandboxing”"
+ },
+ {
+  "id": 9302,
+  "en": "Section titled “Terminal sandbox”"
+ },
+ {
+  "id": 9303,
+  "en": "Section titled “Terminal title customization”"
+ },
+ {
+  "id": 9304,
+  "en": "Section titled “Terminal, browser, and artifact review policies”"
+ },
+ {
+  "id": 9305,
+  "en": "Section titled “Terminating active subagents”"
+ },
+ {
+  "id": 9306,
+  "en": "Section titled “Text objects”"
+ },
+ {
+  "id": 9307,
+  "en": "Section titled “Text”"
+ },
+ {
+  "id": 9308,
+  "en": "Section titled “The cache file”"
+ },
+ {
+  "id": 9309,
+  "en": "Section titled “The four settings categories”"
+ },
+ {
+  "id": 9310,
+  "en": "Section titled “The interactive settings panel”"
+ },
+ {
+  "id": 9311,
+  "en": "Section titled “The prompt box”"
+ },
+ {
+  "id": 9312,
+  "en": "Section titled “Toggle status line”"
+ },
+ {
+  "id": 9313,
+  "en": "Section titled “Token usage categories”"
+ },
+ {
+  "id": 9314,
+  "en": "Section titled “Tool calls in the stream”"
+ },
+ {
+  "id": 9315,
+  "en": "Section titled “Tool confirmations”"
+ },
+ {
+  "id": 9316,
+  "en": "Section titled “Tool group helpers and filtering”"
+ },
+ {
+  "id": 9317,
+  "en": "Section titled “Tools and context”"
+ },
+ {
+  "id": 9318,
+  "en": "Section titled “Triggers”"
+ },
+ {
+  "id": 9319,
+  "en": "Section titled “Troubleshooting API key authentication”"
+ },
+ {
+  "id": 9320,
+  "en": "Section titled “Troubleshooting and diagnostics”"
+ },
+ {
+  "id": 9321,
+  "en": "Section titled “Troubleshooting”"
+ },
+ {
+  "id": 9322,
+  "en": "Section titled “Two-phase workflow”"
+ },
+ {
+  "id": 9323,
+  "en": "Section titled “Under the hood: the session cache”"
+ },
+ {
+  "id": 9324,
+  "en": "Section titled “Understand the context breakdown”"
+ },
+ {
+  "id": 9325,
+  "en": "Section titled “Understanding read_url and execute_url across the platform”"
+ },
+ {
+  "id": 9326,
+  "en": "Section titled “Unified sign-in across IDE extensions”"
+ },
+ {
+  "id": 9327,
+  "en": "Section titled “Unsandboxed commands”"
+ },
+ {
+  "id": 9328,
+  "en": "Section titled “Unsupported messages”"
+ },
+ {
+  "id": 9329,
+  "en": "Section titled “Updated skills paths”"
+ },
+ {
+  "id": 9330,
+  "en": "Section titled “Usage examples”"
+ },
+ {
+  "id": 9331,
+  "en": "Section titled “Usage”"
+ },
+ {
+  "id": 9332,
+  "en": "Section titled “Use scripts as black boxes”"
+ },
+ {
+  "id": 9333,
+  "en": "Section titled “User and enterprise tiers”"
+ },
+ {
+  "id": 9334,
+  "en": "Section titled “User configuration (config.json)”"
+ },
+ {
+  "id": 9335,
+  "en": "Section titled “Using /migrate-workflows”"
+ },
+ {
+  "id": 9336,
+  "en": "Section titled “Using a Gemini API key”"
+ },
+ {
+  "id": 9337,
+  "en": "Section titled “Using settings.json”"
+ },
+ {
+  "id": 9338,
+  "en": "Section titled “Using the credits command”"
+ },
+ {
+  "id": 9339,
+  "en": "Section titled “Using the interactive settings panel”"
+ },
+ {
+  "id": 9340,
+  "en": "Section titled “Using the settings panel”"
+ },
+ {
+  "id": 9341,
+  "en": "Section titled “Verify the migrated skill”"
+ },
+ {
+  "id": 9342,
+  "en": "Section titled “Verify the tunnel connection”"
+ },
+ {
+  "id": 9343,
+  "en": "Section titled “Version control system (VCS) panel”"
+ },
+ {
+  "id": 9344,
+  "en": "Section titled “View release notes in the TUI”"
+ },
+ {
+  "id": 9345,
+  "en": "Section titled “Viewing an artifact”"
+ },
+ {
+  "id": 9346,
+  "en": "Section titled “Viewing your usage”"
+ },
+ {
+  "id": 9347,
+  "en": "Section titled “Vim editor mode”"
+ },
+ {
+  "id": 9348,
+  "en": "Section titled “Visual Studio Code”"
+ },
+ {
+  "id": 9349,
+  "en": "Section titled “Visual Studio”"
+ },
+ {
+  "id": 9350,
+  "en": "Section titled “Visual grid indicators”"
+ },
+ {
+  "id": 9351,
+  "en": "Section titled “Visual rendering modes”"
+ },
+ {
+  "id": 9352,
+  "en": "Section titled “Voice dictation (/voice)”"
+ },
+ {
+  "id": 9353,
+  "en": "Section titled “Voice over SSH”"
+ },
+ {
+  "id": 9354,
+  "en": "Section titled “Voice transcription”"
+ },
+ {
+  "id": 9355,
+  "en": "Section titled “Walkthrough”"
+ },
+ {
+  "id": 9356,
+  "en": "Section titled “What are skills?”"
+ },
+ {
+  "id": 9357,
+  "en": "Section titled “What are the model rate limits?”"
+ },
+ {
+  "id": 9358,
+  "en": "Section titled “What happens if I have both a workflow and a skill with the same name?”"
+ },
+ {
+  "id": 9359,
+  "en": "Section titled “What happens when my computer goes to sleep?”"
+ },
+ {
+  "id": 9360,
+  "en": "Section titled “What is Google Antigravity’s geographical availability?”"
+ },
+ {
+  "id": 9361,
+  "en": "Section titled “What is Google Antigravity’s stance on data collection?”"
+ },
+ {
+  "id": 9362,
+  "en": "Section titled “What is MCP?”"
+ },
+ {
+  "id": 9363,
+  "en": "Section titled “What is a project?”"
+ },
+ {
+  "id": 9364,
+  "en": "Section titled “What the browser subagent can do”"
+ },
+ {
+  "id": 9365,
+  "en": "Section titled “What’s next”"
+ },
+ {
+  "id": 9366,
+  "en": "Section titled “When commands require an exact match”"
+ },
+ {
+  "id": 9367,
+  "en": "Section titled “When to use /boost”"
+ },
+ {
+  "id": 9368,
+  "en": "Section titled “When to use /plan”"
+ },
+ {
+  "id": 9369,
+  "en": "Section titled “Where /learn saves knowledge”"
+ },
+ {
+  "id": 9370,
+  "en": "Section titled “Where rules are stored”"
+ },
+ {
+  "id": 9371,
+  "en": "Section titled “Where should I put global skills?”"
+ },
+ {
+  "id": 9372,
+  "en": "Section titled “Why Antigravity?”"
+ },
+ {
+  "id": 9373,
+  "en": "Section titled “Why am I ineligible for a Google One AI plan?”"
+ },
+ {
+  "id": 9374,
+  "en": "Section titled “Why can I not authenticate into Google Antigravity?”"
+ },
+ {
+  "id": 9375,
+  "en": "Section titled “Why can’t I use third-party software (such as Claude Code, OpenClaw, or OpenCode) with my Antigravity login?”"
+ },
+ {
+  "id": 9376,
+  "en": "Section titled “Why is my age unverified?”"
+ },
+ {
+  "id": 9377,
+  "en": "Section titled “Why migrate to skills?”"
+ },
+ {
+  "id": 9378,
+  "en": "Section titled “Will my workflows stop working immediately?”"
+ },
+ {
+  "id": 9379,
+  "en": "Section titled “Window title command (/title)”"
+ },
+ {
+  "id": 9380,
+  "en": "Section titled “Windows notes”"
+ },
+ {
+  "id": 9381,
+  "en": "Section titled “Windows”"
+ },
+ {
+  "id": 9382,
+  "en": "Section titled “Work with selections”"
+ },
+ {
+  "id": 9383,
+  "en": "Section titled “Workflows and customization”"
+ },
+ {
+  "id": 9384,
+  "en": "Section titled “Workflows using projects”"
+ },
+ {
+  "id": 9385,
+  "en": "Section titled “Workflows”"
+ },
+ {
+  "id": 9386,
+  "en": "Section titled “Workspace scoping”"
+ },
+ {
+  "id": 9387,
+  "en": "Section titled “Worktree selection (local vs. new worktree)”"
+ },
+ {
+  "id": 9388,
+  "en": "Section titled “Write a codebase rule file”"
+ },
+ {
+  "id": 9389,
+  "en": "Section titled “Write clear descriptions”"
+ },
+ {
+  "id": 9390,
+  "en": "Section titled “Write effective goals”"
+ },
+ {
+  "id": 9391,
+  "en": "Section titled “Xcode”"
+ },
+ {
+  "id": 9392,
+  "en": "Section titled “YAML frontmatter and activation modes”"
+ },
+ {
+  "id": 9393,
+  "en": "Section titled “Zed”"
+ },
+ {
+  "id": 9394,
+  "en": "Section titled “agentapi”"
+ },
+ {
+  "id": 9395,
+  "en": "Section titled “macOS and Linux”"
+ },
+ {
+  "id": 9396,
+  "en": "Section titled “schedule builtin”"
+ },
+ {
+  "id": 9397,
+  "en": "Section titled “”Fast-path” confirmations (Ctrl+K)”"
+ },
+ {
+  "id": 9398,
+  "en": "Secure Mode and Security Fixes"
+ },
+ {
+  "id": 9399,
+  "en": "Secure by default"
+ },
+ {
+  "id": 9400,
+  "en": "Secure mode option."
+ },
+ {
+  "id": 9401,
+  "en": "Security"
+ },
+ {
+  "id": 9402,
+  "en": "Security (4 servers)"
+ },
+ {
+  "id": 9403,
+  "en": "Security (IAM, Secret Manager), and Infrastructure as Code (Terraform, gcloud CLI)."
+ },
+ {
+  "id": 9404,
+  "en": "Security > Files and Folders. The agent also no longer reports a blocked file as missing."
+ },
+ {
+  "id": 9405,
+  "en": "Security Preset"
+ },
+ {
+  "id": 9406,
+  "en": "Security and governance"
+ },
+ {
+  "id": 9407,
+  "en": "Security by design"
+ },
+ {
+  "id": 9408,
+  "en": "Security presets"
+ },
+ {
+  "id": 9409,
+  "en": "See FAQ for details"
+ },
+ {
+  "id": 9410,
+  "en": "See also"
+ },
+ {
+  "id": 9411,
+  "en": "See how researchers use Google Antigravity customizations and frontier models to accelerate discovery."
+ },
+ {
+  "id": 9412,
+  "en": "See overview"
+ },
+ {
+  "id": 9413,
+  "en": "See true, VCS-grounded diffs for your current working directory. The panel\nreflects changes on your branch relative to"
+ },
+ {
+  "id": 9414,
+  "en": "See what builders and developers like you have been able to achieve with Google Antigravity."
+ },
+ {
+  "id": 9415,
+  "en": "Seeing Antigravity CLI conversations in Antigravity 2.0."
+ },
+ {
+  "id": 9416,
+  "en": "Seek video"
+ },
+ {
+  "id": 9417,
+  "en": "Select"
+ },
+ {
+  "id": 9418,
+  "en": "Select / Toggle"
+ },
+ {
+  "id": 9419,
+  "en": "Select Authentication Method"
+ },
+ {
+  "id": 9420,
+  "en": "Select Googlebook"
+ },
+ {
+  "id": 9421,
+  "en": "Select Linux"
+ },
+ {
+  "id": 9422,
+  "en": "Select Model"
+ },
+ {
+  "id": 9423,
+  "en": "Select Plan Tier"
+ },
+ {
+  "id": 9424,
+  "en": "Select Windows"
+ },
+ {
+  "id": 9425,
+  "en": "Select a model"
+ },
+ {
+  "id": 9426,
+  "en": "Select a model, effort, or agent"
+ },
+ {
+  "id": 9427,
+  "en": "Select a project under"
+ },
+ {
+  "id": 9428,
+  "en": "Select a setting to open its list of options or a text input field."
+ },
+ {
+  "id": 9429,
+  "en": "Select a task using"
+ },
+ {
+  "id": 9430,
+  "en": "Select agent autonomy level ("
+ },
+ {
+  "id": 9431,
+  "en": "Select all"
+ },
+ {
+  "id": 9432,
+  "en": "Select an Antigravity surface"
+ },
+ {
+  "id": 9433,
+  "en": "Select deployment tier"
+ },
+ {
+  "id": 9434,
+  "en": "Select language"
+ },
+ {
+  "id": 9435,
+  "en": "Select macOS"
+ },
+ {
+  "id": 9436,
+  "en": "Select or create a Google Cloud project"
+ },
+ {
+  "id": 9437,
+  "en": "Select or self-assign a license from the"
+ },
+ {
+  "id": 9438,
+  "en": "Select the"
+ },
+ {
+  "id": 9439,
+  "en": "Select the default reasoning model (persists across sessions)."
+ },
+ {
+  "id": 9440,
+  "en": "Select the official"
+ },
+ {
+  "id": 9441,
+  "en": "Select theme"
+ },
+ {
+  "id": 9442,
+  "en": "Select your surface below to authenticate your account, switch credentials, or configure headless and enterprise environments."
+ },
+ {
+  "id": 9443,
+  "en": "Select your surface below to configure global or workspace-specific rules:"
+ },
+ {
+  "id": 9444,
+  "en": "Select your surface to launch a Teamwork session:"
+ },
+ {
+  "id": 9445,
+  "en": "Select your target"
+ },
+ {
+  "id": 9446,
+  "en": "Selecting Global Scope"
+ },
+ {
+  "id": 9447,
+  "en": "Selecting a scope and viewing rules"
+ },
+ {
+  "id": 9448,
+  "en": "Selecting a subagent from the panel opens a full-screen detail view. This view shows the entirety of the subagent’s conversation, including its steps, thoughts, and tool execution logs."
+ },
+ {
+  "id": 9449,
+  "en": "Selecting and running a Custom Agent directly as a Main Agent in Antigravity 2.0"
+ },
+ {
+  "id": 9450,
+  "en": "Selecting models and thinking levels"
+ },
+ {
+  "id": 9451,
+  "en": "Selection"
+ },
+ {
+  "id": 9452,
+  "en": "Selects"
+ },
+ {
+  "id": 9453,
+  "en": "Self-Service Operations Tooling"
+ },
+ {
+  "id": 9454,
+  "en": "Self-Verification"
+ },
+ {
+  "id": 9455,
+  "en": "Self-improvement"
+ },
+ {
+  "id": 9456,
+  "en": "Self-succession to handle context length limitations"
+ },
+ {
+  "id": 9457,
+  "en": "Self-verification"
+ },
+ {
+  "id": 9458,
+  "en": "Self-verification with Aletheia"
+ },
+ {
+  "id": 9459,
+  "en": "Send a prompt"
+ },
+ {
+  "id": 9460,
+  "en": "Send anyway"
+ },
+ {
+  "id": 9461,
+  "en": "Send link to desktop"
+ },
+ {
+  "id": 9462,
+  "en": "Send prompt"
+ },
+ {
+  "id": 9463,
+  "en": "Send the prompt into"
+ },
+ {
+  "id": 9464,
+  "en": "Send your comments to the agent"
+ },
+ {
+  "id": 9465,
+  "en": "Sending"
+ },
+ {
+  "id": 9466,
+  "en": "Sends a user prompt to the agent and returns the turn response."
+ },
+ {
+  "id": 9467,
+  "en": "Senegal"
+ },
+ {
+  "id": 9468,
+  "en": "Senior Full-Stack Engineer"
+ },
+ {
+  "id": 9469,
+  "en": "Senior Interaction Designer"
+ },
+ {
+  "id": 9470,
+  "en": "Senior Software Engineer"
+ },
+ {
+  "id": 9471,
+  "en": "Senior Territory Manager"
+ },
+ {
+  "id": 9472,
+  "en": "Sentinel"
+ },
+ {
+  "id": 9473,
+  "en": "Separate Chrome profile"
+ },
+ {
+  "id": 9474,
+  "en": "Separate Chrome profile - Antigravity IDE"
+ },
+ {
+  "id": 9475,
+  "en": "Separate Chrome profile - Antigravity IDE Antigravity IDE Features"
+ },
+ {
+  "id": 9476,
+  "en": "Separate Chrome profile | Google Antigravity Docs"
+ },
+ {
+  "id": 9477,
+  "en": "Separately, Teamwork contributed to the ideation of Swiss Parlay, incorporating optimizations from Swiss Table to"
+ },
+ {
+  "id": 9478,
+  "en": "September 1, 2026"
+ },
+ {
+  "id": 9479,
+  "en": "September 10, 2026"
+ },
+ {
+  "id": 9480,
+  "en": "September 11, 2026"
+ },
+ {
+  "id": 9481,
+  "en": "September 12, 2026"
+ },
+ {
+  "id": 9482,
+  "en": "September 14, 2026"
+ },
+ {
+  "id": 9483,
+  "en": "September 15, 2026"
+ },
+ {
+  "id": 9484,
+  "en": "September 16, 2026"
+ },
+ {
+  "id": 9485,
+  "en": "September 17, 2026"
+ },
+ {
+  "id": 9486,
+  "en": "September 18, 2026"
+ },
+ {
+  "id": 9487,
+  "en": "September 19, 2026"
+ },
+ {
+  "id": 9488,
+  "en": "September 2, 2026"
+ },
+ {
+  "id": 9489,
+  "en": "September 21, 2026"
+ },
+ {
+  "id": 9490,
+  "en": "September 22, 2026"
+ },
+ {
+  "id": 9491,
+  "en": "September 23, 2026"
+ },
+ {
+  "id": 9492,
+  "en": "September 24, 2026"
+ },
+ {
+  "id": 9493,
+  "en": "September 25, 2026"
+ },
+ {
+  "id": 9494,
+  "en": "September 27, 2026"
+ },
+ {
+  "id": 9495,
+  "en": "September 28, 2026"
+ },
+ {
+  "id": 9496,
+  "en": "September 29, 2026"
+ },
+ {
+  "id": 9497,
+  "en": "September 3, 2026"
+ },
+ {
+  "id": 9498,
+  "en": "September 30, 2026"
+ },
+ {
+  "id": 9499,
+  "en": "September 4, 2026"
+ },
+ {
+  "id": 9500,
+  "en": "September 5, 2026"
+ },
+ {
+  "id": 9501,
+  "en": "September 8, 2026"
+ },
+ {
+  "id": 9502,
+  "en": "September 9, 2026"
+ },
+ {
+  "id": 9503,
+  "en": "Sequence removals in producer-to-consumer order across storage, backend services, and UI layers without breaking builds."
+ },
+ {
+  "id": 9504,
+  "en": "Sequential Thinking"
+ },
+ {
+  "id": 9505,
+  "en": "Serbia"
+ },
+ {
+  "id": 9506,
+  "en": "Serve your local microphone"
+ },
+ {
+  "id": 9507,
+  "en": "Service Prototyping"
+ },
+ {
+  "id": 9508,
+  "en": "Service Tier Loss"
+ },
+ {
+  "id": 9509,
+  "en": "Service and protocol"
+ },
+ {
+  "id": 9510,
+  "en": "Service tier ingestion"
+ },
+ {
+  "id": 9511,
+  "en": "Session Picker"
+ },
+ {
+  "id": 9512,
+  "en": "Session budget enforcement and stop reasons"
+ },
+ {
+  "id": 9513,
+  "en": "Session hook collections"
+ },
+ {
+  "id": 9514,
+  "en": "Session lifecycle"
+ },
+ {
+  "id": 9515,
+  "en": "Session persistence"
+ },
+ {
+  "id": 9516,
+  "en": "Session persistence allows you to persist and restore stateful sessions across\napplication restarts. Note that"
+ },
+ {
+  "id": 9517,
+  "en": "Session-scoped Remote Control, unlimited headless run timeouts, structured error reporting, and artifact text selection"
+ },
+ {
+  "id": 9518,
+  "en": "SessionStart"
+ },
+ {
+  "id": 9519,
+  "en": "Set"
+ },
+ {
+  "id": 9520,
+  "en": "Set Effort"
+ },
+ {
+  "id": 9521,
+  "en": "Set a"
+ },
+ {
+  "id": 9522,
+  "en": "Set a custom"
+ },
+ {
+  "id": 9523,
+  "en": "Set a one-time timer or a recurring cron schedule that wakes the agent with an\ninstruction, without blocking the conversation while it waits."
+ },
+ {
+  "id": 9524,
+  "en": "Set effort directly"
+ },
+ {
+  "id": 9525,
+  "en": "Set it with the"
+ },
+ {
+  "id": 9526,
+  "en": "Set or inspect the active model’s"
+ },
+ {
+  "id": 9527,
+  "en": "Set recurring schedules or one-off timers using the /schedule command or Scheduled Tasks."
+ },
+ {
+  "id": 9528,
+  "en": "Set recurring schedules to triage overnight tickets, audit pending pull requests, and deliver morning priority briefings."
+ },
+ {
+  "id": 9529,
+  "en": "Set the active model’s"
+ },
+ {
+  "id": 9530,
+  "en": "Set to"
+ },
+ {
+  "id": 9531,
+  "en": "Set up LiteRT and Gemma 4 26B A4B"
+ },
+ {
+  "id": 9532,
+  "en": "Set up the Antigravity agent in IntelliJ IDEA, PyCharm, WebStorm, GoLand, and Rider."
+ },
+ {
+  "id": 9533,
+  "en": "Set verbosity to"
+ },
+ {
+  "id": 9534,
+  "en": "Set your Gemini API key in your environment:"
+ },
+ {
+  "id": 9535,
+  "en": "Sets Gemini API credentials in the environment."
+ },
+ {
+  "id": 9536,
+  "en": "Setting"
+ },
+ {
+  "id": 9537,
+  "en": "Setting agentMode in settings.json"
+ },
+ {
+  "id": 9538,
+  "en": "Setting up Application Default Credentials (ADC)"
+ },
+ {
+  "id": 9539,
+  "en": "Setting up preferences"
+ },
+ {
+  "id": 9540,
+  "en": "Setting up security shouldn’t slow down your shipping velocity. With our new"
+ },
+ {
+  "id": 9541,
+  "en": "Settings"
+ },
+ {
+  "id": 9542,
+  "en": "Settings > General > Permission Settings"
+ },
+ {
+  "id": 9543,
+  "en": "Settings Antigravity App Features"
+ },
+ {
+  "id": 9544,
+  "en": "Settings Editor Overlay"
+ },
+ {
+  "id": 9545,
+  "en": "Settings Isolation"
+ },
+ {
+  "id": 9546,
+  "en": "Settings Review Policy Manual"
+ },
+ {
+  "id": 9547,
+  "en": "Settings Review Policy Proceed"
+ },
+ {
+  "id": 9548,
+  "en": "Settings alignment"
+ },
+ {
+  "id": 9549,
+  "en": "Settings and permissions are both scoped at the project level:"
+ },
+ {
+  "id": 9550,
+  "en": "Settings architecture"
+ },
+ {
+  "id": 9551,
+  "en": "Settings are organized into four distinct scopes to keep configurations clean\nand isolated:"
+ },
+ {
+  "id": 9552,
+  "en": "Settings configuration"
+ },
+ {
+  "id": 9553,
+  "en": "Settings descriptions now use consistent wording throughout, and two typos in the shortcut and host address settings were fixed."
+ },
+ {
+  "id": 9554,
+  "en": "Settings displays clear warnings with file paths and a copy button when configuration or project files fail to parse."
+ },
+ {
+  "id": 9555,
+  "en": "Settings inherited globally from the machine."
+ },
+ {
+  "id": 9556,
+  "en": "Settings overview"
+ },
+ {
+  "id": 9557,
+  "en": "Settings panel"
+ },
+ {
+  "id": 9558,
+  "en": "Settings | Google Antigravity Docs"
+ },
+ {
+  "id": 9559,
+  "en": "Settings, Artifacts, and Stability"
+ },
+ {
+  "id": 9560,
+  "en": "Settings, artifacts, and terminals opened in their own tab now load faster and no longer flash an empty container first."
+ },
+ {
+  "id": 9561,
+  "en": "Settings, rendering, and keybindings"
+ },
+ {
+  "id": 9562,
+  "en": "Seven open problems solved"
+ },
+ {
+  "id": 9563,
+  "en": "Several overall UX improvements for performance, accessibility, and project configurations."
+ },
+ {
+  "id": 9564,
+  "en": "Seychelles"
+ },
+ {
+  "id": 9565,
+  "en": "Share"
+ },
+ {
+  "id": 9566,
+  "en": "Share on Bluesky"
+ },
+ {
+  "id": 9567,
+  "en": "Share on LinkedIn"
+ },
+ {
+  "id": 9568,
+  "en": "Share on X"
+ },
+ {
+  "id": 9569,
+  "en": "Share options"
+ },
+ {
+  "id": 9570,
+  "en": "Share this post"
+ },
+ {
+  "id": 9571,
+  "en": "Shared"
+ },
+ {
+  "id": 9572,
+  "en": "Shared Prototyping Framework"
+ },
+ {
+  "id": 9573,
+  "en": "Shared live stream"
+ },
+ {
+  "id": 9574,
+  "en": "Shared quota across Gemini models"
+ },
+ {
+  "id": 9575,
+  "en": "Shared transcripts"
+ },
+ {
+  "id": 9576,
+  "en": "Shared working tree"
+ },
+ {
+  "id": 9577,
+  "en": "Sharing diagnostics with support"
+ },
+ {
+  "id": 9578,
+  "en": "Sharing rules across projects"
+ },
+ {
+  "id": 9579,
+  "en": "Sheet Synthesis"
+ },
+ {
+  "id": 9580,
+  "en": "Shortcut"
+ },
+ {
+  "id": 9581,
+  "en": "Shortcut / Command"
+ },
+ {
+  "id": 9582,
+  "en": "Shortcuts"
+ },
+ {
+  "id": 9583,
+  "en": "Shortcuts and commands"
+ },
+ {
+  "id": 9584,
+  "en": "Shorthand newline insertions"
+ },
+ {
+  "id": 9585,
+  "en": "Show Feedback Survey ("
+ },
+ {
+  "id": 9586,
+  "en": "Show Tips ("
+ },
+ {
+  "id": 9587,
+  "en": "Show all details"
+ },
+ {
+  "id": 9588,
+  "en": "Show help"
+ },
+ {
+  "id": 9589,
+  "en": "Show the mode in a custom status line"
+ },
+ {
+  "id": 9590,
+  "en": "Showing all 21 use cases"
+ },
+ {
+  "id": 9591,
+  "en": "Shutdown connection handshake"
+ },
+ {
+  "id": 9592,
+  "en": "Side Question"
+ },
+ {
+  "id": 9593,
+  "en": "Side panel - Antigravity IDE"
+ },
+ {
+  "id": 9594,
+  "en": "Side panel - Antigravity IDE Antigravity IDE Features"
+ },
+ {
+  "id": 9595,
+  "en": "Side panel | Google Antigravity Docs"
+ },
+ {
+  "id": 9596,
+  "en": "Side question ("
+ },
+ {
+  "id": 9597,
+  "en": "Side question (/btw)"
+ },
+ {
+  "id": 9598,
+  "en": "Side question command ("
+ },
+ {
+  "id": 9599,
+  "en": "Side question command (/btw)"
+ },
+ {
+  "id": 9600,
+  "en": "Side question command (/btw) - Antigravity CLI"
+ },
+ {
+  "id": 9601,
+  "en": "Side question command (/btw) - Antigravity CLI Antigravity CLI Features"
+ },
+ {
+  "id": 9602,
+  "en": "Side question command (/btw) - Antigravity CLI | Google Antigravity Docs"
+ },
+ {
+  "id": 9603,
+  "en": "Sidebar drag-and-drop, UI Extensions, and localized conversation timestamps"
+ },
+ {
+  "id": 9604,
+  "en": "Sidebar navigation"
+ },
+ {
+  "id": 9605,
+  "en": "Sidebar polish."
+ },
+ {
+  "id": 9606,
+  "en": "Sidecar links now render as pills that open the sidecar in the auxiliary pane."
+ },
+ {
+  "id": 9607,
+  "en": "Sidecars"
+ },
+ {
+  "id": 9608,
+  "en": "Sidecars Antigravity App Features"
+ },
+ {
+  "id": 9609,
+  "en": "Sidecars and scheduled tasks"
+ }
+]

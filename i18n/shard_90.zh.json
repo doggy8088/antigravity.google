@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 0,
+    "zh": "儲存庫連接完成後，將你日常使用 Jules 的習慣對應到 Antigravity 的內建功能與斜線指令："
+  },
+  {
+    "id": 1,
+    "zh": "Agent Platform API（"
+  },
+  {
+    "id": 2,
+    "zh": "Agent Platform API 金鑰（"
+  },
+  {
+    "id": 3,
+    "zh": "Agent Platform API 金鑰（Python SDK）"
+  },
+  {
+    "id": 4,
+    "zh": "Agent Plugins 掛鉤格式"
+  },
+  {
+    "id": 5,
+    "zh": "Agent TM 0.92"
+  },
+  {
+    "id": 6,
+    "zh": "Agent TM 0.97"
+  },
+  {
+    "id": 7,
+    "zh": "Agent TM 0.98"
+  },
+  {
+    "id": 8,
+    "zh": "Agent View"
+  },
+  {
+    "id": 9,
+    "zh": "Antigravity CLI 1.6.0 的 Agent View：監控平行工作階段、即時預覽更新、核准待處理指令，並從鍵盤篩選你的歷史紀錄。"
+  },
+  {
+    "id": 10,
+    "zh": "Antigravity CLI 中的 Agent View，顯示依「已釘選」、「需要你處理」、「工作中」與「最近」排序的平行對話，旁邊是使用中的聊天窗格"
+  },
+  {
+    "id": 11,
+    "zh": "啟動時開啟 Agent View（"
+  },
+  {
+    "id": 12,
+    "zh": "Agent View 會在你使用中的聊天旁放置即時對話清單，並依需要你注意的程度自動排序："
+  },
+  {
+    "id": 13,
+    "zh": "Agent View 以全螢幕模式執行，長時間工作階段不閃爍、串流時鎖定捲動位置，並讓透過 SSH 與 tmux 複製更乾淨。按住"
+  },
+  {
+    "id": 14,
+    "zh": "代理無法讀取工作區資料夾以外的檔案"
+  },
+  {
+    "id": 15,
+    "zh": "代理執行因錯誤而終止"
+  },
+  {
+    "id": 16,
+    "zh": "工作區內的代理檔案，或儲存庫資訊清單所列出的檔案"
+  },
+  {
+    "id": 17,
+    "zh": "代理技能（"
+  },
+  {
+    "id": 18,
+    "zh": "代理式從頭酵素活性預測，顯示平均精確率富集、第 10 輪命中率、速率分布，以及 GDM_SE_3281 的結構與動力學"
+  },
+  {
+    "id": 19,
+    "zh": "代理常常只最佳化單一常式，卻未調整相關呼叫端或其他建置路徑（例如單精度、MPI 或 GPU 分支），因此請明確確保它們追蹤變更的每一個下游影響。"
+  },
+  {
+    "id": 20,
+    "zh": "Alexander E Chu"
+  },
+  {
+    "id": 21,
+    "zh": "Algolia DocSearch 外部文件"
+  },
+  {
+    "id": 22,
+    "zh": "所有 Antigravity 使用者（包括管理員）"
+  },
+  {
+    "id": 23,
+    "zh": "所有 Gemini 模型"
+  },
+  {
+    "id": 24,
+    "zh": "所有商務方案"
+  },
+  {
+    "id": 25,
+    "zh": "所有模型，包括第三方模型"
+  },
+  {
+    "id": 26,
+    "zh": "多資料夾專案的全資料夾規則："
+  },
+  {
+    "id": 27,
+    "zh": "允許或拒絕待處理的核准"
+  },
+  {
+    "id": 28,
+    "zh": "允許特定模型與思考等級；不允許的模型會從模型選擇器中移除。"
+  },
+  {
+    "id": 29,
+    "zh": "最多允許"
+  },
+  {
+    "id": 30,
+    "zh": "允許的 URL"
+  },
+  {
+    "id": 31,
+    "zh": "在受限模式中允許"
+  },
+  {
+    "id": 32,
+    "zh": "允許的模型"
+  },
+  {
+    "id": 33,
+    "zh": "允許的伺服器設定"
+  },
+  {
+    "id": 34,
+    "zh": "AlphaFold 3"
+  },
+  {
+    "id": 35,
+    "zh": "AlphaFold 使用多序列比對（MSA）——這是一種演化紀錄，顯示哪些胺基酸會跨物種共同演化，通常是因為它們在 3D 空間中交互作用。當蛋白質已知近緣物種太少、被短而未完成片段淹沒，或被掩蓋鏈間真實接觸的相似基因副本（旁系同源基因）大量湧入時，標準搜尋就會陷入困難。"
+  },
+  {
+    "id": 36,
+    "zh": "AlphaProtein Novo"
+  },
+  {
+    "id": 37,
+    "zh": "Amy Danson"
+  },
+  {
+    "id": 38,
+    "zh": "Orchestrator Agent 會先檢查每個目標，找出限制結構品質的因素，只派遣該目標所需的專家策略："
+  },
+  {
+    "id": 39,
+    "zh": "Android Studio 不支援第三方 Workforce Identity Federation 提供者。請改用 VS Code、JetBrains IDE、Antigravity App 或 Antigravity CLI。"
+  },
+  {
+    "id": 40,
+    "zh": "更快方法的動畫"
+  },
+  {
+    "id": 41,
+    "zh": "緩慢方法的動畫"
+  },
+  {
+    "id": 42,
+    "zh": "Ankur Parikh"
+  },
+  {
+    "id": 43,
+    "zh": "Anthropic Claude 模型未出現"
+  },
+  {
+    "id": 44,
+    "zh": "Antigravity App 2.41.2 修復了可能意外將使用者登出使用中工作階段的問題。"
+  },
+  {
+    "id": 45,
+    "zh": "Antigravity App 一般設定，顯示介面版面配置設為 Knowledge Work，權限預設集設為 Request Review"
+  },
+  {
+    "id": 46,
+    "zh": "Knowledge Work 版面配置中的 Antigravity App，顯示在底部訊息框輸入 /learn，送出步驟 4 格式要求後，上方開啟了醒目提示的 learn 快捷列"
+  },
+  {
+    "id": 47,
+    "zh": "Antigravity App 顯示已送出的 learn 訊息、附 Proceed 按鈕的 Learning Proposal 卡片，以及右側面板開啟的 Quarterly Review Style 規則提案"
+  },
+  {
+    "id": 48,
+    "zh": "Antigravity App、"
+  },
+  {
+    "id": 49,
+    "zh": "Antigravity CLI 文件"
+  },
+  {
+    "id": 50,
+    "zh": "無頭模式的 Antigravity CLI"
+  },
+  {
+    "id": 51,
+    "zh": "Antigravity CLI 互動式終端機示範"
+  },
+  {
+    "id": 52,
+    "zh": "Antigravity CLI 保留了與 Gemini CLI 普及的核心開發者體驗建構的向後相容性。它提供自動導入轉換與明確的 CLI 遷移指令，你也可以在 Antigravity App 中匯入 Gemini CLI 設定，透過"
+  },
+  {
+    "id": 53,
+    "zh": "Antigravity Python SDK"
+  },
+  {
+    "id": 54,
+    "zh": "Antigravity 條款"
+  },
+  {
+    "id": 55,
+    "zh": "Antigravity 建立一個"
+  },
+  {
+    "id": 56,
+    "zh": "Antigravity 目的地"
+  },
+  {
+    "id": 57,
+    "zh": "Antigravity 目前不會傳送規格中選用的"
+  },
+  {
+    "id": 58,
+    "zh": "Antigravity 不包含原生"
+  },
+  {
+    "id": 59,
+    "zh": "Antigravity 對應項"
+  },
+  {
+    "id": 60,
+    "zh": "適用於商務與企業的 Antigravity"
+  },
+  {
+    "id": 61,
+    "zh": "Antigravity 是 Google 以代理為優先的開發平台。它為本機自主開發工作流程而打造，將 AI 輔助編碼與…"
+  },
+  {
+    "id": 62,
+    "zh": "Antigravity 是 Google 以代理為優先的開發平台。它為本機自主開發工作流程而打造，將 AI 輔助編碼與多步驟執行直接帶入你的本機環境，而非雲端網頁編輯器。"
+  },
+  {
+    "id": 63,
+    "zh": "Antigravity 已包含在這些 Gemini Enterprise 版本中——無需另行購買 Antigravity 附加授權："
+  },
+  {
+    "id": 64,
+    "zh": "Antigravity 金鑰"
+  },
+  {
+    "id": 65,
+    "zh": "Antigravity 載入工作區與全域"
+  },
+  {
+    "id": 66,
+    "zh": "Antigravity 在開發者最常使用的介面上與他們相遇，同時保留所有上下文與歷史紀錄。開發者可透過 Antigravity Desktop App、Antigravity CLI、熱門 IDE 與行動開發平台使用 Antigravity。"
+  },
+  {
+    "id": 67,
+    "zh": "Antigravity 原生探索並載入"
+  },
+  {
+    "id": 68,
+    "zh": "Antigravity 原生讀取"
+  },
+  {
+    "id": 69,
+    "zh": "Antigravity 外掛程式"
+  },
+  {
+    "id": 70,
+    "zh": "Antigravity 要求遠端 MCP 伺服器使用 Streamable HTTP，且不支援舊版 HTTP+SSE 端點（"
+  },
+  {
+    "id": 71,
+    "zh": "Antigravity 安全性、功能與模型政策"
+  },
+  {
+    "id": 72,
+    "zh": "Antigravity 將掛鉤與權限與以下項目分開"
+  },
+  {
+    "id": 73,
+    "zh": "Antigravity 在 Team Standard 免費試用中顯示「Starter Quota」"
+  },
+  {
+    "id": 74,
+    "zh": "Antigravity 將執行安全性分為兩層。"
+  },
+  {
+    "id": 75,
+    "zh": "Antigravity 將持久慣例儲存在你檢閱並納入版本控制的檔案中，而非自動的隱藏記憶"
+  },
+  {
+    "id": 76,
+    "zh": "Antigravity 支援"
+  },
+  {
+    "id": 77,
+    "zh": "Antigravity 在其商務支援的\n用戶端中使用統一的驗證層："
+  },
+  {
+    "id": 78,
+    "zh": "給 Claude Code 使用者的 Antigravity 工作流程"
+  },
+  {
+    "id": 79,
+    "zh": "給 Codex 使用者的 Antigravity 工作流程"
+  },
+  {
+    "id": 80,
+    "zh": "給 Cursor 使用者的 Antigravity 工作流程"
+  },
+  {
+    "id": 81,
+    "zh": "給 Gemini CLI 使用者的 Antigravity 工作流程"
+  },
+  {
+    "id": 82,
+    "zh": "給 Jules 使用者的 Antigravity 工作流程"
+  },
+  {
+    "id": 83,
+    "zh": "Antigravity 的"
+  },
+  {
+    "id": 84,
+    "zh": "App 資料目錄隔離："
+  },
+  {
+    "id": 85,
+    "zh": "App 未完成啟動"
+  },
+  {
+    "id": 86,
+    "zh": "App 顯示空白視窗"
+  },
+  {
+    "id": 87,
+    "zh": "App 啟動時逾時或關閉"
+  },
+  {
+    "id": 88,
+    "zh": "App 疑難排解"
+  },
+  {
+    "id": 89,
+    "zh": "App 疑難排解 Antigravity App 開始使用"
+  },
+  {
+    "id": 90,
+    "zh": "App 疑難排解 | Google Antigravity 文件"
+  },
+  {
+    "id": 91,
+    "zh": "核准政策（"
+  },
+  {
+    "id": 92,
+    "zh": "若在以下項目下收到提示，請核准草稿動作"
+  },
+  {
+    "id": 93,
+    "zh": "應用程式 > 其他 Google 服務 > Google Cloud Platform > AI 開發者工具設定"
+  },
+  {
+    "id": 94,
+    "zh": "在同一\n對話中要求 Antigravity 儲存未寄出的草稿："
+  },
+  {
+    "id": 95,
+    "zh": "提出旁支問題，而不將其加入主要對話歷史（"
+  },
+  {
+    "id": 96,
+    "zh": "詢問任何事，@ 提及，/ 執行操作"
+  },
+  {
+    "id": 97,
+    "zh": "在以下位置指派 Standard 或 Plus 席位"
+  },
+  {
+    "id": 98,
+    "zh": "指派授權並導入開發者"
+  },
+  {
+    "id": 99,
+    "zh": "指派席位並設定政策"
+  },
+  {
+    "id": 100,
+    "zh": "劍橋大學生物化學系副教授"
+  },
+  {
+    "id": 101,
+    "zh": "非同步雲端編碼任務"
+  },
+  {
+    "id": 102,
+    "zh": "在每個電子步驟中，xTB 都將所有分子軌域轉換為原子軌域基底，即使電子密度只需要佔據軌域（約一半）（"
+  },
+  {
+    "id": 103,
+    "zh": "撰寫本文時，我們已在其中 8 個套件家族中合併修補程式（"
+  },
+  {
+    "id": 104,
+    "zh": "原子尺度材料模擬（合金、聚合物）"
+  },
+  {
+    "id": 105,
+    "zh": "附上 Antigravity 伺服器記錄"
+  },
+  {
+    "id": 106,
+    "zh": "將檔案、目錄、符號與已連接工具直接附加到你的提示詞。"
+  },
+  {
+    "id": 107,
+    "zh": "稽核與使用記錄"
+  },
+  {
+    "id": 108,
+    "zh": "稽核記錄與 CMEK"
+  },
+  {
+    "id": 109,
+    "zh": "可稽核的數字，而非過時的複製貼上"
+  },
+  {
+    "id": 110,
+    "zh": "使用 Google Cloud SSO、透過 Workforce Identity Federation 的 Bring Your Own Identity (BYOID)、Application Default Credentials (ADC) 或 API 金鑰驗證 Google Antigravity。"
+  },
+  {
+    "id": 111,
+    "zh": "在瀏覽器中驗證"
+  },
+  {
+    "id": 112,
+    "zh": "使用 Application Default Credentials (ADC) 驗證"
+  },
+  {
+    "id": 113,
+    "zh": "使用 API 金鑰驗證（Python SDK 與 CLI）"
+  },
+  {
+    "id": 114,
+    "zh": "使用你的身分提供者驗證"
+  },
+  {
+    "id": 115,
+    "zh": "驗證 — 使用 Gemini API 金鑰"
+  },
+  {
+    "id": 116,
+    "zh": "驗證（SSO、WIF、ADC、API 金鑰）"
+  },
+  {
+    "id": 117,
+    "zh": "自動記憶（"
+  },
+  {
+    "id": 118,
+    "zh": "自動指派的專案授權"
+  },
+  {
+    "id": 119,
+    "zh": "自動產生的範例備援"
+  },
+  {
+    "id": 120,
+    "zh": "AutoDock Vina"
+  },
+  {
+    "id": 121,
+    "zh": "AutoDock Vina（用於藥物篩選的分子對接）：平均節省 29% 時間，單一工作流程最多節省 92%（1 個已合併 · 1 個審查中）"
+  },
+  {
+    "id": 122,
+    "zh": "自動化（/automation）"
+  },
+  {
+    "id": 123,
+    "zh": "自主多代理工作流程，顯示 Gemini Orchestrator Agent 將目標路由至 Evolutionary MSA Agents 或 Symmetric Assembly Agent，接著是 AlphaFold 3 與評論"
+  },
+  {
+    "id": 124,
+    "zh": "可用性與組織控制項"
+  },
+  {
+    "id": 125,
+    "zh": "可用模型"
+  },
+  {
+    "id": 126,
+    "zh": "任何團隊或企業皆可使用（無論是否使用 Google Workspace），位於"
+  },
+  {
+    "id": 127,
+    "zh": "工作流程平均值"
+  },
+  {
+    "id": 128,
+    "zh": "平均："
+  },
+  {
+    "id": 129,
+    "zh": "BYOID / WIF 登入"
+  },
+  {
+    "id": 130,
+    "zh": "BYOID 登入在 Android Studio 中失敗"
+  },
+  {
+    "id": 131,
+    "zh": "返回參考資料 2"
+  },
+  {
+    "id": 132,
+    "zh": "返回參考資料 3"
+  },
+  {
+    "id": 133,
+    "zh": "返回參考資料 4"
+  },
+  {
+    "id": 134,
+    "zh": "背景代理"
+  },
+  {
+    "id": 135,
+    "zh": "未使用沙箱指令的背景安全檢查；存取工作區以外檔案需要核准。"
+  },
+  {
+    "id": 136,
+    "zh": "Bacteriovorax stolpii"
+  },
+  {
+    "id": 137,
+    "zh": "平衡"
+  },
+  {
+    "id": 138,
+    "zh": "基於"
+  },
+  {
+    "id": 139,
+    "zh": "基於該"
+  },
+  {
+    "id": 140,
+    "zh": "基準 AF3（左，TM-score 0.40，RMSD 14.9 Å）與 Agent + AF3（右，TM-score 0.98，RMSD 1.0 Å），依每個殘基的 pLDDT 著色，並疊加於實驗真實值（灰色）。"
+  },
+  {
+    "id": 141,
+    "zh": "基準 AF3 能良好摺疊這個三聚體的兩半，卻扭轉中央鉸鏈（TM-score 0.64），埋沒在數千條序列中，其中約 96% 是短片段，不到 10 條涵蓋 ≥75% 的鏈。Gemini 將比對修剪至 778 個獨特蛋白質（片段占比約減半至 47%），並將高覆蓋深度提升至 38 個獨特蛋白質（20 個接近全長）。搭配更新的範本選擇（≤ 2026-01-01），取代兩個橫跨中央連接子的無關範本片段（PDB 3OAI 與 5H5T），AF3 可靠地將兩半鎖定在正確方向。"
+  },
+  {
+    "id": 142,
+    "zh": "基準 TM 0.34"
+  },
+  {
+    "id": 143,
+    "zh": "基準 TM 0.39"
+  },
+  {
+    "id": 144,
+    "zh": "基準 TM 0.64"
+  },
+  {
+    "id": 145,
+    "zh": "基準 TM 0.66"
+  },
+  {
+    "id": 146,
+    "zh": "基準 TM 0.86"
+  },
+  {
+    "id": 147,
+    "zh": "Bdellovibrionota"
+  },
+  {
+    "id": 148,
+    "zh": "由於推測 Rubisco 的催化速率與 CO 之間存在取捨"
+  },
+  {
+    "id": 149,
+    "zh": "由於此封鎖在網域（DNS 或 TLS SNI）層級運作，因此不需要第 7 層 SSL 攔截網頁 Proxy。對於透過企業 Proxy 或閘道路由流量的組織，請參閱"
+  },
+  {
+    "id": 150,
+    "zh": "在實驗室製造材料或在細胞中測試藥物之前，研究人員會先在電腦上使用物理模擬篩選候選物，範圍從量子力學能量計算到古典結合自由能執行。這些模擬成本高昂：測量一個藥物家族與其目標結合的緊密程度可能需要數天，大規模藥物篩選則可能需要數百萬 CPU 核心小時。"
+  },
+  {
+    "id": 151,
+    "zh": "行為與連結功能指南"
+  },
+  {
+    "id": 152,
+    "zh": "幾乎每種新電池材料、藥物候選物與天氣預報背後，都有一套模擬引擎預測原子與分子的行為。"
+  },
+  {
+    "id": 153,
+    "zh": "幾乎每種新電池材料、藥物候選物與天氣預報背後，都有一套模擬引擎預測原子與分子的行為。這些引擎大多為開源，由小型科學家團隊在自身研究之餘，歷經數十年作為公共財建置與維護。數十萬名研究人員仰賴這些程式，每年被引用於超過 37,000 篇論文（約每天 100 篇），並估計僅在國家超級電腦上就消耗數百億 CPU 核心小時。"
+  },
+  {
+    "id": 154,
+    "zh": "最適合本機工具鏈、Git worktree 或免費方案使用。Remote Control 讓你在電腦保持開機時從手機查看進度"
+  },
+  {
+    "id": 155,
+    "zh": "序列空間的大幅躍進受益於上下文"
+  },
+  {
+    "id": 156,
+    "zh": "透過 Gemini Platform API（Google Cloud）或 Gemini API 金鑰（Google AI Studio），依權杖計費，席位費用為 $0。"
+  },
+  {
+    "id": 157,
+    "zh": "帳單 > 訂閱"
+  },
+  {
+    "id": 158,
+    "zh": "帳單帳戶要求"
+  },
+  {
+    "id": 159,
+    "zh": "帳單實體"
+  },
+  {
+    "id": 160,
+    "zh": "帳單、配額與預付額度"
+  },
+  {
+    "id": 161,
+    "zh": "生化推理使富有成效的序列編輯成為可能"
+  },
+  {
+    "id": 162,
+    "zh": "啟動時視窗空白或變暗"
+  },
+  {
+    "id": 163,
+    "zh": "封鎖你網路上的個人帳戶"
+  },
+  {
+    "id": 164,
+    "zh": "在受限模式中封鎖"
+  },
+  {
+    "id": 165,
+    "zh": "封鎖"
+  },
+  {
+    "id": 166,
+    "zh": "Braintrust 外部文件"
+  },
+  {
+    "id": 167,
+    "zh": "啟動、校準、感知、規劃並控制真實與模擬機器人：3D 定位、IK、無碰撞運動規劃、視覺伺服、取放、即時 REPL 與安全規則。"
+  },
+  {
+    "id": 168,
+    "zh": "將你自己的 API 金鑰帶入 Antigravity，透過 Gemini 或 Google Cloud 採隨用隨付計費。"
+  },
+  {
+    "id": 169,
+    "zh": "將代理直接帶入你的編輯器"
+  },
+  {
+    "id": 170,
+    "zh": "瀏覽所有 App 與 CLI 功能、連接 MCP 伺服器，並以技能與規則自訂代理行為。"
+  },
+  {
+    "id": 171,
+    "zh": "瀏覽並安裝 Antigravity 中的官方 Google Workspace 與合作夥伴外掛程式。"
+  },
+  {
+    "id": 172,
+    "zh": "在以下位置瀏覽完整目錄"
+  },
+  {
+    "id": 173,
+    "zh": "瀏覽器 JavaScript"
+  },
+  {
+    "id": 174,
+    "zh": "瀏覽器 JavaScript 自動執行模式"
+  },
+  {
+    "id": 175,
+    "zh": "瀏覽器代理"
+  },
+  {
+    "id": 176,
+    "zh": "瀏覽器與 MCP"
+  },
+  {
+    "id": 177,
+    "zh": "瀏覽器未開啟、登入永遠無法完成，或你的帳戶無法登入"
+  },
+  {
+    "id": 178,
+    "zh": "建置 3D CAD 模型、PCB"
+  },
+  {
+    "id": 179,
+    "zh": "使用 Learnosity 的答案建置 Learnosity 整合"
+  },
+  {
+    "id": 180,
+    "zh": "建置可點按的 4 分頁"
+  },
+  {
+    "id": 181,
+    "zh": "建置互動式季度回顧中心"
+  },
+  {
+    "id": 182,
+    "zh": "建置互動式季度回顧中心 Antigravity App 學習"
+  },
+  {
+    "id": 183,
+    "zh": "建置互動式季度回顧中心 | Google Antigravity 文件"
+  },
+  {
+    "id": 184,
+    "zh": "建置並檢查即時 MuJoCo Studio 模擬、在 Blender 中製作與稽核 3D 資產、執行系統辨識、訓練 GPU RL 政策，並對 sim-to-real 控制器進行壓力測試。"
+  },
+  {
+    "id": 185,
+    "zh": "以 gcloud CLI 安全性、IAM/ADC 驗證、專案導入與有依據的文件，建置、部署並管理 Google Cloud。"
+  },
+  {
+    "id": 186,
+    "zh": "內建外掛程式、組織管理的外掛程式、透過外掛程式管理器安裝的外掛程式、列在你全域中的外掛程式"
+  },
+  {
+    "id": 187,
+    "zh": "Business AI Code API"
+  },
+  {
+    "id": 188,
+    "zh": "Business AI Code API（"
+  },
+  {
+    "id": 189,
+    "zh": "商務與企業帳戶使用主要文件中記載的相同核心工作流程，並在上層疊加組織層級政策："
+  },
+  {
+    "id": 190,
+    "zh": "商務與企業團隊"
+  },
+  {
+    "id": 191,
+    "zh": "商務或企業方案"
+  },
+  {
+    "id": 192,
+    "zh": "商務總覽"
+  },
+  {
+    "id": 193,
+    "zh": "商務總覽 Antigravity App 商務"
+  },
+  {
+    "id": 194,
+    "zh": "商務總覽 | Google Antigravity 文件"
+  },
+  {
+    "id": 195,
+    "zh": "商務方案與定價"
+  },
+  {
+    "id": 196,
+    "zh": "商務疑難排解"
+  },
+  {
+    "id": 197,
+    "zh": "商務疑難排解 Antigravity App 商務"
+  },
+  {
+    "id": 198,
+    "zh": "商務疑難排解 | Google Antigravity 文件"
+  },
+  {
+    "id": 199,
+    "zh": "商務、Google Workspace"
+  },
+  {
+    "id": 200,
+    "zh": "商務、Google Workspace 與 Gemini Enterprise 帳戶"
+  },
+  {
+    "id": 201,
+    "zh": "購買 Team Premium"
+  },
+  {
+    "id": 202,
+    "zh": "購買 Team Premium →"
+  },
+  {
+    "id": 203,
+    "zh": "購買額度"
+  },
+  {
+    "id": 204,
+    "zh": "購買預付額度"
+  },
+  {
+    "id": 205,
+    "zh": "預設情況下，你的公司資料不會用於 AI 模型訓練"
+  },
+  {
+    "id": 206,
+    "zh": "C. difficile"
+  },
+  {
+    "id": 207,
+    "zh": "CASP17 案例研究：基準與 Agent TM-score（案例 2–6）"
+  },
+  {
+    "id": 208,
+    "zh": "CASP17 目標案例"
+  },
+  {
+    "id": 209,
+    "zh": "CESM（用於數十年執行的全球氣候模型）：平均節省 20% 時間，單一工作流程最多節省 28%（2 個已合併 · 11 個審查中）"
+  },
+  {
+    "id": 210,
+    "zh": "CI 或 GitHub Actions"
+  },
+  {
+    "id": 211,
+    "zh": "CLI（"
+  },
+  {
+    "id": 212,
+    "zh": "CLI 對話"
+  },
+  {
+    "id": 213,
+    "zh": "CLI 專案預設值"
+  },
+  {
+    "id": 214,
+    "zh": "CLI 工作階段）。"
+  },
+  {
+    "id": 215,
+    "zh": "CP2K（材料與 AI 資料集的量子化學）：平均節省 21% 時間，單一工作流程最多節省 49%（19 個已合併）"
+  },
+  {
+    "id": 216,
+    "zh": "CP2K 共同作者"
+  },
+  {
+    "id": 217,
+    "zh": "CPU 系統（2026）。將此套用於我們由下而上估計的全球國家超級運算中心每年提供超過 100B CPU 核心小時（根據已發佈的 OECD 中心報告加上非 OECD 中心的估計，不包括大學與雲端叢集），顯示每年達數百億 CPU 核心小時。"
+  },
+  {
+    "id": 218,
+    "zh": "採用 Antigravity 時，我可以繼續使用 Cursor 嗎？"
+  },
+  {
+    "id": 219,
+    "zh": "案例 1 | 目標 T1331（褐藻萜烯合成酶 5AT）。"
+  },
+  {
+    "id": 220,
+    "zh": "案例 1：T1331 — 褐藻萜烯合成酶 5AT"
+  },
+  {
+    "id": 221,
+    "zh": "案例 2 · T2421"
+  },
+  {
+    "id": 222,
+    "zh": "案例 3 · T2417"
+  },
+  {
+    "id": 223,
+    "zh": "案例 4 · H2423"
+  },
+  {
+    "id": 224,
+    "zh": "案例 5 · H2422"
+  },
+  {
+    "id": 225,
+    "zh": "案例 6 · T2406"
+  },
+  {
+    "id": 226,
+    "zh": "案例導覽"
+  },
+  {
+    "id": 227,
+    "zh": "集中式 Gemini Enterprise 政策"
+  },
+  {
+    "id": 228,
+    "zh": "集中式管理控制項"
+  },
+  {
+    "id": 229,
+    "zh": "集中式企業控制項或共用配額"
+  },
+  {
+    "id": 230,
+    "zh": "在單一訂閱下集中治理與成本控制"
+  },
+  {
+    "id": 231,
+    "zh": "圖表圖例"
+  },
+  {
+    "id": 232,
+    "zh": "檢查每個互動流程："
+  },
+  {
+    "id": 233,
+    "zh": "檢查點與"
+  },
+  {
+    "id": 234,
+    "zh": "檢查點與還原"
+  },
+  {
+    "id": 235,
+    "zh": "選擇 Knowledge Work 版面配置並新增 Google Workspace 外掛程式："
+  },
+  {
+    "id": 236,
+    "zh": "選擇隨用隨付"
+  },
+  {
+    "id": 237,
+    "zh": "選擇模型（所有方案）"
+  },
+  {
+    "id": 238,
+    "zh": "選擇驗證方法"
+  },
+  {
+    "id": 239,
+    "zh": "選擇範例"
+  },
+  {
+    "id": 240,
+    "zh": "在各訂閱中選擇依席位或隨用隨付定價，以符合團隊的工作方式。"
+  },
+  {
+    "id": 241,
+    "zh": "選擇符合你帳戶與帳單設定的存取路徑："
+  },
+  {
+    "id": 242,
+    "zh": "選擇下方符合你組織身分設定的分頁："
+  },
+  {
+    "id": 243,
+    "zh": "選擇你的 Antigravity 介面"
+  },
+  {
+    "id": 244,
+    "zh": "選擇你的部署模型"
+  },
+  {
+    "id": 245,
+    "zh": "選擇你的方案或 Google Cloud 專案"
+  },
+  {
+    "id": 246,
+    "zh": "選擇你的登入方式："
+  },
+  {
+    "id": 247,
+    "zh": "Claude Code 工作流程"
+  },
+  {
+    "id": 248,
+    "zh": "遷移後清理 Jules"
+  },
+  {
+    "id": 249,
+    "zh": "點按任何 KPI 計分卡（例如"
+  },
+  {
+    "id": 250,
+    "zh": "點按對話中產生的\n產出物卡片以開啟你的"
+  },
+  {
+    "id": 251,
+    "zh": "點按聊天底部的訊息框（"
+  },
+  {
+    "id": 252,
+    "zh": "Client Services，設定"
+  },
+  {
+    "id": 253,
+    "zh": "臨床"
+  },
+  {
+    "id": 254,
+    "zh": "最接近的 Jules 對應項"
+  },
+  {
+    "id": 255,
+    "zh": "若你曾使用，最接近的程式化選項"
+  },
+  {
+    "id": 256,
+    "zh": "Jules 網頁應用程式、行動裝置交接與雲端排程任務的最接近替代方案"
+  },
+  {
+    "id": 257,
+    "zh": "Clostridioides difficile"
+  },
+  {
+    "id": 258,
+    "zh": "Cloud Audit Logs"
+  },
+  {
+    "id": 259,
+    "zh": "Cloud Audit Logs 與 VPC Service Controls"
+  },
+  {
+    "id": 260,
+    "zh": "雲端自動化在你的電腦離線時執行，並啟動"
+  },
+  {
+    "id": 261,
+    "zh": "雲端任務與遠端執行"
+  },
+  {
+    "id": 262,
+    "zh": "共同指導作者"
+  },
+  {
+    "id": 263,
+    "zh": "共同指導作者們"
+  },
+  {
+    "id": 264,
+    "zh": "Codex 工作流程"
+  },
+  {
+    "id": 265,
+    "zh": "收集診斷記錄以供支援"
+  },
+  {
+    "id": 266,
+    "zh": "地球科學分析工具集，包括 AlphaEarth Foundations 衛星嵌入、Earth Engine 地理空間工作流程，以及互動式 AlphaEarth Viewer。"
+  },
+  {
+    "id": 267,
+    "zh": "比較 Gemini Enterprise 的 Gemini Admin Console 與 Google Cloud 主控台部署。"
+  },
+  {
+    "id": 268,
+    "zh": "比較 Workspace 隨用隨付與 Google Cloud 專案（ADC、API 金鑰、Python SDK、合作夥伴模型）及 Gemini Enterprise。"
+  },
+  {
+    "id": 269,
+    "zh": "比較商務存取選項"
+  },
+  {
+    "id": 270,
+    "zh": "比較商務與企業路徑"
+  },
+  {
+    "id": 271,
+    "zh": "比較商務方案"
+  },
+  {
+    "id": 272,
+    "zh": "比較個人與企業方案之間的模型可用性與能力。"
+  },
+  {
+    "id": 273,
+    "zh": "比較商務與企業方案中支援的第一方 Gemini 模型（包括僅限 Gemini Enterprise 的模型）、管理員啟用的 Anthropic Claude 模型、思考等級與混合執行。"
+  },
+  {
+    "id": 274,
+    "zh": "比較該"
+  },
+  {
+    "id": 275,
+    "zh": "完成瀏覽器驗證，然後在以下位置選擇指派給你的授權"
+  },
+  {
+    "id": 276,
+    "zh": "在瀏覽器中完成聯邦登入。"
+  },
+  {
+    "id": 277,
+    "zh": "使用你的工作或 Google Workspace 帳戶完成登入。"
+  },
+  {
+    "id": 278,
+    "zh": "以 Workspace 超級管理員身分完成以下步驟："
+  },
+  {
+    "id": 279,
+    "zh": "在以下位置完成這些步驟"
+  },
+  {
+    "id": 280,
+    "zh": "法規遵循邊界"
+  },
+  {
+    "id": 281,
+    "zh": "Composer / Agent 模式"
+  },
+  {
+    "id": 282,
+    "zh": "結論"
+  },
+  {
+    "id": 283,
+    "zh": "設定 Antigravity CLI（"
+  },
+  {
+    "id": 284,
+    "zh": "在 Gemini Admin Console 中設定 Antigravity 權限預設集、瀏覽器與 MCP 政策、Remote Control、Hosted 遠端代理、允許的模型與預付額度。"
+  },
+  {
+    "id": 285,
+    "zh": "設定 Antigravity 設定並監控支出"
+  },
+  {
+    "id": 286,
+    "zh": "設定 Google Antigravity 的 Gemini Enterprise AI 開發者工具政策、人機協作權限、MCP 允許清單、稽核記錄與 VPC Service Controls。"
+  },
+  {
+    "id": 287,
+    "zh": "設定 Google Cloud 主控台 AI 開發者工具政策、VPC Service Controls 與 Cloud Audit Logs。"
+  },
+  {
+    "id": 288,
+    "zh": "設定 VPC Service Controls（VPC-SC）、稽核記錄與人機協作工具權限。"
+  },
+  {
+    "id": 289,
+    "zh": "設定 VPC-SC"
+  },
+  {
+    "id": 290,
+    "zh": "為 Antigravity 設定企業閘道"
+  },
+  {
+    "id": 291,
+    "zh": "設定檔案存取、沙箱、MCP、瀏覽器使用與多代理指令的集中式 Gemini Enterprise 政策。"
+  },
+  {
+    "id": 292,
+    "zh": "設定環境設置"
+  },
+  {
+    "id": 293,
+    "zh": "設定檔案存取、沙箱、瀏覽器、MCP 允許清單、稽核記錄與 VPC-SC。"
+  },
+  {
+    "id": 294,
+    "zh": "設定 global、us 與 eu 區域端點、防火牆/mTLS 允許清單，以及 Private Service Connect。"
+  },
+  {
+    "id": 295,
+    "zh": "設定記錄"
+  },
+  {
+    "id": 296,
+    "zh": "設定權限預設集、瀏覽器與 MCP 控制項、Remote Control、Hosted 遠端代理、允許的模型與預付額度。"
+  },
+  {
+    "id": 297,
+    "zh": "設定權限預設集、瀏覽器與 MCP 控制項，以及預付額度。"
+  },
+  {
+    "id": 298,
+    "zh": "設定外掛程式設定"
+  },
+  {
+    "id": 299,
+    "zh": "為 Google Antigravity 設定區域部署端點（global、us、eu）、防火牆與 mTLS 允許清單，以及 Private Service Connect（PSC）。"
+  },
+  {
+    "id": 300,
+    "zh": "為 Google Cloud 上的 Google Antigravity 設定區域部署位置、企業防火牆與雙向 TLS（mTLS）允許清單，以及 Private Service Connect（PSC）路由。"
+  },
+  {
+    "id": 301,
+    "zh": "設定沙箱、檔案、瀏覽器、MCP 與多代理控制項、提示詞稽核記錄，以及 VPC Service Controls。"
+  },
+  {
+    "id": 302,
+    "zh": "設定安全性、功能與模型政策"
+  },
+  {
+    "id": 303,
+    "zh": "設定啟動並開始使用"
+  },
+  {
+    "id": 304,
+    "zh": "設定組織中開發者可使用哪些第一方 Gemini 與第三方合作夥伴模型，並了解 Antigravity 如何跨模型協調推理與背景任務。"
+  },
+  {
+    "id": 305,
+    "zh": "確認 Antigravity 存取已開啟"
+  },
+  {
+    "id": 306,
+    "zh": "確認或要求你的方案"
+  },
+  {
+    "id": 307,
+    "zh": "確認你的方案"
+  },
+  {
+    "id": 308,
+    "zh": "在以下位置連接 Google Cloud 專案或 Cloud API 金鑰"
+  },
+  {
+    "id": 309,
+    "zh": "連接 Google Cloud 專案 →"
+  },
+  {
+    "id": 310,
+    "zh": "在 Knowledge Work 版面配置中連接官方 Google Drive（@drive）、Google Sheets 與 Gmail 外掛程式，以 /generative_ui 將分散的季度檔案轉變為可點按的 4 分頁回顧中心、以 /learn 儲存團隊風格規則，並準備未寄出的 Gmail 預讀草稿。"
+  },
+  {
+    "id": 311,
+    "zh": "在 Antigravity App 中連接官方 Google Drive（@drive）、Google Sheets 與 Gmail 外掛程式，以 /generative_ui 將分散的季度檔案轉變為可點按的 4 分頁回顧中心、以 /learn 儲存團隊格式規則，並準備未寄出的 Gmail 預讀草稿。"
+  },
+  {
+    "id": 312,
+    "zh": "將你的 Gemini API 金鑰連接到 Antigravity，以靈活的隨用隨付權杖定價快速開始使用。"
+  },
+  {
+    "id": 313,
+    "zh": "使用以下項目連接到 Gemini Platform API"
+  },
+  {
+    "id": 314,
+    "zh": "持續自主迴圈"
+  },
+  {
+    "id": 315,
+    "zh": "控制成本，同時讓開發者不受阻礙"
+  },
+  {
+    "id": 316,
+    "zh": "控制對使用中工作區以外檔案的存取（"
+  },
+  {
+    "id": 317,
+    "zh": "在一個終端機中開始的對話會即時出現在 Agent View 與其他附加的終端機中，無需執行重複程序。"
+  },
+  {
+    "id": 318,
+    "zh": "將舊版 Codex 自訂提示詞轉換為"
+  },
+  {
+    "id": 319,
+    "zh": "複製 CLI 安裝指令：agy plugin install algolia-docsearch@antigravity-plugins-partners"
+  },
+  {
+    "id": 320,
+    "zh": "複製 CLI 安裝指令：agy plugin install braintrust@antigravity-plugins-partners"
+  },
+  {
+    "id": 321,
+    "zh": "複製 CLI 安裝指令：agy plugin install designkit@antigravity-plugins-partners"
+  },
+  {
+    "id": 322,
+    "zh": "複製 CLI 安裝指令：agy plugin install earth-science"
+  },
+  {
+    "id": 323,
+    "zh": "複製 CLI 安裝指令：agy plugin install framer@antigravity-plugins-partners"
+  },
+  {
+    "id": 324,
+    "zh": "複製 CLI 安裝指令：agy plugin install gc-ai@antigravity-plugins-partners"
+  },
+  {
+    "id": 325,
+    "zh": "複製 CLI 安裝指令：agy plugin install graphify@antigravity-plugins-partners"
+  },
+  {
+    "id": 326,
+    "zh": "複製 CLI 安裝指令：agy plugin install human-robot-interaction"
+  },
+  {
+    "id": 327,
+    "zh": "複製 CLI 安裝指令：agy plugin install lawstronaut@antigravity-plugins-partners"
+  },
+  {
+    "id": 328,
+    "zh": "複製 CLI 安裝指令：agy plugin install learnosity-build-aide@antigravity-plugins-partners"
+  },
+  {
+    "id": 329,
+    "zh": "複製 CLI 安裝指令：agy plugin install matrixify@antigravity-plugins-partners"
+  },
+  {
+    "id": 330,
+    "zh": "複製 CLI 安裝指令：agy plugin install mint@antigravity-plugins-partners"
+  },
+  {
+    "id": 331,
+    "zh": "複製 CLI 安裝指令：agy plugin install mozark@antigravity-plugins-partners"
+  },
+  {
+    "id": 332,
+    "zh": "複製 CLI 安裝指令：agy plugin install robotics-hardware-design"
+  },
+  {
+    "id": 333,
+    "zh": "複製 CLI 安裝指令：agy plugin install robotics-overview"
+  },
+  {
+    "id": 334,
+    "zh": "複製 CLI 安裝指令：agy plugin install robotics-planning-and-control"
+  },
+  {
+    "id": 335,
+    "zh": "複製 CLI 安裝指令：agy plugin install robotics-simulation"
+  },
+  {
+    "id": 336,
+    "zh": "複製 CLI 安裝指令：agy plugin install tiiny-host@antigravity-plugins-partners"
+  },
+  {
+    "id": 337,
+    "zh": "選取時複製"
+  },
+  {
+    "id": 338,
+    "zh": "複製登入連結"
+  },
+  {
+    "id": 339,
+    "zh": "複製：agy plugin install algolia-docsearch@antigravity-plugins-partners"
+  },
+  {
+    "id": 340,
+    "zh": "複製：agy plugin install braintrust@antigravity-plugins-partners"
+  },
+  {
+    "id": 341,
+    "zh": "複製：agy plugin install designkit@antigravity-plugins-partners"
+  },
+  {
+    "id": 342,
+    "zh": "複製：agy plugin install earth-science"
+  },
+  {
+    "id": 343,
+    "zh": "複製：agy plugin install framer@antigravity-plugins-partners"
+  },
+  {
+    "id": 344,
+    "zh": "複製：agy plugin install gc-ai@antigravity-plugins-partners"
+  },
+  {
+    "id": 345,
+    "zh": "複製：agy plugin install graphify@antigravity-plugins-partners"
+  },
+  {
+    "id": 346,
+    "zh": "複製：agy plugin install human-robot-interaction"
+  },
+  {
+    "id": 347,
+    "zh": "複製：agy plugin install lawstronaut@antigravity-plugins-partners"
+  },
+  {
+    "id": 348,
+    "zh": "複製：agy plugin install learnosity-build-aide@antigravity-plugins-partners"
+  },
+  {
+    "id": 349,
+    "zh": "複製：agy plugin install matrixify@antigravity-plugins-partners"
+  }
+]

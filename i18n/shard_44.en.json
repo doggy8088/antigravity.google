@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 16341,
+  "en": "Section titled “Add interactive UIs (MCP Apps)”"
+ },
+ {
+  "id": 16342,
+  "en": "Section titled “Additional host actions”"
+ },
+ {
+  "id": 16343,
+  "en": "Section titled “Antigravity extensions”"
+ },
+ {
+  "id": 16344,
+  "en": "Section titled “Antigravity host limits and notes”"
+ },
+ {
+  "id": 16345,
+  "en": "Section titled “Choose how to work remotely”"
+ },
+ {
+  "id": 16346,
+  "en": "Section titled “Choose the right context command”"
+ },
+ {
+  "id": 16347,
+  "en": "Section titled “Compact and continue”"
+ },
+ {
+  "id": 16348,
+  "en": "Section titled “Compact and stop”"
+ },
+ {
+  "id": 16349,
+  "en": "Section titled “Compact between milestones with /compact”"
+ },
+ {
+  "id": 16350,
+  "en": "Section titled “Compact command (/compact)”"
+ },
+ {
+  "id": 16351,
+  "en": "Section titled “Compacting long sessions with /compact”"
+ },
+ {
+  "id": 16352,
+  "en": "Section titled “Configure OpenSSH”"
+ },
+ {
+  "id": 16353,
+  "en": "Section titled “Configure the CLI”"
+ },
+ {
+  "id": 16354,
+  "en": "Section titled “Connect over SSH”"
+ },
+ {
+  "id": 16355,
+  "en": "Section titled “Connect to an SSH host”"
+ },
+ {
+  "id": 16356,
+  "en": "Section titled “Custom file viewers and editors”"
+ },
+ {
+  "id": 16357,
+  "en": "Section titled “Customize the agent”"
+ },
+ {
+  "id": 16358,
+  "en": "Section titled “Delegate work”"
+ },
+ {
+  "id": 16359,
+  "en": "Section titled “Differences from a local window”"
+ },
+ {
+  "id": 16360,
+  "en": "Section titled “Entrypoints”"
+ },
+ {
+  "id": 16361,
+  "en": "Section titled “File viewer”"
+ },
+ {
+  "id": 16362,
+  "en": "Section titled “Full page”"
+ },
+ {
+  "id": 16363,
+  "en": "Section titled “Gemini 4 Neon”"
+ },
+ {
+  "id": 16364,
+  "en": "Section titled “Get help”"
+ },
+ {
+  "id": 16365,
+  "en": "Section titled “Inline in chat”"
+ },
+ {
+  "id": 16366,
+  "en": "Section titled “Iterating on local plugins”"
+ },
+ {
+  "id": 16367,
+  "en": "Section titled “MCP Apps development command (/mcp-app-development)”"
+ },
+ {
+  "id": 16368,
+  "en": "Section titled “MCP Apps”"
+ },
+ {
+  "id": 16369,
+  "en": "Section titled “Plan before you build”"
+ },
+ {
+  "id": 16370,
+  "en": "Section titled “Prefix caching”"
+ },
+ {
+  "id": 16371,
+  "en": "Section titled “Requirements”"
+ },
+ {
+  "id": 16372,
+  "en": "Section titled “Review and manage sessions”"
+ },
+ {
+  "id": 16373,
+  "en": "Section titled “Run /compact”"
+ },
+ {
+  "id": 16374,
+  "en": "Section titled “Run /mcp-app-development”"
+ },
+ {
+  "id": 16375,
+  "en": "Section titled “Side panel”"
+ },
+ {
+  "id": 16376,
+  "en": "Section titled “Surface behavior”"
+ },
+ {
+  "id": 16377,
+  "en": "Section titled “Switch windows and stop the server”"
+ },
+ {
+  "id": 16378,
+  "en": "Section titled “Vision support”"
+ },
+ {
+  "id": 16379,
+  "en": "Section titled “What compaction preserves”"
+ },
+ {
+  "id": 16380,
+  "en": "Section titled “Where MCP Apps appear”"
+ },
+ {
+  "id": 16381,
+  "en": "Section titled “Work in an SSH window”"
+ },
+ {
+  "id": 16382,
+  "en": "Security and settings"
+ },
+ {
+  "id": 16383,
+  "en": "Select Project"
+ },
+ {
+  "id": 16384,
+  "en": "Select a host from"
+ },
+ {
+  "id": 16385,
+  "en": "Selecting Orchestrator from the model selector in Google Antigravity."
+ },
+ {
+  "id": 16386,
+  "en": "Selecting Orchestrator in the Antigravity App: open the model selector under the prompt box, hover the New badge on Orchestrator to view its summary, open the Orchestrator submenu to pick Gemini 4 Carbon High as the planner for the conversation, and type a task."
+ },
+ {
+  "id": 16387,
+  "en": "Selecting Orchestrator in the Antigravity CLI: complete /model with Tab, highlight the Orchestrator row, use the Left and Right arrow keys on the Planner bar to choose Carbon, confirm with Enter, and check that /effort doesn&#x27;t apply to it."
+ },
+ {
+  "id": 16388,
+  "en": "Selecting Orchestrator in the Antigravity CLI: complete /model with Tab, highlight the Orchestrator row, use the Left and Right arrow keys on the Planner bar to choose Carbon, confirm with Enter, and check that /effort doesn't apply to it."
+ },
+ {
+  "id": 16389,
+  "en": "Selecting a skill pill in a conversation now opens its skill definition file in the side panel."
+ },
+ {
+  "id": 16390,
+  "en": "Service Crash Recovery: Fixed an issue where unexpected service terminations were not detected and displayed across open tool views."
+ },
+ {
+  "id": 16391,
+  "en": "Sets how much reasoning effort the model spends, trading speed for depth."
+ },
+ {
+  "id": 16392,
+  "en": "Sets up a recurring background task that you manage in the Automations tab."
+ },
+ {
+  "id": 16393,
+  "en": "Settings and tips"
+ },
+ {
+  "id": 16394,
+  "en": "Shell environment"
+ },
+ {
+  "id": 16395,
+  "en": "Shortcuts: Added keyboard shortcuts for conversation search, settings, model selection, history navigation, and canceling generation under consistent command titles."
+ },
+ {
+  "id": 16396,
+  "en": "Show Details"
+ },
+ {
+  "id": 16397,
+  "en": "Shows how much of the model’s context window the conversation uses."
+ },
+ {
+  "id": 16398,
+  "en": "Shows how much of your model quota you’ve used."
+ },
+ {
+  "id": 16399,
+  "en": "Shows workspace changes, commit history, and the agent’s turns in an interactive diff viewer."
+ },
+ {
+  "id": 16400,
+  "en": "Shows your AI credit balance, with links to buy more."
+ },
+ {
+  "id": 16401,
+  "en": "Side panel"
+ },
+ {
+  "id": 16402,
+  "en": "Side panel - IDE Extensions"
+ },
+ {
+  "id": 16403,
+  "en": "Side panel - IDE Extensions IDE Extensions Features"
+ },
+ {
+  "id": 16404,
+  "en": "Side question command (/btw) Antigravity App Commands"
+ },
+ {
+  "id": 16405,
+  "en": "Sign in when the"
+ },
+ {
+  "id": 16406,
+  "en": "Sign out buttons for plugin accounts and plugin MCP servers now show a loading indicator while sign-out finishes."
+ },
+ {
+  "id": 16407,
+  "en": "Sign-In Experience: Fixed an issue where completing sign-in prompted to launch an external desktop application instead of returning to the editor."
+ },
+ {
+  "id": 16408,
+  "en": "Skill Pill Navigation: Updated skill pills so clicking a pill opens its definition file directly."
+ },
+ {
+  "id": 16409,
+  "en": "Slash commands are shortcuts for agent workflows and tools. Type"
+ },
+ {
+  "id": 16410,
+  "en": "Slash commands overview Antigravity App Commands"
+ },
+ {
+  "id": 16411,
+  "en": "Sleep or network drop"
+ },
+ {
+  "id": 16412,
+  "en": "Splits a task between named agents and a verifier that coordinate on a shared message board. All plans."
+ },
+ {
+  "id": 16413,
+  "en": "Standard OpenSSH settings in"
+ },
+ {
+  "id": 16414,
+  "en": "Standardized Commands"
+ },
+ {
+  "id": 16415,
+  "en": "Start a background conversation"
+ },
+ {
+  "id": 16416,
+  "en": "Start here"
+ },
+ {
+  "id": 16417,
+  "en": "Starts a fresh conversation with an empty history."
+ },
+ {
+  "id": 16418,
+  "en": "Starts a team of agents for multi-day projects, migrations, and research. Paid plans only."
+ },
+ {
+  "id": 16419,
+  "en": "Startup Connection Reliability: Fixed an issue where premature startup failure screens could appear while loading."
+ },
+ {
+  "id": 16420,
+  "en": "State Isolation"
+ },
+ {
+  "id": 16421,
+  "en": "Status line command (/statusline) - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 16422,
+  "en": "Stop\nSSH Server…"
+ },
+ {
+  "id": 16423,
+  "en": "Stop SSH Server…"
+ },
+ {
+  "id": 16424,
+  "en": "Stops agents, sidecars, and the server on"
+ },
+ {
+  "id": 16425,
+  "en": "Storage and network"
+ },
+ {
+  "id": 16426,
+  "en": "Structured continuation summary"
+ },
+ {
+  "id": 16427,
+  "en": "Subscription Selection Recovery: Fixed an issue where refreshing models could get stuck instead of reopening subscription selection."
+ },
+ {
+  "id": 16428,
+  "en": "Summarize the conversation so far into a"
+ },
+ {
+  "id": 16429,
+  "en": "Summarize your conversation so far into a structured checkpoint so the agent\ncontinues from a smaller context window, without starting a new conversation or\nwaiting for automatic compaction."
+ },
+ {
+  "id": 16430,
+  "en": "Summarizes earlier turns into a checkpoint and continues in the same conversation."
+ },
+ {
+  "id": 16431,
+  "en": "Summarizes the conversation so far into a checkpoint to free up space in the model’s context window."
+ },
+ {
+  "id": 16432,
+  "en": "Supported models"
+ },
+ {
+  "id": 16433,
+  "en": "Supports compact-and-stop or compact-and-continue"
+ },
+ {
+  "id": 16434,
+  "en": "Surface behavior"
+ },
+ {
+  "id": 16435,
+  "en": "Swarm (/swarm) Antigravity App Commands"
+ },
+ {
+  "id": 16436,
+  "en": "Switch to This Computer"
+ },
+ {
+  "id": 16437,
+  "en": "Switch to a completely unrelated task"
+ },
+ {
+  "id": 16438,
+  "en": "Switch windows and stop the server"
+ },
+ {
+  "id": 16439,
+  "en": "Switches between custom agents and monitors background subagents."
+ },
+ {
+  "id": 16440,
+  "en": "Take Over"
+ },
+ {
+  "id": 16441,
+  "en": "Talks with the agent out loud in voice mode, or dictates a prompt with a live transcript."
+ },
+ {
+  "id": 16442,
+  "en": "Teach the agent how you work and add new capabilities."
+ },
+ {
+  "id": 16443,
+  "en": "Teamwork agent teams (/teamwork) Antigravity App Commands"
+ },
+ {
+  "id": 16444,
+  "en": "The Acme Deployments MCP App opened full-width from Plugins in the left sidebar of the Antigravity App, showing KPI cards, environment filters, and a multi-service deployment table"
+ },
+ {
+  "id": 16445,
+  "en": "The Antigravity App includes the built-in"
+ },
+ {
+  "id": 16446,
+  "en": "The Antigravity Dock icon now adapts to Dark Mode and tinted icon styles on macOS 26 and later."
+ },
+ {
+  "id": 16447,
+  "en": "The Installed tab in Customizations now shows the first two bundles above a See more toggle so your plugins stay near the top."
+ },
+ {
+  "id": 16448,
+  "en": "The agent can also load this skill automatically when you ask it to build or debug an MCP App. Prefixing your prompt with"
+ },
+ {
+  "id": 16449,
+  "en": "The commands below are grouped by what you want to do, and each one links to its\nguide."
+ },
+ {
+  "id": 16450,
+  "en": "The executor model does the work."
+ },
+ {
+  "id": 16451,
+  "en": "The model selector effort submenu now includes a Thinking effort header with a tooltip explaining latency and quota tradeoffs."
+ },
+ {
+  "id": 16452,
+  "en": "The orchestrator model plans."
+ },
+ {
+  "id": 16453,
+  "en": "The orchestrator model reviews progress."
+ },
+ {
+  "id": 16454,
+  "en": "The post-compaction estimate ("
+ },
+ {
+  "id": 16455,
+  "en": "Theming and host actions"
+ },
+ {
+  "id": 16456,
+  "en": "These hand-offs happen automatically within a single response, so you don’t need\nto switch models manually between planning and execution. To run every step on a\nsingle model, select that model directly in the model selector. Availability\ndepends on your plan; refer to the"
+ },
+ {
+  "id": 16457,
+  "en": "This release adds recurring background update checks with instant backend startup, automatic port forwarding for remote sign-in, keyboard shortcuts to search within conversations, and custom certificate and proxy support during sign-in. It also fixes Windows logoff recovery loops, multi-window task notification routing, and unintended backend binary downgrades or re-downloads."
+ },
+ {
+  "id": 16458,
+  "en": "This release brings MCP App support and Gemini 4 Neon to eligible paid consumer plans. It includes 15 improvements and 24 fixes."
+ },
+ {
+  "id": 16459,
+  "en": "This release introduces drag-to-mention for subagent tabs in the Remote Control browser view, refines Vim mode undo behavior, and expands"
+ },
+ {
+  "id": 16460,
+  "en": "To analyze image attachments on-device with local models, see"
+ },
+ {
+  "id": 16461,
+  "en": "To attach interactive HTML views (inline cards, side panel boards, full-page sidebar views, or custom file viewers) to your plugin’s MCP tools, refer to the"
+ },
+ {
+  "id": 16462,
+  "en": "To build an MCP App by hand, do the following:"
+ },
+ {
+  "id": 16463,
+  "en": "To change the default"
+ },
+ {
+  "id": 16464,
+  "en": "To choose between"
+ },
+ {
+  "id": 16465,
+  "en": "To connect the Antigravity App directly to your own remote Linux machine over\nOpenSSH, see"
+ },
+ {
+  "id": 16466,
+  "en": "To create projects whose folders and Git worktrees live on a remote Linux\nmachine, click"
+ },
+ {
+  "id": 16467,
+  "en": "To open a local window without disconnecting, click"
+ },
+ {
+  "id": 16468,
+  "en": "To summarize the conversation first and then have the agent act on your next\nrequest in the same turn, add your message after"
+ },
+ {
+  "id": 16469,
+  "en": "To summarize the conversation so far and end the turn immediately, send bare"
+ },
+ {
+  "id": 16470,
+  "en": "To turn the interview into a plan, use both:"
+ },
+ {
+  "id": 16471,
+  "en": "To use Antigravity inside your own"
+ },
+ {
+  "id": 16472,
+  "en": "Today, we're rolling out Gemini 4 Neon inside Google Antigravity. Bringing frontier-level intelligence with fast end-to-end task completion, Neon hits the…"
+ },
+ {
+  "id": 16473,
+  "en": "Tool Media Return Values ("
+ },
+ {
+  "id": 16474,
+  "en": "Tools, terminal, and sandbox"
+ },
+ {
+  "id": 16475,
+  "en": "Try an alternative approach in parallel"
+ },
+ {
+  "id": 16476,
+  "en": "Turn Navigation Shortcuts: Added keyboard shortcuts ("
+ },
+ {
+  "id": 16477,
+  "en": "Turns corrections from the session into rules or skills, through a proposal you approve."
+ },
+ {
+  "id": 16478,
+  "en": "Turns live terminal window titles on or off."
+ },
+ {
+  "id": 16479,
+  "en": "Turns the status line on or off, or sets a command that renders it."
+ },
+ {
+  "id": 16480,
+  "en": "UI resources and bundling"
+ },
+ {
+  "id": 16481,
+  "en": "URIs and plain paths so traversal paths cannot bypass prefix-based workspace checks in user hooks."
+ },
+ {
+  "id": 16482,
+  "en": "URLs typed or pasted into the message box are now automatically formatted as interactive links."
+ },
+ {
+  "id": 16483,
+  "en": "Undo a wrong turn or failed tangent"
+ },
+ {
+  "id": 16484,
+  "en": "Usage, Latency, and Retry Metadata"
+ },
+ {
+  "id": 16485,
+  "en": "Use the /compact slash command in the Google Antigravity App and the Antigravity CLI to summarize conversation history into a checkpoint and free up space in the model's context window."
+ },
+ {
+  "id": 16486,
+  "en": "Use the /mcp-app-development built-in skill in the Google Antigravity App to scaffold, theme, package, and debug interactive MCP App plugins."
+ },
+ {
+  "id": 16487,
+  "en": "Use this table to compare Antigravity’s remote options:"
+ },
+ {
+  "id": 16488,
+  "en": "Use this table to resolve error codes:"
+ },
+ {
+  "id": 16489,
+  "en": "Using Gemini 4 Neon with /swarm, Antigravity scaffolds a multi-level 2-player game that runs in the built-in browser while the agent plays as the second player."
+ },
+ {
+  "id": 16490,
+  "en": "VS Code Default"
+ },
+ {
+  "id": 16491,
+  "en": "Validate and install locally with"
+ },
+ {
+  "id": 16492,
+  "en": "Version 1.5.10 adds accept-edits mode for remote agent sessions, enables the Orchestrator model for Gemini Enterprise and ADC accounts, and introduces new navigation, quoting, and overview features to the Remote Control browser view alongside memory, rate-limit, and sandbox improvements."
+ },
+ {
+  "id": 16493,
+  "en": "View release 0.1.24"
+ },
+ {
+  "id": 16494,
+  "en": "View release 1.5.10"
+ },
+ {
+  "id": 16495,
+  "en": "View release 1.5.11"
+ },
+ {
+  "id": 16496,
+  "en": "View release 1.5.12"
+ },
+ {
+  "id": 16497,
+  "en": "View release 2.34.0"
+ },
+ {
+  "id": 16498,
+  "en": "Vision support"
+ },
+ {
+  "id": 16499,
+  "en": "Vision support in Local models"
+ },
+ {
+  "id": 16500,
+  "en": "Voice Dictation Support: Added microphone capture support in the chat input for dictating prompts directly inside the extension."
+ },
+ {
+  "id": 16501,
+  "en": "Voice Dictation Support: Added microphone support for voice dictation in the chat interface."
+ },
+ {
+  "id": 16502,
+  "en": "Voice Permission Timeouts: Fixed voice capture hanging indefinitely when microphone permission prompts remain pending."
+ },
+ {
+  "id": 16503,
+  "en": "Voice Shortcut Focus: Fixed the voice dictation shortcut targeting the wrong input when comment boxes or side panes are open."
+ },
+ {
+  "id": 16504,
+  "en": "Voice and media"
+ },
+ {
+  "id": 16505,
+  "en": "Voice dictation over SSH"
+ },
+ {
+  "id": 16506,
+  "en": "Voice dictation support in the chat interface, and improved reliability when reviewing inline diffs."
+ },
+ {
+  "id": 16507,
+  "en": "Voice mode and dictation (/voice) - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 16508,
+  "en": "Wakes the agent later in the same conversation, once or on a recurring schedule."
+ },
+ {
+  "id": 16509,
+  "en": "Web browser ("
+ },
+ {
+  "id": 16510,
+  "en": "What compaction preserves"
+ },
+ {
+  "id": 16511,
+  "en": "What happens to context"
+ },
+ {
+  "id": 16512,
+  "en": "When a long session accumulates large search outputs or completed milestones, run"
+ },
+ {
+  "id": 16513,
+  "en": "When a user opens a file matching a"
+ },
+ {
+  "id": 16514,
+  "en": "Where MCP Apps appear"
+ },
+ {
+  "id": 16515,
+  "en": "Where agents run"
+ },
+ {
+  "id": 16516,
+  "en": "Will be removed on November 30, 2026."
+ },
+ {
+  "id": 16517,
+  "en": "Window and SSH tunnel"
+ },
+ {
+  "id": 16518,
+  "en": "Window title command (/title) - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 16519,
+  "en": "Work in an SSH window"
+ },
+ {
+  "id": 16520,
+  "en": "Work remotely"
+ },
+ {
+  "id": 16521,
+  "en": "Work with agents"
+ },
+ {
+  "id": 16522,
+  "en": "Workflows to skills"
+ },
+ {
+  "id": 16523,
+  "en": "Working in a terminal instead?"
+ },
+ {
+  "id": 16524,
+  "en": "Workspace and customizations"
+ },
+ {
+  "id": 16525,
+  "en": "Write (local files only)"
+ },
+ {
+  "id": 16526,
+  "en": "Writes and runs a script that orchestrates many agents in parallel and sequential phases. All plans."
+ },
+ {
+  "id": 16527,
+  "en": "You can also pass instructions after"
+ },
+ {
+  "id": 16528,
+  "en": "You can now choose whether Enter or Ctrl+Enter (Cmd+Enter on macOS) sends messages under Settings > General > Input Box."
+ },
+ {
+  "id": 16529,
+  "en": "You can now drag conversation tabs from the side panel directly into the message box to reference them in a prompt."
+ },
+ {
+  "id": 16530,
+  "en": "You can now start a side question directly from selected output in the integrated terminal using Cmd+E (Ctrl+E on Windows and Linux) or the selection popup."
+ },
+ {
+  "id": 16531,
+  "en": "Your own desktop or server"
+ },
+ {
+  "id": 16532,
+  "en": "Your reading position now stays anchored after approving a command prompt instead of jumping when the approval card collapses."
+ },
+ {
+  "id": 16533,
+  "en": "Your remote Linux machine"
+ },
+ {
+  "id": 16534,
+  "en": "Your text after"
+ },
+ {
+  "id": 16535,
+  "en": "Zapier’s AutomationBench"
+ },
+ {
+  "id": 16536,
+  "en": "across\nthe Antigravity App and the Antigravity CLI (on business and enterprise\naccounts, when allowed by organization admin settings)."
+ },
+ {
+  "id": 16537,
+  "en": "across\nthe Google Antigravity App and the Antigravity CLI (on business and enterprise\naccounts, when allowed by organization admin settings)."
+ },
+ {
+  "id": 16538,
+  "en": "across Gemini API, Vertex AI, and Interactions API surfaces (normalizing per-request"
+ },
+ {
+  "id": 16539,
+  "en": "add a fourth level labeled"
+ },
+ {
+  "id": 16540,
+  "en": "admin.google.com"
+ },
+ {
+  "id": 16541,
+  "en": "after\ncompacting to inspect your updated context window grid, free space, and"
+ },
+ {
+  "id": 16542,
+  "en": "after a brief connection or server error; it now keeps your account and model list until the next successful refresh."
+ },
+ {
+  "id": 16543,
+  "en": "afterward to inspect your updated token breakdown."
+ },
+ {
+  "id": 16544,
+  "en": "alias,"
+ },
+ {
+  "id": 16545,
+  "en": "alias."
+ },
+ {
+  "id": 16546,
+  "en": "aliases (without"
+ },
+ {
+  "id": 16547,
+  "en": "all plans"
+ },
+ {
+  "id": 16548,
+  "en": "alongside Antigravity’s other session and context tools depending\non what you want to keep:"
+ },
+ {
+  "id": 16549,
+  "en": "also works when resuming a conversation in"
+ },
+ {
+  "id": 16550,
+  "en": "and AI credits are turned on in your settings; API keys don't use AI credits, so that status and the"
+ },
+ {
+  "id": 16551,
+  "en": "and authenticate. Antigravity uses your OpenSSH keys,"
+ },
+ {
+  "id": 16552,
+  "en": "and delete"
+ },
+ {
+  "id": 16553,
+  "en": "and dictation prompt"
+ },
+ {
+  "id": 16554,
+  "en": "and explain that they aren't available with a Gemini API key."
+ },
+ {
+  "id": 16555,
+  "en": "and falls back to its bundled Node.js runtime only when"
+ },
+ {
+  "id": 16556,
+  "en": "and leaves your\ncontext unchanged."
+ },
+ {
+  "id": 16557,
+  "en": "and mapped"
+ },
+ {
+  "id": 16558,
+  "en": "and must not be writable by others ("
+ },
+ {
+  "id": 16559,
+  "en": "and params"
+ },
+ {
+  "id": 16560,
+  "en": "and plugin or MCP OAuth sign-ins relayed over\nSSH."
+ },
+ {
+  "id": 16561,
+  "en": "and project folders on the host, with"
+ },
+ {
+  "id": 16562,
+  "en": "and reconnect after\nediting"
+ },
+ {
+  "id": 16563,
+  "en": "and reconnect."
+ },
+ {
+  "id": 16564,
+  "en": "and remote Streamable HTTP MCP servers in Antigravity."
+ },
+ {
+  "id": 16565,
+  "en": "and run"
+ },
+ {
+  "id": 16566,
+  "en": "and saved settings keep using the full names."
+ },
+ {
+  "id": 16567,
+  "en": "and selects"
+ },
+ {
+  "id": 16568,
+  "en": "and update"
+ },
+ {
+  "id": 16569,
+  "en": "antigravity-for-knowledge-work-square.png"
+ },
+ {
+  "id": 16570,
+  "en": "antigravity.google.com"
+ },
+ {
+  "id": 16571,
+  "en": "antigravity.google/docs"
+ },
+ {
+  "id": 16572,
+  "en": "appears after other\ntext or attachments (for example, inside a pasted log or"
+ },
+ {
+  "id": 16573,
+  "en": "appears as a single option in the model picker (or run"
+ },
+ {
+  "id": 16574,
+  "en": "appears at the top of the model selector on every plan that\nincludes it. It’s the default model for new conversations if you haven’t chosen\na model; if you’ve already selected one, Antigravity keeps your selection. You\ncan switch to any other model at any time."
+ },
+ {
+  "id": 16575,
+  "en": "apply"
+ },
+ {
+  "id": 16576,
+  "en": "are available to your account (including with"
+ },
+ {
+  "id": 16577,
+  "en": "are left out of autocomplete and"
+ },
+ {
+  "id": 16578,
+  "en": "aren’t available in Gemini Enterprise."
+ },
+ {
+  "id": 16579,
+  "en": "arrives within"
+ },
+ {
+  "id": 16580,
+  "en": "as the executor in a single session."
+ },
+ {
+  "id": 16581,
+  "en": "as the planner with"
+ },
+ {
+  "id": 16582,
+  "en": "as the tab icon, stays hidden from the model regardless of"
+ },
+ {
+  "id": 16583,
+  "en": "at its Extra High thinking level and ranks #1 overall on the"
+ },
+ {
+  "id": 16584,
+  "en": "at the bottom of the left sidebar:"
+ },
+ {
+  "id": 16585,
+  "en": "at the plugin root (using"
+ },
+ {
+  "id": 16586,
+  "en": "attaches to\nGoogle Chrome running"
+ },
+ {
+  "id": 16587,
+  "en": "auto"
+ },
+ {
+  "id": 16588,
+  "en": "automatically caches conversation prefixes across\nsequential agent turns with zero configuration changes.\nWhen the conversation prefix and tool schemas match the previous turn, the\nmanaged LiteRT-LM session reuses its in-memory KV cache instead of recomputing\nstatic system instructions, tool schemas, and prior history. LiteRT-LM prefills\nonly newly added prompts and tool outputs, which reduces latency during\nmulti-step tool calling."
+ },
+ {
+  "id": 16589,
+  "en": "automation"
+ },
+ {
+  "id": 16590,
+  "en": "back to it and the switch after"
+ },
+ {
+  "id": 16591,
+  "en": "background"
+ },
+ {
+  "id": 16592,
+  "en": "bar on the"
+ },
+ {
+  "id": 16593,
+  "en": "bar."
+ },
+ {
+  "id": 16594,
+  "en": "bar—including"
+ },
+ {
+  "id": 16595,
+  "en": "before\nvision support was added, re-run the"
+ },
+ {
+  "id": 16596,
+  "en": "before any\nresponse sends"
+ },
+ {
+  "id": 16597,
+  "en": "before enabling save controls. When present, send"
+ },
+ {
+  "id": 16598,
+  "en": "before starting a new turn."
+ },
+ {
+  "id": 16599,
+  "en": "before the agent has\ncompleted at least one response, the CLI prints"
+ },
+ {
+  "id": 16600,
+  "en": "before updating a busy server."
+ },
+ {
+  "id": 16601,
+  "en": "binary missing, host unreachable, or tunnel dropped. Check"
+ },
+ {
+  "id": 16602,
+  "en": "blocks."
+ },
+ {
+  "id": 16603,
+  "en": "bridge wiring."
+ },
+ {
+  "id": 16604,
+  "en": "button to the Remote Control browser view: select text in an agent response and click"
+ },
+ {
+  "id": 16605,
+  "en": "buttons."
+ },
+ {
+  "id": 16606,
+  "en": "by default, since other programs keep settings and tokens there; previously they were readable. The settings of common developer tools such as Git, Go, npm, and Python stay readable,"
+ },
+ {
+  "id": 16607,
+  "en": "by default. To\noverride the on-disk compilation cache directory, create the directory first\nand pass its expanded path via"
+ },
+ {
+  "id": 16608,
+  "en": "by itself or with follow-up instructions."
+ },
+ {
+  "id": 16609,
+  "en": "call."
+ },
+ {
+  "id": 16610,
+  "en": "callables and callable class instances as tools."
+ },
+ {
+  "id": 16611,
+  "en": "calls, and draining any active unconsumed"
+ },
+ {
+  "id": 16612,
+  "en": "carries out searches, file edits, builds, and tests."
+ },
+ {
+  "id": 16613,
+  "en": "checkpoint. If you imported"
+ },
+ {
+  "id": 16614,
+  "en": "checkpoints (such as Gemma 4 26B A4B). This supports offline and\nhybrid visual workflows such as UI verification, screenshot debugging, and\ndiagram analysis."
+ },
+ {
+  "id": 16615,
+  "en": "checkpoints such as Gemma 4 26B (requires"
+ },
+ {
+  "id": 16616,
+  "en": "choice that you change with"
+ },
+ {
+  "id": 16617,
+  "en": "choices, including their thinking levels, under"
+ },
+ {
+  "id": 16618,
+  "en": "code"
+ },
+ {
+  "id": 16619,
+  "en": "command above (with"
+ },
+ {
+  "id": 16620,
+  "en": "command line."
+ },
+ {
+  "id": 16621,
+  "en": "command. Ask the agent to scaffold a starter MCP App plugin directly in your workspace:"
+ },
+ {
+  "id": 16622,
+  "en": "compaction checkpoint"
+ },
+ {
+  "id": 16623,
+  "en": "configuration."
+ },
+ {
+  "id": 16624,
+  "en": "connects to Chrome running on\nthe remote SSH host rather than on your local computer."
+ },
+ {
+  "id": 16625,
+  "en": "controls"
+ },
+ {
+  "id": 16626,
+  "en": "controls."
+ },
+ {
+  "id": 16627,
+  "en": "conversation KV cache across sequential loopback turns when message prefixes and tool schemas match, prefilling only newly added prompts and tool responses."
+ },
+ {
+  "id": 16628,
+  "en": "coordinator"
+ },
+ {
+  "id": 16629,
+  "en": "could add a new line instead of sending your message."
+ },
+ {
+  "id": 16630,
+  "en": "count."
+ },
+ {
+  "id": 16631,
+  "en": "creates."
+ },
+ {
+  "id": 16632,
+  "en": "credentials (Enterprise support is available in IDE extensions—GA in VS Code, Visual Studio, JetBrains, Zed, Xcode, and Eclipse, and in"
+ },
+ {
+  "id": 16633,
+  "en": "credits"
+ },
+ {
+  "id": 16634,
+  "en": "customizations run on the host."
+ },
+ {
+  "id": 16635,
+  "en": "default"
+ },
+ {
+  "id": 16636,
+  "en": "denied"
+ },
+ {
+  "id": 16637,
+  "en": "dictation"
+ },
+ {
+  "id": 16638,
+  "en": "directly (resolving GitHub issue #279)."
+ },
+ {
+  "id": 16639,
+  "en": "directly."
+ },
+ {
+  "id": 16640,
+  "en": "directory ("
+ },
+ {
+  "id": 16641,
+  "en": "divider rule followed by a\nsummary line:"
+ },
+ {
+  "id": 16642,
+  "en": "domain"
+ },
+ {
+  "id": 16643,
+  "en": "done,"
+ },
+ {
+  "id": 16644,
+  "en": "don’t apply to it; running"
+ },
+ {
+  "id": 16645,
+  "en": "during MCP"
+ },
+ {
+  "id": 16646,
+  "en": "eager"
+ },
+ {
+  "id": 16647,
+  "en": "email"
+ },
+ {
+  "id": 16648,
+  "en": "ensures the skill loads on the first turn."
+ },
+ {
+  "id": 16649,
+  "en": "entrypoint"
+ },
+ {
+  "id": 16650,
+  "en": "entrypoint extension, Antigravity invokes the tool with a per-view opaque URI ("
+ },
+ {
+  "id": 16651,
+  "en": "entrypoint is unconditionally hidden from the model and receives"
+ },
+ {
+  "id": 16652,
+  "en": "entrypoint tools) and reads plain-text"
+ },
+ {
+  "id": 16653,
+  "en": "entrypoints do not render inline."
+ },
+ {
+  "id": 16654,
+  "en": "entrypoints on their own separate tool: any tool with a"
+ },
+ {
+  "id": 16655,
+  "en": "error."
+ },
+ {
+  "id": 16656,
+  "en": "even after a restart, when the conversation was created while the CLI was listing saved conversations, such as at startup or when an editor connected through"
+ },
+ {
+  "id": 16657,
+  "en": "executor model"
+ },
+ {
+  "id": 16658,
+  "en": "failed. Check disk space ("
+ },
+ {
+  "id": 16659,
+  "en": "fallback"
+ },
+ {
+  "id": 16660,
+  "en": "fallback). Tools with"
+ },
+ {
+  "id": 16661,
+  "en": "fields in streaming SSE deltas and synchronous payloads (GitHub issue #267)."
+ },
+ {
+  "id": 16662,
+  "en": "file path"
+ },
+ {
+  "id": 16663,
+  "en": "file, an"
+ },
+ {
+  "id": 16664,
+  "en": "files and GitHub URLs, alongside fixes for API key quota commands, UTF-8 BOM plugin manifests, and large file uploads."
+ },
+ {
+  "id": 16665,
+  "en": "folder."
+ },
+ {
+  "id": 16666,
+  "en": "followed by your request in the message box, or type"
+ },
+ {
+  "id": 16667,
+  "en": "for Android Studio) when prompted in the Antigravity panel or settings."
+ },
+ {
+  "id": 16668,
+  "en": "for Android Studio):"
+ },
+ {
+  "id": 16669,
+  "en": "for Gemini Enterprise accounts and sign-ins with Application Default Credentials ("
+ },
+ {
+  "id": 16670,
+  "en": "for a plugin in a subfolder."
+ },
+ {
+  "id": 16671,
+  "en": "for agent data)."
+ },
+ {
+  "id": 16672,
+  "en": "for conversations whose artifact folder has grown large, for example after the agent cloned a repository or kept build output in"
+ },
+ {
+  "id": 16673,
+  "en": "for local"
+ },
+ {
+  "id": 16674,
+  "en": "for one-off diagrams, charts, or prototypes generated on the spot for a single conversation."
+ },
+ {
+  "id": 16675,
+  "en": "for remote Streamable HTTP servers)."
+ },
+ {
+  "id": 16676,
+  "en": "for reusable tool or plugin UIs backed by a live MCP server, side panel views, or custom file viewers. Use"
+ },
+ {
+  "id": 16677,
+  "en": "for that exact"
+ },
+ {
+  "id": 16678,
+  "en": "for the current app session; camera\nand screen access stay disabled."
+ },
+ {
+  "id": 16679,
+  "en": "for the server and"
+ },
+ {
+  "id": 16680,
+  "en": "foreground"
+ },
+ {
+  "id": 16681,
+  "en": "frames stay mounted in memory up to the 5-frame cap."
+ },
+ {
+  "id": 16682,
+  "en": "from\nthe command palette)."
+ },
+ {
+  "id": 16683,
+  "en": "from google.antigravity import ("
+ },
+ {
+  "id": 16684,
+  "en": "from google.antigravity import Agent, LiteRTAgentConfig, from_file"
+ },
+ {
+  "id": 16685,
+  "en": "from the command palette. Antigravity installs its remote server automatically using your"
+ },
+ {
+  "id": 16686,
+  "en": "from the iframe. Antigravity answers directly (without calling your MCP server) with a base64"
+ },
+ {
+  "id": 16687,
+  "en": "from the menu:"
+ },
+ {
+  "id": 16688,
+  "en": "gating"
+ },
+ {
+  "id": 16689,
+  "en": "guides the summarization step—so you can tell it\nwhich findings or constraints to emphasize—and is then answered by the agent\nusing the newly compacted context."
+ },
+ {
+  "id": 16690,
+  "en": "headers to support automatic retries on transient 429 and 5xx responses."
+ }
+]

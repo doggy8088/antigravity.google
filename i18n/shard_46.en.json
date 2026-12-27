@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 16944,
+  "en": "(AlphaFold and protein databases)."
+ },
+ {
+  "id": 16945,
+  "en": "(AlphaGenome and genetics databases),"
+ },
+ {
+  "id": 16946,
+  "en": "(RDKit, ChEMBL, and PubChem),"
+ },
+ {
+  "id": 16947,
+  "en": "(injecting a reminder for the agent):"
+ },
+ {
+  "id": 16948,
+  "en": "(object): An out-of-band system instruction for the agent. The value is an object with its own"
+ },
+ {
+  "id": 16949,
+  "en": "(papers, clinical trials, and FDA records), and"
+ },
+ {
+  "id": 16950,
+  "en": "(string):"
+ },
+ {
+  "id": 16951,
+  "en": ") or in"
+ },
+ {
+  "id": 16952,
+  "en": ") paired with"
+ },
+ {
+  "id": 16953,
+  "en": "), and added support for Gemini 4 Neon through an enterprise model gateway."
+ },
+ {
+  "id": 16954,
+  "en": "): Go to"
+ },
+ {
+  "id": 16955,
+  "en": ", acting as a different key on non-QWERTY keyboard layouts like Neo2, Dvorak, AZERTY, or German QWERTZ in terminals such as Ghostty; shortcuts now follow your keyboard layout."
+ },
+ {
+  "id": 16956,
+  "en": ", and scroll to"
+ },
+ {
+  "id": 16957,
+  "en": ", and submit your details through the"
+ },
+ {
+  "id": 16958,
+  "en": ", inject a message only when its content changes, instead of repeating the same text each turn. Repeated injections add up and fill the context window faster."
+ },
+ {
+  "id": 16959,
+  "en": ", select the project under"
+ },
+ {
+  "id": 16960,
+  "en": ", so the CLI no longer requests thinking or tool calls from a model you've marked as not supporting them."
+ },
+ {
+  "id": 16961,
+  "en": ", such as Zed and JetBrains AI Chat, showing internal"
+ },
+ {
+  "id": 16962,
+  "en": ", then use the filter menu to narrow the list to"
+ },
+ {
+  "id": 16963,
+  "en": ", validate your bundle locally with"
+ },
+ {
+  "id": 16964,
+  "en": ", which can use far more of your quota than a single agent; the swarm skill is no longer offered to the agent, and"
+ },
+ {
+  "id": 16965,
+  "en": ", which said it interrupts the agent; it now says your message joins the current turn and the agent reads it after its current step."
+ },
+ {
+  "id": 16966,
+  "en": ", with the error of a failed attempt, for runs that succeeded after the CLI retried a model request; they now report"
+ },
+ {
+  "id": 16967,
+  "en": "23 Nov 2026"
+ },
+ {
+  "id": 16968,
+  "en": "A lower quota entitlement and a more limited set of models (including Gemini 4 Hydrogen) than paid Google AI Pro subscriptions, subject to available capacity"
+ },
+ {
+  "id": 16969,
+  "en": "Absolute"
+ },
+ {
+  "id": 16970,
+  "en": "Access to Gemini 4 Hydrogen (and Gemini 3.8 Flash until November 30, 2026)"
+ },
+ {
+  "id": 16971,
+  "en": "Access to frontier Gemini models—including Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon, and Gemini 4 Hydrogen—within your shared Gemini quota, plus paid-tier third-party models (refer to"
+ },
+ {
+  "id": 16972,
+  "en": "Across these recent additions, clear themes have emerged in how organizations are extending Antigravity for engineering, operations, and research:"
+ },
+ {
+  "id": 16973,
+  "en": "Add authentication and user management with Clerk, combining the Clerk MCP server with skills covering framework setup, organizations, billing, webhooks, and testing."
+ },
+ {
+  "id": 16974,
+  "en": "Add web search, content extraction, site crawling, URL discovery, and deep research capabilities through Tavily’s hosted MCP server and bundled skills."
+ },
+ {
+  "id": 16975,
+  "en": "Advertise"
+ },
+ {
+  "id": 16976,
+  "en": "Age"
+ },
+ {
+  "id": 16977,
+  "en": "Agents, scripts, plugins, and automations can now use the built-in Conversation Management API and conversations skill to create, list, inspect, rename, pin, star, archive, tag, group, and delete local Antigravity conversations."
+ },
+ {
+  "id": 16978,
+  "en": "Alongside third-party partners, Google teams shipped new plugins across Workspace, analytics, robotics, document review, and scientific computing:"
+ },
+ {
+  "id": 16979,
+  "en": "Angular"
+ },
+ {
+  "id": 16980,
+  "en": "Antigravity CLI 1.5.13 adds support for Gemini 4 Neon via ADC and enterprise model gateways, introduces column-aware mouse selection for Markdown tables, and speeds up multi-step agent tasks by batching independent operations. This release also resolves several issues across custom model configurations, non-QWERTY keyboard shortcuts, ACP editor integrations, and the Remote Control browser view."
+ },
+ {
+  "id": 16981,
+  "en": "Antigravity now keeps your local conversation history unlimited by default instead of pruning older conversations after 500."
+ },
+ {
+  "id": 16982,
+  "en": "Application infrastructure, databases, and quality gates."
+ },
+ {
+  "id": 16983,
+  "en": "Apps"
+ },
+ {
+  "id": 16984,
+  "en": "Area"
+ },
+ {
+  "id": 16985,
+  "en": "Arize AX"
+ },
+ {
+  "id": 16986,
+  "en": "Arize AX (Developer Tools)"
+ },
+ {
+  "id": 16987,
+  "en": "Arize AX logo"
+ },
+ {
+  "id": 16988,
+  "en": "Ask a question of the live web and get a structured table back. Keenable SELECT runs parallel searches, reads pages, and extracts the requested fields in one call."
+ },
+ {
+  "id": 16989,
+  "en": "Authentication"
+ },
+ {
+  "id": 16990,
+  "en": "Auto permission mode now approves file reads outside your current project automatically while keeping sensitive configuration directories protected."
+ },
+ {
+  "id": 16991,
+  "en": "Better Stack"
+ },
+ {
+  "id": 16992,
+  "en": "Better Stack (Developer Tools)"
+ },
+ {
+  "id": 16993,
+  "en": "Better Stack logo"
+ },
+ {
+  "id": 16994,
+  "en": "Board"
+ },
+ {
+  "id": 16995,
+  "en": "Boost"
+ },
+ {
+  "id": 16996,
+  "en": "Bring 3D perception, collision-free motion planning, visual servoing, sim2real workflows, MuJoCo simulation, and a live MuJoCo Studio 3D web sidecar into your robotics projects."
+ },
+ {
+  "id": 16997,
+  "en": "Browse and install"
+ },
+ {
+  "id": 16998,
+  "en": "Browse the Marketplace"
+ },
+ {
+  "id": 16999,
+  "en": "Build with Google ↗"
+ },
+ {
+  "id": 17000,
+  "en": "Build, deploy, and manage applications on Cloudflare Workers, storage, and AI using platform skills and the Cloudflare API through a single MCP server."
+ },
+ {
+  "id": 17001,
+  "en": "Build, test, and debug Docusign integrations with developer skills covering authentication, template-based signing, envelope status checks, and troubleshooting."
+ },
+ {
+  "id": 17002,
+  "en": "Business ↗"
+ },
+ {
+  "id": 17003,
+  "en": "Calendar"
+ },
+ {
+  "id": 17004,
+  "en": "Canceled"
+ },
+ {
+  "id": 17005,
+  "en": "Cards"
+ },
+ {
+  "id": 17006,
+  "en": "Chat"
+ },
+ {
+  "id": 17007,
+  "en": "Chemistry"
+ },
+ {
+  "id": 17008,
+  "en": "Claude"
+ },
+ {
+  "id": 17009,
+  "en": "Claude 4.6"
+ },
+ {
+  "id": 17010,
+  "en": "Clear"
+ },
+ {
+  "id": 17011,
+  "en": "Clerk"
+ },
+ {
+  "id": 17012,
+  "en": "Clerk (Developer Tools)"
+ },
+ {
+  "id": 17013,
+  "en": "Clerk logo"
+ },
+ {
+  "id": 17014,
+  "en": "ClickUp"
+ },
+ {
+  "id": 17015,
+  "en": "ClickUp (Productivity &amp; Project Management)"
+ },
+ {
+  "id": 17016,
+  "en": "ClickUp logo"
+ },
+ {
+  "id": 17017,
+  "en": "ClickUp, Midpage Legal Research, and Descrybe Legal Engine partner plugins are now available in the Marketplace."
+ },
+ {
+  "id": 17018,
+  "en": "Client"
+ },
+ {
+  "id": 17019,
+  "en": "Cloud Hosting"
+ },
+ {
+  "id": 17020,
+  "en": "Cloudflare"
+ },
+ {
+  "id": 17021,
+  "en": "Cloudflare (Cloud Hosting &amp; Deployment)"
+ },
+ {
+  "id": 17022,
+  "en": "Cloudflare logo"
+ },
+ {
+  "id": 17023,
+  "en": "Compacting"
+ },
+ {
+  "id": 17024,
+  "en": "Concrete"
+ },
+ {
+  "id": 17025,
+  "en": "Concurrent"
+ },
+ {
+  "id": 17026,
+  "en": "Connect"
+ },
+ {
+  "id": 17027,
+  "en": "Connect Antigravity to your ClickUp workspace to manage tasks, track time, and coordinate updates with your team without switching tabs."
+ },
+ {
+  "id": 17028,
+  "en": "Connect Antigravity to your Granola meeting history so agents can pull decisions, action items, and conversation context straight into your development or planning workflow."
+ },
+ {
+  "id": 17029,
+  "en": "Connect to your managed Looker MCP server to explore data, run saved Looks, build dashboards, and validate LookML."
+ },
+ {
+  "id": 17030,
+  "en": "Connect your agent to invideo’s video editor to trim, grade, and mix directly on a real timeline while you watch each edit land."
+ },
+ {
+  "id": 17031,
+  "en": "Consecutive parallel subagent launches now collapse into a single expandable row, and adjacent Worked for sections with no intervening output merge automatically."
+ },
+ {
+  "id": 17032,
+  "en": "Create and edit rule files directly in the locations listed below, or inspect loaded rules in the Antigravity App:"
+ },
+ {
+  "id": 17033,
+  "en": "Daily"
+ },
+ {
+  "id": 17034,
+  "en": "Default Orchestrator and Executor models in Settings > Models now start at High thinking effort when available instead of the highest available effort level."
+ },
+ {
+  "id": 17035,
+  "en": "Default-deny"
+ },
+ {
+  "id": 17036,
+  "en": "Deployment ↗"
+ },
+ {
+  "id": 17037,
+  "en": "Develop specifications and design docs with full project context, then review them with fresh eyes to catch drift and blind spots."
+ },
+ {
+  "id": 17038,
+  "en": "Developer Tools ↗"
+ },
+ {
+  "id": 17039,
+  "en": "Documents"
+ },
+ {
+  "id": 17040,
+  "en": "Docusign (Productivity &amp; Project Management)"
+ },
+ {
+  "id": 17041,
+  "en": "Docusign logo"
+ },
+ {
+  "id": 17042,
+  "en": "Downloads"
+ },
+ {
+  "id": 17043,
+  "en": "Drive"
+ },
+ {
+  "id": 17044,
+  "en": "During"
+ },
+ {
+  "id": 17045,
+  "en": "Edits"
+ },
+ {
+  "id": 17046,
+  "en": "Element"
+ },
+ {
+  "id": 17047,
+  "en": "Elephant-Goldfish Model"
+ },
+ {
+  "id": 17048,
+  "en": "Elephant-Goldfish Model (Build with Google)"
+ },
+ {
+  "id": 17049,
+  "en": "Elephant-Goldfish Model logo"
+ },
+ {
+  "id": 17050,
+  "en": "End"
+ },
+ {
+  "id": 17051,
+  "en": "Enforce"
+ },
+ {
+  "id": 17052,
+  "en": "Enforce code quality and security verification inside the agent coding loop, with secrets scanning, quality gates, and coverage for more than 7,500 issue types across 40+ languages."
+ },
+ {
+  "id": 17053,
+  "en": "Entrypoints"
+ },
+ {
+  "id": 17054,
+  "en": "Error"
+ },
+ {
+  "id": 17055,
+  "en": "Europe"
+ },
+ {
+  "id": 17056,
+  "en": "Every plugin above is live today in the Antigravity App under"
+ },
+ {
+  "id": 17057,
+  "en": "Expand"
+ },
+ {
+  "id": 17058,
+  "en": "Expanding the Antigravity Plugin Ecosystem"
+ },
+ {
+  "id": 17059,
+  "en": "Expanding the Antigravity Plugin Ecosystem - Blog"
+ },
+ {
+  "id": 17060,
+  "en": "Expanding the Antigravity Plugin Ecosystem | Google Antigravity Blog"
+ },
+ {
+  "id": 17061,
+  "en": "Explore or publish your own plugin"
+ },
+ {
+  "id": 17062,
+  "en": "File"
+ },
+ {
+  "id": 17063,
+  "en": "Find"
+ },
+ {
+  "id": 17064,
+  "en": "Fixed agents starting a swarm on their own when you hadn't typed"
+ },
+ {
+  "id": 17065,
+  "en": "Fixed an issue where Fill conversation width left extra left padding in single-turn conversations and narrow views where the navigator rail is hidden."
+ },
+ {
+  "id": 17066,
+  "en": "Fixed an issue where a Marketplace plugin card could briefly revert from a spinner back to the Add button after installation before showing the installed menu."
+ },
+ {
+  "id": 17067,
+  "en": "Fixed an issue where approving a permission or question prompt could cause the conversation to jump."
+ },
+ {
+  "id": 17068,
+  "en": "Fixed an issue where closing media previews or the voice picker could move keyboard focus to the wrong control instead of returning to the button that opened it."
+ },
+ {
+  "id": 17069,
+  "en": "Fixed an issue where comments added on code artifacts did not appear in the Review button counter, sidebar badges, or combined review submissions."
+ },
+ {
+  "id": 17070,
+  "en": "Fixed an issue where enterprise sign-in could save a token with stale project or license metadata, and where cached account status did not refresh right away after access was revoked."
+ },
+ {
+  "id": 17071,
+  "en": "Fixed an issue where failed skill, rule, or agent loads in Project Customizations appeared as an empty list instead of displaying an error."
+ },
+ {
+  "id": 17072,
+  "en": "Fixed an issue where file tools or sandboxed commands could access internal session connection files, and where Auto mode safety checks inspected commands from the wrong working directory."
+ },
+ {
+  "id": 17073,
+  "en": "Fixed an issue where focus rings around the Google Cloud project field and license cards were cut off during license selection."
+ },
+ {
+  "id": 17074,
+  "en": "Fixed an issue where installed plugins disappeared from Customizations when disabled by an organization policy instead of showing as blocked and removable."
+ },
+ {
+  "id": 17075,
+  "en": "Fixed an issue where pressing Stop right after sending a follow-up could drop the message instead of returning it to the message box."
+ },
+ {
+  "id": 17076,
+  "en": "Fixed an issue where reconnecting to a conversation wiped edits made inside an open permission prompt."
+ },
+ {
+  "id": 17077,
+  "en": "Fixed an issue where selecting a quote pill inside a side-question tab did not scroll the parent conversation to the quoted passage, and where closed side-question tabs were not restored when navigating back to them."
+ },
+ {
+  "id": 17078,
+  "en": "Fixed an issue where sending a follow-up to an idle conversation could briefly flash a pending send card, and where a message waiting to send during a running turn could appear below the working indicator."
+ },
+ {
+  "id": 17079,
+  "en": "Fixed an issue where shell commands containing dollar signs inside agent question cards rendered as math formulas."
+ },
+ {
+  "id": 17080,
+  "en": "Fixed an issue where single-line command and file pills could misalign their first letter by one pixel at fractional display zoom levels."
+ },
+ {
+  "id": 17081,
+  "en": "Fixed an issue where splitting a terminal in the side panel reloaded the pane and lost its scroll position and keyboard focus."
+ },
+ {
+  "id": 17082,
+  "en": "Fixed an issue where the desktop app repeatedly polled unavailable remote Git status and retried permanent permission or request errors instead of stopping or backing off."
+ },
+ {
+  "id": 17083,
+  "en": "Fixed an issue where using Send Now on a queued message could overwrite draft text in the message box or lose keyboard focus, and kept queue collapse state scoped per conversation."
+ },
+ {
+  "id": 17084,
+  "en": "Fixed custom models in"
+ },
+ {
+  "id": 17085,
+  "en": "Fixed model pickers in editors connected through"
+ },
+ {
+  "id": 17086,
+  "en": "Fixed permission prompts in the Remote Control browser view resetting after a brief connection drop, which lost the option you had picked, your edits to the command or path, and anything you had typed for the"
+ },
+ {
+  "id": 17087,
+  "en": "Fixed the Remote Control browser view jumping when you answer a permission prompt; the conversation now stays where you were reading instead of sliding down as the prompt closes."
+ },
+ {
+  "id": 17088,
+  "en": "Flags"
+ },
+ {
+  "id": 17089,
+  "en": "Follow"
+ },
+ {
+  "id": 17090,
+  "en": "For the Antigravity App,"
+ },
+ {
+  "id": 17091,
+  "en": "Fork"
+ },
+ {
+  "id": 17092,
+  "en": "Free and Google AI Plus"
+ },
+ {
+  "id": 17093,
+  "en": "Free trials may receive lower quota entitlements and more limited model availability depending on capacity. Refer to"
+ },
+ {
+  "id": 17094,
+  "en": "Full access to frontier Gemini models and third-party partner models"
+ },
+ {
+  "id": 17095,
+  "en": "Gemini 4\nHydrogen"
+ },
+ {
+  "id": 17096,
+  "en": "Gemini 4 Neon"
+ },
+ {
+  "id": 17097,
+  "en": "Gemini 4 Neon support, column-aware table selection, faster multi-step tasks, and ACP fixes."
+ },
+ {
+  "id": 17098,
+  "en": "Genomics"
+ },
+ {
+  "id": 17099,
+  "en": "Gmail"
+ },
+ {
+  "id": 17100,
+  "en": "Gmail (Google Workspace)"
+ },
+ {
+  "id": 17101,
+  "en": "Gmail logo"
+ },
+ {
+  "id": 17102,
+  "en": "Goal"
+ },
+ {
+  "id": 17103,
+  "en": "Goals"
+ },
+ {
+  "id": 17104,
+  "en": "Google AI Pro trial"
+ },
+ {
+  "id": 17105,
+  "en": "Google One Terms of Service"
+ },
+ {
+  "id": 17106,
+  "en": "Google Workspace"
+ },
+ {
+  "id": 17107,
+  "en": "Google Workspace ↗"
+ },
+ {
+  "id": 17108,
+  "en": "Google-built plugins and a dedicated Science shelf."
+ },
+ {
+  "id": 17109,
+  "en": "Grafana Cloud (Developer Tools)"
+ },
+ {
+  "id": 17110,
+  "en": "Grafana Cloud logo"
+ },
+ {
+  "id": 17111,
+  "en": "Granola"
+ },
+ {
+  "id": 17112,
+  "en": "Granola (Productivity &amp; Project Management)"
+ },
+ {
+  "id": 17113,
+  "en": "Granola logo"
+ },
+ {
+  "id": 17114,
+  "en": "Graph"
+ },
+ {
+  "id": 17115,
+  "en": "Here is a closer look at some of the newest plugins added to the marketplace since launch."
+ },
+ {
+  "id": 17116,
+  "en": "Hidden"
+ },
+ {
+  "id": 17117,
+  "en": "Hold"
+ },
+ {
+  "id": 17118,
+  "en": "Home"
+ },
+ {
+  "id": 17119,
+  "en": "Hourly"
+ },
+ {
+  "id": 17120,
+  "en": "IDs and several rows with the same name when you use an enterprise model gateway; each model is now listed once under its model ID, and models that share a name show their ID next to it."
+ },
+ {
+  "id": 17121,
+  "en": "If you are building a plugin for your team or want to list an official integration in the marketplace, read the"
+ },
+ {
+  "id": 17122,
+  "en": "Image"
+ },
+ {
+  "id": 17123,
+  "en": "Improved how the agent works through multi-step tasks: it now runs independent searches, file reads, and edits together in one step and chains related shell commands into a single command, so tasks take fewer turns."
+ },
+ {
+  "id": 17124,
+  "en": "Improved mouse selection in Markdown tables in the"
+ },
+ {
+  "id": 17125,
+  "en": "In addition, the single Science plugin from launch has grown into a dedicated"
+ },
+ {
+  "id": 17126,
+  "en": "Independent"
+ },
+ {
+  "id": 17127,
+  "en": "Injected"
+ },
+ {
+  "id": 17128,
+  "en": "Injected steps stay in the conversation."
+ },
+ {
+  "id": 17129,
+  "en": "Integrate the Scandit Data Capture SDK with implementation guides and skills for barcode scanning, ID capture, and smart label capture."
+ },
+ {
+  "id": 17130,
+  "en": "Interrupt"
+ },
+ {
+  "id": 17131,
+  "en": "Investigate incidents, check who is on call, and query logs, metrics, traces, errors, and real-user monitoring in Better Stack while building dashboards and managing uptime monitors."
+ },
+ {
+  "id": 17132,
+  "en": "Java"
+ },
+ {
+  "id": 17133,
+  "en": "Keenable SELECT"
+ },
+ {
+  "id": 17134,
+  "en": "Keenable SELECT (Developer Tools)"
+ },
+ {
+  "id": 17135,
+  "en": "Keenable SELECT logo"
+ },
+ {
+  "id": 17136,
+  "en": "Knowledge work, meetings, and media workflows."
+ },
+ {
+  "id": 17137,
+  "en": "Kotlin"
+ },
+ {
+  "id": 17138,
+  "en": "Labs"
+ },
+ {
+  "id": 17139,
+  "en": "Later"
+ },
+ {
+  "id": 17140,
+  "en": "Levels.fyi"
+ },
+ {
+  "id": 17141,
+  "en": "Levels.fyi (Business)"
+ },
+ {
+  "id": 17142,
+  "en": "Levels.fyi logo"
+ },
+ {
+  "id": 17143,
+  "en": "Lighthouse"
+ },
+ {
+  "id": 17144,
+  "en": "Limit"
+ },
+ {
+  "id": 17145,
+  "en": "Limitations"
+ },
+ {
+  "id": 17146,
+  "en": "Links"
+ },
+ {
+  "id": 17147,
+  "en": "Live"
+ },
+ {
+  "id": 17148,
+  "en": "Logs"
+ },
+ {
+  "id": 17149,
+  "en": "Look up verified salary data and company leveling from Levels.fyi to benchmark compensation, compare offers, and explore roles with pay ranges shown."
+ },
+ {
+  "id": 17150,
+  "en": "Looker (Build with Google)"
+ },
+ {
+  "id": 17151,
+  "en": "Looker logo"
+ },
+ {
+  "id": 17152,
+  "en": "Mapping"
+ },
+ {
+  "id": 17153,
+  "en": "Markdown and plain-text file tabs now include a per-tab RTL text direction toggle in the header for reading RTL prose without flipping code blocks or other open tabs."
+ },
+ {
+  "id": 17154,
+  "en": "Media ↗"
+ },
+ {
+  "id": 17155,
+  "en": "Members"
+ },
+ {
+  "id": 17156,
+  "en": "Message"
+ },
+ {
+  "id": 17157,
+  "en": "Method"
+ },
+ {
+  "id": 17158,
+  "en": "Multi-Turn"
+ },
+ {
+  "id": 17159,
+  "en": "Neither"
+ },
+ {
+  "id": 17160,
+  "en": "Neo4j (Developer Tools)"
+ },
+ {
+  "id": 17161,
+  "en": "Neo4j logo"
+ },
+ {
+  "id": 17162,
+  "en": "New Google-built plugins"
+ },
+ {
+  "id": 17163,
+  "en": "New partner plugins to explore"
+ },
+ {
+  "id": 17164,
+  "en": "New plugins added to the Antigravity Plugin Marketplace"
+ },
+ {
+  "id": 17165,
+  "en": "Node"
+ },
+ {
+  "id": 17166,
+  "en": "Notes"
+ },
+ {
+  "id": 17167,
+  "en": "Nov 23, 2026"
+ },
+ {
+  "id": 17168,
+  "en": "November 23, 2026"
+ },
+ {
+  "id": 17169,
+  "en": "Number"
+ },
+ {
+  "id": 17170,
+  "en": "Observability, incident response, and AI evaluations."
+ },
+ {
+  "id": 17171,
+  "en": "Open Arize AX in Antigravity"
+ },
+ {
+  "id": 17172,
+  "en": "Open Better Stack in Antigravity"
+ },
+ {
+  "id": 17173,
+  "en": "Open Clerk in Antigravity"
+ },
+ {
+  "id": 17174,
+  "en": "Open ClickUp in Antigravity"
+ },
+ {
+  "id": 17175,
+  "en": "Open Cloudflare in Antigravity"
+ },
+ {
+  "id": 17176,
+  "en": "Open Docusign in Antigravity"
+ },
+ {
+  "id": 17177,
+  "en": "Open Elephant-Goldfish Model in Antigravity"
+ },
+ {
+  "id": 17178,
+  "en": "Open Gmail in Antigravity"
+ },
+ {
+  "id": 17179,
+  "en": "Open Grafana Cloud in Antigravity"
+ },
+ {
+  "id": 17180,
+  "en": "Open Granola in Antigravity"
+ },
+ {
+  "id": 17181,
+  "en": "Open Keenable SELECT in Antigravity"
+ },
+ {
+  "id": 17182,
+  "en": "Open Levels.fyi in Antigravity"
+ },
+ {
+  "id": 17183,
+  "en": "Open Looker in Antigravity"
+ },
+ {
+  "id": 17184,
+  "en": "Open Neo4j in Antigravity"
+ },
+ {
+  "id": 17185,
+  "en": "Open Robotics in Antigravity"
+ },
+ {
+  "id": 17186,
+  "en": "Open Scandit SDK in Antigravity"
+ },
+ {
+  "id": 17187,
+  "en": "Open SonarQube in Antigravity"
+ },
+ {
+  "id": 17188,
+  "en": "Open Spacefast in Antigravity"
+ },
+ {
+  "id": 17189,
+  "en": "Open Tavily in Antigravity"
+ },
+ {
+  "id": 17190,
+  "en": "Open TestMu AI in Antigravity"
+ },
+ {
+  "id": 17191,
+  "en": "Open incident.io in Antigravity"
+ },
+ {
+  "id": 17192,
+  "en": "Open invideo in Antigravity"
+ },
+ {
+  "id": 17193,
+  "en": "Opening large swarms in the Swarm board is now much faster with on-demand message paging, incremental board updates, and reduced background polling while hidden."
+ },
+ {
+  "id": 17194,
+  "en": "Optional"
+ },
+ {
+  "id": 17195,
+  "en": "Orchestrator"
+ },
+ {
+  "id": 17196,
+  "en": "Paid"
+ },
+ {
+  "id": 17197,
+  "en": "Paid Google AI Pro"
+ },
+ {
+  "id": 17198,
+  "en": "Paused"
+ },
+ {
+  "id": 17199,
+  "en": "Per-port"
+ },
+ {
+  "id": 17200,
+  "en": "Permission"
+ },
+ {
+  "id": 17201,
+  "en": "Permission prompts for writing files outside your project now suggest directory scopes instead of single files, and bold target paths and patterns for faster scanning."
+ },
+ {
+  "id": 17202,
+  "en": "Phases"
+ },
+ {
+  "id": 17203,
+  "en": "Planner"
+ },
+ {
+  "id": 17204,
+  "en": "Posts"
+ },
+ {
+  "id": 17205,
+  "en": "Project Management ↗"
+ },
+ {
+  "id": 17206,
+  "en": "Query Arize AX projects, traces, datasets, and experiments directly from Antigravity, with bundled skills for tracing, evaluations, and prompt optimization."
+ },
+ {
+  "id": 17207,
+  "en": "Query Grafana Cloud metrics, logs, traces, and profiles, manage dashboards, alerts, and incidents, and inspect interactive charts through the hosted MCP server."
+ },
+ {
+  "id": 17208,
+  "en": "Questions"
+ },
+ {
+  "id": 17209,
+  "en": "Quota"
+ },
+ {
+  "id": 17210,
+  "en": "Ran"
+ },
+ {
+  "id": 17211,
+  "en": "Rate limits and AI credit pools vary by plan, trial status, and task complexity. Free trials may receive lower quota entitlements and more limited model availability depending on capacity."
+ },
+ {
+  "id": 17212,
+  "en": "Rate limits and AI credit pools vary by plan, trial status, and task complexity. Free trials may receive lower quota entitlements and more limited model availability depending on capacity. See plans for details."
+ },
+ {
+  "id": 17213,
+  "en": "Raw"
+ },
+ {
+  "id": 17214,
+  "en": "React"
+ },
+ {
+  "id": 17215,
+  "en": "Read"
+ },
+ {
+  "id": 17216,
+  "en": "Read the Marketplace docs"
+ },
+ {
+  "id": 17217,
+  "en": "Reads"
+ },
+ {
+  "id": 17218,
+  "en": "Recent"
+ },
+ {
+  "id": 17219,
+  "en": "Recently, we launched the"
+ },
+ {
+  "id": 17220,
+  "en": "Recently, we launched the Plugin Marketplace in Antigravity with plugins from third-party partners and Google developer platforms. Since then, partners and…"
+ },
+ {
+  "id": 17221,
+  "en": "Reconnect"
+ },
+ {
+  "id": 17222,
+  "en": "Register"
+ },
+ {
+  "id": 17223,
+  "en": "Remote"
+ },
+ {
+  "id": 17224,
+  "en": "Respond to and investigate incidents, manage on-call schedules and escalations, and author runbooks and skills backed by the official incident.io MCP server."
+ },
+ {
+  "id": 17225,
+  "en": "Responsibilities"
+ },
+ {
+  "id": 17226,
+  "en": "Restart"
+ },
+ {
+  "id": 17227,
+  "en": "Retired"
+ },
+ {
+  "id": 17228,
+  "en": "Revert"
+ },
+ {
+  "id": 17229,
+  "en": "Robotics (Build with Google)"
+ },
+ {
+  "id": 17230,
+  "en": "Robotics logo"
+ },
+ {
+  "id": 17231,
+  "en": "Roster"
+ },
+ {
+  "id": 17232,
+  "en": "Row"
+ },
+ {
+  "id": 17233,
+  "en": "Ruby"
+ },
+ {
+  "id": 17234,
+  "en": "Run, debug, and triage browser, mobile, and AI agent tests on the TestMu AI cloud using Kane CLI and Rook CLI workflows."
+ },
+ {
+  "id": 17235,
+  "en": "Running conversations now include Archive right below Stop in sidebar and history menus."
+ },
+ {
+  "id": 17236,
+  "en": "Runs"
+ },
+ {
+  "id": 17237,
+  "en": "Runtime"
+ },
+ {
+  "id": 17238,
+  "en": "Scandit SDK"
+ },
+ {
+  "id": 17239,
+  "en": "Scandit SDK (Developer Tools)"
+ },
+ {
+  "id": 17240,
+  "en": "Scandit SDK logo"
+ },
+ {
+  "id": 17241,
+  "en": "Schedule"
+ },
+ {
+  "id": 17242,
+  "en": "Science Overview"
+ },
+ {
+  "id": 17243,
+  "en": "Scientific Literature"
+ },
+ {
+  "id": 17244,
+  "en": "Scoped"
+ },
+ {
+  "id": 17245,
+  "en": "Search, read, draft, and send emails in Gmail directly from Antigravity, rounding out the Google Workspace shelf alongside Docs, Sheets, Slides, Drive, and Calendar."
+ },
+ {
+  "id": 17246,
+  "en": "Section"
+ },
+ {
+  "id": 17247,
+  "en": "Sections"
+ },
+ {
+  "id": 17248,
+  "en": "Selecting a side-question match in conversation search now opens both the parent conversation and its side-question tab directly."
+ },
+ {
+  "id": 17249,
+  "en": "Send"
+ },
+ {
+  "id": 17250,
+  "en": "Sessions"
+ },
+ {
+  "id": 17251,
+  "en": "Setup"
+ },
+ {
+  "id": 17252,
+  "en": "Sheets"
+ },
+ {
+  "id": 17253,
+  "en": "Sidebar"
+ },
+ {
+  "id": 17254,
+  "en": "Skip"
+ },
+ {
+  "id": 17255,
+  "en": "Slides"
+ },
+ {
+  "id": 17256,
+  "en": "SonarQube (Developer Tools)"
+ },
+ {
+  "id": 17257,
+  "en": "SonarQube logo"
+ },
+ {
+  "id": 17258,
+  "en": "Spacefast"
+ },
+ {
+  "id": 17259,
+  "en": "Spacefast (Cloud Hosting &amp; Deployment)"
+ },
+ {
+  "id": 17260,
+  "en": "Spacefast logo"
+ },
+ {
+  "id": 17261,
+  "en": "Speaker"
+ },
+ {
+  "id": 17262,
+  "en": "Speedup"
+ },
+ {
+  "id": 17263,
+  "en": "Split"
+ },
+ {
+  "id": 17264,
+  "en": "Spring"
+ },
+ {
+  "id": 17265,
+  "en": "Stage"
+ },
+ {
+  "id": 17266,
+  "en": "Started"
+ },
+ {
+  "id": 17267,
+  "en": "Starting"
+ },
+ {
+  "id": 17268,
+  "en": "Steering"
+ },
+ {
+  "id": 17269,
+  "en": "Structural Biology"
+ },
+ {
+  "id": 17270,
+  "en": "Subscription"
+ },
+ {
+  "id": 17271,
+  "en": "Subscriptions"
+ },
+ {
+  "id": 17272,
+  "en": "Swarm"
+ },
+ {
+  "id": 17273,
+  "en": "Swarms"
+ },
+ {
+  "id": 17274,
+  "en": "Table"
+ },
+ {
+  "id": 17275,
+  "en": "Table view"
+ },
+ {
+  "id": 17276,
+  "en": "Tavily"
+ },
+ {
+  "id": 17277,
+  "en": "Tavily (Developer Tools)"
+ },
+ {
+  "id": 17278,
+  "en": "Tavily logo"
+ },
+ {
+  "id": 17279,
+  "en": "Teardown"
+ },
+ {
+  "id": 17280,
+  "en": "TestMu AI"
+ },
+ {
+  "id": 17281,
+  "en": "TestMu AI (Developer Tools)"
+ },
+ {
+  "id": 17282,
+  "en": "TestMu AI logo"
+ },
+ {
+  "id": 17283,
+  "en": "The Antigravity App with a conversation in which the agent planned and added a GET /v1/bookmarks/ endpoint. The Overview panel at the top right shows the Review, Files, Terminal, and Plugins rows, and an Artifacts section that lists Walkthrough and Implementation Plan"
+ },
+ {
+  "id": 17284,
+  "en": "The Installed tab in Customizations now starts non-plugin sections collapsed until you search, plugin detail pages show an Added badge once installed, and chat plugin cards display install errors inline."
+ },
+ {
+  "id": 17285,
+  "en": "The Open IDE header button is now borderless to match adjacent controls, and on Windows and Linux the menu bar uses a slimmer layout with muted labels and a muted app icon."
+ },
+ {
+  "id": 17286,
+  "en": "The Other License auto-assign screen now suggests your discoverable Google Cloud projects in a searchable dropdown during onboarding and in Settings."
+ },
+ {
+  "id": 17287,
+  "en": "The Plugin Marketplace in Antigravity is rolling out today across the Antigravity App and the Antigravity CLI. To explore the catalog and install your first plugin, open"
+ },
+ {
+  "id": 17288,
+  "en": "The message box now places the Environment selector ahead of Project and Branch, putting SSH Host directly in the environment menu and scoping project lists with cloning submenus when remote agents are enabled."
+ },
+ {
+  "id": 17289,
+  "en": "The model and permissions selectors in the message box now lock with explanatory tooltips while a turn is running so changes are not mistaken as taking effect mid-turn."
+ },
+ {
+  "id": 17290,
+  "en": "The original Gemini 4 model for advanced workflows. Leaving on Nov 30."
+ },
+ {
+  "id": 17291,
+  "en": "The queued messages card now names any active background tasks or subagents holding delivery after a turn ends, so you can see why a message is waiting or choose Send Now."
+ },
+ {
+  "id": 17292,
+  "en": "The showcase above highlights the newest additions introduced since our initial launch announcement. Select any tile to open its listing directly in Antigravity, or read on to see where the ecosystem is growing."
+ },
+ {
+  "id": 17293,
+  "en": "This release keeps your local conversation history unlimited by default, offers a conversation management API for agents to create and manage Antigravity conversations, and adds Cmd+F search inside full-page HTML artifacts. It includes 20 improvements and 19 fixes."
+ }
+]

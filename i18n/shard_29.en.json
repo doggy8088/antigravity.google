@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "s20261106_0700",
+  "en": "More options"
+ },
+ {
+  "id": "s20261106_0701",
+  "en": "Move the dock, with its orb selected"
+ },
+ {
+  "id": "s20261106_0702",
+  "en": "Mute Antigravity"
+ },
+ {
+  "id": "s20261106_0703",
+  "en": "Mute Voice Mic"
+ },
+ {
+  "id": "s20261106_0704",
+  "en": "Mute Voice Speaker"
+ },
+ {
+  "id": "s20261106_0705",
+  "en": "Mute mic"
+ },
+ {
+  "id": "s20261106_0706",
+  "en": "Mute or unmute the agent’s voice in voice mode"
+ },
+ {
+  "id": "s20261106_0707",
+  "en": "Mute or unmute your microphone"
+ },
+ {
+  "id": "s20261106_0708",
+  "en": "Mute or unmute your microphone in voice mode"
+ },
+ {
+  "id": "s20261106_0709",
+  "en": "Mute your microphone, or click"
+ },
+ {
+  "id": "s20261106_0710",
+  "en": "Mutes the agent’s voice without ending voice mode. The agent’s replies still appear in the panel, so you can read them instead. To hear the agent again, click"
+ },
+ {
+  "id": "s20261106_0711",
+  "en": "Mutes your microphone. The button turns red while you’re muted. To unmute, click"
+ },
+ {
+  "id": "s20261106_0712",
+  "en": "Network Access Rules"
+ },
+ {
+  "id": "s20261106_0713",
+  "en": "New Conversation"
+ },
+ {
+  "id": "s20261106_0714",
+  "en": "New Remote Project"
+ },
+ {
+  "id": "s20261106_0715",
+  "en": "New Tab"
+ },
+ {
+  "id": "s20261106_0716",
+  "en": "Next or previous tab"
+ },
+ {
+  "id": "s20261106_0717",
+  "en": "Next to"
+ },
+ {
+  "id": "s20261106_0718",
+  "en": "No audio from"
+ },
+ {
+  "id": "s20261106_0719",
+  "en": "No audio from your microphone"
+ },
+ {
+  "id": "s20261106_0720",
+  "en": "No mic audio detected"
+ },
+ {
+  "id": "s20261106_0721",
+  "en": "Non-Workspace Access"
+ },
+ {
+  "id": "s20261106_0722",
+  "en": "Nov 3, 2026"
+ },
+ {
+  "id": "s20261106_0723",
+  "en": "November 2, 2026"
+ },
+ {
+  "id": "s20261106_0724",
+  "en": "November 3, 2026"
+ },
+ {
+  "id": "s20261106_0725",
+  "en": "November 4, 2026"
+ },
+ {
+  "id": "s20261106_0726",
+  "en": "November 5, 2026"
+ },
+ {
+  "id": "s20261106_0727",
+  "en": "October 30, 2026"
+ },
+ {
+  "id": "s20261106_0728",
+  "en": "On the first test run, 36 out of 37 unit tests passed. One failed: when simulating a very shallow ocean basin with only a single vertical water layer, the vertical flux solver tried to interpolate with the water layer below it and hit a Rust bounds check."
+ },
+ {
+  "id": "s20261106_0729",
+  "en": "Once installed in Google Antigravity, you can run the full pipeline on any repository with one command:"
+ },
+ {
+  "id": "s20261106_0730",
+  "en": "Once the Rust modules compiled, Antigravity generated 42 unit, property, and documentation tests, including edge-case geometries designed to stress the physics solver, and executed them in the workspace terminal."
+ },
+ {
+  "id": "s20261106_0731",
+  "en": "Open Google Chrome."
+ },
+ {
+  "id": "s20261106_0732",
+  "en": "Open a new tab"
+ },
+ {
+  "id": "s20261106_0733",
+  "en": "Open a notebook"
+ },
+ {
+  "id": "s20261106_0734",
+  "en": "Open artifacts, files, diffs, terminals, and web pages as tabs in the side panel of the Google Antigravity App, find everything a conversation produced in the Overview panel, and work in two conversations side by side."
+ },
+ {
+  "id": "s20261106_0735",
+  "en": "Open artifacts, files, diffs, terminals, subagent conversations, and web pages as tabs in the side panel, next to your conversation. The"
+ },
+ {
+  "id": "s20261106_0736",
+  "en": "Open your browser and navigate to"
+ },
+ {
+  "id": "s20261106_0737",
+  "en": "Opening an image from a Markdown carousel now lets you step through every slide in the full-screen viewer, and Mermaid diagrams open in the same viewer with zoom, copy, and download controls."
+ },
+ {
+  "id": "s20261106_0738",
+  "en": "Opening antigravity:// links can now jump directly to a plugin or skill in the Marketplace, or open a new conversation with the prompt filled in for you to review and send."
+ },
+ {
+  "id": "s20261106_0739",
+  "en": "Opens a browser sign-in for a Gemini Enterprise account"
+ },
+ {
+  "id": "s20261106_0740",
+  "en": "Opens a browser sign-in for a personal Google account"
+ },
+ {
+  "id": "s20261106_0741",
+  "en": "Opens a new terminal tab. Each click starts another terminal."
+ },
+ {
+  "id": "s20261106_0742",
+  "en": "Opens an"
+ },
+ {
+  "id": "s20261106_0743",
+  "en": "Opens the"
+ },
+ {
+  "id": "s20261106_0744",
+  "en": "Optional plugin API key providers and streaming Markdown table scrollback alignment"
+ },
+ {
+  "id": "s20261106_0745",
+  "en": "Organization Allowed Domains (Read-Only)"
+ },
+ {
+  "id": "s20261106_0746",
+  "en": "Original baseline with shared global arrays"
+ },
+ {
+  "id": "s20261106_0747",
+  "en": "Other clients"
+ },
+ {
+  "id": "s20261106_0748",
+  "en": "Other editors (ACP)"
+ },
+ {
+  "id": "s20261106_0749",
+  "en": "Other editors (ACP) - IDE Extensions"
+ },
+ {
+  "id": "s20261106_0750",
+  "en": "Other editors (ACP) - IDE Extensions IDE Extensions Get Started"
+ },
+ {
+  "id": "s20261106_0751",
+  "en": "Other editors (ACP) - IDE Extensions | Google Antigravity Docs"
+ },
+ {
+  "id": "s20261106_0752",
+  "en": "Other editors and tools (ACP)"
+ },
+ {
+  "id": "s20261106_0753",
+  "en": "Other unconfigured actions default to Ask"
+ },
+ {
+  "id": "s20261106_0754",
+  "en": "Out loud, while its work appears in the conversation."
+ },
+ {
+  "id": "s20261106_0755",
+  "en": "Out-of-bounds and uninitialized memory reads:"
+ },
+ {
+  "id": "s20261106_0756",
+  "en": "PDFs, Office files, and Google Workspace links from the conversation."
+ },
+ {
+  "id": "s20261106_0757",
+  "en": "PKCE challenge, and the RFC 8707"
+ },
+ {
+  "id": "s20261106_0758",
+  "en": "Pass at least 95% branch test coverage and match the original Fortran with zero difference in the numerical output across 100 randomized simulation seeds."
+ },
+ {
+  "id": "s20261106_0759",
+  "en": "Paste the code into the"
+ },
+ {
+  "id": "s20261106_0760",
+  "en": "Pasting snippets of a legacy simulation into a chat window doesn’t work. In old Fortran, a variable modified on line 4,000 of one file can silently alter a global array used by twenty other files. Chop the repo into small chunks, and a model quickly loses the big picture."
+ },
+ {
+  "id": "s20261106_0761",
+  "en": "Pause the agent"
+ },
+ {
+  "id": "s20261106_0762",
+  "en": "Peak RAM"
+ },
+ {
+  "id": "s20261106_0763",
+  "en": "Permission requests"
+ },
+ {
+  "id": "s20261106_0764",
+  "en": "Pin Tab"
+ },
+ {
+  "id": "s20261106_0765",
+  "en": "Plan Review Policy"
+ },
+ {
+  "id": "s20261106_0766",
+  "en": "Play video: Accelerating cheminformatics"
+ },
+ {
+  "id": "s20261106_0767",
+  "en": "Play video: Gemini 4 Argon in Google Antigravity modernizes a 40-year-old Fortran ocean model into memory-safe Rust."
+ },
+ {
+  "id": "s20261106_0768",
+  "en": "Playback Speed"
+ },
+ {
+  "id": "s20261106_0769",
+  "en": "Plugins and credentials"
+ },
+ {
+  "id": "s20261106_0770",
+  "en": "Plugins that support optional API keys for higher rate limits now work right away without requiring an API key to be configured first."
+ },
+ {
+  "id": "s20261106_0771",
+  "en": "Port of the editor’s MCP server to expose its tools to the agent. Requires"
+ },
+ {
+  "id": "s20261106_0772",
+  "en": "Porting these systems by hand is brutal work. In 1980s Fortran, the physics equations are tangled up with hardware workarounds from another era: shared"
+ },
+ {
+  "id": "s20261106_0773",
+  "en": "Prashant Nair"
+ },
+ {
+  "id": "s20261106_0774",
+  "en": "Pre-allocated workspaces (replacing 24 heap allocations per time step)"
+ },
+ {
+  "id": "s20261106_0775",
+  "en": "Profile-guided branch layout and vectorization ("
+ },
+ {
+  "id": "s20261106_0776",
+  "en": "Project Settings"
+ },
+ {
+  "id": "s20261106_0777",
+  "en": "Provide Feedback"
+ },
+ {
+  "id": "s20261106_0778",
+  "en": "Put something on screen"
+ },
+ {
+  "id": "s20261106_0779",
+  "en": "Quick start"
+ },
+ {
+  "id": "s20261106_0780",
+  "en": "Read along"
+ },
+ {
+  "id": "s20261106_0781",
+  "en": "Read the transcript"
+ },
+ {
+  "id": "s20261106_0782",
+  "en": "Receives the tool call and any error (not the tool output). Use it to log or audit tool calls, and return"
+ },
+ {
+  "id": "s20261106_0783",
+  "en": "Reference a notebook"
+ },
+ {
+  "id": "s20261106_0784",
+  "en": "Reject Changes in All Files"
+ },
+ {
+  "id": "s20261106_0785",
+  "en": "Reject Changes in Current File"
+ },
+ {
+  "id": "s20261106_0786",
+  "en": "Reject Focused Change"
+ },
+ {
+  "id": "s20261106_0787",
+  "en": "Related pages"
+ },
+ {
+  "id": "s20261106_0788",
+  "en": "Remote Agent"
+ },
+ {
+  "id": "s20261106_0789",
+  "en": "Remote Agents"
+ },
+ {
+  "id": "s20261106_0790",
+  "en": "Remote Agents Antigravity App Features"
+ },
+ {
+  "id": "s20261106_0791",
+  "en": "Remote Agents is available to"
+ },
+ {
+  "id": "s20261106_0792",
+  "en": "Remote Agents run your agent sessions and tools in an isolated, Google-managed remote environment so tasks continue executing even when your local machine is asleep or offline:"
+ },
+ {
+  "id": "s20261106_0793",
+  "en": "Remote Agents support"
+ },
+ {
+  "id": "s20261106_0794",
+  "en": "Remote Agents vs. Remote Control"
+ },
+ {
+  "id": "s20261106_0795",
+  "en": "Remote Agents | Google Antigravity Docs"
+ },
+ {
+  "id": "s20261106_0796",
+  "en": "Remote Conversations"
+ },
+ {
+  "id": "s20261106_0797",
+  "en": "Remote Debugging Required"
+ },
+ {
+  "id": "s20261106_0798",
+  "en": "Remote agent conversations are stored with your remote projects rather than on\nyour machine. To continue your most recent remote agent conversation, run the\nfollowing command:"
+ },
+ {
+  "id": "s20261106_0799",
+  "en": "Remote agent sessions use your"
+ },
+ {
+  "id": "s20261106_0800",
+  "en": "Remote agent settings"
+ },
+ {
+  "id": "s20261106_0801",
+  "en": "Remote agents are starting to roll out to Google AI Ultra and Pro subscribers. Conversations in a cloud project run in the cloud instead of on your computer, and you can also open them at antigravity.google.com/remote."
+ },
+ {
+  "id": "s20261106_0802",
+  "en": "Remote agents work with the resources attached to their remote project. To\ncreate a remote project with resources from the CLI, do the following:"
+ },
+ {
+  "id": "s20261106_0803",
+  "en": "Remote conversations don’t start"
+ },
+ {
+  "id": "s20261106_0804",
+  "en": "Remote projects and resources"
+ },
+ {
+  "id": "s20261106_0805",
+  "en": "Remote workspaces and resources"
+ },
+ {
+  "id": "s20261106_0806",
+  "en": "Remove from Split"
+ },
+ {
+  "id": "s20261106_0807",
+  "en": "Reopen a closed tab"
+ },
+ {
+  "id": "s20261106_0808",
+  "en": "Reopen the"
+ },
+ {
+  "id": "s20261106_0809",
+  "en": "Reopen the last closed tab"
+ },
+ {
+  "id": "s20261106_0810",
+  "en": "Reorder tabs"
+ },
+ {
+  "id": "s20261106_0811",
+  "en": "Replace with New"
+ },
+ {
+  "id": "s20261106_0812",
+  "en": "Repository tasks, mobile workflows, and background execution while away"
+ },
+ {
+  "id": "s20261106_0813",
+  "en": "Requests fail with"
+ },
+ {
+  "id": "s20261106_0814",
+  "en": "Requires your host machine to remain powered on and online"
+ },
+ {
+  "id": "s20261106_0815",
+  "en": "Resolved an issue where reopening a document with an active diff session failed to rebind the editor buffer."
+ },
+ {
+  "id": "s20261106_0816",
+  "en": "Restart Android Studio, then open the"
+ },
+ {
+  "id": "s20261106_0817",
+  "en": "Restore Pane"
+ },
+ {
+  "id": "s20261106_0818",
+  "en": "Resume remote conversations"
+ },
+ {
+  "id": "s20261106_0819",
+  "en": "Review notebook diffs"
+ },
+ {
+  "id": "s20261106_0820",
+  "en": "Review the following solutions for common issues with remote agent sessions:"
+ },
+ {
+  "id": "s20261106_0821",
+  "en": "Rows at the top"
+ },
+ {
+  "id": "s20261106_0822",
+  "en": "Rules set by your organization"
+ },
+ {
+  "id": "s20261106_0823",
+  "en": "Run Google Antigravity agent sessions in an isolated, Google-managed remote environment from the Antigravity App, the Antigravity CLI, or any web browser."
+ },
+ {
+  "id": "s20261106_0824",
+  "en": "Run notebooks"
+ },
+ {
+  "id": "s20261106_0825",
+  "en": "Run the session’s conversations on"
+ },
+ {
+  "id": "s20261106_0826",
+  "en": "Running terminal commands yourself with"
+ },
+ {
+  "id": "s20261106_0827",
+  "en": "Runs a single prompt non-interactively and prints the response."
+ },
+ {
+  "id": "s20261106_0828",
+  "en": "Runs independently; no local machine needs to stay on"
+ },
+ {
+  "id": "s20261106_0829",
+  "en": "Rust scaffolding, self-healing test loop, multi-seed parity harness, PGO pass, and the interactive HTML telemetry artifact generator."
+ },
+ {
+  "id": "s20261106_0830",
+  "en": "Say how you want to answer. For example:"
+ },
+ {
+  "id": "s20261106_0831",
+  "en": "Say “Bye” or “End the call.”"
+ },
+ {
+  "id": "s20261106_0832",
+  "en": "Say, for example"
+ },
+ {
+  "id": "s20261106_0833",
+  "en": "Scientists still use these codebases for a simple reason: they trust them. Generations of researchers have spent decades calibrating the equations inside those files against real-world buoys, satellites, and lab data. Even when a single file grows to 14,000 lines of fixed-column Fortran with hundreds of global variables, the math works. Nobody wants to touch it and risk breaking decades of validated science."
+ },
+ {
+  "id": "s20261106_0834",
+  "en": "Search Google for"
+ },
+ {
+  "id": "s20261106_0835",
+  "en": "Search or enter a URL"
+ },
+ {
+  "id": "s20261106_0836",
+  "en": "Search or scroll to an MCP server you’d like to install."
+ },
+ {
+  "id": "s20261106_0837",
+  "en": "Section titled “Agent Client Protocol (ACP)”"
+ },
+ {
+  "id": "s20261106_0838",
+  "en": "Section titled “Android Studio”"
+ },
+ {
+  "id": "s20261106_0839",
+  "en": "Section titled “Answer permission prompts and questions by voice”"
+ },
+ {
+  "id": "s20261106_0840",
+  "en": "Section titled “Attach repositories and files”"
+ },
+ {
+  "id": "s20261106_0841",
+  "en": "Section titled “Authenticate a server”"
+ },
+ {
+  "id": "s20261106_0842",
+  "en": "Section titled “Authentication”"
+ },
+ {
+  "id": "s20261106_0843",
+  "en": "Section titled “Built-in browser in the Antigravity App”"
+ },
+ {
+  "id": "s20261106_0844",
+  "en": "Section titled “Change voice settings”"
+ },
+ {
+  "id": "s20261106_0845",
+  "en": "Section titled “Choose a remote project”"
+ },
+ {
+  "id": "s20261106_0846",
+  "en": "Section titled “Choose which sections to show”"
+ },
+ {
+  "id": "s20261106_0847",
+  "en": "Section titled “Chrome profile”"
+ },
+ {
+  "id": "s20261106_0848",
+  "en": "Section titled “Client ID Metadata Document (CIMD)”"
+ },
+ {
+  "id": "s20261106_0849",
+  "en": "Section titled “Comment on notebook cells”"
+ },
+ {
+  "id": "s20261106_0850",
+  "en": "Section titled “Connect the subagent to Chrome”"
+ },
+ {
+  "id": "s20261106_0851",
+  "en": "Section titled “Connect your editor”"
+ },
+ {
+  "id": "s20261106_0852",
+  "en": "Section titled “Edit the rules”"
+ },
+ {
+  "id": "s20261106_0853",
+  "en": "Section titled “End voice mode”"
+ },
+ {
+  "id": "s20261106_0854",
+  "en": "Section titled “Features not available in remote agent sessions”"
+ },
+ {
+  "id": "s20261106_0855",
+  "en": "Section titled “Flags”"
+ },
+ {
+  "id": "s20261106_0856",
+  "en": "Section titled “Get spoken progress updates”"
+ },
+ {
+  "id": "s20261106_0857",
+  "en": "Section titled “Getting started”"
+ },
+ {
+  "id": "s20261106_0858",
+  "en": "Section titled “How rules match”"
+ },
+ {
+  "id": "s20261106_0859",
+  "en": "Section titled “How voice mode works”"
+ },
+ {
+  "id": "s20261106_0860",
+  "en": "Section titled “JetBrains IDEs”"
+ },
+ {
+  "id": "s20261106_0861",
+  "en": "Section titled “Jupyter notebooks”"
+ },
+ {
+  "id": "s20261106_0862",
+  "en": "Section titled “Keep talking in another conversation”"
+ },
+ {
+  "id": "s20261106_0863",
+  "en": "Section titled “Limitations”"
+ },
+ {
+  "id": "s20261106_0864",
+  "en": "Section titled “Manage tabs”"
+ },
+ {
+  "id": "s20261106_0865",
+  "en": "Section titled “Manual client credentials”"
+ },
+ {
+  "id": "s20261106_0866",
+  "en": "Section titled “Models and thinking level”"
+ },
+ {
+  "id": "s20261106_0867",
+  "en": "Section titled “Open a new tab”"
+ },
+ {
+  "id": "s20261106_0868",
+  "en": "Section titled “Open a notebook”"
+ },
+ {
+  "id": "s20261106_0869",
+  "en": "Section titled “Other clients”"
+ },
+ {
+  "id": "s20261106_0870",
+  "en": "Section titled “Other editors (ACP)”"
+ },
+ {
+  "id": "s20261106_0871",
+  "en": "Section titled “Other editors and tools (ACP)”"
+ },
+ {
+  "id": "s20261106_0872",
+  "en": "Section titled “Permissions”"
+ },
+ {
+  "id": "s20261106_0873",
+  "en": "Section titled “Plugins and credentials”"
+ },
+ {
+  "id": "s20261106_0874",
+  "en": "Section titled “Quick start”"
+ },
+ {
+  "id": "s20261106_0875",
+  "en": "Section titled “Read the transcript”"
+ },
+ {
+  "id": "s20261106_0876",
+  "en": "Section titled “Related pages”"
+ },
+ {
+  "id": "s20261106_0877",
+  "en": "Section titled “Remote Agents vs. Remote Control”"
+ },
+ {
+  "id": "s20261106_0878",
+  "en": "Section titled “Remote Agents”"
+ },
+ {
+  "id": "s20261106_0879",
+  "en": "Section titled “Remote agent settings”"
+ },
+ {
+  "id": "s20261106_0880",
+  "en": "Section titled “Remote projects and resources”"
+ },
+ {
+  "id": "s20261106_0881",
+  "en": "Section titled “Resume remote conversations”"
+ },
+ {
+  "id": "s20261106_0882",
+  "en": "Section titled “Review notebook diffs”"
+ },
+ {
+  "id": "s20261106_0883",
+  "en": "Section titled “Rows at the top”"
+ },
+ {
+  "id": "s20261106_0884",
+  "en": "Section titled “Rules set by your organization”"
+ },
+ {
+  "id": "s20261106_0885",
+  "en": "Section titled “Sections”"
+ },
+ {
+  "id": "s20261106_0886",
+  "en": "Section titled “Sessions”"
+ },
+ {
+  "id": "s20261106_0887",
+  "en": "Section titled “Set up Chrome”"
+ },
+ {
+  "id": "s20261106_0888",
+  "en": "Section titled “Side panel and Overview panel”"
+ },
+ {
+  "id": "s20261106_0889",
+  "en": "Section titled “Split view”"
+ },
+ {
+  "id": "s20261106_0890",
+  "en": "Section titled “Start a remote agent session”"
+ },
+ {
+  "id": "s20261106_0891",
+  "en": "Section titled “Start in the Antigravity App”"
+ },
+ {
+  "id": "s20261106_0892",
+  "en": "Section titled “Start on the web”"
+ },
+ {
+  "id": "s20261106_0893",
+  "en": "Section titled “Start voice mode”"
+ },
+ {
+  "id": "s20261106_0894",
+  "en": "Section titled “Switch between Preview and Raw views”"
+ },
+ {
+  "id": "s20261106_0895",
+  "en": "Section titled “Switch between Remote Agents and Remote Control”"
+ },
+ {
+  "id": "s20261106_0896",
+  "en": "Section titled “Tabs in the side panel”"
+ },
+ {
+  "id": "s20261106_0897",
+  "en": "Section titled “Talk to the agent”"
+ },
+ {
+  "id": "s20261106_0898",
+  "en": "Section titled “The Overview panel”"
+ },
+ {
+  "id": "s20261106_0899",
+  "en": "Section titled “Use the controls”"
+ },
+ {
+  "id": "s20261106_0900",
+  "en": "Section titled “VS Code”"
+ },
+ {
+  "id": "s20261106_0901",
+  "en": "Section titled “Voice mode and dictation (/voice)”"
+ },
+ {
+  "id": "s20261106_0902",
+  "en": "Section titled “Voice mode and voice dictation”"
+ },
+ {
+  "id": "s20261106_0903",
+  "en": "Section titled “Voice mode”"
+ },
+ {
+  "id": "s20261106_0904",
+  "en": "Section titled “What the notebook viewer renders”"
+ },
+ {
+  "id": "s20261106_0905",
+  "en": "Section titled “When the subagent opens a new site”"
+ },
+ {
+  "id": "s20261106_0906",
+  "en": "Section titled “Work with notebooks using the agent”"
+ },
+ {
+  "id": "s20261106_0907",
+  "en": "Section titled “Work with the agent”"
+ },
+ {
+  "id": "s20261106_0908",
+  "en": "Sections with nothing in them don’t appear. Each section shows up to four\nitems; click"
+ },
+ {
+  "id": "s20261106_0909",
+  "en": "See all"
+ },
+ {
+  "id": "s20261106_0910",
+  "en": "Select your remote project and send a prompt in the message box to start a\nremote conversation."
+ },
+ {
+  "id": "s20261106_0911",
+  "en": "Self-healing in the Antigravity terminal"
+ },
+ {
+  "id": "s20261106_0912",
+  "en": "Sending messages to subagents with"
+ },
+ {
+  "id": "s20261106_0913",
+  "en": "Serve each session from an isolated worker process. Required for HTTP MCP servers that your editor configures."
+ },
+ {
+  "id": "s20261106_0914",
+  "en": "Session recordings"
+ },
+ {
+  "id": "s20261106_0915",
+  "en": "Set Project Name"
+ },
+ {
+  "id": "s20261106_0916",
+  "en": "Set an interval"
+ },
+ {
+  "id": "s20261106_0917",
+  "en": "Set up Chrome"
+ },
+ {
+  "id": "s20261106_0918",
+  "en": "Sets how fast the agent speaks. Click it, and then drag the"
+ },
+ {
+  "id": "s20261106_0919",
+  "en": "Settings > Appearance now includes a Fill option that expands conversations to the full width of the center pane, a Font menu to switch between System UI, Inter, and Google Sans, and a Screen Reader Mode toggle under Accessibility."
+ },
+ {
+  "id": "s20261106_0920",
+  "en": "Share files"
+ },
+ {
+  "id": "s20261106_0921",
+  "en": "Show Diff"
+ },
+ {
+  "id": "s20261106_0922",
+  "en": "Show or hide the Overview panel"
+ },
+ {
+  "id": "s20261106_0923",
+  "en": "Show or hide the side panel"
+ },
+ {
+  "id": "s20261106_0924",
+  "en": "Shown as"
+ },
+ {
+  "id": "s20261106_0925",
+  "en": "Shows how long voice mode has been on."
+ },
+ {
+  "id": "s20261106_0926",
+  "en": "Shows whose turn it is:"
+ },
+ {
+  "id": "s20261106_0927",
+  "en": "Side panel and Overview"
+ },
+ {
+  "id": "s20261106_0928",
+  "en": "Side panel and Overview panel"
+ },
+ {
+  "id": "s20261106_0929",
+  "en": "Side panel and Overview panel Antigravity App Features"
+ },
+ {
+  "id": "s20261106_0930",
+  "en": "Side panel and Overview panel | Google Antigravity Docs"
+ },
+ {
+  "id": "s20261106_0931",
+  "en": "Sign in once with an interactive"
+ },
+ {
+  "id": "s20261106_0932",
+  "en": "Sign in to the CLI with a personal Google Account on an eligible plan (see"
+ },
+ {
+  "id": "s20261106_0933",
+  "en": "Sign in with Google interactively in the terminal by pasting a code, then exit. Works over SSH."
+ },
+ {
+  "id": "s20261106_0934",
+  "en": "Sign in with a personal Google Account on an eligible plan (Google AI Pro or Google AI Ultra)."
+ },
+ {
+  "id": "s20261106_0935",
+  "en": "Sign-in fails over SSH or without a browser."
+ },
+ {
+  "id": "s20261106_0936",
+  "en": "Signs in with your Google account by pasting a code in a terminal. Works over SSH. Only offered to clients that support ACP terminal authentication"
+ },
+ {
+  "id": "s20261106_0937",
+  "en": "Some Google sites that hold your data, such as"
+ },
+ {
+  "id": "s20261106_0938",
+  "en": "Speak naturally"
+ },
+ {
+  "id": "s20261106_0939",
+  "en": "Split Down"
+ },
+ {
+  "id": "s20261106_0940",
+  "en": "Split Right"
+ },
+ {
+  "id": "s20261106_0941",
+  "en": "Split view"
+ },
+ {
+  "id": "s20261106_0942",
+  "en": "Spoken updates turn off when voice mode ends, so voice mode always starts\nquietly."
+ },
+ {
+  "id": "s20261106_0943",
+  "en": "Stage 0: Baseline capture in the terminal (11 min)."
+ },
+ {
+  "id": "s20261106_0944",
+  "en": "Stage 1: Full-repo audit and blueprint artifact (3 min)."
+ },
+ {
+  "id": "s20261106_0945",
+  "en": "Stage 2: Rust port, closed-loop self-healing, and PGO (45 min)."
+ },
+ {
+  "id": "s20261106_0946",
+  "en": "Standard output ("
+ },
+ {
+  "id": "s20261106_0947",
+  "en": "Start Voice mode"
+ },
+ {
+  "id": "s20261106_0948",
+  "en": "Start Voice mode doesn’t appear"
+ },
+ {
+  "id": "s20261106_0949",
+  "en": "Start a new thread with"
+ },
+ {
+  "id": "s20261106_0950",
+  "en": "Start a remote agent session"
+ },
+ {
+  "id": "s20261106_0951",
+  "en": "Start in the Antigravity App"
+ },
+ {
+  "id": "s20261106_0952",
+  "en": "Start on the web"
+ },
+ {
+  "id": "s20261106_0953",
+  "en": "Start talking."
+ },
+ {
+  "id": "s20261106_0954",
+  "en": "Start the CLI with the"
+ },
+ {
+  "id": "s20261106_0955",
+  "en": "Start voice mode"
+ },
+ {
+  "id": "s20261106_0956",
+  "en": "Start voice mode, or mute or unmute your microphone"
+ },
+ {
+  "id": "s20261106_0957",
+  "en": "Started voice chat"
+ },
+ {
+  "id": "s20261106_0958",
+  "en": "Steer a task"
+ },
+ {
+  "id": "s20261106_0959",
+  "en": "Steer while it works"
+ },
+ {
+  "id": "s20261106_0960",
+  "en": "Stop a task"
+ },
+ {
+  "id": "s20261106_0961",
+  "en": "Stopped voice chat"
+ },
+ {
+  "id": "s20261106_0962",
+  "en": "Suggestions in Editor"
+ },
+ {
+  "id": "s20261106_0963",
+  "en": "Supercomplete in main.py after a punctuation parameter is added to greet: it suggests a default value of &#x22;!&#x22; for the parameter and replaces the hard-coded ! in the f-string with punctuation"
+ },
+ {
+  "id": "s20261106_0964",
+  "en": "Switch between Preview and Raw views"
+ },
+ {
+  "id": "s20261106_0965",
+  "en": "Switch between Remote Agents and Remote Control"
+ },
+ {
+  "id": "s20261106_0966",
+  "en": "Switch mic"
+ },
+ {
+  "id": "s20261106_0967",
+  "en": "Switch tabs"
+ },
+ {
+  "id": "s20261106_0968",
+  "en": "Switch to project"
+ },
+ {
+  "id": "s20261106_0969",
+  "en": "System default"
+ },
+ {
+  "id": "s20261106_0970",
+  "en": "Tab Settings"
+ },
+ {
+  "id": "s20261106_0971",
+  "en": "Tab Speed"
+ },
+ {
+  "id": "s20261106_0972",
+  "en": "Tab to Jump"
+ },
+ {
+  "id": "s20261106_0973",
+  "en": "Tabs in the side panel"
+ },
+ {
+  "id": "s20261106_0974",
+  "en": "Talk to the agent"
+ },
+ {
+  "id": "s20261106_0975",
+  "en": "Talk to the agent the way you’d talk to a teammate on a call. The agent\nresponds right away to small talk and to questions about something it already\nsaid. Anything that needs your code, files, tools, or current information\nbecomes work in the conversation, and you hear the result out loud."
+ },
+ {
+  "id": "s20261106_0976",
+  "en": "Talk with the agent"
+ },
+ {
+  "id": "s20261106_0977",
+  "en": "Talk with the agent by voice ("
+ },
+ {
+  "id": "s20261106_0978",
+  "en": "Talk with the agent out loud in the Google Antigravity App and the Antigravity CLI. With Antigravity voice mode, powered by the Gemini Live model, you can give tasks, steer work while it runs, and answer permission prompts by voice, and hear the agent answer in real time."
+ },
+ {
+  "id": "s20261106_0979",
+  "en": "Talk with the agent out loud, and hear it answer in real time. With"
+ },
+ {
+  "id": "s20261106_0980",
+  "en": "Talk with the agent out loud, and hear it answer in real time. With Antigravity voice mode, powered by the"
+ },
+ {
+  "id": "s20261106_0981",
+  "en": "Talk with the agent out loud, or speak your prompt instead of typing it."
+ },
+ {
+  "id": "s20261106_0982",
+  "en": "Talk with the agent out loud, or speak your prompt instead of typing it. The /voice command uses your microphone in two ways: Voice mode: /voice live, or F6…"
+ },
+ {
+  "id": "s20261106_0983",
+  "en": "Tasks that require local hardware, local dev servers, or uncommitted local checkouts"
+ },
+ {
+  "id": "s20261106_0984",
+  "en": "Tasks that run in the background. Click one to open it in a tab. To stop a running task, point to it and click"
+ },
+ {
+  "id": "s20261106_0985",
+  "en": "Text outputs"
+ },
+ {
+  "id": "s20261106_0986",
+  "en": "Text selected on a web page in the built-in browser, with a popup that offers Comment C and Quote ⌘L"
+ },
+ {
+  "id": "s20261106_0987",
+  "en": "That’s why we paired Gemini 4 Argon with Google Antigravity. While Argon brings an expansive context window and deep mathematical reasoning, Antigravity complements it with the autonomous execution loop, terminal and compiler integration, structured artifacts, and reusable skills needed to carry a complex migration from initial audit to verified binary."
+ },
+ {
+  "id": "s20261106_0988",
+  "en": "The @ menu above the Antigravity App message box after typing @ru, with Rules under Browse, the Firebase plugin under Plugins, and the rules folder, rules.json, and routes folder under Files, each with its folder path"
+ },
+ {
+  "id": "s20261106_0989",
+  "en": "The ACP Client extension is maintained by the community, not by Google. For the official Antigravity extension for VS Code, refer to"
+ },
+ {
+  "id": "s20261106_0990",
+  "en": "The Agent side panel in the editor showing a new conversation, with the sidebar, search, and new conversation controls in the header and Gemini 4 Argon Medium selected in the prompt input&#x27;s model picker"
+ },
+ {
+  "id": "s20261106_0991",
+  "en": "The Agents tab of the Dart and Flutter plugin detail view in the Antigravity App, listing the bundled flutter_a11y_agent custom agent"
+ },
+ {
+  "id": "s20261106_0992",
+  "en": "The Android Studio Agent panel&#x27;s agent picker listing Built-in Agent, Google Antigravity, and Antigravity"
+ },
+ {
+  "id": "s20261106_0993",
+  "en": "The Antigravity App also has a built-in browser, which opens web pages in the\nside panel. It’s separate from Chrome: it keeps its own cookies and sign-ins for\neach account that you use in Antigravity, and they persist when you restart the\napp. To clear its history, go to"
+ },
+ {
+  "id": "s20261106_0994",
+  "en": "The Antigravity App has two ways to use your voice:"
+ },
+ {
+  "id": "s20261106_0995",
+  "en": "The Antigravity App with a /plan request and the agent&#x27;s reply on the left, ending in an Implementation Plan card with a Proceed button, and the implementation plan for adding a GET /v1/bookmarks/ endpoint open in the side panel on the right, showing its goal description, proposed changes, and a diff"
+ },
+ {
+  "id": "s20261106_0996",
+  "en": "The Antigravity App with a conversation in which the agent planned and added a GET /v1/bookmarks/ endpoint. The Overview panel at the top right shows the Review row with +24 -0, the Files, Terminal, and Extensions rows, and an Artifacts section that lists Walkthrough and Implementation Plan"
+ },
+ {
+  "id": "s20261106_0997",
+  "en": "The Antigravity App with a conversation on the left, where the agent summarizes the Gemini 4 Argon announcement and links to it, and the built-in browser in the side panel on the right showing that blog post on antigravity.google with its hero image"
+ },
+ {
+  "id": "s20261106_0998",
+  "en": "The Antigravity App with agile_classifiers.ipynb open in the side panel on the right, showing the Preview and Raw toggle in the header, a rendered Markdown heading, code cell 1 with Python syntax highlighting and text output, and code cell 2 with an inline ROC curve plot"
+ },
+ {
+  "id": "s20261106_0999",
+  "en": "The Antigravity CLI has two ways to use your voice:"
+ },
+ {
+  "id": "s20261106_1000",
+  "en": "The Antigravity IDE editor with the Agent side panel open on the right, showing a new conversation with Gemini 4 Argon Medium selected in the model picker"
+ },
+ {
+  "id": "s20261106_1001",
+  "en": "The Antigravity IDE title bar on Linux, with a 1 badge on the account icon and an Update Available button next to it"
+ },
+ {
+  "id": "s20261106_1002",
+  "en": "The Automations page now organizes automations into Scheduled, Always on, and Paused lists with Next run and Last run times, plain-menu schedule pickers, in-page details, and a full-page creation form."
+ },
+ {
+  "id": "s20261106_1003",
+  "en": "The CLI starts in"
+ },
+ {
+  "id": "s20261106_1004",
+  "en": "The Choose Antigravity&#x27;s Voice dialog with the subtitle Powered by Gemini Live · You can change this in Settings later, an animated voice orb between previous and next arrows, the voice Fola described as Clear and friendly, nine page dots, and a Use Fola button"
+ },
+ {
+  "id": "s20261106_1005",
+  "en": "The Commands category of the command palette filtered by the word conversation, listing commands such as New Conversation, Move Conversation Up, Open Conversation Picker, and Split Conversation Vertically, each with its keyboard shortcut on the right."
+ },
+ {
+  "id": "s20261106_1006",
+  "en": "The Customizations section of the bookmarks-api project in the Antigravity App settings, showing the end of the Skills list, with write-commit-message badged Global followed by the workspace skills add-endpoint, migrate-schema, and seed-data, and the Rules list with user_global badged Global followed by AGENTS.md, api-conventions.md, api-keys.md, and plain-language.md"
+ },
+ {
+  "id": "s20261106_1007",
+  "en": "The Customize Sections menu open next to the Overview panel, with check marks next to Subagents, Background Tasks, Goals, Documents, Artifacts, and Links, and no check marks next to Modified Files and Uploads"
+ },
+ {
+  "id": "s20261106_1008",
+  "en": "The Dart and Flutter plugin detail view in the Antigravity App, with an Add button, starter prompts, Overview, Skills, MCP, Agents, and Rules tabs, and the plugin&#x27;s README"
+ },
+ {
+  "id": "s20261106_1009",
+  "en": "The Git branch menu now adds a search box when a repository has more than 15 branches, refreshes automatically when you return to the window, and shows the checked-out commit hash when in detached HEAD state."
+ },
+ {
+  "id": "s20261106_1010",
+  "en": "The IDE reads custom agents from"
+ },
+ {
+  "id": "s20261106_1011",
+  "en": "The Installed tab of the Customizations page in the Antigravity App, with five installed plugins, two of them marked Sign in required, above the Skills &#x26; Rules list"
+ },
+ {
+  "id": "s20261106_1012",
+  "en": "The MCP Servers section of the Customizations page with the bookmarks-docs server, a red status dot, an Authenticate button, and an Unauthorized error"
+ },
+ {
+  "id": "s20261106_1013",
+  "en": "The MCP tab of the Dart and Flutter plugin detail view in the Antigravity App, listing the bundled dart-mcp-server"
+ },
+ {
+  "id": "s20261106_1014",
+  "en": "The Marketplace tab of the Customizations page in the Antigravity App, with a search box, the featured Notion plugin with Add and Details buttons, and the Google Workspace plugins"
+ },
+ {
+  "id": "s20261106_1015",
+  "en": "The Overview panel"
+ },
+ {
+  "id": "s20261106_1016",
+  "en": "The Overview panel's Review row and the Review tab header now show total added and deleted line counts across changed files in your Git repository."
+ },
+ {
+  "id": "s20261106_1017",
+  "en": "The Permission Preset list open under Global Permissions in Settings > General, with Default checked and the options Request Review, Default, Auto, and Turbo"
+ },
+ {
+  "id": "s20261106_1018",
+  "en": "The Plan Review Policy setting under Agent Behavior in Settings > General, set to Always Proceed"
+ },
+ {
+  "id": "s20261106_1019",
+  "en": "The Review pane in the Antigravity App with Uncommitted selected. The diff of bookmarks.js, marked Staged with +10 -0, shows a new route in green below a +6 more lines button. The route returns one bookmark by ID, or a 404 not_found error if there&#x27;s no match. The sidebar lists bookmarks.js under Staged Changes and bookmarks.test.js under Changes, each with an M status letter"
+ },
+ {
+  "id": "s20261106_1020",
+  "en": "The Rules tab of the Dart and Flutter plugin detail view in the Antigravity App, listing the bundled flutter-hot-reload.md rule"
+ },
+ {
+  "id": "s20261106_1021",
+  "en": "The Scope Picker with the Project scope highlighted"
+ },
+ {
+  "id": "s20261106_1022",
+  "en": "The Voice mode section in Settings, with a Voice row described as The voice used in Voice mode. Powered by Gemini Live. that shows Fola and a Change button, a Microphone row set to System default, and a Volume row described as How loud Antigravity&#x27;s voice is. with a slider at 100%"
+ },
+ {
+  "id": "s20261106_1023",
+  "en": "The Voice transcript pane: the spoken request The tag filter isn&#x27;t clearing when I hit clear. Can you fix it and just let me know when it&#x27;s done? at 8 PM, the agent&#x27;s reply I&#x27;ll look into the code to see why the tag filter isn&#x27;t clearing properly., a Worked for 2m row, and the spoken result, with a Copy transcript button at the top"
+ },
+ {
+  "id": "s20261106_1024",
+  "en": "The Zed Agent Panel new-thread menu listing Antigravity under External Agents"
+ },
+ {
+  "id": "s20261106_1025",
+  "en": "The agent confirms with a short “Done.” or “Denied.” Some risky actions can be\nallowed only once. While a permission prompt is waiting, saying “Stop” or\n“Cancel that” denies it."
+ },
+ {
+  "id": "s20261106_1026",
+  "en": "The agent doesn’t start."
+ },
+ {
+  "id": "s20261106_1027",
+  "en": "The agent indexes the workspace and creates"
+ },
+ {
+  "id": "s20261106_1028",
+  "en": "The agent requests your review on the implementation plan before making the changes needed to complete your task, whatever your"
+ },
+ {
+  "id": "s20261106_1029",
+  "en": "The agent runs in the"
+ },
+ {
+  "id": "s20261106_1030",
+  "en": "The agent&#x27;s reply in the Antigravity App asking whether the plan looks good, followed by an Implementation Plan card with a blue Proceed button and its keyboard shortcut"
+ },
+ {
+  "id": "s20261106_1031",
+  "en": "The biggest jump came from a bottleneck Argon spotted in the 2D Runge-Kutta loop: the original Fortran code was allocating and freeing eight temporary heap arrays 24 times per time step. Moving those into pre-allocated Struct-of-Arrays workspaces, and having Antigravity run an automated LLVM PGO pass on a live simulation trace, cut runtime nearly in half and dropped memory usage by 54%."
+ },
+ {
+  "id": "s20261106_1032",
+  "en": "The bookmarks-docs server in the MCP Servers section with a green status dot, a Sign out button, and 2 tools enabled"
+ },
+ {
+  "id": "s20261106_1033",
+  "en": "The bookmarks-docs server in the MCP Servers section with an Enter authorization code field and Submit and Cancel buttons"
+ },
+ {
+  "id": "s20261106_1034",
+  "en": "The browser subagent can take a screenshot of the visible page or of a single element on it, for example to check how a page rendered. Ask for a screenshot in your prompt, or the subagent may take one on its own when the task calls for it."
+ },
+ {
+  "id": "s20261106_1035",
+  "en": "The browser subagent can take a screenshot of the visible page or of a single element on it, for example to check how a page rendered. Ask for a screenshot…"
+ },
+ {
+  "id": "s20261106_1036",
+  "en": "The browser subagent doesn't use a separate Chrome profile. When you run /browser, the subagent connects to the Google Chrome that's already running on your…"
+ },
+ {
+  "id": "s20261106_1037",
+  "en": "The browser subagent doesn’t use a separate Chrome profile. When you run"
+ },
+ {
+  "id": "s20261106_1038",
+  "en": "The browser subagent&#x27;s conversation open in the side panel, with the step &#x22;Executed take screenshot of hero image in view&#x22; expanded to show its result, &#x22;Took a screenshot of the current page&#x27;s viewport.&#x22;, and a thumbnail of the Gemini 4 Argon blog post on antigravity.google with its hero image"
+ },
+ {
+  "id": "s20261106_1039",
+  "en": "The built-in browser has a redesigned address bar with clearer connection security indicators, a thin loading progress bar along the top of the page, and an in-page prompt dialog when a site asks for text input."
+ },
+ {
+  "id": "s20261106_1040",
+  "en": "The built-in browser now saves downloads directly to your downloads folder without blocking prompts, shows progress in a toolbar downloads drawer, and lets you choose a default download folder under Settings > General."
+ },
+ {
+  "id": "s20261106_1041",
+  "en": "The catch is that modern developer tools can barely read these files. IDEs, test runners, memory sanitizers, and CI pipelines choke on legacy Fortran syntax. When new grad students join a lab, they often spend their first six months fighting segmentation faults and brittle build scripts before they can do any real research."
+ },
+ {
+  "id": "s20261106_1042",
+  "en": "The conversation also shows\na"
+ },
+ {
+  "id": "s20261106_1043",
+  "en": "The conversation in the Antigravity App after clicking Proceed, showing Proceeded with 2 Comments, the agent&#x27;s summary of the endpoint and tests it added, a Walkthrough card, and a 3 files changed +38 -0 row with a Review button"
+ },
+ {
+  "id": "s20261106_1044",
+  "en": "The conversation’s Overview sections, such as"
+ },
+ {
+  "id": "s20261106_1045",
+  "en": "The conversation’s goals, with running goals first. For details, refer to"
+ },
+ {
+  "id": "s20261106_1046",
+  "en": "The files that changed. Click one to open its diff. This section is hidden by default."
+ },
+ {
+  "id": "s20261106_1047",
+  "en": "The first time that you start a remote agent session on a machine, the CLI\ncreates a remote project named"
+ },
+ {
+  "id": "s20261106_1048",
+  "en": "The first time you start voice mode, the"
+ },
+ {
+  "id": "s20261106_1049",
+  "en": "The floating voice mode dock next to the message box: a pencil button, a glowing orb with the tooltip Back to Fix Tag Filter Clearing Bug, a microphone button, and a red button that ends voice mode"
+ }
+]

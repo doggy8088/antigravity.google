@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "ClickUp external documentation"
+ },
+ {
+  "id": 2,
+  "en": "Cloud-native deployment:"
+ },
+ {
+  "id": 3,
+  "en": "Cloudflare external documentation"
+ },
+ {
+  "id": 4,
+  "en": "Cobrief external documentation"
+ },
+ {
+  "id": 5,
+  "en": "CodeRabbit"
+ },
+ {
+  "id": 6,
+  "en": "CodeRabbit external documentation"
+ },
+ {
+  "id": 7,
+  "en": "CodeRabbit is the governance and control layer for agentic software development helping developers trust AI written code."
+ },
+ {
+  "id": 8,
+  "en": "Collection of tools for tandem mass spectrometry (MS/MS) analysis, including spectrum preprocessing, GNPS and MoNA spectral library search, SIRIUS formula prediction, and MetFrag and MAGMa fragment…"
+ },
+ {
+  "id": 9,
+  "en": "Combine fast deterministic checks with real runtime checks so the agent catches\nbugs before you open the diff:"
+ },
+ {
+  "id": 10,
+  "en": "Combine the"
+ },
+ {
+  "id": 11,
+  "en": "Compact (/compact)"
+ },
+ {
+  "id": 12,
+  "en": "Compact on demand"
+ },
+ {
+  "id": 13,
+  "en": "Compare a focused single-agent prompt with a parallel"
+ },
+ {
+  "id": 14,
+  "en": "Compare frontier models, Orchestrator mode, and reasoning effort controls across plans."
+ },
+ {
+  "id": 15,
+  "en": "Configure Deny, Ask, and Allow rules across files, terminal commands, and MCP tools."
+ },
+ {
+  "id": 16,
+  "en": "Connect Antigravity to Dropbox to search, inspect, summarize, share, collect uploads, organize folders, and clean up files with confirmation for write actions."
+ },
+ {
+  "id": 17,
+  "en": "Connect Antigravity to your ClickUp workspace — manage tasks, track time, and collaborate with your team without switching context."
+ },
+ {
+  "id": 18,
+  "en": "Connect Antigravity to your Notion workspace with the Notion MCP server, plus skills for research, documentation, meeting prep, specs, trackers, and project updates."
+ },
+ {
+  "id": 19,
+  "en": "Connect Zoho Projects to Antigravity to turn tasks and issues into working code. Access project context, investigate bugs, and update work items as you develop."
+ },
+ {
+  "id": 20,
+  "en": "Connect to your managed Looker MCP server to explore semantic data models, run saved Looks, build dashboards, and validate LookML."
+ },
+ {
+  "id": 21,
+  "en": "Connect your agent to invideo"
+ },
+ {
+  "id": 22,
+  "en": "Connect your agent to your docs, spreadsheets, presentations, files, calendar, and inbox with official Google Workspace plugins—click any plugin below to open its detail page in the Antigravity App, or install from your terminal with"
+ },
+ {
+  "id": 23,
+  "en": "Constraints"
+ },
+ {
+  "id": 24,
+  "en": "Context layer"
+ },
+ {
+  "id": 25,
+  "en": "Context windows and tokens"
+ },
+ {
+  "id": 26,
+  "en": "Context windows and tokens  Learn"
+ },
+ {
+  "id": 27,
+  "en": "Context windows and tokens | Google Antigravity Docs"
+ },
+ {
+  "id": 28,
+  "en": "Context7 external documentation"
+ },
+ {
+  "id": 29,
+  "en": "Conversational BI"
+ },
+ {
+  "id": 30,
+  "en": "Copy CLI"
+ },
+ {
+  "id": 31,
+  "en": "Copy CLI install command: agy plugin install adspirer-analytics@antigravity-plugins-partners"
+ },
+ {
+  "id": 32,
+  "en": "Copy CLI install command: agy plugin install android-cli-plugin"
+ },
+ {
+  "id": 33,
+  "en": "Copy CLI install command: agy plugin install anydo@antigravity-plugins-partners"
+ },
+ {
+  "id": 34,
+  "en": "Copy CLI install command: agy plugin install arize-skills@antigravity-plugins-partners"
+ },
+ {
+  "id": 35,
+  "en": "Copy CLI install command: agy plugin install atlassian-twg-cli@antigravity-plugins-partners"
+ },
+ {
+  "id": 36,
+  "en": "Copy CLI install command: agy plugin install auth0@antigravity-plugins-partners"
+ },
+ {
+  "id": 37,
+  "en": "Copy CLI install command: agy plugin install base44@antigravity-plugins-partners"
+ },
+ {
+  "id": 38,
+  "en": "Copy CLI install command: agy plugin install betterstack@antigravity-plugins-partners"
+ },
+ {
+  "id": 39,
+  "en": "Copy CLI install command: agy plugin install browse@antigravity-plugins-partners"
+ },
+ {
+  "id": 40,
+  "en": "Copy CLI install command: agy plugin install canva@antigravity-plugins-partners"
+ },
+ {
+  "id": 41,
+  "en": "Copy CLI install command: agy plugin install chemistry"
+ },
+ {
+  "id": 42,
+  "en": "Copy CLI install command: agy plugin install chrome-devtools-plugin"
+ },
+ {
+  "id": 43,
+  "en": "Copy CLI install command: agy plugin install clerk@antigravity-plugins-partners"
+ },
+ {
+  "id": 44,
+  "en": "Copy CLI install command: agy plugin install clickup@antigravity-plugins-partners"
+ },
+ {
+  "id": 45,
+  "en": "Copy CLI install command: agy plugin install cloudflare@antigravity-plugins-partners"
+ },
+ {
+  "id": 46,
+  "en": "Copy CLI install command: agy plugin install cobrief@antigravity-plugins-partners"
+ },
+ {
+  "id": 47,
+  "en": "Copy CLI install command: agy plugin install coderabbit@antigravity-plugins-partners"
+ },
+ {
+  "id": 48,
+  "en": "Copy CLI install command: agy plugin install context7@antigravity-plugins-partners"
+ },
+ {
+  "id": 49,
+  "en": "Copy CLI install command: agy plugin install crowdstrike@antigravity-plugins-partners"
+ },
+ {
+  "id": 50,
+  "en": "Copy CLI install command: agy plugin install data-agent-kit-plugin"
+ },
+ {
+  "id": 51,
+  "en": "Copy CLI install command: agy plugin install databricks@antigravity-plugins-partners"
+ },
+ {
+  "id": 52,
+  "en": "Copy CLI install command: agy plugin install datadog@antigravity-plugins-partners"
+ },
+ {
+  "id": 53,
+  "en": "Copy CLI install command: agy plugin install descrybe-legal-engine@antigravity-plugins-partners"
+ },
+ {
+  "id": 54,
+  "en": "Copy CLI install command: agy plugin install docusign@antigravity-plugins-partners"
+ },
+ {
+  "id": 55,
+  "en": "Copy CLI install command: agy plugin install dropbox@antigravity-plugins-partners"
+ },
+ {
+  "id": 56,
+  "en": "Copy CLI install command: agy plugin install dynatrace@antigravity-plugins-partners"
+ },
+ {
+  "id": 57,
+  "en": "Copy CLI install command: agy plugin install egm"
+ },
+ {
+  "id": 58,
+  "en": "Copy CLI install command: agy plugin install endor-labs-agent-kit@antigravity-plugins-partners"
+ },
+ {
+  "id": 59,
+  "en": "Copy CLI install command: agy plugin install figma@antigravity-plugins-partners"
+ },
+ {
+  "id": 60,
+  "en": "Copy CLI install command: agy plugin install firebase"
+ },
+ {
+  "id": 61,
+  "en": "Copy CLI install command: agy plugin install flutter"
+ },
+ {
+  "id": 62,
+  "en": "Copy CLI install command: agy plugin install gcalendar"
+ },
+ {
+  "id": 63,
+  "en": "Copy CLI install command: agy plugin install gdocs"
+ },
+ {
+  "id": 64,
+  "en": "Copy CLI install command: agy plugin install gdrive"
+ },
+ {
+  "id": 65,
+  "en": "Copy CLI install command: agy plugin install gemini-api"
+ },
+ {
+  "id": 66,
+  "en": "Copy CLI install command: agy plugin install genomics"
+ },
+ {
+  "id": 67,
+  "en": "Copy CLI install command: agy plugin install gmail"
+ },
+ {
+  "id": 68,
+  "en": "Copy CLI install command: agy plugin install google-antigravity-sdk"
+ },
+ {
+  "id": 69,
+  "en": "Copy CLI install command: agy plugin install google-cloud-developer"
+ },
+ {
+  "id": 70,
+  "en": "Copy CLI install command: agy plugin install google-developer-knowledge"
+ },
+ {
+  "id": 71,
+  "en": "Copy CLI install command: agy plugin install google-health-developer"
+ },
+ {
+  "id": 72,
+  "en": "Copy CLI install command: agy plugin install google-home-developer"
+ },
+ {
+  "id": 73,
+  "en": "Copy CLI install command: agy plugin install google_maps_platform"
+ },
+ {
+  "id": 74,
+  "en": "Copy CLI install command: agy plugin install grafana-cloud-mcp@antigravity-plugins-partners"
+ },
+ {
+  "id": 75,
+  "en": "Copy CLI install command: agy plugin install granola@antigravity-plugins-partners"
+ },
+ {
+  "id": 76,
+  "en": "Copy CLI install command: agy plugin install gsheets"
+ },
+ {
+  "id": 77,
+  "en": "Copy CLI install command: agy plugin install gslides"
+ },
+ {
+  "id": 78,
+  "en": "Copy CLI install command: agy plugin install harness-antigravity@antigravity-plugins-partners"
+ },
+ {
+  "id": 79,
+  "en": "Copy CLI install command: agy plugin install incident-io@antigravity-plugins-partners"
+ },
+ {
+  "id": 80,
+  "en": "Copy CLI install command: agy plugin install intercom@antigravity-plugins-partners"
+ },
+ {
+  "id": 81,
+  "en": "Copy CLI install command: agy plugin install invideo@antigravity-plugins-partners"
+ },
+ {
+  "id": 82,
+  "en": "Copy CLI install command: agy plugin install keenable-select@antigravity-plugins-partners"
+ },
+ {
+  "id": 83,
+  "en": "Copy CLI install command: agy plugin install keenable@antigravity-plugins-partners"
+ },
+ {
+  "id": 84,
+  "en": "Copy CLI install command: agy plugin install kling-ai@antigravity-plugins-partners"
+ },
+ {
+  "id": 85,
+  "en": "Copy CLI install command: agy plugin install leapwork-play@antigravity-plugins-partners"
+ },
+ {
+  "id": 86,
+  "en": "Copy CLI install command: agy plugin install levels-fyi@antigravity-plugins-partners"
+ },
+ {
+  "id": 87,
+  "en": "Copy CLI install command: agy plugin install linear@antigravity-plugins-partners"
+ },
+ {
+  "id": 88,
+  "en": "Copy CLI install command: agy plugin install looker"
+ },
+ {
+  "id": 89,
+  "en": "Copy CLI install command: agy plugin install mass-spectrometry"
+ },
+ {
+  "id": 90,
+  "en": "Copy CLI install command: agy plugin install meshy@antigravity-plugins-partners"
+ },
+ {
+  "id": 91,
+  "en": "Copy CLI install command: agy plugin install midpage@antigravity-plugins-partners"
+ },
+ {
+  "id": 92,
+  "en": "Copy CLI install command: agy plugin install mobbin@antigravity-plugins-partners"
+ },
+ {
+  "id": 93,
+  "en": "Copy CLI install command: agy plugin install modern-web-guidance-plugin"
+ },
+ {
+  "id": 94,
+  "en": "Copy CLI install command: agy plugin install monday@antigravity-plugins-partners"
+ },
+ {
+  "id": 95,
+  "en": "Copy CLI install command: agy plugin install mongodb-atlas@antigravity-plugins-partners"
+ },
+ {
+  "id": 96,
+  "en": "Copy CLI install command: agy plugin install mumo@antigravity-plugins-partners"
+ },
+ {
+  "id": 97,
+  "en": "Copy CLI install command: agy plugin install n8n-skills@antigravity-plugins-partners"
+ },
+ {
+  "id": 98,
+  "en": "Copy CLI install command: agy plugin install neo4j@antigravity-plugins-partners"
+ },
+ {
+  "id": 99,
+  "en": "Copy CLI install command: agy plugin install netlify@antigravity-plugins-partners"
+ },
+ {
+  "id": 100,
+  "en": "Copy CLI install command: agy plugin install notion@antigravity-plugins-partners"
+ },
+ {
+  "id": 101,
+  "en": "Copy CLI install command: agy plugin install orca-security@antigravity-plugins-partners"
+ },
+ {
+  "id": 102,
+  "en": "Copy CLI install command: agy plugin install pandadoc@antigravity-plugins-partners"
+ },
+ {
+  "id": 103,
+  "en": "Copy CLI install command: agy plugin install parallel@antigravity-plugins-partners"
+ },
+ {
+  "id": 104,
+  "en": "Copy CLI install command: agy plugin install passim@antigravity-plugins-partners"
+ },
+ {
+  "id": 105,
+  "en": "Copy CLI install command: agy plugin install ping-identity-pingone@antigravity-plugins-partners"
+ },
+ {
+  "id": 106,
+  "en": "Copy CLI install command: agy plugin install plugin"
+ },
+ {
+  "id": 107,
+  "en": "Copy CLI install command: agy plugin install postman@antigravity-plugins-partners"
+ },
+ {
+  "id": 108,
+  "en": "Copy CLI install command: agy plugin install qodo@antigravity-plugins-partners"
+ },
+ {
+  "id": 109,
+  "en": "Copy CLI install command: agy plugin install railway@antigravity-plugins-partners"
+ },
+ {
+  "id": 110,
+  "en": "Copy CLI install command: agy plugin install robotics"
+ },
+ {
+  "id": 111,
+  "en": "Copy CLI install command: agy plugin install scandit-sdk@antigravity-plugins-partners"
+ },
+ {
+  "id": 112,
+  "en": "Copy CLI install command: agy plugin install science-overview"
+ },
+ {
+  "id": 113,
+  "en": "Copy CLI install command: agy plugin install scientific-literature"
+ },
+ {
+  "id": 114,
+  "en": "Copy CLI install command: agy plugin install scriptivox@antigravity-plugins-partners"
+ },
+ {
+  "id": 115,
+  "en": "Copy CLI install command: agy plugin install semrush@antigravity-plugins-partners"
+ },
+ {
+  "id": 116,
+  "en": "Copy CLI install command: agy plugin install sentinelone-purple-mcp@antigravity-plugins-partners"
+ },
+ {
+  "id": 117,
+  "en": "Copy CLI install command: agy plugin install sentry@antigravity-plugins-partners"
+ },
+ {
+  "id": 118,
+  "en": "Copy CLI install command: agy plugin install soc@antigravity-plugins-partners"
+ },
+ {
+  "id": 119,
+  "en": "Copy CLI install command: agy plugin install sonarqube@antigravity-plugins-partners"
+ },
+ {
+  "id": 120,
+  "en": "Copy CLI install command: agy plugin install spacefast@antigravity-plugins-partners"
+ },
+ {
+  "id": 121,
+  "en": "Copy CLI install command: agy plugin install stripe@antigravity-plugins-partners"
+ },
+ {
+  "id": 122,
+  "en": "Copy CLI install command: agy plugin install structural-biology"
+ },
+ {
+  "id": 123,
+  "en": "Copy CLI install command: agy plugin install supabase@antigravity-plugins-partners"
+ },
+ {
+  "id": 124,
+  "en": "Copy CLI install command: agy plugin install superpowers@antigravity-plugins-partners"
+ },
+ {
+  "id": 125,
+  "en": "Copy CLI install command: agy plugin install tavily@antigravity-plugins-partners"
+ },
+ {
+  "id": 126,
+  "en": "Copy CLI install command: agy plugin install testmu-ai@antigravity-plugins-partners"
+ },
+ {
+  "id": 127,
+  "en": "Copy CLI install command: agy plugin install trello@antigravity-plugins-partners"
+ },
+ {
+  "id": 128,
+  "en": "Copy CLI install command: agy plugin install unity@antigravity-plugins-partners"
+ },
+ {
+  "id": 129,
+  "en": "Copy CLI install command: agy plugin install vercel-plugin@antigravity-plugins-partners"
+ },
+ {
+  "id": 130,
+  "en": "Copy CLI install command: agy plugin install virustotal@antigravity-plugins-partners"
+ },
+ {
+  "id": 131,
+  "en": "Copy CLI install command: agy plugin install whywontai@antigravity-plugins-partners"
+ },
+ {
+  "id": 132,
+  "en": "Copy CLI install command: agy plugin install wispr-flow@antigravity-plugins-partners"
+ },
+ {
+  "id": 133,
+  "en": "Copy CLI install command: agy plugin install wix@antigravity-plugins-partners"
+ },
+ {
+  "id": 134,
+  "en": "Copy CLI install command: agy plugin install wordpress@antigravity-plugins-partners"
+ },
+ {
+  "id": 135,
+  "en": "Copy CLI install command: agy plugin install zapier@antigravity-plugins-partners"
+ },
+ {
+  "id": 136,
+  "en": "Copy CLI install command: agy plugin install zoho-bigin@antigravity-plugins-partners"
+ },
+ {
+  "id": 137,
+  "en": "Copy CLI install command: agy plugin install zoho-crm-plugin@antigravity-plugins-partners"
+ },
+ {
+  "id": 138,
+  "en": "Copy CLI install command: agy plugin install zoho-desk-antigravity@antigravity-plugins-partners"
+ },
+ {
+  "id": 139,
+  "en": "Copy CLI install command: agy plugin install zoho-projects@antigravity-plugins-partners"
+ },
+ {
+  "id": 140,
+  "en": "Copy CLI install command: agy plugin install zohobooks-antigravity@antigravity-plugins-partners"
+ },
+ {
+  "id": 141,
+  "en": "Copy and paste this prompt\ninto your"
+ },
+ {
+  "id": 142,
+  "en": "Copy prompt"
+ },
+ {
+  "id": 143,
+  "en": "Copy: agy plugin install adspirer-analytics@antigravity-plugins-partners"
+ },
+ {
+  "id": 144,
+  "en": "Copy: agy plugin install android-cli-plugin"
+ },
+ {
+  "id": 145,
+  "en": "Copy: agy plugin install anydo@antigravity-plugins-partners"
+ },
+ {
+  "id": 146,
+  "en": "Copy: agy plugin install arize-skills@antigravity-plugins-partners"
+ },
+ {
+  "id": 147,
+  "en": "Copy: agy plugin install atlassian-twg-cli@antigravity-plugins-partners"
+ },
+ {
+  "id": 148,
+  "en": "Copy: agy plugin install auth0@antigravity-plugins-partners"
+ },
+ {
+  "id": 149,
+  "en": "Copy: agy plugin install base44@antigravity-plugins-partners"
+ },
+ {
+  "id": 150,
+  "en": "Copy: agy plugin install betterstack@antigravity-plugins-partners"
+ },
+ {
+  "id": 151,
+  "en": "Copy: agy plugin install browse@antigravity-plugins-partners"
+ },
+ {
+  "id": 152,
+  "en": "Copy: agy plugin install canva@antigravity-plugins-partners"
+ },
+ {
+  "id": 153,
+  "en": "Copy: agy plugin install chemistry"
+ },
+ {
+  "id": 154,
+  "en": "Copy: agy plugin install chrome-devtools-plugin"
+ },
+ {
+  "id": 155,
+  "en": "Copy: agy plugin install clerk@antigravity-plugins-partners"
+ },
+ {
+  "id": 156,
+  "en": "Copy: agy plugin install clickup@antigravity-plugins-partners"
+ },
+ {
+  "id": 157,
+  "en": "Copy: agy plugin install cloudflare@antigravity-plugins-partners"
+ },
+ {
+  "id": 158,
+  "en": "Copy: agy plugin install cobrief@antigravity-plugins-partners"
+ },
+ {
+  "id": 159,
+  "en": "Copy: agy plugin install coderabbit@antigravity-plugins-partners"
+ },
+ {
+  "id": 160,
+  "en": "Copy: agy plugin install context7@antigravity-plugins-partners"
+ },
+ {
+  "id": 161,
+  "en": "Copy: agy plugin install crowdstrike@antigravity-plugins-partners"
+ },
+ {
+  "id": 162,
+  "en": "Copy: agy plugin install data-agent-kit-plugin"
+ },
+ {
+  "id": 163,
+  "en": "Copy: agy plugin install databricks@antigravity-plugins-partners"
+ },
+ {
+  "id": 164,
+  "en": "Copy: agy plugin install datadog@antigravity-plugins-partners"
+ },
+ {
+  "id": 165,
+  "en": "Copy: agy plugin install descrybe-legal-engine@antigravity-plugins-partners"
+ },
+ {
+  "id": 166,
+  "en": "Copy: agy plugin install docusign@antigravity-plugins-partners"
+ },
+ {
+  "id": 167,
+  "en": "Copy: agy plugin install dropbox@antigravity-plugins-partners"
+ },
+ {
+  "id": 168,
+  "en": "Copy: agy plugin install dynatrace@antigravity-plugins-partners"
+ },
+ {
+  "id": 169,
+  "en": "Copy: agy plugin install egm"
+ },
+ {
+  "id": 170,
+  "en": "Copy: agy plugin install endor-labs-agent-kit@antigravity-plugins-partners"
+ },
+ {
+  "id": 171,
+  "en": "Copy: agy plugin install figma@antigravity-plugins-partners"
+ },
+ {
+  "id": 172,
+  "en": "Copy: agy plugin install firebase"
+ },
+ {
+  "id": 173,
+  "en": "Copy: agy plugin install flutter"
+ },
+ {
+  "id": 174,
+  "en": "Copy: agy plugin install gcalendar"
+ },
+ {
+  "id": 175,
+  "en": "Copy: agy plugin install gdocs"
+ },
+ {
+  "id": 176,
+  "en": "Copy: agy plugin install gdrive"
+ },
+ {
+  "id": 177,
+  "en": "Copy: agy plugin install gemini-api"
+ },
+ {
+  "id": 178,
+  "en": "Copy: agy plugin install genomics"
+ },
+ {
+  "id": 179,
+  "en": "Copy: agy plugin install gmail"
+ },
+ {
+  "id": 180,
+  "en": "Copy: agy plugin install google-antigravity-sdk"
+ },
+ {
+  "id": 181,
+  "en": "Copy: agy plugin install google-cloud-developer"
+ },
+ {
+  "id": 182,
+  "en": "Copy: agy plugin install google-developer-knowledge"
+ },
+ {
+  "id": 183,
+  "en": "Copy: agy plugin install google-health-developer"
+ },
+ {
+  "id": 184,
+  "en": "Copy: agy plugin install google-home-developer"
+ },
+ {
+  "id": 185,
+  "en": "Copy: agy plugin install google_maps_platform"
+ },
+ {
+  "id": 186,
+  "en": "Copy: agy plugin install grafana-cloud-mcp@antigravity-plugins-partners"
+ },
+ {
+  "id": 187,
+  "en": "Copy: agy plugin install granola@antigravity-plugins-partners"
+ },
+ {
+  "id": 188,
+  "en": "Copy: agy plugin install gsheets"
+ },
+ {
+  "id": 189,
+  "en": "Copy: agy plugin install gslides"
+ },
+ {
+  "id": 190,
+  "en": "Copy: agy plugin install harness-antigravity@antigravity-plugins-partners"
+ },
+ {
+  "id": 191,
+  "en": "Copy: agy plugin install incident-io@antigravity-plugins-partners"
+ },
+ {
+  "id": 192,
+  "en": "Copy: agy plugin install intercom@antigravity-plugins-partners"
+ },
+ {
+  "id": 193,
+  "en": "Copy: agy plugin install invideo@antigravity-plugins-partners"
+ },
+ {
+  "id": 194,
+  "en": "Copy: agy plugin install keenable-select@antigravity-plugins-partners"
+ },
+ {
+  "id": 195,
+  "en": "Copy: agy plugin install keenable@antigravity-plugins-partners"
+ },
+ {
+  "id": 196,
+  "en": "Copy: agy plugin install kling-ai@antigravity-plugins-partners"
+ },
+ {
+  "id": 197,
+  "en": "Copy: agy plugin install leapwork-play@antigravity-plugins-partners"
+ },
+ {
+  "id": 198,
+  "en": "Copy: agy plugin install levels-fyi@antigravity-plugins-partners"
+ },
+ {
+  "id": 199,
+  "en": "Copy: agy plugin install linear@antigravity-plugins-partners"
+ },
+ {
+  "id": 200,
+  "en": "Copy: agy plugin install looker"
+ },
+ {
+  "id": 201,
+  "en": "Copy: agy plugin install mass-spectrometry"
+ },
+ {
+  "id": 202,
+  "en": "Copy: agy plugin install meshy@antigravity-plugins-partners"
+ },
+ {
+  "id": 203,
+  "en": "Copy: agy plugin install midpage@antigravity-plugins-partners"
+ },
+ {
+  "id": 204,
+  "en": "Copy: agy plugin install mobbin@antigravity-plugins-partners"
+ },
+ {
+  "id": 205,
+  "en": "Copy: agy plugin install modern-web-guidance-plugin"
+ },
+ {
+  "id": 206,
+  "en": "Copy: agy plugin install monday@antigravity-plugins-partners"
+ },
+ {
+  "id": 207,
+  "en": "Copy: agy plugin install mongodb-atlas@antigravity-plugins-partners"
+ },
+ {
+  "id": 208,
+  "en": "Copy: agy plugin install mumo@antigravity-plugins-partners"
+ },
+ {
+  "id": 209,
+  "en": "Copy: agy plugin install n8n-skills@antigravity-plugins-partners"
+ },
+ {
+  "id": 210,
+  "en": "Copy: agy plugin install neo4j@antigravity-plugins-partners"
+ },
+ {
+  "id": 211,
+  "en": "Copy: agy plugin install netlify@antigravity-plugins-partners"
+ },
+ {
+  "id": 212,
+  "en": "Copy: agy plugin install notion@antigravity-plugins-partners"
+ },
+ {
+  "id": 213,
+  "en": "Copy: agy plugin install orca-security@antigravity-plugins-partners"
+ },
+ {
+  "id": 214,
+  "en": "Copy: agy plugin install pandadoc@antigravity-plugins-partners"
+ },
+ {
+  "id": 215,
+  "en": "Copy: agy plugin install parallel@antigravity-plugins-partners"
+ },
+ {
+  "id": 216,
+  "en": "Copy: agy plugin install passim@antigravity-plugins-partners"
+ },
+ {
+  "id": 217,
+  "en": "Copy: agy plugin install ping-identity-pingone@antigravity-plugins-partners"
+ },
+ {
+  "id": 218,
+  "en": "Copy: agy plugin install plugin"
+ },
+ {
+  "id": 219,
+  "en": "Copy: agy plugin install postman@antigravity-plugins-partners"
+ },
+ {
+  "id": 220,
+  "en": "Copy: agy plugin install qodo@antigravity-plugins-partners"
+ },
+ {
+  "id": 221,
+  "en": "Copy: agy plugin install railway@antigravity-plugins-partners"
+ },
+ {
+  "id": 222,
+  "en": "Copy: agy plugin install robotics"
+ },
+ {
+  "id": 223,
+  "en": "Copy: agy plugin install scandit-sdk@antigravity-plugins-partners"
+ },
+ {
+  "id": 224,
+  "en": "Copy: agy plugin install science-overview"
+ },
+ {
+  "id": 225,
+  "en": "Copy: agy plugin install scientific-literature"
+ },
+ {
+  "id": 226,
+  "en": "Copy: agy plugin install scriptivox@antigravity-plugins-partners"
+ },
+ {
+  "id": 227,
+  "en": "Copy: agy plugin install semrush@antigravity-plugins-partners"
+ },
+ {
+  "id": 228,
+  "en": "Copy: agy plugin install sentinelone-purple-mcp@antigravity-plugins-partners"
+ },
+ {
+  "id": 229,
+  "en": "Copy: agy plugin install sentry@antigravity-plugins-partners"
+ },
+ {
+  "id": 230,
+  "en": "Copy: agy plugin install soc@antigravity-plugins-partners"
+ },
+ {
+  "id": 231,
+  "en": "Copy: agy plugin install sonarqube@antigravity-plugins-partners"
+ },
+ {
+  "id": 232,
+  "en": "Copy: agy plugin install spacefast@antigravity-plugins-partners"
+ },
+ {
+  "id": 233,
+  "en": "Copy: agy plugin install stripe@antigravity-plugins-partners"
+ },
+ {
+  "id": 234,
+  "en": "Copy: agy plugin install structural-biology"
+ },
+ {
+  "id": 235,
+  "en": "Copy: agy plugin install supabase@antigravity-plugins-partners"
+ },
+ {
+  "id": 236,
+  "en": "Copy: agy plugin install superpowers@antigravity-plugins-partners"
+ },
+ {
+  "id": 237,
+  "en": "Copy: agy plugin install tavily@antigravity-plugins-partners"
+ },
+ {
+  "id": 238,
+  "en": "Copy: agy plugin install testmu-ai@antigravity-plugins-partners"
+ },
+ {
+  "id": 239,
+  "en": "Copy: agy plugin install trello@antigravity-plugins-partners"
+ },
+ {
+  "id": 240,
+  "en": "Copy: agy plugin install unity@antigravity-plugins-partners"
+ },
+ {
+  "id": 241,
+  "en": "Copy: agy plugin install vercel-plugin@antigravity-plugins-partners"
+ },
+ {
+  "id": 242,
+  "en": "Copy: agy plugin install virustotal@antigravity-plugins-partners"
+ },
+ {
+  "id": 243,
+  "en": "Copy: agy plugin install whywontai@antigravity-plugins-partners"
+ },
+ {
+  "id": 244,
+  "en": "Copy: agy plugin install wispr-flow@antigravity-plugins-partners"
+ },
+ {
+  "id": 245,
+  "en": "Copy: agy plugin install wix@antigravity-plugins-partners"
+ },
+ {
+  "id": 246,
+  "en": "Copy: agy plugin install wordpress@antigravity-plugins-partners"
+ },
+ {
+  "id": 247,
+  "en": "Copy: agy plugin install zapier@antigravity-plugins-partners"
+ },
+ {
+  "id": 248,
+  "en": "Copy: agy plugin install zoho-bigin@antigravity-plugins-partners"
+ },
+ {
+  "id": 249,
+  "en": "Copy: agy plugin install zoho-crm-plugin@antigravity-plugins-partners"
+ },
+ {
+  "id": 250,
+  "en": "Copy: agy plugin install zoho-desk-antigravity@antigravity-plugins-partners"
+ },
+ {
+  "id": 251,
+  "en": "Copy: agy plugin install zoho-projects@antigravity-plugins-partners"
+ },
+ {
+  "id": 252,
+  "en": "Copy: agy plugin install zohobooks-antigravity@antigravity-plugins-partners"
+ },
+ {
+  "id": 253,
+  "en": "Core mental models for prompting, context hygiene, tools, and verification."
+ },
+ {
+  "id": 254,
+  "en": "Core tools and knowledge required to develop, run, and verify Android apps."
+ },
+ {
+  "id": 255,
+  "en": "Course-correct early."
+ },
+ {
+  "id": 256,
+  "en": "Create an empty workspace folder"
+ },
+ {
+  "id": 257,
+  "en": "Create and edit images with Kling Image 4.0, generate Kling 4.0 and Flash videos with supported HDR settings, reuse Elements, and track tasks."
+ },
+ {
+  "id": 258,
+  "en": "Create and send proposals, quotes, and contracts for e-signature. Track signing progress and identify documents that need follow-up."
+ },
+ {
+  "id": 259,
+  "en": "Create, edit, review, resize, and brand-check Canva designs with the Canva MCP server."
+ },
+ {
+  "id": 260,
+  "en": "Create, run and debug Leapwork Play tests and runlists, build agents, and hand work to Play"
+ },
+ {
+  "id": 261,
+  "en": "CrowdStrike Falcon external documentation"
+ },
+ {
+  "id": 262,
+  "en": "Curated collection of agent skills, scientific databases, and interactive viewers for computational research workflows."
+ },
+ {
+  "id": 263,
+  "en": "Curated plugin bundles"
+ },
+ {
+  "id": 264,
+  "en": "Curated robotics and MuJoCo simulation skills, SimReady 3D asset auditing workflows, and an interactive MuJoCo Studio 3D web sidecar."
+ },
+ {
+  "id": 265,
+  "en": "Current SDK patterns:"
+ },
+ {
+  "id": 266,
+  "en": "Customizations > Marketplace"
+ },
+ {
+  "id": 267,
+  "en": "D at monday.com"
+ },
+ {
+  "id": 268,
+  "en": "Dart and Flutter guide in Build with Google"
+ },
+ {
+  "id": 269,
+  "en": "Data Agent Kit Repository"
+ },
+ {
+  "id": 270,
+  "en": "Data Agent Kit guide in Build with Google"
+ },
+ {
+  "id": 271,
+  "en": "Databricks external documentation"
+ },
+ {
+  "id": 272,
+  "en": "Databricks skills for the CLI, Apps, Lakebase, Model Serving, Lakeflow Jobs, Spark Declarative Pipelines, Declarative Automation Bundles (DABs), and classic-to-serverless migration."
+ },
+ {
+  "id": 273,
+  "en": "Datadog external documentation"
+ },
+ {
+  "id": 274,
+  "en": "Daylight"
+ },
+ {
+  "id": 275,
+  "en": "Dead-end debugging tangent"
+ },
+ {
+  "id": 276,
+  "en": "Debug accessibility issues, audit Core Web Vitals (LCP, CLS, and INP), run visual checks, and diagnose runtime errors or memory leaks."
+ },
+ {
+  "id": 277,
+  "en": "Deep codebase research, browser checks, or reusable audit roles."
+ },
+ {
+  "id": 278,
+  "en": "Deep link URL"
+ },
+ {
+  "id": 279,
+  "en": "Define boundaries up front"
+ },
+ {
+  "id": 280,
+  "en": "Deploy and test apps on connected devices or Android virtual devices using natural language."
+ },
+ {
+  "id": 281,
+  "en": "Deploy, configure, monitor, and troubleshoot apps, databases, and infrastructure on Railway from Antigravity with Railway"
+ },
+ {
+  "id": 282,
+  "en": "Deployment"
+ },
+ {
+  "id": 283,
+  "en": "Descrybe Legal Engine external documentation"
+ },
+ {
+  "id": 284,
+  "en": "Design, build, and deploy location-aware experiences across Web, Android, iOS, and backend services with Google Maps Platform."
+ },
+ {
+  "id": 285,
+  "en": "Destination"
+ },
+ {
+  "id": 286,
+  "en": "Deterministic lifecycle hooks"
+ },
+ {
+  "id": 287,
+  "en": "Dev Tools"
+ },
+ {
+  "id": 288,
+  "en": "Develop ideas with context and review documents with fresh eyes."
+ },
+ {
+  "id": 289,
+  "en": "Developed in partnership with Googlebook and benefiting"
+ },
+ {
+  "id": 290,
+  "en": "Developer Knowledge Docs"
+ },
+ {
+  "id": 291,
+  "en": "Didn"
+ },
+ {
+  "id": 292,
+  "en": "Diff review ("
+ },
+ {
+  "id": 293,
+  "en": "Diluted attention"
+ },
+ {
+  "id": 294,
+  "en": "Direct deep link"
+ },
+ {
+  "id": 295,
+  "en": "Do not add new npm dependencies. Keep responses JSON-formatted."
+ },
+ {
+  "id": 296,
+  "en": "Docs / repository"
+ },
+ {
+  "id": 297,
+  "en": "Docusign external documentation"
+ },
+ {
+  "id": 298,
+  "en": "Domain plugins:"
+ },
+ {
+  "id": 299,
+  "en": "Domain skills for BigQuery SQL"
+ },
+ {
+  "id": 300,
+  "en": "Dropbox external documentation"
+ },
+ {
+  "id": 301,
+  "en": "Drops failed turns so stale assumptions do not linger."
+ },
+ {
+  "id": 302,
+  "en": "Dumping dozens of unrelated files into a single prompt rarely improves quality:"
+ },
+ {
+  "id": 303,
+  "en": "Durable rules"
+ },
+ {
+  "id": 304,
+  "en": "Dynamic workflows ("
+ },
+ {
+  "id": 305,
+  "en": "Dynatrace external documentation"
+ },
+ {
+  "id": 306,
+  "en": "ETA, Geofencing, and Environmental APIs."
+ },
+ {
+  "id": 307,
+  "en": "Each parallel worker runs in its own fresh context window, preventing context\nbloat. Idle"
+ },
+ {
+  "id": 308,
+  "en": "Effective agentic development starts with how you frame problems, manage\ncontext, and verify outputs. Use"
+ },
+ {
+  "id": 309,
+  "en": "Elephant-Goldfish Model external documentation"
+ },
+ {
+  "id": 310,
+  "en": "End prompts with a runnable check."
+ },
+ {
+  "id": 311,
+  "en": "End the prompt with a runnable test command or"
+ },
+ {
+  "id": 312,
+  "en": "End-to-end data pipelines:"
+ },
+ {
+  "id": 313,
+  "en": "Endor Labs Agent Kit external documentation"
+ },
+ {
+  "id": 314,
+  "en": "Episode 1: Watch Henry Cavill build a video game on his Googlebook"
+ },
+ {
+  "id": 315,
+  "en": "Episode 2: Watch Henry Cavill build a video game on his Googlebook"
+ },
+ {
+  "id": 316,
+  "en": "Equip Antigravity with specialized Postman skills for the complete API lifecycle. Discover, design, test, document, mock, monitor, and improve APIs through agent-friendly, filesystem-first workflows."
+ },
+ {
+  "id": 317,
+  "en": "Equip your coding agent with Google Cloud knowledge and workflows to design, deploy, and manage cloud infrastructure directly from Antigravity."
+ },
+ {
+  "id": 318,
+  "en": "Evergreen, expert-vetted skills for modern HTML, CSS, JavaScript, Baseline APIs, and Manifest V3 Chrome Extensions."
+ },
+ {
+  "id": 319,
+  "en": "Every MCP App comes from a plugin or MCP server installed or built by users, and each tool controls where it appears through its metadata (see the full breakdown in"
+ },
+ {
+  "id": 320,
+  "en": "Every language model reads and writes text in chunks called"
+ },
+ {
+  "id": 321,
+  "en": "Every turn shares one context window across system instructions, built-in\ntools, MCP tool schemas, and active rules. Conversation history, file\ncontents, command outputs, and model reasoning tokens share that same window."
+ },
+ {
+  "id": 322,
+  "en": "Everyday feature work and multi-file debugging with lower latency."
+ },
+ {
+  "id": 323,
+  "en": "Eviathar Moussaffi"
+ },
+ {
+  "id": 324,
+  "en": "Example Deny rules"
+ },
+ {
+  "id": 325,
+  "en": "Example in Antigravity"
+ },
+ {
+  "id": 326,
+  "en": "Example prompt:"
+ },
+ {
+  "id": 327,
+  "en": "Example: one bug fix through the loop"
+ },
+ {
+  "id": 328,
+  "en": "Explore built-in browser agents, parallel tabs, and Chrome DevTools checks."
+ },
+ {
+  "id": 329,
+  "en": "Explore built-in workflow commands including /plan, /swarm, /browser, /btw, and /compact."
+ },
+ {
+  "id": 330,
+  "en": "Export your island as a standard 3D model file you can open in other 3D apps:"
+ },
+ {
+  "id": 331,
+  "en": "Failure mode"
+ },
+ {
+  "id": 332,
+  "en": "Failure modes unit tests miss"
+ },
+ {
+  "id": 333,
+  "en": "Fan-out audits across many files or repeatable staged pipelines."
+ },
+ {
+  "id": 334,
+  "en": "Feature guide"
+ },
+ {
+  "id": 335,
+  "en": "Featured plugins"
+ },
+ {
+  "id": 336,
+  "en": "Figma external documentation"
+ },
+ {
+  "id": 337,
+  "en": "Filter curated Google ("
+ },
+ {
+  "id": 338,
+  "en": "Filter plugins by publisher"
+ },
+ {
+  "id": 339,
+  "en": "Filter plugins by shelf"
+ },
+ {
+  "id": 340,
+  "en": "Firebase Agent Skills Guide"
+ },
+ {
+  "id": 341,
+  "en": "Firebase guide in Build with Google"
+ },
+ {
+  "id": 342,
+  "en": "Fixed a security issue on Windows where network (UNC), device, and NT object paths in workspace permission rules,"
+ },
+ {
+  "id": 343,
+  "en": "Fixed an issue where background diagnostic uploads were sent uncompressed and without a batch size limit, using more upload bandwidth than necessary and causing oversized batches to fail."
+ },
+ {
+  "id": 344,
+  "en": "Fixed an issue where the model selector was locked while a turn was running, preventing you from switching models before sending a /btw side question or follow-up message. The selector now stays interactive with a tooltip noting when the change takes effect."
+ },
+ {
+  "id": 345,
+  "en": "Fixed command hooks in"
+ },
+ {
+  "id": 346,
+  "en": "Fixed failed and timed-out shell commands showing a green status dot instead of a red one in"
+ },
+ {
+  "id": 347,
+  "en": "Fixed inline comments added to code and other non-Markdown artifacts in the side panel of the Remote Control browser view leaving the"
+ },
+ {
+  "id": 348,
+  "en": "Fixed model responses that error out, are canceled, or are cut off partway through running partial tool calls from the incomplete response or resending that broken attempt on retry, which could make later turns fail with thinking-signature validation errors."
+ },
+ {
+  "id": 349,
+  "en": "Fixed navigating back from a conversation to the mobile home screen in the Remote Control browser view resetting the projects and conversations list to the top instead of restoring your scroll position."
+ },
+ {
+  "id": 350,
+  "en": "Fixed opening, playing, or downloading audio and video files larger than 20 MB (up to 200 MB) in remote conversations in the Remote Control browser view failing with"
+ }
+]

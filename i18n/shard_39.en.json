@@ -1,0 +1,1354 @@
+[
+ {
+  "id": 14759,
+  "en": "Orchestrator keeps a single agent in your conversation and hands off between\nplanning and execution within each turn. To have multiple agents work in\nparallel or check each other’s work, use"
+ },
+ {
+  "id": 14760,
+  "en": "Orchestrator runs with a fixed configuration, so you can’t choose a thinking\nlevel for it. To run every step on a single model or set a specific thinking\nlevel, select"
+ },
+ {
+  "id": 14761,
+  "en": "Orchestrator takes a dynamic, bidirectional approach between Carbon and Gemini 4 Hydrogen within the evolution of a single trajectory. For example, Carbon can start in a read-only phase to explore dependencies, resolve ambiguities, and build a concrete plan with explicit re-planning triggers. Hydrogen could then take over to write edits, update packages, and run tests. If Hydrogen hits friction, it would hand back to Carbon to inspect the state, repair the plan, and resume execution. This allows Orchestrator to reach near-Carbon task success while being faster and more quota-efficient. On Terminal-Bench 4.1, Orchestrator reached near-Carbon task success rates while, on average, consuming 24% less quota and completing 19% faster."
+ },
+ {
+  "id": 14762,
+  "en": "Other tool-specific files that Antigravity does not load from a native plugin\n(such as a root"
+ },
+ {
+  "id": 14763,
+  "en": "Pairing Gemini 4 Hydrogen and Gemini 4 Carbon with the Antigravity SDK for automated open-source issue triage and code generation."
+ },
+ {
+  "id": 14764,
+  "en": "Parallel and sequential phases"
+ },
+ {
+  "id": 14765,
+  "en": "Parallel board coordination"
+ },
+ {
+  "id": 14766,
+  "en": "Parent agent checks the subagent’s reply"
+ },
+ {
+  "id": 14767,
+  "en": "Peers collaborating on a shared message board to split a feature, bug bash, or investigation and coordinate directly ("
+ },
+ {
+  "id": 14768,
+  "en": "Per-Turn Token Breakdowns: Added end-of-turn token usage summaries covering input, output, thinking, and cached tokens."
+ },
+ {
+  "id": 14769,
+  "en": "Permission menus now explain when Default and Auto modes are hidden because terminal sandboxing is unavailable on the host."
+ },
+ {
+  "id": 14770,
+  "en": "Phase 2: Iterative execution and challenge rounds"
+ },
+ {
+  "id": 14771,
+  "en": "Phase 3: Independent verification and delivery"
+ },
+ {
+  "id": 14772,
+  "en": "Picture in picture"
+ },
+ {
+  "id": 14773,
+  "en": "Predictable, scripted control flow: the same check across a list of files or packages, staged steps in sequence, or a reviewer-and-fixer loop where agents return structured results to a script instead of talking to each other."
+ },
+ {
+  "id": 14774,
+  "en": "Process items in sequence when they touch shared files or test suites:"
+ },
+ {
+  "id": 14775,
+  "en": "Put Gemini 4 Carbon and Gemini 4 Hydrogen to work with Orchestrator"
+ },
+ {
+  "id": 14776,
+  "en": "Re-run a workflow script"
+ },
+ {
+  "id": 14777,
+  "en": "Read and steer workflow scripts"
+ },
+ {
+  "id": 14778,
+  "en": "Read the Orchestrator docs"
+ },
+ {
+  "id": 14779,
+  "en": "Reasoning effort"
+ },
+ {
+  "id": 14780,
+  "en": "Recommendations for CI"
+ },
+ {
+  "id": 14781,
+  "en": "Renamed diff review commands to show what they apply to ("
+ },
+ {
+  "id": 14782,
+  "en": "Requesting permission for:"
+ },
+ {
+  "id": 14783,
+  "en": "Returns earlier steps of the current conversation (before the workflow started), optionally filtered by step type, tool name, index range, or the last N steps."
+ },
+ {
+  "id": 14784,
+  "en": "Reusable scripts"
+ },
+ {
+  "id": 14785,
+  "en": "Review changed files in parallel"
+ },
+ {
+  "id": 14786,
+  "en": "Review, fix in parallel, and verify"
+ },
+ {
+  "id": 14787,
+  "en": "Run this\ncommand?"
+ },
+ {
+  "id": 14788,
+  "en": "Running skills"
+ },
+ {
+  "id": 14789,
+  "en": "Safely ignored at the repository root because Antigravity loads plugin rules only from"
+ },
+ {
+  "id": 14790,
+  "en": "Safely ignored by Antigravity because MCP servers load from"
+ },
+ {
+  "id": 14791,
+  "en": "Safely shadowed when"
+ },
+ {
+  "id": 14792,
+  "en": "Same task across many files or packages, or staged steps"
+ },
+ {
+  "id": 14793,
+  "en": "Script building blocks"
+ },
+ {
+  "id": 14794,
+  "en": "Section titled “/run-workflow”"
+ },
+ {
+  "id": 14795,
+  "en": "Section titled “Choose between Dynamic Workflows, subagents, and agent teams”"
+ },
+ {
+  "id": 14796,
+  "en": "Section titled “Dynamic Workflows (/run-workflow)”"
+ },
+ {
+  "id": 14797,
+  "en": "Section titled “Dynamic Workflows”"
+ },
+ {
+  "id": 14798,
+  "en": "Section titled “Edit in isolated workspaces”"
+ },
+ {
+  "id": 14799,
+  "en": "Section titled “Follow phases and agents”"
+ },
+ {
+  "id": 14800,
+  "en": "Section titled “Inspect the workflow and its agents”"
+ },
+ {
+  "id": 14801,
+  "en": "Section titled “Launch a workflow”"
+ },
+ {
+  "id": 14802,
+  "en": "Section titled “Launch and monitor a workflow”"
+ },
+ {
+  "id": 14803,
+  "en": "Section titled “Orchestrator”"
+ },
+ {
+  "id": 14804,
+  "en": "Section titled “Phase 2: Iterative execution and challenge rounds”"
+ },
+ {
+  "id": 14805,
+  "en": "Section titled “Phase 3: Independent verification and delivery”"
+ },
+ {
+  "id": 14806,
+  "en": "Section titled “Re-run a workflow script”"
+ },
+ {
+  "id": 14807,
+  "en": "Section titled “Read and steer workflow scripts”"
+ },
+ {
+  "id": 14808,
+  "en": "Section titled “Recommendations for CI”"
+ },
+ {
+  "id": 14809,
+  "en": "Section titled “Review changed files in parallel”"
+ },
+ {
+  "id": 14810,
+  "en": "Section titled “Review, fix in parallel, and verify”"
+ },
+ {
+  "id": 14811,
+  "en": "Section titled “Script building blocks”"
+ },
+ {
+  "id": 14812,
+  "en": "Section titled “Select Orchestrator”"
+ },
+ {
+  "id": 14813,
+  "en": "Section titled “Test, then fix, one item at a time”"
+ },
+ {
+  "id": 14814,
+  "en": "Section titled “Warnings in multi-tool repositories”"
+ },
+ {
+  "id": 14815,
+  "en": "Section titled “When to use /teamwork”"
+ },
+ {
+  "id": 14816,
+  "en": "Section titled “When to use Orchestrator”"
+ },
+ {
+  "id": 14817,
+  "en": "Section titled “Why these warnings appear”"
+ },
+ {
+  "id": 14818,
+  "en": "Select Orchestrator"
+ },
+ {
+  "id": 14819,
+  "en": "Selecting Orchestrator (Carbon) from the model selector in Google Antigravity."
+ },
+ {
+  "id": 14820,
+  "en": "Selecting Orchestrator (Carbon) in the Antigravity App: open the model selector under the prompt box, which lists Orchestrator (Carbon) and Orchestrator (Argon), hover the New badge next to Orchestrator (Carbon) to see what it does, choose it, and type a task."
+ },
+ {
+  "id": 14821,
+  "en": "Selecting Orchestrator (Carbon) in the Antigravity CLI: complete /model with Tab, choose Orchestrator (Carbon) from the list of models, which also shows Orchestrator (Argon), and check that /effort doesn&#x27;t apply to it."
+ },
+ {
+  "id": 14822,
+  "en": "Selecting Orchestrator (Carbon) in the Antigravity CLI: complete /model with Tab, choose Orchestrator (Carbon) from the list of models, which also shows Orchestrator (Argon), and check that /effort doesn't apply to it."
+ },
+ {
+  "id": 14823,
+  "en": "Session Cleanup Reliability: Fixed background subprocesses remaining open when session startup failed or disconnection was canceled."
+ },
+ {
+  "id": 14824,
+  "en": "Settings > Tools > AI > Agents"
+ },
+ {
+  "id": 14825,
+  "en": "Sign in when prompted."
+ },
+ {
+  "id": 14826,
+  "en": "Sign-In Error Clarity: Fixed an issue where sign-in error messages displayed blank details when no verification link was needed."
+ },
+ {
+  "id": 14827,
+  "en": "Single-use and multi-turn agents"
+ },
+ {
+  "id": 14828,
+  "en": "Starts a named phase. Later logs, tool calls, and agent cards are grouped under it."
+ },
+ {
+  "id": 14829,
+  "en": "Swarm board visuals, smarter Auto mode sandbox checks, Stop hook continuation, and gateway fixes"
+ },
+ {
+  "id": 14830,
+  "en": "Task Details"
+ },
+ {
+  "id": 14831,
+  "en": "Teamwork ("
+ },
+ {
+  "id": 14832,
+  "en": "Terminal selections now become clickable context pills in the Agent panel, new menus put Antigravity actions one click away, and diff review commands now say which changes they apply to. This release also fixes several diff review, Auto Save, and sign-in issues."
+ },
+ {
+  "id": 14833,
+  "en": "Test, then fix, one item at a time"
+ },
+ {
+  "id": 14834,
+  "en": "The Allow running this workflow script? prompt in the Antigravity App, showing the start of a Python workflow script whose Discover phase starts a List modules in src/bookstore agent, and the options Yes, allow this time; Yes, and always allow in this conversation; Yes, and always allow; and No"
+ },
+ {
+  "id": 14835,
+  "en": "The Antigravity App with a workflow step on the left and, on the right, the conversation of the List modules in src/bookstore agent, showing its prompt and a pending Allow read access to this path? request"
+ },
+ {
+  "id": 14836,
+  "en": "The Antigravity CLI with an expanded RunWorkflow step: the Workflow script and Discover phase with Logs, and a Review phase with three finished agents and one agent marked Running, above a status row that reads Review · 3/4 agents running"
+ },
+ {
+  "id": 14837,
+  "en": "The agent reads the built-in"
+ },
+ {
+  "id": 14838,
+  "en": "The conversation ID, the index of the workflow step, and your workspace folders (primary first). The script runs in your primary workspace folder."
+ },
+ {
+  "id": 14839,
+  "en": "The following script is the kind that the agent writes for the parallel review\nprompt above:"
+ },
+ {
+  "id": 14840,
+  "en": "The model selector menu now expands to fit available screen height and displays a Refresh button whenever models fail to load."
+ },
+ {
+  "id": 14841,
+  "en": "The new workflows system is"
+ },
+ {
+  "id": 14842,
+  "en": "The orchestrator spot-checks the code changes and test record against every\nrequirement in your prompt."
+ },
+ {
+  "id": 14843,
+  "en": "The pipeline coordinator dispatches specialized workers in isolated subagent\ncontexts:"
+ },
+ {
+  "id": 14844,
+  "en": "The planner and Gemini 4 Hydrogen are also available as standalone models in\nthe model selector, depending on your plan. Orchestrator coordinates them\nautomatically, so you get the planner’s quality while finishing faster and\nusing fewer tokens than running the planner alone."
+ },
+ {
+  "id": 14845,
+  "en": "The planner plans."
+ },
+ {
+  "id": 14846,
+  "en": "The planner reviews progress."
+ },
+ {
+  "id": 14847,
+  "en": "The primary orchestrator receives your prompt, evaluates whether the task\nrequires implementation ("
+ },
+ {
+  "id": 14848,
+  "en": "The workflow appears as a single step in your conversation, titled with the\nworkflow’s description, the current phase, and how many of its agents have\nfinished (for example,"
+ },
+ {
+  "id": 14849,
+  "en": "The workflow keeps running in the background, so the prompt is free while it\nworks. A status row above the prompt shows the workflow’s description, its\ncurrent phase, and its agent count, and the status line shows"
+ },
+ {
+  "id": 14850,
+  "en": "The workflow runs in the background, so you can keep working in the same\nconversation. The workflow step shows each phase, log line, and agent as the\nscript progresses."
+ },
+ {
+  "id": 14851,
+  "en": "These hand-offs happen automatically within a single response, so you don’t need\nto switch models manually between planning and execution."
+ },
+ {
+  "id": 14852,
+  "en": "This release adds Dynamic Workflows, letting agents orchestrate parallel subagents and multi-step tasks in Python using the runtime bundled with the app. It also introduces Everforest Light and Dark themes, prompt navigation shortcuts, and stronger protections for agent-controlled browser tabs. It includes 11 improvements and 13 fixes."
+ },
+ {
+  "id": 14853,
+  "en": "This release adds Gemini 4 Carbon to the model selector when you sign in with Google Cloud application default credentials."
+ },
+ {
+  "id": 14854,
+  "en": "This release fixes Gemini Enterprise sign-in on Windows for Workforce Identity Federation accounts, which could lose the selected license and fail requests."
+ },
+ {
+  "id": 14855,
+  "en": "To delegate one task, such as a research question or a build, while you keep working."
+ },
+ {
+  "id": 14856,
+  "en": "To open a workflow’s full tree, do the following:"
+ },
+ {
+  "id": 14857,
+  "en": "To review every changed file in parallel, run the following command:"
+ },
+ {
+  "id": 14858,
+  "en": "To run the same task across many files or packages, or to chain staged steps,\nuse"
+ },
+ {
+  "id": 14859,
+  "en": "To run workflows with a different Python, for example one that has your own\npackages installed, set the"
+ },
+ {
+  "id": 14860,
+  "en": "Today, we're rolling out Gemini 4 Hydrogen inside Google Antigravity alongside a new model dropdown option called Orchestrator, which pairs Hydrogen with…"
+ },
+ {
+  "id": 14861,
+  "en": "URLs no longer get the repository popularity, age, and release checks that cloning a repository still gets, host names that start with a digit are no longer mistaken for IP addresses, and reading"
+ },
+ {
+  "id": 14862,
+  "en": "Unless your permission preset already allows it, the CLI shows the generated\nPython script under"
+ },
+ {
+  "id": 14863,
+  "en": "Use of Gemini models, including Gemini 4 Hydrogen, Gemini 3.8 Flash, and other offered Gemini Enterprise models as the core agent model"
+ },
+ {
+  "id": 14864,
+  "en": "Use the following guidelines to choose the right approach:"
+ },
+ {
+  "id": 14865,
+  "en": "Using Gemini 4 Hydrogen in Google Antigravity to upgrade dependencies, refactor shared utilities, and generate accessible image alt text."
+ },
+ {
+  "id": 14866,
+  "en": "Version 1.5.8 adds support for Gemini 4 Hydrogen and Gemini 4 Carbon models, introduces click-to-expand in full screen rendering mode, adds context window usage updates to ACP sessions, and delivers important security, Windows compatibility, and reliability fixes."
+ },
+ {
+  "id": 14867,
+  "en": "View release 1.5.6"
+ },
+ {
+  "id": 14868,
+  "en": "View release 1.5.7"
+ },
+ {
+  "id": 14869,
+  "en": "View release 1.5.8"
+ },
+ {
+  "id": 14870,
+  "en": "View release 2.31.1"
+ },
+ {
+  "id": 14871,
+  "en": "View release 2.31.2"
+ },
+ {
+  "id": 14872,
+  "en": "View release 2.32.0"
+ },
+ {
+  "id": 14873,
+  "en": "View release 2.7.0"
+ },
+ {
+  "id": 14874,
+  "en": "View remaining AI credits and purchase links."
+ },
+ {
+  "id": 14875,
+  "en": "Warnings in multi-tool repositories"
+ },
+ {
+  "id": 14876,
+  "en": "When a task calls for structured coordination beyond single-task subagent\ndelegation, Antigravity provides three multi-agent orchestrators:"
+ },
+ {
+  "id": 14877,
+  "en": "When a workflow agent is waiting for your approval, press"
+ },
+ {
+  "id": 14878,
+  "en": "When the script finishes, the main agent receives the workflow’s logs and\noutput and summarizes the results for you."
+ },
+ {
+  "id": 14879,
+  "en": "When the workflow finishes, the main agent reads its results and replies in the\nconversation. To stop a workflow early, stop the conversation. Stopping the\nparent conversation also stops every running workflow agent."
+ },
+ {
+  "id": 14880,
+  "en": "When the workflow finishes, the step title changes from"
+ },
+ {
+  "id": 14881,
+  "en": "When to use /teamwork"
+ },
+ {
+  "id": 14882,
+  "en": "When to use Orchestrator"
+ },
+ {
+  "id": 14883,
+  "en": "When you prompt"
+ },
+ {
+  "id": 14884,
+  "en": "When you sign in with Google Cloud application default credentials, you can now choose Gemini 4 Carbon at low, medium, or high thinking levels in the model selector."
+ },
+ {
+  "id": 14885,
+  "en": "When you want"
+ },
+ {
+  "id": 14886,
+  "en": "When you want programmatic control over which model handles each role, you can wire Hydrogen and Carbon together directly with the Antigravity SDK. In the demo below, an open-source issue triage system built with the Antigravity SDK pairs multiple agents together. The Hydrogen agents handle triaging and coding to keep up with incoming issue volume, searching the codebase, asking clarifying questions, and fast UI iteration from PR comments while the Carbon agent is assigned to larger refactors, new features, and security checks."
+ },
+ {
+  "id": 14887,
+  "en": "Why these warnings appear"
+ },
+ {
+  "id": 14888,
+  "en": "Worked for 19s"
+ },
+ {
+  "id": 14889,
+  "en": "Workflow script"
+ },
+ {
+  "id": 14890,
+  "en": "Workflow scripts run in a separate Python process. Antigravity includes its own\nPython for workflows, so you don’t need to install Python. The first workflow\nthat you run unpacks it, which takes a moment."
+ },
+ {
+  "id": 14891,
+  "en": "Workspace ("
+ },
+ {
+  "id": 14892,
+  "en": "Writes and runs a Python script that orchestrates many agents across parallel and sequential phases."
+ },
+ {
+  "id": 14893,
+  "en": "Yes, run command"
+ },
+ {
+  "id": 14894,
+  "en": "You can also ask in your own words, such as"
+ },
+ {
+  "id": 14895,
+  "en": "You can also install and manage agents in"
+ },
+ {
+  "id": 14896,
+  "en": "You can now bind an optional Submit Prompt shortcut in Settings > Shortcuts to send dictated or drafted prompts without pressing Enter."
+ },
+ {
+  "id": 14897,
+  "en": "You can now choose Everforest Light and Everforest Dark in theme settings for warm, lower-contrast reading and editing."
+ },
+ {
+  "id": 14898,
+  "en": "You can now copy a sign-in link or paste a one-time authorization code during sign-in when an automatic browser redirect does not complete."
+ },
+ {
+  "id": 14899,
+  "en": "You can now jump between previous and next prompts in a conversation using keyboard shortcuts from the composer or reading view, or customize them in Settings."
+ },
+ {
+  "id": 14900,
+  "en": "You can now use Dynamic Workflows to orchestrate parallel subagents and multi-step tasks in Python using the Python runtime bundled with the app."
+ },
+ {
+  "id": 14901,
+  "en": "You can select Orchestrator in any of the following ways:"
+ },
+ {
+  "id": 14902,
+  "en": "You don’t need to write Python to use Dynamic Workflows. Because Antigravity\nshows you the script before it runs, knowing the building blocks helps you\nreview what a workflow will do and ask for specific options in your prompt."
+ },
+ {
+  "id": 14903,
+  "en": "across independent files, packages, or investigation tracks. Splits\nwork across named workers and a verifier on a shared live message board."
+ },
+ {
+  "id": 14904,
+  "en": "agent for\nread-only codebase research, or the name of one of your"
+ },
+ {
+  "id": 14905,
+  "en": "allow rule, bypassing an organization's admin-enforced review: commands that would leave the terminal sandbox, commands the admin policy holds for review, and file reads or writes outside the workspace under an \"always ask\" file-access policy now always ask for your approval."
+ },
+ {
+  "id": 14906,
+  "en": "allow rules when the sandbox is on."
+ },
+ {
+  "id": 14907,
+  "en": "already allows it\n(for example,"
+ },
+ {
+  "id": 14908,
+  "en": "always plans with Gemini 4 Argon. Google AI Ultra\nincludes both"
+ },
+ {
+  "id": 14909,
+  "en": "always plans with Gemini 4 Carbon, and"
+ },
+ {
+  "id": 14910,
+  "en": "and adds a fourth level labeled"
+ },
+ {
+  "id": 14911,
+  "en": "and agent rows, and any final"
+ },
+ {
+  "id": 14912,
+  "en": "and asks"
+ },
+ {
+  "id": 14913,
+  "en": "and files passed to"
+ },
+ {
+  "id": 14914,
+  "en": "and tell the agent what to\nchange:"
+ },
+ {
+  "id": 14915,
+  "en": "and the agent picker or lose their frontmatter trigger."
+ },
+ {
+  "id": 14916,
+  "en": "and then send a message to continue, and"
+ },
+ {
+  "id": 14917,
+  "en": "are no longer rejected as malformed, a"
+ },
+ {
+  "id": 14918,
+  "en": "badge next to either option to see which planner it uses."
+ },
+ {
+  "id": 14919,
+  "en": "bar showing"
+ },
+ {
+  "id": 14920,
+  "en": "board link that the CLI cannot open instead of"
+ },
+ {
+  "id": 14921,
+  "en": "broad and divides\ncleanly"
+ },
+ {
+  "id": 14922,
+  "en": "by default; pass"
+ },
+ {
+  "id": 14923,
+  "en": "clearing the marker that records the project's permission rules as already migrated, which made the Antigravity app migrate them again and could drop"
+ },
+ {
+  "id": 14924,
+  "en": "command, and then type your task\nafter it:"
+ },
+ {
+  "id": 14925,
+  "en": "conversation resumed with"
+ },
+ {
+  "id": 14926,
+  "en": "coordinates a team of specialized AI\nagents designed for large software projects, multi-file refactoring, and complex\nresearch. After a short scoping interview, the team handles milestone\ndecomposition, parallel implementation in a dedicated project directory, and\nindependent verification checks ("
+ },
+ {
+  "id": 14927,
+  "en": "coordinator -> initial and\nimprovement workers). An initial worker tackles the problem and runs tests,\nimprovement workers challenge and fix the prior attempt, and the orchestrator\nindependently verifies the result across rounds. Learn more in the"
+ },
+ {
+  "id": 14928,
+  "en": "custom subagents"
+ },
+ {
+  "id": 14929,
+  "en": "defaults to"
+ },
+ {
+  "id": 14930,
+  "en": "deny and ask rules, and are not offered Auto mode."
+ },
+ {
+  "id": 14931,
+  "en": "deny or ask rule, being ignored for MCP tools that are loaded up front (marked eager in"
+ },
+ {
+  "id": 14932,
+  "en": "directly in the model selector. Availability depends on your plan; refer to the"
+ },
+ {
+  "id": 14933,
+  "en": "does the implementation work. There\nare two Orchestrator options, and the one you select sets the planner:"
+ },
+ {
+  "id": 14934,
+  "en": "don’t\napply to it; running"
+ },
+ {
+  "id": 14935,
+  "en": "dropping you back at the prompt; it now returns to the board with the same selection, filter, focused pane, and zoom."
+ },
+ {
+  "id": 14936,
+  "en": "emits warnings whenever a file in the plugin directory is\nignored or shadowed by the Antigravity loader. In a single-tool repository, this\nhelps catch accidental misconfigurations (for example, naming an MCP\nconfiguration"
+ },
+ {
+  "id": 14937,
+  "en": "empty with none of its hooks running, and custom agent and rule files no longer go missing from"
+ },
+ {
+  "id": 14938,
+  "en": "ending on a plain-text reply with no structured result once an earlier turn had produced one; each new message now gets its own reminders to return the structured output, up to the usual limit per message."
+ },
+ {
+  "id": 14939,
+  "en": "environment variable to the\ninterpreter’s name on your"
+ },
+ {
+  "id": 14940,
+  "en": "error when you pressed"
+ },
+ {
+  "id": 14941,
+  "en": "error; the CLI now sends Gemini 4 Carbon a thinking level and no longer leaves the Low, Medium, or High suffix in the model ID it sends to the gateway."
+ },
+ {
+  "id": 14942,
+  "en": "errors. Pass"
+ },
+ {
+  "id": 14943,
+  "en": "exactly as written."
+ },
+ {
+  "id": 14944,
+  "en": "failing with a"
+ },
+ {
+  "id": 14945,
+  "en": "field of its manifest; those skills are now installed and loaded, and the install summary warns about listed paths that are missing, contain no skill, or point outside the plugin."
+ },
+ {
+  "id": 14946,
+  "en": "field to the JSON input of Stop hooks, which is"
+ },
+ {
+  "id": 14947,
+  "en": "file elsewhere is still blocked."
+ },
+ {
+  "id": 14948,
+  "en": "file in your workspace, then run it again with a prompt such as"
+ },
+ {
+  "id": 14949,
+  "en": "followed by"
+ },
+ {
+  "id": 14950,
+  "en": "followed by your task. As you type,\na menu suggests matching commands: enter"
+ },
+ {
+  "id": 14951,
+  "en": "followed by your task. To save typing,\nenter"
+ },
+ {
+  "id": 14952,
+  "en": "for\nguidance on expected warnings and CI checks."
+ },
+ {
+  "id": 14953,
+  "en": "for a free-form\nanswer."
+ },
+ {
+  "id": 14954,
+  "en": "for deeper reasoning.\nAn agent fails with the list of valid choices if a tier isn’t available to\nyou."
+ },
+ {
+  "id": 14955,
+  "en": "for every item at the same time and returns the results in item order. If one item fails, the others are canceled."
+ },
+ {
+  "id": 14956,
+  "en": "for focused background delegation"
+ },
+ {
+  "id": 14957,
+  "en": "for long-horizon, multi-milestone\nprojects"
+ },
+ {
+  "id": 14958,
+  "en": "for long-horizon, multi-milestone projects"
+ },
+ {
+  "id": 14959,
+  "en": "for one item at a time and returns the results in item order."
+ },
+ {
+  "id": 14960,
+  "en": "for replaced lines."
+ },
+ {
+  "id": 14961,
+  "en": "for root-cause debugging, race conditions, algorithmic\noptimization, or tightly coupled refactors where an initial attempt should be\nchallenged, fixed, and verified across multiple rounds."
+ },
+ {
+  "id": 14962,
+  "en": "for root-cause debugging, race conditions, algorithmic optimization, or\ntightly coupled refactors where an initial attempt should be challenged,\nfixed, and verified across multiple rounds."
+ },
+ {
+  "id": 14963,
+  "en": "for standalone plugins, or filter expected other-tool warnings in"
+ },
+ {
+  "id": 14964,
+  "en": "for tackling massive, multi-worktree engineering tasks with parallel agent teams. In just a couple of days, tens of thousands of swarms have been launched on Antigravity, pushing frontier intelligence on the hardest problems."
+ },
+ {
+  "id": 14965,
+  "en": "from Default to Auto: sessions with no saved mode, including headless"
+ },
+ {
+  "id": 14966,
+  "en": "gates verify each milestone"
+ },
+ {
+  "id": 14967,
+  "en": "gives each agent a new\nworking copy that shares the underlying repository storage."
+ },
+ {
+  "id": 14968,
+  "en": "gives each agent its own isolated Git worktree, which is\nuseful when agents edit code in parallel."
+ },
+ {
+  "id": 14969,
+  "en": "guidance for a server that is waiting on a sign-in."
+ },
+ {
+  "id": 14970,
+  "en": "hard rather\nthan broad"
+ },
+ {
+  "id": 14971,
+  "en": "header and a 🐝 beside each live member in the"
+ },
+ {
+  "id": 14972,
+  "en": "hook returning"
+ },
+ {
+  "id": 14973,
+  "en": "hook that should block the agent go unenforced; hook commands are now passed to"
+ },
+ {
+  "id": 14974,
+  "en": "ignoring the skill folders that a Claude Code plugin lists in the"
+ },
+ {
+  "id": 14975,
+  "en": "in Vim mode, moving the cursor to the end of the input; the cursor now returns to where the undone or redone edit was made."
+ },
+ {
+  "id": 14976,
+  "en": "in a swarm member's conversation opened from"
+ },
+ {
+  "id": 14977,
+  "en": "in admin settings), so organizations can let non-Gemini models behind an enterprise model gateway reuse their reasoning from earlier turns; when it is unset, the model's default applies."
+ },
+ {
+  "id": 14978,
+  "en": "in the\nmodel selector, while Google AI Pro (paid plans, or trials with eligible\npremium devices) includes"
+ },
+ {
+  "id": 14979,
+  "en": "in the Android Studio documentation."
+ },
+ {
+  "id": 14980,
+  "en": "in the App, or"
+ },
+ {
+  "id": 14981,
+  "en": "in the CLI) to get the quality of a larger planner model with faster turnaround and fewer tokens used. The planner (Gemini 4 Carbon or Gemini 4 Argon) explores the codebase, plans the work, and reviews progress, while Gemini 4 Hydrogen carries out the edits, builds, and test runs, handing control back to the planner whenever the plan needs repair. Google AI Ultra includes both options, and Google AI Pro (paid plans, or trials with eligible premium devices) includes"
+ },
+ {
+  "id": 14982,
+  "en": "in the CLI) to self-assign a license by entering your project ID and selecting a location ("
+ },
+ {
+  "id": 14983,
+  "en": "in the model selector (or with"
+ },
+ {
+  "id": 14984,
+  "en": "in the model selector, which sets the"
+ },
+ {
+  "id": 14985,
+  "en": "inside Google Antigravity alongside a new model dropdown option called Orchestrator, which pairs Hydrogen with our strongest models for long-horizon tasks, including Gemini 4 Carbon, in an optimized balance of quality, efficiency, and latency."
+ },
+ {
+  "id": 14986,
+  "en": "instead of a workflow."
+ },
+ {
+  "id": 14987,
+  "en": "into the agentic chat panel. If you have existing workflows,"
+ },
+ {
+  "id": 14988,
+  "en": "is a model selector option that pairs two Gemini 4 models in a\nsingle conversation: a larger planner model does the planning and reviews, and\nthe fast, lightweight"
+ },
+ {
+  "id": 14989,
+  "en": "is active):"
+ },
+ {
+  "id": 14990,
+  "en": "is also automatically excluded when packaging the Marketplace bundle."
+ },
+ {
+  "id": 14991,
+  "en": "is configured, and"
+ },
+ {
+  "id": 14992,
+  "en": "is present."
+ },
+ {
+  "id": 14993,
+  "en": "is unchanged."
+ },
+ {
+  "id": 14994,
+  "en": "launcher on Windows. If Antigravity can’t find a suitable Python,\nthe workflow stops with a message that lists what it tried and how to install\nPython on your operating system."
+ },
+ {
+  "id": 14995,
+  "en": "launches a multi-agent reasoning pipeline\n("
+ },
+ {
+  "id": 14996,
+  "en": "leaving a half-copied plugin that still loaded as enabled when an install failed partway; installs are now swapped in all at once and the previous version is restored on failure, plugins containing symlinks that point outside the plugin, FIFOs, or device files are refused, and a command whose file name cannot be used as a skill folder name is skipped with a warning instead of failing the import."
+ },
+ {
+  "id": 14997,
+  "en": "leaving the plugin disabled until configured, or a missing"
+ },
+ {
+  "id": 14998,
+  "en": "lets an organization turn off Remote Control. With an enterprise model gateway, web pages are now fetched directly from your machine (through"
+ },
+ {
+  "id": 14999,
+  "en": "line and the \"already in progress\" message now mention, and a side question that needs an approval the card can't show stops right away and tells you to ask in the main conversation instead."
+ },
+ {
+  "id": 15000,
+  "en": "line endings."
+ },
+ {
+  "id": 15001,
+  "en": "long-horizon,\nmulti-milestone projects"
+ },
+ {
+  "id": 15002,
+  "en": "losing their formatting when the task's recent output, or input sent to the task, contained Markdown code blocks or runs of backticks."
+ },
+ {
+  "id": 15003,
+  "en": "migrate them to skills"
+ },
+ {
+  "id": 15004,
+  "en": "multi-tool repositories"
+ },
+ {
+  "id": 15005,
+  "en": "no longer leaves"
+ },
+ {
+  "id": 15006,
+  "en": "nor the Antigravity Marketplace packaging pipeline\nblocks on"
+ },
+ {
+  "id": 15007,
+  "en": "now also takes precedence over Auto and accept-edits modes, so file edits still ask for approval under"
+ },
+ {
+  "id": 15008,
+  "en": "now checks the documented size limits, and when an update would get close to or exceed them, it proposes condensing existing entries, splitting them into a scoped rule, or moving step-by-step guidance into a skill."
+ },
+ {
+  "id": 15009,
+  "en": "of an agent is a JSON Schema for its result. The agent returns\nits result through a"
+ },
+ {
+  "id": 15010,
+  "en": "on an agent row to open that agent’s conversation."
+ },
+ {
+  "id": 15011,
+  "en": "on later turns of a swarm, and fixed"
+ },
+ {
+  "id": 15012,
+  "en": "on macOS), see a snippet preview in the composer, and click the pill to jump back to the terminal it came from."
+ },
+ {
+  "id": 15013,
+  "en": "on supported models) to balance response speed for quick edits against deeper multi-step reasoning for complex architecture and debugging tasks. To combine planning on Gemini 4 Carbon or Gemini 4 Argon with fast Gemini 4 Hydrogen execution and use fewer tokens, select"
+ },
+ {
+  "id": 15014,
+  "en": "option to admin-managed model entries ("
+ },
+ {
+  "id": 15015,
+  "en": "or after a socket write error; model requests now retry on a fresh connection and, if retries run out, show the CLI's network error message. Slow model responses also no longer time out after 60 seconds when an organization's admin settings configure a proxy or custom CA certificate."
+ },
+ {
+  "id": 15016,
+  "en": "or from\ncommon install locations, such as Homebrew and python.org installs on macOS\nand the"
+ },
+ {
+  "id": 15017,
+  "en": "or one after another with"
+ },
+ {
+  "id": 15018,
+  "en": "or switching projects, and starts a resumed conversation's idle environment in the background as soon as it opens with"
+ },
+ {
+  "id": 15019,
+  "en": "or to its full path. The interpreter must be\nPython 3.8 or later; if it doesn’t work, the workflow stops with an error that\nnames the variable. On macOS, the Antigravity App doesn’t see environment\nvariables from your shell when you open it from the Dock."
+ },
+ {
+  "id": 15020,
+  "en": "outputs machine-readable findings for CI):"
+ },
+ {
+  "id": 15021,
+  "en": "path) while ignoring warnings on known multi-tool files ("
+ },
+ {
+  "id": 15022,
+  "en": "path). Exits"
+ },
+ {
+  "id": 15023,
+  "en": "plans across the Google Antigravity App and the Antigravity\nCLI."
+ },
+ {
+  "id": 15024,
+  "en": "prompt printed before the command went to the background; the agent is now notified once that output settles instead of waiting silently."
+ },
+ {
+  "id": 15025,
+  "en": "prompt. Choose"
+ },
+ {
+  "id": 15026,
+  "en": "reads\nyour plugin with the same loader Antigravity uses and groups findings by\nseverity:"
+ },
+ {
+  "id": 15027,
+  "en": "reasoning budget ("
+ },
+ {
+  "id": 15028,
+  "en": "reasoning model table"
+ },
+ {
+  "id": 15029,
+  "en": "rendering mode: clicking a tool group, a thought, a prompt's attached images, or multi-line command output now expands or collapses just that item, so you no longer have to use"
+ },
+ {
+  "id": 15030,
+  "en": "repeatedly appending to rule files such as"
+ },
+ {
+  "id": 15031,
+  "en": "rows\n(with their line or entry counts) and each phase’s agents with their status,\nsuch as"
+ },
+ {
+  "id": 15032,
+  "en": "run specialized roles through a milestone plan with review gates"
+ },
+ {
+  "id": 15033,
+  "en": "runs ignoring your organization's Gemini Enterprise admin controls for plugins: when an administrator disables plugins, installing, importing, or enabling one now fails with"
+ },
+ {
+  "id": 15034,
+  "en": "runs it once and returns its result."
+ },
+ {
+  "id": 15035,
+  "en": "runs one turn of a conversation that lasts across calls."
+ },
+ {
+  "id": 15036,
+  "en": "runs that start a swarm pointing you to"
+ },
+ {
+  "id": 15037,
+  "en": "runs, now start in Auto wherever Auto mode is available and in Default elsewhere; to keep the previous behavior, choose Default for"
+ },
+ {
+  "id": 15038,
+  "en": "search in the artifact viewer missing text split across different styles, such as a sentence containing a number or inline code, and leaving the rest of a styled line unstyled after a highlighted match; the current match is also now easier to pick out from the other matches in every color scheme."
+ },
+ {
+  "id": 15039,
+  "en": "segments in a URL path; every way of reading the path is now checked against the rules, and the cleaned-up path is the one sent upstream."
+ },
+ {
+  "id": 15040,
+  "en": "sessions, so editors such as JetBrains AI Chat can show how much of the model's context window the conversation is using; the value is sent when a session starts or is reloaded, after each model call, and after a model or thinking level change."
+ },
+ {
+  "id": 15041,
+  "en": "sessions, which no longer waits for its remote environment to start or resume: the CLI now prepares a new conversation's environment as soon as the session knows its remote project, and again after"
+ },
+ {
+  "id": 15042,
+  "en": "setting is a normal Windows path such as"
+ },
+ {
+  "id": 15043,
+  "en": "setting of"
+ },
+ {
+  "id": 15044,
+  "en": "shell commands hanging forever with no output when the command wrote a lot to stderr, which was easy to hit on Windows with build tools that print progress or warnings to stderr; such commands now finish and show their stdout and stderr lines in the order they were written."
+ },
+ {
+  "id": 15045,
+  "en": "showing a generic icon). Never fails validation."
+ },
+ {
+  "id": 15046,
+  "en": "showing a made-up change at the end of a turn's diff for files larger than 500 KB when an earlier edit changed the file's length; the two versions are now cut off at the same line, so the preview shows only real edits."
+ },
+ {
+  "id": 15047,
+  "en": "shows the same"
+ },
+ {
+  "id": 15048,
+  "en": "side questions failing with"
+ },
+ {
+  "id": 15049,
+  "en": "skill and writes a Python script\nfor your task."
+ },
+ {
+  "id": 15050,
+  "en": "stops the agent's web page reads from going around an enterprise model gateway by disabling URL reading unless a"
+ },
+ {
+  "id": 15051,
+  "en": "subagent's Chrome DevTools tools; these tools now ask for approval or are blocked according to your rules, like other MCP tools."
+ },
+ {
+  "id": 15052,
+  "en": "tab. To learn more, refer to"
+ },
+ {
+  "id": 15053,
+  "en": "takes precedence at runtime and is promoted to the root"
+ },
+ {
+  "id": 15054,
+  "en": "thinking levels."
+ },
+ {
+  "id": 15055,
+  "en": "to allow the stop."
+ },
+ {
+  "id": 15056,
+  "en": "to approve the pending request without leaving the main conversation."
+ },
+ {
+  "id": 15057,
+  "en": "to complete the command name, and\nthen add a space and your task:"
+ },
+ {
+  "id": 15058,
+  "en": "to expand\nor collapse its contents in place."
+ },
+ {
+  "id": 15059,
+  "en": "to expand the step\ninto a tree of collapsible"
+ },
+ {
+  "id": 15060,
+  "en": "to fail on warnings as well."
+ },
+ {
+  "id": 15061,
+  "en": "to have the agent write a short Python script that orchestrates many agents, such as one reviewer per changed file or a test-then-fix pipeline. You approve the script, follow its phases and agents live, and can save the script to run it again later. Available on Google AI Pro and Google AI Ultra plans."
+ },
+ {
+  "id": 15062,
+  "en": "to insert the highlighted"
+ },
+ {
+  "id": 15063,
+  "en": "to jump to it, or press"
+ },
+ {
+  "id": 15064,
+  "en": "to list every model identifier available to your account.\nBecause Orchestrator has a fixed configuration,"
+ },
+ {
+  "id": 15065,
+  "en": "to pre-fill future sign-ins."
+ },
+ {
+  "id": 15066,
+  "en": "to prevent completion and keep the agent running until checks pass, or"
+ },
+ {
+  "id": 15067,
+  "en": "to run it, or choose"
+ },
+ {
+  "id": 15068,
+  "en": "to start the workflow, or"
+ },
+ {
+  "id": 15069,
+  "en": "to stop it."
+ },
+ {
+  "id": 15070,
+  "en": "to switch accounts) in the"
+ },
+ {
+  "id": 15071,
+  "en": "to warn when a plugin hook command uses"
+ },
+ {
+  "id": 15072,
+  "en": "tool that checks it against the schema, and the\nscript receives the parsed value. Use"
+ },
+ {
+  "id": 15073,
+  "en": "tracking for Stop hooks, thought circulation controls for enterprise gateway models, and refined Auto mode sandbox checks alongside fixes for plugin installation, prompt undo cursor placement, and gateway tool calling."
+ },
+ {
+  "id": 15074,
+  "en": "treats warnings as errors;"
+ },
+ {
+  "id": 15075,
+  "en": "until they grew past the rule size limit, after which their endings were silently cut off on every turn. Before updating a rule,"
+ },
+ {
+  "id": 15076,
+  "en": "value still takes precedence."
+ },
+ {
+  "id": 15077,
+  "en": "warnings for shadowed or other-tool files. For CI checks in\na multi-tool repository, use one of the following options:"
+ },
+ {
+  "id": 15078,
+  "en": "when a project spans hours or days—such as a\nrepository-wide migration, system simulation, or formal proof—and needs an\nupfront scoping interview, dedicated project directory, and milestone audit\ngates."
+ },
+ {
+  "id": 15079,
+  "en": "when a project spans hours or days—such as a repository-wide\nmigration, system simulation, or formal proof—and needs an upfront scoping\ninterview, dedicated project directory, and milestone audit gates."
+ },
+ {
+  "id": 15080,
+  "en": "when a task splits into\nmany independent pieces (one review per changed file, one audit per package)\nor into staged steps (write a failing test, then fix the code), and you want\npredictable, scripted control flow instead of a single long conversation."
+ },
+ {
+  "id": 15081,
+  "en": "when set) instead of through Google's fetch service."
+ },
+ {
+  "id": 15082,
+  "en": "when the Marketplace bundle is built."
+ },
+ {
+  "id": 15083,
+  "en": "when the problem is hard rather than broad"
+ },
+ {
+  "id": 15084,
+  "en": "when the task is broad and divides cleanly"
+ },
+ {
+  "id": 15085,
+  "en": "when work splits into independent pieces across separate\nfiles, packages, test suites, or research questions, and you want named\nworkers and a verifier to coordinate immediately on a live message board you\ncan monitor and steer."
+ },
+ {
+  "id": 15086,
+  "en": "when work splits into independent pieces across separate\nfiles, packages, test suites, or research questions, and you want named\nworkers and a verifier to coordinate on a live message board you can monitor\nand steer."
+ },
+ {
+  "id": 15087,
+  "en": "when work splits into independent pieces across separate files, packages, test\nsuites, or research questions, and you want named workers and a verifier to\ncoordinate on a live message board you can monitor and steer."
+ },
+ {
+  "id": 15088,
+  "en": "while Orchestrator is selected reports that\neffort isn’t adjustable for it, for example"
+ },
+ {
+  "id": 15089,
+  "en": "while a turn was still starting and then rewound to remove that message."
+ },
+ {
+  "id": 15090,
+  "en": "while the agent is already working on a continuation an earlier Stop hook requested, so a hook such as \"run the tests before finishing\" can tell it has already asked and avoid looping."
+ },
+ {
+  "id": 15091,
+  "en": "while the side question was still working: they now run until they finish or you press"
+ },
+ {
+  "id": 15092,
+  "en": "while using a model with a fixed\nreasoning budget, such as"
+ },
+ {
+  "id": 15093,
+  "en": "worker reviews diffs and runs tests before sign-off"
+ },
+ {
+  "id": 15094,
+  "en": "workflows to skills migration guide"
+ },
+ {
+  "id": 15095,
+  "en": "works best when a task splits into many independent items,\nstaged phases, or review-and-fix loops. Describe the outcome you want; the agent\nwrites the script."
+ },
+ {
+  "id": 15096,
+  "en": "“Run a workflow that audits each\npackage in parallel.”"
+ }
+]

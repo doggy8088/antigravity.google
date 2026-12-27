@@ -1,0 +1,1170 @@
+[
+ {
+  "id": 1,
+  "en": "or in deeper subdirectories beyond the one-level scan (see"
+ },
+ {
+  "id": 2,
+  "en": "Autocomplete lists every running or finished subagent and disambiguates duplicate handles with"
+ },
+ {
+  "id": 3,
+  "en": ", and so on in spawn order; killed subagents can’t be messaged. Refer to"
+ },
+ {
+  "id": 4,
+  "en": ": See where Antigravity looks for custom agents, discovery manifests ("
+ },
+ {
+  "id": 5,
+  "en": "), and precedence rules."
+ },
+ {
+  "id": 6,
+  "en": "Left sidebar and conversation navigation"
+ },
+ {
+  "id": 7,
+  "en": "for a Day-1 walkthrough, or see"
+ },
+ {
+  "id": 8,
+  "en": "for the full panel comparison."
+ },
+ {
+  "id": 9,
+  "en": "Section titled “Left sidebar and conversation navigation”"
+ },
+ {
+  "id": 10,
+  "en": "Organize active work across projects and move quickly through long conversations:"
+ },
+ {
+  "id": 11,
+  "en": ": Groups conversations by status, supports pinning workspaces and conversations, and includes an inline"
+ },
+ {
+  "id": 12,
+  "en": "section. Open"
+ },
+ {
+  "id": 13,
+  "en": "Customize Sidebar"
+ },
+ {
+  "id": 14,
+  "en": "Auto Pin"
+ },
+ {
+  "id": 15,
+  "en": ", sorting, activity filters, and optional badges such as"
+ },
+ {
+  "id": 16,
+  "en": "Pull Requests"
+ },
+ {
+  "id": 17,
+  "en": ". To reorder a focused sidebar row, press"
+ },
+ {
+  "id": 18,
+  "en": "Conversation navigator"
+ },
+ {
+  "id": 19,
+  "en": ": In multi-turn conversations, a navigator rail displays turn groups with AI-generated chapter titles so you can jump between sections. When you scroll down, click"
+ },
+ {
+  "id": 20,
+  "en": "Scroll to Top"
+ },
+ {
+  "id": 21,
+  "en": "to return to the start of the thread."
+ },
+ {
+  "id": 22,
+  "en": "Conversation-only revert"
+ },
+ {
+  "id": 23,
+  "en": ": When reverting to an earlier turn, choose to revert only the conversation history while keeping your workspace file edits intact."
+ },
+ {
+  "id": 24,
+  "en": "Prompt deep links"
+ },
+ {
+  "id": 25,
+  "en": ": Open the app with a pre-filled prompt using"
+ },
+ {
+  "id": 26,
+  "en": "panel at the top right of each conversation lists the changes, artifacts, subagents, pull requests, and links that the conversation produced, so you can open any of them in one click. Maximize the side panel to work full-width with a floating composer pill at the bottom, or use"
+ },
+ {
+  "id": 27,
+  "en": ") to work in two conversations side by side."
+ },
+ {
+  "id": 28,
+  "en": "drawer,"
+ },
+ {
+  "id": 29,
+  "en": "in the toolbar. Press"
+ },
+ {
+  "id": 30,
+  "en": "(Windows and Linux) to search in the page, and right-click an image to choose"
+ },
+ {
+  "id": 31,
+  "en": "Save Image"
+ },
+ {
+  "id": 32,
+  "en": ". Click the connection security icon in the address bar to check certificate details or delete cookies and site data for that site ("
+ },
+ {
+  "id": 33,
+  "en": "folder in your home directory,"
+ },
+ {
+  "id": 34,
+  "en": "for\ncross-tool Agent Skills. These customizations apply to every project, in both\nthe Antigravity App and the Antigravity CLI."
+ },
+ {
+  "id": 35,
+  "en": "Plugins can also bundle their own skills, rules, custom agents, hooks, and MCP\nservers, which load while the plugin is enabled. For skills, Antigravity also\nscans"
+ },
+ {
+  "id": 36,
+  "en": "globally (with lower priority than"
+ },
+ {
+  "id": 37,
+  "en": "). The Antigravity CLI also loads skills from"
+ },
+ {
+  "id": 38,
+  "en": ", which the\nAntigravity App doesn’t read."
+ },
+ {
+  "id": 39,
+  "en": "or a non-colocated\nJujutsu"
+ },
+ {
+  "id": 40,
+  "en": "directory (including secondary workspaces created with"
+ },
+ {
+  "id": 41,
+  "en": "folder). At each level, it reads"
+ },
+ {
+  "id": 42,
+  "en": "folder. For example, if you start\nthe CLI in"
+ },
+ {
+  "id": 43,
+  "en": ", but not files in deeper folders. For versioned skill\npackages ("
+ },
+ {
+  "id": 44,
+  "en": "is a SemVer\ndirectory name such as"
+ },
+ {
+  "id": 45,
+  "en": "), Antigravity automatically resolves\nthe"
+ },
+ {
+  "id": 46,
+  "en": "channel when defined, or the highest SemVer version otherwise."
+ },
+ {
+  "id": 47,
+  "en": ". Use absolute or"
+ },
+ {
+  "id": 48,
+  "en": "-prefixed paths in"
+ },
+ {
+  "id": 49,
+  "en": "Absolute and home-relative ("
+ },
+ {
+  "id": 50,
+  "en": ") paths"
+ },
+ {
+  "id": 51,
+  "en": "work in both global and workspace\nmanifests ("
+ },
+ {
+  "id": 52,
+  "en": "). Leading"
+ },
+ {
+  "id": 53,
+  "en": "on Windows) expand to your\nhome directory; forms such as"
+ },
+ {
+  "id": 54,
+  "en": "aren’t expanded."
+ },
+ {
+  "id": 55,
+  "en": "folder (for skills only;"
+ },
+ {
+  "id": 56,
+  "en": "wins on name conflicts)."
+ },
+ {
+  "id": 57,
+  "en": "Download or print a one-page"
+ },
+ {
+  "id": 58,
+  "en": "shortcut card. It follows the site’s dark\nor light theme:"
+ },
+ {
+  "id": 59,
+  "en": "Antigravity CLI diff viewer cheat sheet"
+ },
+ {
+  "id": 60,
+  "en": "Navigate changed files, turn history, commit trees, and inline review comments"
+ },
+ {
+  "id": 61,
+  "en": "File list and views"
+ },
+ {
+  "id": 62,
+  "en": "Switch diff views"
+ },
+ {
+  "id": 63,
+  "en": "Navigate files or commits"
+ },
+ {
+  "id": 64,
+  "en": "Previous / next turn"
+ },
+ {
+  "id": 65,
+  "en": "Open file or commit"
+ },
+ {
+  "id": 66,
+  "en": "Search across diffs"
+ },
+ {
+  "id": 67,
+  "en": "Clear search or exit"
+ },
+ {
+  "id": 68,
+  "en": "Send comments and exit"
+ },
+ {
+  "id": 69,
+  "en": "Discard comments and exit"
+ },
+ {
+  "id": 70,
+  "en": "Return to file list (on exit)"
+ },
+ {
+  "id": 71,
+  "en": "Move cursor line by line"
+ },
+ {
+  "id": 72,
+  "en": "Scroll half a page"
+ },
+ {
+  "id": 73,
+  "en": "Scroll full page"
+ },
+ {
+  "id": 74,
+  "en": "Previous / next file"
+ },
+ {
+  "id": 75,
+  "en": "Next / previous change"
+ },
+ {
+  "id": 76,
+  "en": "Search within diff"
+ },
+ {
+  "id": 77,
+  "en": "Changes only / full file"
+ },
+ {
+  "id": 78,
+  "en": "Toggle folded lines"
+ },
+ {
+  "id": 79,
+  "en": "Add or edit line comment"
+ },
+ {
+  "id": 80,
+  "en": "Delete line comment"
+ },
+ {
+  "id": 81,
+  "en": "You can also work faster directly from the"
+ },
+ {
+  "id": 82,
+  "en": "side panel:"
+ },
+ {
+  "id": 83,
+  "en": "Attach files, screenshots, and terminal output"
+ },
+ {
+  "id": 84,
+  "en": ": Drag and drop local or remote files, folders, or screenshots onto the panel (hold"
+ },
+ {
+  "id": 85,
+  "en": "while dragging from the editor or Explorer), right-click a file or editor tab and choose"
+ },
+ {
+  "id": 86,
+  "en": "on Windows and Linux with a terminal selection) to attach clickable terminal context pills."
+ },
+ {
+  "id": 87,
+  "en": "Dictate prompts"
+ },
+ {
+  "id": 88,
+  "en": ": On local desktop sessions with a personal Google Account, click the microphone button in the chat input to dictate prompts by voice."
+ },
+ {
+  "id": 89,
+  "en": "Customize sending and search conversations"
+ },
+ {
+  "id": 90,
+  "en": ": To send messages with"
+ },
+ {
+  "id": 91,
+  "en": "(Windows and Linux) so"
+ },
+ {
+  "id": 92,
+  "en": "inserts a new line, change"
+ },
+ {
+  "id": 93,
+  "en": ". When the panel is focused, press"
+ },
+ {
+  "id": 94,
+  "en": "(Windows and Linux) to search within the conversation."
+ },
+ {
+  "id": 95,
+  "en": "Download support logs"
+ },
+ {
+  "id": 96,
+  "en": "from the Command Palette to save a redacted local"
+ },
+ {
+  "id": 97,
+  "en": "diagnostics archive, including chat interface logs."
+ },
+ {
+  "id": 98,
+  "en": "Define persistent workspace and global rules to enforce coding standards, architectural invariants, and constraints for every agent."
+ },
+ {
+  "id": 99,
+  "en": "don’t require frontmatter."
+ },
+ {
+  "id": 100,
+  "en": "Antigravity keeps\nstandalone"
+ },
+ {
+  "id": 101,
+  "en": "files continuously active\n("
+ },
+ {
+  "id": 102,
+  "en": "). You can optionally add a leading YAML frontmatter block with a"
+ },
+ {
+  "id": 103,
+  "en": "as a fallback) field so Antigravity can display a\nconcise summary and use it as fallback context if the rule is demoted under\nthe 20,000-token rules budget. Missing or malformed frontmatter fails open\nwithout modifying the rule content."
+ },
+ {
+  "id": 104,
+  "en": "Directory entries in"
+ },
+ {
+  "id": 105,
+  "en": "follow the same one-level scan depth as"
+ },
+ {
+  "id": 106,
+  "en": ", so use"
+ },
+ {
+  "id": 107,
+  "en": "to point to nested files. Paths starting\nwith"
+ },
+ {
+  "id": 108,
+  "en": "on Windows) expand to your home directory. You can also\ncreate"
+ },
+ {
+  "id": 109,
+  "en": "to load shared rules across all projects,\nor configure"
+ },
+ {
+  "id": 110,
+  "en": "at the\nrepository root (with a"
+ },
+ {
+  "id": 111,
+  "en": "placeholder) to load per-user rules from a\nshared repository. Refer to"
+ },
+ {
+  "id": 112,
+  "en": "for full details."
+ },
+ {
+  "id": 113,
+  "en": "), and per-user repository folders."
+ },
+ {
+  "id": 114,
+  "en": ": Load the built-in customization guide in chat to create or troubleshoot rules."
+ },
+ {
+  "id": 115,
+  "en": "Learn practical AI fundamentals, set up Antigravity for knowledge work or software engineering, compare workflows across surfaces, extensions, agent patterns, remote modes, and permissions, and apply them in build and Knowledge Work guides."
+ },
+ {
+  "id": 116,
+  "en": "Effective work with AI agents starts with how you frame problems, share the\nright context, and verify outputs. Use"
+ },
+ {
+  "id": 117,
+  "en": "to build practical AI\nfundamentals, choose the right Antigravity setup for writing, research, or\ncoding, and apply both in step-by-step guides you can launch directly in Google\nAntigravity."
+ },
+ {
+  "id": 118,
+  "en": "Writing, research, and everyday knowledge work"
+ },
+ {
+  "id": 119,
+  "en": "Day-1 workspace setup, Google Workspace connections, inline document review, safe team sharing, and a 10 to 15 minute walkthrough with a sample folder."
+ },
+ {
+  "id": 120,
+  "en": "New to AI agents"
+ },
+ {
+  "id": 121,
+  "en": "Side-by-side guides for picking where to work, adding extensions, using multiple agents, working remotely, setting permissions, and setting up Knowledge Work."
+ },
+ {
+  "id": 122,
+  "en": "Learn by building software"
+ },
+ {
+  "id": 123,
+  "en": "Pick the simplest setup for the task in front of you: where to work, how to\nextend Antigravity, when to use multiple agents, how to work remotely, what\ncan run without asking, and how to set up the Knowledge Work workspace."
+ },
+ {
+  "id": 124,
+  "en": "Set up the Knowledge Work layout, connect local folders and Google Workspace, review drafts with inline comments, and share work safely with teammates."
+ },
+ {
+  "id": 125,
+  "en": "Section titled “Knowledge Work guides”"
+ },
+ {
+  "id": 126,
+  "en": "Practice everyday knowledge work workflows with downloadable sample files.\nFollow step-by-step guides built for writing, research, and team review in the\nAntigravity App."
+ },
+ {
+  "id": 127,
+  "en": "Google Antigravity Knowledge Work hands-on guide title card on an Ambient Dark backdrop reading Draft a launch brief from messy files, four source files, one ready-to-share brief."
+ },
+ {
+  "id": 128,
+  "en": "Turn four sample launch files into a polished one-page brief in 10 to 15 minutes, refine it with inline draft comments, and package it for team review."
+ },
+ {
+  "id": 129,
+  "en": "10 to 15 min"
+ },
+ {
+  "id": 130,
+  "en": "Sample folder"
+ },
+ {
+  "id": 131,
+  "en": "Open guide"
+ },
+ {
+  "id": 132,
+  "en": "Review structured agent deliverables including implementation plans, walkthroughs, diffs, diagrams, and screenshots across App and CLI."
+ },
+ {
+  "id": 133,
+  "en": "Plans, diffs, and media"
+ },
+ {
+  "id": 134,
+  "en": ": Inspect interactive plans, review visual code diffs, read PDFs in the built-in viewer, and play back audio, video, and browser recordings (up to 200 MB per streamed file) directly in the side panel."
+ },
+ {
+  "id": 135,
+  "en": ": On rendered Markdown artifacts, open the overflow menu in the artifact header and choose"
+ },
+ {
+  "id": 136,
+  "en": "to save or print a formatted copy."
+ },
+ {
+  "id": 137,
+  "en": ": Open interactive widgets that the agent builds, for example with"
+ },
+ {
+  "id": 138,
+  "en": ", and use them in the side panel. Press"
+ },
+ {
+  "id": 139,
+  "en": "(Windows and Linux) to search inside the view, or select text to choose"
+ },
+ {
+  "id": 140,
+  "en": "Add to Chat"
+ },
+ {
+  "id": 141,
+  "en": "Refresh from disk"
+ },
+ {
+  "id": 142,
+  "en": "in the artifact header to reload the latest contents after external edits."
+ },
+ {
+  "id": 143,
+  "en": "to browse and review artifacts in a keyboard-driven panel:"
+ },
+ {
+  "id": 144,
+  "en": "Heading outline"
+ },
+ {
+  "id": 145,
+  "en": ": While viewing a Markdown artifact, press"
+ },
+ {
+  "id": 146,
+  "en": "to open the heading outline overlay and jump directly to a section."
+ },
+ {
+  "id": 147,
+  "en": "Rich Markdown and diagrams"
+ },
+ {
+  "id": 148,
+  "en": ": The viewer renders Markdown alert callouts, flattens carousel blocks into labeled slides, and displays inline Mermaid diagrams as images in terminals that support the Kitty graphics protocol (such as Kitty and Ghostty)."
+ },
+ {
+  "id": 149,
+  "en": ": Installing as a standalone desktop PWA uses\nthe same shortcuts above. In a regular browser tab, browser-reserved keys switch\nto these alternates:"
+ },
+ {
+  "id": 150,
+  "en": "macOS (browser tab)"
+ },
+ {
+  "id": 151,
+  "en": "Windows and Linux (browser tab)"
+ },
+ {
+  "id": 152,
+  "en": "Browser tab management (new, reopen, or close tab), maximize side panel,\nback/forward navigation, and zoom stay handled by your browser."
+ },
+ {
+  "id": 153,
+  "en": "CLI shortcuts use the same"
+ },
+ {
+  "id": 154,
+  "en": "bindings on macOS, Windows, and\nLinux (macOS terminals reserve"
+ },
+ {
+  "id": 155,
+  "en": "for terminal actions, though"
+ },
+ {
+  "id": 156,
+  "en": "also pastes clipboard images alongside"
+ },
+ {
+  "id": 157,
+  "en": "). On macOS,"
+ },
+ {
+  "id": 158,
+  "en": "key and work out of the box without enabling"
+ },
+ {
+  "id": 159,
+  "en": "Use Option as\nMeta key"
+ },
+ {
+  "id": 160,
+  "en": "in your terminal (set"
+ },
+ {
+  "id": 161,
+  "en": "to restore\ndefault macOS Option symbols)."
+ },
+ {
+  "id": 162,
+  "en": "Background automations (formerly called Scheduled Tasks) run an agent prompt\non a recurring schedule, such as a daily digest, weekly pull request check, or\nnightly test report. In Antigravity App, local automations created in the"
+ },
+ {
+  "id": 163,
+  "en": "tab continue in the same agent conversation across runs by\ndefault ("
+ },
+ {
+  "id": 164,
+  "en": "Same conversation each run"
+ },
+ {
+  "id": 165,
+  "en": ", reusing the automation’s latest\nunarchived conversation), or you can select"
+ },
+ {
+  "id": 166,
+  "en": "New conversation each run"
+ },
+ {
+  "id": 167,
+  "en": "from\nthe conversation dropdown when creating one—or from the"
+ },
+ {
+  "id": 168,
+  "en": "Runs in"
+ },
+ {
+  "id": 169,
+  "en": "dropdown\nwhen editing an existing local automation. Automations created with"
+ },
+ {
+  "id": 170,
+  "en": "start a fresh conversation each run unless you ask to reuse the\nsame conversation, and cloud automations on Antigravity Web always start a\nfresh conversation on each run."
+ },
+ {
+  "id": 171,
+  "en": "Local automations in Antigravity App can continue in the same conversation ("
+ },
+ {
+  "id": 172,
+  "en": ", default in the"
+ },
+ {
+  "id": 173,
+  "en": "tab) or start a fresh one ("
+ },
+ {
+  "id": 174,
+  "en": "); cloud automations on Antigravity Web start a fresh conversation on each run"
+ },
+ {
+  "id": 175,
+  "en": "GitHub pull requests linked in the conversation, with live status pills."
+ },
+ {
+  "id": 176,
+  "en": "Refresh a tab"
+ },
+ {
+  "id": 177,
+  "en": "in the artifact or file header to reload\nits contents from disk."
+ },
+ {
+  "id": 178,
+  "en": "Toggle right-to-left text"
+ },
+ {
+  "id": 179,
+  "en": ": On prose file tabs ("
+ },
+ {
+  "id": 180,
+  "en": "), toggle\nright-to-left (RTL) text direction per tab from the tab header menu."
+ },
+ {
+  "id": 181,
+  "en": "on Windows and Linux. The panel\nslides over the conversation, and a floating composer pill appears at the\nbottom so you can check agent status and send follow-up prompts without\nleaving the maximized view. To return to the side-by-side view, click"
+ },
+ {
+  "id": 182,
+  "en": ", and the agent can read and write workspace and temporary directories without asking. When a command needs to run outside the sandbox, Antigravity automatically evaluates it so safe, reversible commands proceed without prompting while risky or irreversible actions still pause for your approval. For file edits outside your project,"
+ },
+ {
+  "id": 183,
+  "en": "also automatically approves safe edits inside other version-controlled repositories and non-replacing additions on safe, non-hidden, non-system paths, while other outside-workspace writes still prompt for approval."
+ },
+ {
+  "id": 184,
+  "en": "): Choose a preset from the permissions picker. Picking a preset applies to the"
+ },
+ {
+  "id": 185,
+  "en": "(or the next conversation started from the home screen) without changing your global or project default. To return the conversation to your configured default, select the preset marked"
+ },
+ {
+  "id": 186,
+  "en": "), automatically approves safe outside-workspace edits inside other version-controlled repositories and non-replacing additions on safe, non-hidden, non-system paths (while other outside-workspace writes still prompt), runs terminal commands inside the"
+ },
+ {
+  "id": 187,
+  "en": ", reading outside-workspace files, safe edits in other version-controlled repositories, and non-replacing additions on safe, non-hidden, non-system paths are already allowed, while other outside-workspace writes still require this setting or a"
+ },
+ {
+  "id": 188,
+  "en": "finds past conversations, and you can ask the agent\ndirectly to search the code in your workspace."
+ },
+ {
+  "id": 189,
+  "en": "Ask the agent directly in the prompt box to search for symbols, strings, or\npatterns across your workspace."
+ },
+ {
+  "id": 190,
+  "en": "slash command (and its aliases"
+ },
+ {
+  "id": 191,
+  "en": ") was\nremoved in Antigravity CLI"
+ },
+ {
+  "id": 192,
+  "en": ". For older CLI versions, refer to"
+ },
+ {
+  "id": 193,
+  "en": ": Reference\nfor the removed"
+ },
+ {
+  "id": 194,
+  "en": "command in older Antigravity CLI versions."
+ },
+ {
+  "id": 195,
+  "en": "Signing in and checking status from the shell"
+ },
+ {
+  "id": 196,
+  "en": "Section titled “Signing in and checking status from the shell”"
+ },
+ {
+  "id": 197,
+  "en": "You can sign in or verify your authentication status directly from your shell without starting the interactive TUI:"
+ },
+ {
+  "id": 198,
+  "en": "cannot be combined."
+ },
+ {
+  "id": 199,
+  "en": "Terminating your session clears active credentials and local cache directories. To disconnect your account and purge saved authentication profiles from your operating system’s keyring, run"
+ },
+ {
+  "id": 200,
+  "en": "in the CLI prompt box or"
+ },
+ {
+  "id": 201,
+  "en": "from your shell:"
+ },
+ {
+  "id": 202,
+  "en": "The CLI scans"
+ },
+ {
+  "id": 203,
+  "en": "one level deep for"
+ },
+ {
+  "id": 204,
+  "en": "files. To load custom agents from other folders or deeper subdirectories, register them in"
+ },
+ {
+  "id": 205,
+  "en": "Direct subagent messaging"
+ },
+ {
+  "id": 206,
+  "en": ": To steer any running or finished subagent from the main prompt box, start your prompt with"
+ },
+ {
+  "id": 207,
+  "en": "followed by the subagent’s name and your message (for example,"
+ },
+ {
+  "id": 208,
+  "en": "). Refer to"
+ },
+ {
+  "id": 209,
+  "en": "Enable AI credit overages"
+ },
+ {
+  "id": 210,
+  "en": "switch under"
+ },
+ {
+  "id": 211,
+  "en": "in the Antigravity App (or the"
+ },
+ {
+  "id": 212,
+  "en": "in the Antigravity CLI):"
+ },
+ {
+  "id": 213,
+  "en": ": Antigravity uses your AI credits once you’re out of model quota. It always uses your model quota first, and switches back to it once it refreshes."
+ },
+ {
+  "id": 214,
+  "en": ": Antigravity doesn’t use AI credits. Wait until the baseline quota refreshes before using this model further."
+ },
+ {
+  "id": 215,
+  "en": "The /codesearch command (and its aliases /cs and /search) has been removed from Antigravity CLI."
+ },
+ {
+  "id": 216,
+  "en": "Removed from Antigravity CLI"
+ },
+ {
+  "id": 217,
+  "en": "command (and its aliases"
+ },
+ {
+  "id": 218,
+  "en": ") has been removed from Antigravity CLI. It is no longer listed in"
+ },
+ {
+  "id": 219,
+  "en": "autocomplete, and running it prints"
+ },
+ {
+  "id": 220,
+  "en": "Ask the agent directly to search your workspace instead. The sections below remain as reference for older CLI versions."
+ },
+ {
+  "id": 221,
+  "en": "Isolate agent shell commands inside OS-level terminal sandbox boundaries that protect sensitive local files and restrict network access."
+ },
+ {
+  "id": 222,
+  "en": "Agent Plugins 1.0.0 and 1.1.0 specification ("
+ },
+ {
+  "id": 223,
+  "en": "— portable manifests,"
+ },
+ {
+  "id": 224,
+  "en": "overlays, and 1.1.0 portable"
+ },
+ {
+  "id": 225,
+  "en": "redirect allowlist ("
+ },
+ {
+  "id": 226,
+  "en": ", toggle checkboxes with"
+ },
+ {
+  "id": 227,
+  "en": "to preview them live around the prompt, and press"
+ },
+ {
+  "id": 228,
+  "en": "to cancel and clear the preview, or uncheck all items / set"
+ },
+ {
+  "id": 229,
+  "en": "Right side of the bottom prompt divider as a rounded percentage aligned with the model’s auto-compaction ceiling (for example,"
+ },
+ {
+  "id": 230,
+  "en": "), automatically approves safe outside-workspace edits inside other version-controlled repositories and non-replacing additions on safe, non-hidden, non-system paths (while other outside-workspace writes still prompt), runs terminal commands in the sandbox by default, and automatically evaluates commands outside the sandbox so safe, reversible commands run without prompting. Available in"
+ },
+ {
+  "id": 231,
+  "en": "Outside-workspace file access ("
+ },
+ {
+  "id": 232,
+  "en": ": Reading files outside your workspace is allowed without prompting. For outside-workspace writes,"
+ },
+ {
+  "id": 233,
+  "en": "mode also automatically approves safe edits inside other version-controlled repositories and non-replacing additions on safe, non-hidden, non-system paths, while other outside-workspace writes still ask for approval (unless"
+ },
+ {
+  "id": 234,
+  "en": "Cookies and site data"
+ },
+ {
+  "id": 235,
+  "en": "Clear cookies and site data"
+ },
+ {
+  "id": 236,
+  "en": "to remove visited URLs and address-bar\nautocomplete suggestions. (To clear cookies and storage for a specific site,\nclick the security icon in that site’s address bar and select"
+ },
+ {
+  "id": 237,
+  "en": "Cookies and\nsite data"
+ },
+ {
+  "id": 238,
+  "en": "Install Google Antigravity on desktop, web, CLI, IDE extensions, or Python SDK, sign in, create a project, and run your first agent task."
+ },
+ {
+  "id": 239,
+  "en": ". If you choose"
+ },
+ {
+  "id": 240,
+  "en": "for a guided Day-1 walkthrough with Google Workspace and inline document review."
+ },
+ {
+  "id": 241,
+  "en": ". Side panel, full-page, and file viewer views fetch"
+ },
+ {
+  "id": 242,
+  "en": "resources fresh on every open, so HTML edits apply when you close and reopen a view. Inline views reuse a cached copy for about 30 seconds across remounts. After editing local"
+ },
+ {
+  "id": 243,
+  "en": ". For a guided\nDay-1 ramp in the Knowledge Work workspace, see"
+ },
+ {
+  "id": 244,
+  "en": "for the full panel\nbreakdown."
+ },
+ {
+  "id": 245,
+  "en": "Create and enter the folder in your terminal:"
+ },
+ {
+  "id": 246,
+  "en": "Then launch"
+ },
+ {
+  "id": 247,
+  "en": "The agent receives the full path of each file or folder that you mention, so it\nknows exactly which one you mean and reads it when it needs to. You can also\ndrag and drop or attach local files (including"
+ },
+ {
+  "id": 248,
+  "en": "archives) into the message\nbox; inline images have a 20 MB maximum size, while larger local files are\nreferenced by path."
+ },
+ {
+  "id": 249,
+  "en": "You can also rate the call using the thumbs up and thumbs down buttons below the"
+ },
+ {
+  "id": 250,
+  "en": "Tools and task groups"
+ },
+ {
+  "id": 251,
+  "en": "Automations are scheduled sidecars that run an agent prompt on a schedule, either continuing the automation’s latest unarchived conversation or starting a new conversation on each run. The"
+ },
+ {
+  "id": 252,
+  "en": "Observability, evals, and errors - Antigravity SDK"
+ },
+ {
+  "id": 253,
+  "en": "Connect to and drive local Antigravity desktop and CLI sessions from any desktop or mobile browser while preserving your local workspace."
+ },
+ {
+  "id": 254,
+  "en": "Organize multi-folder workspaces, isolated agent settings, Git worktrees, and cloud resources in Antigravity projects across surfaces."
+ },
+ {
+  "id": 255,
+  "en": "Compare Google Antigravity across desktop app, web, CLI, IDE extensions, and Python SDK, with reasoning controls and multi-agent workflows."
+ },
+ {
+  "id": 256,
+  "en": "Choose frontier Gemini and partner reasoning models, adjust thinking levels, configure Orchestrator handoffs, or add a personal Gemini API key."
+ },
+ {
+  "id": 257,
+  "en": "Connect local stdio and remote Streamable HTTP Model Context Protocol (MCP) servers with lazy or eager tool loading, OAuth, and access policies."
+ },
+ {
+  "id": 258,
+  "en": "Set up the Knowledge Work layout, connect local folders and Google Workspace, and review drafts safely."
+ },
+ {
+  "id": 259,
+  "en": "To keep live context window usage as a rounded percentage aligned with the model’s auto-compaction ceiling (for example,"
+ },
+ {
+  "id": 260,
+  "en": "Agent capabilities overview"
+ },
+ {
+  "id": 261,
+  "en": "incident.io"
+ },
+ {
+  "id": 262,
+  "en": "/blog/plugin-ecosystem-momentum/"
+ },
+ {
+  "id": 263,
+  "en": "More in Product"
+ },
+ {
+  "id": 264,
+  "en": "View all"
+ },
+ {
+  "id": 265,
+  "en": "Deep dives"
+ },
+ {
+  "id": 266,
+  "en": "13 min read"
+ },
+ {
+  "id": 267,
+  "en": "/blog/visualizing-with-the-help-of-antigravity/"
+ },
+ {
+  "id": 268,
+  "en": "Related posts"
+ },
+ {
+  "id": 269,
+  "en": "/blog/vcs-and-terminal/"
+ },
+ {
+  "id": 270,
+  "en": "/blog/teamwork-when-ai-becomes-a-research-partner/"
+ },
+ {
+  "id": 271,
+  "en": "/blog/remote-control-for-antigravity/"
+ },
+ {
+  "id": 272,
+  "en": "/blog/plugin-marketplace-in-antigravity/"
+ },
+ {
+  "id": 273,
+  "en": "8 min read"
+ },
+ {
+  "id": 274,
+  "en": "Stories"
+ },
+ {
+  "id": 275,
+  "en": "/blog/mcp-apps-in-antigravity/"
+ },
+ {
+  "id": 276,
+  "en": "/blog/leveling-up-game-development-for-a-good-cause/"
+ },
+ {
+  "id": 277,
+  "en": "/blog/introducing-google-antigravity/"
+ },
+ {
+  "id": 278,
+  "en": "/blog/introducing-google-antigravity-sdk/"
+ },
+ {
+  "id": 279,
+  "en": "/blog/introducing-google-antigravity-cli/"
+ },
+ {
+  "id": 280,
+  "en": "/blog/introducing-custom-agents/"
+ },
+ {
+  "id": 281,
+  "en": "/blog/google-antigravity-for-enterprises/"
+ },
+ {
+  "id": 282,
+  "en": "/blog/google-antigravity-built-an-os/"
+ },
+ {
+  "id": 283,
+  "en": "/blog/custom-agents-in-google-plugins/"
+ },
+ {
+  "id": 284,
+  "en": "/blog/changes-to-antigravity-plans/"
+ },
+ {
+  "id": 285,
+  "en": "/blog/antigravity-voice-mode/"
+ },
+ {
+  "id": 286,
+  "en": "/blog/autonomous-codebase-optimization-with-teamwork/"
+ },
+ {
+  "id": 287,
+  "en": "/blog/antigravity-ide-extensions/"
+ },
+ {
+  "id": 288,
+  "en": "/blog/antigravity-for-knowledge-work/"
+ },
+ {
+  "id": 289,
+  "en": "/blog/antigravity-enterprise/"
+ },
+ {
+  "id": 290,
+  "en": "Google Antigravity — AI Agent Platform for Coding"
+ },
+ {
+  "id": 291,
+  "en": "/blog/nano-banana-pro/"
+ },
+ {
+  "id": 292,
+  "en": "More in Model"
+ }
+]

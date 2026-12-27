@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 1,
+    "zh": "修正代理回覆中外掛程式建議會向您說明"
+  },
+  {
+    "id": 2,
+    "zh": "修正執行中"
+  },
+  {
+    "id": 3,
+    "zh": "修正了在 Remote Control 瀏覽器檢視畫面的側邊面板中分割終端機分頁時，會重新載入終端機並遺失捲動位置與焦點的問題；新增分割窗格時會保留最舊的窗格作為群組的主要窗格與分頁標題，並在同時開啟另一個終端機時移出已結束的終端機分頁。"
+  },
+  {
+    "id": 4,
+    "zh": "修正可透過鍵盤與螢幕閱讀器聚焦的"
+  },
+  {
+    "id": 5,
+    "zh": "修正了 iPhone 上 Remote Control 瀏覽器檢視畫面中的訊息方塊，在對話、主畫面以及子代理分頁等側邊面板抽屜中，會滑到螢幕鍵盤後方或上方留有空白間隙的問題。"
+  },
+  {
+    "id": 6,
+    "zh": "修正狀態列持續顯示紅色"
+  },
+  {
+    "id": 7,
+    "zh": "修正了在回覆代理或子代理問題時輸入自訂答案，會隱藏畫面底部的終端機游標並錯置輸入法組字文字（如韓文、日文或中文）的問題；現在硬體游標會跟隨您的編輯位置。"
+  },
+  {
+    "id": 8,
+    "zh": "修正了在包含大量檔案讀取或指令輸出的長對話中開始語音聽寫時失敗或逾時，以及在 Remote Control 瀏覽器檢視畫面中因音訊片段順序錯亂而在停止錄音時停滯的問題。"
+  },
+  {
+    "id": 9,
+    "zh": "修正了 Remote Control 瀏覽器檢視畫面中的語音聽寫會錄製音訊檔案附件而非將語音轉錄到訊息方塊（並在留言方塊中隱藏麥克風按鈕），或因瀏覽器的內容安全性政策而無法開始麥克風擷取的問題。"
+  },
+  {
+    "id": 10,
+    "zh": "修正代理回覆中過寬的 Markdown 表格會截斷欄標題"
+  },
+  {
+    "id": 11,
+    "zh": "Flutter Agentic Tools"
+  },
+  {
+    "id": 12,
+    "zh": "Flutter 與 Dart 技能、規則、自訂無障礙代理，以及用於檢查與驅動執行中 Dart 或 Flutter 應用程式的 Dart MCP 伺服器。"
+  },
+  {
+    "id": 13,
+    "zh": "專注的錯誤修正、單一模組編輯與快速原型。"
+  },
+  {
+    "id": 14,
+    "zh": "在 LinkedIn 上追蹤 James"
+  },
+  {
+    "id": 15,
+    "zh": "在 Swarm 看板上追蹤平行代理。"
+  },
+  {
+    "id": 16,
+    "zh": "如需進入點結構描述、自訂檔案檢視器 API、主機限制與上游通訊協定參考資料，請參閱"
+  },
+  {
+    "id": 17,
+    "zh": "如需 Gemini 模型確切的權杖計數行為，請參閱"
+  },
+  {
+    "id": 18,
+    "zh": "對於前端、Canvas 或 3D 應用程式，通過\n單元測試並不能證明頁面能乾淨地算繪。請執行即時瀏覽器檢查並\n檢視螢幕截圖。"
+  },
+  {
+    "id": 19,
+    "zh": "如需本機桌面與 CLI MCP OAuth 設定（包括用戶端 ID 中繼資料\n文件、動態用戶端註冊，以及"
+  },
+  {
+    "id": 20,
+    "zh": "如需超出程式碼代理範圍的模型層級指引，請參閱"
+  },
+  {
+    "id": 21,
+    "zh": "基礎"
+  },
+  {
+    "id": 22,
+    "zh": "四個習慣可在代理寫出錯誤的差異之前消除歧義："
+  },
+  {
+    "id": 23,
+    "zh": "有效提示詞的四個部分"
+  },
+  {
+    "id": 24,
+    "zh": "起始提示詞內建四道可重複使用的防護措施，可避免常見的 3D\n網頁陷阱："
+  },
+  {
+    "id": 25,
+    "zh": "側邊欄中的完整頁面"
+  },
+  {
+    "id": 26,
+    "zh": "Gemini API 文件"
+  },
+  {
+    "id": 27,
+    "zh": "Build with Google 中的 Gemini API 指南"
+  },
+  {
+    "id": 28,
+    "zh": "使用 Meshy 透過文字或圖片產生 3D 模型，再為其加上材質，並下載可直接用於遊戲的 GLB、FBX、OBJ 與 USDZ 檔案（使用您的 Meshy 點數）。"
+  },
+  {
+    "id": 29,
+    "zh": "為互動式地圖、地點搜尋、路徑最佳化、熱圖，以及空氣品質、太陽能或天氣洞察產生可直接用於正式環境的程式碼。"
+  },
+  {
+    "id": 30,
+    "zh": "Build with Google 中的基因體學指南"
+  },
+  {
+    "id": 31,
+    "zh": "為您的 AI 代理提供 600,000 多個真實應用程式畫面，以及使用這些畫面的技能。"
+  },
+  {
+    "id": 32,
+    "zh": "為您的代理提供真正的瀏覽器：可在任何網站上瀏覽、點按、輸入、擷取螢幕畫面與擷取資料，適用於本機或 Browserbase 雲端瀏覽器。"
+  },
+  {
+    "id": 33,
+    "zh": "為每個工作者提供只聚焦於自身檔案的全新脈絡。"
+  },
+  {
+    "id": 34,
+    "zh": "Glider-explorer 搭配"
+  },
+  {
+    "id": 35,
+    "zh": "全域與工作區設定"
+  },
+  {
+    "id": 36,
+    "zh": "全域規則（"
+  },
+  {
+    "id": 37,
+    "zh": "前往影片：第 1 集：觀看 Henry Cavill 在他的 Googlebook 上打造電玩遊戲"
+  },
+  {
+    "id": 38,
+    "zh": "前往影片：第 2 集：觀看 Henry Cavill 在他的 Googlebook 上打造電玩遊戲"
+  },
+  {
+    "id": 39,
+    "zh": "前往影片：遊玩《Mustache Protocol》，Henry Cavill 在 Googlebook 上打造的電玩遊戲"
+  },
+  {
+    "id": 40,
+    "zh": "金色夕陽"
+  },
+  {
+    "id": 41,
+    "zh": "好的提示詞就是清晰的技術寫作。請先說明目標、限制條件與\n完成定義。模型接著會將推理預算用於解決真正的問題，而非猜測您的意思。"
+  },
+  {
+    "id": 42,
+    "zh": "Build with Google 中的 Google Antigravity SDK 指南"
+  },
+  {
+    "id": 43,
+    "zh": "Google Chrome"
+  },
+  {
+    "id": 44,
+    "zh": "Google Cloud Agent Skills"
+  },
+  {
+    "id": 45,
+    "zh": "Build with Google 中的 Google Cloud Developer 指南"
+  },
+  {
+    "id": 46,
+    "zh": "針對程式碼代理的 Google Cloud 指引：首個專案上線、驗證與憑證選擇，以及 gcloud CLI 指令的安全關鍵驗證。"
+  },
+  {
+    "id": 47,
+    "zh": "Google Cloud 上線、IAM/ADC 驗證與 gcloud CLI 安全技能，隨附於 Google Developer Knowledge MCP 伺服器。"
+  },
+  {
+    "id": 48,
+    "zh": "Google Developer Knowledge MCP 伺服器與檢索技能，以 Google 官方開發人員文件為依據。"
+  },
+  {
+    "id": 49,
+    "zh": "Build with Google 中的 Google Developer Knowledge 指南"
+  },
+  {
+    "id": 50,
+    "zh": "Google Developer Knowledge 外掛程式"
+  },
+  {
+    "id": 51,
+    "zh": "Google Health Developer"
+  },
+  {
+    "id": 52,
+    "zh": "Google Health Developer MCP"
+  },
+  {
+    "id": 53,
+    "zh": "Google Health Developer MCP 伺服器，可依據查詢端點、OAuth 範圍、資料類型與 Webhook 訂閱。"
+  },
+  {
+    "id": 54,
+    "zh": "Build with Google 中的 Google Health Developer 指南"
+  },
+  {
+    "id": 55,
+    "zh": "Google Home Developer"
+  },
+  {
+    "id": 56,
+    "zh": "Google Home Developer MCP"
+  },
+  {
+    "id": 57,
+    "zh": "Google Home Developer MCP 伺服器，涵蓋 Google Home API、Matter 裝置啟用、Thread 網路與智慧家庭特徵。"
+  },
+  {
+    "id": 58,
+    "zh": "Build with Google 中的 Google Home Developer 指南"
+  },
+  {
+    "id": 59,
+    "zh": "Build with Google 中的 Google Maps Platform 指南"
+  },
+  {
+    "id": 60,
+    "zh": "Google Workspace 外掛程式"
+  },
+  {
+    "id": 61,
+    "zh": "Google 外掛程式"
+  },
+  {
+    "id": 62,
+    "zh": "Google 外掛程式（短連結）"
+  },
+  {
+    "id": 63,
+    "zh": "Google 外掛程式詳細資訊頁面"
+  },
+  {
+    "id": 64,
+    "zh": "Google 的 Three-Live 專案"
+  },
+  {
+    "id": 65,
+    "zh": "Grafana Cloud 外部文件"
+  },
+  {
+    "id": 66,
+    "zh": "Granola 外部文件"
+  },
+  {
+    "id": 67,
+    "zh": "以套件資訊清單或以下內容為提示詞提供依據"
+  },
+  {
+    "id": 68,
+    "zh": "以第一手資料為代理提供依據。"
+  },
+  {
+    "id": 69,
+    "zh": "依介面區分的防護措施"
+  },
+  {
+    "id": 70,
+    "zh": "保護您電腦的防護措施"
+  },
+  {
+    "id": 71,
+    "zh": "引導式金鑰設定："
+  },
+  {
+    "id": 72,
+    "zh": "指南"
+  },
+  {
+    "id": 73,
+    "zh": "困難的錯誤、競爭條件與複雜演算法。"
+  },
+  {
+    "id": 74,
+    "zh": "善用外部文件"
+  },
+  {
+    "id": 75,
+    "zh": "以下是單一帳單日期錯誤如何經歷這五個步驟："
+  },
+  {
+    "id": 76,
+    "zh": "更高的延遲與配額用量"
+  },
+  {
+    "id": 77,
+    "zh": "代管"
+  },
+  {
+    "id": 78,
+    "zh": "AI 代理如何運作"
+  },
+  {
+    "id": 79,
+    "zh": "AI 代理如何運作  學習"
+  },
+  {
+    "id": 80,
+    "zh": "AI 代理如何運作 | Google Antigravity 文件"
+  },
+  {
+    "id": 81,
+    "zh": "管理方式"
+  },
+  {
+    "id": 82,
+    "zh": "如何證明工作已完成。"
+  },
+  {
+    "id": 83,
+    "zh": "如果連結指定的外掛程式 ID 在目錄中找不到，Antigravity 應用程式\n會開啟"
+  },
+  {
+    "id": 84,
+    "zh": "如果您是遊戲開發新手，或您的宏大構想尚未完全成形，一個很好的入門方式是讓 Antigravity 訪談您。請試用以下提示詞："
+  },
+  {
+    "id": 85,
+    "zh": "如果 Mustache Protocol 激發了您的靈感，請試試 Antigravity 遊戲開發，然後在社群媒體上分享您的遊戲連結、影片或螢幕截圖，並加上主題標籤 #AgyGameDev，讓我們找到它。祝您玩得愉快，我們迫不及待想看看您的作品！"
+  },
+  {
+    "id": 86,
+    "zh": "如果您的遠端外掛程式使用 OAuth，請在 OAuth 供應商中將以下重新導向\nURI 加入允許清單，讓瀏覽器登入重新導向能順利完成："
+  },
+  {
+    "id": 87,
+    "zh": "實作 Matter 裝置啟用、雲端對雲端 SYNC/EXECUTE 意圖，以及 OpenThread 邊界路由器設定，並附上依據參考資料。"
+  },
+  {
+    "id": 88,
+    "zh": "根據目前的 API 規格實作健康與保健整合功能，包括睡眠階段、心率指標、OAuth 授權與 Webhook 更新。"
+  },
+  {
+    "id": 89,
+    "zh": "實作生命週期掛鉤、多代理委派、結構化輸出、多模態輸入與權杖用量可觀測性。"
+  },
+  {
+    "id": 90,
+    "zh": "改善代理運作期間的經過時間計時器：提示詞上方的狀態列現在會計時思考（"
+  },
+  {
+    "id": 91,
+    "zh": "改善展開的工具群組："
+  },
+  {
+    "id": 92,
+    "zh": "改善持續一分鐘或更久的對話輪次期間的模型配額追蹤功能，方法是在代理串流時定期重新整理您的配額，因此"
+  },
+  {
+    "id": 93,
+    "zh": "改善 Remote Control 瀏覽器檢視畫面中，在工作區外建立或編輯檔案的權限提示：「一律允許」選項現在會建議存放該檔案的存放區或專案資料夾（若無，則為父資料夾），而非僅限該單一檔案；而敏感檔案（例如"
+  },
+  {
+    "id": 94,
+    "zh": "改善 Remote Control 瀏覽器檢視畫面中的權限提示：在「一律允許」選項標籤中以粗體顯示目標資料夾路徑、指令模式或網域，並在您編輯目標時即時更新，讓規則授予的範圍一目了然。"
+  },
+  {
+    "id": 95,
+    "zh": "改善以下位置的文字對比："
+  },
+  {
+    "id": 96,
+    "zh": "改善 Remote Control 瀏覽器檢視畫面主畫面與新對話窗格中的專案挑選器：現在會顯示依最近使用順序排序的平面可捲動專案清單，而非三個項目"
+  },
+  {
+    "id": 97,
+    "zh": "改善 Remote Control 瀏覽器檢視畫面中的待處理訊息卡片（適用於代理的主要輪次已完成，但背景工作仍在占用佇列的情況）：改為"
+  },
+  {
+    "id": 98,
+    "zh": "改善 Remote Control 瀏覽器檢視畫面中連續啟動多個子代理的對話輪次：連續的子代理啟動現在會收合為單一"
+  },
+  {
+    "id": 99,
+    "zh": "2017 年，好萊塢特效以數位方式抹除了 Henry Cavill 的鬍子，寫下流行文化歷史。"
+  },
+  {
+    "id": 100,
+    "zh": "2017 年，好萊塢特效以數位方式抹除了 Henry Cavill 的鬍子，寫下流行文化歷史。"
+  },
+  {
+    "id": 101,
+    "zh": "在英文散文中，1 個權杖約等於 4 個字元或四分之三個單字。"
+  },
+  {
+    "id": 102,
+    "zh": "在原始碼中，縮排、括號與標點符號通常會被視為個別的\n權杖。一個 100 行的 TypeScript 檔案通常會使用 400 到 800 個權杖。"
+  },
+  {
+    "id": 103,
+    "zh": "在 Antigravity 應用程式內建瀏覽器（"
+  },
+  {
+    "id": 104,
+    "zh": "包含"
+  },
+  {
+    "id": 105,
+    "zh": "請附上簡短的 JSON 結構描述、\n日誌行或版面配置片段，而非以散文描述格式。"
+  },
+  {
+    "id": 106,
+    "zh": "獨立審查"
+  },
+  {
+    "id": 107,
+    "zh": "初始化服務、管理 Authentication 使用者、部署並稽核 Firebase 安全規則，以及直接處理 Cloud Firestore 資料。"
+  },
+  {
+    "id": 108,
+    "zh": "內嵌 SVG favicon（"
+  },
+  {
+    "id": 109,
+    "zh": "檢查 Looker 模型與探索、查詢受管控的指標、建立資訊主頁，並稽核執行個體健康狀態，全程無須離開工作區。"
+  },
+  {
+    "id": 110,
+    "zh": "檢查權杖用量"
+  },
+  {
+    "id": 111,
+    "zh": "直接檢查視覺輸出。"
+  },
+  {
+    "id": 112,
+    "zh": "從市集目錄或本機目錄安裝"
+  },
+  {
+    "id": 113,
+    "zh": "從市集安裝"
+  },
+  {
+    "id": 114,
+    "zh": "安裝 Antigravity 應用程式、CLI 或 IDE 擴充功能，並執行您的第一個任務。"
+  },
+  {
+    "id": 115,
+    "zh": "您無須逐一搜尋個別工具，可以直接在 Antigravity 應用程式中開啟下方的任何外掛程式，或從終端機以一個指令安裝。"
+  },
+  {
+    "id": 116,
+    "zh": "適用於 Google Maps Platform API 的整合技能與工具"
+  },
+  {
+    "id": 117,
+    "zh": "互動式差異檢視器"
+  },
+  {
+    "id": 118,
+    "zh": "Intercom 外部文件"
+  },
+  {
+    "id": 119,
+    "zh": "Vertex AI 提示詞設計入門"
+  },
+  {
+    "id": 120,
+    "zh": "從 IDE 調查雲端風險：查詢 Orca 警示、資產、攻擊路徑、CVE 與合規狀態，並使用 Orca 進行發現項目分類"
+  },
+  {
+    "id": 121,
+    "zh": "使用 VirusTotal 威脅情報、分析與提交復原功能，調查檔案、網址、網域與 IP 位址。"
+  },
+  {
+    "id": 122,
+    "zh": "調查事件，查看由誰"
+  },
+  {
+    "id": 123,
+    "zh": "使用真實的 Dynatrace 資料調查正式環境問題：問題與根本原因、日誌、指標、追蹤記錄與弱點，透過技能與 MCP 伺服器進行。"
+  },
+  {
+    "id": 124,
+    "zh": "它會檢查該工具呼叫的編譯器診斷、測試\n斷言、主控台輸出或螢幕截圖。"
+  },
+  {
+    "id": 125,
+    "zh": "它會決定要變更哪些檔案，或接下來要執行哪個\n診斷指令。"
+  },
+  {
+    "id": 126,
+    "zh": "它會編輯檔案、執行測試指令、查詢\nMCP 伺服器，或在瀏覽器中開啟頁面。"
+  },
+  {
+    "id": 127,
+    "zh": "它會修正所有失敗並重複執行，直到\n驗證通過，然後摘要差異供您審查。"
+  },
+  {
+    "id": 128,
+    "zh": "它會讀取相關檔案、搜尋符號，\n並檢查工作區規則與提示詞限制。"
+  },
+  {
+    "id": 129,
+    "zh": "反覆運算並完成"
+  },
+  {
+    "id": 130,
+    "zh": "James O"
+  },
+  {
+    "id": 131,
+    "zh": "James O'Reilly"
+  },
+  {
+    "id": 132,
+    "zh": "Josh Souphanthong"
+  },
+  {
+    "id": 133,
+    "zh": "Keenable SELECT 外部文件"
+  },
+  {
+    "id": 134,
+    "zh": "Keenable 外部文件"
+  },
+  {
+    "id": 135,
+    "zh": "結合快速單元測試、即時瀏覽器檢查、權限預設值、終端機沙箱、掛鉤與差異審查，讓 AI 產生的程式碼保持準確與安全。"
+  },
+  {
+    "id": 136,
+    "zh": "在 Antigravity 中讓長時間工作階段保持敏銳"
+  },
+  {
+    "id": 137,
+    "zh": "將純邏輯與 UI 程式碼分開，以便"
+  },
+  {
+    "id": 138,
+    "zh": "讓測試保持誠實。"
+  },
+  {
+    "id": 139,
+    "zh": "保持驗證客觀"
+  },
+  {
+    "id": 140,
+    "zh": "讓您的程式碼代理掌握最新的網頁平台功能與 Chrome 最佳做法。"
+  },
+  {
+    "id": 141,
+    "zh": "Kling AI 外部文件"
+  },
+  {
+    "id": 142,
+    "zh": "分層撰寫指示"
+  },
+  {
+    "id": 143,
+    "zh": "Leapwork Play 外部文件"
+  },
+  {
+    "id": 144,
+    "zh": "邊做邊學"
+  },
+  {
+    "id": 145,
+    "zh": "了解協調者、具名工作者與驗證者如何在共用看板上協同合作。"
+  },
+  {
+    "id": 146,
+    "zh": "了解如何建立持久的代理習慣、設定選項，以及自訂視覺版面配置："
+  },
+  {
+    "id": 147,
+    "zh": "了解如何結合測試、即時瀏覽器檢查、掛鉤與沙箱，讓代理編輯保持安全。"
+  },
+  {
+    "id": 148,
+    "zh": "了解權杖與脈絡視窗的運作方式、為何聚焦的脈絡優於傾倒整個存放區，以及如何讓長時間代理工作階段保持敏銳。"
+  },
+  {
+    "id": 149,
+    "zh": "學習總覽"
+  },
+  {
+    "id": 150,
+    "zh": "學習總覽  學習"
+  },
+  {
+    "id": 151,
+    "zh": "學習總覽 | Google Antigravity 文件"
+  },
+  {
+    "id": 152,
+    "zh": "學習實用的 AI 工程基礎知識（提示詞、脈絡視窗、代理與驗證），並在附有可執行提示詞的實作建置指南中加以應用。"
+  },
+  {
+    "id": 153,
+    "zh": "搭配 Antigravity 學習"
+  },
+  {
+    "id": 154,
+    "zh": "讓 Antigravity 開啟執行中的網頁應用程式、檢查主控台日誌並擷取螢幕截圖。"
+  },
+  {
+    "id": 155,
+    "zh": "讓代理依需求搜尋並讀取檔案，而非貼上整個資料夾。"
+  },
+  {
+    "id": 156,
+    "zh": "為公益提升遊戲開發水準"
+  },
+  {
+    "id": 157,
+    "zh": "為公益提升遊戲開發水準 - 部落格"
+  },
+  {
+    "id": 158,
+    "zh": "為公益提升遊戲開發水準 | Google Antigravity 部落格"
+  },
+  {
+    "id": 159,
+    "zh": "Levels.fyi 外部文件"
+  },
+  {
+    "id": 160,
+    "zh": "可能的缺口"
+  },
+  {
+    "id": 161,
+    "zh": "Linear 外部文件"
+  },
+  {
+    "id": 162,
+    "zh": "Live API"
+  },
+  {
+    "id": 163,
+    "zh": "即時瀏覽器檢查"
+  },
+  {
+    "id": 164,
+    "zh": "即時步驟檢查清單，"
+  },
+  {
+    "id": 165,
+    "zh": "即時思考串流、Swarm 看板總覽、遠端計畫模式與 Orchestrator 模型控制項"
+  },
+  {
+    "id": 166,
+    "zh": "即時工具整合："
+  },
+  {
+    "id": 167,
+    "zh": "本機工具"
+  },
+  {
+    "id": 168,
+    "zh": "豐富位置資訊的功能："
+  },
+  {
+    "id": 169,
+    "zh": "邏輯退化，以及損壞的數學運算或資料轉換。"
+  },
+  {
+    "id": 170,
+    "zh": "探索後或達成里程碑後的長對話串"
+  },
+  {
+    "id": 171,
+    "zh": "LookML："
+  },
+  {
+    "id": 172,
+    "zh": "Looker 文件"
+  },
+  {
+    "id": 173,
+    "zh": "Build with Google 中的 Looker 指南"
+  },
+  {
+    "id": 174,
+    "zh": "想建立自訂外掛程式嗎？Antigravity 內建"
+  },
+  {
+    "id": 175,
+    "zh": "MCP Apps 文件"
+  },
+  {
+    "id": 176,
+    "zh": "MCP Apps 擴充功能（SEP-1865）"
+  },
+  {
+    "id": 177,
+    "zh": "MCP Apps 為來自 MCP 伺服器的工具結果提供一致的呈現方式，讓使用者能準確了解外掛程式的功能。標準 MCP 工具呼叫只會傳回 JSON 或 Markdown 摘要，迫使代理設法傳達這些資訊。有了 MCP App，使用者就能根據工具呼叫傳回的資料，看到以標準、可重複的 UI 呈現的資訊。無論工具顯示的是檔案檢視器、狀態更新或其他結構化輸出，這些資訊都會以使用者更容易理解的一致 UI 呈現。"
+  },
+  {
+    "id": 178,
+    "zh": "MCP 或外掛程式"
+  },
+  {
+    "id": 179,
+    "zh": "ML、dbt 轉換、Apache Spark、Dataflow、Spanner、AlloyDB、Cloud SQL、Bigtable 與工作流程編排。"
+  },
+  {
+    "id": 180,
+    "zh": "主要代理委派限定範圍的任務（"
+  },
+  {
+    "id": 181,
+    "zh": "讓您的程式碼代理成為更出色的工程師"
+  },
+  {
+    "id": 182,
+    "zh": "透過代理管理 Any.do 個人任務、工作區看板與區段、子任務、提醒事項，以及已連結的行事曆活動。"
+  },
+  {
+    "id": 183,
+    "zh": "在 Antigravity 中管理您的 Bigin CRM：檢視銷售管道、尋找聯絡人與交易、記錄通話、規劃後續追蹤，以及向客戶傳送電子郵件。"
+  },
+  {
+    "id": 184,
+    "zh": "受管 Looker MCP 伺服器設定，以及 Looker 分析與 LookML 撰寫技能。"
+  },
+  {
+    "id": 185,
+    "zh": "Maps Agent Skills Repo"
+  },
+  {
+    "id": 186,
+    "zh": "市集瀏覽分頁"
+  },
+  {
+    "id": 187,
+    "zh": "市集目錄"
+  },
+  {
+    "id": 188,
+    "zh": "市集首頁"
+  },
+  {
+    "id": 189,
+    "zh": "市集連結，讓您登入後一鍵開啟\n目錄或特定外掛程式的詳細資訊頁面："
+  },
+  {
+    "id": 190,
+    "zh": "市集技能詳細資訊頁面"
+  },
+  {
+    "id": 191,
+    "zh": "提及與引用"
+  },
+  {
+    "id": 192,
+    "zh": "提及路徑"
+  },
+  {
+    "id": 193,
+    "zh": "Meshy 外部文件"
+  },
+  {
+    "id": 194,
+    "zh": "Midpage Legal Research 外部文件"
+  },
+  {
+    "id": 195,
+    "zh": "遺漏的邊界案例、弱化的斷言，以及未要求的編輯。"
+  },
+  {
+    "id": 196,
+    "zh": "缺少第一手資料依據"
+  },
+  {
+    "id": 197,
+    "zh": "缺少範圍或否定限制"
+  },
+  {
+    "id": 198,
+    "zh": "缺少驗證步驟"
+  },
+  {
+    "id": 199,
+    "zh": "Mobbin 外部文件"
+  },
+  {
+    "id": 200,
+    "zh": "模擬會隱藏真實的上游簽名。"
+  },
+  {
+    "id": 201,
+    "zh": "模型在處理文字與程式碼之前，會先將其拆分為子詞單位："
+  },
+  {
+    "id": 202,
+    "zh": "Modern Web Guidance 文件"
+  },
+  {
+    "id": 203,
+    "zh": "Build with Google 中的 Modern Web Guidance 指南"
+  },
+  {
+    "id": 204,
+    "zh": "大多數日常任務在單一對話中就能順利完成。當工作異常困難、可清楚拆分到不同檔案，或\n需要獨立審查時，再使用專門的編排器："
+  },
+  {
+    "id": 205,
+    "zh": "從概念邁向可運作的軟體。每份指南都會使用 Google Antigravity 中可執行的提示詞，從空白資料夾開始建立完整專案。"
+  },
+  {
+    "id": 206,
+    "zh": "移至"
+  },
+  {
+    "id": 207,
+    "zh": "Movember"
+  },
+  {
+    "id": 208,
+    "zh": "多代理"
+  },
+  {
+    "id": 209,
+    "zh": "多代理管線，工作者會實作、挑戰、修正並重新驗證解決方案。"
+  },
+  {
+    "id": 210,
+    "zh": "多里程碑遷移、模擬與多日專案。"
+  },
+  {
+    "id": 211,
+    "zh": "跨多個檔案的多模組任務"
+  },
+  {
+    "id": 212,
+    "zh": "多平台"
+  },
+  {
+    "id": 213,
+    "zh": "Mustache Protocol"
+  },
+  {
+    "id": 214,
+    "zh": "指明確切的目標檔案，並列出哪些檔案不要動。"
+  },
+  {
+    "id": 215,
+    "zh": "Nehal Gajraj"
+  },
+  {
+    "id": 216,
+    "zh": "鄰近的套件、公用程式與文件。"
+  },
+  {
+    "id": 217,
+    "zh": "Neo4j 外部文件"
+  },
+  {
+    "id": 218,
+    "zh": "Netlify 外部文件"
+  },
+  {
+    "id": 219,
+    "zh": "程式碼代理新手入門"
+  },
+  {
+    "id": 220,
+    "zh": "學習單元下一篇"
+  },
+  {
+    "id": 221,
+    "zh": "下一部影片"
+  },
+  {
+    "id": 222,
+    "zh": "九年後，Henry 與 Googlebook 合作，運用 Antigravity 打造出一款帶著戲謔意味的反擊之作，以手臂裝填為動力（#iykyk）。這款遊戲，"
+  },
+  {
+    "id": 223,
+    "zh": "沒有符合篩選條件的 Google 外掛程式。請清除搜尋內容或選取"
+  },
+  {
+    "id": 224,
+    "zh": "沒有符合目前篩選條件的外掛程式。請清除搜尋內容或切回所有分類。"
+  },
+  {
+    "id": 225,
+    "zh": "針對高程、島嶼與水晶的 Node 單元測試，以及本機伺服器與"
+  },
+  {
+    "id": 226,
+    "zh": "無。不需要 Blender、Unity 或外部材質包。"
+  },
+  {
+    "id": 227,
+    "zh": "Notebook、Streamlit 資訊主頁與語意建模指南。"
+  },
+  {
+    "id": 228,
+    "zh": "Notion 外部文件"
+  },
+  {
+    "id": 229,
+    "zh": "2026年11月24日"
+  },
+  {
+    "id": 230,
+    "zh": "2026年11月21日"
+  },
+  {
+    "id": 231,
+    "zh": "2026年11月24日"
+  },
+  {
+    "id": 232,
+    "zh": "2026年11月25日"
+  },
+  {
+    "id": 233,
+    "zh": "MCP 指南中的 OAuth"
+  },
+  {
+    "id": 234,
+    "zh": "MongoDB Atlas 官方 Antigravity 外掛程式（代管 MCP 伺服器 + 技能）。"
+  },
+  {
+    "id": 235,
+    "zh": "官方 Dart 與 Flutter 外掛程式，可使用單一程式碼基底為行動裝置、網頁、桌面與嵌入式裝置建立原生編譯的應用程式。"
+  },
+  {
+    "id": 236,
+    "zh": "官方 Gemini API 代理技能，涵蓋目前的模型 ID、Interactions API、Live API 多模態串流與結構化工具呼叫。"
+  },
+  {
+    "id": 237,
+    "zh": "官方 Supabase Antigravity 外掛程式，提供 Supabase 技能與 MCP 存取功能，適用於專案管理、資料庫工作、驗證、儲存空間與 Postgres 最佳做法。"
+  },
+  {
+    "id": 238,
+    "zh": "官方 Trello 外掛程式，包含 Trello MCP 伺服器與適用於看板、清單、卡片、檢查清單、Inbox 與 Planner 的技能。"
+  },
+  {
+    "id": 239,
+    "zh": "官方 Dart 與 Flutter 外掛程式，可安裝 Flutter/Dart Skills、Rules、自訂代理與 Dart MCP 伺服器，用於建立原生編譯、視覺效果出色的應用程式，適用於行動裝置、網頁、桌…"
+  },
+  {
+    "id": 240,
+    "zh": "群島開始運作後，將下方的任何提示詞複製並貼到開啟的"
+  },
+  {
+    "id": 241,
+    "zh": "外掛程式發佈到 Antigravity 市集後，您可以嵌入"
+  },
+  {
+    "id": 242,
+    "zh": "單一對話會依序讀取、編輯與驗證。"
+  },
+  {
+    "id": 243,
+    "zh": "在 Antigravity 應用程式中開啟 Adspirer Marketing Analytics"
+  },
+  {
+    "id": 244,
+    "zh": "在 Antigravity 中開啟 Adspirer Marketing Analytics 外掛程式"
+  },
+  {
+    "id": 245,
+    "zh": "在 Antigravity 中開啟 Android CLI"
+  },
+  {
+    "id": 246,
+    "zh": "在 Antigravity 應用程式中開啟 Android CLI"
+  },
+  {
+    "id": 247,
+    "zh": "在 Antigravity 中開啟 Android CLI 外掛程式"
+  },
+  {
+    "id": 248,
+    "zh": "在 Antigravity 應用程式中開啟 Any.do"
+  },
+  {
+    "id": 249,
+    "zh": "在 Antigravity 中開啟 Any.do 外掛程式"
+  },
+  {
+    "id": 250,
+    "zh": "在 Antigravity 應用程式中開啟 Arize AX"
+  },
+  {
+    "id": 251,
+    "zh": "在 Antigravity 中開啟 Arize AX 外掛程式"
+  },
+  {
+    "id": 252,
+    "zh": "在 Antigravity 應用程式中開啟 Atlassian Teamwork Graph CLI"
+  },
+  {
+    "id": 253,
+    "zh": "在 Antigravity 中開啟 Atlassian Teamwork Graph CLI 外掛程式"
+  },
+  {
+    "id": 254,
+    "zh": "在 Antigravity 應用程式中開啟 Auth0"
+  },
+  {
+    "id": 255,
+    "zh": "在 Antigravity 中開啟 Auth0 外掛程式"
+  },
+  {
+    "id": 256,
+    "zh": "在 Antigravity 應用程式中開啟 Base44"
+  },
+  {
+    "id": 257,
+    "zh": "在 Antigravity 中開啟 Base44 外掛程式"
+  },
+  {
+    "id": 258,
+    "zh": "在 Antigravity 應用程式中開啟 Better Stack"
+  },
+  {
+    "id": 259,
+    "zh": "在 Antigravity 市集中開啟 Better Stack"
+  },
+  {
+    "id": 260,
+    "zh": "在 Antigravity 中開啟 Better Stack 外掛程式"
+  },
+  {
+    "id": 261,
+    "zh": "在 Antigravity 應用程式中開啟 Bigin"
+  },
+  {
+    "id": 262,
+    "zh": "在 Antigravity 中開啟 Bigin 外掛程式"
+  },
+  {
+    "id": 263,
+    "zh": "在 Antigravity 應用程式中開啟 Browserbase"
+  },
+  {
+    "id": 264,
+    "zh": "在 Antigravity 中開啟 Browserbase 外掛程式"
+  },
+  {
+    "id": 265,
+    "zh": "在 Antigravity 應用程式中開啟 Canva"
+  },
+  {
+    "id": 266,
+    "zh": "在 Antigravity 中開啟 Canva 外掛程式"
+  },
+  {
+    "id": 267,
+    "zh": "在 Antigravity 應用程式中開啟 Chemistry"
+  },
+  {
+    "id": 268,
+    "zh": "在 Antigravity 中開啟 Chemistry 外掛程式"
+  },
+  {
+    "id": 269,
+    "zh": "在 Antigravity 應用程式中開啟 Chrome DevTools"
+  },
+  {
+    "id": 270,
+    "zh": "在 Antigravity 中開啟 Chrome DevTools 外掛程式"
+  },
+  {
+    "id": 271,
+    "zh": "在 Antigravity 應用程式中開啟 Clerk"
+  },
+  {
+    "id": 272,
+    "zh": "在 Antigravity 中開啟 Clerk 外掛程式"
+  },
+  {
+    "id": 273,
+    "zh": "在 Antigravity 應用程式中開啟 ClickUp"
+  },
+  {
+    "id": 274,
+    "zh": "在 Antigravity 中開啟 ClickUp 外掛程式"
+  },
+  {
+    "id": 275,
+    "zh": "在 Antigravity 應用程式中開啟 Cloudflare"
+  },
+  {
+    "id": 276,
+    "zh": "在 Antigravity 中開啟 Cloudflare 外掛程式"
+  },
+  {
+    "id": 277,
+    "zh": "在 Antigravity 應用程式中開啟 Cobrief"
+  },
+  {
+    "id": 278,
+    "zh": "在 Antigravity 中開啟 Cobrief 外掛程式"
+  },
+  {
+    "id": 279,
+    "zh": "在 Antigravity 應用程式中開啟 CodeRabbit"
+  },
+  {
+    "id": 280,
+    "zh": "在 Antigravity 市集中開啟 CodeRabbit"
+  },
+  {
+    "id": 281,
+    "zh": "在 Antigravity 中開啟 CodeRabbit 外掛程式"
+  },
+  {
+    "id": 282,
+    "zh": "在 Antigravity 應用程式中開啟 Context7"
+  },
+  {
+    "id": 283,
+    "zh": "在 Antigravity 中開啟 Context7 外掛程式"
+  },
+  {
+    "id": 284,
+    "zh": "在 Antigravity 應用程式中開啟 CrowdStrike Falcon"
+  },
+  {
+    "id": 285,
+    "zh": "在 Antigravity 中開啟 CrowdStrike Falcon 外掛程式"
+  },
+  {
+    "id": 286,
+    "zh": "在 Antigravity 應用程式中開啟「自訂」>「市集」"
+  },
+  {
+    "id": 287,
+    "zh": "在 Antigravity 中開啟 Dart and Flutter"
+  },
+  {
+    "id": 288,
+    "zh": "在 Antigravity 應用程式中開啟 Dart and Flutter"
+  },
+  {
+    "id": 289,
+    "zh": "在 Antigravity 中開啟 Dart and Flutter 外掛程式"
+  },
+  {
+    "id": 290,
+    "zh": "在 Antigravity 應用程式中開啟 Data Agent Kit Starter Pack"
+  },
+  {
+    "id": 291,
+    "zh": "在 Antigravity 中開啟 Data Agent Kit Starter Pack 外掛程式"
+  },
+  {
+    "id": 292,
+    "zh": "在 Antigravity 應用程式中開啟 Data Agent Kit"
+  },
+  {
+    "id": 293,
+    "zh": "在 Antigravity 中開啟 Data Agent Kit 外掛程式"
+  },
+  {
+    "id": 294,
+    "zh": "在 Antigravity 應用程式中開啟 Databricks"
+  },
+  {
+    "id": 295,
+    "zh": "在 Antigravity 中開啟 Databricks 外掛程式"
+  },
+  {
+    "id": 296,
+    "zh": "在 Antigravity 應用程式中開啟 Datadog"
+  },
+  {
+    "id": 297,
+    "zh": "在 Antigravity 市集中開啟 Datadog"
+  },
+  {
+    "id": 298,
+    "zh": "在 Antigravity 中開啟 Datadog 外掛程式"
+  },
+  {
+    "id": 299,
+    "zh": "在 Antigravity 應用程式中開啟 Descrybe Legal Engine"
+  },
+  {
+    "id": 300,
+    "zh": "在 Antigravity 中開啟 Descrybe Legal Engine 外掛程式"
+  },
+  {
+    "id": 301,
+    "zh": "在 Antigravity 應用程式中開啟 Docusign"
+  },
+  {
+    "id": 302,
+    "zh": "在 Antigravity 中開啟 Docusign 外掛程式"
+  },
+  {
+    "id": 303,
+    "zh": "在 Antigravity 應用程式中開啟 Dropbox"
+  },
+  {
+    "id": 304,
+    "zh": "在 Antigravity 中開啟 Dropbox 外掛程式"
+  },
+  {
+    "id": 305,
+    "zh": "在 Antigravity 應用程式中開啟 Dynatrace"
+  },
+  {
+    "id": 306,
+    "zh": "在 Antigravity 中開啟 Dynatrace 外掛程式"
+  },
+  {
+    "id": 307,
+    "zh": "在 Antigravity 應用程式中開啟 Elephant-Goldfish Model"
+  },
+  {
+    "id": 308,
+    "zh": "在 Antigravity 中開啟 Elephant-Goldfish Model 外掛程式"
+  },
+  {
+    "id": 309,
+    "zh": "在 Antigravity 應用程式中開啟 Endor Labs Agent Kit"
+  },
+  {
+    "id": 310,
+    "zh": "在 Antigravity 中開啟 Endor Labs Agent Kit 外掛程式"
+  },
+  {
+    "id": 311,
+    "zh": "在 Antigravity 應用程式中開啟 Exabeam Agentic SOC"
+  },
+  {
+    "id": 312,
+    "zh": "在 Antigravity 中開啟 Exabeam Agentic SOC 外掛程式"
+  },
+  {
+    "id": 313,
+    "zh": "在 Antigravity 應用程式中開啟 Figma"
+  },
+  {
+    "id": 314,
+    "zh": "在 Antigravity 中開啟 Figma 外掛程式"
+  },
+  {
+    "id": 315,
+    "zh": "在 Antigravity 應用程式中開啟 Firebase Bundle"
+  },
+  {
+    "id": 316,
+    "zh": "在 Antigravity 中開啟 Firebase Bundle 外掛程式"
+  },
+  {
+    "id": 317,
+    "zh": "在 Antigravity 中開啟 Firebase"
+  },
+  {
+    "id": 318,
+    "zh": "在 Antigravity 應用程式中開啟 Firebase"
+  },
+  {
+    "id": 319,
+    "zh": "在 Antigravity 中開啟 Firebase 外掛程式"
+  },
+  {
+    "id": 320,
+    "zh": "在 Antigravity 應用程式中開啟 Gemini API"
+  },
+  {
+    "id": 321,
+    "zh": "在 Antigravity 中開啟 Gemini API 外掛程式"
+  },
+  {
+    "id": 322,
+    "zh": "在 Antigravity 應用程式中開啟 Genomics"
+  },
+  {
+    "id": 323,
+    "zh": "在 Antigravity 中開啟 Genomics 外掛程式"
+  },
+  {
+    "id": 324,
+    "zh": "在 Antigravity 應用程式中開啟 Gmail"
+  },
+  {
+    "id": 325,
+    "zh": "在 Antigravity 中開啟 Gmail 外掛程式"
+  },
+  {
+    "id": 326,
+    "zh": "在 Antigravity 應用程式中開啟 Google Antigravity SDK"
+  },
+  {
+    "id": 327,
+    "zh": "在 Antigravity 中開啟 Google Antigravity SDK 外掛程式"
+  },
+  {
+    "id": 328,
+    "zh": "在 Antigravity 應用程式中開啟 Google Calendar"
+  },
+  {
+    "id": 329,
+    "zh": "在 Antigravity 中開啟 Google Calendar 外掛程式"
+  },
+  {
+    "id": 330,
+    "zh": "在 Antigravity 應用程式中開啟 Google Cloud Developer"
+  },
+  {
+    "id": 331,
+    "zh": "在 Antigravity 中開啟 Google Cloud Developer 外掛程式"
+  },
+  {
+    "id": 332,
+    "zh": "在 Antigravity 應用程式中開啟 Google Developer Knowledge"
+  },
+  {
+    "id": 333,
+    "zh": "在 Antigravity 中開啟 Google Developer Knowledge 外掛程式"
+  },
+  {
+    "id": 334,
+    "zh": "在 Antigravity 應用程式中開啟 Google Docs"
+  },
+  {
+    "id": 335,
+    "zh": "在 Antigravity 中開啟 Google Docs 外掛程式"
+  },
+  {
+    "id": 336,
+    "zh": "在 Antigravity 應用程式中開啟 Google Drive"
+  },
+  {
+    "id": 337,
+    "zh": "在 Antigravity 中開啟 Google Drive 外掛程式"
+  },
+  {
+    "id": 338,
+    "zh": "在 Antigravity 應用程式中開啟 Google Health Developer"
+  },
+  {
+    "id": 339,
+    "zh": "在 Antigravity 中開啟 Google Health Developer 外掛程式"
+  },
+  {
+    "id": 340,
+    "zh": "在 Antigravity 應用程式中開啟 Google Home Developer"
+  },
+  {
+    "id": 341,
+    "zh": "在 Antigravity 中開啟 Google Home Developer 外掛程式"
+  },
+  {
+    "id": 342,
+    "zh": "在 Antigravity 應用程式中開啟 Google Maps Platform"
+  },
+  {
+    "id": 343,
+    "zh": "在 Antigravity 中開啟 Google Maps Platform 外掛程式"
+  },
+  {
+    "id": 344,
+    "zh": "在 Antigravity 應用程式中開啟 Google Sheets"
+  },
+  {
+    "id": 345,
+    "zh": "在 Antigravity 中開啟 Google Sheets 外掛程式"
+  },
+  {
+    "id": 346,
+    "zh": "在 Antigravity 應用程式中開啟 Google Slides"
+  },
+  {
+    "id": 347,
+    "zh": "在 Antigravity 中開啟 Google Slides 外掛程式"
+  },
+  {
+    "id": 348,
+    "zh": "在 Antigravity 應用程式中開啟 Grafana Cloud"
+  },
+  {
+    "id": 349,
+    "zh": "在 Antigravity 中開啟 Grafana Cloud 外掛程式"
+  },
+  {
+    "id": 350,
+    "zh": "在 Antigravity 應用程式中開啟 Granola"
+  }
+]

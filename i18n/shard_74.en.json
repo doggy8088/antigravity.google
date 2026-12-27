@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "Conversation history"
+ },
+ {
+  "id": 2,
+  "en": "Coordinate CLI swarms"
+ },
+ {
+  "id": 3,
+  "en": "Coordinate multi-agent workstreams and track deliverables"
+ },
+ {
+  "id": 4,
+  "en": "Coordinate multi-file backend and frontend changes with reviewable implementation plans and inline diff reviews."
+ },
+ {
+  "id": 5,
+  "en": "Coordinate multi-file migrations with swarms and workflows"
+ },
+ {
+  "id": 6,
+  "en": "Copies all messages, reasoning, and tool outputs up to the latest step."
+ },
+ {
+  "id": 7,
+  "en": "Copies all messages, reasoning, and tool outputs up to the selected turn."
+ },
+ {
+  "id": 8,
+  "en": "Copy\nprompt"
+ },
+ {
+  "id": 9,
+  "en": "Copy CLI install command: agy plugin install ideals@antigravity-plugins-partners"
+ },
+ {
+  "id": 10,
+  "en": "Copy CLI install command: agy plugin install smarter-drafter@antigravity-plugins-partners"
+ },
+ {
+  "id": 11,
+  "en": "Copy CLI install command: agy plugin install whenever@antigravity-plugins-partners"
+ },
+ {
+  "id": 12,
+  "en": "Copy and\npaste this prompt into your"
+ },
+ {
+  "id": 13,
+  "en": "Copy: agy plugin install ideals@antigravity-plugins-partners"
+ },
+ {
+  "id": 14,
+  "en": "Copy: agy plugin install smarter-drafter@antigravity-plugins-partners"
+ },
+ {
+  "id": 15,
+  "en": "Copy: agy plugin install whenever@antigravity-plugins-partners"
+ },
+ {
+  "id": 16,
+  "en": "Create a Gemini API key in"
+ },
+ {
+  "id": 17,
+  "en": "Create a Scheduled Task to run agent prompts on a recurring schedule, monitor background runs from the sidebar, and hand off directly to human-in-the-loop follow-ups."
+ },
+ {
+  "id": 18,
+  "en": "Create an empty"
+ },
+ {
+  "id": 19,
+  "en": "Create an empty project folder"
+ },
+ {
+  "id": 20,
+  "en": "Create clickable diagrams"
+ },
+ {
+  "id": 21,
+  "en": "Create the folder in your terminal and launch"
+ },
+ {
+  "id": 22,
+  "en": "Creates a new Git worktree from the current commit and copies your current uncommitted changes rather than rewinding files, so the worktree may include edits made after the forked turn."
+ },
+ {
+  "id": 23,
+  "en": "Creates a new Git worktree in the same project from the current commit and copies your uncommitted changes (staged, unstaged, and untracked) into it, leaving the original folder unchanged."
+ },
+ {
+  "id": 24,
+  "en": "Creates a new conversation starting from a copy of your history up to that point."
+ },
+ {
+  "id": 25,
+  "en": "Custom executable agents"
+ },
+ {
+  "id": 26,
+  "en": "Custom peg editor (quick tweak)"
+ },
+ {
+  "id": 27,
+  "en": "Customization discovery guide"
+ },
+ {
+  "id": 28,
+  "en": "Customize Antigravity App shortcuts"
+ },
+ {
+  "id": 29,
+  "en": "Customize CLI shortcuts"
+ },
+ {
+  "id": 30,
+  "en": "Customize and extend"
+ },
+ {
+  "id": 31,
+  "en": "Cycle through"
+ },
+ {
+  "id": 32,
+  "en": "Dec 8, 2026"
+ },
+ {
+  "id": 33,
+  "en": "December 8, 2026"
+ },
+ {
+  "id": 34,
+  "en": "Delegate UI verification to the browser subagent to interact with your running app, reproduce calculation bugs, and confirm zero console errors."
+ },
+ {
+  "id": 35,
+  "en": "Delete key"
+ },
+ {
+  "id": 36,
+  "en": "Delete the selected conversation in"
+ },
+ {
+  "id": 37,
+  "en": "Deleted conversation"
+ },
+ {
+  "id": 38,
+  "en": "Demo generating and extracting assets on transparent backgrounds with Nano Banana 3 in Google Antigravity"
+ },
+ {
+  "id": 39,
+  "en": "Demo generating brand-aligned visuals using reference images, exact hex codes, and named fonts with Nano Banana 3 in Google Antigravity"
+ },
+ {
+  "id": 40,
+  "en": "Deploy scheduled background agents that audit daily metric feeds, detect data drift, and leave a findings report in each run"
+ },
+ {
+  "id": 41,
+  "en": "Desktop Antigravity App ("
+ },
+ {
+  "id": 42,
+  "en": "Dismiss a finished swarm’s"
+ },
+ {
+  "id": 43,
+  "en": "Download Google Antigravity for free. Install the Gemini-powered Desktop App, standalone IDE, CLI, IDE extensions, or Python SDK on macOS, Windows, or Linux."
+ },
+ {
+  "id": 44,
+  "en": "Download Google Antigravity for macOS, Windows, Linux"
+ },
+ {
+  "id": 45,
+  "en": "Download Google Antigravity for macOS, Windows, Linux &amp; IDE"
+ },
+ {
+  "id": 46,
+  "en": "Download Google Antigravity →"
+ },
+ {
+  "id": 47,
+  "en": "Download previous versions of the Google Antigravity App, Antigravity CLI, and standalone Antigravity IDE for your OS."
+ },
+ {
+  "id": 48,
+  "en": "Draft client-ready legal documents through natural conversation. Every document is generated deterministically from your firm"
+ },
+ {
+  "id": 49,
+  "en": "Drops later turns in the current conversation (with optional file preservation in the App; reverts files in the CLI)."
+ },
+ {
+  "id": 50,
+  "en": "Dynamic Left vs. Right pricing starting at"
+ },
+ {
+  "id": 51,
+  "en": "Earlier-turn fork"
+ },
+ {
+  "id": 52,
+  "en": "Edit hooks JSON"
+ },
+ {
+  "id": 53,
+  "en": "Edit your prompt in your external editor ("
+ },
+ {
+  "id": 54,
+  "en": "Effect on history"
+ },
+ {
+  "id": 55,
+  "en": "Embed browser screenshots"
+ },
+ {
+  "id": 56,
+  "en": "Enable the OS terminal sandbox for the session."
+ },
+ {
+  "id": 57,
+  "en": "Enabled Agent Plugins 1.1.0 support in the desktop app, including portable hooks.json hooks and 1.1.0 MCP server definitions."
+ },
+ {
+  "id": 58,
+  "en": "Enabled Auto mode by default on fresh Antigravity installations in enterprise organizations whose admin policy allows Auto or Turbo permissions."
+ },
+ {
+  "id": 59,
+  "en": "Enabled Move to Project in the conversation menu and sidebar drag-and-drop for remote conversations so you can move them across cloud projects, create a new project, or return them to standalone."
+ },
+ {
+  "id": 60,
+  "en": "Enabled Settings Search across the Settings sidebar, Unified Search, and a dedicated Settings category in the command palette (opened directly with Option+Cmd+, on macOS or Ctrl+Alt+, on Windows and Linux), letting you search settings by label, description, option, or keyword and jump straight to the matching row."
+ },
+ {
+  "id": 61,
+  "en": "Enabled commenting on selected text inside full-page HTML artifacts and using Add to Chat on text selections in HTML artifacts and virtual file tabs."
+ },
+ {
+  "id": 62,
+  "en": "Enabled conversation forking for local desktop conversations. Open Fork Conversation on any completed turn, or select Fork from the conversation header or left sidebar menu, to choose Fork in Current Folder or Fork in New Git Worktree (for Git repositories), with a Forked from banner to return to or compare side by side with the original conversation."
+ },
+ {
+  "id": 63,
+  "en": "Enabled live browser preview, an interactive terminal, the Swarm panel for remote swarms, and local skill upload for remote conversations in the desktop app."
+ },
+ {
+  "id": 64,
+  "en": "Enabled personal Gemini API keys in Settings under Models > API Keys on personal Google Accounts, letting you route local conversations and commit message generation directly through the Gemini Developer API after relaunching the app."
+ },
+ {
+  "id": 65,
+  "en": "Enabled pinned trusted CLI binaries and granular action permissions for the official Google Workspace Marketplace plugins (Gmail, Google Calendar, Google Drive, Google Docs, Google Sheets, and Google Slides) on personal accounts, reducing prompts for read-only actions while separating draft, send, write, and delete approvals."
+ },
+ {
+  "id": 66,
+  "en": "Enabled the redesigned left sidebar with status-based conversation grouping by default, a Pinned section for pinned workspaces and conversations, and a unified Customize Sidebar menu for filtering, sorting (including Manual Order), and display options."
+ },
+ {
+  "id": 67,
+  "en": "Enabled when available"
+ },
+ {
+  "id": 68,
+  "en": "Encode team rules"
+ },
+ {
+  "id": 69,
+  "en": "End a live voice call."
+ },
+ {
+  "id": 70,
+  "en": "Ends an active live voice call."
+ },
+ {
+  "id": 71,
+  "en": "Enforce architecture standards and review system designs"
+ },
+ {
+  "id": 72,
+  "en": "Enterprise governance and team workflows"
+ },
+ {
+  "id": 73,
+  "en": "Every advancement in model intelligence for coding has encouraged us to rethink how development should be done."
+ },
+ {
+  "id": 74,
+  "en": "Every forked conversation displays a"
+ },
+ {
+  "id": 75,
+  "en": "Exclude Commands from results"
+ },
+ {
+  "id": 76,
+  "en": "Exclude IDEs and extensions from results"
+ },
+ {
+  "id": 77,
+  "en": "Exclude Learn from results"
+ },
+ {
+  "id": 78,
+  "en": "Expand or collapse details of the agent’s steps."
+ },
+ {
+  "id": 79,
+  "en": "Expanded the built-in browser, built-in browser agent, and browser element picker to eligible Google Workspace business plans, and enabled MCP Apps across all Gemini Enterprise and Pay As You Go plans subject to organization MCP controls."
+ },
+ {
+  "id": 80,
+  "en": "Explore an alternative approach without losing your current thread"
+ },
+ {
+  "id": 81,
+  "en": "Explore by use case"
+ },
+ {
+  "id": 82,
+  "en": "Explore every Google Antigravity surface: manage parallel Gemini agents in the Desktop App, code in the Agentic IDE, work in the terminal CLI, or build custom agents with the SDK."
+ },
+ {
+  "id": 83,
+  "en": "Explore unfamiliar codebases with mentions and visualizers"
+ },
+ {
+  "id": 84,
+  "en": "External tools, APIs, and data sources exposed to the agent."
+ },
+ {
+  "id": 85,
+  "en": "Fast unit tests and one browser check cover both layers."
+ },
+ {
+  "id": 86,
+  "en": "File mentions guide"
+ },
+ {
+  "id": 87,
+  "en": "Find in conversation or file"
+ },
+ {
+  "id": 88,
+  "en": "First / last"
+ },
+ {
+  "id": 89,
+  "en": "Fixed an issue where Live Voice calls could stall when switching Bluetooth microphones, start without speaker audio, or cut transcripts mid-word on interruption."
+ },
+ {
+  "id": 90,
+  "en": "Fixed an issue where Windows used the macOS-style app icon instead of a Windows icon sized for each display scale, and kept the system tray icon visible when Run in background was turned off."
+ },
+ {
+  "id": 91,
+  "en": "Fixed an issue where a failing user or project pre-tool hook aborted matching tool calls instead of logging the error and allowing the tool to run."
+ },
+ {
+  "id": 92,
+  "en": "Fixed an issue where a single empty or corrupted file in local conversation storage could prevent other items in that directory from loading."
+ },
+ {
+  "id": 93,
+  "en": "Fixed an issue where canceling dictation before the microphone permission prompt was answered, or sending a message while the microphone was still starting, could leave the microphone active, and where pressing Ctrl+M outside the message box could start recording."
+ },
+ {
+  "id": 94,
+  "en": "Fixed an issue where copying a skill file path in Settings on Windows dropped the drive letter."
+ },
+ {
+  "id": 95,
+  "en": "Fixed an issue where embedded HTML widgets and HTML artifact previews fell back to system fonts instead of matching your chosen Appearance typeface."
+ },
+ {
+  "id": 96,
+  "en": "Fixed an issue where hitting your rolling 5-hour usage limit displayed a subscription upgrade prompt instead of 5-hour limit reset messaging."
+ },
+ {
+  "id": 97,
+  "en": "Fixed an issue where holding Cmd or Ctrl in the sidebar rendered the 1-9 quick-switch badges shifted to the left of each row's status column."
+ },
+ {
+  "id": 98,
+  "en": "Fixed an issue where in-progress task checkboxes inside spaced Markdown lists rendered as plain text instead of checkboxes."
+ },
+ {
+  "id": 99,
+  "en": "Fixed an issue where pressing Left or Right Arrow after selecting across a mention chip in the message box snapped the cursor beside the chip instead of the edge of the selection."
+ },
+ {
+  "id": 100,
+  "en": "Fixed an issue where retrying a failed conversation start could permanently hide the conversation from the sidebar and search until you restarted Antigravity."
+ },
+ {
+  "id": 101,
+  "en": "Fixed an issue where running out of disk space could abort the app while writing logs or leave corrupted partial entries in saved conversation transcripts."
+ },
+ {
+  "id": 102,
+  "en": "Fixed an issue where selecting Undo on a message that was still being sent could trigger a failed revert instead of staying disabled until the message was confirmed."
+ },
+ {
+  "id": 103,
+  "en": "Fixed an issue where side-question quotes inserted while a side panel overlay or maximized side panel was open could be lost when closing or unmaximizing the panel."
+ },
+ {
+  "id": 104,
+  "en": "Fixed an issue where sign-in and backend requests on Windows and macOS ignored OS system proxy settings and timed out unless proxy environment variables were set."
+ },
+ {
+  "id": 105,
+  "en": "Fixed an issue where signing out or switching accounts during an active Live Voice call could leave the microphone and voice session running in the background."
+ },
+ {
+  "id": 106,
+  "en": "Fixed an issue where switching between Settings screens preserved the previous scroll position instead of starting at the top of the selected screen."
+ },
+ {
+  "id": 107,
+  "en": "Fixed an issue where the Auto Pin info tooltip in the Customize Sidebar menu floated away from its icon instead of anchoring directly above it."
+ },
+ {
+  "id": 108,
+  "en": "Fixed an issue where the access-restricted error screen could trap you in a reload loop by adding a Sign Out button and making Reload refresh the full app."
+ },
+ {
+  "id": 109,
+  "en": "Fixed an issue where the redesigned title bar could overlap native window controls on RTL Windows locales and Linux desktops with left-aligned window buttons."
+ },
+ {
+  "id": 110,
+  "en": "Fixed-timestep 2D pegboard simulation on"
+ },
+ {
+  "id": 111,
+  "en": "Focus the message box"
+ },
+ {
+  "id": 112,
+  "en": "Focus, quote, or mention"
+ },
+ {
+  "id": 113,
+  "en": "Follow CLI workflows"
+ },
+ {
+  "id": 114,
+  "en": "Follow swarm boards"
+ },
+ {
+  "id": 115,
+  "en": "For keyboard shortcuts, CLI launch flags, and a single-page quick reference,\nsee the"
+ },
+ {
+  "id": 116,
+  "en": "For multi-page audits, the agent launches concurrent browser subagents that each work in a dedicated side-panel tab without taking keyboard focus."
+ },
+ {
+  "id": 117,
+  "en": "For scripts, add"
+ },
+ {
+  "id": 118,
+  "en": "For task-grouped descriptions with example prompts across every surface, refer\nto the"
+ },
+ {
+  "id": 119,
+  "en": "For the full list of startup flags and subcommands, refer to"
+ },
+ {
+  "id": 120,
+  "en": "Fork Conversation"
+ },
+ {
+  "id": 121,
+  "en": "Fork any completed agent turn in the Antigravity App to try a second design direction, then click the Forked from banner to compare both threads side by side."
+ },
+ {
+  "id": 122,
+  "en": "Fork conversations"
+ },
+ {
+  "id": 123,
+  "en": "Fork conversations Antigravity App Features"
+ },
+ {
+  "id": 124,
+  "en": "Fork conversations guide"
+ },
+ {
+  "id": 125,
+  "en": "Fork conversations | Google Antigravity Docs"
+ },
+ {
+  "id": 126,
+  "en": "Fork design directions"
+ },
+ {
+  "id": 127,
+  "en": "Fork in Current Folder"
+ },
+ {
+  "id": 128,
+  "en": "Fork in New Git Worktree"
+ },
+ {
+  "id": 129,
+  "en": "Fork into another project"
+ },
+ {
+  "id": 130,
+  "en": "Forked from"
+ },
+ {
+  "id": 131,
+  "en": "Forking lets you split one conversation into parallel branches that share the\nsame starting context:"
+ },
+ {
+  "id": 132,
+  "en": "Four reusable guardrails are baked into the starter prompt to keep the build\nfast, predictable, and easy to verify:"
+ },
+ {
+  "id": 133,
+  "en": "Free up context window space on the same task"
+ },
+ {
+  "id": 134,
+  "en": "Frontend and live browser QA"
+ },
+ {
+  "id": 135,
+  "en": "Full-screen (alt-screen) mode"
+ },
+ {
+  "id": 136,
+  "en": "Full-stack and implementation plans"
+ },
+ {
+  "id": 137,
+  "en": "Gemini\nEnterprise > Settings > AI developer tools"
+ },
+ {
+  "id": 138,
+  "en": "Gemini 4 Hydrogen ("
+ },
+ {
+  "id": 139,
+  "en": "Gemini models only for local conversations"
+ },
+ {
+  "id": 140,
+  "en": "Generative UI guide"
+ },
+ {
+  "id": 141,
+  "en": "Git repositories in the default Software Engineering layout."
+ },
+ {
+  "id": 142,
+  "en": "Git worktree prerequisites"
+ },
+ {
+  "id": 143,
+  "en": "Go back"
+ },
+ {
+  "id": 144,
+  "en": "Go forward"
+ },
+ {
+  "id": 145,
+  "en": "Go from /plan to browser-verified prototypes"
+ },
+ {
+  "id": 146,
+  "en": "Google Antigravity Blog"
+ },
+ {
+  "id": 147,
+  "en": "Google Antigravity Pricing — Free Tier, Google AI Plans"
+ },
+ {
+  "id": 148,
+  "en": "Google Antigravity Pricing — Free Tier, Google AI Plans &amp; Enterprise"
+ },
+ {
+  "id": 149,
+  "en": "Google Antigravity Products — Gemini Desktop App, Agentic IDE, CLI"
+ },
+ {
+  "id": 150,
+  "en": "Google Antigravity Products — Gemini Desktop App, Agentic IDE, CLI &amp; SDK"
+ },
+ {
+  "id": 151,
+  "en": "Google Antigravity — Gemini AI Agent Platform for Coding, IDE, CLI"
+ },
+ {
+  "id": 152,
+  "en": "Google Antigravity — Gemini AI Agent Platform for Coding, IDE, CLI &amp; Work"
+ },
+ {
+  "id": 153,
+  "en": "Granular control for high-fidelity visuals"
+ },
+ {
+  "id": 154,
+  "en": "Highlight any passage or diff in an Implementation Plan artifact and click Add Comment to steer the cleanup scope before the agent edits files."
+ },
+ {
+  "id": 155,
+  "en": "Hooks guide"
+ },
+ {
+  "id": 156,
+  "en": "How to use or configure"
+ },
+ {
+  "id": 157,
+  "en": "IDEs and extensions"
+ },
+ {
+  "id": 158,
+  "en": "Ideals external documentation"
+ },
+ {
+  "id": 159,
+  "en": "If the side panel is closed,"
+ },
+ {
+  "id": 160,
+  "en": "If you have a personal Google Account, you can use your own Gemini API key from"
+ },
+ {
+  "id": 161,
+  "en": "If you sign in with a Gemini Enterprise license, browser access is off by\ndefault. Until your administrator turns on"
+ },
+ {
+  "id": 162,
+  "en": "If you sign in with a personal Google Account in the desktop"
+ },
+ {
+  "id": 163,
+  "en": "In Android Studio, Antigravity is available directly via the ACP Registry."
+ },
+ {
+  "id": 164,
+  "en": "In Antigravity App"
+ },
+ {
+  "id": 165,
+  "en": "In Antigravity CLI"
+ },
+ {
+  "id": 166,
+  "en": "In Antigravity IDE (v2.6.0+), the browser subagent runs when you type /browser in the Antigravity panel."
+ },
+ {
+  "id": 167,
+  "en": "In an empty prompt box, exit the CLI. On non-empty text, forward delete."
+ },
+ {
+  "id": 168,
+  "en": "In an empty prompt box, opens the"
+ },
+ {
+  "id": 169,
+  "en": "In an empty prompt box, turns on bash mode."
+ },
+ {
+  "id": 170,
+  "en": "In an interactive CLI session, run"
+ },
+ {
+  "id": 171,
+  "en": "In bash mode, the CLI runs what you type as a shell command and shows the output\nin the conversation. Press"
+ },
+ {
+  "id": 172,
+  "en": "In case you missed it, we announced a lot during the first day of Google I/O 2026!"
+ },
+ {
+  "id": 173,
+  "en": "In the Antigravity App, /btw opens a Side Question tab that inspects source files and summarizes findings while your main investigation continues."
+ },
+ {
+  "id": 174,
+  "en": "In the Antigravity App, open the Fork Conversation menu on a completed turn, choose Fork in New Git Worktree to branch in an isolated working copy, send a follow-up prompt, and click the Forked from banner to compare both threads side by side."
+ },
+ {
+  "id": 175,
+  "en": "In the Antigravity App’s"
+ },
+ {
+  "id": 176,
+  "en": "In the Antigravity CLI, press Esc to interrupt the agent, press Ctrl+B twice to move a running shell command to the background, or run /btw to ask a side question without interrupting the turn."
+ },
+ {
+  "id": 177,
+  "en": "In the Antigravity CLI, run /fork to branch the active session into a new conversation, try an alternative change, and run /resume with the original conversation ID to switch back."
+ },
+ {
+  "id": 178,
+  "en": "In the Antigravity IDE, agent edits appear inline with Accept and Reject controls and gutter comments that queue feedback for your next prompt."
+ },
+ {
+  "id": 179,
+  "en": "In the CLI,"
+ },
+ {
+  "id": 180,
+  "en": "In the message box, type"
+ },
+ {
+  "id": 181,
+  "en": "In transcript mode, use these keys:"
+ },
+ {
+  "id": 182,
+  "en": "Inactive — Relaunch to apply"
+ },
+ {
+  "id": 183,
+  "en": "Inherits the active custom agent, project context, and conversation title metadata."
+ },
+ {
+  "id": 184,
+  "en": "Inherits the selected model, active custom agent (or switches agents when forking from"
+ },
+ {
+  "id": 185,
+  "en": "Inline mode"
+ },
+ {
+  "id": 186,
+  "en": "Insert a new line (also"
+ },
+ {
+  "id": 187,
+  "en": "Inserts a new line."
+ },
+ {
+  "id": 188,
+  "en": "Inspect file diffs"
+ },
+ {
+  "id": 189,
+  "en": "Inspect live layouts, annotate screenshots, and build widgets"
+ },
+ {
+  "id": 190,
+  "en": "Inspect loaded rules"
+ },
+ {
+  "id": 191,
+  "en": "Inspect notebook cells"
+ },
+ {
+  "id": 192,
+  "en": "Inspect the fork notice"
+ },
+ {
+  "id": 193,
+  "en": "Inspect workflow agents"
+ },
+ {
+  "id": 194,
+  "en": "Install Workspace plugins"
+ },
+ {
+  "id": 195,
+  "en": "Installable bundles of skills, rules, subagents, hooks, and MCP servers."
+ },
+ {
+  "id": 196,
+  "en": "Interrupt the agent, or close the open panel."
+ },
+ {
+  "id": 197,
+  "en": "Interrupt the agent. When it’s idle, press twice to exit."
+ },
+ {
+  "id": 198,
+  "en": "Isolate code changes in a Git worktree"
+ },
+ {
+  "id": 199,
+  "en": "Jump directly to the original conversation"
+ },
+ {
+  "id": 200,
+  "en": "Jump from setup into end-to-end engineering, research, and team workflows across Antigravity App, CLI, IDE, and SDK."
+ },
+ {
+  "id": 201,
+  "en": "Jump to next turn"
+ },
+ {
+  "id": 202,
+  "en": "Jump to previous turn"
+ },
+ {
+  "id": 203,
+  "en": "Jump to the previous or next prompt that you sent."
+ },
+ {
+  "id": 204,
+  "en": "Jump to the subagent waiting for approval."
+ },
+ {
+  "id": 205,
+  "en": "Jump to the top or bottom of the conversation."
+ },
+ {
+  "id": 206,
+  "en": "Jump to the top or bottom."
+ },
+ {
+  "id": 207,
+  "en": "Jupyter notebooks guide"
+ },
+ {
+  "id": 208,
+  "en": "Keep generated artwork aligned with your company’s brand. Pass existing app\nscreenshots or brand visuals as"
+ },
+ {
+  "id": 209,
+  "en": "Keep the following limitations in mind when using a personal Gemini API key in"
+ },
+ {
+  "id": 210,
+  "en": "Keeps artifact files in the original conversation’s artifact folder without duplicating them."
+ },
+ {
+  "id": 211,
+  "en": "Key still active — Relaunch to stop"
+ },
+ {
+  "id": 212,
+  "en": "Key storage"
+ },
+ {
+  "id": 213,
+  "en": "Keyboard\nShortcuts"
+ },
+ {
+  "id": 214,
+  "en": "Keyboard Shortcuts"
+ },
+ {
+  "id": 215,
+  "en": "Late Sniper"
+ },
+ {
+  "id": 216,
+  "en": "Latest-turn fork"
+ },
+ {
+  "id": 217,
+  "en": "Launch commands and flags"
+ },
+ {
+  "id": 218,
+  "en": "Launch concurrent browser subagents that each inspect a separate tab in the built-in browser to spot discrepancies across pages."
+ },
+ {
+  "id": 219,
+  "en": "Launch in a specific"
+ },
+ {
+  "id": 220,
+  "en": "Launch plugin prompts"
+ },
+ {
+  "id": 221,
+  "en": "Layout Controls"
+ },
+ {
+  "id": 222,
+  "en": "Left sidebar"
+ },
+ {
+  "id": 223,
+  "en": "Legacy migrations and agent swarms"
+ },
+ {
+  "id": 224,
+  "en": "Lists, panels, and confirmations"
+ },
+ {
+  "id": 225,
+  "en": "Live bouncing-ball odds game"
+ },
+ {
+  "id": 226,
+  "en": "Local conversations (agent models)"
+ },
+ {
+  "id": 227,
+  "en": "Local conversations only"
+ },
+ {
+  "id": 228,
+  "en": "Local sessions only"
+ },
+ {
+  "id": 229,
+  "en": "Loopback server binding ("
+ },
+ {
+  "id": 230,
+  "en": "MCP setup"
+ },
+ {
+  "id": 231,
+  "en": "Machine-scoped storage"
+ },
+ {
+  "id": 232,
+  "en": "Manage API Key"
+ },
+ {
+  "id": 233,
+  "en": "Manage team plugins, workspace skills, and multi-tab audits"
+ },
+ {
+  "id": 234,
+  "en": "Manage with"
+ },
+ {
+  "id": 235,
+  "en": "Marking our third Flash release in just six weeks, and building on the momentum of 3.7 Flash, Gemini 3.8 Flash is available today inside Google Antigravity."
+ },
+ {
+  "id": 236,
+  "en": "Maximize or restore side panel"
+ },
+ {
+  "id": 237,
+  "en": "Mention exact files"
+ },
+ {
+  "id": 238,
+  "en": "Mention with"
+ },
+ {
+  "id": 239,
+  "en": "Mentions and quoting guide"
+ },
+ {
+  "id": 240,
+  "en": "Menu option"
+ },
+ {
+  "id": 241,
+  "en": "Message box and agent control"
+ },
+ {
+  "id": 242,
+  "en": "Model Quota"
+ },
+ {
+  "id": 243,
+  "en": "Model and agent settings"
+ },
+ {
+  "id": 244,
+  "en": "Monitor phased workflows"
+ },
+ {
+  "id": 245,
+  "en": "Move a running shell command to the background."
+ },
+ {
+  "id": 246,
+  "en": "Move the cursor to the start or end of the line."
+ },
+ {
+  "id": 247,
+  "en": "Move the selection up or down."
+ },
+ {
+  "id": 248,
+  "en": "Moved plugin entries in the redesigned sidebar into a collapsible Plugins section instead of taking up space in the fixed top navigation header."
+ },
+ {
+  "id": 249,
+  "en": "Multi-ball chaos mode (intermediate)"
+ },
+ {
+  "id": 250,
+  "en": "Mute or unmute voice mic"
+ },
+ {
+  "id": 251,
+  "en": "Mute or unmute voice speaker"
+ },
+ {
+  "id": 252,
+  "en": "Mutes or unmutes an active live voice call."
+ },
+ {
+  "id": 253,
+  "en": "Nano Banana 3"
+ },
+ {
+  "id": 254,
+  "en": "Nano Banana 3 in Google Antigravity"
+ },
+ {
+  "id": 255,
+  "en": "Nano Banana 3 in Google Antigravity - Blog"
+ },
+ {
+  "id": 256,
+  "en": "Nano Banana 3 in Google Antigravity | Google Antigravity Blog"
+ },
+ {
+  "id": 257,
+  "en": "Nano Banana 3 is rolling out today in Google Antigravity to users\nwith personal Google Accounts, no extra setup required. Just describe the\nvisual you want or reference an existing image in your workspace, and your\nagent will handle the generation and drop the assets right into your project."
+ },
+ {
+  "id": 258,
+  "en": "Nano Banana Pro (Gemini 3 Pro Image) is rolling out now to Google Antigravity."
+ },
+ {
+  "id": 259,
+  "en": "Navigate between parent and forked conversations"
+ },
+ {
+  "id": 260,
+  "en": "New side panel tab"
+ },
+ {
+  "id": 261,
+  "en": "Next conversation"
+ },
+ {
+  "id": 262,
+  "en": "Next or previous side panel tab"
+ },
+ {
+  "id": 263,
+  "en": "Next side panel tab"
+ },
+ {
+  "id": 264,
+  "en": "No custom endpoint URL in the App"
+ },
+ {
+  "id": 265,
+  "en": "No live odds updates after opening the page"
+ },
+ {
+  "id": 266,
+  "en": "No on/off toggle or automatic fallback"
+ },
+ {
+  "id": 267,
+  "en": "None. Everything works out of the box with no external services."
+ },
+ {
+  "id": 268,
+  "en": "Not manageable over Remote Control"
+ },
+ {
+  "id": 269,
+  "en": "On Google AI Pro and Ultra, select Orchestrator to pair a planner model (Gemini 4 Neon by default, Gemini 4 Carbon, or Claude Opus 5.5) with an executor model (Gemini 4 Hydrogen by default)."
+ },
+ {
+  "id": 270,
+  "en": "On an empty idle prompt, open transcript mode (full-screen) or chat-only rewind picker (inline mode,"
+ },
+ {
+  "id": 271,
+  "en": "On an empty prompt while the agent is idle, opens"
+ },
+ {
+  "id": 272,
+  "en": "On when available"
+ },
+ {
+  "id": 273,
+  "en": "Once BounceOdds is running, copy and paste any prompt below into your open"
+ },
+ {
+  "id": 274,
+  "en": "One targeted"
+ },
+ {
+  "id": 275,
+  "en": "Only local model inference and commit message generation route through your API key; other features continue using your Antigravity plan:"
+ },
+ {
+  "id": 276,
+  "en": "Open .ipynb files in the side-panel viewer to inspect rendered Markdown, code execution counts, text outputs, and charts alongside your chat."
+ },
+ {
+  "id": 277,
+  "en": "Open .ipynb notebooks in the side panel to review Markdown notes, execution counts, stdout and error outputs, and inline plots, or toggle Raw JSON."
+ },
+ {
+  "id": 278,
+  "en": "Open Ideals in the Antigravity App"
+ },
+ {
+  "id": 279,
+  "en": "Open Ideals plugin in Antigravity"
+ },
+ {
+  "id": 280,
+  "en": "Open Smarter Drafter in the Antigravity App"
+ },
+ {
+  "id": 281,
+  "en": "Open Smarter Drafter plugin in Antigravity"
+ },
+ {
+  "id": 282,
+  "en": "Open Whenever in the Antigravity App"
+ },
+ {
+  "id": 283,
+  "en": "Open Whenever plugin in Antigravity"
+ },
+ {
+  "id": 284,
+  "en": "Open a browser screenshot as an image artifact, drag to highlight a UI region, and click Add Comment to send visual feedback to the agent."
+ },
+ {
+  "id": 285,
+  "en": "Open a saved page screenshot as an image artifact, drag to select a region, and add targeted comments that attach to your next prompt."
+ },
+ {
+  "id": 286,
+  "en": "Open any plugin card in Customizations to inspect its bundled skills, MCP tools, agents, and rules, or click a suggested starter prompt."
+ },
+ {
+  "id": 287,
+  "en": "Open environment selector"
+ },
+ {
+  "id": 288,
+  "en": "Open in\nApp"
+ },
+ {
+  "id": 289,
+  "en": "Open model selector"
+ },
+ {
+  "id": 290,
+  "en": "Open or close artifact review."
+ },
+ {
+  "id": 291,
+  "en": "Open project selector"
+ },
+ {
+  "id": 292,
+  "en": "Open side questions"
+ },
+ {
+  "id": 293,
+  "en": "Open side-by-side split view"
+ },
+ {
+  "id": 294,
+  "en": "Open the /skills panel in the Antigravity CLI to list and browse workspace skills such as schema migrations and sample data loaders."
+ },
+ {
+  "id": 295,
+  "en": "Open the Marketplace tab in Customizations to add curated plugins for Google Docs, Sheets, Slides, Drive, Calendar, and Notion."
+ },
+ {
+  "id": 296,
+  "en": "Open the Review pane in the Antigravity App to inspect staged and unstaged changes, leave inline comments for the agent, and commit."
+ },
+ {
+  "id": 297,
+  "en": "Open the Review pane in the side panel to inspect the agent uncommitted diff file by file, add line comments, and commit the verified fix."
+ },
+ {
+  "id": 298,
+  "en": "Open the Review tab in the side panel to compare staged and unstaged changes file by file, leave line comments, and commit to Git."
+ },
+ {
+  "id": 299,
+  "en": "Open the fork menu from one of three places:"
+ },
+ {
+  "id": 300,
+  "en": "Opens the list of"
+ },
+ {
+  "id": 301,
+  "en": "Orchestrate CLI workflows, swarms, and reasoning models"
+ },
+ {
+  "id": 302,
+  "en": "Orchestrator guide"
+ },
+ {
+  "id": 303,
+  "en": "Over the past few weeks, Google Antigravity has started to change how we think about development."
+ },
+ {
+  "id": 304,
+  "en": "Pair Orchestrator models"
+ },
+ {
+  "id": 305,
+  "en": "Pair fast unit tests with targeted browser checks and clear permission rules."
+ },
+ {
+  "id": 306,
+  "en": "Panels and layout"
+ },
+ {
+  "id": 307,
+  "en": "Parallel tabs guide"
+ },
+ {
+  "id": 308,
+  "en": "Paste an image or video from the clipboard."
+ },
+ {
+  "id": 309,
+  "en": "Paste from the kill ring"
+ },
+ {
+  "id": 310,
+  "en": "Paste your key into the"
+ },
+ {
+  "id": 311,
+  "en": "Path ("
+ },
+ {
+  "id": 312,
+  "en": "Permission presets guide"
+ },
+ {
+  "id": 313,
+  "en": "Persistent coding conventions, style guidelines, and repo constraints."
+ },
+ {
+  "id": 314,
+  "en": "Personal Gemini API keys aren’t supported for Google Workspace,"
+ },
+ {
+  "id": 315,
+  "en": "Personal Gemini API keys in"
+ },
+ {
+  "id": 316,
+  "en": "Personal Google Accounts (such as @gmail.com addresses) can use Google Antigravity on any plan, including the free tier."
+ },
+ {
+  "id": 317,
+  "en": "Personal Google Accounts can also run Gemini models with a personal Gemini API\nkey from Google AI Studio, billed at Gemini API pricing—either in the desktop"
+ },
+ {
+  "id": 318,
+  "en": "Personal Google Accounts only"
+ },
+ {
+  "id": 319,
+  "en": "Physics tick rates,\nServer-Sent Events payloads, market-maker pricing, bot reactions, and Canvas\nrendering all share the same round lifecycle."
+ },
+ {
+  "id": 320,
+  "en": "Pick a"
+ },
+ {
+  "id": 321,
+  "en": "Pin or unpin conversation"
+ },
+ {
+  "id": 322,
+  "en": "Plan slice"
+ },
+ {
+  "id": 323,
+  "en": "Plan, verify, and review changes across the stack"
+ },
+ {
+  "id": 324,
+  "en": "Plans and pricing"
+ },
+ {
+  "id": 325,
+  "en": "Playable 3D worlds and real-time browser games built from an empty folder with runnable prompts."
+ },
+ {
+  "id": 326,
+  "en": "Playtest browser flows"
+ },
+ {
+  "id": 327,
+  "en": "Pressure-test specs, scope plans, and build explainers"
+ },
+ {
+  "id": 328,
+  "en": "Previous and next follow the order of conversations in the sidebar. Plain"
+ },
+ {
+  "id": 329,
+  "en": "Previous conversation"
+ },
+ {
+  "id": 330,
+  "en": "Previous side panel tab"
+ },
+ {
+  "id": 331,
+  "en": "Product launches, Gemini model updates, engineering deep dives, and release highlights from the Google Antigravity team."
+ },
+ {
+  "id": 332,
+  "en": "Production-grade assets on transparent backgrounds"
+ },
+ {
+  "id": 333,
+  "en": "Prompt box prefixes"
+ },
+ {
+  "id": 334,
+  "en": "Prototype HTML widgets"
+ },
+ {
+  "id": 335,
+  "en": "Python scripts that orchestrate multiple agents in parallel or staged pipelines."
+ },
+ {
+  "id": 336,
+  "en": "Quick reference for commands, CLI launch flags, keyboard shortcuts, prompt prefixes, slash commands, skills, rules, plugins, hooks, and MCP in the Google Antigravity App and Antigravity CLI."
+ },
+ {
+  "id": 337,
+  "en": "Quickstart docs"
+ },
+ {
+  "id": 338,
+  "en": "Quote response text"
+ },
+ {
+  "id": 339,
+  "en": "Quote selected text"
+ },
+ {
+  "id": 340,
+  "en": "Read docs"
+ },
+ {
+  "id": 341,
+  "en": "Read the Google Antigravity Additional Terms of Service governing your use of Antigravity developer tools."
+ },
+ {
+  "id": 342,
+  "en": "Real-time games fail quietly when modules drift."
+ },
+ {
+  "id": 343,
+  "en": "Recently, we launched the Plugin Marketplace in Antigravity with plugins from third-party partners and Google developer platforms."
+ },
+ {
+  "id": 344,
+  "en": "Redo the last undone edit."
+ },
+ {
+  "id": 345,
+  "en": "Reference project files"
+ },
+ {
+  "id": 346,
+  "en": "Reject waiting agent step"
+ },
+ {
+  "id": 347,
+  "en": "Relaunch required"
+ },
+ {
+  "id": 348,
+  "en": "Remote (cloud) agents"
+ },
+ {
+  "id": 349,
+  "en": "Rename the selected conversation in"
+ },
+ {
+  "id": 350,
+  "en": "Reopen last closed tab"
+ }
+]

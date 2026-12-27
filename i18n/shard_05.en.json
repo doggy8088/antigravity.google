@@ -1,0 +1,3846 @@
+[
+ {
+  "id": 4805,
+  "en": "Fixed an issue where SVG files failed to display and showed errors; they now render correctly as images in the file viewer."
+ },
+ {
+  "id": 4806,
+  "en": "Fixed an issue where SVG images without specified dimensions would appear blank or collapsed when opened in the media viewer."
+ },
+ {
+  "id": 4807,
+  "en": "Fixed an issue where URL artifacts pointing at a Google Drive folder offered \"Open Preview\" as their primary action, even though Drive folders cannot be displayed in the preview pane."
+ },
+ {
+  "id": 4808,
+  "en": "Fixed an issue where VS Code Auto Save could overwrite or prematurely resolve active inline diff reviews by keeping deleted lines out of the saved buffer, prompting to disable Auto Save or switch to side-by-side diffs, and deferring diff renderer changes until active reviews finish."
+ },
+ {
+  "id": 4809,
+  "en": "Fixed an issue where a \"No Models Available\" error could flash briefly right after sign-in while models were still loading."
+ },
+ {
+  "id": 4810,
+  "en": "Fixed an issue where a conversation could get stuck showing as still running and never return to idle, most often after pressing Stop."
+ },
+ {
+  "id": 4811,
+  "en": "Fixed an issue where a conversation started without a folder pulled in files and settings from unrelated projects you had open."
+ },
+ {
+  "id": 4812,
+  "en": "Fixed an issue where a custom agent ignored the skills, rules, plugins, and hooks it listed with paths relative to its own folder."
+ },
+ {
+  "id": 4813,
+  "en": "Fixed an issue where a custom icon set on a skill did not appear in the slash command menu, context pills, or step renderers."
+ },
+ {
+  "id": 4814,
+  "en": "Fixed an issue where a hung sandbox initialization prevented subsequent messages from being processed."
+ },
+ {
+  "id": 4815,
+  "en": "Fixed an issue where a markdown link pointing at a heading in the same document opened the file viewer at the project root instead of scrolling to that heading."
+ },
+ {
+  "id": 4816,
+  "en": "Fixed an issue where a plugin with a top-level skill did not load the other skills in its skills folder."
+ },
+ {
+  "id": 4817,
+  "en": "Fixed an issue where a single corrupted or empty project file could cause the entire projects sidebar to appear empty."
+ },
+ {
+  "id": 4818,
+  "en": "Fixed an issue where a single transient service error could end a session. Transient errors are now retried with backoff for about twelve minutes."
+ },
+ {
+  "id": 4819,
+  "en": "Fixed an issue where a system message could appear twice, or out of order, in the chat transcript."
+ },
+ {
+  "id": 4820,
+  "en": "Fixed an issue where a terminal command step you had expanded collapsed again when the command finished."
+ },
+ {
+  "id": 4821,
+  "en": "Fixed an issue where a turn ending in an error or a scheduled task showed an empty expandable section."
+ },
+ {
+  "id": 4822,
+  "en": "Fixed an issue where agent edits unconditionally opened modified files in the editor, preventing"
+ },
+ {
+  "id": 4823,
+  "en": "Fixed an issue where allowing commands with special characters (like dots or environment variables) could trigger an infinite permission prompt loop."
+ },
+ {
+  "id": 4824,
+  "en": "Fixed an issue where an error that arrived without any tool activity in the turn was dropped instead of shown in the conversation."
+ },
+ {
+  "id": 4825,
+  "en": "Fixed an issue where an escaped dollar sign inside a block math expression prevented the formula from rendering."
+ },
+ {
+  "id": 4826,
+  "en": "Fixed an issue where an extension or automation could briefly show an unavailable error after being restarted."
+ },
+ {
+  "id": 4827,
+  "en": "Fixed an issue where an incomplete WebM video could make every later message in the conversation fail."
+ },
+ {
+  "id": 4828,
+  "en": "Fixed an issue where applying inline diff hunks or agent edits could corrupt"
+ },
+ {
+  "id": 4829,
+  "en": "Fixed an issue where artifacts created in nested subdirectories could fail to appear in the artifacts panel."
+ },
+ {
+  "id": 4830,
+  "en": "Fixed an issue where attachments you sent from the home screen came back in the message box the next time you started a new conversation."
+ },
+ {
+  "id": 4831,
+  "en": "Fixed an issue where background file viewer updates and menus could steal focus while the application window was in the background."
+ },
+ {
+  "id": 4832,
+  "en": "Fixed an issue where browser sign-in could fail permanently if the app disconnected, reloaded, or the computer went to sleep while you were completing sign-in in your browser."
+ },
+ {
+  "id": 4833,
+  "en": "Fixed an issue where bulk"
+ },
+ {
+  "id": 4834,
+  "en": "Fixed an issue where cancelling a new conversation while it was still being created showed a Conversation unavailable notification a few seconds later."
+ },
+ {
+  "id": 4835,
+  "en": "Fixed an issue where chat autoscroll failed to resume when scrolling near the bottom of a response."
+ },
+ {
+  "id": 4836,
+  "en": "Fixed an issue where choosing Paste from the message box's right-click menu did not paste."
+ },
+ {
+  "id": 4837,
+  "en": "Fixed an issue where choosing a sort order in Display Options did not apply if conversations had previously been reordered by dragging."
+ },
+ {
+  "id": 4838,
+  "en": "Fixed an issue where clicking a comment link would not scroll to the comment if it was located below the visible fold in virtualized file and diff viewers."
+ },
+ {
+  "id": 4839,
+  "en": "Fixed an issue where clicking feedback thumbs-up, thumbs-down, or"
+ },
+ {
+  "id": 4840,
+  "en": "Fixed an issue where clicking the copy button on a failed chat turn did nothing instead of copying the error details to the clipboard."
+ },
+ {
+  "id": 4841,
+  "en": "Fixed an issue where closing the app during enterprise sign-in before choosing a license or project left an incomplete sign-in saved the next time you opened it."
+ },
+ {
+  "id": 4842,
+  "en": "Fixed an issue where comments added to markdown files or artifacts in preview mode attached to the first line instead of the selected text."
+ },
+ {
+  "id": 4843,
+  "en": "Fixed an issue where comments on image files were missing their cropped preview and comment text in the comments modal."
+ },
+ {
+  "id": 4844,
+  "en": "Fixed an issue where configuring duplicate tool names in customizations (such as MCP servers) caused the agent to fail to initialize."
+ },
+ {
+  "id": 4845,
+  "en": "Fixed an issue where confirmation dialogs (such as reverting actions or deleting conversations) focused the close button by default, so pressing Enter dismissed the dialog instead of confirming it."
+ },
+ {
+  "id": 4846,
+  "en": "Fixed an issue where conversation titles in the sidebar would temporarily revert to \"Untitled Conversation\" while updates were loading."
+ },
+ {
+  "id": 4847,
+  "en": "Fixed an issue where conversations briefly appeared in the Conversations section at startup before moving into their projects."
+ },
+ {
+  "id": 4848,
+  "en": "Fixed an issue where copying text containing entity pills dropped the pill labels from the copied text."
+ },
+ {
+  "id": 4849,
+  "en": "Fixed an issue where copying text from dark mode and pasting it into rich-text editors such as Google Docs or Gmail carried over dark background colors and light text."
+ },
+ {
+  "id": 4850,
+  "en": "Fixed an issue where custom agents ignored your global and project rules."
+ },
+ {
+  "id": 4851,
+  "en": "Fixed an issue where custom color themes with transparency or alpha channels caused UI text to render in red."
+ },
+ {
+  "id": 4852,
+  "en": "Fixed an issue where custom theme settings and color modes were not correctly applied on startup, including rejecting hex codes with a leading '#' symbol."
+ },
+ {
+  "id": 4853,
+  "en": "Fixed an issue where denying a tool permission request (for example an MCP tool call) removed the step from the conversation. Denied steps now stay visible with a Rejected label."
+ },
+ {
+  "id": 4854,
+  "en": "Fixed an issue where diffs for files with more than 1000 lines rendered incorrectly."
+ },
+ {
+  "id": 4855,
+  "en": "Fixed an issue where disabled menu items displayed an active pointer cursor instead of a disabled cursor."
+ },
+ {
+  "id": 4856,
+  "en": "Fixed an issue where docked auto-hide tool windows overlapped by or adjacent to the Antigravity tool window failed to collapse on click or suffered from rendering bleed."
+ },
+ {
+  "id": 4857,
+  "en": "Fixed an issue where double-clicking or triple-clicking text in the file viewer and then dragging did not extend the selection by word or line."
+ },
+ {
+  "id": 4858,
+  "en": "Fixed an issue where empty section headers (such as \"Terminal\") appeared in Settings when all contained settings were disabled."
+ },
+ {
+  "id": 4859,
+  "en": "Fixed an issue where enlarging an image attached to a restored draft showed a broken image."
+ },
+ {
+  "id": 4860,
+  "en": "Fixed an issue where every sandboxed command failed with \"Access is denied\" on Windows when PowerShell was installed from the Microsoft Store."
+ },
+ {
+  "id": 4861,
+  "en": "Fixed an issue where expanded tool steps and collapsible sections could collapse or remount when earlier steps updated during long conversations."
+ },
+ {
+  "id": 4862,
+  "en": "Fixed an issue where expired or rejected enterprise sign-in credentials stayed cached, leaving the app in a state you could not sign back in from."
+ },
+ {
+  "id": 4863,
+  "en": "Fixed an issue where extension state queries with an empty key filter returned an empty object instead of all stored settings."
+ },
+ {
+  "id": 4864,
+  "en": "Fixed an issue where external links (such as Terms of Service in the Settings window) did not open in the default system browser."
+ },
+ {
+  "id": 4865,
+  "en": "Fixed an issue where file search within workspaces could fail with a 'No such file or directory' error."
+ },
+ {
+  "id": 4866,
+  "en": "Fixed an issue where files in .git, .env, and .vscode directories could be modified without a permission prompt under Default and Request Review permission presets."
+ },
+ {
+  "id": 4867,
+  "en": "Fixed an issue where folders added to the prompt displayed file icons instead of folder icons."
+ },
+ {
+  "id": 4868,
+  "en": "Fixed an issue where form controls and scrollbars inside generative UI widgets did not adapt to the dark or light theme."
+ },
+ {
+  "id": 4869,
+  "en": "Fixed an issue where full-page HTML artifacts showed as a short strip at the top of the side panel."
+ },
+ {
+  "id": 4870,
+  "en": "Fixed an issue where git hooks or global git configuration on your machine could stop the app from saving its internal checkpoints."
+ },
+ {
+  "id": 4871,
+  "en": "Fixed an issue where goal progress and summary sections were missing from the chat interface during /goal execution."
+ },
+ {
+  "id": 4872,
+  "en": "Fixed an issue where holding down a keyboard shortcut such as Cmd+B or Ctrl+B repeatedly toggled the sidebar or side pane open and closed."
+ },
+ {
+  "id": 4873,
+  "en": "Fixed an issue where hover cards stayed open after switching windows, moving the cursor outside the window, or dragging items."
+ },
+ {
+  "id": 4874,
+  "en": "Fixed an issue where icons and logos across menus, toolbars, and the sidebar could render blank or lose their color gradients."
+ },
+ {
+  "id": 4875,
+  "en": "Fixed an issue where image attachments in the chat composer were lost when switching between conversations."
+ },
+ {
+  "id": 4876,
+  "en": "Fixed an issue where image attachments in the message composer were lost when switching between conversations."
+ },
+ {
+  "id": 4877,
+  "en": "Fixed an issue where images uploaded or pasted into the chat composer alongside a comment on an artifact were left out of the message sent to the model."
+ },
+ {
+  "id": 4878,
+  "en": "Fixed an issue where inline markdown diff blocks could occasionally render as empty boxes."
+ },
+ {
+  "id": 4879,
+  "en": "Fixed an issue where keyboard shortcuts such as Ctrl+/ and Ctrl+M were not routed to the focused pane in split-pane layouts."
+ },
+ {
+  "id": 4880,
+  "en": "Fixed an issue where line numbers were incorrectly displayed on file pills for images, audio, and video files in the chat."
+ },
+ {
+  "id": 4881,
+  "en": "Fixed an issue where links and code in the agent's question options showed as raw markdown."
+ },
+ {
+  "id": 4882,
+  "en": "Fixed an issue where live-streamed subagent steps would display as generic text instead of rich cards."
+ },
+ {
+  "id": 4883,
+  "en": "Fixed an issue where long terminal commands in permission prompts caused the popup layout to overflow."
+ },
+ {
+  "id": 4884,
+  "en": "Fixed an issue where newly added files in the review pane displayed an inaccurate added line count due to trailing newlines."
+ },
+ {
+  "id": 4885,
+  "en": "Fixed an issue where newly created conversations in the sidebar temporarily displayed raw link text instead of clean @-mention names."
+ },
+ {
+  "id": 4886,
+  "en": "Fixed an issue where one invalid or unsupported MCP server configuration would prevent all other configured MCP servers from loading."
+ },
+ {
+  "id": 4887,
+  "en": "Fixed an issue where open files were duplicated in @ mention search results and folder paths with special characters were displayed with percent encoding."
+ },
+ {
+  "id": 4888,
+  "en": "Fixed an issue where opening Settings or artifact files from different UI entry points or split editor groups could spawn duplicate editor tabs."
+ },
+ {
+  "id": 4889,
+  "en": "Fixed an issue where opening Settings, an artifact, or a terminal in its own tab could show a blank screen."
+ },
+ {
+  "id": 4890,
+  "en": "Fixed an issue where opening a PDF, Word, Excel, or PowerPoint artifact showed the file's raw contents as unreadable text. These files now show a message with a download link instead."
+ },
+ {
+  "id": 4891,
+  "en": "Fixed an issue where opening a diff preview for non-UTF-8 files (such as"
+ },
+ {
+  "id": 4892,
+  "en": "Fixed an issue where opening the terminal on Windows did nothing until the app lost and regained focus."
+ },
+ {
+  "id": 4893,
+  "en": "Fixed an issue where pasting a message that contained a slash command sent only the command name to the agent instead of its full instructions."
+ },
+ {
+  "id": 4894,
+  "en": "Fixed an issue where pasting text into the integrated terminal using Ctrl+V failed unless clipboard read permissions were explicitly granted."
+ },
+ {
+  "id": 4895,
+  "en": "Fixed an issue where permission settings accumulated duplicate entries, which made conversation files grow very large and slowed the app down."
+ },
+ {
+  "id": 4896,
+  "en": "Fixed an issue where pinning, archiving, or restoring a conversation that was no longer available on disk appeared to succeed. The action is now reverted and an explanatory notification is shown."
+ },
+ {
+  "id": 4897,
+  "en": "Fixed an issue where pressing Cmd+L or Ctrl+L sometimes didn't move the cursor to the message box after you selected text in the conversation."
+ },
+ {
+  "id": 4898,
+  "en": "Fixed an issue where pressing Ctrl+Left or Ctrl+Right on Windows and Linux jumped across the entire prompt when the message box started with an @ mention or slash command chip."
+ },
+ {
+  "id": 4899,
+  "en": "Fixed an issue where pressing Up or Down inside a multiline prompt navigated prompt history instead of moving the cursor between lines unless already at the start or end."
+ },
+ {
+  "id": 4900,
+  "en": "Fixed an issue where previously configured command permission allow and deny rules were ignored after migrating to the updated permissions system."
+ },
+ {
+  "id": 4901,
+  "en": "Fixed an issue where project artifacts would fail to load if the conversation was not active in the sidebar."
+ },
+ {
+  "id": 4902,
+  "en": "Fixed an issue where project folder names with special characters or spaces were improperly decoded twice."
+ },
+ {
+  "id": 4903,
+  "en": "Fixed an issue where queued agent messages could be delivered and displayed out of order on Windows clients."
+ },
+ {
+  "id": 4904,
+  "en": "Fixed an issue where quoted text and context items in question headers appeared as raw markup instead of interactive pills."
+ },
+ {
+  "id": 4905,
+  "en": "Fixed an issue where quoting chat text containing file links or mentions inserted unwanted line breaks into the quoted text."
+ },
+ {
+  "id": 4906,
+  "en": "Fixed an issue where rapid consecutive agent status updates caused repeated notification chime sounds."
+ },
+ {
+  "id": 4907,
+  "en": "Fixed an issue where renamed conversations did not show up when you searched for their new name."
+ },
+ {
+  "id": 4908,
+  "en": "Fixed an issue where renaming a conversation from the header menu did not work on mobile web browsers."
+ },
+ {
+  "id": 4909,
+  "en": "Fixed an issue where reopening an older conversation could re-apply that conversation's earlier file edits to your project and overwrite newer work."
+ },
+ {
+  "id": 4910,
+  "en": "Fixed an issue where resolved inline diff views could reopen after reloading a workspace or switching solutions, and ensured open diff tabs close cleanly when changing workspaces."
+ },
+ {
+  "id": 4911,
+  "en": "Fixed an issue where restarting an MCP server could leave it stopped."
+ },
+ {
+  "id": 4912,
+  "en": "Fixed an issue where returning focus to a Markdown preview, artifact, or review diff in the side pane scrolled it back to the top."
+ },
+ {
+  "id": 4913,
+  "en": "Fixed an issue where reverting a conversation could make the message toolbar briefly disappear, or leave an outdated message on screen after you sent new messages."
+ },
+ {
+  "id": 4914,
+  "en": "Fixed an issue where reverting could occasionally delete files edited by the agent."
+ },
+ {
+  "id": 4915,
+  "en": "Fixed an issue where rules and workflows could not be created."
+ },
+ {
+  "id": 4916,
+  "en": "Fixed an issue where saving images and other media from a conversation could fail."
+ },
+ {
+  "id": 4917,
+  "en": "Fixed an issue where screen readers did not announce the name, selected value, or options of dropdown menus in Settings."
+ },
+ {
+  "id": 4918,
+  "en": "Fixed an issue where screen readers dropped rapid status updates or missed repeated notifications like clipboard confirmations. Very long announcements are now shortened at a sentence boundary with a spoken notice."
+ },
+ {
+  "id": 4919,
+  "en": "Fixed an issue where scrolling inside the file path dropdown would also scroll the main file path bar in the background."
+ },
+ {
+  "id": 4920,
+  "en": "Fixed an issue where scrolling up in long conversations could stall after collapsed tool steps, unloading earlier turns could jump the scroll position, and page bounds could collapse to zero."
+ },
+ {
+  "id": 4921,
+  "en": "Fixed an issue where search matches were not highlighted when searching within a file."
+ },
+ {
+  "id": 4922,
+  "en": "Fixed an issue where searching for text within markdown previews returned no results."
+ },
+ {
+  "id": 4923,
+  "en": "Fixed an issue where selected checkbox options in menus changed text color, ensuring consistent styling across all menu items."
+ },
+ {
+  "id": 4924,
+  "en": "Fixed an issue where selected rows in the file tree and file path menus rendered with a heavy blue fill."
+ },
+ {
+  "id": 4925,
+  "en": "Fixed an issue where selecting text in an assistant response failed to show the \"Quote\" button if the mouse drag released below the message bubble."
+ },
+ {
+  "id": 4926,
+  "en": "Fixed an issue where selecting the image pill on a file step opened the image in the side pane and also expanded the step to show a second copy."
+ },
+ {
+  "id": 4927,
+  "en": "Fixed an issue where sending feedback with large diagnostic logs attached failed, and removed an empty gap in the feedback form."
+ },
+ {
+  "id": 4928,
+  "en": "Fixed an issue where sending review comments without any message text while the agent was working showed \"Empty message\" in the queued messages card instead of the number of comments."
+ },
+ {
+  "id": 4929,
+  "en": "Fixed an issue where signed-in users clicking \"Manage\" in Settings briefly saw an unauthenticated account overlay."
+ },
+ {
+  "id": 4930,
+  "en": "Fixed an issue where signing in or out in the Settings window could trigger a sign-in redirect loop or lose the active workspace context."
+ },
+ {
+  "id": 4931,
+  "en": "Fixed an issue where signing in with a personal account after using a business account failed with a project access error."
+ },
+ {
+  "id": 4932,
+  "en": "Fixed an issue where slash commands unavailable to a selected custom agent were incorrectly shown in the command menu."
+ },
+ {
+  "id": 4933,
+  "en": "Fixed an issue where starting a new conversation could show a false crash recovery notice."
+ },
+ {
+  "id": 4934,
+  "en": "Fixed an issue where starting a new conversation or switching conversations discarded pending agent edits instead of saving them to disk."
+ },
+ {
+  "id": 4935,
+  "en": "Fixed an issue where stray characters appeared at the terminal prompt after you reopened the terminal or reloaded the app."
+ },
+ {
+  "id": 4936,
+  "en": "Fixed an issue where subagents running side by side disappeared from the conversation when one of them reported progress."
+ },
+ {
+  "id": 4937,
+  "en": "Fixed an issue where subagents that had already finished could keep showing as running, which also left follow-up messages queued until restart."
+ },
+ {
+  "id": 4938,
+  "en": "Fixed an issue where switching between docked tool window tabs could leave the Antigravity view blank or hidden until resized."
+ },
+ {
+  "id": 4939,
+  "en": "Fixed an issue where temporary network disruptions or DNS lookup timeouts during startup caused permanent account failure screens instead of automatically retrying."
+ },
+ {
+  "id": 4940,
+  "en": "Fixed an issue where the"
+ },
+ {
+  "id": 4941,
+  "en": "Fixed an issue where the AI credit overages setting appeared off after a reload, hiding the credits row until you turned it on again."
+ },
+ {
+  "id": 4942,
+  "en": "Fixed an issue where the Add Comment button moved out of reach when you commented on the last lines of an artifact."
+ },
+ {
+  "id": 4943,
+  "en": "Fixed an issue where the Narrow conversation width setting silently fell back to the default width."
+ },
+ {
+  "id": 4944,
+  "en": "Fixed an issue where the Review tab would get stuck loading when trying to display binary files or files that failed to load, replacing the spinner with an informative message."
+ },
+ {
+  "id": 4945,
+  "en": "Fixed an issue where the UI would show an infinite loading spinner instead of falling back to agent edits when version control features were unavailable."
+ },
+ {
+  "id": 4946,
+  "en": "Fixed an issue where the Windows auto-updater fails to detect new releases. Manually install the latest update if you are on version 1.16.5 or 1.18.3."
+ },
+ {
+  "id": 4947,
+  "en": "Fixed an issue where the agent could hang indefinitely after subagents finished executing."
+ },
+ {
+  "id": 4948,
+  "en": "Fixed an issue where the agent failed when attaching images or media files on Windows machines."
+ },
+ {
+  "id": 4949,
+  "en": "Fixed an issue where the agent produced Mermaid diagram types the app cannot render, such as Gantt charts and timelines."
+ },
+ {
+  "id": 4950,
+  "en": "Fixed an issue where the agent reading an incomplete or truncated MP4 or MOV video could make every later message in the conversation fail."
+ },
+ {
+  "id": 4951,
+  "en": "Fixed an issue where the agent still prompted for permission to read or write artifact files from other projects when file access outside the current project was already allowed."
+ },
+ {
+  "id": 4952,
+  "en": "Fixed an issue where the agent was blocked from reading builtin customizations and skills due to sandbox restrictions."
+ },
+ {
+  "id": 4953,
+  "en": "Fixed an issue where the agent's temporary working files opened as artifacts instead of in the File Viewer."
+ },
+ {
+  "id": 4954,
+  "en": "Fixed an issue where the app could freeze for several seconds after reconnecting following a period of inactivity, which was most noticeable with a large number of conversations."
+ },
+ {
+  "id": 4955,
+  "en": "Fixed an issue where the app doesn't request microphone permission when enabling \"Record Audio\" for the first time."
+ },
+ {
+  "id": 4956,
+  "en": "Fixed an issue where the application header and top menu bar failed to display on Linux."
+ },
+ {
+  "id": 4957,
+  "en": "Fixed an issue where the chat input box lost focus after switching conversations using keyboard shortcuts."
+ },
+ {
+  "id": 4958,
+  "en": "Fixed an issue where the chat panel could unexpectedly steal keyboard focus from the active editor or terminal."
+ },
+ {
+  "id": 4959,
+  "en": "Fixed an issue where the conversation history truncation notice appeared at the bottom of the chat instead of at the point where earlier messages were cleared."
+ },
+ {
+  "id": 4960,
+  "en": "Fixed an issue where the conversation stopped following new output after the window resized or an approval request closed."
+ },
+ {
+  "id": 4961,
+  "en": "Fixed an issue where the file tree sidebar didn't appear in the File Viewer, including when viewing files from conversations that aren't part of a project."
+ },
+ {
+  "id": 4962,
+  "en": "Fixed an issue where the highlighted option in the @-mention menu could scroll out of view when navigating with the arrow keys."
+ },
+ {
+  "id": 4963,
+  "en": "Fixed an issue where the license picker during onboarding could grow taller than the window and cover the buttons below it. Long license lists now scroll inside the card, with a fade at the top or bottom edge when there is more to see."
+ },
+ {
+  "id": 4964,
+  "en": "Fixed an issue where the message box was replaced by an error when all of a conversation's folders were missing. You can now keep typing while a banner warns you about the missing folders."
+ },
+ {
+  "id": 4965,
+  "en": "Fixed an issue where the model list was empty after you signed out and signed back in."
+ },
+ {
+  "id": 4966,
+  "en": "Fixed an issue where the model selector could crash if available models failed to load or returned empty groups."
+ },
+ {
+  "id": 4967,
+  "en": "Fixed an issue where the projects list in settings could not be collapsed again after you expanded it."
+ },
+ {
+  "id": 4968,
+  "en": "Fixed an issue where the quota reset time in the model selector was cut off mid-sentence. It now shows a compact duration, with the full text in the tooltip."
+ },
+ {
+  "id": 4969,
+  "en": "Fixed an issue where the scroll-to-bottom button remained visible when viewing trailing whitespace past the latest message, and resolved tooltip flickering during streaming responses."
+ },
+ {
+  "id": 4970,
+  "en": "Fixed an issue where the side pane's tabs ran underneath the controls in the top-left corner of the window when the pane was maximized and the sidebar was collapsed."
+ },
+ {
+  "id": 4971,
+  "en": "Fixed an issue where the side panel overflow menu incorrectly marked the last-clicked action with a checkmark."
+ },
+ {
+  "id": 4972,
+  "en": "Fixed an issue where the slash command menu and input suggestions displayed commands unsupported by the active custom agent."
+ },
+ {
+  "id": 4973,
+  "en": "Fixed an issue where the title bar Forward button could stay disabled, and where the Back and Forward tooltips on Windows and Linux showed shortcuts that did nothing."
+ },
+ {
+  "id": 4974,
+  "en": "Fixed an issue where titles for long-running conversations could unexpectedly change to an older message."
+ },
+ {
+  "id": 4975,
+  "en": "Fixed an issue where typing @file: did not show project file suggestions until you typed another character."
+ },
+ {
+  "id": 4976,
+  "en": "Fixed an issue where unsaved edits to artifact comments could be lost when switching tabs or moving the cursor away."
+ },
+ {
+  "id": 4977,
+  "en": "Fixed an issue where updated images in chat could keep showing stale, cached versions; they now refresh on reload."
+ },
+ {
+  "id": 4978,
+  "en": "Fixed an issue where users authenticated using Workforce Identity Federation (WIF / Enterprise sign-in) were logged out prematurely after one hour due to token refresh endpoint routing."
+ },
+ {
+  "id": 4979,
+  "en": "Fixed an issue where web search returned no summary when the search summarizer used a reasoning model."
+ },
+ {
+  "id": 4980,
+  "en": "Fixed an issue where wide markdown tables could bleed outside a pinned message or show through behind it while scrolling."
+ },
+ {
+  "id": 4981,
+  "en": "Fixed an issue where workspace context was lost when navigating to the history page or other views."
+ },
+ {
+  "id": 4982,
+  "en": "Fixed an issue where your answers to the agent's questions briefly showed as \"No answer provided\" while the agent continued."
+ },
+ {
+  "id": 4983,
+  "en": "Fixed an issue where your saved settings and project list could be overwritten when the app failed to read its state file."
+ },
+ {
+  "id": 4984,
+  "en": "Fixed an issue where your settings stopped working after the settings file was saved in Windows Notepad or with PowerShell, which add an invisible character to the start of the file."
+ },
+ {
+  "id": 4985,
+  "en": "Fixed an issue where, after you changed the model in one conversation, switching to another conversation could show the wrong model."
+ },
+ {
+  "id": 4986,
+  "en": "Fixed an issue where, on Windows, removing or updating a Build With Google plugin such as Dart and Flutter could fail because the plugin was still running."
+ },
+ {
+  "id": 4987,
+  "en": "Fixed an issue with broken text selection anchoring when adding comments to files or artifacts."
+ },
+ {
+  "id": 4988,
+  "en": "Fixed an issue with cleaning up old SSH server instances."
+ },
+ {
+  "id": 4989,
+  "en": "Fixed an issue with the telemetry settings toggle on the settings page."
+ },
+ {
+  "id": 4990,
+  "en": "Fixed artifact list rendering bugs involving wide CJK characters and emoji, boundary handling when entries disappear, and viewport scrolling overflow."
+ },
+ {
+  "id": 4991,
+  "en": "Fixed artifact review failing to trigger when a directory name above"
+ },
+ {
+  "id": 4992,
+  "en": "Fixed artifact review webviews clearing their own"
+ },
+ {
+  "id": 4993,
+  "en": "Fixed artifacts in the Remote Control companion rendering as plain"
+ },
+ {
+  "id": 4994,
+  "en": "Fixed artifacts written into a subdirectory of a conversation's artifact directory, such as"
+ },
+ {
+  "id": 4995,
+  "en": "Fixed attaching Ogg audio and video files such as"
+ },
+ {
+  "id": 4996,
+  "en": "Fixed authentication error handling to gracefully handle unsigned-in states by returning an empty configuration and suppressing noisy error logs."
+ },
+ {
+  "id": 4997,
+  "en": "Fixed authentication race conditions that could cause error loops when signing in again or leave stale account state after signing out."
+ },
+ {
+  "id": 4998,
+  "en": "Fixed backend server readiness checks failing behind localhost proxy settings, validated the working directory before spawning when a workspace folder is deleted, and added automatic rollback if binary promotion fails on Windows."
+ },
+ {
+  "id": 4999,
+  "en": "Fixed bash mode argument escaping (preventing swallowed stdout) and defaulted shell resolution to PowerShell."
+ },
+ {
+  "id": 5000,
+  "en": "Fixed blank webview screens and reduced latency when opening secondary panels (Settings, Artifacts, and Terminal) by skipping redundant loading-screen rebuilds once the backend server connection is cached."
+ },
+ {
+  "id": 5001,
+  "en": "Fixed bug that prevented MCP servers from loading"
+ },
+ {
+  "id": 5002,
+  "en": "Fixed bug that prevented MCP servers from loading and bug that prevented accessing workspace-specific settings."
+ },
+ {
+  "id": 5003,
+  "en": "Fixed bug that prevented accessing workspace-specific settings"
+ },
+ {
+  "id": 5004,
+  "en": "Fixed bug that prevented new users from completing onboarding."
+ },
+ {
+  "id": 5005,
+  "en": "Fixed built-in skills, rules, and plugins being stripped when an agent configured"
+ },
+ {
+  "id": 5006,
+  "en": "Fixed canceled conversation and workspace creation requests continuing to provision resources in the background; aborted requests now stop immediately."
+ },
+ {
+  "id": 5007,
+  "en": "Fixed cancelled or killed subagents remaining stuck in the \"Running\" state in the UI task drawer across ancestor conversations."
+ },
+ {
+  "id": 5008,
+  "en": "Fixed certain artifact files not being recognized as artifacts and missing the 'Proceed' button in the chat UI on Windows."
+ },
+ {
+  "id": 5009,
+  "en": "Fixed clicking"
+ },
+ {
+  "id": 5010,
+  "en": "Fixed clicking chat file links with"
+ },
+ {
+  "id": 5011,
+  "en": "Fixed clipboard corruption of CJK and other non-ASCII text when copying on Windows."
+ },
+ {
+  "id": 5012,
+  "en": "Fixed closing a tab with active inline diffs so selecting"
+ },
+ {
+  "id": 5013,
+  "en": "Fixed code-block corruption where"
+ },
+ {
+  "id": 5014,
+  "en": "Fixed cold-start token endpoint routing to prevent HTTP 429 resource exhaustion errors on launch, and cached account authentication status to eliminate redundant backend checks on user interactions."
+ },
+ {
+  "id": 5015,
+  "en": "Fixed color contrast in Agent Manager terminals."
+ },
+ {
+  "id": 5016,
+  "en": "Fixed colors being reduced to 256 colors in iTerm2 over SSH, where"
+ },
+ {
+  "id": 5017,
+  "en": "Fixed combining"
+ },
+ {
+  "id": 5018,
+  "en": "Fixed command rendering in message history: prefixed slash commands with a caret ("
+ },
+ {
+  "id": 5019,
+  "en": "Fixed commands being auto-approved while the session was in request-review or strict permission mode."
+ },
+ {
+  "id": 5020,
+  "en": "Fixed commands killed by an outside signal (for example when the whole session shuts down mid-run) being recorded as successful runs with exit code 0; such commands now finish as canceled while keeping the output collected before the interruption."
+ },
+ {
+  "id": 5021,
+  "en": "Fixed commands with subcommands (such as"
+ },
+ {
+  "id": 5022,
+  "en": "Fixed console error noise when synchronizing file diff states before the webview is ready."
+ },
+ {
+  "id": 5023,
+  "en": "Fixed context compaction failing when the tool configuration used for compaction checkpoints was rejected in certain scenarios."
+ },
+ {
+  "id": 5024,
+  "en": "Fixed continuous interface redraws when the tasks panel or subagent detail panel was open with no active tasks, significantly reducing idle CPU usage."
+ },
+ {
+  "id": 5025,
+  "en": "Fixed conversation branching and rollbacks failing with"
+ },
+ {
+  "id": 5026,
+  "en": "Fixed conversation jitter and a stranded input box during streaming so transient markdown reflow no longer shifts the pending line and input box upward."
+ },
+ {
+  "id": 5027,
+  "en": "Fixed conversation preview titles derived from the first user message by cutting them at the first line and capping them at 500 characters, so a large pasted or scripted prompt no longer produces a multi-megabyte stored title."
+ },
+ {
+  "id": 5028,
+  "en": "Fixed conversation titles unexpectedly jumping to older messages after trajectory truncation by protecting the title checkpoint."
+ },
+ {
+  "id": 5029,
+  "en": "Fixed conversations breaking after certain tool calls, which previously corrupted the conversation history and blocked all further responses."
+ },
+ {
+  "id": 5030,
+  "en": "Fixed conversations disappearing from the"
+ },
+ {
+  "id": 5031,
+  "en": "Fixed conversations launched without a workspace folder inheriting workspace paths and customizations from other open sessions."
+ },
+ {
+  "id": 5032,
+  "en": "Fixed conversations that collect many images failing on Claude models: images the agent views or you attach are now scaled down to at most 2576 pixels per side (previously 4096), keeping them within the model's limits however many images a conversation contains."
+ },
+ {
+  "id": 5033,
+  "en": "Fixed conversations with active turns or running daemon background tasks failing to auto-resume after a restart."
+ },
+ {
+  "id": 5034,
+  "en": "Fixed copying text from the artifact viewer when"
+ },
+ {
+  "id": 5035,
+  "en": "Fixed corrupted file edits in documents containing non-ASCII text (CJK characters, accented letters, emoji) caused by inexact offset matches producing invalid UTF-8."
+ },
+ {
+  "id": 5036,
+  "en": "Fixed corruption of"
+ },
+ {
+  "id": 5037,
+  "en": "Fixed counts in tool steps and the"
+ },
+ {
+  "id": 5038,
+  "en": "Fixed cramped vertical spacing on cards above the chat input, such as queued messages and input notifications."
+ },
+ {
+  "id": 5039,
+  "en": "Fixed crashes and synchronization issues when deleting persistent state across tabs."
+ },
+ {
+  "id": 5040,
+  "en": "Fixed crashes in the file and artifact viewers, including SVG previews."
+ },
+ {
+  "id": 5041,
+  "en": "Fixed custom"
+ },
+ {
+  "id": 5042,
+  "en": "Fixed custom MCP server disabling using the TUI. Resolved a directory path mismatch where pressing the"
+ },
+ {
+  "id": 5043,
+  "en": "Fixed custom agents that declare"
+ },
+ {
+  "id": 5044,
+  "en": "Fixed custom subagents created with"
+ },
+ {
+  "id": 5045,
+  "en": "Fixed custom subagents losing configured"
+ },
+ {
+  "id": 5046,
+  "en": "Fixed customization discovery logging spurious errors when accessing temporary directories or paths outside the active workspace."
+ },
+ {
+  "id": 5047,
+  "en": "Fixed customization rules being loaded twice when a rules directory is reachable through a symlink."
+ },
+ {
+  "id": 5048,
+  "en": "Fixed deleted conversations being recreated as empty, schema-less SQLite database files when background queries reconnected after deletion."
+ },
+ {
+  "id": 5049,
+  "en": "Fixed deleting into a collapsed paste placeholder removing one character at a time, which left a visible fragment in the prompt while the full pasted content was still submitted; the block is now deleted atomically."
+ },
+ {
+  "id": 5050,
+  "en": "Fixed deleting, toggling, and opening custom agents."
+ },
+ {
+  "id": 5051,
+  "en": "Fixed diff view behavior when opening resolved versus unresolved files from the"
+ },
+ {
+  "id": 5052,
+  "en": "Fixed diffs and Review Changes opening unexpectedly during background syncs."
+ },
+ {
+  "id": 5053,
+  "en": "Fixed direct Gemini API mode getting stuck on the sign-in screen instead of launching into the main UI, and resolved failures with custom"
+ },
+ {
+  "id": 5054,
+  "en": "Fixed disabled plugins disappearing from the"
+ },
+ {
+  "id": 5055,
+  "en": "Fixed disabled plugins still running their hooks and contributing other customizations, which could keep a broken hook active and break file-editing tools even after the plugin was turned off."
+ },
+ {
+  "id": 5056,
+  "en": "Fixed distorted startup banner rendering in Cloud Shell by automatically enabling a conservative rendering mode for web terminals."
+ },
+ {
+  "id": 5057,
+  "en": "Fixed duplicate agent entries appearing in the"
+ },
+ {
+  "id": 5058,
+  "en": "Fixed duplicate permission grants accumulating in configuration settings across session reloads and subagent invocations."
+ },
+ {
+  "id": 5059,
+  "en": "Fixed duplicate titles and cramped spacing on the license selection screen."
+ },
+ {
+  "id": 5060,
+  "en": "Fixed dynamic reloading of custom skills and system slash commands, ensuring they are instantly discovered in autocomplete upon conversation switch or"
+ },
+ {
+  "id": 5061,
+  "en": "Fixed dynamically defined subagents by transitioning definitions from JSON to Markdown format, fixing an issue where dynamically created subagents failed to invoke."
+ },
+ {
+  "id": 5062,
+  "en": "Fixed eligibility error messages so the CLI shows the real reason again instead of defaulting to a generic \"unknown reason\"."
+ },
+ {
+  "id": 5063,
+  "en": "Fixed empty or stale side-by-side virtual diff documents when opening percent-encoded file paths or refreshing diff contents across turns."
+ },
+ {
+  "id": 5064,
+  "en": "Fixed environment flag parsing to prevent ignored disablement flags."
+ },
+ {
+  "id": 5065,
+  "en": "Fixed erratic behavior and lag in slash command autocomplete during network instability."
+ },
+ {
+  "id": 5066,
+  "en": "Fixed expanded"
+ },
+ {
+  "id": 5067,
+  "en": "Fixed fallback skill discovery in Standalone mode: ensures custom/fallback skills are successfully loaded even if the standard configuration directory is missing, and added automatic path deduplication to prevent duplicates."
+ },
+ {
+  "id": 5068,
+  "en": "Fixed file citations in a response losing their line numbers, so a cited range renders as"
+ },
+ {
+  "id": 5069,
+  "en": "Fixed file edits with diffs larger than 1 MiB exceeding the conversation storage limit and force-clearing the session; oversized edits now preserve their line-change statistics while omitting the raw diff body from stored conversation history and skipping the elided diff during"
+ },
+ {
+  "id": 5070,
+  "en": "Fixed file links in agent responses whose line anchor was percent-encoded, such as"
+ },
+ {
+  "id": 5071,
+  "en": "Fixed file writes being reported as failures after successfully saving to disk, preventing unnecessary agent retry loops on large files and notebooks."
+ },
+ {
+  "id": 5072,
+  "en": "Fixed files and folders whose paths contain spaces,"
+ },
+ {
+  "id": 5073,
+  "en": "Fixed files that subagents write inside their own Git worktree being treated as artifacts, which demanded artifact metadata and left"
+ },
+ {
+  "id": 5074,
+  "en": "Fixed find-in-page (Cmd+F) search to correctly locate and highlight matches in virtualized file views."
+ },
+ {
+  "id": 5075,
+  "en": "Fixed forked conversations inheriting step output data from steps after the fork point, which could collide with new steps produced in the fork."
+ },
+ {
+  "id": 5076,
+  "en": "Fixed frequent application crashes when opening conversations that contain large command outputs. The file viewer now limits the size of files it will display, and large changes in the history are limited to ensure stability."
+ },
+ {
+  "id": 5077,
+  "en": "Fixed full-screen blank flashes in inline mode when content first pushes to scrollback, at the end of a turn, or when clearing the screen with"
+ },
+ {
+  "id": 5078,
+  "en": "Fixed garbled builtin tool headers such as CodeSearch(4 files found...) by mapping generic tool steps back to clean summaries like Read(/path) and CodeSearch(query)."
+ },
+ {
+  "id": 5079,
+  "en": "Fixed global rules being added to the agent's context more than once when"
+ },
+ {
+  "id": 5080,
+  "en": "Fixed headless"
+ },
+ {
+  "id": 5081,
+  "en": "Fixed headless ("
+ },
+ {
+  "id": 5082,
+  "en": "Fixed headless CLI invocations with piped standard output or standard error hanging on exit by setting"
+ },
+ {
+  "id": 5083,
+  "en": "Fixed headless daemon startup banner printing unsupported localhost browser URLs to service manager logs."
+ },
+ {
+  "id": 5084,
+  "en": "Fixed headless runs with"
+ },
+ {
+  "id": 5085,
+  "en": "Fixed high CPU and unbounded render cost on large conversations in no-flickering mode by making index rebuilds idempotent so the conversation index converges instead of growing on every rebuild."
+ },
+ {
+  "id": 5086,
+  "en": "Fixed hovering a message revealing the Stop button on every running subagent card; now only the card you hover shows it."
+ },
+ {
+  "id": 5087,
+  "en": "Fixed image zoom keys ("
+ },
+ {
+  "id": 5088,
+  "en": "Fixed in-progress thinking frames occasionally freezing permanently in the conversation history (for example showing"
+ },
+ {
+  "id": 5089,
+  "en": "Fixed incomplete enterprise sign-ins (for example closing the browser window before finishing license or project selection) leaving behind a stuck partial credential; such credentials are now cleared automatically so sign-in can be retried cleanly."
+ },
+ {
+  "id": 5090,
+  "en": "Fixed inconsistent timestamp formatting in the"
+ },
+ {
+  "id": 5091,
+  "en": "Fixed incorrect key strings by removing the unsupported backtab default binding and correcting invalid"
+ },
+ {
+  "id": 5092,
+  "en": "Fixed inline diff application so unsaved manual edits made before or on top of agent changes are preserved."
+ },
+ {
+  "id": 5093,
+  "en": "Fixed inline diff disposal and"
+ },
+ {
+  "id": 5094,
+  "en": "Fixed inline diff lifecycle issues where starting a new chat auto-accepted pending diffs, closing an editor tab reverted changes on disk, and GitLens showed stale blame annotations on newly added lines."
+ },
+ {
+  "id": 5095,
+  "en": "Fixed inline diff review handling so individual hunk"
+ },
+ {
+  "id": 5096,
+  "en": "Fixed inline diff review lifecycle issues to preserve exact end-of-file bytes and newlines, keep pending reviews editable across window reloads and file renames, and prevent stale creation diffs from overwriting user-modified files."
+ },
+ {
+  "id": 5097,
+  "en": "Fixed inline diff review zones disappearing across consecutive multi-turn agent edits."
+ },
+ {
+  "id": 5098,
+  "en": "Fixed inline diff reviews losing manual user edits made while the agent is generating changes or during an active review, preserving edits across multi-edit turns,"
+ },
+ {
+  "id": 5099,
+  "en": "Fixed installation location when installed using Antigravity 1.0."
+ },
+ {
+  "id": 5100,
+  "en": "Fixed installing, reinstalling, and uninstalling plugins with"
+ },
+ {
+  "id": 5101,
+  "en": "Fixed instructional cycle mode placeholders reappearing in the input prompt after typing and clearing content."
+ },
+ {
+  "id": 5102,
+  "en": "Fixed interactive"
+ },
+ {
+  "id": 5103,
+  "en": "Fixed issues where in-progress prompts and local history edits were discarded during navigation or permission checks."
+ },
+ {
+  "id": 5104,
+  "en": "Fixed keyboard focus rings on sidebar items being clipped or rendering with square corners."
+ },
+ {
+  "id": 5105,
+  "en": "Fixed large WebP images opened by the agent not being scaled down to fit image size limits the way PNG and JPEG images are."
+ },
+ {
+  "id": 5106,
+  "en": "Fixed large background tasks crowding out the prompt by limiting each active item below the input box to a single line."
+ },
+ {
+  "id": 5107,
+  "en": "Fixed layout alignment and spacing in the auxiliary pane so the top-right controls line up with the file header icons below."
+ },
+ {
+  "id": 5108,
+  "en": "Fixed layout boundary overflow, scrolling visibility, and out-of-bounds scrolling bugs in the artifact detail view when inline comments are present."
+ },
+ {
+  "id": 5109,
+  "en": "Fixed light and dark theme background color mismatches across the chat sidebar, settings editor, artifact viewer, and terminal panel."
+ },
+ {
+  "id": 5110,
+  "en": "Fixed lingering artifact comments after dismissing the artifact detail view and corrected no-flickering-mode row math so the status line renders correctly within the viewport."
+ },
+ {
+  "id": 5111,
+  "en": "Fixed links printing as raw escape sequences on terminals that do not implement OSC 8 hyperlinks, such as Terminal.app, and extended the same detection to command output and alert bodies, which still emitted hyperlinks unconditionally."
+ },
+ {
+  "id": 5112,
+  "en": "Fixed links to directories disappearing from agent responses; they now show the directory name, for example"
+ },
+ {
+  "id": 5113,
+  "en": "Fixed long answers and previews periodically jumping back to the top and losing your scroll position while you read."
+ },
+ {
+  "id": 5114,
+  "en": "Fixed long lines and file paths containing CJK or other multi-byte text turning into `"
+ },
+ {
+  "id": 5115,
+  "en": "Fixed long stalls when model requests fail repeatedly: the agent now waits at most 30 seconds between automatic retries instead of up to 4 minutes."
+ },
+ {
+  "id": 5116,
+  "en": "Fixed macOS background service lifecycle issues, legacy script cleanup, and paid Google Cloud project license availability for Remote Control."
+ },
+ {
+  "id": 5117,
+  "en": "Fixed machines set up with the old Remote Control installer script crash-looping after an upgrade; when the CLI is launched by that deprecated background service it now unregisters the service and points to"
+ },
+ {
+  "id": 5118,
+  "en": "Fixed malformed MCP server configurations causing all other servers to fail; invalid entries are now logged and skipped while remaining servers continue loading."
+ },
+ {
+  "id": 5119,
+  "en": "Fixed manual save ("
+ },
+ {
+  "id": 5120,
+  "en": "Fixed markdown custom agents ignoring"
+ },
+ {
+  "id": 5121,
+  "en": "Fixed markdown file links to code symbols dropping their display text and rendering the raw path instead."
+ },
+ {
+  "id": 5122,
+  "en": "Fixed markdown table column alignment when a table cell contains file links that wrap across lines."
+ },
+ {
+  "id": 5123,
+  "en": "Fixed markdown table columns drifting out of alignment when a cell contains emoji such as ⚠️ or 👍🏽 or scripts with combining characters such as Hindi, which affected every session over SSH or inside tmux."
+ },
+ {
+  "id": 5124,
+  "en": "Fixed mcp manager failing to resolve tool schema paths in standalone mode and leaking MCP server subprocesses after shutdown, which previously caused panics and cleanup failures for custom agents loading MCP tools."
+ },
+ {
+  "id": 5125,
+  "en": "Fixed messages sent with"
+ },
+ {
+  "id": 5126,
+  "en": "Fixed mid-conversation model switching to Gemini thinking models failing with"
+ },
+ {
+  "id": 5127,
+  "en": "Fixed misaligned markdown tables containing file links in chat output."
+ },
+ {
+  "id": 5128,
+  "en": "Fixed missing tool call line rendering in collapsed/expanded tool groups for"
+ },
+ {
+  "id": 5129,
+  "en": "Fixed multi-line pastes submitting individual prompts per line on terminals that do not support bracketed paste."
+ },
+ {
+  "id": 5130,
+  "en": "Fixed multi-turn agent edit reviews to preserve the original pre-agent file baseline across consecutive turns before a review is resolved, keep target editor buffers read-only while a diff review is pending, and match active edit sessions using case-insensitive file paths on Windows."
+ },
+ {
+  "id": 5131,
+  "en": "Fixed older conversations failing to load with"
+ },
+ {
+  "id": 5132,
+  "en": "Fixed onboarding stability. Resolved a race condition where a concurrent terminal resize event during onboarding could revert the UI to a blank onboarding screen."
+ },
+ {
+  "id": 5133,
+  "en": "Fixed one-click"
+ },
+ {
+  "id": 5134,
+  "en": "Fixed orphaned Git worktrees accumulating on disk under"
+ },
+ {
+  "id": 5135,
+  "en": "Fixed orphaned annotation files accumulating in local storage when deleting conversations."
+ },
+ {
+  "id": 5136,
+  "en": "Fixed outside-of-workspace file writes being incorrectly auto-approved in always-proceed mode."
+ },
+ {
+  "id": 5137,
+  "en": "Fixed parsing MCP JSON configuration files on Windows when saved with a UTF-8 byte order mark (BOM)."
+ },
+ {
+  "id": 5138,
+  "en": "Fixed paste ("
+ },
+ {
+  "id": 5139,
+  "en": "Fixed pasted text line counting. Corrected line counting for user inputs to ensure extremely long inputs are correctly folded into a"
+ },
+ {
+  "id": 5140,
+  "en": "Fixed path traversal vulnerability in"
+ },
+ {
+  "id": 5141,
+  "en": "Fixed performance issues, rendering loops, and lag when navigating folders using the file path breadcrumbs or the file tree."
+ },
+ {
+  "id": 5142,
+  "en": "Fixed permission checks not respecting the allowlist for nested command substitutions, so a command like echo \"$(dirname $(git rev-parse --show-toplevel))\" now runs without prompting when echo and git are allowlisted, instead of double-counting the nested command and prompting for review."
+ },
+ {
+  "id": 5143,
+  "en": "Fixed permission checks splitting a single command into a pipeline when an argument contained quoted shell metacharacters (such as"
+ },
+ {
+  "id": 5144,
+  "en": "Fixed permission engine matching bugs by escaping regex metacharacters (like"
+ },
+ {
+  "id": 5145,
+  "en": "Fixed personal accounts hitting a resource-exhausted error at startup when saved credentials were restored from the system keyring, and cut the repeated account checks that followed."
+ },
+ {
+  "id": 5146,
+  "en": "Fixed pinning and unpinning a conversation often failing on the first click and snapping back, forcing you to click repeatedly."
+ },
+ {
+  "id": 5147,
+  "en": "Fixed plugin MCP servers that use a variable in a request header, such as"
+ },
+ {
+  "id": 5148,
+  "en": "Fixed plugin import logic to copy the entire plugin directory, preventing it from stripping non-skill directories (like"
+ },
+ {
+  "id": 5149,
+  "en": "Fixed plugin installation path mismatch: updated the"
+ },
+ {
+  "id": 5150,
+  "en": "Fixed plugin names and manifests being case-sensitive where the agent was not:"
+ },
+ {
+  "id": 5151,
+  "en": "Fixed plugin reinstalls leaving behind files deleted from the source by replacing managed plugin directories cleanly, preventing self-directory installation corruption, and cleaning up disabled state entries from"
+ },
+ {
+  "id": 5152,
+  "en": "Fixed plugin skill slash commands being double-prefixed ("
+ },
+ {
+  "id": 5153,
+  "en": "Fixed plugin upgrades leaving old MCP server and sidecar processes running from deleted install directories, and pruned superseded plugin versions and staging directories from the marketplace cache on startup."
+ },
+ {
+  "id": 5154,
+  "en": "Fixed plugin-defined MCP servers resolving relative working directories incorrectly by scoping them directly to the plugin's root directory."
+ },
+ {
+  "id": 5155,
+  "en": "Fixed potential OOM risks when reading large clipboard files by verifying file size before reading."
+ },
+ {
+  "id": 5156,
+  "en": "Fixed precedence resolution so explicitly configured skill and plugin paths take priority over automatically discovered customizations during name collisions."
+ },
+ {
+  "id": 5157,
+  "en": "Fixed pressing"
+ },
+ {
+  "id": 5158,
+  "en": "Fixed print mode ("
+ },
+ {
+  "id": 5159,
+  "en": "Fixed print mode silently downgrading to the default model when --model cannot be resolved by hard-failing with a non-zero exit and listing the available models, while interactive sessions keep the fallback-with-warning behavior."
+ },
+ {
+  "id": 5160,
+  "en": "Fixed proactive feedback prompts triggering prematurely during the first few turns of a session or on transient, recovered tool errors."
+ },
+ {
+  "id": 5161,
+  "en": "Fixed project custom agents in"
+ },
+ {
+  "id": 5162,
+  "en": "Fixed project discovery robustness: updated the CLI to skip invalid or broken symlinks in"
+ },
+ {
+  "id": 5163,
+  "en": "Fixed project migration issues for projects with CJK characters in their titles."
+ },
+ {
+  "id": 5164,
+  "en": "Fixed prompts or model responses blocked by content safety filters failing with generic errors or empty turns by surfacing explicit content-filter stop reasons."
+ },
+ {
+  "id": 5165,
+  "en": "Fixed prompts submitted immediately after login being discarded by queueing them until background account verification finishes."
+ },
+ {
+  "id": 5166,
+  "en": "Fixed questions asked by subagents and workflow agents being lost, which left the subagent waiting forever: the alert now reads"
+ },
+ {
+  "id": 5167,
+  "en": "Fixed queued messages sending automatically after reverting a step."
+ },
+ {
+  "id": 5168,
+  "en": "Fixed quitting the CLI taking around 5 extra seconds before the process exited; shutdown now cancels open streaming connections immediately instead of waiting for a forced timeout."
+ },
+ {
+  "id": 5169,
+  "en": "Fixed raw OSC 8 escape sequences rendering in"
+ },
+ {
+  "id": 5170,
+  "en": "Fixed reading a"
+ },
+ {
+  "id": 5171,
+  "en": "Fixed redundant filesystem customization discovery walks running on every message when no slash commands were invoked."
+ },
+ {
+  "id": 5172,
+  "en": "Fixed redundant in-IDE completion toast notifications appearing when the Antigravity chat panel is already open and displaying the active conversation."
+ },
+ {
+  "id": 5173,
+  "en": "Fixed relative path resolution in Markdown-defined custom agents so relative subagent and plugin paths resolve correctly against the agent definition's directory."
+ },
+ {
+  "id": 5174,
+  "en": "Fixed release manifest and language server download failures on macOS and corporate networks by falling back to Node's bundled root certificates (and"
+ },
+ {
+  "id": 5175,
+  "en": "Fixed remote MCP servers that use OAuth signing you out after a temporary network failure, timeout, or server error; saved sign-ins are now cleared only when the server or its authorization server actually rejects them."
+ },
+ {
+  "id": 5176,
+  "en": "Fixed remote companion UIs connected to an interactive CLI session using Remote Control displaying an unauthenticated sign-in screen instead of the active session's signed-in state."
+ },
+ {
+  "id": 5177,
+  "en": "Fixed reopening an older conversation unexpectedly re-applying its file edits to the workspace."
+ },
+ {
+  "id": 5178,
+  "en": "Fixed repeated \"Choose a repository\" prompts appearing after every inline diff edit in multi-repository workspaces."
+ },
+ {
+  "id": 5179,
+  "en": "Fixed repeated notification permission prompts."
+ },
+ {
+  "id": 5180,
+  "en": "Fixed repeated sign-in prompts on Linux caused by the OS keyring: the CLI now bypasses the keyring when no D-Bus session bus is present (headless hosts and containers), skips it for an hour after a timeout, and uses longer keyring timeouts so a slow-but-successful credential read is no longer cut short and forced into a fresh login."
+ },
+ {
+  "id": 5181,
+  "en": "Fixed requests failing with"
+ },
+ {
+  "id": 5182,
+  "en": "Fixed requests made after your plan quota is used up and your AI credits balance cannot cover them: instead of retrying on"
+ },
+ {
+  "id": 5183,
+  "en": "Fixed restarting an MCP server from"
+ },
+ {
+  "id": 5184,
+  "en": "Fixed restoring partly reviewed inline diffs after"
+ },
+ {
+  "id": 5185,
+  "en": "Fixed resuming a conversation whose history had a missing step, for example after a crash or an interrupted write, hiding the most recent steps and letting new messages overwrite them."
+ },
+ {
+  "id": 5186,
+  "en": "Fixed resuming a long conversation in"
+ },
+ {
+  "id": 5187,
+  "en": "Fixed reviewing earlier conversation turns so the diff view accurately shows cumulative file changes."
+ },
+ {
+  "id": 5188,
+  "en": "Fixed reviewing earlier conversation turns so the diff view opens in a read-only view without overwriting newer file edits on disk."
+ },
+ {
+  "id": 5189,
+  "en": "Fixed rolling back a conversation turn so open inline and side-by-side diff reviews in the editor immediately revert to pre-turn file contents, close side-by-side diff tabs, and clear stored review decisions for the rolled-back turn."
+ },
+ {
+  "id": 5190,
+  "en": "Fixed running subagent elapsed timers freezing on screen while the parent agent was in a waiting state."
+ },
+ {
+  "id": 5191,
+  "en": "Fixed sandbox error reporting so blocked actions are recorded even when the network proxy is disabled."
+ },
+ {
+  "id": 5192,
+  "en": "Fixed sandboxed commands failing with"
+ },
+ {
+  "id": 5193,
+  "en": "Fixed schema validation errors for third-party MCP server tools whose input schemas omit"
+ },
+ {
+  "id": 5194,
+  "en": "Fixed screen reader announcements for side questions, which could be repeated or dropped when browsing question history or when an answer arrived in the background."
+ },
+ {
+  "id": 5195,
+  "en": "Fixed screen reader support for queued messages: queueing a message is now announced along with the queue length and the available actions, and the Send now, Edit, and Delete buttons are labelled."
+ },
+ {
+  "id": 5196,
+  "en": "Fixed selectable reasoning effort configuration for Gemini 3.1 Pro and Gemini 3.5 Flash when authenticating using Gemini API keys."
+ },
+ {
+  "id": 5197,
+  "en": "Fixed separate links to the same URL highlighting together when you hover over one of them in terminals that support clickable links."
+ },
+ {
+  "id": 5198,
+  "en": "Fixed sessions stalling mid-response when a tool result or file diff contained invalid UTF-8."
+ },
+ {
+  "id": 5199,
+  "en": "Fixed settings failing to load when"
+ },
+ {
+  "id": 5200,
+  "en": "Fixed shutdown resource leaks by integrating the shared SQLite summary store for background synchronization and resolving goroutine and database connection leaks on CLI exit."
+ },
+ {
+  "id": 5201,
+  "en": "Fixed sign-in URLs and hyperlinks rendering as garbled escape sequences on terminals that do not support OSC 8 hyperlinks (such as GNU"
+ },
+ {
+  "id": 5202,
+  "en": "Fixed sign-in failing with project access errors after switching from a business account with a selected project to a personal account by resetting cached project and license data."
+ },
+ {
+  "id": 5203,
+  "en": "Fixed signing in to MCP servers whose OAuth client registration responds with HTTP"
+ },
+ {
+  "id": 5204,
+  "en": "Fixed skill path matching and grouping in the"
+ },
+ {
+  "id": 5205,
+  "en": "Fixed skills that ship with the CLI being reported as not built-in, so the"
+ },
+ {
+  "id": 5206,
+  "en": "Fixed skills, rules, workflows, and Markdown agents failing to load with"
+ },
+ {
+  "id": 5207,
+  "en": "Fixed slash commands not being recognized when separated from their arguments by a newline or tab, so a prompt starting with a command followed by a newline is now parsed as a command instead of being sent verbatim."
+ },
+ {
+  "id": 5208,
+  "en": "Fixed slash-command output and alerts where a line exactly as wide as the terminal had its last word pushed to the start of the next line without indentation."
+ },
+ {
+  "id": 5209,
+  "en": "Fixed some bugs related to the Open IDE button."
+ },
+ {
+  "id": 5210,
+  "en": "Fixed spurious"
+ },
+ {
+  "id": 5211,
+  "en": "Fixed spurious \"Out of credits\" errors, where an empty credits response was read as a balance of zero."
+ },
+ {
+  "id": 5212,
+  "en": "Fixed stale credentials lingering after the sign-in server definitively rejects them (for example a revoked or invalidated enterprise account); the CLI now signs you out and clears the stale tokens so you can sign in again cleanly, while temporary network failures, server errors, and rate limits never cost you your session."
+ },
+ {
+  "id": 5213,
+  "en": "Fixed standard editing shortcuts ("
+ },
+ {
+  "id": 5214,
+  "en": "Fixed starting the CLI unpinning conversations or marking them unread in the desktop app."
+ },
+ {
+  "id": 5215,
+  "en": "Fixed startup diagnostics being swallowed into the log file instead of reaching the terminal, including crash notices, the"
+ },
+ {
+  "id": 5216,
+  "en": "Fixed startup issues and recurring User Account Control (UAC) prompts on Windows by registering a scheduled task and resolving access control errors on system PATH directories."
+ },
+ {
+  "id": 5217,
+  "en": "Fixed statusline shortcut hints ("
+ },
+ {
+  "id": 5218,
+  "en": "Fixed statusline subcommand handling and recursive loops: added case-insensitive subcommand parsing (help, delete, reset, enable/on, disable/off) to the /statusline command, providing direct control to toggle or revert custom statuslines and blocking recursive shell hangs during help queries."
+ },
+ {
+  "id": 5219,
+  "en": "Fixed stop hooks that always block hanging the agent forever; after a configurable number of consecutive continuations, the hook can no longer block and the turn ends normally."
+ },
+ {
+  "id": 5220,
+  "en": "Fixed stopping a subagent tree stopping only the conversation it was invoked from, while every descendant subagent and the background tasks they owned kept running and the CLI still reported them as killed."
+ },
+ {
+  "id": 5221,
+  "en": "Fixed stray characters appearing in the prompt every few seconds by restricting periodic input-mode re-arming to terminal multiplexers."
+ },
+ {
+  "id": 5222,
+  "en": "Fixed streamed text corrupting non-ASCII characters into replacement characters, in both the interactive display and"
+ },
+ {
+  "id": 5223,
+  "en": "Fixed subagent status and termination tracking under pubsub batch coalescing so killed subagents are not reset to active by late step updates."
+ },
+ {
+  "id": 5224,
+  "en": "Fixed subagent tasks unexpectedly prompting for tool approval in always-proceed mode while viewing the subagent details panel."
+ },
+ {
+  "id": 5225,
+  "en": "Fixed subagents defined with"
+ },
+ {
+  "id": 5226,
+  "en": "Fixed subagents occasionally appearing stuck in running states in large conversations, resolving delays delivering queued idle messages."
+ },
+ {
+  "id": 5227,
+  "en": "Fixed subagents started with a"
+ },
+ {
+  "id": 5228,
+  "en": "Fixed subagents that stopped on an error, such as running out of quota or model capacity, being shown as"
+ },
+ {
+  "id": 5229,
+  "en": "Fixed submitting"
+ },
+ {
+  "id": 5230,
+  "en": "Fixed switching from a custom agent back to the default agent using"
+ },
+ {
+  "id": 5231,
+  "en": "Fixed temporary files in"
+ },
+ {
+  "id": 5232,
+  "en": "Fixed terminal"
+ },
+ {
+  "id": 5233,
+  "en": "Fixed terminal notifications not firing when the agent stops to ask you a question; with"
+ },
+ {
+  "id": 5234,
+  "en": "Fixed terminal rendering and Kitty keyboard protocol stack handling on exit and screen clear by upgrading Bubble Tea to v2.0.9."
+ },
+ {
+  "id": 5235,
+  "en": "Fixed text like"
+ },
+ {
+  "id": 5236,
+  "en": "Fixed text losing styling after file links where the link's styling reset also cleared surrounding prose formatting."
+ },
+ {
+  "id": 5237,
+  "en": "Fixed text selection drift and incorrect line numbers."
+ },
+ {
+  "id": 5238,
+  "en": "Fixed text selection in the full-screen artifact viewer capturing the line-number gutter and trailing padding; dragging across the viewer now highlights and copies only the document text, with"
+ },
+ {
+  "id": 5239,
+  "en": "Fixed the"
+ },
+ {
+  "id": 5240,
+  "en": "Fixed the \"Use AI Credits\" setting being offered to accounts signed in through a Google Cloud project or application default credentials, where it does not apply."
+ },
+ {
+  "id": 5241,
+  "en": "Fixed the Antigravity tool window resetting to the home screen after restarting Visual Studio by persisting and restoring the last active conversation for the current solution or workspace."
+ },
+ {
+  "id": 5242,
+  "en": "Fixed the CLI aborting at startup on hosts that preload their own allocator through"
+ },
+ {
+  "id": 5243,
+  "en": "Fixed the CLI exiting silently when its language server failed at startup or during execution; failures are now logged to the terminal and exit with a non-zero status."
+ },
+ {
+  "id": 5244,
+  "en": "Fixed the CLI giving up on a slow OS keyring after one second and falling back to empty storage, which forced a re-login; it now waits five seconds, as every other keyring operation already did."
+ },
+ {
+  "id": 5245,
+  "en": "Fixed the CLI keybindings file staying out of sync with /keybindings when new default bindings are introduced by persisting the injected defaults while preserving user overrides."
+ },
+ {
+  "id": 5246,
+  "en": "Fixed the CLI overwriting a"
+ },
+ {
+  "id": 5247,
+  "en": "Fixed the CLI overwriting and discarding unparsed configuration in"
+ },
+ {
+  "id": 5248,
+  "en": "Fixed the CLI refusing every message with"
+ },
+ {
+  "id": 5249,
+  "en": "Fixed the Left and Right arrow keys being captured to navigate the input box suggestion dropdown, so you can move the cursor and edit text again while suggestions are showing."
+ },
+ {
+  "id": 5250,
+  "en": "Fixed the Vim mode cursor stopping inside emoji such as 👩‍💻 or ⚠️ and characters with combining marks such as Devanagari:"
+ },
+ {
+  "id": 5251,
+  "en": "Fixed the agent being blocked from reading your global rules and customization files in"
+ },
+ {
+  "id": 5252,
+  "en": "Fixed the agent hanging indefinitely when the model connection stalled: if no data arrives for 5 minutes the request is now canceled and retried automatically, and a stalled request no longer leaves an empty response step behind."
+ },
+ {
+  "id": 5253,
+  "en": "Fixed the agent hanging when it tried to view a pipe, socket, or device file, and a conversation getting stuck with"
+ },
+ {
+  "id": 5254,
+  "en": "Fixed the agent losing track of its file changes, tasks, and session cost when a background command finished while the agent kept working; they no longer roll back to the point where that command started."
+ },
+ {
+  "id": 5255,
+  "en": "Fixed the agent stalling when a background command it was waiting on crashed or was killed by the system, for example when it ran out of memory; the agent now sees the command finish with its exit code, such as"
+ },
+ {
+  "id": 5256,
+  "en": "Fixed the artifact list marking previously unreviewed, commented, or rejected artifacts as approved when reopening the list."
+ },
+ {
+  "id": 5257,
+  "en": "Fixed the artifact list showing a percent-escaped filename such as"
+ },
+ {
+  "id": 5258,
+  "en": "Fixed the artifact viewer corrupting plain documents by horizontally clipping every document rather than only the diagram artifacts that need it."
+ },
+ {
+  "id": 5259,
+  "en": "Fixed the artifact viewer emitting garbage escape bytes when cycling to image mode on terminals that are detected but cannot actually render Kitty graphics, such as iTerm2."
+ },
+ {
+  "id": 5260,
+  "en": "Fixed the artifact viewer leaving markdown text stuck at its original width after a terminal resize; content now re-wraps to the new window size."
+ },
+ {
+  "id": 5261,
+  "en": "Fixed the artifact viewer losing syntax highlighting when returning from the editor view, and returning to the wrong panel when exiting the artifact detail view."
+ },
+ {
+  "id": 5262,
+  "en": "Fixed the blank screen issue for Enterprise account authentication."
+ },
+ {
+  "id": 5263,
+  "en": "Fixed the browser companion page title to read"
+ },
+ {
+  "id": 5264,
+  "en": "Fixed the built-in"
+ },
+ {
+  "id": 5265,
+  "en": "Fixed the built-in browser inspection tool being wrongly blocked when your organization restricts which tool servers can run."
+ },
+ {
+  "id": 5266,
+  "en": "Fixed the built-in workflow migration helper reporting wrong paths and moving the wrong files on Windows."
+ },
+ {
+  "id": 5267,
+  "en": "Fixed the comment popup following your cursor while dragging, and whole-file comments landing on the first line with no highlight."
+ },
+ {
+  "id": 5268,
+  "en": "Fixed the connected tool server configuration dialog overflowing its window."
+ },
+ {
+  "id": 5269,
+  "en": "Fixed the conversation spinner animation loop continuing to tick in the background after turn completion, eliminating idle CPU wakeups."
+ },
+ {
+  "id": 5270,
+  "en": "Fixed the conversation view freezing for the rest of the session, with no new steps appearing while the agent kept working, after redraws such as several quick terminal resizes in a long conversation; the CLI now reconnects automatically, warns only if reconnecting fails, and sending a new message recovers a lost connection."
+ },
+ {
+  "id": 5271,
+  "en": "Fixed the editor tab dirty indicator ("
+ },
+ {
+  "id": 5272,
+  "en": "Fixed the file-view and file-search tools failing with invalid-UTF-8 errors when a multi-byte character was split at a truncation boundary."
+ },
+ {
+  "id": 5273,
+  "en": "Fixed the first keystroke (such as"
+ },
+ {
+  "id": 5274,
+  "en": "Fixed the headless"
+ },
+ {
+  "id": 5275,
+  "en": "Fixed the message list dropping its header when rewinding or resetting conversation steps."
+ },
+ {
+  "id": 5276,
+  "en": "Fixed the minimized side question button in the composer toolbar so it shows how many side questions are minimized instead of reading like a mode selector."
+ },
+ {
+  "id": 5277,
+  "en": "Fixed the model picker's \"No models available\" state rendering without its header and footer, so it now shows the standard chrome and an"
+ },
+ {
+  "id": 5278,
+  "en": "Fixed the project selector in the input box to ensure you can see and select all your projects when starting a new conversation."
+ },
+ {
+  "id": 5279,
+  "en": "Fixed the prompt cursor drifting away from the end of the text after emoji such as ⚠️ or 👩‍💻, or scripts with combining marks such as Devanagari and Thai, especially inside"
+ },
+ {
+  "id": 5280,
+  "en": "Fixed the prompt editor's cursor becoming misaligned when text wrapped."
+ },
+ {
+  "id": 5281,
+  "en": "Fixed the prompt saving the typed prefix rather than the completed command name to history when an autocompleted slash command was submitted, so up-arrow recall replays what actually ran, and made an alias require an exact match before auto-executing so a partial alias fills the prompt instead of running a command you did not finish typing."
+ },
+ {
+  "id": 5282,
+  "en": "Fixed the prompt to honor a custom Enter binding to"
+ },
+ {
+  "id": 5283,
+  "en": "Fixed the reasoning-effort description under the timeline gauge in the"
+ },
+ {
+  "id": 5284,
+  "en": "Fixed the sandbox not recording blocked network requests when the command itself exited successfully, which hid the fact that a request had been denied."
+ },
+ {
+  "id": 5285,
+  "en": "Fixed the screen going blank after the authentication page."
+ },
+ {
+  "id": 5286,
+  "en": "Fixed the search box in the"
+ },
+ {
+  "id": 5287,
+  "en": "Fixed the sign-in error for accounts that need to verify their identity or appeal a Terms of Service block sometimes showing only"
+ },
+ {
+  "id": 5288,
+  "en": "Fixed the spacebar not toggling an option in multi-select prompts, including the"
+ },
+ {
+  "id": 5289,
+  "en": "Fixed the spinner line flickering to a generic label between quick tool calls."
+ },
+ {
+  "id": 5290,
+  "en": "Fixed the startup banner displaying a Google Cloud Project ID for consumer (non-enterprise) sign-ins."
+ },
+ {
+  "id": 5291,
+  "en": "Fixed the status line reporting model quota that was always one fetch out of date, so it now matches the quota you actually have left."
+ },
+ {
+  "id": 5292,
+  "en": "Fixed the status line reporting the terminal sandbox as disabled when the session was launched with the"
+ },
+ {
+  "id": 5293,
+  "en": "Fixed the status line, the active-items list and the"
+ },
+ {
+  "id": 5294,
+  "en": "Fixed the subagent approval TUI to dynamically render user-defined custom keybindings (such as alternative approval keys) instead of showing hardcoded defaults."
+ },
+ {
+  "id": 5295,
+  "en": "Fixed the terminal or tab title changing to a string like"
+ },
+ {
+  "id": 5296,
+  "en": "Fixed the tool confirmation dialog to accurately check normalized file URIs against active workspace directories, resolving an issue where valid in-workspace file creations and reads were incorrectly flagged with an"
+ },
+ {
+  "id": 5297,
+  "en": "Fixed the workspace trust dialog, the"
+ },
+ {
+  "id": 5298,
+  "en": "Fixed the wrong keyboard shortcut being displayed for toggling the side panel."
+ },
+ {
+  "id": 5299,
+  "en": "Fixed timeout overrides: restricted the default 60-second interaction timeout specifically to subagents, preventing the main agent from being unconditionally capped."
+ },
+ {
+  "id": 5300,
+  "en": "Fixed tool calls to MCP servers accepting arguments the server's own schema never declared, so an invented parameter is now rejected and corrected instead of being silently dropped."
+ },
+ {
+  "id": 5301,
+  "en": "Fixed tool initialization and agent startup failing when launched from an inaccessible or deleted working directory by using absolute URI schemes for in-memory parameter schemas."
+ },
+ {
+  "id": 5302,
+  "en": "Fixed tool invocations and results omitting tool-call IDs when reconstructing request history for Gemini models."
+ },
+ {
+  "id": 5303,
+  "en": "Fixed tool permission prompts for native and MCP tool calls displaying generic titles instead of human-readable action descriptions."
+ },
+ {
+  "id": 5304,
+  "en": "Fixed tools that an MCP server marks to always run in the background executing as blocking calls that stalled the turn."
+ },
+ {
+  "id": 5305,
+  "en": "Fixed trackpad and mouse-wheel scrolling in the conversation view jumping back and forth, most noticeably over SSH or inside tmux, by ignoring the sideways part of diagonal swipes and limiting how far a single fast scroll step can move;"
+ },
+ {
+  "id": 5306,
+  "en": "Fixed trajectory truncation over-pruning conversation history by charging the size budget solely against reclaimable steps rather than protected checkpoints or already-cleared residues."
+ },
+ {
+  "id": 5307,
+  "en": "Fixed transcript corruption caused by background messages appending while context compaction was rewriting the log."
+ },
+ {
+  "id": 5308,
+  "en": "Fixed transient HTTP 502 Bad Gateway errors terminating runs by adding automatic retry handling with backoff."
+ },
+ {
+  "id": 5309,
+  "en": "Fixed transient authentication errors from clock skew by proactively refreshing browser and WIF OAuth tokens 5 minutes before expiration."
+ },
+ {
+  "id": 5310,
+  "en": "Fixed turns triggered from a connected Remote Control session or running across secondary workspaces executing without the CLI session's active permission mode, cycle mode, and non-workspace file access grants."
+ },
+ {
+  "id": 5311,
+  "en": "Fixed two issues in the @-mention menu: categories now narrow as you type instead of waiting for search results to return, and pressing Tab no longer overwrites text you already typed."
+ },
+ {
+  "id": 5312,
+  "en": "Fixed unbounded growth of the SQLite conversation database during background task and subagent wakeups caused by duplicate grants and settings being appended to persisted rows."
+ },
+ {
+  "id": 5313,
+  "en": "Fixed unconfigured or interrupted Google Cloud authentication dropping into broken chat sessions instead of reprompting the sign-in screen."
+ },
+ {
+  "id": 5314,
+  "en": "Fixed variable resolution in plugins, ensuring gemini cli variables like"
+ },
+ {
+  "id": 5315,
+  "en": "Fixed voice dictation sessions longer than 4 minutes failing with a deadline error and erasing the drafted transcription; recordings now automatically stop and finalize at 3 minutes 30 seconds."
+ },
+ {
+  "id": 5316,
+  "en": "Fixed web search ("
+ },
+ {
+  "id": 5317,
+  "en": "Fixed workspace initialization failures when launching the CLI inside dot-prefixed directories (such as  .parent_dir/project ) by scoping path exclusion filters strictly to relative paths inside the workspace rather than rejecting dot-prefixed ancestor directories."
+ },
+ {
+  "id": 5318,
+  "en": "Fixed workspace synchronization when opening or switching Visual Studio solutions and"
+ },
+ {
+  "id": 5319,
+  "en": "Fixed workspace-local hooks defined in"
+ },
+ {
+  "id": 5320,
+  "en": "Fixed your billing project, and the license tier it selects, being lost when the CLI restarted and restored saved credentials from the system keyring."
+ },
+ {
+  "id": 5321,
+  "en": "Fixes"
+ },
+ {
+  "id": 5322,
+  "en": "Fixes a bug where an empty or malformed configuration file caused AGY to fail to load on startup."
+ },
+ {
+  "id": 5323,
+  "en": "Fixes a bug with long conversations with the agent that caused performance issues."
+ },
+ {
+  "id": 5324,
+  "en": "Fixes a webview message serialization conflict affecting third-party extensions such as GitLens"
+ },
+ {
+  "id": 5325,
+  "en": "Fixes conversation restoration across Visual Studio restarts, resolves a chat input focus bug after agent file edits, and improves multi-turn diff review handling."
+ },
+ {
+  "id": 5326,
+  "en": "Fixes for conversation history persistence across Visual Studio restarts, chat input focus after agent file edits, and multi-turn diff review handling"
+ },
+ {
+  "id": 5327,
+  "en": "Fixes for docked tool window tab visibility and chat keyboard focus"
+ },
+ {
+  "id": 5328,
+  "en": "Flag"
+ },
+ {
+  "id": 5329,
+  "en": "Flag Cleanup"
+ },
+ {
+  "id": 5330,
+  "en": "Flag reference"
+ },
+ {
+  "id": 5331,
+  "en": "Flakiness"
+ },
+ {
+  "id": 5332,
+  "en": "Flat directory scanning"
+ },
+ {
+  "id": 5333,
+  "en": "Flexible AI credit pool"
+ },
+ {
+  "id": 5334,
+  "en": "Flexible Plans"
+ },
+ {
+  "id": 5335,
+  "en": "Flexible enterprise billing"
+ },
+ {
+  "id": 5336,
+  "en": "Flexible individual plans"
+ },
+ {
+  "id": 5337,
+  "en": "Flexible routing"
+ },
+ {
+  "id": 5338,
+  "en": "Flight Tracker App"
+ },
+ {
+  "id": 5339,
+  "en": "Flutter Accessibility Agent in action"
+ },
+ {
+  "id": 5340,
+  "en": "Flutter Accessibility custom\nagent"
+ },
+ {
+  "id": 5341,
+  "en": "Flutter and Dart: automated accessibility auditing with custom agents"
+ },
+ {
+  "id": 5342,
+  "en": "Flutter, Science, and Data Agent Kit skills."
+ },
+ {
+  "id": 5343,
+  "en": "Focus Editor"
+ },
+ {
+  "id": 5344,
+  "en": "Focus input"
+ },
+ {
+  "id": 5345,
+  "en": "Focus on Customizing"
+ },
+ {
+  "id": 5346,
+  "en": "Focuses and toggles between inline row buttons:"
+ },
+ {
+  "id": 5347,
+  "en": "Folders"
+ },
+ {
+  "id": 5348,
+  "en": "Follow RPC calls, state transitions, and dataflows from frontend clients through distributed backend services and storage layers."
+ },
+ {
+  "id": 5349,
+  "en": "Follow any on-screen prompts."
+ },
+ {
+  "id": 5350,
+  "en": "Follow the"
+ },
+ {
+  "id": 5351,
+  "en": "Follow the export method based on the window that appears:"
+ },
+ {
+  "id": 5352,
+  "en": "Follow the instructions below to install and manage plugins on your preferred\nsurface:"
+ },
+ {
+  "id": 5353,
+  "en": "Follow the instructions in the terminal to preview your app."
+ },
+ {
+  "id": 5354,
+  "en": "Follow the instructions on the"
+ },
+ {
+  "id": 5355,
+  "en": "Follow the steps on the"
+ },
+ {
+  "id": 5356,
+  "en": "Follow these steps to create or manage rules in Antigravity IDE and extensions:"
+ },
+ {
+  "id": 5357,
+  "en": "Follow these steps to create or manage rules in the Antigravity App:"
+ },
+ {
+  "id": 5358,
+  "en": "Follow these steps to explore generative visualization in your own projects:"
+ },
+ {
+  "id": 5359,
+  "en": "Follow these steps to install the dependencies and import the model checkpoint:"
+ },
+ {
+  "id": 5360,
+  "en": "Footnotes"
+ },
+ {
+  "id": 5361,
+  "en": "For"
+ },
+ {
+  "id": 5362,
+  "en": "For Antigravity CLI,"
+ },
+ {
+  "id": 5363,
+  "en": "For CLI card navigation, history browsing, and"
+ },
+ {
+  "id": 5364,
+  "en": "For Developers"
+ },
+ {
+  "id": 5365,
+  "en": "For IDEs"
+ },
+ {
+  "id": 5366,
+  "en": "For Individuals"
+ },
+ {
+  "id": 5367,
+  "en": "For Model Context Protocol (MCP) server configuration, check out the"
+ },
+ {
+  "id": 5368,
+  "en": "For Organizations"
+ },
+ {
+  "id": 5369,
+  "en": "For Visual Studio Code, Antigravity is available as a lightweight extension in the Visual Studio Code Marketplace. Follow these steps to install it:"
+ },
+ {
+  "id": 5370,
+  "en": "For Visual Studio, Antigravity installs through the Visual Studio Marketplace or directly within the IDE’s extension manager. Follow these steps to install it:"
+ },
+ {
+  "id": 5371,
+  "en": "For a complete walkthrough of plugin discovery and cross-surface\nsynchronization, refer to the"
+ },
+ {
+  "id": 5372,
+  "en": "For a complete walkthrough of the interactive picker, keyboard shortcuts, and details on how the directory-scoped session cache works, refer to the dedicated"
+ },
+ {
+  "id": 5373,
+  "en": "For a detailed explanation of baseline quotas, how credits are consumed, and plan eligibility, refer to the main"
+ },
+ {
+  "id": 5374,
+  "en": "For administrators"
+ },
+ {
+  "id": 5375,
+  "en": "For advanced TUI environment integrations, you can toggle active metrics or\ndeploy custom scripts to generate dynamic status bars and modify your terminal\nwindow titles:"
+ },
+ {
+  "id": 5376,
+  "en": "For advanced terminal layouts or custom status bar displays, you can route active agent metadata into a custom script."
+ },
+ {
+  "id": 5377,
+  "en": "For all other errors, the session terminates immediately. Any turns that previously completed retain their"
+ },
+ {
+  "id": 5378,
+  "en": "For authentication options or enterprise configurations, consult the"
+ },
+ {
+  "id": 5379,
+  "en": "For automated or headless workflows, you can authenticate Antigravity App using Google Cloud"
+ },
+ {
+  "id": 5380,
+  "en": "For browser tasks, walkthroughs often contain screenshots and screen recordings of what the agent built or created in the browser."
+ },
+ {
+  "id": 5381,
+  "en": "For complete control, custom system instructions bypass all default SDK\nscaffolding and environment context, allowing you to pass raw system prompts\ndirectly."
+ },
+ {
+  "id": 5382,
+  "en": "For complete multi-agent lifecycle documentation and engineering patterns, refer\nto the"
+ },
+ {
+  "id": 5383,
+  "en": "For complete plugin manifest and marketplace documentation, refer to the"
+ },
+ {
+  "id": 5384,
+  "en": "For complete workflow details, refer to the"
+ },
+ {
+  "id": 5385,
+  "en": "For complex directives, structured test scenarios, or multi-paragraph instructions, use the built-in multiline features."
+ },
+ {
+  "id": 5386,
+  "en": "For complex skills, add a section that helps the agent choose the right approach\nbased on the situation."
+ },
+ {
+  "id": 5387,
+  "en": "For customized window title formatting, you can route active TUI state details into a custom shell script."
+ },
+ {
+  "id": 5388,
+  "en": "For decades, vital scientific research has been locked inside fragile legacy codebases like Fortran. Using a custom skill within Antigravity, a team deployed Argon to map and execute a complete rewrite into modern Rust. Argon autonomously delivered the modernized codebase, achieving a 1.8x performance boost and memory safety while giving scientists a robust foundation for future work."
+ },
+ {
+  "id": 5389,
+  "en": "For detailed architectural documentation and CLI keybindings, refer to the"
+ },
+ {
+  "id": 5390,
+  "en": "For detailed instructions on artifact navigation and commenting workflows, refer\nto the"
+ },
+ {
+  "id": 5391,
+  "en": "For detailed setup instructions, keyboard shortcuts, and configuration options across all IDEs, check out our"
+ },
+ {
+  "id": 5392,
+  "en": "For details on how credits are tracked, low credit alerts, and settings configuration, refer to the conceptual"
+ },
+ {
+  "id": 5393,
+  "en": "For details on how goal mode intercepts stops, audits deliverables, and how to\ncancel a goal, refer to the"
+ },
+ {
+  "id": 5394,
+  "en": "For details on how the permission engine works, supported actions, and manual configuration, refer to the conceptual"
+ },
+ {
+  "id": 5395,
+  "en": "For details on how to write custom scripts to format the window title, refer to the conceptual"
+ },
+ {
+  "id": 5396,
+  "en": "For details on how to write custom status line scripts and the JSON state payload schema, refer to the conceptual"
+ },
+ {
+  "id": 5397,
+  "en": "For developers"
+ },
+ {
+  "id": 5398,
+  "en": "For developers using Google Antigravity, Gemini 3 Flash offers a distinct advantage: it balances Pro-grade coding performance with the low latency required for a human-in-the-loop agentic experience. Gemini 3 Flash has even better coding and agent capabilities over previous versions, enabling rapid, iterative development, outperforming 3 Pro’s agentic coding skill (78% on SWE-bench Verified) but operating faster for quick iterations."
+ },
+ {
+  "id": 5399,
+  "en": "For developers, this means immediate access without waiting for separate add-on licenses or managing standalone accounts. For administrators, it means unified visibility, security governance, and cost management in one place."
+ },
+ {
+  "id": 5400,
+  "en": "For each step transition or text delta"
+ },
+ {
+  "id": 5401,
+  "en": "For enterprise developers, Antigravity integrates directly with"
+ },
+ {
+  "id": 5402,
+  "en": "For example, here’s how the Distributed coding pattern operates:"
+ },
+ {
+  "id": 5403,
+  "en": "For example, if you rule out all four shortcuts, the run uses"
+ },
+ {
+  "id": 5404,
+  "en": "For example, pinning an unknown model exits"
+ },
+ {
+  "id": 5405,
+  "en": "For example, running"
+ },
+ {
+  "id": 5406,
+  "en": "For example, use"
+ },
+ {
+  "id": 5407,
+  "en": "For example, you can ask your agent to perform Google searches or read web\npages:"
+ },
+ {
+  "id": 5408,
+  "en": "For example, you can attach a PDF specification and an image using"
+ },
+ {
+  "id": 5409,
+  "en": "For example, you can configure a subagent that specializes in code reviews:"
+ },
+ {
+  "id": 5410,
+  "en": "For example, you can configure a trigger to monitor service status every 60\nseconds:"
+ },
+ {
+  "id": 5411,
+  "en": "For example, you can configure an agent to connect to an external SQLite MCP\nserver using"
+ },
+ {
+  "id": 5412,
+  "en": "For example, you can configure an agent with custom system instructions to\ninteract using a specific persona:"
+ },
+ {
+  "id": 5413,
+  "en": "For example, you can configure hooks that log user prompts before execution,\nintercept or modify messages, or handle exceptions gracefully without crashing\nthe agent:"
+ },
+ {
+  "id": 5414,
+  "en": "For example, you can configure the SDK to require approval when an agent\nattempts to execute shell commands:"
+ },
+ {
+  "id": 5415,
+  "en": "For example, you can configure your agent to leverage a custom"
+ },
+ {
+  "id": 5416,
+  "en": "For example, you can configure your agent to only have access to"
+ },
+ {
+  "id": 5417,
+  "en": "For example, you can connect an agent to a local Ollama server running Gemma 4:"
+ },
+ {
+  "id": 5418,
+  "en": "For example, you can customize the system instructions to set an identity of a\n“Custom Code Reviewer”:"
+ },
+ {
+  "id": 5419,
+  "en": "For example, you can enable dynamic subagent creation during execution so that\nyour main agent can spawn subagents on demand:"
+ },
+ {
+  "id": 5420,
+  "en": "For example, you can enforce typed JSON responses matching Pydantic schemas\nusing"
+ },
+ {
+  "id": 5421,
+  "en": "For example, you can template system instructions to define an agent that\nfocuses on reviewing a pull request for code quality:"
+ },
+ {
+  "id": 5422,
+  "en": "For example:"
+ },
+ {
+  "id": 5423,
+  "en": "For full endpoint specifications, consult the"
+ },
+ {
+  "id": 5424,
+  "en": "For full working code examples, check out the GitHub repository:"
+ },
+ {
+  "id": 5425,
+  "en": "For future updates, instruct the agent to"
+ },
+ {
+  "id": 5426,
+  "en": "For headless daemon instances, the instance name is how the machine appears in Remote Control:"
+ },
+ {
+  "id": 5427,
+  "en": "For headless enterprise environments and automated terminal workflows, Antigravity CLI supports Google Cloud"
+ },
+ {
+  "id": 5428,
+  "en": "For headless environments and automated terminal workflows, Antigravity supports authentication using Google Cloud"
+ },
+ {
+  "id": 5429,
+  "en": "For individual Google AI subscription plans (including Free, Pro, and Ultra):"
+ },
+ {
+  "id": 5430,
+  "en": "For large-scale sweeps or multi-file refactoring, direct the primary agent to spawn concurrent background subagents. The agent manager handles background threads autonomously while you continue working on your primary screen."
+ },
+ {
+  "id": 5431,
+  "en": "For more details on MCP protocol capabilities across the Antigravity suite,\ncheck out the central"
+ },
+ {
+  "id": 5432,
+  "en": "For non-agentic background operations, such as direct shell commands, testing suites, or simple background queries initiated using"
+ },
+ {
+  "id": 5433,
+  "en": "For organizations"
+ },
+ {
+  "id": 5434,
+  "en": "For power users, several slash commands support deep customization using your"
+ },
+ {
+  "id": 5435,
+  "en": "For remote servers that require custom HTTP headers (such as API keys or bearer tokens), add them to the"
+ },
+ {
+  "id": 5436,
+  "en": "For subscription options"
+ },
+ {
+  "id": 5437,
+  "en": "For the best synchronous agent-first IDE workflow, intelligence needs to be fast. The friction of waiting for an agent to “think” or plan a complex multi-step workflow for many tasks can break your flow state. Gemini 3 Flash in Antigravity is the answer to that friction — enabling you to build at the speed of thought, accelerating your creativity even farther."
+ },
+ {
+  "id": 5438,
+  "en": "For the complete schema, frontmatter parameters, and code examples, refer to"
+ },
+ {
+  "id": 5439,
+  "en": "For the core reasoning model, Antigravity offers leading frontier models. Availability depends on your plan:"
+ },
+ {
+  "id": 5440,
+  "en": "For the first time, we are bringing the Antigravity ecosystem to Google Cloud customers, with Antigravity 2.0 and Antigravity CLI"
+ },
+ {
+  "id": 5441,
+  "en": "For the full interactive walkthrough of the"
+ },
+ {
+  "id": 5442,
+  "en": "For the proposal workflow and the full list of rule and skill locations, refer\nto the"
+ },
+ {
+  "id": 5443,
+  "en": "For the subagent’s full tool set, session recordings, and example tasks, refer\nto the"
+ },
+ {
+  "id": 5444,
+  "en": "For timer and cron parameters, managing active schedules, and how"
+ },
+ {
+  "id": 5445,
+  "en": "Force the path to open inside your default system editor."
+ },
+ {
+  "id": 5446,
+  "en": "Forge"
+ },
+ {
+  "id": 5447,
+  "en": "Fork conversation"
+ },
+ {
+  "id": 5448,
+  "en": "Forking workflow"
+ },
+ {
+  "id": 5449,
+  "en": "Format"
+ },
+ {
+  "id": 5450,
+  "en": "Format and customization"
+ },
+ {
+  "id": 5451,
+  "en": "Formulate debugging hypotheses and systematically test them against system logs and reproduction harnesses."
+ },
+ {
+  "id": 5452,
+  "en": "Forward"
+ },
+ {
+  "id": 5453,
+  "en": "Forward delete (only when the prompt box is non-empty)."
+ },
+ {
+  "id": 5454,
+  "en": "Forward-looking budget scope"
+ },
+ {
+  "id": 5455,
+  "en": "France"
+ },
+ {
+  "id": 5456,
+  "en": "Français (France)"
+ },
+ {
+  "id": 5457,
+  "en": "Free"
+ },
+ {
+  "id": 5458,
+  "en": "Free or Google AI Plus users"
+ },
+ {
+  "id": 5459,
+  "en": "Free space"
+ },
+ {
+  "id": 5460,
+  "en": "Free tier · Pro"
+ },
+ {
+  "id": 5461,
+  "en": "Frequently asked questions"
+ },
+ {
+  "id": 5462,
+  "en": "Fresh per-session name (for example,"
+ },
+ {
+  "id": 5463,
+  "en": "From a normal prompt,"
+ },
+ {
+  "id": 5464,
+  "en": "From hypothesis to experiment"
+ },
+ {
+  "id": 5465,
+  "en": "From mode"
+ },
+ {
+  "id": 5466,
+  "en": "From the Agent Manager, open the editor from any workspace using"
+ },
+ {
+  "id": 5467,
+  "en": "From your local machine, forward the local audio port to the remote machine by opening a reverse SSH tunnel:"
+ },
+ {
+  "id": 5468,
+  "en": "Frontend"
+ },
+ {
+  "id": 5469,
+  "en": "Frontend Development"
+ },
+ {
+  "id": 5470,
+  "en": "Frontend Scaffolding"
+ },
+ {
+  "id": 5471,
+  "en": "Frontend and design (8 servers)"
+ },
+ {
+  "id": 5472,
+  "en": "Frontend developer"
+ },
+ {
+  "id": 5473,
+  "en": "Frontier Gemini models"
+ },
+ {
+  "id": 5474,
+  "en": "Frontier models and dynamic reasoning"
+ },
+ {
+  "id": 5475,
+  "en": "Frontmatter configuration (YAML)"
+ },
+ {
+  "id": 5476,
+  "en": "Frontmatter fields"
+ },
+ {
+  "id": 5477,
+  "en": "Frontmatter requirements depend on the file type:"
+ },
+ {
+  "id": 5478,
+  "en": "Frontmatter stripping"
+ },
+ {
+  "id": 5479,
+  "en": "Full JSON schema"
+ },
+ {
+  "id": 5480,
+  "en": "Full access to the native Antigravity App desktop application and the high-speed"
+ },
+ {
+  "id": 5481,
+  "en": "Full diff preview, OAuth print mode improvements, and lag fixes"
+ },
+ {
+  "id": 5482,
+  "en": "Full filesystem"
+ },
+ {
+  "id": 5483,
+  "en": "Full machine"
+ },
+ {
+  "id": 5484,
+  "en": "Full stack developer"
+ },
+ {
+  "id": 5485,
+  "en": "Full-Repository Config Grounding"
+ },
+ {
+  "id": 5486,
+  "en": "Full-Stack"
+ },
+ {
+  "id": 5487,
+  "en": "Full-Stack Development"
+ },
+ {
+  "id": 5488,
+  "en": "Full-Stack MVP Development"
+ },
+ {
+  "id": 5489,
+  "en": "Full-Stack Multi-File Refactoring"
+ },
+ {
+  "id": 5490,
+  "en": "Full-Stack Prototyping"
+ },
+ {
+  "id": 5491,
+  "en": "Full-spectrum interactive coding and pair programming"
+ },
+ {
+  "id": 5492,
+  "en": "Fullscreen"
+ },
+ {
+  "id": 5493,
+  "en": "Fully-featured AI-powered IDE with Tab, Command, Agents, and more."
+ },
+ {
+  "id": 5494,
+  "en": "Fuzzy search and navigate files across the workspace"
+ },
+ {
+  "id": 5495,
+  "en": "G1 AI credits support when standard quotas run out, in-CLI"
+ },
+ {
+  "id": 5496,
+  "en": "G1 AI credits support, /credits panel, and input prompt fixes"
+ },
+ {
+  "id": 5497,
+  "en": "G1 credit bug fix"
+ },
+ {
+  "id": 5498,
+  "en": "GCP admins can set up their organization on Antigravity by following more"
+ },
+ {
+  "id": 5499,
+  "en": "GE-Plus organization subscription tiers."
+ },
+ {
+  "id": 5500,
+  "en": "GEMINI_API_KEY authentication, custom agent task management, embedded ripgrep caching, and conversation database fixes"
+ },
+ {
+  "id": 5501,
+  "en": "GKE OneMCP"
+ },
+ {
+  "id": 5502,
+  "en": "GPT-OSS-120b"
+ },
+ {
+  "id": 5503,
+  "en": "GPU Benchmark Contention Diagnosis"
+ },
+ {
+  "id": 5504,
+  "en": "GPU Kernel"
+ },
+ {
+  "id": 5505,
+  "en": "GTM"
+ },
+ {
+  "id": 5506,
+  "en": "Gabon"
+ },
+ {
+  "id": 5507,
+  "en": "Gain a complete understanding of agentic operations at the task level, supported by the essential artifacts and verification outcomes, fostering confidence in the agent's actions."
+ },
+ {
+  "id": 5508,
+  "en": "Gemini 3 Flash"
+ },
+ {
+  "id": 5509,
+  "en": "Gemini 3 Flash in Google Antigravity  agentic coding at the speed of thought - Blog"
+ },
+ {
+  "id": 5510,
+  "en": "Gemini 3 Flash in Google Antigravity, agentic coding at the speed of thought"
+ },
+ {
+  "id": 5511,
+  "en": "Gemini 3 Flash in Google Antigravity, agentic coding at the speed of thought - Blog"
+ },
+ {
+  "id": 5512,
+  "en": "Gemini 3 Flash in Google Antigravity, agentic coding at the speed of thought | Google Antigravity Blog"
+ },
+ {
+  "id": 5513,
+  "en": "Gemini 3 Flash rivals the coding capabilities"
+ },
+ {
+  "id": 5514,
+  "en": "Gemini 3 Flash side-by-side with Gemini 3 Pro."
+ },
+ {
+  "id": 5515,
+  "en": "Gemini 3 Pro"
+ },
+ {
+  "id": 5516,
+  "en": "Gemini 3.1 Pro"
+ },
+ {
+  "id": 5517,
+  "en": "Gemini 3.1 Pro  building with advanced intelligence in Google Antigravity - Blog"
+ },
+ {
+  "id": 5518,
+  "en": "Gemini 3.1 Pro availability."
+ },
+ {
+  "id": 5519,
+  "en": "Gemini 3.1 Pro is now available in the latest version of Google Antigravity."
+ },
+ {
+  "id": 5520,
+  "en": "Gemini 3.1 Pro performing a database migration."
+ },
+ {
+  "id": 5521,
+  "en": "Gemini 3.1 Pro transforming dense research into functional code."
+ },
+ {
+  "id": 5522,
+  "en": "Gemini 3.1 Pro, building with advanced intelligence in Google Antigravity"
+ },
+ {
+  "id": 5523,
+  "en": "Gemini 3.1 Pro, building with advanced intelligence in Google Antigravity - Blog"
+ },
+ {
+  "id": 5524,
+  "en": "Gemini 3.1 Pro, building with advanced intelligence in Google Antigravity | Google Antigravity Blog"
+ },
+ {
+  "id": 5525,
+  "en": "Gemini 3.5 Flash"
+ },
+ {
+  "id": 5526,
+  "en": "Gemini 3.5 Flash delivers frontier performance for agents and coding, excelling at complex long-horizon tasks that deliver real-world utility, and is the…"
+ },
+ {
+  "id": 5527,
+  "en": "Gemini 3.5 Flash in Antigravity balances performance and speed. Normally, Gemini 3.5 Flash is 4x faster than other models with frontier intelligence. For a limited time, Antigravity is serving Gemini 3.5 Flash 12x faster (not just 4x faster), thanks to further inference tricks, so you get truly incredible speed."
+ },
+ {
+  "id": 5528,
+  "en": "Gemini 3.5 Flash in Google Antigravity"
+ },
+ {
+  "id": 5529,
+  "en": "Gemini 3.5 Flash in Google Antigravity - Blog"
+ },
+ {
+  "id": 5530,
+  "en": "Gemini 3.5 Flash in Google Antigravity | Google Antigravity Blog"
+ },
+ {
+  "id": 5531,
+  "en": "Gemini 3.6 Flash"
+ },
+ {
+  "id": 5532,
+  "en": "Gemini 3.6 Flash builds directly on developer and customer feedback from"
+ },
+ {
+  "id": 5533,
+  "en": "Gemini 3.6 Flash default model, custom subagent instructions, and Pydantic argument coercion"
+ },
+ {
+  "id": 5534,
+  "en": "Gemini 3.6 Flash in Google Antigravity"
+ },
+ {
+  "id": 5535,
+  "en": "Gemini 3.6 Flash in Google Antigravity - Blog"
+ },
+ {
+  "id": 5536,
+  "en": "Gemini 3.6 Flash in Google Antigravity | Google Antigravity Blog"
+ },
+ {
+  "id": 5537,
+  "en": "Gemini 3.6 Flash is a new workhorse model that delivers better coding, knowledge work, and multimodal performance while reducing token usage by up to 17%…"
+ },
+ {
+  "id": 5538,
+  "en": "Gemini 3.6 Flash is also a step up in coding and knowledge work from 3.5 Flash. For developers, 3.6 Flash delivers higher precision with fewer unwanted code edits and reduced execution loops."
+ },
+ {
+  "id": 5539,
+  "en": "Gemini 3.7 Flash"
+ },
+ {
+  "id": 5540,
+  "en": "Gemini 3.7 Flash delivers the speed and cost efficiency needed for everyday developer tasks, but pairing it with Teamwork’s frontier orchestration unlocks strong performance on complex, long-horizon problems across research and software engineering."
+ },
+ {
+  "id": 5541,
+  "en": "Gemini 3.7 Flash in Google Antigravity"
+ },
+ {
+  "id": 5542,
+  "en": "Gemini 3.7 Flash in Google Antigravity - Blog"
+ },
+ {
+  "id": 5543,
+  "en": "Gemini 3.7 Flash in Google Antigravity | Google Antigravity Blog"
+ },
+ {
+  "id": 5544,
+  "en": "Gemini 3.7 Flash packs advanced reasoning with improved intelligence for a better developer experience. The model thinks more diligently through multi-step planning and tool calls to deliver higher precision across core workflows. It shows strong gains over 3.6 Flash in first-pass code accuracy, and performance in production-ready code generation, as seen in DeepSWE v1.1 (65.3% vs 49.0%), FrontierCode 1.1 Main (43.6% vs 34.4%), and web development (1588 Elo on Arena.ai’s"
+ },
+ {
+  "id": 5545,
+  "en": "Gemini 3.8 Flash"
+ },
+ {
+  "id": 5546,
+  "en": "Gemini 3.8 Flash delivers gains from 3.7 Flash, often approaching the performance of higher-cost frontier models. Developers can adjust thinking levels to control reasoning depth and latency per task, and 3.7 Flash remains available for workflows that prioritize compute efficiency."
+ },
+ {
+  "id": 5547,
+  "en": "Gemini 3.8 Flash in Google Antigravity"
+ },
+ {
+  "id": 5548,
+  "en": "Gemini 3.8 Flash in Google Antigravity - Blog"
+ },
+ {
+  "id": 5549,
+  "en": "Gemini 3.8 Flash in Google Antigravity | Google Antigravity Blog"
+ },
+ {
+  "id": 5550,
+  "en": "Gemini 3.8 Flash is available starting today in Google Antigravity:"
+ },
+ {
+  "id": 5551,
+  "en": "Gemini 3.8 Flash using ADC in AGY Enterprise"
+ },
+ {
+  "id": 5552,
+  "en": "Gemini 4"
+ },
+ {
+  "id": 5553,
+  "en": "Gemini 4 Argon"
+ },
+ {
+  "id": 5554,
+  "en": "Gemini 4 Argon and Enterprise configurations are not available in standalone Antigravity IDE. To use Gemini 4 Argon or Gemini Enterprise, install the"
+ },
+ {
+  "id": 5555,
+  "en": "Gemini 4 Argon available for Google AI Pro and Ultra in Google Antigravity"
+ },
+ {
+  "id": 5556,
+  "en": "Gemini 4 Argon in Google Antigravity"
+ },
+ {
+  "id": 5557,
+  "en": "Gemini 4 Argon in Google Antigravity - Blog"
+ },
+ {
+  "id": 5558,
+  "en": "Gemini 4 Argon in Google Antigravity | Google Antigravity Blog"
+ },
+ {
+  "id": 5559,
+  "en": "Gemini 4 Argon, our latest model with frontier performance in complex workflows across real-world software engineering, enterprise knowledge work like legal and finance, and cybersecurity defense. Today, we’re rolling out Gemini 4 Argon directly inside Google Antigravity for Google AI Pro and Ultra subscribers — available in the Antigravity desktop app and the Antigravity CLI. For"
+ },
+ {
+  "id": 5560,
+  "en": "Gemini API"
+ },
+ {
+  "id": 5561,
+  "en": "Gemini API (API Key)"
+ },
+ {
+  "id": 5562,
+  "en": "Gemini API Antigravity Agent documentation"
+ },
+ {
+  "id": 5563,
+  "en": "Gemini API Key"
+ },
+ {
+  "id": 5564,
+  "en": "Gemini API key"
+ },
+ {
+  "id": 5565,
+  "en": "Gemini CLI"
+ },
+ {
+  "id": 5566,
+  "en": "Gemini Code Assist"
+ },
+ {
+  "id": 5567,
+  "en": "Gemini Enterprise"
+ },
+ {
+  "id": 5568,
+  "en": "Gemini Enterprise (API Key / ADC - Preview)"
+ },
+ {
+  "id": 5569,
+  "en": "Gemini Enterprise (Google Cloud / Vertex AI)"
+ },
+ {
+  "id": 5570,
+  "en": "Gemini Enterprise (Google Cloud)"
+ },
+ {
+  "id": 5571,
+  "en": "Gemini Enterprise (OAuth - Preview)"
+ },
+ {
+  "id": 5572,
+  "en": "Gemini Enterprise (Preview)"
+ },
+ {
+  "id": 5573,
+  "en": "Gemini Enterprise > Settings > AI developer tools"
+ },
+ {
+  "id": 5574,
+  "en": "Gemini Enterprise API"
+ },
+ {
+  "id": 5575,
+  "en": "Gemini Enterprise Announcement"
+ },
+ {
+  "id": 5576,
+  "en": "Gemini Enterprise Business sign-in, Workforce Identity Federation (WIF) and Application Default Credentials (ADC) auth support, read-only"
+ },
+ {
+  "id": 5577,
+  "en": "Gemini Enterprise Documentation"
+ },
+ {
+  "id": 5578,
+  "en": "Gemini Enterprise Plus"
+ },
+ {
+  "id": 5579,
+  "en": "Gemini Enterprise Standard"
+ },
+ {
+  "id": 5580,
+  "en": "Gemini Enterprise authentication"
+ },
+ {
+  "id": 5581,
+  "en": "Gemini Enterprise authentication for JetBrains IDEs is currently in"
+ },
+ {
+  "id": 5582,
+  "en": "Gemini Enterprise authentication for Xcode is currently in"
+ },
+ {
+  "id": 5583,
+  "en": "Gemini Enterprise authentication for Zed is currently in"
+ },
+ {
+  "id": 5584,
+  "en": "Gemini Enterprise documentation"
+ },
+ {
+  "id": 5585,
+  "en": "Gemini Enterprise for Business"
+ },
+ {
+  "id": 5586,
+  "en": "Gemini Enterprise license"
+ },
+ {
+  "id": 5587,
+  "en": "Gemini Enterprise subscription setup"
+ },
+ {
+  "id": 5588,
+  "en": "Gemini Enterprise subscriptions"
+ },
+ {
+  "id": 5589,
+  "en": "Gemini Flash"
+ },
+ {
+  "id": 5590,
+  "en": "Gemini Max Output Tokens"
+ },
+ {
+  "id": 5591,
+  "en": "Gemini prioritized inference service tier"
+ },
+ {
+  "id": 5592,
+  "en": "Gemma 4 26B A4B"
+ },
+ {
+  "id": 5593,
+  "en": "Gemma integration"
+ },
+ {
+  "id": 5594,
+  "en": "General"
+ },
+ {
+  "id": 5595,
+  "en": "General (Distributed coding)"
+ },
+ {
+  "id": 5596,
+  "en": "General Settings now shows which of your projects override a setting, with a link to jump straight to that project's settings, and opening Settings opens the active project's settings when overrides are present."
+ },
+ {
+  "id": 5597,
+  "en": "General-purpose coding assistants are great, but they suffer from two major limitations:"
+ },
+ {
+  "id": 5598,
+  "en": "Generalist assistants often suffer from tool confusion and context bloat when equipped with dozens of tools, MCP servers, and global workspace guidelines simultaneously."
+ },
+ {
+  "id": 5599,
+  "en": "Generally Available"
+ },
+ {
+  "id": 5600,
+  "en": "Generate commitment-discount scenarios, TCO comparisons, and pricing proposals directly from customer usage exports."
+ },
+ {
+  "id": 5601,
+  "en": "Generate interactive Markdown artifacts with Mermaid architecture diagrams, clickable symbol links, and component dependency maps."
+ },
+ {
+  "id": 5602,
+  "en": "Generate local ADC credentials for your project:"
+ },
+ {
+  "id": 5603,
+  "en": "Generate local Application Default Credentials for your project using the Google Cloud SDK:"
+ },
+ {
+  "id": 5604,
+  "en": "Generate local Application Default Credentials for your project:"
+ },
+ {
+  "id": 5605,
+  "en": "Generate or edit images."
+ },
+ {
+  "id": 5606,
+  "en": "Generate phased execution roadmaps with explicit risk tables, dependency graphs, and verification gates before kickoff."
+ },
+ {
+  "id": 5607,
+  "en": "Generate side-by-side variance reports and reconciliation tables with line-item citations back to source ledgers and filings."
+ },
+ {
+  "id": 5608,
+  "en": "Generate, dry-run, and validate distributed data ingestion pipelines, partitioning logic, and schema migrations."
+ },
+ {
+  "id": 5609,
+  "en": "Generating a UI mockup for a new frontend, allowing the user to provide precise visual feedback to iterate on the design before asking the Agent to continue and generate the code. The improved text rendering and edit consistency with Nano Banana Pro makes this even more rich and robust."
+ },
+ {
+  "id": 5610,
+  "en": "Generating an easy to understand system or architecture diagram to explain existing code or knowledge. Nano Banana Pro’s text rendering and collateral generation shines for this use case."
+ },
+ {
+  "id": 5611,
+  "en": "Generating and iterating on a UI mockup with Nano Banana Pro."
+ },
+ {
+  "id": 5612,
+  "en": "Generating highly relevant image assets for use within websites or other visual applications, as opposed to scouring through stock photo assets for a meaningful fit."
+ },
+ {
+  "id": 5613,
+  "en": "Generative UI"
+ },
+ {
+  "id": 5614,
+  "en": "Generative UI and UI improvements"
+ },
+ {
+  "id": 5615,
+  "en": "Generative UI renders HTML artifacts inline in chat, with support for KaTeX math and Chart.js and Plotly charts. This release also adds side-by-side terminal splits, the Darcula theme, and"
+ },
+ {
+  "id": 5616,
+  "en": "Georgia"
+ },
+ {
+  "id": 5617,
+  "en": "Geospatial"
+ },
+ {
+  "id": 5618,
+  "en": "Germany"
+ },
+ {
+  "id": 5619,
+  "en": "Get"
+ },
+ {
+  "id": 5620,
+  "en": "Get Info"
+ },
+ {
+  "id": 5621,
+  "en": "Get Pro"
+ },
+ {
+  "id": 5622,
+  "en": "Get Started"
+ },
+ {
+  "id": 5623,
+  "en": "Get Ultra"
+ },
+ {
+  "id": 5624,
+  "en": "Get Visual Studio 2026 for Windows if you don't have it installed yet."
+ },
+ {
+  "id": 5625,
+  "en": "Get Visual Studio Code for macOS, Linux, or Windows if you don't have it yet."
+ },
+ {
+  "id": 5626,
+  "en": "Get a Taste"
+ },
+ {
+  "id": 5627,
+  "en": "Get it on Google Play"
+ },
+ {
+  "id": 5628,
+  "en": "Get started"
+ },
+ {
+  "id": 5629,
+  "en": "Get started Antigravity App Get Started"
+ },
+ {
+  "id": 5630,
+  "en": "Get started free"
+ },
+ {
+  "id": 5631,
+  "en": "Get started today"
+ },
+ {
+  "id": 5632,
+  "en": "Get started using a Maps Demo Key without immediate billing setup, with guided prompts to create an account and restrict your API key when transitioning to production."
+ },
+ {
+  "id": 5633,
+  "en": "Get started with Antigravity App"
+ },
+ {
+  "id": 5634,
+  "en": "Get started with Antigravity CLI"
+ },
+ {
+  "id": 5635,
+  "en": "Get started with Antigravity SDK"
+ },
+ {
+  "id": 5636,
+  "en": "Get started with IDE extensions"
+ },
+ {
+  "id": 5637,
+  "en": "Get started | Google Antigravity Docs"
+ },
+ {
+  "id": 5638,
+  "en": "Get the latest product updates, releases, and feature drops."
+ },
+ {
+  "id": 5639,
+  "en": "Get the response text from a JSON run:"
+ },
+ {
+  "id": 5640,
+  "en": "Get your plugin in the marketplace"
+ },
+ {
+  "id": 5641,
+  "en": "Getting Started"
+ },
+ {
+  "id": 5642,
+  "en": "Getting Started Guide"
+ },
+ {
+  "id": 5643,
+  "en": "Getting started"
+ },
+ {
+  "id": 5644,
+  "en": "Getting started by surface"
+ },
+ {
+  "id": 5645,
+  "en": "Getting started with Antigravity 2.0"
+ },
+ {
+  "id": 5646,
+  "en": "Getting started with Antigravity CLI"
+ },
+ {
+  "id": 5647,
+  "en": "Ghana"
+ },
+ {
+  "id": 5648,
+  "en": "Gibraltar"
+ },
+ {
+  "id": 5649,
+  "en": "Git Version Control System (VCS) Controls"
+ },
+ {
+  "id": 5650,
+  "en": "Git submodule plugins, read-only permissions, and sandbox hardening"
+ },
+ {
+  "id": 5651,
+  "en": "Git worktree isolation"
+ },
+ {
+  "id": 5652,
+  "en": "GitHub"
+ },
+ {
+  "id": 5653,
+  "en": "GitHub Issues"
+ },
+ {
+  "id": 5654,
+  "en": "GitHub repo"
+ },
+ {
+  "id": 5655,
+  "en": "GitLab Orbit"
+ },
+ {
+  "id": 5656,
+  "en": "Give local agents high-fidelity indicators to narrow down reasoning boundaries and minimize token overhead."
+ },
+ {
+  "id": 5657,
+  "en": "Giving agents autonomy to run terminal commands, inspect local code, and actuate browsers requires robust guardrails. Antigravity in Gemini Enterprise provides administrators with transparent controls to ensure agents operate safely:"
+ },
+ {
+  "id": 5658,
+  "en": "Global"
+ },
+ {
+  "id": 5659,
+  "en": "Global (all workspaces)"
+ },
+ {
+  "id": 5660,
+  "en": "Global (all workspaces; legacy"
+ },
+ {
+  "id": 5661,
+  "en": "Global Business Operations"
+ },
+ {
+  "id": 5662,
+  "en": "Global Customizations"
+ },
+ {
+  "id": 5663,
+  "en": "Global Path"
+ },
+ {
+  "id": 5664,
+  "en": "Global Practice Lead"
+ },
+ {
+  "id": 5665,
+  "en": "Global Rule Viewer"
+ },
+ {
+  "id": 5666,
+  "en": "Global Skill"
+ },
+ {
+  "id": 5667,
+  "en": "Global Territory Operations"
+ },
+ {
+  "id": 5668,
+  "en": "Global agents"
+ },
+ {
+  "id": 5669,
+  "en": "Global and workspace server configs"
+ },
+ {
+  "id": 5670,
+  "en": "Global controls"
+ },
+ {
+  "id": 5671,
+  "en": "Global developer context"
+ },
+ {
+  "id": 5672,
+  "en": "Global level"
+ },
+ {
+  "id": 5673,
+  "en": "Global permissions"
+ },
+ {
+  "id": 5674,
+  "en": "Global permissions are inherited. Projects can have their own permissions in addition to global permissions."
+ },
+ {
+  "id": 5675,
+  "en": "Global rules"
+ },
+ {
+  "id": 5676,
+  "en": "Global rules apply across"
+ },
+ {
+  "id": 5677,
+  "en": "Global safety presets:"
+ },
+ {
+  "id": 5678,
+  "en": "Global scope"
+ },
+ {
+  "id": 5679,
+  "en": "Global server setups"
+ },
+ {
+  "id": 5680,
+  "en": "Global servers"
+ },
+ {
+  "id": 5681,
+  "en": "Global settings"
+ },
+ {
+  "id": 5682,
+  "en": "Global settings apply across all workspaces:"
+ },
+ {
+  "id": 5683,
+  "en": "Global shared path"
+ },
+ {
+  "id": 5684,
+  "en": "Global sidecars"
+ },
+ {
+  "id": 5685,
+  "en": "Global skills"
+ },
+ {
+  "id": 5686,
+  "en": "Global wildcard syntax ("
+ },
+ {
+  "id": 5687,
+  "en": "Go Back"
+ },
+ {
+  "id": 5688,
+  "en": "Go back in conversation"
+ },
+ {
+  "id": 5689,
+  "en": "Go beyond writing code. Your agent can initialize services, manage Authentication users, deploy new Firebase Security Rules, and work directly with your Cloud Firestore data."
+ },
+ {
+  "id": 5690,
+  "en": "Go build your own custom agents!"
+ },
+ {
+  "id": 5691,
+  "en": "Go deeper:"
+ },
+ {
+  "id": 5692,
+  "en": "Go to"
+ },
+ {
+  "id": 5693,
+  "en": "Go to GCP Project Selector"
+ },
+ {
+  "id": 5694,
+  "en": "Go to JetBrains"
+ },
+ {
+  "id": 5695,
+  "en": "Go to Visual Studio"
+ },
+ {
+  "id": 5696,
+  "en": "Go to Visual Studio Code"
+ },
+ {
+  "id": 5697,
+  "en": "Go to Xcode"
+ },
+ {
+  "id": 5698,
+  "en": "Go to Zed"
+ },
+ {
+  "id": 5699,
+  "en": "Go to bottom"
+ },
+ {
+  "id": 5700,
+  "en": "Go to testimonial 1"
+ },
+ {
+  "id": 5701,
+  "en": "Go to testimonial 2"
+ },
+ {
+  "id": 5702,
+  "en": "Go to testimonial 3"
+ },
+ {
+  "id": 5703,
+  "en": "Go to testimonial 4"
+ },
+ {
+  "id": 5704,
+  "en": "Go to testimonial 5"
+ },
+ {
+  "id": 5705,
+  "en": "Go to top"
+ },
+ {
+  "id": 5706,
+  "en": "Goal (/goal)"
+ },
+ {
+  "id": 5707,
+  "en": "Goal command ("
+ },
+ {
+  "id": 5708,
+  "en": "Goal command (/goal)"
+ },
+ {
+  "id": 5709,
+  "en": "Goal command (/goal) Antigravity App Features"
+ },
+ {
+  "id": 5710,
+  "en": "Goal command (/goal) | Google Antigravity Docs"
+ },
+ {
+  "id": 5711,
+  "en": "Goal command guide"
+ },
+ {
+  "id": 5712,
+  "en": "Goal mode changes only the agent’s stopping behavior. It doesn’t change your"
+ },
+ {
+  "id": 5713,
+  "en": "Goal mode is only as good as the completion criteria you give it. The\nfollowing patterns help the agent know when it’s genuinely done:"
+ },
+ {
+  "id": 5714,
+  "en": "Google"
+ },
+ {
+  "id": 5715,
+  "en": "Google\nAntigravity App"
+ },
+ {
+  "id": 5716,
+  "en": "Google AI"
+ },
+ {
+  "id": 5717,
+  "en": "Google AI Plus"
+ },
+ {
+  "id": 5718,
+  "en": "Google AI Pro"
+ },
+ {
+  "id": 5719,
+  "en": "Google AI Pro and Ultra subscribers"
+ },
+ {
+  "id": 5720,
+  "en": "Google AI Pro trial users"
+ },
+ {
+  "id": 5721,
+  "en": "Google AI Studio"
+ },
+ {
+  "id": 5722,
+  "en": "Google AI Ultra"
+ },
+ {
+  "id": 5723,
+  "en": "Google Accounts"
+ },
+ {
+  "id": 5724,
+  "en": "Google Accounts (Individual)"
+ },
+ {
+  "id": 5725,
+  "en": "Google Antigravity"
+ },
+ {
+  "id": 5726,
+  "en": "Google Antigravity - Antigravity App"
+ },
+ {
+  "id": 5727,
+  "en": "Google Antigravity - Antigravity CLI"
+ },
+ {
+  "id": 5728,
+  "en": "Google Antigravity - Antigravity IDE"
+ },
+ {
+  "id": 5729,
+  "en": "Google Antigravity - Antigravity SDK"
+ },
+ {
+  "id": 5730,
+  "en": "Google Antigravity - Blog"
+ },
+ {
+  "id": 5731,
+  "en": "Google Antigravity - Download"
+ },
+ {
+  "id": 5732,
+  "en": "Google Antigravity - Interest Form"
+ },
+ {
+  "id": 5733,
+  "en": "Google Antigravity - Newsletter"
+ },
+ {
+  "id": 5734,
+  "en": "Google Antigravity - Press Assets"
+ },
+ {
+  "id": 5735,
+  "en": "Google Antigravity - Pricing"
+ },
+ {
+  "id": 5736,
+  "en": "Google Antigravity - Product"
+ },
+ {
+  "id": 5737,
+  "en": "Google Antigravity - Releases"
+ },
+ {
+  "id": 5738,
+  "en": "Google Antigravity - Support"
+ },
+ {
+  "id": 5739,
+  "en": "Google Antigravity - Terms of Service"
+ },
+ {
+  "id": 5740,
+  "en": "Google Antigravity - Use Case: Automated Testing, Mocking"
+ },
+ {
+  "id": 5741,
+  "en": "Google Antigravity - Use Case: Automated Testing, Mocking & QA Verification"
+ },
+ {
+  "id": 5742,
+  "en": "Google Antigravity - Use Case: Daily Operations, Code Reviews"
+ },
+ {
+  "id": 5743,
+  "en": "Google Antigravity - Use Case: Daily Operations, Code Reviews & Productivity Briefings"
+ },
+ {
+  "id": 5744,
+  "en": "Google Antigravity - Use Case: Data Pipelines, Analytics"
+ },
+ {
+  "id": 5745,
+  "en": "Google Antigravity - Use Case: Data Pipelines, Analytics & SQL Engineering"
+ },
+ {
+  "id": 5746,
+  "en": "Google Antigravity - Use Case: Developer Onboarding, Architecture"
+ },
+ {
+  "id": 5747,
+  "en": "Google Antigravity - Use Case: Developer Onboarding, Architecture & Knowledge Transfer"
+ },
+ {
+  "id": 5748,
+  "en": "Google Antigravity - Use Case: Enterprise Architecture"
+ },
+ {
+  "id": 5749,
+  "en": "Google Antigravity - Use Case: Enterprise Architecture & Competitive Strategy"
+ },
+ {
+  "id": 5750,
+  "en": "Google Antigravity - Use Case: Full-Stack Prototyping"
+ },
+ {
+  "id": 5751,
+  "en": "Google Antigravity - Use Case: Full-Stack Prototyping & Greenfield Development"
+ },
+ {
+  "id": 5752,
+  "en": "Google Antigravity - Use Case: Google Antigravity for Business"
+ },
+ {
+  "id": 5753,
+  "en": "Google Antigravity - Use Case: Google Antigravity for Business & Operations"
+ },
+ {
+  "id": 5754,
+  "en": "Google Antigravity - Use Case: Google Antigravity for Design"
+ },
+ {
+  "id": 5755,
+  "en": "Google Antigravity - Use Case: Google Antigravity for Design & UX"
+ },
+ {
+  "id": 5756,
+  "en": "Google Antigravity - Use Case: Google Antigravity for Finance"
+ },
+ {
+  "id": 5757,
+  "en": "Google Antigravity - Use Case: Google Antigravity for Product Management"
+ },
+ {
+  "id": 5758,
+  "en": "Google Antigravity - Use Case: Google Antigravity for Sales"
+ },
+ {
+  "id": 5759,
+  "en": "Google Antigravity - Use Case: Google Antigravity for Sales & GTM"
+ },
+ {
+  "id": 5760,
+  "en": "Google Antigravity - Use Case: Google Antigravity for Technical Program Management"
+ },
+ {
+  "id": 5761,
+  "en": "Google Antigravity - Use Case: Incident Triage, Debugging"
+ },
+ {
+  "id": 5762,
+  "en": "Google Antigravity - Use Case: Incident Triage, Debugging & Root Cause Analysis"
+ },
+ {
+  "id": 5763,
+  "en": "Google Antigravity - Use Case: Legacy"
+ },
+ {
+  "id": 5764,
+  "en": "Google Antigravity - Use Case: Legacy & Codebase Migrations"
+ },
+ {
+  "id": 5765,
+  "en": "Google Antigravity - Use Case: Specialized Engineering"
+ }
+]

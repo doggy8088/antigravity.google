@@ -1,0 +1,1366 @@
+[
+ {
+  "id": 1,
+  "en": "phones, foldables, and tablets) or the Apple App Store ("
+ },
+ {
+  "id": 2,
+  "en": "picker under"
+ },
+ {
+  "id": 3,
+  "en": "picker with a live preview of each scheme:"
+ },
+ {
+  "id": 4,
+  "en": "picker with live preview."
+ },
+ {
+  "id": 5,
+  "en": "picker, switch to a named scheme, or run"
+ },
+ {
+  "id": 6,
+  "en": "picker. Editing an inactive theme refreshes open"
+ },
+ {
+  "id": 7,
+  "en": "plan and pay-as-you-go overages are off."
+ },
+ {
+  "id": 8,
+  "en": "plan requirements"
+ },
+ {
+  "id": 9,
+  "en": "planner and executor roles (or your\nplan’s defaults):"
+ },
+ {
+  "id": 10,
+  "en": "planner,"
+ },
+ {
+  "id": 11,
+  "en": "plans managed in the Gemini Admin Console. Voice dictation is always on with no separate admin toggle and isn’t controlled by model allowlists."
+ },
+ {
+  "id": 12,
+  "en": "plans). Host up to"
+ },
+ {
+  "id": 13,
+  "en": "plans, the panel displays your per-user 5-hour and weekly Gemini quota alongside a pay-as-you-go card for third-party models. For Google Cloud and Gemini Enterprise accounts without per-model quota bars, the panel links to enterprise documentation instead."
+ },
+ {
+  "id": 14,
+  "en": "plugin bundles the Firebase MCP server and companion skills so Antigravity can inspect your Firebase projects, Firestore data, security rules, Authentication users, and Crashlytics issues without leaving your workspace."
+ },
+ {
+  "id": 15,
+  "en": "plugin from the Marketplace in the Antigravity App or run its CLI install command below—the plugin configures the MCP server automatically:"
+ },
+ {
+  "id": 16,
+  "en": "plugin on demand and prefills an editable prompt (connected apps prompt for sign-in on first run)."
+ },
+ {
+  "id": 17,
+  "en": "plugin under"
+ },
+ {
+  "id": 18,
+  "en": "plus administrator enablement; available in"
+ },
+ {
+  "id": 19,
+  "en": "polls until every active conversation finishes with no hard timeout; press"
+ },
+ {
+  "id": 20,
+  "en": "port-forwarding and"
+ },
+ {
+  "id": 21,
+  "en": "precedence)."
+ },
+ {
+  "id": 22,
+  "en": "prefixes, or custom aliases with"
+ },
+ {
+  "id": 23,
+  "en": "presets are merged into"
+ },
+ {
+  "id": 24,
+  "en": "privacy"
+ },
+ {
+  "id": 25,
+  "en": "privacy and About"
+ },
+ {
+  "id": 26,
+  "en": "privacy, About, and Sign out"
+ },
+ {
+  "id": 27,
+  "en": "privacy, Connected machines, and About."
+ },
+ {
+  "id": 28,
+  "en": "processes and scheduled automations (Antigravity App only; global plugins only)."
+ },
+ {
+  "id": 29,
+  "en": "project-id>"
+ },
+ {
+  "id": 30,
+  "en": "projects ("
+ },
+ {
+  "id": 31,
+  "en": "projects. On these accounts, the main agent\nalso starts"
+ },
+ {
+  "id": 32,
+  "en": "prompt in the footer and press"
+ },
+ {
+  "id": 33,
+  "en": "publishes web apps, sites, and APIs directly from"
+ },
+ {
+  "id": 34,
+  "en": "push toggles."
+ },
+ {
+  "id": 35,
+  "en": "quota, click"
+ },
+ {
+  "id": 36,
+  "en": "rather than\nan in-app auto-updater."
+ },
+ {
+  "id": 37,
+  "en": "rather than running"
+ },
+ {
+  "id": 38,
+  "en": "redirect URIs when deployed or mapped in chat (allow up to a\nminute to propagate). If you map or change a"
+ },
+ {
+  "id": 39,
+  "en": "refuse to stop it. Manage it with"
+ },
+ {
+  "id": 40,
+  "en": "regional support ("
+ },
+ {
+  "id": 41,
+  "en": "remap"
+ },
+ {
+  "id": 42,
+  "en": "remap the shortcuts"
+ },
+ {
+  "id": 43,
+  "en": "remote feature requirements"
+ },
+ {
+  "id": 44,
+  "en": "renders single chats inline and uses full-screen mode while Agent View is open;"
+ },
+ {
+  "id": 45,
+  "en": "repository and keep it\ncontrollable from Agent View, open a terminal in that repository and run"
+ },
+ {
+  "id": 46,
+  "en": "require"
+ },
+ {
+  "id": 47,
+  "en": "require Antigravity CLI"
+ },
+ {
+  "id": 48,
+  "en": "requires\nNode.js ("
+ },
+ {
+  "id": 49,
+  "en": "reseller-managed (resold) Google Workspace accounts"
+ },
+ {
+  "id": 50,
+  "en": "resolves all required Linux dependencies automatically."
+ },
+ {
+  "id": 51,
+  "en": "rule such as"
+ },
+ {
+  "id": 52,
+  "en": "runs automatically while"
+ },
+ {
+  "id": 53,
+  "en": "runs in the foreground. Start it inside"
+ },
+ {
+  "id": 54,
+  "en": "runs inside the Antigravity CLI data directory and loads your\nglobal and workspace customizations automatically:"
+ },
+ {
+  "id": 55,
+  "en": "runs inside the built-in browser with no Chrome or\nNode.js setup required."
+ },
+ {
+  "id": 56,
+  "en": "runs sandboxed commands automatically and asks before commands outside it ("
+ },
+ {
+  "id": 57,
+  "en": "runs sandboxed commands without prompting and asks outside the sandbox (behaves like"
+ },
+ {
+  "id": 58,
+  "en": "runs without the native desktop shell, a few desktop-only\ncapabilities require the"
+ },
+ {
+  "id": 59,
+  "en": "runs—it cannot attach across"
+ },
+ {
+  "id": 60,
+  "en": "s documents, read source material, and run legal research tasks with DeepJudge."
+ },
+ {
+  "id": 61,
+  "en": "s hosted MCP server and skill."
+ },
+ {
+  "id": 62,
+  "en": "same local machine"
+ },
+ {
+  "id": 63,
+  "en": "scheduled Automations"
+ },
+ {
+  "id": 64,
+  "en": "schema and permission\nreview flow, see"
+ },
+ {
+  "id": 65,
+  "en": "scheme (or specifying"
+ },
+ {
+  "id": 66,
+  "en": "scopes agents, not the sidecar"
+ },
+ {
+  "id": 67,
+  "en": "screen with a"
+ },
+ {
+  "id": 68,
+  "en": "screens for configuring"
+ },
+ {
+  "id": 69,
+  "en": "scripts) and restores your\noriginal title on exit, unless you turned title updates off."
+ },
+ {
+  "id": 70,
+  "en": "search query or filter"
+ },
+ {
+  "id": 71,
+  "en": "section is visible.)"
+ },
+ {
+  "id": 72,
+  "en": "section shows a read-only notice because pairing and host toggles must be changed on the host computer itself."
+ },
+ {
+  "id": 73,
+  "en": "section, toggle"
+ },
+ {
+  "id": 74,
+  "en": "selected)."
+ },
+ {
+  "id": 75,
+  "en": "separate standalone"
+ },
+ {
+  "id": 76,
+  "en": "server in"
+ },
+ {
+  "id": 77,
+  "en": "server when you want Antigravity to connect to internal APIs, databases, or developer tools that aren’t already in the"
+ },
+ {
+  "id": 78,
+  "en": "servers (or direct JSON editing), click"
+ },
+ {
+  "id": 79,
+  "en": "serves the core Antigravity visual workspace in your browser—the\nconversation stream, model and permission controls, side-by-side"
+ },
+ {
+  "id": 80,
+  "en": "session\nin your browser. Because"
+ },
+ {
+  "id": 81,
+  "en": "session connects to your remote\nconversations (showing a"
+ },
+ {
+  "id": 82,
+  "en": "session keeps that session standalone; it doesn’t start or\nattach to the shared server mid-session."
+ },
+ {
+  "id": 83,
+  "en": "sessions ("
+ },
+ {
+  "id": 84,
+  "en": "sessions (background polling reads updates without waking stopped environments)."
+ },
+ {
+  "id": 85,
+  "en": "sessions also support custom planner and effort selection."
+ },
+ {
+  "id": 86,
+  "en": "sessions in Agent View, attaches single-conversation launches (such as"
+ },
+ {
+  "id": 87,
+  "en": "sessions), and restrict agent navigation with"
+ },
+ {
+  "id": 88,
+  "en": "sessions)."
+ },
+ {
+  "id": 89,
+  "en": "sessions). If it has active work, the footer asks to confirm"
+ },
+ {
+  "id": 90,
+  "en": "sessions. Launching in Agent View ("
+ },
+ {
+  "id": 91,
+  "en": "set)."
+ },
+ {
+  "id": 92,
+  "en": "setup and limitations"
+ },
+ {
+  "id": 93,
+  "en": "shortcut), and"
+ },
+ {
+  "id": 94,
+  "en": "shows an administrator notice."
+ },
+ {
+  "id": 95,
+  "en": "shows an inline hint ("
+ },
+ {
+  "id": 96,
+  "en": "sidebar. Open"
+ },
+ {
+  "id": 97,
+  "en": "sidecar (where available), or"
+ },
+ {
+  "id": 98,
+  "en": "sidecar doesn’t update Firebase Auth automatically. Ask Antigravity in chat to authorize the new domain, then wait up to a minute for it to propagate."
+ },
+ {
+  "id": 99,
+  "en": "sidecar includes the following controls:"
+ },
+ {
+  "id": 100,
+  "en": "sidecar is enabled in the"
+ },
+ {
+  "id": 101,
+  "en": "sidecar isn’t shown in your session, connect in chat or"
+ },
+ {
+  "id": 102,
+  "en": "sidecar permission review"
+ },
+ {
+  "id": 103,
+  "en": "sidecar, ask Antigravity in chat to authorize the new domain."
+ },
+ {
+  "id": 104,
+  "en": "sidecar, enter your\nsubdomain, and click"
+ },
+ {
+  "id": 105,
+  "en": "sidecar, manage deployments through chat."
+ },
+ {
+  "id": 106,
+  "en": "sidecar, where available) to link\nbilling"
+ },
+ {
+  "id": 107,
+  "en": "sidecar, where available) to link billing in place without redeploying."
+ },
+ {
+  "id": 108,
+  "en": "sidecar, where available), custom"
+ },
+ {
+  "id": 109,
+  "en": "sidecar, where available)."
+ },
+ {
+  "id": 110,
+  "en": "sidecars"
+ },
+ {
+  "id": 111,
+  "en": "slash command applies to Antigravity CLI and ACP editors only, not the VS Code extension. For quota visibility across plans and other surfaces, refer to"
+ },
+ {
+  "id": 112,
+  "en": "slash command is disabled."
+ },
+ {
+  "id": 113,
+  "en": "so non-UI surfaces like Antigravity CLI work cleanly."
+ },
+ {
+  "id": 114,
+  "en": "so the server stays alive if your SSH connection drops):"
+ },
+ {
+  "id": 115,
+  "en": "so you can browse right\naway. From"
+ },
+ {
+  "id": 116,
+  "en": "so you don’t lose the Remote Control tunnel."
+ },
+ {
+  "id": 117,
+  "en": "split (chat focused)"
+ },
+ {
+  "id": 118,
+  "en": "split (list focused)"
+ },
+ {
+  "id": 119,
+  "en": "starts in\nloopback callback mode (which uses a random port on the remote host). After\nclicking"
+ },
+ {
+  "id": 120,
+  "en": "starts standalone by default).\nIf you archive or delete the conversation that’s open in the chat pane, Agent\nView replaces the pane with a fresh conversation. For bulk disk-space cleanup\nand offline database compaction, see"
+ },
+ {
+  "id": 121,
+  "en": "status, plus toggles). On"
+ },
+ {
+  "id": 122,
+  "en": "stay in single-conversation view."
+ },
+ {
+  "id": 123,
+  "en": "stay in single-conversation view;"
+ },
+ {
+  "id": 124,
+  "en": "still reports session context and token usage and notes that no account quota summary is available. Account quota isn’t available when signing in with a Gemini API key (check"
+ },
+ {
+  "id": 125,
+  "en": "still uses the alternate screen whenever your terminal supports it."
+ },
+ {
+  "id": 126,
+  "en": "subagents automatically from plain-language prompts—you\ndon’t have to type"
+ },
+ {
+  "id": 127,
+  "en": "subcommand ("
+ },
+ {
+  "id": 128,
+  "en": "subcommand (for example,"
+ },
+ {
+  "id": 129,
+  "en": "subcommand accepts these arguments and flags:"
+ },
+ {
+  "id": 130,
+  "en": "subcommands directly from the prompt box. Typing"
+ },
+ {
+  "id": 131,
+  "en": "subdomains are globally unique,\nAntigravity asks you to pick an available name before mapping one."
+ },
+ {
+  "id": 132,
+  "en": "subdomains must follow these rules:"
+ },
+ {
+  "id": 133,
+  "en": "submenu) in the App, or on the"
+ },
+ {
+  "id": 134,
+  "en": "submenu) in the App, or under the"
+ },
+ {
+  "id": 135,
+  "en": "supported Antigravity countries and territories"
+ },
+ {
+  "id": 136,
+  "en": "supported countries and territories"
+ },
+ {
+  "id": 137,
+  "en": "supports eligible work accounts on Android, iOS, and iPadOS). These features, Antigravity Web, and Antigravity Mobile aren’t supported for"
+ },
+ {
+  "id": 138,
+  "en": "supports the following fields:"
+ },
+ {
+  "id": 139,
+  "en": "t available) and supports custom selection in local App and CLI sessions on App v2.40.0+ and CLI v1.5.28+. Earlier builds on Gemini Enterprise, Google Cloud project pay-as-you-go, and ADC fall back to Gemini Carbon (High) and Gemini Hydrogen (High)."
+ },
+ {
+  "id": 140,
+  "en": "tab below"
+ },
+ {
+  "id": 141,
+  "en": "tab doesn’t list workspace plugins."
+ },
+ {
+  "id": 142,
+  "en": "tab in\nthe Antigravity App, and runs automatically while the plugin is enabled."
+ },
+ {
+  "id": 143,
+  "en": "tab not attached to the same shared server) are read-only so two processes\nnever overwrite each other’s saved state. They appear only in"
+ },
+ {
+  "id": 144,
+  "en": "tab shows"
+ },
+ {
+  "id": 145,
+  "en": "tab under"
+ },
+ {
+  "id": 146,
+  "en": "tab)."
+ },
+ {
+  "id": 147,
+  "en": "tab. The plugin shows a"
+ },
+ {
+  "id": 148,
+  "en": "tablet split view"
+ },
+ {
+  "id": 149,
+  "en": "take effect right away in the active session and in the"
+ },
+ {
+  "id": 150,
+  "en": "take effect without another review. Installing or\nupdating a plugin from the Marketplace works differently: if the plugin declares\nagent permissions or arguments, it starts disabled until you review it, even if\nyou enabled an earlier version."
+ },
+ {
+  "id": 151,
+  "en": "takeover button, and pause-and-resume sign-in handoff.\nAvailable on"
+ },
+ {
+  "id": 152,
+  "en": "terminal (for example, a bare"
+ },
+ {
+  "id": 153,
+  "en": "terminates the server process\nimmediately rather than sending a graceful shutdown signal."
+ },
+ {
+  "id": 154,
+  "en": "that Antigravity CLI supports appear in the client’s command menu, including"
+ },
+ {
+  "id": 155,
+  "en": "that starts bare"
+ },
+ {
+  "id": 156,
+  "en": "the"
+ },
+ {
+  "id": 157,
+  "en": "thinking effort (or the highest enabled effort level if"
+ },
+ {
+  "id": 158,
+  "en": "thinking levels under"
+ },
+ {
+  "id": 159,
+  "en": "to\npreview the highlighted conversation’s latest turn in the"
+ },
+ {
+  "id": 160,
+  "en": "to\nview local sessions."
+ },
+ {
+  "id": 161,
+  "en": "to Chrome on your local\nmachine."
+ },
+ {
+  "id": 162,
+  "en": "to adjust colors, syntax highlighting, contrast, or wallpapers at any time, or edit the generated files directly—Antigravity reloads plugin updates automatically."
+ },
+ {
+  "id": 163,
+  "en": "to advance to the next sidecar, or"
+ },
+ {
+  "id": 164,
+  "en": "to allow the request once, or press"
+ },
+ {
+  "id": 165,
+  "en": "to answer in the conversation pane."
+ },
+ {
+  "id": 166,
+  "en": "to bill local conversations to your Gemini Developer API account ("
+ },
+ {
+  "id": 167,
+  "en": "to cancel and leave the approval open. Leave the reason blank\nto deny without a message; when you provide a reason, the CLI sends it to the\nconversation as a follow-up message after the denial succeeds."
+ },
+ {
+  "id": 168,
+  "en": "to cancel the restart while waiting. After a\nrestart finishes, open attached terminals reconnect to the new server instance\nautomatically."
+ },
+ {
+  "id": 169,
+  "en": "to change a role or effort level, press"
+ },
+ {
+  "id": 170,
+  "en": "to check zero balances or purchase credits)."
+ },
+ {
+  "id": 171,
+  "en": "to clear\nthe filter."
+ },
+ {
+  "id": 172,
+  "en": "to clear an inherited color."
+ },
+ {
+  "id": 173,
+  "en": "to clear the query and return to\nthe full list."
+ },
+ {
+  "id": 174,
+  "en": "to complete sign-in in your local browser, paste the one-time code into"
+ },
+ {
+  "id": 175,
+  "en": "to connect or\nreconnect"
+ },
+ {
+  "id": 176,
+  "en": "to copy the device link (or click"
+ },
+ {
+  "id": 177,
+  "en": "to deny\nit."
+ },
+ {
+  "id": 178,
+  "en": "to disable automatic Option-as-Alt\nnormalization). In terminals without Kitty keyboard protocol support, if"
+ },
+ {
+  "id": 179,
+  "en": "to enable Option as Meta/Alt."
+ },
+ {
+  "id": 180,
+  "en": "to enable pay-as-you-go prepaid credits."
+ },
+ {
+  "id": 181,
+  "en": "to follow your operating system language, or choose a specific language from the list."
+ },
+ {
+  "id": 182,
+  "en": "to hide the notice permanently."
+ },
+ {
+  "id": 183,
+  "en": "to identify the computer and scan the QR code or click"
+ },
+ {
+  "id": 184,
+  "en": "to import a theme from a GitHub URL or local file, or create a starter theme file in your configured editor ("
+ },
+ {
+  "id": 185,
+  "en": "to inspect connected computers when Remote Control is enabled."
+ },
+ {
+  "id": 186,
+  "en": "to interrupt a subagent from your phone, foldable, tablet, or iPad."
+ },
+ {
+  "id": 187,
+  "en": "to keep a headless CLI daemon connected in the background whenever the machine is online."
+ },
+ {
+  "id": 188,
+  "en": "to launch browser subagents directly inside the built-in browser—no Chrome install or setup required (available on personal Google Accounts, Google Workspace pay-as-you-go, Gemini Team, and Gemini Enterprise plans when"
+ },
+ {
+  "id": 189,
+  "en": "to leave active turns running in the background ("
+ },
+ {
+  "id": 190,
+  "en": "to leave active turns running in the background, then reattach later with"
+ },
+ {
+  "id": 191,
+  "en": "to list valid names and IDs."
+ },
+ {
+  "id": 192,
+  "en": "to load more, plus older matches from search."
+ },
+ {
+  "id": 193,
+  "en": "to local Google Chrome instead."
+ },
+ {
+  "id": 194,
+  "en": "to manage separate"
+ },
+ {
+  "id": 195,
+  "en": "to match your operating system language or select a specific display language ("
+ },
+ {
+  "id": 196,
+  "en": "to open a tunnel and print a session URL."
+ },
+ {
+  "id": 197,
+  "en": "to open the digest dock."
+ },
+ {
+  "id": 198,
+  "en": "to open the highlighted conversation in the chat pane,\nor press"
+ },
+ {
+  "id": 199,
+  "en": "to open the selected conversation in\nthe chat pane while keeping your filter active in the list (or to fold a\nsection header). When you return to the list, press"
+ },
+ {
+  "id": 200,
+  "en": "to open those conversations in the chat pane\ninstead."
+ },
+ {
+  "id": 201,
+  "en": "to persist across sessions):"
+ },
+ {
+  "id": 202,
+  "en": "to pick a planner model and\nthinking level for the current conversation only."
+ },
+ {
+  "id": 203,
+  "en": "to publish full-stack web apps directly to Google Cloud Run\nwith up to 10 no-cost live apps per Google Cloud Starter Tier project and"
+ },
+ {
+  "id": 204,
+  "en": "to quit a\nstandalone session instead."
+ },
+ {
+  "id": 205,
+  "en": "to reference cloud files."
+ },
+ {
+  "id": 206,
+  "en": "to reset."
+ },
+ {
+  "id": 207,
+  "en": "to review and answer it in the chat pane."
+ },
+ {
+  "id": 208,
+  "en": "to run a conversation in a cloud environment (requires Antigravity\nApp"
+ },
+ {
+  "id": 209,
+  "en": "to run standalone)."
+ },
+ {
+  "id": 210,
+  "en": "to run that session in its default mode."
+ },
+ {
+  "id": 211,
+  "en": "to save or"
+ },
+ {
+  "id": 212,
+  "en": "to select a"
+ },
+ {
+  "id": 213,
+  "en": "to send custom HTTP headers such as an API key or bearer token."
+ },
+ {
+  "id": 214,
+  "en": "to set the global"
+ },
+ {
+  "id": 215,
+  "en": "to set your initial"
+ },
+ {
+  "id": 216,
+  "en": "to show a clickable usage ring next to the send button."
+ },
+ {
+  "id": 217,
+  "en": "to shut down the server and end all\nactive turns. If you run"
+ },
+ {
+  "id": 218,
+  "en": "to sign in or manage accounts (Marketplace plugins manage their own sign-in and don’t appear in"
+ },
+ {
+  "id": 219,
+  "en": "to sign in or request access, or"
+ },
+ {
+  "id": 220,
+  "en": "to sign in, then retry"
+ },
+ {
+  "id": 221,
+  "en": "to split a task across parallel agents on a shared cloud message board. Monitor progress in the"
+ },
+ {
+  "id": 222,
+  "en": "to split codebase mapping, implementation, and checks\nacross concurrent workers so larger jobs finish sooner."
+ },
+ {
+  "id": 223,
+  "en": "to start Antigravity CLI as a local web server and open the\nbrowser-based Antigravity workspace—no desktop application install, editor\nextension, or cloud relay required."
+ },
+ {
+  "id": 224,
+  "en": "to start a new conversation in your current workspace.\nTo start a shared session in a different repository, open another terminal\nthere and run"
+ },
+ {
+  "id": 225,
+  "en": "to start one automatically."
+ },
+ {
+  "id": 226,
+  "en": "to start, inspect, stop, or restart the shared local server.\nPass any global flags (such as"
+ },
+ {
+  "id": 227,
+  "en": "to switch to the auto-updating"
+ },
+ {
+  "id": 228,
+  "en": "to take over, or click the subagent’s\nname in your conversation to inspect its step log:"
+ },
+ {
+  "id": 229,
+  "en": "to upgrade."
+ },
+ {
+  "id": 230,
+  "en": "to use your active"
+ },
+ {
+  "id": 231,
+  "en": "to view model quota"
+ },
+ {
+  "id": 232,
+  "en": "to view or restore them."
+ },
+ {
+  "id": 233,
+  "en": "to view per-model-group quota cards, reset timers, and AI credits. For quick checks inside a chat, open"
+ },
+ {
+  "id": 234,
+  "en": "to view session token usage, context usage, and account quota without consuming a model turn."
+ },
+ {
+  "id": 235,
+  "en": "to view, add, or authenticate custom MCP servers, or use"
+ },
+ {
+  "id": 236,
+  "en": "to your MCP tools, see"
+ },
+ {
+  "id": 237,
+  "en": "tokens after you restart the CLI (unless an explicit built-in"
+ },
+ {
+  "id": 238,
+  "en": "tokens apply immediately to whole-file highlighting and inline diffs. Fenced Markdown code blocks pick up updated"
+ },
+ {
+  "id": 239,
+  "en": "tokens to fenced Markdown code blocks."
+ },
+ {
+  "id": 240,
+  "en": "treats opened workspaces as\ntrusted."
+ },
+ {
+  "id": 241,
+  "en": "tunnel from the same server\nwhile keeping the default port"
+ },
+ {
+  "id": 242,
+  "en": "turned on for CLI and free-tier or unmanaged Workspace accounts."
+ },
+ {
+  "id": 243,
+  "en": "types"
+ },
+ {
+  "id": 244,
+  "en": "types a curly quote ("
+ },
+ {
+  "id": 245,
+  "en": "unbinds it:"
+ },
+ {
+  "id": 246,
+  "en": "under Antigravity"
+ },
+ {
+  "id": 247,
+  "en": "unless you want to force a browser subagent run.\nFor availability details, walkthroughs, and demos, refer to"
+ },
+ {
+  "id": 248,
+  "en": "until allowed."
+ },
+ {
+  "id": 249,
+  "en": "until the user reviews and enables them from"
+ },
+ {
+  "id": 250,
+  "en": "updates the\napplication menus, buttons, and labels. Agent replies continue to follow the\nlanguage you write in your prompts."
+ },
+ {
+  "id": 251,
+  "en": "updates your session without restarting. Your active choice is saved by name in"
+ },
+ {
+  "id": 252,
+  "en": "upgrades) and on eligible Google Workspace accounts with"
+ },
+ {
+  "id": 253,
+  "en": "user onboarding"
+ },
+ {
+  "id": 254,
+  "en": "users can view their live\n5-hour and weekly quota usage under"
+ },
+ {
+  "id": 255,
+  "en": "uses a random loopback callback port on the remote host. Click"
+ },
+ {
+  "id": 256,
+  "en": "uses full-screen mode everywhere."
+ },
+ {
+  "id": 257,
+  "en": "uses on a dark terminal background ("
+ },
+ {
+  "id": 258,
+  "en": "uses on a light terminal background ("
+ },
+ {
+  "id": 259,
+  "en": "uses your IDE’s\ndisplay language, and"
+ },
+ {
+  "id": 260,
+  "en": "using any of these shortcuts:"
+ },
+ {
+  "id": 261,
+  "en": "value (see"
+ },
+ {
+  "id": 262,
+  "en": "values for both local ("
+ },
+ {
+  "id": 263,
+  "en": "variants ("
+ },
+ {
+  "id": 264,
+  "en": "via prepaid credits in the Gemini Admin Console. First-party Gemini models are enabled by default; Gemini Team plans, Workspace pay-as-you-go, and Gemini Admin Console deployments include Gemini Neon, Gemini Carbon, Gemini Helium, and Gemini Hydrogen (plus Orchestrator), while Gemini Argon and Gemini 3.8 Flash are available in the Google Cloud console and Gemini Platform API only."
+ },
+ {
+  "id": 265,
+  "en": "views, also return clear plain-text"
+ },
+ {
+  "id": 266,
+  "en": "voice, microphone, volume, and dictation preferences ("
+ },
+ {
+  "id": 267,
+  "en": "vs. desktop Antigravity App"
+ },
+ {
+  "id": 268,
+  "en": "wait 400 ms before arming. Early presses and held-key repeats reset the\ntimer, so holding a key never approves a request."
+ },
+ {
+  "id": 269,
+  "en": "warning; use"
+ },
+ {
+  "id": 270,
+  "en": "warns automatically)."
+ },
+ {
+  "id": 271,
+  "en": "was combined with"
+ },
+ {
+  "id": 272,
+  "en": "web"
+ },
+ {
+  "id": 273,
+  "en": "weekly"
+ },
+ {
+  "id": 274,
+  "en": "when attached to a"
+ },
+ {
+  "id": 275,
+  "en": "when attached to the"
+ },
+ {
+  "id": 276,
+  "en": "when enabled by an administrator (off by default)."
+ },
+ {
+  "id": 277,
+  "en": "when enabled by an administrator (off by default; not Gemini Enterprise). See"
+ },
+ {
+  "id": 278,
+  "en": "when enabled by an administrator (off by default; not available on"
+ },
+ {
+  "id": 279,
+  "en": "when enabled in"
+ },
+ {
+  "id": 280,
+  "en": "when newly installed in the\nAntigravity App (just as when an MCP server needs configuration values). Until\nyou review and enable the plugin, none of its components run—including skills,\nagents, rules, MCP servers, hooks, and sidecars. Because a Marketplace install\nfrom the Antigravity App records the plugin as disabled in"
+ },
+ {
+  "id": 281,
+  "en": "when no sandbox is available in"
+ },
+ {
+  "id": 282,
+  "en": "when no shared server or Remote Control daemon is active."
+ },
+ {
+  "id": 283,
+  "en": "when omitted)."
+ },
+ {
+  "id": 284,
+  "en": "when they finish new work after you’ve viewed or\nseen them running here, or when you mark them unread with"
+ },
+ {
+  "id": 285,
+  "en": "when upgrading an older install)."
+ },
+ {
+  "id": 286,
+  "en": "when your terminal’s background changes between light and dark), or the name of a"
+ },
+ {
+  "id": 287,
+  "en": "when you’re ready to upgrade."
+ },
+ {
+  "id": 288,
+  "en": "whenever it’s available on your plan, region,\nand client version—pairing a larger planner model (such as Gemini Neon,\nGemini Carbon, Gemini Argon, or Claude Opus 5.5) with Gemini Helium for fast\nimplementation (falling back to Gemini Hydrogen when Gemini Helium isn’t\navailable)."
+ },
+ {
+  "id": 289,
+  "en": "where available)."
+ },
+ {
+  "id": 290,
+  "en": "while the list is focused (with no active search) closes\nAgent View directly back to"
+ },
+ {
+  "id": 291,
+  "en": "while the list is focused to cycle the dock:"
+ },
+ {
+  "id": 292,
+  "en": "while the list is focused to open the search bar under the\nheader. Agent View filters visible rows immediately as you type and searches the\nfull text of past conversation messages after a brief pause, highlighting\nmatching words in titles and showing the matched passage beneath each row (and\nin the digest dock’s"
+ },
+ {
+  "id": 293,
+  "en": "while the list is focused to view all active shortcuts, or\npress"
+ },
+ {
+  "id": 294,
+  "en": "whose permissions you can change later in\nthat project’s settings. It displays only the sections the sidecar declares:"
+ },
+ {
+  "id": 295,
+  "en": "wide, split view places the\nconversation list on the left (30% of the width by default, between 48 and 60\ncolumns) and the active conversation pane on the right. On narrower terminals,\nthe conversation pane stacks below the list. Switching between conversations\npreserves each conversation’s selected model and keeps unsent prompt drafts in\nmemory (up to 64 conversations) while Agent View is open."
+ },
+ {
+  "id": 296,
+  "en": "with any of the following exits immediately with an error:"
+ },
+ {
+  "id": 297,
+  "en": "with dedicated site, upload, download, and page-isolation protections:"
+ },
+ {
+  "id": 298,
+  "en": "with local Google Chrome ("
+ },
+ {
+  "id": 299,
+  "en": "with no cloud\nrelay."
+ },
+ {
+  "id": 300,
+  "en": "with no subcommand)."
+ },
+ {
+  "id": 301,
+  "en": "with older remote history,\ncloud conversations you haven’t opened or seen running in this CLI start as\nread. They move to"
+ },
+ {
+  "id": 302,
+  "en": "with prepaid credits enabled in the Gemini Admin Console. See"
+ },
+ {
+  "id": 303,
+  "en": "with prepaid credits. For full requirements across work and business accounts (as distinct from personal Google One plans), see"
+ },
+ {
+  "id": 304,
+  "en": "with skills, rules, and hooks so teammates or Marketplace users can install your server in one click. See"
+ },
+ {
+  "id": 305,
+  "en": "with the same\npersonal Google Account signed in to Antigravity:"
+ },
+ {
+  "id": 306,
+  "en": "with the terminal UI, Agent View, desktop App, and other\nremote options:"
+ },
+ {
+  "id": 307,
+  "en": "with these companion flags:"
+ },
+ {
+  "id": 308,
+  "en": "with your personal Google Account or eligible"
+ },
+ {
+  "id": 309,
+  "en": "with zero desktop install? Run"
+ },
+ {
+  "id": 310,
+  "en": "without\npassing the"
+ },
+ {
+  "id": 311,
+  "en": "without a\ncloud relay, see"
+ },
+ {
+  "id": 312,
+  "en": "without a cloud relay."
+ },
+ {
+  "id": 313,
+  "en": "without hijacking vars). For example, with"
+ },
+ {
+  "id": 314,
+  "en": "without redeploying. Linking a Cloud Billing account\ndoesn’t automatically remove the Cloud Firestore daily quota cap (remove it by\nupgrading the database in the Firebase console; see"
+ },
+ {
+  "id": 315,
+  "en": "without requiring a restart."
+ },
+ {
+  "id": 316,
+  "en": "won’t replace it\nas the shared server. Run"
+ },
+ {
+  "id": 317,
+  "en": "work from anywhere in the CLI:"
+ },
+ {
+  "id": 318,
+  "en": "work immediately at launch, including when offline. Run"
+ },
+ {
+  "id": 319,
+  "en": "work),"
+ },
+ {
+  "id": 320,
+  "en": "work), or"
+ },
+ {
+  "id": 321,
+  "en": "workers. Closing an attached terminal or exiting with"
+ },
+ {
+  "id": 322,
+  "en": "your MCP server alongside skills, rules, or custom agents, see"
+ },
+ {
+  "id": 323,
+  "en": "—\nseparate from the desktop Antigravity App’s"
+ },
+ {
+  "id": 324,
+  "en": "— publish up to 10 no-cost live full-stack apps on Google Cloud Run with"
+ },
+ {
+  "id": 325,
+  "en": "—Antigravity automatically re-fetches"
+ },
+ {
+  "id": 326,
+  "en": "—Antigravity prompts you before enabling it."
+ },
+ {
+  "id": 327,
+  "en": "—along with"
+ },
+ {
+  "id": 328,
+  "en": "—available in"
+ },
+ {
+  "id": 329,
+  "en": "—both custom plugin UI sidecar\npanels and background/scheduled automation sidecars—require the desktop\nAntigravity App and are not started in"
+ },
+ {
+  "id": 330,
+  "en": "—click"
+ },
+ {
+  "id": 331,
+  "en": "—each"
+ },
+ {
+  "id": 332,
+  "en": "—in these\ncases:"
+ },
+ {
+  "id": 333,
+  "en": "—including all European Union (EU) member states, Iceland, Liechtenstein, and Norway—the"
+ },
+ {
+  "id": 334,
+  "en": "—it’s only for Google Workspace, Google Cloud, or Cloud Identity accounts and can route you to the wrong tenant or trigger"
+ },
+ {
+  "id": 335,
+  "en": "—non-JSON-RPC output on"
+ },
+ {
+  "id": 336,
+  "en": "—not in"
+ },
+ {
+  "id": 337,
+  "en": "—open the plugin’s detail page to sign in or manage connected accounts."
+ },
+ {
+  "id": 338,
+  "en": "—or click"
+ },
+ {
+  "id": 339,
+  "en": "—unavailable on Web, Android, IDE extensions, or CLI-launched web sessions. For CLI, configure"
+ },
+ {
+  "id": 340,
+  "en": "—whenever a command uses constructs that can hide arbitrary execution or cannot be cleanly parsed:"
+ },
+ {
+  "id": 341,
+  "en": "“It runs in the built-in browser, so no separate browser install is needed.”"
+ }
+]

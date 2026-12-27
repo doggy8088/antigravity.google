@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "en": "Set up Workspace pay-as-you-go prepaid credits, check edition eligibility, and manage Gemini Admin Console settings."
+ },
+ {
+  "id": 1,
+  "en": "Set up auto-reload (optional)"
+ },
+ {
+  "id": 2,
+  "en": "Set up pay-as-you-go"
+ },
+ {
+  "id": 3,
+  "en": "Set up your project in Remote Agents"
+ },
+ {
+  "id": 4,
+  "en": "Settings > AI developer tools"
+ },
+ {
+  "id": 5,
+  "en": "Settings > Account > Manage"
+ },
+ {
+  "id": 6,
+  "en": "Settings > General > Global Permissions"
+ },
+ {
+  "id": 7,
+  "en": "Settings > General > Interface Layout"
+ },
+ {
+  "id": 8,
+  "en": "Settings > Give Feedback"
+ },
+ {
+  "id": 9,
+  "en": "Shared codebase context for Antigravity: search indexed code, trace callers and dependencies, check change impact, and recall team Memory."
+ },
+ {
+  "id": 10,
+  "en": "Shared live state and lower overhead:"
+ },
+ {
+  "id": 11,
+  "en": "Shared per-user quota"
+ },
+ {
+  "id": 12,
+  "en": "Shared weekly usage pool"
+ },
+ {
+  "id": 13,
+  "en": "Sheet and refresh the widget whenever source data changes."
+ },
+ {
+  "id": 14,
+  "en": "Should I keep using"
+ },
+ {
+  "id": 15,
+  "en": "Should I keep using .cursor/rules/*.mdc or switch to AGENTS.md?"
+ },
+ {
+  "id": 16,
+  "en": "Show all Agent View shortcuts"
+ },
+ {
+  "id": 17,
+  "en": "Sign in developers across Antigravity App, CLI, and IDE extensions."
+ },
+ {
+  "id": 18,
+  "en": "Sign in developers with Google Cloud SSO, Workforce Identity Federation (BYOID), headless ADC, or API keys."
+ },
+ {
+  "id": 19,
+  "en": "Sign in directly from your editor’s Antigravity panel or AI agent settings using a personal Google Account,"
+ },
+ {
+  "id": 20,
+  "en": "Sign in to Antigravity"
+ },
+ {
+  "id": 21,
+  "en": "Sign in to the"
+ },
+ {
+  "id": 22,
+  "en": "Sign in to the Antigravity App"
+ },
+ {
+  "id": 23,
+  "en": "Sign in with Bring Your Own Identity (Workforce Identity Federation)"
+ },
+ {
+  "id": 24,
+  "en": "Sign in with Google Cloud SSO"
+ },
+ {
+  "id": 25,
+  "en": "Sign in with SSO"
+ },
+ {
+  "id": 26,
+  "en": "Sign in with a work account"
+ },
+ {
+  "id": 27,
+  "en": "Sign in with an eligible personal Google Account (Google AI Pro or Google AI\nUltra) or"
+ },
+ {
+  "id": 28,
+  "en": "Sign in with your"
+ },
+ {
+  "id": 29,
+  "en": "Sign in with your personal Google Account,"
+ },
+ {
+  "id": 30,
+  "en": "Sign-in and plan selection"
+ },
+ {
+  "id": 31,
+  "en": "Sign-in doesn’t finish"
+ },
+ {
+  "id": 32,
+  "en": "Sign-in or requests to Antigravity time out on a work network that uses a proxy."
+ },
+ {
+  "id": 33,
+  "en": "Sign-in times out behind a proxy"
+ },
+ {
+  "id": 34,
+  "en": "Sign-in times out on a work network"
+ },
+ {
+  "id": 35,
+  "en": "Signed in with a personal account or personal plan instead of a business plan"
+ },
+ {
+  "id": 36,
+  "en": "Simulation engine speedup results"
+ },
+ {
+  "id": 37,
+  "en": "Single plan available"
+ },
+ {
+  "id": 38,
+  "en": "Six KPI scorecards with red flags on misses over 5% and a clickable"
+ },
+ {
+  "id": 39,
+  "en": "Six-slide leadership deck in Google Slides (quick tweak)"
+ },
+ {
+  "id": 40,
+  "en": "Skip “Continue with Google” for BYOID / WIF"
+ },
+ {
+  "id": 41,
+  "en": "Slow way"
+ },
+ {
+  "id": 42,
+  "en": "Spawn isolated child agents with their own context and optional branch workspace ("
+ },
+ {
+  "id": 43,
+  "en": "Speeding up million-line codebases"
+ },
+ {
+  "id": 44,
+  "en": "Split parallel work across named workers with"
+ },
+ {
+  "id": 45,
+  "en": "Stage a safe Gmail pre-read draft."
+ },
+ {
+  "id": 46,
+  "en": "Standalone Gemini Team plans (Team Standard or Team Premium)"
+ },
+ {
+  "id": 47,
+  "en": "Standalone PRs cover self-contained speed-ups, but bigger ambitions, like GPU ports, data-structure refactors, and new physical models, should be led by the maintainers, who know the edge cases and how to balance raw speed against keeping the code easy to extend for new science."
+ },
+ {
+  "id": 48,
+  "en": "Standalone daily or hourly tasks"
+ },
+ {
+  "id": 49,
+  "en": "Standard Mode ("
+ },
+ {
+  "id": 50,
+  "en": "Start Team Standard trial"
+ },
+ {
+  "id": 51,
+  "en": "Start Team Standard trial →"
+ },
+ {
+  "id": 52,
+  "en": "Start a fresh sign-in"
+ },
+ {
+  "id": 53,
+  "en": "Start a remote conversation on a low-risk task (such as running your test suite or fixing a small lint issue). Confirm your setup script finishes cleanly, check the"
+ },
+ {
+  "id": 54,
+  "en": "Start a session with"
+ },
+ {
+  "id": 55,
+  "en": "Start building"
+ },
+ {
+  "id": 56,
+  "en": "Start paid service"
+ },
+ {
+  "id": 57,
+  "en": "Start paid service now"
+ },
+ {
+  "id": 58,
+  "en": "Start sign-in in your client"
+ },
+ {
+  "id": 59,
+  "en": "Start your Antigravity journey today"
+ },
+ {
+  "id": 60,
+  "en": "Start your first project"
+ },
+ {
+  "id": 61,
+  "en": "Starter Quota"
+ },
+ {
+  "id": 62,
+  "en": "Starting at $20 USD"
+ },
+ {
+  "id": 63,
+  "en": "Starting at $30 USD"
+ },
+ {
+  "id": 64,
+  "en": "Starting in Antigravity CLI 1.6.0, we’re introducing"
+ },
+ {
+  "id": 65,
+  "en": "Stay restricted"
+ },
+ {
+  "id": 66,
+  "en": "Store and reuse repeated calculations"
+ },
+ {
+  "id": 67,
+  "en": "Store prompt, response, and token consumption logs directly inside your organization’s Google Cloud project for security and compliance reviews."
+ },
+ {
+  "id": 68,
+  "en": "Subfolders inherit from trusted parents:"
+ },
+ {
+  "id": 69,
+  "en": "Subscribe to Gemini Team Standard or Team Premium (up to 200 seats) with per-user usage shared with Gemini agent."
+ },
+ {
+  "id": 70,
+  "en": "Subscribe to Team Standard or Team Premium"
+ },
+ {
+  "id": 71,
+  "en": "Sukhdeep Singh"
+ },
+ {
+  "id": 72,
+  "en": "Summarize conversation history into a checkpoint with"
+ },
+ {
+  "id": 73,
+  "en": "Summarizes conversation history into a compaction checkpoint to free context ("
+ },
+ {
+  "id": 74,
+  "en": "Supplemental Paid Credit Terms"
+ },
+ {
+  "id": 75,
+  "en": "Supported clients"
+ },
+ {
+  "id": 76,
+  "en": "Supported editions"
+ },
+ {
+  "id": 77,
+  "en": "Supported editions, compliance scope, and regional data residency details."
+ },
+ {
+  "id": 78,
+  "en": "Supported models across business and enterprise plans"
+ },
+ {
+  "id": 79,
+  "en": "Supported surfaces"
+ },
+ {
+  "id": 80,
+  "en": "Supports"
+ },
+ {
+  "id": 81,
+  "en": "Supports the same activation modes ("
+ },
+ {
+  "id": 82,
+  "en": "Switch between four layouts:"
+ },
+ {
+  "id": 83,
+  "en": "Switch layouts left or right"
+ },
+ {
+  "id": 84,
+  "en": "Switch plans later"
+ },
+ {
+  "id": 85,
+  "en": "Switch plans or projects"
+ },
+ {
+  "id": 86,
+  "en": "Switch reasoning effort mid-session in Antigravity CLI with"
+ },
+ {
+  "id": 87,
+  "en": "Switch to"
+ },
+ {
+  "id": 88,
+  "en": "Symbolic links:"
+ },
+ {
+  "id": 89,
+  "en": "TLS certificate mismatch in"
+ },
+ {
+  "id": 90,
+  "en": "TM-score versus experimental ground truth comparing official CASP17 Baseline AF3 (Model 1, gray) with Agent-generated MSA + AF3 (blue) across 15 CASP17 targets whose experimental 3D atomic coordinates were publicly released as of November 29, 2026."
+ },
+ {
+  "id": 91,
+  "en": "Team Premium"
+ },
+ {
+  "id": 92,
+  "en": "Team Standard"
+ },
+ {
+  "id": 93,
+  "en": "Team Standard and Team Premium usage is governed by the"
+ },
+ {
+  "id": 94,
+  "en": "Team members install a supported client and sign in with"
+ },
+ {
+  "id": 95,
+  "en": "Terminal auto-execution mode"
+ },
+ {
+  "id": 96,
+  "en": "Terminal commands, outside-workspace file access, and allowed MCP and browser actions run automatically."
+ },
+ {
+  "id": 97,
+  "en": "Terms and compliance scope"
+ },
+ {
+  "id": 98,
+  "en": "Terms and data privacy"
+ },
+ {
+  "id": 99,
+  "en": "Terms and privacy"
+ },
+ {
+  "id": 100,
+  "en": "The Antigravity App prompts you only when a newly created project has at least\none untrusted folder and Restricted Mode is actively blocking a repository\ncustomization. Clean folders without blocked executable customizations open\nimmediately without interrupting your workflow."
+ },
+ {
+  "id": 101,
+  "en": "The App opens to a blank or dark window and never loads."
+ },
+ {
+  "id": 102,
+  "en": "The App runs a background service on your computer. Startup can fail if security software blocks that service or if your disk is full."
+ },
+ {
+  "id": 103,
+  "en": "The App times out while starting, or closes right after you open it."
+ },
+ {
+  "id": 104,
+  "en": "The Restricted Mode banner above the Antigravity App message box with its explanation tooltip open and a Trust button on the right"
+ },
+ {
+  "id": 105,
+  "en": "The Select plan screen in the Antigravity App when no plan is configured yet, showing No plan found for this account, the Get access through my organization button, and Use a Google Cloud project ID"
+ },
+ {
+  "id": 106,
+  "en": "The Select plan screen in the Antigravity App, showing Google Workspace Business Standard for acme.com (Managed by acme.com) selected under Your plans alongside Gemini Enterprise Plus - acme-cloud-prod (Location: Global) and Other plan options"
+ },
+ {
+  "id": 107,
+  "en": "The Trust folders dialog in the Antigravity App explaining Restricted Mode, listing the untrusted folder path, and showing Stay restricted and Trust buttons"
+ },
+ {
+  "id": 108,
+  "en": "The Usage &#x26; spend page in the Gemini Admin Console for Acme Corp, showing Pay-as-you-go usage toggled on with a $100.00 prepaid credit balance, auto reload enabled, and a Buy credits action"
+ },
+ {
+  "id": 109,
+  "en": "The Use a Google Cloud project ID screen in the Antigravity App with Gemini platform API selected, showing Provide Google Cloud Project set to acme-cloud-prod and Choose Region options for Global, United States, and Europe"
+ },
+ {
+  "id": 110,
+  "en": "The Welcome to Antigravity screen in the Antigravity App with Use enterprise SSO (Workforce Identity Federation) expanded, showing a Workforce Identity Federation URL entered above the Sign in with SSO button"
+ },
+ {
+  "id": 111,
+  "en": "The Welcome to Antigravity screen in the Antigravity App, showing the Continue with Google button and the Use enterprise SSO (Workforce Identity Federation) option"
+ },
+ {
+  "id": 112,
+  "en": "The admin’s"
+ },
+ {
+  "id": 113,
+  "en": "The baseline MSA (standard AlphaFold Server settings) finds only a handful of tiny sequence fragments (all covering under 30% of the protein). Gemini agents looked beyond standard protein catalogs—mining brown-algal genomes (Phaeoexplorer) and petabase-scale sequencing archives (Logan SRA)—to recover 9 unique brown-algal relatives ("
+ },
+ {
+  "id": 114,
+  "en": "The baseline MSA finds fewer than 100 homologs, of which 30% are short fragments covering less than half of the protein. Unlike in Case 1, Gemini agents withheld single-chain structural search hits so monomers from complexes with different symmetries would not blur the three-fold trimer interface. Instead, they prioritized 421 newly curated viral and environmental sequences—combining environmental HMM and BFD profile searches (232 and 153) with hypersaline viral sequences mined from Logan SRA contigs (19) and translated viral genomes (17)—alongside 579 diverse, coverage-filtered sequences from an expanded full-BFD/UniRef90/MGnify pool. That 1,000-sequence alignment cut short fragments from 30% down to 0.3% and nearly doubled high-coverage (≥75%) depth from 50 to 94 unique proteins—lifting accuracy from TM-score 0.66 to 0.92."
+ },
+ {
+  "id": 115,
+  "en": "The browser doesn’t open when you click sign in, the App stays on the sign-in screen after the browser says you’re signed in, or the App says your account can’t sign in."
+ },
+ {
+  "id": 116,
+  "en": "The challenge ahead"
+ },
+ {
+  "id": 117,
+  "en": "The download was interrupted, or a firewall or proxy on your network blocks the hosts the App uses to check for and download updates. When the update hosts are blocked, the App stops updating without showing an error."
+ },
+ {
+  "id": 118,
+  "en": "The examples on this page use bash syntax. In PowerShell, capture the response with"
+ },
+ {
+  "id": 119,
+  "en": "The model is temporarily busy or the connection had a brief problem, so Antigravity retries automatically and shows a countdown. Reaching your plan’s usage limit shows a separate limit message instead. If retries keep failing, select a different model and try again."
+ },
+ {
+  "id": 120,
+  "en": "The orchestrator dispatches Evolutionary MSA Agents along one of three routes matched to the failure mode: rescuing extreme taxonomic orphans through genome mining and predicted-structure fold bridging (T1331); filtering out short fragments and enriching full-span orthologs while withholding fold bridges (T2406, T2421, T2417); or pairing single-gene precursors and rebalancing or filtering look-alike paralogs (H2423, H2422)."
+ },
+ {
+  "id": 121,
+  "en": "The orchestrator keeps the baseline MSA untouched and dispatches a Symmetric Assembly Agent (T2404) to fold a smaller, high-confidence subcomplex and geometrically assemble the full 17-chain ring."
+ },
+ {
+  "id": 122,
+  "en": "The plans on this page apply to personal Google Accounts. Google Workspace\nsubscriptions don’t include Antigravity usage or higher individual rate limits;\nWorkspace organizations can subscribe to"
+ },
+ {
+  "id": 123,
+  "en": "The table below lists all"
+ },
+ {
+  "id": 124,
+  "en": "The turn stopped because of an error that Antigravity couldn’t recover from, such as a dropped connection. Send your message again. If it keeps happening in the same conversation, start a new conversation. When you"
+ },
+ {
+  "id": 125,
+  "en": "Theme bars ranked by ARR and pipeline impact; clicking any bar filters verbatim customer quotes with exact Sheet row citations."
+ },
+ {
+  "id": 126,
+  "en": "These case studies highlight the potential of Gemini agents to advance structural biology through evolutionary alignment curation and multi-subunit complex assembly, providing substantial benefit as a selective, test-time compute approach for high-value or poorly characterized targets—such as viral proteins and large uncharacterized complexes. An interesting observation across these targets is that a deeper MSA does not always produce a better structure. While structural biology pipelines often optimize for gathering more homologs, some of our accuracy gains came from subtracting sequences so AlphaFold 3 could focus on clean, full-length evolutionary signal. Rather than forcing every protein through a single fixed pipeline, Gemini agents diagnose the challenges for each individual protein and craft targeted, biologically grounded hypotheses. Sometimes that means rescuing a marine algal orphan through predicted-structure databases; sometimes it means withholding fold bridges and pruning 96% fragmentary noise; sometimes it means exploiting single-gene precursor cleavage to unmix look-alike paralogs; and sometimes it means leaving the alignment untouched and solving the geometry of a 17-chain ring. Evaluated across CASP17, this autonomous agentic approach delivered substantial gains on challenging targets while retaining comparable performance on others, elevating prediction confidence and structural accuracy without modifying AF3 itself."
+ },
+ {
+  "id": 127,
+  "en": "Third-party model billing"
+ },
+ {
+  "id": 128,
+  "en": "Third-party models"
+ },
+ {
+  "id": 129,
+  "en": "Third-party models on work and business accounts"
+ },
+ {
+  "id": 130,
+  "en": "Third-party partner models are off by default and available as pay-as-you-go with prepaid credits when enabled by your administrator in the Gemini Admin Console. Third-party models are not available during trial periods."
+ },
+ {
+  "id": 131,
+  "en": "This approach is aimed at a difficult tail of structure prediction: targets where standard pipelines stall due to weak effective evolutionary signal and multi-subunit scaling limits. Several practical and scientific limitations define where an agentic approach makes sense today versus where it may not improve performance over existing approaches. For a majority of well-sampled proteins where baseline AF3 already produces high-confidence structures, this agentic approach adds little benefit. Iteratively mining petabase-scale sequence archives and running custom homology and structural searches is more expensive and slower than the standard approach and so is likely not suitable for proteome-scale screening, where cost and latency considerations dominate."
+ },
+ {
+  "id": 132,
+  "en": "This folder inherits trust from a trusted parent\ndirectory, repository root, or linked Git worktree. Hover over or focus the\nbadge to see the granting path, or click"
+ },
+ {
+  "id": 133,
+  "en": "This folder is untrusted. Click"
+ },
+ {
+  "id": 134,
+  "en": "This page documents Antigravity’s native"
+ },
+ {
+  "id": 135,
+  "en": "This project is in Restricted Mode"
+ },
+ {
+  "id": 136,
+  "en": "This release adds manual plan and quota refresh across settings and menus, a built-in browser launcher in the Overview panel, and four new partner plugins in the Marketplace. It also enforces enterprise browser URL allowlists, adds Add to Chat quoting in inline widgets, and reduces background disk writes. Includes 13 improvements and 26 fixes."
+ },
+ {
+  "id": 137,
+  "en": "This release adds sectioned settings organized into Preferences, Agent, and System, Add to Chat context from the built-in browser picker, trackpad pinch zoom on images, interactive in-chat automation cards, and sixteen new partner plugins in the Marketplace. It also improves Review Changes and conversation switching speed, hardens browser safety and enterprise permission policies, and includes 17 improvements and 21 fixes."
+ },
+ {
+  "id": 138,
+  "en": "This work was done after the CASP17 submission window so we did not formally enter the competition. Since completing our predictions, however, the published CASP17 participant abstracts have revealed exciting convergence across the community, with teams independently exploring agentic workflows, deep metagenomic and sequencing-archive mining, structure-guided MSA enrichment, and subcomplex assembly. We are encouraged to see these shared directions take shape across the field and look forward to the community building further on them."
+ },
+ {
+  "id": 139,
+  "en": "Three details in the starter prompt keep the hub reliable on the first turn:"
+ },
+ {
+  "id": 140,
+  "en": "Through our work and conversations with maintainers, we put together six guidelines for anyone contributing with coding agents:"
+ },
+ {
+  "id": 141,
+  "en": "Tiiny Host external documentation"
+ },
+ {
+  "id": 142,
+  "en": "Time saved across simulation engines"
+ },
+ {
+  "id": 143,
+  "en": "Tiny floating-point reorderings can make an optimizer converge early and fake a speed-up; check domain outputs (forces, stresses, poses) against an unmodified build and benchmark each change on its own."
+ },
+ {
+  "id": 144,
+  "en": "To build and customize your Quarterly Review Hub from a fresh folder, follow\nthese steps:"
+ },
+ {
+  "id": 145,
+  "en": "To defend against bacteriophage infection,"
+ },
+ {
+  "id": 146,
+  "en": "To inspect or change trust for individual local folders, open"
+ },
+ {
+  "id": 147,
+  "en": "To maintain platform reliability, capacity, and security,"
+ },
+ {
+  "id": 148,
+  "en": "To make Agent View part of your default startup workflow, open"
+ },
+ {
+  "id": 149,
+  "en": "To make larger leaps in sequence space, Gemini curated public Form II sequences, fine-tuned a pLM, generated variants at 82–96% identity to natural homologs, and designed and calibrated solubility and AF3 filters against known controls. Overall,"
+ },
+ {
+  "id": 150,
+  "en": "To route requests through a custom Gemini-compatible endpoint or enterprise LLM proxy, also export"
+ },
+ {
+  "id": 151,
+  "en": "To share or archive a standalone\ncopy of the hub, click"
+ },
+ {
+  "id": 152,
+  "en": "To support that work directly, we have provided scientific open-source maintainers with complimentary access to"
+ },
+ {
+  "id": 153,
+  "en": "To switch to a different project or region later, open"
+ },
+ {
+  "id": 154,
+  "en": "To test that question, we began mapping Rubisco’s sequence–function landscape using the homodimeric bacterial Form II enzyme from"
+ },
+ {
+  "id": 155,
+  "en": "To test whether Gemini’s predictors generalize, we asked the model to design and filter a new round (“Round 10”) of 180"
+ },
+ {
+  "id": 156,
+  "en": "To work on a local checkout on your own machine while away from your desk, use"
+ },
+ {
+  "id": 157,
+  "en": "Together, these campaigns clarify both the progress and limits of AI-assisted enzyme design. Gemini reliably designed function-preserving local edits and large leaps in sequence space across diverse folds, and also learned better"
+ },
+ {
+  "id": 158,
+  "en": "Toggle on"
+ },
+ {
+  "id": 159,
+  "en": "Top-view progression folded with the baseline MSA, colored by per-residue pLDDT:"
+ },
+ {
+  "id": 160,
+  "en": "Top-view progression of the 4,471-residue T2404 17-chain oligomer comparing direct 17-chain fold, folded 4-chain sector, and assembled 17-chain closed symmetric pore"
+ },
+ {
+  "id": 161,
+  "en": "Trace consequences across the whole codebase."
+ },
+ {
+  "id": 162,
+  "en": "Track token consumption, and enable automatic overages or prepaid credit reloads so workflows never stall."
+ },
+ {
+  "id": 163,
+  "en": "Track your organization’s credit balance and spending under"
+ },
+ {
+  "id": 164,
+  "en": "Triage cloud sessions too:"
+ },
+ {
+  "id": 165,
+  "en": "Triage parallel agents side by side"
+ },
+ {
+  "id": 166,
+  "en": "Tristan Oliver Kwan"
+ },
+ {
+  "id": 167,
+  "en": "Troubleshoot sign-in and access"
+ },
+ {
+  "id": 168,
+  "en": "Trust across machines and windows"
+ },
+ {
+  "id": 169,
+  "en": "Trust changes apply starting from your next message in a conversation. If you\nuntrust a folder while workspace MCP servers from that folder are already\nrunning, the agent stops using them on the next message and those servers exit\nwhen you restart the Antigravity App."
+ },
+ {
+  "id": 170,
+  "en": "Trust folders in"
+ },
+ {
+  "id": 171,
+  "en": "Trust or untrust project folders"
+ },
+ {
+  "id": 172,
+  "en": "Trust updates write atomically and reload automatically\nacross open Antigravity App windows on the same computer."
+ },
+ {
+  "id": 173,
+  "en": "Trusted (inherited):"
+ },
+ {
+  "id": 174,
+  "en": "Trusted:"
+ },
+ {
+  "id": 175,
+  "en": "Trusting a folder also allows customizations in its parent folders, up to the\nroot of its repository. Only trust folders whose source and repository contents\nyou trust."
+ },
+ {
+  "id": 176,
+  "en": "Turn Antigravity on or off in the"
+ },
+ {
+  "id": 177,
+  "en": "Turn on AI developer tools for your region"
+ },
+ {
+  "id": 178,
+  "en": "Turn on pay-as-you-go"
+ },
+ {
+  "id": 179,
+  "en": "Turn recurring feedback and team formatting preferences into saved Rules automatically."
+ },
+ {
+  "id": 180,
+  "en": "Turning Antigravity on or off is managed in the"
+ },
+ {
+  "id": 181,
+  "en": "Tutorial inputs and test suites can spend half their time starting up and are not representative of most research work, so build benchmarks from real-world use cases in published papers and public HPC benchmarks."
+ },
+ {
+  "id": 182,
+  "en": "TypeScript"
+ },
+ {
+  "id": 183,
+  "en": "URLs). Switch the server to its Streamable HTTP URL, or configure it as a stdio server bridged through"
+ },
+ {
+  "id": 184,
+  "en": "Uninstall the GitHub App"
+ },
+ {
+  "id": 185,
+  "en": "University labs and departments"
+ },
+ {
+  "id": 186,
+  "en": "Unlimited seats"
+ },
+ {
+  "id": 187,
+  "en": "Unmanaged"
+ },
+ {
+  "id": 188,
+  "en": "Unread"
+ },
+ {
+  "id": 189,
+  "en": "Unsandboxed commands and outside-workspace file access require approval."
+ },
+ {
+  "id": 190,
+  "en": "Unsent-draft guardrail"
+ },
+ {
+  "id": 191,
+  "en": "Untrust"
+ },
+ {
+  "id": 192,
+  "en": "Up to 200 seats"
+ },
+ {
+  "id": 193,
+  "en": "Update payment method"
+ },
+ {
+  "id": 194,
+  "en": "Update to the latest version from the"
+ },
+ {
+  "id": 195,
+  "en": "Upgrade Google Cloud Free Trial billing accounts to a paid Cloud Billing account before activating AI developer tools (free-trial Gemini Enterprise subscriptions include a limited AI developer tools quota only when linked to an invoiced billing account)."
+ },
+ {
+  "id": 196,
+  "en": "Upstream pull requests:"
+ },
+ {
+  "id": 197,
+  "en": "Usage based"
+ },
+ {
+  "id": 198,
+  "en": "Usage, spend, and prepaid credits"
+ },
+ {
+  "id": 199,
+  "en": "Use Advanced SSO"
+ },
+ {
+  "id": 200,
+  "en": "Use Antigravity CLI"
+ },
+ {
+  "id": 201,
+  "en": "Use Antigravity with Google Workspace @yourcompany.com accounts via pay-as-you-go prepaid credits in the Gemini Admin Console or Gemini Team plans."
+ },
+ {
+  "id": 202,
+  "en": "Use Google Antigravity on a $0-seat-fee token billing basis through the Gemini Platform API (Google Cloud project or Cloud API key) or a personal Gemini API key (Google AI Studio)."
+ },
+ {
+  "id": 203,
+  "en": "Use Google Antigravity with your Google Workspace"
+ },
+ {
+  "id": 204,
+  "en": "Use Python 3.9 or later with a fresh login"
+ },
+ {
+  "id": 205,
+  "en": "Use Workforce Identity Federation (WIF) when your organization authenticates\nthrough an external identity provider such as Okta, Microsoft Entra ID, or Ping\nIdentity:"
+ },
+ {
+  "id": 206,
+  "en": "Use a Google Cloud API key for the Gemini Platform API directly from the"
+ },
+ {
+  "id": 207,
+  "en": "Use a Google Cloud project ID"
+ },
+ {
+  "id": 208,
+  "en": "Use a personal Gemini API key billed per token at Gemini API rates via Google AI Studio."
+ },
+ {
+  "id": 209,
+  "en": "Use enterprise SSO (Workforce Identity\nFederation)"
+ },
+ {
+  "id": 210,
+  "en": "Use enterprise SSO (Workforce Identity Federation)"
+ },
+ {
+  "id": 211,
+  "en": "Use this guide to resolve common sign-in, plan selection, billing, IAM, policy, and regional networking issues across"
+ },
+ {
+  "id": 212,
+  "en": "Use unified Google sign-in for"
+ },
+ {
+  "id": 213,
+  "en": "User-global, organization-managed, and built-in MCP configurations"
+ },
+ {
+  "id": 214,
+  "en": "User-global, organization-managed, and built-in hooks"
+ },
+ {
+  "id": 215,
+  "en": "User-global, organization-managed, and built-in workflows"
+ },
+ {
+  "id": 216,
+  "en": "User-global, organization-managed, built-in, and conversation-created agents"
+ },
+ {
+  "id": 217,
+  "en": "Uses the"
+ },
+ {
+  "id": 218,
+  "en": "Using Google Cloud–managed Gemini Enterprise?"
+ },
+ {
+  "id": 219,
+  "en": "Using Google Workspace, Gemini Team plans, or Gemini Enterprise?"
+ },
+ {
+  "id": 220,
+  "en": "Using Google Workspace?"
+ },
+ {
+  "id": 221,
+  "en": "Using a"
+ },
+ {
+  "id": 222,
+  "en": "Verified Source Trace"
+ },
+ {
+  "id": 223,
+  "en": "Verified work accounts"
+ },
+ {
+  "id": 224,
+  "en": "Verify physical outputs, not just test pass rates."
+ },
+ {
+  "id": 225,
+  "en": "Verify the export summary"
+ },
+ {
+  "id": 226,
+  "en": "Verify with a small trial task"
+ },
+ {
+  "id": 227,
+  "en": "Verify your credentials file"
+ },
+ {
+  "id": 228,
+  "en": "View APBS / PDB2PQR upstream pull requests (23 merged)"
+ },
+ {
+  "id": 229,
+  "en": "View AutoDock Vina upstream pull requests (1 merged · 1 in review)"
+ },
+ {
+  "id": 230,
+  "en": "View CESM upstream pull requests (2 merged · 11 in review)"
+ },
+ {
+  "id": 231,
+  "en": "View CP2K upstream pull requests (19 merged)"
+ },
+ {
+  "id": 232,
+  "en": "View GROMACS upstream merge requests (4 merged · 2 in review)"
+ },
+ {
+  "id": 233,
+  "en": "View LAMMPS upstream pull requests (1 merged · 6 in review)"
+ },
+ {
+  "id": 234,
+  "en": "View SWAT+ upstream pull requests (6 merged · 1 in review)"
+ },
+ {
+  "id": 235,
+  "en": "View WRF upstream pull requests (19 in review)"
+ },
+ {
+  "id": 236,
+  "en": "View release 2.41.1"
+ },
+ {
+  "id": 237,
+  "en": "View release 2.41.2"
+ },
+ {
+  "id": 238,
+  "en": "View release 2.42.0"
+ },
+ {
+  "id": 239,
+  "en": "View testimonial from Dr. Celray James Chawanda"
+ },
+ {
+  "id": 240,
+  "en": "View testimonial from Dr. David Dubbeldam"
+ },
+ {
+  "id": 241,
+  "en": "View testimonial from Dr. Mikkel Ohm Sauer"
+ },
+ {
+  "id": 242,
+  "en": "View the business plans pricing page"
+ },
+ {
+  "id": 243,
+  "en": "View xTB / tblite upstream pull requests (7 merged)"
+ },
+ {
+  "id": 244,
+  "en": "WRF (Regional weather &amp; storm forecasting): 20% average time saved, up to 29% max in a single workflow (19 in review)"
+ },
+ {
+  "id": 245,
+  "en": "WRF® and CESM® are registered trademarks of UCAR."
+ },
+ {
+  "id": 246,
+  "en": "WT (1.0×, dashed line), with the constructs advanced to follow-up validation colored by design method (LigandMPNN, blue; variants, green; pLM, orange)."
+ },
+ {
+  "id": 247,
+  "en": "WT (Fig. 7C)."
+ },
+ {
+  "id": 248,
+  "en": "WT turnover (all values relative to"
+ },
+ {
+  "id": 249,
+  "en": "WT turnover. However, while the diversity of active variants was striking, the relatively modest turnover increases underscore the challenge of improving the activity of an enzyme for its native function."
+ },
+ {
+  "id": 250,
+  "en": "Want the weekly pulse to persist across restarts"
+ },
+ {
+  "id": 251,
+  "en": "We also applied"
+ },
+ {
+  "id": 252,
+  "en": "We asked Gemini to improve the activity of two natural esterases,"
+ },
+ {
+  "id": 253,
+  "en": "We evaluate the 15 CASP17 targets with released experimental structures, comparing Gemini agent-generated MSAs (blue) with the baseline MSA (gray). Across this set, we highlight six examples spanning single-chain orphans, multi-copy microbial and viral complexes, and four-chain bacterial surface coats."
+ },
+ {
+  "id": 254,
+  "en": "We first explored Gemini’s design capabilities on an easy-to-measure model reaction, the hydrolysis of 4-methylumbelliferyl acetate (4MU-Ac). Specifically, we tasked Gemini with proposing higher-activity variants of"
+ },
+ {
+  "id": 255,
+  "en": "We first honed methods on a simple model reaction before applying them to degrade a toxic plastic additive. Finally, we took initial steps toward a longstanding goal in enzyme engineering: improving the catalytic activity of the enzyme Rubisco, a major bottleneck in photosynthesis (Fig. 1C). Gemini successfully guided both local edits and large sequence modifications to boost efficiency on the model reaction and increase Rubisco’s carboxylation rate. However, the ability to reliably predict higher activity, combine beneficial mutations, or generate complex folds far from nature remains challenging."
+ },
+ {
+  "id": 256,
+  "en": "We further characterized the best Gemini-identified design,"
+ },
+ {
+  "id": 257,
+  "en": "We gave Gemini sequences, predicted structures, and measured activities for our previous 4MU-Ac esterase designs, generated over nine successive rounds, and asked it to predict activity on a held-out set of 310 candidates. Its best predictor improved average precision"
+ },
+ {
+  "id": 258,
+  "en": "We next used Gemini to run the"
+ },
+ {
+  "id": 259,
+  "en": "We selected top engines by citation count and checked them against published supercomputer usage data and package downloads to confirm they are heavily used in practice. We then assembled realistic benchmark suites from published papers and public HPC workloads, reviewed with maintainers where possible. Every proposed patch had to clear the repository’s full test suite (5,400 regression tests in CP2K, over 1,000 in LAMMPS), and the typical merged patch touches two files and changes under 200 lines."
+ },
+ {
+  "id": 260,
+  "en": "We set out to speed up the software scientists use every day, in patches small enough for maintainers to review and merge. A sweeping rewrite or GPU port can produce a large gain on paper, but small teams rarely have the time to adopt and maintain one."
+ },
+ {
+  "id": 261,
+  "en": "We thank John Moult and the CASP17 organizing team, and the experimental structural biologists who contributed the target structures and made this benchmark possible. We thank Sameer Velankar (EMBL-EBI), Oleg Kovalevskiy, Maxwell L. Bileschi, Josh Abramson, and Jue Wang for valuable discussions and feedback throughout this work, and Fred Alcober, Adam Brown, Adriana Fernandez Lara, Pushmeet Kohli, Sebastian Nowozin, Zoi Tsangalidou, and Yunhan Xu for their support with this work."
+ },
+ {
+  "id": 262,
+  "en": "We thank Noam Prywes (University of Cambridge), Julia Reisenbauer (Institute of Science and Technology Austria), Ariane Mora (AITHYRA, Austrian Academy of Sciences), and Josh Abramson for valuable discussions and feedback throughout this work. We also thank Fred Alcober, Adam Brown, Adriana Fernandez Lara, Sebastian Nowozin, Yvette Righetti, Zoi Tsangalidou, and Yunhan Xu for their support with this work."
+ },
+ {
+  "id": 263,
+  "en": "We thank the maintainers and external researchers for their kind feedback, including Ole Schütt, Thomas Kühne, and Frederick Stein (CP2K); Thomas Froitzheim, Stefan Grimme, and Sebastian Ehlert (xTB, tblite, and dftd4); Axel Kohlmeyer (LAMMPS); Diogo Santos-Martins (AutoDock Vina); Brian Dobbins (CESM); Wei Wang (WRF); Celray James Chawanda (SWAT+); Emma Wolpert (UCL); and the contributors and maintainers of the APBS and PDB2PQR software packages. At Google DeepMind, we thank James Spencer, Charlie Beattie, Augustin Žídek, Zac Espinosa, Ankur Mahesh, Sukhdeep Singh, Yunhan Xu, Sebastian Nowozin, and Pushmeet Kohli."
+ },
+ {
+  "id": 264,
+  "en": "Weak or noisy sequence alignments:"
+ },
+ {
+  "id": 265,
+  "en": "Weekly Monday pulse check with /automation (intermediate)"
+ },
+ {
+  "id": 266,
+  "en": "Weekly pooled quota is exhausted"
+ },
+ {
+  "id": 267,
+  "en": "What Antigravity workflows go beyond Gemini CLI?"
+ },
+ {
+  "id": 268,
+  "en": "What about MCP servers I used in Jules?"
+ },
+ {
+  "id": 269,
+  "en": "What is blocked and what is allowed"
+ },
+ {
+  "id": 270,
+  "en": "What is restricted mode?"
+ },
+ {
+  "id": 271,
+  "en": "What is the Antigravity equivalent of Cursor plan mode?"
+ },
+ {
+  "id": 272,
+  "en": "What is the equivalent of"
+ },
+ {
+  "id": 273,
+  "en": "What is the equivalent of /btw for quick side questions?"
+ },
+ {
+  "id": 274,
+  "en": "What is the equivalent of codex exec for CI and scripts?"
+ },
+ {
+  "id": 275,
+  "en": "What replaces GitHub issue labels, PR-comment replies, CI Fixer, and Render hooks?"
+ },
+ {
+  "id": 276,
+  "en": "What you see"
+ },
+ {
+  "id": 277,
+  "en": "What-if next-quarter forecast slider (quick tweak)"
+ },
+ {
+  "id": 278,
+  "en": "When a project contains at least one untrusted folder, the Antigravity App\nenforces Restricted Mode:"
+ },
+ {
+  "id": 279,
+  "en": "When both"
+ },
+ {
+  "id": 280,
+  "en": "When creating a project"
+ },
+ {
+  "id": 281,
+  "en": "When credits run out"
+ },
+ {
+  "id": 282,
+  "en": "When do trust or untrust changes take effect?"
+ },
+ {
+  "id": 283,
+  "en": "When manually migrating remote HTTP MCP servers, use Streamable HTTP with"
+ },
+ {
+  "id": 284,
+  "en": "When multiple options are available,"
+ },
+ {
+  "id": 285,
+  "en": "When multiple plans are available,"
+ },
+ {
+  "id": 286,
+  "en": "When to use Google Cloud console"
+ },
+ {
+  "id": 287,
+  "en": "When users sign in with"
+ },
+ {
+  "id": 288,
+  "en": "When you create a project that includes an untrusted folder with blocked\ncustomizations, the Antigravity App opens the"
+ },
+ {
+  "id": 289,
+  "en": "When you want key-based authentication without browser OAuth or local"
+ },
+ {
+  "id": 290,
+  "en": "Whenever an open project is in Restricted Mode and has blocked customizations,\nthe Antigravity App displays"
+ },
+ {
+  "id": 291,
+  "en": "Where can I find additional information for Google Workspace users?"
+ },
+ {
+  "id": 292,
+  "en": "Where it runs"
+ },
+ {
+  "id": 293,
+  "en": "Where should I put global skills so both Antigravity App and Antigravity CLI find them?"
+ },
+ {
+  "id": 294,
+  "en": "While AI models get faster and cheaper every year, these million-line Fortran, C, and C++ engines improve far more slowly. On national supercomputers like the UK’s ARCHER2, chemistry, materials, and biomolecular runs consumed over"
+ },
+ {
+  "id": 295,
+  "en": "Why Google Workspace plugins,"
+ },
+ {
+  "id": 296,
+  "en": "Why Google Workspace plugins, /generative_ui, and /learn fit this build"
+ },
+ {
+  "id": 297,
+  "en": "Why did my legacy SSE MCP server stop working after migrating?"
+ },
+ {
+  "id": 298,
+  "en": "Why didn’t I see a trust prompt when creating a project?"
+ },
+ {
+  "id": 299,
+  "en": "Why faster AI makes simulation engines the bottleneck"
+ },
+ {
+  "id": 300,
+  "en": "Windows and macOS:"
+ },
+ {
+  "id": 301,
+  "en": "With a Google Cloud project, Antigravity routes requests directly to the"
+ },
+ {
+  "id": 302,
+  "en": "With small edits keeping 100% of designs active, we next challenged Gemini to design sequences with ~60% identity to natural proteins. Barred from specialized protein language, diffusion, or inverse-folding models, Gemini built a classical approach aligning over 6,000 homologs, locking catalytic motifs and using single-site statistics to guide mutations. Surprisingly, that simple approach worked on compact folds: 1 of 6 compact esterases (62% sequence identity, 87 mutations from its nearest homolog) expressed cleanly and hydrolyzed 4MU-Ac at a rate comparable to natural relatives. On larger, multi-domain folds, however, all 24 tested designs failed to express as soluble proteins."
+ },
+ {
+  "id": 303,
+  "en": "Within the boundaries set by your administrator, developers can layer local"
+ },
+ {
+  "id": 304,
+  "en": "Without modifying AF3’s neural weights, an autonomous swarm of Gemini agents formulates biological and geometric hypotheses and iterates through modular Python scripts. An example prompt asked Gemini to “customize each MSA search from first-principles biological ideas—ideally assigning at least one agent per target—and improve the MSA generation pipeline wherever you see an opportunity” with multiple rounds of iteration."
+ },
+ {
+  "id": 305,
+  "en": "Workforce Identity Federation (BYOID)"
+ },
+ {
+  "id": 306,
+  "en": "Workforce Identity Federation URL"
+ },
+ {
+  "id": 307,
+  "en": "Working"
+ },
+ {
+  "id": 308,
+  "en": "Working directly with maintainers, we used Gemini 4 models in Google Antigravity to speed up 9 of the 10 most-cited open-source simulation engines"
+ },
+ {
+  "id": 309,
+  "en": "Working with the scientific software community"
+ },
+ {
+  "id": 310,
+  "en": "Works in the"
+ },
+ {
+  "id": 311,
+  "en": "Workspace eligibility"
+ },
+ {
+  "id": 312,
+  "en": "Workspace environment variables"
+ },
+ {
+  "id": 313,
+  "en": "Workspace file boundary"
+ },
+ {
+  "id": 314,
+  "en": "Workspace pay-as-you-go"
+ },
+ {
+  "id": 315,
+  "en": "Workspace pay-as-you-go shares the"
+ },
+ {
+  "id": 316,
+  "en": "Workspace prepaid credits don’t cover"
+ },
+ {
+  "id": 317,
+  "en": "Workspace super admins"
+ },
+ {
+  "id": 318,
+  "en": "Workspace trust Antigravity App Features"
+ },
+ {
+  "id": 319,
+  "en": "Workspace trust applies to local projects in the Antigravity App across\nindividual,"
+ },
+ {
+  "id": 320,
+  "en": "Workspace trust decisions are stored locally on your computer and aren’t synced\nacross devices, because trusted folder paths are specific to each machine:"
+ },
+ {
+  "id": 321,
+  "en": "Workspace trust protects your computer when you open unfamiliar or third-party\nrepositories in the"
+ },
+ {
+  "id": 322,
+  "en": "Workspace trust uses your local filesystem hierarchy and Git repository layout\nso you don’t have to approve every subfolder individually:"
+ },
+ {
+  "id": 323,
+  "en": "Workspace trust | Google Antigravity Docs"
+ },
+ {
+  "id": 324,
+  "en": "Yes. Google Workspace subscriptions don’t include Antigravity usage, higher rate\nlimits, or AI credits—even if your organization subscribes to a Workspace plan\nwith Gemini features. Instead, Workspace organizations can get Antigravity in\ntwo ways without needing a Google Cloud project:"
+ },
+ {
+  "id": 325,
+  "en": "Yes. Install the"
+ },
+ {
+  "id": 326,
+  "en": "Yet these simulation methods do more than test individual candidates. Across the scientific community, they also generate the open physical data that trains fast, domain-specific ML models: from"
+ },
+ {
+  "id": 327,
+  "en": "Yoel Sevi"
+ },
+ {
+  "id": 328,
+  "en": "You can also start from"
+ },
+ {
+  "id": 329,
+  "en": "You can grant or revoke trust at any time from three places in the Antigravity\nApp: when creating a project, from the Restricted Mode banner, or in Project\nSettings."
+ },
+ {
+  "id": 330,
+  "en": "You can’t use a Gemini Admin Console license and a Google Cloud console license in the same session."
+ },
+ {
+  "id": 331,
+  "en": "You don’t need Gemini Enterprise to use Antigravity at work. Teams up to 200 seats can subscribe to"
+ },
+ {
+  "id": 332,
+  "en": "You explicitly trusted this folder. Click"
+ },
+ {
+  "id": 333,
+  "en": "Your admin can enable Gemini Team plans or Pay-as-you-go for your organization so you can use Antigravity with your Workspace"
+ },
+ {
+  "id": 334,
+  "en": "Your code, committed"
+ },
+ {
+  "id": 335,
+  "en": "Your local computer (or an SSH Linux host through"
+ },
+ {
+  "id": 336,
+  "en": "Your normal system and user environment"
+ },
+ {
+  "id": 337,
+  "en": "Your own global customizations,\nbuilt-in features, organization-managed customizations, and inert repository\ninstructions continue to work."
+ },
+ {
+  "id": 338,
+  "en": "Your plan"
+ },
+ {
+  "id": 339,
+  "en": "Your plans"
+ },
+ {
+  "id": 340,
+  "en": "Zero-GCP team or Workspace billing"
+ },
+ {
+  "id": 341,
+  "en": "[default]), and restrict navigation with"
+ },
+ {
+  "id": 342,
+  "en": "[default], or"
+ },
+ {
+  "id": 343,
+  "en": "about model availability in Gemini Team plans."
+ },
+ {
+  "id": 344,
+  "en": "above the\nchat input."
+ },
+ {
+  "id": 345,
+  "en": "access"
+ },
+ {
+  "id": 346,
+  "en": "access on or off in the"
+ },
+ {
+  "id": 347,
+  "en": "account"
+ },
+ {
+  "id": 348,
+  "en": "account (including BYOID / Workforce Identity Federation)."
+ },
+ {
+  "id": 349,
+  "en": "account (see"
+ }
+]

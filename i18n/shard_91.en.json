@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "en": "Copy: agy plugin install mint@antigravity-plugins-partners"
+ },
+ {
+  "id": 1,
+  "en": "Copy: agy plugin install mozark@antigravity-plugins-partners"
+ },
+ {
+  "id": 2,
+  "en": "Copy: agy plugin install robotics-hardware-design"
+ },
+ {
+  "id": 3,
+  "en": "Copy: agy plugin install robotics-overview"
+ },
+ {
+  "id": 4,
+  "en": "Copy: agy plugin install robotics-planning-and-control"
+ },
+ {
+  "id": 5,
+  "en": "Copy: agy plugin install robotics-simulation"
+ },
+ {
+  "id": 6,
+  "en": "Copy: agy plugin install tiiny-host@antigravity-plugins-partners"
+ },
+ {
+  "id": 7,
+  "en": "Correspondence:"
+ },
+ {
+  "id": 8,
+  "en": "Create 3D models, worlds, materials, and asset packs from Antigravity. Inspect your Mint projects and retrieve finished assets, including GLB models."
+ },
+ {
+  "id": 9,
+  "en": "Create a Gemini API key"
+ },
+ {
+  "id": 10,
+  "en": "Create a fresh folder and run the starter prompt."
+ },
+ {
+  "id": 11,
+  "en": "Create a remote project and connect GitHub"
+ },
+ {
+  "id": 12,
+  "en": "Create an Agent Platform API key"
+ },
+ {
+  "id": 13,
+  "en": "Create and use an API key →"
+ },
+ {
+  "id": 14,
+  "en": "Create product images, marketing visuals, videos and presentations with Designkit. Revise existing designs and export presentation files."
+ },
+ {
+  "id": 15,
+  "en": "Credit terms"
+ },
+ {
+  "id": 16,
+  "en": "Cursor skills ("
+ },
+ {
+  "id": 17,
+  "en": "Cursor subagents ("
+ },
+ {
+  "id": 18,
+  "en": "Cursor workflow"
+ },
+ {
+  "id": 19,
+  "en": "Custom keybindings:"
+ },
+ {
+  "id": 20,
+  "en": "Custom subagents ("
+ },
+ {
+  "id": 21,
+  "en": "Customer Voice"
+ },
+ {
+  "id": 22,
+  "en": "Customization type"
+ },
+ {
+  "id": 23,
+  "en": "Customizations controlled by the\nrepository are dropped before they’re read or launched."
+ },
+ {
+  "id": 24,
+  "en": "Cycle through list-only, split view (list or chat focused), and single-conversation view from the keyboard, or drag the split divider with your mouse (double-click to reset)."
+ },
+ {
+  "id": 25,
+  "en": "DEHP esterase engineering activity comparison and schematic of Gemini-suggested assay improvements reducing variance sixfold"
+ },
+ {
+  "id": 26,
+  "en": "Day-1 workspace setup, Google Workspace connections, inline document review, safe team sharing, and step-by-step walkthroughs with sample files."
+ },
+ {
+  "id": 27,
+  "en": "Dec 15, 2026"
+ },
+ {
+  "id": 28,
+  "en": "Dec 17, 2026"
+ },
+ {
+  "id": 29,
+  "en": "December 17, 2026"
+ },
+ {
+  "id": 30,
+  "en": "Delegate cloud-hosted sessions with"
+ },
+ {
+  "id": 31,
+  "en": "Delete plaintext exports"
+ },
+ {
+  "id": 32,
+  "en": "Department of Chemistry, University College London"
+ },
+ {
+  "id": 33,
+  "en": "Deploy Gemini Enterprise with pooled quotas and unlimited seats—in the Gemini Admin Console or Google Cloud console."
+ },
+ {
+  "id": 34,
+  "en": "Deploy Gemini Enterprise with unlimited seats, pooled quotas, and Google Cloud compliance controls."
+ },
+ {
+  "id": 35,
+  "en": "Deploy Gemini Team Standard or Team Premium (up to 200 seats) for any team in the Gemini Admin Console with zero Google Cloud setup."
+ },
+ {
+  "id": 36,
+  "en": "Deploy Google Antigravity across your team or organization using Gemini Team plans, Pay as you go with prepaid credits, Gemini Enterprise, or Google Cloud API keys."
+ },
+ {
+  "id": 37,
+  "en": "Deploy Google Antigravity across your team or organization, supporting the"
+ },
+ {
+  "id": 38,
+  "en": "Deploy Google Antigravity with"
+ },
+ {
+  "id": 39,
+  "en": "Deploy Google Antigravity with Gemini Enterprise Standard, Plus, or Pay-as-you-go licenses—either in the Gemini Admin Console (no GCP setup) or in the Google Cloud console for full Cloud governance."
+ },
+ {
+  "id": 40,
+  "en": "Deploy and manage your App Hosting URLs using the Firebase CLI or built-in IDE integrations."
+ },
+ {
+  "id": 41,
+  "en": "Deployment scope"
+ },
+ {
+  "id": 42,
+  "en": "Derecho and Casper"
+ },
+ {
+  "id": 43,
+  "en": "Design, update, and publish websites with Framer"
+ },
+ {
+  "id": 44,
+  "en": "Design, verify, and build 3D-printable robot tools, fixtures, scenes, and articulated desktop robots in MuJoCo with fail-early checks and hobbyist build packs."
+ },
+ {
+  "id": 45,
+  "en": "Designing active esterases far from nature with a fine-tuned protein language model showing sequence-space t-SNE, turnover rates, and substituted positions"
+ },
+ {
+  "id": 46,
+  "en": "Designkit external documentation"
+ },
+ {
+  "id": 47,
+  "en": "Detach without stopping work:"
+ },
+ {
+  "id": 48,
+  "en": "Detail"
+ },
+ {
+  "id": 49,
+  "en": "Developer tools > Antigravity"
+ },
+ {
+  "id": 50,
+  "en": "Developer tools > Antigravity > Remote Control"
+ },
+ {
+  "id": 51,
+  "en": "Developer tools > Antigravity > Security"
+ },
+ {
+  "id": 52,
+  "en": "Developer-side permissions and human-in-the-loop controls"
+ },
+ {
+  "id": 53,
+  "en": "Developers and end users"
+ },
+ {
+  "id": 54,
+  "en": "Developers can select any preset, including"
+ },
+ {
+  "id": 55,
+  "en": "Developers in the Antigravity App ("
+ },
+ {
+  "id": 56,
+  "en": "Developers see individual file access, terminal auto-execution, and sandbox controls clamped to the administrator’s limits (rather than a bundled"
+ },
+ {
+  "id": 57,
+  "en": "Diagram on a dark backdrop showing Spreadsheet, Update Docs, and Email Thread flowing into a Q4 Review Hub card listing Key numbers, Customer feedback, and Email draft, labeled Built with Antigravity #04 and No code required."
+ },
+ {
+  "id": 58,
+  "en": "Dictyopteris undulata"
+ },
+ {
+  "id": 59,
+  "en": "Dictyota dichotoma"
+ },
+ {
+  "id": 60,
+  "en": "Direct lifecycle control:"
+ },
+ {
+  "id": 61,
+  "en": "Discovery Engine API"
+ },
+ {
+  "id": 62,
+  "en": "Discovery Engine API ("
+ },
+ {
+  "id": 63,
+  "en": "Do not block these domains for Gemini Team plans or Workspace pay-as-you-go"
+ },
+ {
+  "id": 64,
+  "en": "Does Antigravity read workspace"
+ },
+ {
+  "id": 65,
+  "en": "Does Antigravity read workspace CLAUDE.md files automatically?"
+ },
+ {
+  "id": 66,
+  "en": "Does Antigravity run tasks in the cloud when my laptop is closed?"
+ },
+ {
+  "id": 67,
+  "en": "Does Antigravity support"
+ },
+ {
+  "id": 68,
+  "en": "Does Antigravity support AGENTS.md and AGENTS.override.md?"
+ },
+ {
+  "id": 69,
+  "en": "Does restricted mode block plugins I installed myself?"
+ },
+ {
+  "id": 70,
+  "en": "Doesn’t support BYOID / Workforce Identity Federation, regional data residency (DRZ), VPC Service Controls, self-serve Cloud Audit Logs (or CMEK on Cloud Logging buckets), or"
+ },
+ {
+  "id": 71,
+  "en": "Download failed during install or update, or the App stops updating"
+ },
+ {
+  "id": 72,
+  "en": "Download or update fails"
+ },
+ {
+  "id": 73,
+  "en": "Download the Antigravity App, install the Antigravity CLI, or add an IDE extension"
+ },
+ {
+  "id": 74,
+  "en": "Download the latest installer directly from the"
+ },
+ {
+  "id": 75,
+  "en": "Draft"
+ },
+ {
+  "id": 76,
+  "en": "Draft a plan before editing with /plan, test web apps with /browser, or coordinate multi-agent /swarm runs."
+ },
+ {
+  "id": 77,
+  "en": "Draft a reviewable plan before edits with"
+ },
+ {
+  "id": 78,
+  "en": "Drafts"
+ },
+ {
+  "id": 79,
+  "en": "Drafts a reviewable implementation plan before editing files ("
+ },
+ {
+  "id": 80,
+  "en": "E. coli"
+ },
+ {
+  "id": 81,
+  "en": "Each administrator control in"
+ },
+ {
+  "id": 82,
+  "en": "Each file in"
+ },
+ {
+  "id": 83,
+  "en": "Each new remote conversation starts in a fresh cloud environment. Move your"
+ },
+ {
+  "id": 84,
+  "en": "Edition"
+ },
+ {
+  "id": 85,
+  "en": "Edition> -"
+ },
+ {
+  "id": 86,
+  "en": "Education"
+ },
+ {
+  "id": 87,
+  "en": "Eligible"
+ },
+ {
+  "id": 88,
+  "en": "Enable ADC on your client"
+ },
+ {
+  "id": 89,
+  "en": "Enable Workspace pay-as-you-go prepaid credits, check edition eligibility, and onboard developers."
+ },
+ {
+  "id": 90,
+  "en": "Enable Workspace pay-as-you-go with shared prepaid credits in the Gemini Admin Console—no Google Cloud project required."
+ },
+ {
+  "id": 91,
+  "en": "Enable agent plugins"
+ },
+ {
+  "id": 92,
+  "en": "Enable bell and desktop notifications when a background session finishes or waits on input while your terminal is unfocused."
+ },
+ {
+  "id": 93,
+  "en": "Enable the plugin marketplace"
+ },
+ {
+  "id": 94,
+  "en": "Enable third-party partner models in the Google Cloud console under AI developer tools."
+ },
+ {
+  "id": 95,
+  "en": "Enabling or disabling Antigravity access"
+ },
+ {
+  "id": 96,
+  "en": "Enter your"
+ },
+ {
+  "id": 97,
+  "en": "Enter your Workforce Identity Federation URL"
+ },
+ {
+  "id": 98,
+  "en": "Enter your project and region"
+ },
+ {
+  "id": 99,
+  "en": "Enterprise authentication"
+ },
+ {
+  "id": 100,
+  "en": "Enterprise authentication Antigravity App Business"
+ },
+ {
+  "id": 101,
+  "en": "Enterprise authentication | Google Antigravity Docs"
+ },
+ {
+  "id": 102,
+  "en": "Enterprise troubleshooting"
+ },
+ {
+  "id": 103,
+  "en": "Enterprise-only models"
+ },
+ {
+  "id": 104,
+  "en": "Environment variables defined in repository"
+ },
+ {
+  "id": 105,
+  "en": "Enzymes, nature"
+ },
+ {
+  "id": 106,
+  "en": "Enzymes, nature's catalysts, enable the diverse transformations required to sustain living organisms."
+ },
+ {
+  "id": 107,
+  "en": "Enzymes, nature’s catalysts, enable the diverse transformations required to sustain living organisms. Humans have used enzymatic reactions for thousands of years to make bread, cheese, and wine; today, enzymes are employed everywhere from laundry detergent to pharmaceutical manufacturing. However, despite advances like AlphaFold for predicting protein structure, designing new enzymes and optimizing their activity remains a major challenge. If catalytic atoms are misaligned by even fractions of an angstrom, the enzyme will not work, making enzyme design the ultimate test of our understanding of protein sequence, structure, and function."
+ },
+ {
+  "id": 108,
+  "en": "Epidemic C. difficile R20291 surface coat"
+ },
+ {
+  "id": 109,
+  "en": "Equal contribution"
+ },
+ {
+  "id": 110,
+  "en": "Error ID"
+ },
+ {
+  "id": 111,
+  "en": "Error message"
+ },
+ {
+  "id": 112,
+  "en": "Error messages"
+ },
+ {
+  "id": 113,
+  "en": "Errors in chat"
+ },
+ {
+  "id": 114,
+  "en": "Europe PMC"
+ },
+ {
+  "id": 115,
+  "en": "Even when you collapse back to a single conversation, the status bar keeps a live count of sessions waiting on you so blocked work never goes unnoticed."
+ },
+ {
+  "id": 116,
+  "en": "Evolutionary bottleneck (Part 1 targets):"
+ },
+ {
+  "id": 117,
+  "en": "Example 1 of 5: Store and reuse repeated calculations"
+ },
+ {
+  "id": 118,
+  "en": "Example 2 of 5: Skip distant points that don't contribute"
+ },
+ {
+  "id": 119,
+  "en": "Example 3 of 5: Compute half a symmetric matrix, then mirror"
+ },
+ {
+  "id": 120,
+  "en": "Example 4 of 5: Pack small transfers into one batch"
+ },
+ {
+  "id": 121,
+  "en": "Example 5 of 5: Search breadth-first instead of testing every path"
+ },
+ {
+  "id": 122,
+  "en": "Example optimizations found by Gemini"
+ },
+ {
+  "id": 123,
+  "en": "Examples where we have seen improvement so far include cases where the taxonomy is poorly sampled in sequence catalogs, or where sequences diverge rapidly, making homolog retrieval difficult. Other cases involve MSA dilution from fragments, single-domain homologs that lack an oligomeric interface, and non-interacting paralogs. Interaction partners with very different alignment depths are also a challenge. Finally, we found cases where Gemini recovered unannotated open reading frames through six-frame genomic translation or navigated the absence of within-genome coevolution."
+ },
+ {
+  "id": 124,
+  "en": "Executable components (MCP servers, hooks, agents, workflows, and sidecars) of repository-bundled or non-installed plugins"
+ },
+ {
+  "id": 125,
+  "en": "Executable repository code is skipped:"
+ },
+ {
+  "id": 126,
+  "en": "Executive Summary"
+ },
+ {
+  "id": 127,
+  "en": "Existing"
+ },
+ {
+  "id": 128,
+  "en": "Existing Cloud Billing accounts"
+ },
+ {
+  "id": 129,
+  "en": "Exit-channel edits hurt both speed and binding:"
+ },
+ {
+  "id": 130,
+  "en": "Explore Braintrust traces, investigate agent failures, manage prompts and datasets, and run evaluations from your Antigravity workspace."
+ },
+ {
+  "id": 131,
+  "en": "Explore all models"
+ },
+ {
+  "id": 132,
+  "en": "Explore features, skills, and MCP"
+ },
+ {
+  "id": 133,
+  "en": "Explore more science posts"
+ },
+ {
+  "id": 134,
+  "en": "Explore science on Google Antigravity"
+ },
+ {
+  "id": 135,
+  "en": "Explore the interactive hub in the side panel."
+ },
+ {
+  "id": 136,
+  "en": "Exploring enzyme sequence-structure space with Gemini 4"
+ },
+ {
+  "id": 137,
+  "en": "Exploring enzyme sequence-structure space with Gemini 4 - Blog"
+ },
+ {
+  "id": 138,
+  "en": "Exploring enzyme sequence-structure space with Gemini 4 | Google Antigravity Blog"
+ },
+ {
+  "id": 139,
+  "en": "Export an offline copy of the hub."
+ },
+ {
+  "id": 140,
+  "en": "Export your Jules data before December 31, 2026"
+ },
+ {
+  "id": 141,
+  "en": "Export your Jules settings, memories, setup scripts, and scheduled tasks before December 31, 2026, and move your projects to Google Antigravity."
+ },
+ {
+  "id": 142,
+  "en": "Exported file ("
+ },
+ {
+  "id": 143,
+  "en": "Express Mode"
+ },
+ {
+  "id": 144,
+  "en": "Extending to plasticizer degradation"
+ },
+ {
+  "id": 145,
+  "en": "Extensions convert to native"
+ },
+ {
+  "id": 146,
+  "en": "Fast quantum chemistry for drugs"
+ },
+ {
+  "id": 147,
+  "en": "Faster simulation software does more than speed up individual runs: it accelerates both the validation of AI-proposed ideas and the open datasets that researchers use to train faster domain models. In that sense, helping maintain and improve open-source simulation software is an investment in the shared infrastructure the next decade of discovery will run on."
+ },
+ {
+  "id": 148,
+  "en": "Faster way"
+ },
+ {
+  "id": 149,
+  "en": "Favor small, isolated patches and concise communication."
+ },
+ {
+  "id": 150,
+  "en": "Featured models"
+ },
+ {
+  "id": 151,
+  "en": "Figure 1 | Global structural accuracy across 15 CASP17 targets."
+ },
+ {
+  "id": 152,
+  "en": "Figure 1 | Navigating enzyme sequence–structure space with Gemini 4."
+ },
+ {
+  "id": 153,
+  "en": "Figure 2 | Local edits on a"
+ },
+ {
+  "id": 154,
+  "en": "Figure 2 | Symmetric assembly of the 4,471-residue T2404 17-chain oligomer."
+ },
+ {
+  "id": 155,
+  "en": "Figure 3 | Autonomous multi-agent modeling workflow."
+ },
+ {
+  "id": 156,
+  "en": "Figure 3 | Designing active esterases far from nature with a fine-tuned protein language model."
+ },
+ {
+  "id": 157,
+  "en": "Figure 4 | Agentic"
+ },
+ {
+  "id": 158,
+  "en": "Figure 5 | DEHP esterase engineering and assay optimization."
+ },
+ {
+  "id": 159,
+  "en": "Figure 6 | Rubisco’s kinetic trade-off and structural complexity."
+ },
+ {
+  "id": 160,
+  "en": "Figure 7 | Probing sequence–function relationships in bacterial Rubiscos at scale."
+ },
+ {
+  "id": 161,
+  "en": "Filterable Accelerate, Keep, and Pause board plus a collapsible preview of an unsent Gmail pre-read draft."
+ },
+ {
+  "id": 162,
+  "en": "Firebase CLI support"
+ },
+ {
+  "id": 163,
+  "en": "First-party Gemini"
+ },
+ {
+  "id": 164,
+  "en": "First-party Gemini 4 models plus"
+ },
+ {
+  "id": 165,
+  "en": "First-party Gemini models ("
+ },
+ {
+  "id": 166,
+  "en": "First-party Gemini models are enabled by default in Gemini Enterprise and draw from pooled edition seat credits or pay-as-you-go billing."
+ },
+ {
+  "id": 167,
+  "en": "Fix common Antigravity App startup, update, sign-in, proxy, and chat errors."
+ },
+ {
+  "id": 168,
+  "en": "Fix common problems with starting the Antigravity App, signing in, and errors you might see in chat."
+ },
+ {
+  "id": 169,
+  "en": "Fix missing licenses, service agent errors, regional PSC certificate mismatches, and collect support logs."
+ },
+ {
+  "id": 170,
+  "en": "Fix now"
+ },
+ {
+  "id": 171,
+  "en": "Fixes an issue that could cause unexpected sign-outs"
+ },
+ {
+  "id": 172,
+  "en": "Flexible plans"
+ },
+ {
+  "id": 173,
+  "en": "Folder paths are normalized to their canonical,\nsymlink-resolved paths. For example,"
+ },
+ {
+  "id": 174,
+  "en": "Folders stored inside the Antigravity App\ndata directory, such as managed worktrees, don’t inherit trust from your home\ndirectory or from the app data directory itself. They’re trusted only through\ntheir own entry or their verified main repository."
+ },
+ {
+  "id": 175,
+  "en": "Follow the official export instructions in the"
+ },
+ {
+  "id": 176,
+  "en": "Follow the project’s current conventions and file layout, and use its existing types and wrappers rather than letting the agent split logic into single-use helper functions or duplicate utilities that already exist elsewhere."
+ },
+ {
+  "id": 177,
+  "en": "For CI/CD pipelines, scripts, and SDK applications without browser sign-in:"
+ },
+ {
+  "id": 178,
+  "en": "For Workspace-specific FAQs, including eligibility, administrator setup, and\nplan management, visit the"
+ },
+ {
+  "id": 179,
+  "en": "For a smooth export, follow these checks before and after you run the script:"
+ },
+ {
+  "id": 180,
+  "en": "For authentication options or work accounts, see the"
+ },
+ {
+  "id": 181,
+  "en": "For automated servers, containers, or the Python SDK, authenticate with"
+ },
+ {
+  "id": 182,
+  "en": "For businesses"
+ },
+ {
+  "id": 183,
+  "en": "For full CLI troubleshooting (such as reverting to account sign-in), see"
+ },
+ {
+  "id": 184,
+  "en": "For large organizations that need more rigorous enterprise control"
+ },
+ {
+  "id": 185,
+  "en": "For performance changes, benchmark real workflows."
+ },
+ {
+  "id": 186,
+  "en": "For personal setup commands that don’t belong in Git, paste them under"
+ },
+ {
+  "id": 187,
+  "en": "For remote servers, containers, and headless workflows, authenticate with Google\nCloud"
+ },
+ {
+  "id": 188,
+  "en": "For teams scaling their usage of Antigravity"
+ },
+ {
+  "id": 189,
+  "en": "Framer external documentation"
+ },
+ {
+  "id": 190,
+  "en": "Free tier"
+ },
+ {
+  "id": 191,
+  "en": "Free trial quota"
+ },
+ {
+  "id": 192,
+  "en": "Free up disk space. Version 2.39.0 fixed crashes when the disk was full while the App was writing logs, and version 2.40.0 fixed more problems caused by a full disk."
+ },
+ {
+  "id": 193,
+  "en": "From project settings"
+ },
+ {
+  "id": 194,
+  "en": "From the Antigravity CLI, run"
+ },
+ {
+  "id": 195,
+  "en": "From the restricted mode banner"
+ },
+ {
+  "id": 196,
+  "en": "Full Google Cloud prerequisites, custom IAM roles, and billing configuration."
+ },
+ {
+  "id": 197,
+  "en": "Full URL:"
+ },
+ {
+  "id": 198,
+  "en": "Full syntax and precedence rules for allow, ask, and deny access lists in the App and CLI."
+ },
+ {
+  "id": 199,
+  "en": "Full-screen mode:"
+ },
+ {
+  "id": 200,
+  "en": "Full-text search and filter"
+ },
+ {
+  "id": 201,
+  "en": "GC AI external documentation"
+ },
+ {
+  "id": 202,
+  "en": "GEOM paper"
+ },
+ {
+  "id": 203,
+  "en": "GPAW developer, Technical University of Denmark"
+ },
+ {
+  "id": 204,
+  "en": "GROMACS (Molecular dynamics for protein folding &amp; binding): 5% average time saved, up to 30% max in a single workflow (4 merged · 2 in review)"
+ },
+ {
+  "id": 205,
+  "en": "Gemini 4 Carbon ("
+ },
+ {
+  "id": 206,
+  "en": "Gemini 4 Carbon announcement"
+ },
+ {
+  "id": 207,
+  "en": "Gemini 4 Neon ("
+ },
+ {
+  "id": 208,
+  "en": "Gemini API (Google AI Studio)"
+ },
+ {
+  "id": 209,
+  "en": "Gemini API Antigravity App Business"
+ },
+ {
+  "id": 210,
+  "en": "Gemini API Antigravity agent"
+ },
+ {
+  "id": 211,
+  "en": "Gemini API documentation"
+ },
+ {
+  "id": 212,
+  "en": "Gemini API key (Antigravity CLI"
+ },
+ {
+  "id": 213,
+  "en": "Gemini API key (CLI"
+ },
+ {
+  "id": 214,
+  "en": "Gemini API troubleshooting"
+ },
+ {
+  "id": 215,
+  "en": "Gemini API | Google Antigravity Docs"
+ },
+ {
+  "id": 216,
+  "en": "Gemini Admin Console"
+ },
+ {
+  "id": 217,
+  "en": "Gemini Admin Console ("
+ },
+ {
+  "id": 218,
+  "en": "Gemini Admin Console (Gemini Team plans and Workspace)"
+ },
+ {
+  "id": 219,
+  "en": "Gemini Admin Console and Google Workspace"
+ },
+ {
+  "id": 220,
+  "en": "Gemini Admin Console billing, an invoiced Cloud Billing account (or subaccount), or an upgraded self-serve Cloud Billing account with"
+ },
+ {
+  "id": 221,
+  "en": "Gemini Admin Console guide"
+ },
+ {
+  "id": 222,
+  "en": "Gemini Admin Console pay-as-you-go isn’t available for"
+ },
+ {
+  "id": 223,
+  "en": "Gemini CLI workflow"
+ },
+ {
+  "id": 224,
+  "en": "Gemini Enterprise (Gemini Admin Console)"
+ },
+ {
+  "id": 225,
+  "en": "Gemini Enterprise Admin"
+ },
+ {
+  "id": 226,
+  "en": "Gemini Enterprise Plus - acme-cloud-prod"
+ },
+ {
+  "id": 227,
+  "en": "Gemini Enterprise Standard for acme.com"
+ },
+ {
+  "id": 228,
+  "en": "Gemini Enterprise User"
+ },
+ {
+  "id": 229,
+  "en": "Gemini Enterprise accounts"
+ },
+ {
+  "id": 230,
+  "en": "Gemini Enterprise and Google Cloud IAM"
+ },
+ {
+  "id": 231,
+  "en": "Gemini Enterprise and Google Cloud administrators"
+ },
+ {
+  "id": 232,
+  "en": "Gemini Enterprise licenses"
+ },
+ {
+  "id": 233,
+  "en": "Gemini Enterprise locations"
+ },
+ {
+  "id": 234,
+  "en": "Gemini Enterprise model list"
+ },
+ {
+  "id": 235,
+  "en": "Gemini Enterprise only"
+ },
+ {
+  "id": 236,
+  "en": "Gemini Enterprise plans"
+ },
+ {
+  "id": 237,
+  "en": "Gemini Enterprise plans Antigravity App Business"
+ },
+ {
+  "id": 238,
+  "en": "Gemini Enterprise plans | Google Antigravity Docs"
+ },
+ {
+  "id": 239,
+  "en": "Gemini Enterprise setup"
+ },
+ {
+  "id": 240,
+  "en": "Gemini Enterprise: sign in with"
+ },
+ {
+  "id": 241,
+  "en": "Gemini Platform API"
+ },
+ {
+  "id": 242,
+  "en": "Gemini Platform API ("
+ },
+ {
+  "id": 243,
+  "en": "Gemini Platform API (Express Mode)"
+ },
+ {
+  "id": 244,
+  "en": "Gemini Platform API (Google Cloud)"
+ },
+ {
+  "id": 245,
+  "en": "Gemini Platform API (Standard Mode with ADC)"
+ },
+ {
+  "id": 246,
+  "en": "Gemini Platform API and local models"
+ },
+ {
+  "id": 247,
+  "en": "Gemini Platform API — Global, US, EU"
+ },
+ {
+  "id": 248,
+  "en": "Gemini Platform model garden"
+ },
+ {
+  "id": 249,
+  "en": "Gemini Team"
+ },
+ {
+  "id": 250,
+  "en": "Gemini Team administrator guide"
+ },
+ {
+  "id": 251,
+  "en": "Gemini Team plan"
+ },
+ {
+  "id": 252,
+  "en": "Gemini Team plans"
+ },
+ {
+  "id": 253,
+  "en": "Gemini Team plans Antigravity App Business"
+ },
+ {
+  "id": 254,
+  "en": "Gemini Team plans and Google Workspace pay-as-you-go availability"
+ },
+ {
+  "id": 255,
+  "en": "Gemini Team plans and Workspace pay-as-you-go"
+ },
+ {
+  "id": 256,
+  "en": "Gemini Team plans | Google Antigravity Docs"
+ },
+ {
+  "id": 257,
+  "en": "Gemini Team plans, Workspace, and Google-hosted Gemini Enterprise"
+ },
+ {
+  "id": 258,
+  "en": "Gemini added bulky sidechains to the ligand-binding pocket to reposition an oxyanion hole hydrogen bond. However, this slowed turnover to"
+ },
+ {
+  "id": 259,
+  "en": "Gemini admin console"
+ },
+ {
+  "id": 260,
+  "en": "Gemini admin console Antigravity App Business"
+ },
+ {
+  "id": 261,
+  "en": "Gemini admin console | Google Antigravity Docs"
+ },
+ {
+  "id": 262,
+  "en": "Gemini extends the reach of protein structure prediction"
+ },
+ {
+  "id": 263,
+  "en": "Gemini extends the reach of protein structure prediction - Blog"
+ },
+ {
+  "id": 264,
+  "en": "Gemini extends the reach of protein structure prediction | Google Antigravity Blog"
+ },
+ {
+  "id": 265,
+  "en": "Gemini platform API"
+ },
+ {
+  "id": 266,
+  "en": "Gemini spotted four flexible glycines flanking the catalytic histidine, studied 3D backbone angles, and introduced mutations to increase active-site rigidity, a known contributor to catalysis. Across three variants, this lifted turnover rate ("
+ },
+ {
+  "id": 267,
+  "en": "Gemini’s ability to troubleshoot our DEHP hydrolysis assay proved essential to measuring low-activity enzymes. Our initial results had poor reproducibility, perhaps due to formation of insoluble DEHP droplets in water. Using our data and notes as input, Gemini helped to redesign the assay from using manual vials at 2% dimethyl sulfoxide (DMSO, an additive that helps DEHP dissolve in water) to a 96-well glass-insert plate at 5% DMSO with deeper mixing (Fig. 5B). This change reduced the median replicate coefficient of variation (CV)"
+ },
+ {
+  "id": 268,
+  "en": "Generate local credentials for your project"
+ },
+ {
+  "id": 269,
+  "en": "Generate, run, and debug app tests on real Android and iOS devices, manage test cases, and get AI root-cause analysis on failures."
+ },
+ {
+  "id": 270,
+  "en": "Generative UI (/generative_ui)"
+ },
+ {
+  "id": 271,
+  "en": "Generous per-user usage limits"
+ },
+ {
+  "id": 272,
+  "en": "Get a Google Cloud API key"
+ },
+ {
+  "id": 273,
+  "en": "Get access through my organization"
+ },
+ {
+  "id": 274,
+  "en": "Get an API key"
+ },
+ {
+  "id": 275,
+  "en": "Get your team started with Antigravity"
+ },
+ {
+  "id": 276,
+  "en": "GitHub App installations"
+ },
+ {
+  "id": 277,
+  "en": "GitHub App until your"
+ },
+ {
+  "id": 278,
+  "en": "GitHub issue-label triggers, PR-comment reply webhooks, CI Fixer, Suggested tasks, or a Render deploy-fix integration. To automate event-driven workflows, choose one of these patterns:"
+ },
+ {
+  "id": 279,
+  "en": "Give your team access to Antigravity with your existing Google Workspace accounts, with no Google Cloud setup required. Manage seats or pay-as-you-go billing."
+ },
+ {
+  "id": 280,
+  "en": "Global climate model for multi-decade runs"
+ },
+ {
+  "id": 281,
+  "en": "Global structural accuracy (TM-score versus experimental ground truth) comparing Baseline AF3 with Agent-generated MSA + AF3 across 15 CASP17 targets"
+ },
+ {
+  "id": 282,
+  "en": "Google AI\nUltra"
+ },
+ {
+  "id": 283,
+  "en": "Google AI Expanded Access"
+ },
+ {
+  "id": 284,
+  "en": "Google AI Expanded Access for acme.com"
+ },
+ {
+  "id": 285,
+  "en": "Google Admin console"
+ },
+ {
+  "id": 286,
+  "en": "Google Admin console ("
+ },
+ {
+  "id": 287,
+  "en": "Google Antigravity is available to individual accounts under terms derived from Google's Terms of Service."
+ },
+ {
+  "id": 288,
+  "en": "Google Antigravity uses a single sign-on (SSO) flow for business accounts across Google Workspace pay-as-you-go, Gemini Enterprise, and Google Cloud projects:"
+ },
+ {
+  "id": 289,
+  "en": "Google Cloud Platform"
+ },
+ {
+  "id": 290,
+  "en": "Google Cloud Project ID"
+ },
+ {
+  "id": 291,
+  "en": "Google Cloud Terms"
+ },
+ {
+  "id": 292,
+  "en": "Google Cloud admin guide"
+ },
+ {
+  "id": 293,
+  "en": "Google Cloud and Gemini Enterprise"
+ },
+ {
+  "id": 294,
+  "en": "Google Cloud compliance"
+ },
+ {
+  "id": 295,
+  "en": "Google Cloud compliance offerings"
+ },
+ {
+  "id": 296,
+  "en": "Google Cloud console ("
+ },
+ {
+  "id": 297,
+  "en": "Google Cloud console (Gemini Enterprise)"
+ },
+ {
+  "id": 298,
+  "en": "Google Cloud console Antigravity App Business"
+ },
+ {
+  "id": 299,
+  "en": "Google Cloud console setting"
+ },
+ {
+  "id": 300,
+  "en": "Google Cloud console | Google Antigravity Docs"
+ },
+ {
+  "id": 301,
+  "en": "Google Cloud contracting entity"
+ },
+ {
+  "id": 302,
+  "en": "Google Cloud deployment endpoints documentation"
+ },
+ {
+  "id": 303,
+  "en": "Google Cloud pay-as-you-go"
+ },
+ {
+  "id": 304,
+  "en": "Google Cloud project"
+ },
+ {
+  "id": 305,
+  "en": "Google Cloud project Pay As You Go"
+ },
+ {
+  "id": 306,
+  "en": "Google Cloud project billing"
+ },
+ {
+  "id": 307,
+  "en": "Google Cloud project or API key"
+ },
+ {
+  "id": 308,
+  "en": "Google Cloud project pay-as-you-go"
+ },
+ {
+  "id": 309,
+  "en": "Google Cloud project via the Gemini API"
+ },
+ {
+  "id": 310,
+  "en": "Google Cloud projects"
+ },
+ {
+  "id": 311,
+  "en": "Google Cloud settings reference"
+ },
+ {
+  "id": 312,
+  "en": "Google Cloud, Google Workspace, or Cloud Identity accounts"
+ },
+ {
+  "id": 313,
+  "en": "Google Cloud–managed"
+ },
+ {
+  "id": 314,
+  "en": "Google Cloud–only governance"
+ },
+ {
+  "id": 315,
+  "en": "Google Drive folder or Gmail thread not found"
+ },
+ {
+  "id": 316,
+  "en": "Google SSO (Google Workspace or Cloud Identity)"
+ },
+ {
+  "id": 317,
+  "en": "Google Workspace (with or without a Gemini Team plan)"
+ },
+ {
+  "id": 318,
+  "en": "Google Workspace Business Standard for acme.com"
+ },
+ {
+  "id": 319,
+  "en": "Google Workspace Help Center"
+ },
+ {
+  "id": 320,
+  "en": "Google Workspace access"
+ },
+ {
+  "id": 321,
+  "en": "Google Workspace account:"
+ },
+ {
+  "id": 322,
+  "en": "Google Workspace accounts Antigravity App Business"
+ },
+ {
+  "id": 323,
+  "en": "Google Workspace administrators"
+ },
+ {
+  "id": 324,
+  "en": "Google Workspace and Google Cloud plans"
+ },
+ {
+  "id": 325,
+  "en": "Google Workspace for Education"
+ },
+ {
+  "id": 326,
+  "en": "Google Workspace for Education users can access Antigravity in three ways:"
+ },
+ {
+  "id": 327,
+  "en": "Google Workspace onboarding"
+ },
+ {
+  "id": 328,
+  "en": "Google Workspace or Gemini Admin Console"
+ },
+ {
+  "id": 329,
+  "en": "Google Workspace or Gemini Team plan"
+ },
+ {
+  "id": 330,
+  "en": "Google Workspace or Gemini Team plan account"
+ },
+ {
+  "id": 331,
+  "en": "Google Workspace or existing Google Cloud accounts"
+ },
+ {
+  "id": 332,
+  "en": "Google Workspace or work account? See"
+ },
+ {
+  "id": 333,
+  "en": "Google Workspace pay-as-you-go"
+ },
+ {
+  "id": 334,
+  "en": "Google Workspace pay-as-you-go plan"
+ },
+ {
+  "id": 335,
+  "en": "Google Workspace subscriptions"
+ },
+ {
+  "id": 336,
+  "en": "Google Workspace user onboarding"
+ },
+ {
+  "id": 337,
+  "en": "Google Workspace, Google Cloud, or Cloud Identity accounts"
+ },
+ {
+  "id": 338,
+  "en": "Google’s privacy notices"
+ },
+ {
+  "id": 339,
+  "en": "Governs"
+ },
+ {
+  "id": 340,
+  "en": "Grace Margand"
+ },
+ {
+  "id": 341,
+  "en": "Grant IAM access"
+ },
+ {
+  "id": 342,
+  "en": "Grant required IAM roles"
+ },
+ {
+  "id": 343,
+  "en": "Graphify external documentation"
+ },
+ {
+  "id": 344,
+  "en": "Guided by sequence enrichment in top prior hits and natural esterases, Gemini neutralized a negative charge and shrank neighboring residues to widen the active-site exit tunnel. This reduced catalytic rates to"
+ },
+ {
+  "id": 345,
+  "en": "Halorubrum sodomense"
+ },
+ {
+  "id": 346,
+  "en": "Harshnira Patani"
+ },
+ {
+  "id": 347,
+  "en": "Having trouble signing in?"
+ },
+ {
+  "id": 348,
+  "en": "Headless (ADC)"
+ },
+ {
+  "id": 349,
+  "en": "Here is what you can do from the workspace:"
+ }
+]

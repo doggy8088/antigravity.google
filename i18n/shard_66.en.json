@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "Section titled “Features in the app and CLI”"
+ },
+ {
+  "id": 2,
+  "en": "Section titled “File-change triggers (triggers.on_file_change)”"
+ },
+ {
+  "id": 3,
+  "en": "Section titled “Filter tools and control loading”"
+ },
+ {
+  "id": 4,
+  "en": "Section titled “Filter tools with CapabilitiesConfig”"
+ },
+ {
+  "id": 5,
+  "en": "Section titled “Fluent configuration presets”"
+ },
+ {
+  "id": 6,
+  "en": "Section titled “Gate and rewrite tool calls (@hooks.pre_tool_call_decide)”"
+ },
+ {
+  "id": 7,
+  "en": "Section titled “Gate turns and audit sessions”"
+ },
+ {
+  "id": 8,
+  "en": "Section titled “Gemini Enterprise and Google Cloud account”"
+ },
+ {
+  "id": 9,
+  "en": "Section titled “Gemini Enterprise express mode”"
+ },
+ {
+  "id": 10,
+  "en": "Section titled “Gemini Enterprise standard mode (ADC)”"
+ },
+ {
+  "id": 11,
+  "en": "Section titled “Gemini developer API”"
+ },
+ {
+  "id": 12,
+  "en": "Section titled “Gemini model options”"
+ },
+ {
+  "id": 13,
+  "en": "Section titled “Generate images with BuiltinTools.GENERATE_IMAGE”"
+ },
+ {
+  "id": 14,
+  "en": "Section titled “Getting started examples (examples/getting_started/)”"
+ },
+ {
+  "id": 15,
+  "en": "Section titled “Git source control”"
+ },
+ {
+  "id": 16,
+  "en": "Section titled “Handle MCP errors and inspect calls”"
+ },
+ {
+  "id": 17,
+  "en": "Section titled “Handle interactive questions (@hooks.on_interaction)”"
+ },
+ {
+  "id": 18,
+  "en": "Section titled “Handle questions programmatically”"
+ },
+ {
+  "id": 19,
+  "en": "Section titled “Handle tool errors”"
+ },
+ {
+  "id": 20,
+  "en": "Section titled “Hold a multi-turn conversation”"
+ },
+ {
+  "id": 21,
+  "en": "Section titled “Hook model”"
+ },
+ {
+  "id": 22,
+  "en": "Section titled “Hooks (google.antigravity.hooks)”"
+ },
+ {
+  "id": 23,
+  "en": "Section titled “How response_schema binds to the finish tool”"
+ },
+ {
+  "id": 24,
+  "en": "Section titled “Imports”"
+ },
+ {
+  "id": 25,
+  "en": "Section titled “Inherited policies and lifecycle hooks”"
+ },
+ {
+  "id": 26,
+  "en": "Section titled “Inspect subagent steps and token usage”"
+ },
+ {
+  "id": 27,
+  "en": "Section titled “Inspect tool calls and the unified chunk stream”"
+ },
+ {
+  "id": 28,
+  "en": "Section titled “Install the SDK skill for AI coding agents”"
+ },
+ {
+  "id": 29,
+  "en": "Section titled “Install the SDK skill for coding agents”"
+ },
+ {
+  "id": 30,
+  "en": "Section titled “Install the SDK”"
+ },
+ {
+  "id": 31,
+  "en": "Section titled “Instructions, behavior, and slash commands”"
+ },
+ {
+  "id": 32,
+  "en": "Section titled “Interactive approval and low-level enforcement”"
+ },
+ {
+  "id": 33,
+  "en": "Section titled “Interactive terminal”"
+ },
+ {
+  "id": 34,
+  "en": "Section titled “Isolate application data with app_data_dir”"
+ },
+ {
+  "id": 35,
+  "en": "Section titled “Isolate subagent skills (skills_config)”"
+ },
+ {
+  "id": 36,
+  "en": "Section titled “JSON Schema dict”"
+ },
+ {
+  "id": 37,
+  "en": "Section titled “JSON Schema string”"
+ },
+ {
+  "id": 38,
+  "en": "Section titled “Lazy schema loading versus eager loading (force_all_tools_eager)”"
+ },
+ {
+  "id": 39,
+  "en": "Section titled “Lifecycle hooks and triggers”"
+ },
+ {
+  "id": 40,
+  "en": "Section titled “Lifecycle hooks reference”"
+ },
+ {
+  "id": 41,
+  "en": "Section titled “Lifecycle shutdown and error isolation”"
+ },
+ {
+  "id": 42,
+  "en": "Section titled “LiteRTAgentConfig and LiteRTBackend”"
+ },
+ {
+  "id": 43,
+  "en": "Section titled “LiteRTAgentConfig options”"
+ },
+ {
+  "id": 44,
+  "en": "Section titled “Load SKILL.md directories (skills_paths)”"
+ },
+ {
+  "id": 45,
+  "en": "Section titled “Load media attachments”"
+ },
+ {
+  "id": 46,
+  "en": "Section titled “Local and offline inference”"
+ },
+ {
+  "id": 47,
+  "en": "Section titled “Local models”"
+ },
+ {
+  "id": 48,
+  "en": "Section titled “Local stdio servers (McpStdioServer)”"
+ },
+ {
+  "id": 49,
+  "en": "Section titled “LocalAgentConfig fields reference”"
+ },
+ {
+  "id": 50,
+  "en": "Section titled “LocalAgentConfig parameters”"
+ },
+ {
+  "id": 51,
+  "en": "Section titled “LocalOpenAIAgentConfig options”"
+ },
+ {
+  "id": 52,
+  "en": "Section titled “LocalOpenAIAgentConfig parameters”"
+ },
+ {
+  "id": 53,
+  "en": "Section titled “Logging and debug diagnostics”"
+ },
+ {
+  "id": 54,
+  "en": "Section titled “Low-level enforce() hook factory”"
+ },
+ {
+  "id": 55,
+  "en": "Section titled “MCP server policy overloads”"
+ },
+ {
+  "id": 56,
+  "en": "Section titled “MCP”"
+ },
+ {
+  "id": 57,
+  "en": "Section titled “Maintain session state with ToolContext”"
+ },
+ {
+  "id": 58,
+  "en": "Section titled “Manage MCP servers from the terminal (agy mcp)”"
+ },
+ {
+  "id": 59,
+  "en": "Section titled “Maximum output tokens”"
+ },
+ {
+  "id": 60,
+  "en": "Section titled “Methods, functools.partial, and callable classes”"
+ },
+ {
+  "id": 61,
+  "en": "Section titled “Models and configuration”"
+ },
+ {
+  "id": 62,
+  "en": "Section titled “Models, endpoints, and retries”"
+ },
+ {
+  "id": 63,
+  "en": "Section titled “Multi-level hierarchies”"
+ },
+ {
+  "id": 64,
+  "en": "Section titled “Multi-turn KV prefix caching”"
+ },
+ {
+  "id": 65,
+  "en": "Section titled “Multimodal content”"
+ },
+ {
+  "id": 66,
+  "en": "Section titled “Network secrets and environment variables”"
+ },
+ {
+  "id": 67,
+  "en": "Section titled “OS-level command sandboxing”"
+ },
+ {
+  "id": 68,
+  "en": "Section titled “Observability, evals, and errors”"
+ },
+ {
+  "id": 69,
+  "en": "Section titled “On-device execution with LiteRT (LiteRTAgentConfig)”"
+ },
+ {
+  "id": 70,
+  "en": "Section titled “On-device vision support”"
+ },
+ {
+  "id": 71,
+  "en": "Section titled “OpenTelemetry tracing”"
+ },
+ {
+  "id": 72,
+  "en": "Section titled “Opt in to interactive questions (ASK_QUESTION)”"
+ },
+ {
+  "id": 73,
+  "en": "Section titled “Optional packages”"
+ },
+ {
+  "id": 74,
+  "en": "Section titled “Override a built-in tool”"
+ },
+ {
+  "id": 75,
+  "en": "Section titled “Override the model per subagent”"
+ },
+ {
+  "id": 76,
+  "en": "Section titled “Override the text model with model”"
+ },
+ {
+  "id": 77,
+  "en": "Section titled “Package overview and top-level exports”"
+ },
+ {
+  "id": 78,
+  "en": "Section titled “Pay as you go with a Google Cloud project”"
+ },
+ {
+  "id": 79,
+  "en": "Section titled “Periodic triggers (triggers.every)”"
+ },
+ {
+  "id": 80,
+  "en": "Section titled “Permissions and settings”"
+ },
+ {
+  "id": 81,
+  "en": "Section titled “Persist and resume sessions”"
+ },
+ {
+  "id": 82,
+  "en": "Section titled “Personas and instructions”"
+ },
+ {
+  "id": 83,
+  "en": "Section titled “Plain string shorthand”"
+ },
+ {
+  "id": 84,
+  "en": "Section titled “Policies (google.antigravity.policy)”"
+ },
+ {
+  "id": 85,
+  "en": "Section titled “Policies and sandboxing”"
+ },
+ {
+  "id": 86,
+  "en": "Section titled “Policy evaluation precedence”"
+ },
+ {
+  "id": 87,
+  "en": "Section titled “Policy inheritance, hooks, and trajectory inspection”"
+ },
+ {
+  "id": 88,
+  "en": "Section titled “Policy rule builders”"
+ },
+ {
+  "id": 89,
+  "en": "Section titled “Prerequisites and imports”"
+ },
+ {
+  "id": 90,
+  "en": "Section titled “Previews”"
+ },
+ {
+  "id": 91,
+  "en": "Section titled “Projects and resources”"
+ },
+ {
+  "id": 92,
+  "en": "Section titled “Prompt in the terminal with AskQuestionHook”"
+ },
+ {
+  "id": 93,
+  "en": "Section titled “Provide an explicit JSON schema (ToolWithSchema)”"
+ },
+ {
+  "id": 94,
+  "en": "Section titled “Public modules”"
+ },
+ {
+  "id": 95,
+  "en": "Section titled “Pydantic model”"
+ },
+ {
+  "id": 96,
+  "en": "Section titled “Rainstorm mode (quick tweak)”"
+ },
+ {
+  "id": 97,
+  "en": "Section titled “Read turn token usage and stop reason”"
+ },
+ {
+  "id": 98,
+  "en": "Section titled “Reference”"
+ },
+ {
+  "id": 99,
+  "en": "Section titled “Related examples and next steps”"
+ },
+ {
+  "id": 100,
+  "en": "Section titled “Related examples”"
+ },
+ {
+  "id": 101,
+  "en": "Section titled “Related lifecycle and preview features”"
+ },
+ {
+  "id": 102,
+  "en": "Section titled “Remote streamable HTTP servers (McpStreamableHttpServer)”"
+ },
+ {
+  "id": 103,
+  "en": "Section titled “Removing tools vs. denying calls”"
+ },
+ {
+  "id": 104,
+  "en": "Section titled “Responses, streaming, and conversations”"
+ },
+ {
+  "id": 105,
+  "en": "Section titled “Retrieve and validate structured payloads”"
+ },
+ {
+  "id": 106,
+  "en": "Section titled “Retry and backoff configuration”"
+ },
+ {
+  "id": 107,
+  "en": "Section titled “Return Pydantic models and multimodal media”"
+ },
+ {
+  "id": 108,
+  "en": "Section titled “Return multimodal media from custom tools”"
+ },
+ {
+  "id": 109,
+  "en": "Section titled “Route multiple modalities with ModelTarget”"
+ },
+ {
+  "id": 110,
+  "en": "Section titled “Route through a custom gateway or proxy”"
+ },
+ {
+  "id": 111,
+  "en": "Section titled “Rules and skills”"
+ },
+ {
+  "id": 112,
+  "en": "Section titled “Run an evaluation and inspect the trajectory”"
+ },
+ {
+  "id": 113,
+  "en": "Section titled “Run an interactive development REPL”"
+ },
+ {
+  "id": 114,
+  "en": "Section titled “Run an interactive terminal session”"
+ },
+ {
+  "id": 115,
+  "en": "Section titled “Run built-in slash commands programmatically”"
+ },
+ {
+  "id": 116,
+  "en": "Section titled “Run your first agent”"
+ },
+ {
+  "id": 117,
+  "en": "Section titled “Safety, lifecycle hooks, triggers, and observability”"
+ },
+ {
+  "id": 118,
+  "en": "Section titled “Sample code and next steps”"
+ },
+ {
+  "id": 119,
+  "en": "Section titled “Save as a 3D file (export)”"
+ },
+ {
+  "id": 120,
+  "en": "Section titled “Scope custom tools to a subagent”"
+ },
+ {
+  "id": 121,
+  "en": "Section titled “Scoped custom tools and model overrides”"
+ },
+ {
+  "id": 122,
+  "en": "Section titled “Security and operations”"
+ },
+ {
+  "id": 123,
+  "en": "Section titled “Security best practices”"
+ },
+ {
+  "id": 124,
+  "en": "Section titled “Select and route models”"
+ },
+ {
+  "id": 125,
+  "en": "Section titled “Send multimodal prompts”"
+ },
+ {
+  "id": 126,
+  "en": "Section titled “Service tiers and dynamic fallback”"
+ },
+ {
+  "id": 127,
+  "en": "Section titled “Sessions and context”"
+ },
+ {
+  "id": 128,
+  "en": "Section titled “Sessions, compaction, budgets, hook payloads, and errors”"
+ },
+ {
+  "id": 129,
+  "en": "Section titled “Set up human-in-the-loop questions”"
+ },
+ {
+  "id": 130,
+  "en": "Section titled “Setup scripts and /env-setup”"
+ },
+ {
+  "id": 131,
+  "en": "Section titled “Share state across hooks (HookContext)”"
+ },
+ {
+  "id": 132,
+  "en": "Section titled “Shared sample assets (examples/resources/)”"
+ },
+ {
+  "id": 133,
+  "en": "Section titled “Single-turn and multi-turn WorkflowAgent handles”"
+ },
+ {
+  "id": 134,
+  "en": "Section titled “Skills, MCP servers, and subagents”"
+ },
+ {
+  "id": 135,
+  "en": "Section titled “Source control, terminal, previews, and browser”"
+ },
+ {
+  "id": 136,
+  "en": "Section titled “Span hierarchy and attributes”"
+ },
+ {
+  "id": 137,
+  "en": "Section titled “Standalone Conversation.create(strategy)”"
+ },
+ {
+  "id": 138,
+  "en": "Section titled “Start here”"
+ },
+ {
+  "id": 139,
+  "en": "Section titled “Start in the app or CLI”"
+ },
+ {
+  "id": 140,
+  "en": "Section titled “Static specialist subagents”"
+ },
+ {
+  "id": 141,
+  "en": "Section titled “Step and step enums (google.antigravity.types)”"
+ },
+ {
+  "id": 142,
+  "en": "Section titled “Step structure and enums”"
+ },
+ {
+  "id": 143,
+  "en": "Section titled “StopReason reference”"
+ },
+ {
+  "id": 144,
+  "en": "Section titled “Stream reasoning before reading structured output”"
+ },
+ {
+  "id": 145,
+  "en": "Section titled “Stream text, thoughts, and complete replies”"
+ },
+ {
+  "id": 146,
+  "en": "Section titled “Stream tokens and thoughts”"
+ },
+ {
+  "id": 147,
+  "en": "Section titled “Streaming and multimodal”"
+ },
+ {
+  "id": 148,
+  "en": "Section titled “Streaming, multimodal, structured output, and sessions”"
+ },
+ {
+  "id": 149,
+  "en": "Section titled “Structured output”"
+ },
+ {
+  "id": 150,
+  "en": "Section titled “Subagent instructions”"
+ },
+ {
+  "id": 151,
+  "en": "Section titled “Supported MIME types”"
+ },
+ {
+  "id": 152,
+  "en": "Section titled “Synchronous and asynchronous functions”"
+ },
+ {
+  "id": 153,
+  "en": "Section titled “Terminal confirmation utilities”"
+ },
+ {
+  "id": 154,
+  "en": "Section titled “Thinking levels”"
+ },
+ {
+  "id": 155,
+  "en": "Section titled “Three-layer architecture”"
+ },
+ {
+  "id": 156,
+  "en": "Section titled “Token usage tracking”"
+ },
+ {
+  "id": 157,
+  "en": "Section titled “Token usage, retries, and error handling”"
+ },
+ {
+  "id": 158,
+  "en": "Section titled “Tool group helpers”"
+ },
+ {
+  "id": 159,
+  "en": "Section titled “Tools and skills”"
+ },
+ {
+  "id": 160,
+  "en": "Section titled “Tools and structured tool outputs”"
+ },
+ {
+  "id": 161,
+  "en": "Section titled “Tools, skills, MCP, subagents, and workflows”"
+ },
+ {
+  "id": 162,
+  "en": "Section titled “Top-level google.antigravity.__all__”"
+ },
+ {
+  "id": 163,
+  "en": "Section titled “Transform tool failures (@hooks.on_tool_error)”"
+ },
+ {
+  "id": 164,
+  "en": "Section titled “Triggers (google.antigravity.triggers)”"
+ },
+ {
+  "id": 165,
+  "en": "Section titled “Truncate large tool outputs (ToolOutputTruncationConfig)”"
+ },
+ {
+  "id": 166,
+  "en": "Section titled “Tune automatic schema validation retries”"
+ },
+ {
+  "id": 167,
+  "en": "Section titled “UsageMetadata fields”"
+ },
+ {
+  "id": 168,
+  "en": "Section titled “Utilities (google.antigravity.utils)”"
+ },
+ {
+  "id": 169,
+  "en": "Section titled “Verify sandbox enforcement at runtime”"
+ },
+ {
+  "id": 170,
+  "en": "Section titled “Web tools and image generation”"
+ },
+ {
+  "id": 171,
+  "en": "Section titled “What .eval() configures”"
+ },
+ {
+  "id": 172,
+  "en": "Section titled “Work with agents”"
+ },
+ {
+  "id": 173,
+  "en": "Section titled “Work with the Conversation API”"
+ },
+ {
+  "id": 174,
+  "en": "Section titled “Workflow primitives reference”"
+ },
+ {
+  "id": 175,
+  "en": "Section titled “agent.beta.run_workflow()”"
+ },
+ {
+  "id": 176,
+  "en": "Section titled “beta.WorkflowResult and step.workflow_progress”"
+ },
+ {
+  "id": 177,
+  "en": "Section titled “pip”"
+ },
+ {
+  "id": 178,
+  "en": "Section titled “poetry”"
+ },
+ {
+  "id": 179,
+  "en": "Section titled “types.McpStdioServer”"
+ },
+ {
+  "id": 180,
+  "en": "Section titled “types.McpStreamableHttpServer”"
+ },
+ {
+  "id": 181,
+  "en": "Section titled “types.SubagentCapabilities parameters”"
+ },
+ {
+  "id": 182,
+  "en": "Section titled “types.SubagentConfig parameters”"
+ },
+ {
+  "id": 183,
+  "en": "Section titled “uv”"
+ },
+ {
+  "id": 184,
+  "en": "Security and operations"
+ },
+ {
+  "id": 185,
+  "en": "Security and platform engineering"
+ },
+ {
+  "id": 186,
+  "en": "Security best practices"
+ },
+ {
+  "id": 187,
+  "en": "See"
+ },
+ {
+  "id": 188,
+  "en": "Seeded from best solution + peer snapshots; reconciles edits"
+ },
+ {
+  "id": 189,
+  "en": "Select BuiltinTools groups, register sync or async Python tools with ToolContext, and load SKILL.md or InlineSkill definitions."
+ },
+ {
+  "id": 190,
+  "en": "Select and route models"
+ },
+ {
+  "id": 191,
+  "en": "Select models, endpoints, thinking levels, service tiers, and LocalAgentConfig options."
+ },
+ {
+  "id": 192,
+  "en": "Select your project and send a prompt in the message box."
+ },
+ {
+  "id": 193,
+  "en": "Self-service operations tooling"
+ },
+ {
+  "id": 194,
+  "en": "Send Message Shortcut: Added an optional setting to send messages with"
+ },
+ {
+  "id": 195,
+  "en": "Send multimodal prompts"
+ },
+ {
+  "id": 196,
+  "en": "Sending the"
+ },
+ {
+  "id": 197,
+  "en": "Sends"
+ },
+ {
+  "id": 198,
+  "en": "Sends a"
+ },
+ {
+  "id": 199,
+  "en": "Sends a non-empty text or multimodal prompt and returns a lazy streaming"
+ },
+ {
+  "id": 200,
+  "en": "Sends the validated JSON Schema string as provided."
+ },
+ {
+  "id": 201,
+  "en": "Sentinel ("
+ },
+ {
+  "id": 202,
+  "en": "Sentinel (/teamwork Router)"
+ },
+ {
+  "id": 203,
+  "en": "Separately, LiteRT-LM compiles the model graph on first launch (adding a\none-time warmup delay before subsequent runs reuse the cached artifacts) and\nstores those compiled graph artifacts on disk next to"
+ },
+ {
+  "id": 204,
+  "en": "Serializes the dictionary with"
+ },
+ {
+  "id": 205,
+  "en": "Service tiers and dynamic fallback"
+ },
+ {
+  "id": 206,
+  "en": "Session ID to create or resume. Must be"
+ },
+ {
+  "id": 207,
+  "en": "Session ID, OS sandbox status, idle state, and underlying Layer 3"
+ },
+ {
+  "id": 208,
+  "en": "Session configuration"
+ },
+ {
+  "id": 209,
+  "en": "Session identifier for creating or resuming a saved conversation. When set, must be at least"
+ },
+ {
+  "id": 210,
+  "en": "Session persistence and resume ("
+ },
+ {
+  "id": 211,
+  "en": "Session reached or exceeded"
+ },
+ {
+  "id": 212,
+  "en": "Session resume policy ("
+ },
+ {
+  "id": 213,
+  "en": "Session-startup validation failures (such as missing"
+ },
+ {
+  "id": 214,
+  "en": "Session-termination flag on close (not forwarded by local agent configs)."
+ },
+ {
+  "id": 215,
+  "en": "Sessions and context"
+ },
+ {
+  "id": 216,
+  "en": "Sessions and context - Antigravity SDK"
+ },
+ {
+  "id": 217,
+  "en": "Sessions and context - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 218,
+  "en": "Sessions and context - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 219,
+  "en": "Sessions, compaction, budgets, hook payloads, and errors"
+ },
+ {
+  "id": 220,
+  "en": "Set an environment variable for a local"
+ },
+ {
+  "id": 221,
+  "en": "Set up human-in-the-loop questions"
+ },
+ {
+  "id": 222,
+  "en": "Sets"
+ },
+ {
+  "id": 223,
+  "en": "Sets a plain string,"
+ },
+ {
+  "id": 224,
+  "en": "Sets declarative tool policies with"
+ },
+ {
+  "id": 225,
+  "en": "Setup script"
+ },
+ {
+  "id": 226,
+  "en": "Setup scripts and"
+ },
+ {
+  "id": 227,
+  "en": "Setup scripts and /env-setup"
+ },
+ {
+  "id": 228,
+  "en": "Several examples load fixtures from"
+ },
+ {
+  "id": 229,
+  "en": "Shallow copy of accumulated steps in arrival order (up to"
+ },
+ {
+  "id": 230,
+  "en": "Shape agent behavior, stream real-time output and multimodal content, validate\nstructured responses, and persist long-running sessions."
+ },
+ {
+  "id": 231,
+  "en": "Shaping tool failure messages with"
+ },
+ {
+  "id": 232,
+  "en": "Share state across hooks ("
+ },
+ {
+  "id": 233,
+  "en": "Share state across hooks (HookContext)"
+ },
+ {
+  "id": 234,
+  "en": "Shared prototyping framework and token updates"
+ },
+ {
+  "id": 235,
+  "en": "Shared sample assets ("
+ },
+ {
+  "id": 236,
+  "en": "Shared sample assets (examples/resources/)"
+ },
+ {
+  "id": 237,
+  "en": "Shell commands are denied by default"
+ },
+ {
+  "id": 238,
+  "en": "Shorthand"
+ },
+ {
+  "id": 239,
+  "en": "Shorthand model override. Merged after"
+ },
+ {
+  "id": 240,
+  "en": "Shorthand text model name or"
+ },
+ {
+  "id": 241,
+  "en": "Show"
+ },
+ {
+  "id": 242,
+  "en": "Side panel - IDE extensions"
+ },
+ {
+  "id": 243,
+  "en": "Side panel - IDE extensions IDE extensions Features"
+ },
+ {
+  "id": 244,
+  "en": "Sign Out"
+ },
+ {
+  "id": 245,
+  "en": "Sign in with a personal Google Account on an eligible plan (check your\nsigned-in account and plan at startup or with"
+ },
+ {
+  "id": 246,
+  "en": "Signature"
+ },
+ {
+  "id": 247,
+  "en": "Signature / Fields"
+ },
+ {
+  "id": 248,
+  "en": "Signature / type"
+ },
+ {
+  "id": 249,
+  "en": "Signature or type"
+ },
+ {
+  "id": 250,
+  "en": "Silicon and driver engineering"
+ },
+ {
+  "id": 251,
+  "en": "Silicon architecture and verification"
+ },
+ {
+  "id": 252,
+  "en": "Single-rule constraint"
+ },
+ {
+  "id": 253,
+  "en": "Single-turn and multi-turn"
+ },
+ {
+  "id": 254,
+  "en": "Single-turn and multi-turn WorkflowAgent handles"
+ },
+ {
+  "id": 255,
+  "en": "Single-turn execution"
+ },
+ {
+  "id": 256,
+  "en": "Size"
+ },
+ {
+  "id": 257,
+  "en": "Skills, MCP servers, and subagents"
+ },
+ {
+  "id": 258,
+  "en": "Slow outer loop"
+ },
+ {
+  "id": 259,
+  "en": "Snappy experience"
+ },
+ {
+  "id": 260,
+  "en": "Sole writer to Ledger"
+ },
+ {
+  "id": 261,
+  "en": "Source control, terminal, previews, and browser"
+ },
+ {
+  "id": 262,
+  "en": "Source control, terminal, previews, browser, and automations"
+ },
+ {
+  "id": 263,
+  "en": "Span hierarchy and attributes"
+ },
+ {
+  "id": 264,
+  "en": "Span name"
+ },
+ {
+  "id": 265,
+  "en": "Sparse MLA: Gemini Carbon 2.00×, Gemini Hydrogen 2.31×"
+ },
+ {
+  "id": 266,
+  "en": "Spatial and multimodal design"
+ },
+ {
+  "id": 267,
+  "en": "Spawn combiners"
+ },
+ {
+  "id": 268,
+  "en": "Spawns a single-turn agent when awaited directly (non-empty"
+ },
+ {
+  "id": 269,
+  "en": "Specialized engineering and"
+ },
+ {
+  "id": 270,
+  "en": "Specialized engineering and complex infrastructure"
+ },
+ {
+  "id": 271,
+  "en": "Specialized systems engineering"
+ },
+ {
+  "id": 272,
+  "en": "Specific tool or"
+ },
+ {
+  "id": 273,
+  "en": "Speed: Breaking the TPU memory wall for sparse GNNs"
+ },
+ {
+  "id": 274,
+  "en": "Speedup over Pallas reference kernels (higher is better) using Gemini Carbon and Gemini Hydrogen"
+ },
+ {
+  "id": 275,
+  "en": "Speedup vs. Pallas Reference (×)"
+ },
+ {
+  "id": 276,
+  "en": "Spots convergence, plateaus"
+ },
+ {
+  "id": 277,
+  "en": "Sprint scoping and spec preparation"
+ },
+ {
+  "id": 278,
+  "en": "Stages allowlisted diff on pristine baseline"
+ },
+ {
+  "id": 279,
+  "en": "Standalone"
+ },
+ {
+  "id": 280,
+  "en": "Standalone Conversation.create(strategy)"
+ },
+ {
+  "id": 281,
+  "en": "Standard autonomous agent baseline; add opt-in tools with"
+ },
+ {
+  "id": 282,
+  "en": "Start a remote session"
+ },
+ {
+  "id": 283,
+  "en": "Start and continue Remote Agents conversations from any desktop or mobile\nbrowser at"
+ },
+ {
+  "id": 284,
+  "en": "Start in the app or CLI"
+ },
+ {
+  "id": 285,
+  "en": "Starts a named workflow stage to structure progress reporting and output logs."
+ },
+ {
+  "id": 286,
+  "en": "Starts a turn and returns a streamable"
+ },
+ {
+  "id": 287,
+  "en": "Starts and cleanly tears down the session, subprocess, WebSocket transport, and background triggers. Raises"
+ },
+ {
+  "id": 288,
+  "en": "Startup and transport failures"
+ },
+ {
+  "id": 289,
+  "en": "Startup safety guard"
+ },
+ {
+  "id": 290,
+  "en": "State-machine and service prototyping"
+ },
+ {
+  "id": 291,
+  "en": "Stateful conversation interface that tracks"
+ },
+ {
+  "id": 292,
+  "en": "Static rules (no"
+ },
+ {
+  "id": 293,
+  "en": "Static specialist subagents"
+ },
+ {
+  "id": 294,
+  "en": "Static subagent definitions available to"
+ },
+ {
+  "id": 295,
+  "en": "Static subagent definitions with dedicated instructions, capabilities, tools, model overrides, and skill configurations. See"
+ },
+ {
+  "id": 296,
+  "en": "Static subagents configured with"
+ },
+ {
+  "id": 297,
+  "en": "Statistical Fidelity Test"
+ },
+ {
+  "id": 298,
+  "en": "Step Checklist Visibility: Fixed the agent's step checklist flickering or disappearing during long turns."
+ },
+ {
+  "id": 299,
+  "en": "Step and step enums (google.antigravity.types)"
+ },
+ {
+  "id": 300,
+  "en": "Step identifier ("
+ },
+ {
+  "id": 301,
+  "en": "Step structure and enums"
+ },
+ {
+  "id": 302,
+  "en": "Stop flag parsing so commands or arguments starting with"
+ },
+ {
+  "id": 303,
+  "en": "StopReason reference"
+ },
+ {
+  "id": 304,
+  "en": "Stopped Follow-Up Recovery: Fixed follow-up messages being lost when generation was stopped right after sending them."
+ },
+ {
+  "id": 305,
+  "en": "Storage firmware engineering"
+ },
+ {
+  "id": 306,
+  "en": "Store reusable workflows as standalone"
+ },
+ {
+  "id": 307,
+  "en": "Strategic financial partnerships"
+ },
+ {
+  "id": 308,
+  "en": "Stream reasoning before reading structured output"
+ },
+ {
+  "id": 309,
+  "en": "Stream text tokens, reasoning thoughts, and tool calls with ChatResponse, send and generate multimodal content, and cancel active turns."
+ },
+ {
+  "id": 310,
+  "en": "Stream text, thoughts, and complete replies"
+ },
+ {
+  "id": 311,
+  "en": "Stream tokens and thoughts"
+ },
+ {
+  "id": 312,
+  "en": "Stream tokens, thoughts, tool calls, and chunks, attach images, documents, audio, and video, and cancel in-flight turns."
+ },
+ {
+  "id": 313,
+  "en": "Streamable HTTP endpoint URL (for example,"
+ },
+ {
+  "id": 314,
+  "en": "Streamindex TopK: Gemini Carbon 1.50×, Gemini Hydrogen 1.76×"
+ },
+ {
+  "id": 315,
+  "en": "Streaming COO edges with SMEM and scoped VMEM"
+ },
+ {
+  "id": 316,
+  "en": "Streaming and multimodal"
+ },
+ {
+  "id": 317,
+  "en": "Streaming and multimodal - Antigravity SDK"
+ },
+ {
+  "id": 318,
+  "en": "Streaming and multimodal - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 319,
+  "en": "Streaming and multimodal - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 320,
+  "en": "Streaming, multimodal, structured output, and sessions"
+ },
+ {
+  "id": 321,
+  "en": "Streams all semantic events in arrival order, including"
+ },
+ {
+  "id": 322,
+  "en": "Streams conversational"
+ },
+ {
+  "id": 323,
+  "en": "Streams deduplicated"
+ },
+ {
+  "id": 324,
+  "en": "Streams incremental conversational text deltas ("
+ },
+ {
+  "id": 325,
+  "en": "Streams incremental model reasoning deltas ("
+ },
+ {
+  "id": 326,
+  "en": "Streams internal model reasoning"
+ },
+ {
+  "id": 327,
+  "en": "Structured built-in tool outputs ("
+ },
+ {
+  "id": 328,
+  "en": "Structured financial extraction"
+ },
+ {
+  "id": 329,
+  "en": "Structured implementation plans"
+ },
+ {
+  "id": 330,
+  "en": "Subagent Launch Grouping: Added a single collapsible row that groups consecutive subagent launches in the conversation."
+ },
+ {
+  "id": 331,
+  "en": "Subagent delegation is enabled by default on"
+ },
+ {
+  "id": 332,
+  "en": "Subagent inheritance"
+ },
+ {
+  "id": 333,
+  "en": "Subagent instructions"
+ },
+ {
+  "id": 334,
+  "en": "Subagent skills:"
+ },
+ {
+  "id": 335,
+  "en": "Subagent workflows"
+ },
+ {
+  "id": 336,
+  "en": "Subagents and Teamwork"
+ },
+ {
+  "id": 337,
+  "en": "Subagents do not define a separate"
+ },
+ {
+  "id": 338,
+  "en": "Subcommand"
+ },
+ {
+  "id": 339,
+  "en": "Submodules ("
+ },
+ {
+  "id": 340,
+  "en": "Subscribe to RSS feed"
+ },
+ {
+  "id": 341,
+  "en": "Subset of"
+ },
+ {
+  "id": 342,
+  "en": "Sum of prompt, candidate, and thought tokens."
+ },
+ {
+  "id": 343,
+  "en": "Support service framework migration"
+ },
+ {
+  "id": 344,
+  "en": "Supported MIME types"
+ },
+ {
+  "id": 345,
+  "en": "Suppresses the startup warning when running"
+ },
+ {
+  "id": 346,
+  "en": "Switch projects mid-session"
+ },
+ {
+  "id": 347,
+  "en": "Switch the runtime selector in the message box from"
+ },
+ {
+  "id": 348,
+  "en": "Symbol"
+ },
+ {
+  "id": 349,
+  "en": "Synchronized multi-agent discussion room running parallel turns with"
+ },
+ {
+  "id": 350,
+  "en": "Synchronous and asynchronous functions"
+ }
+]

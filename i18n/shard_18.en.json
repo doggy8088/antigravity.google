@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "new_03_0000",
+  "en": "Before a tool executes"
+ },
+ {
+  "id": "new_03_0001",
+  "en": "Before distributing a plugin or submitting it to the Marketplace, run strict\nvalidation and test installation locally:"
+ },
+ {
+  "id": "new_03_0002",
+  "en": "Before the agent loop finishes"
+ },
+ {
+  "id": "new_03_0003",
+  "en": "Before the model processes a user turn"
+ },
+ {
+  "id": "new_03_0004",
+  "en": "Benchmark"
+ },
+ {
+  "id": "new_03_0005",
+  "en": "Bigin by Zoho CRM (Business)"
+ },
+ {
+  "id": "new_03_0006",
+  "en": "Bigin by Zoho CRM logo"
+ },
+ {
+  "id": "new_03_0007",
+  "en": "Boolean"
+ },
+ {
+  "id": "new_03_0008",
+  "en": "Both scopes use the same layout. The following table lists where each type of\ncustomization lives inside"
+ },
+ {
+  "id": "new_03_0009",
+  "en": "Browse all CLI commands"
+ },
+ {
+  "id": "new_03_0010",
+  "en": "Browse all slash commands"
+ },
+ {
+  "id": "new_03_0011",
+  "en": "Browse and manage plugins in the App"
+ },
+ {
+  "id": "new_03_0012",
+  "en": "Browse loaded local and global Agent Skills. Run"
+ },
+ {
+  "id": "new_03_0013",
+  "en": "Browse the Marketplace catalog"
+ },
+ {
+  "id": "new_03_0014",
+  "en": "Browser subagent"
+ },
+ {
+  "id": "new_03_0015",
+  "en": "Browserbase (Developer Tools)"
+ },
+ {
+  "id": "new_03_0016",
+  "en": "Browserbase logo"
+ },
+ {
+  "id": "new_03_0017",
+  "en": "Build and publish your own plugin"
+ },
+ {
+  "id": "new_03_0018",
+  "en": "Build plugins"
+ },
+ {
+  "id": "new_03_0019",
+  "en": "Build plugins Antigravity App Features"
+ },
+ {
+  "id": "new_03_0020",
+  "en": "Build plugins | Google Antigravity Docs"
+ },
+ {
+  "id": "new_03_0021",
+  "en": "Build, validate, and publish Antigravity plugins that bundle skills, MCP servers, custom agents, rules, and lifecycle hooks."
+ },
+ {
+  "id": "new_03_0022",
+  "en": "Build, validate, and publish a plugin"
+ },
+ {
+  "id": "new_03_0023",
+  "en": "Builds a web page"
+ },
+ {
+  "id": "new_03_0024",
+  "en": "Builds interactive widgets, such as diagrams, charts, and explainers, as HTML artifacts or inline in the conversation. Antigravity App only."
+ },
+ {
+  "id": "new_03_0025",
+  "en": "Built In"
+ },
+ {
+  "id": "new_03_0026",
+  "en": "Built-in authentication provider. Set to"
+ },
+ {
+  "id": "new_03_0027",
+  "en": "Built-in browser"
+ },
+ {
+  "id": "new_03_0028",
+  "en": "Built-in browser and attachments of any file type"
+ },
+ {
+  "id": "new_03_0029",
+  "en": "Built-in skills and agents."
+ },
+ {
+  "id": "new_03_0030",
+  "en": "Bundled MCP servers appear in the"
+ },
+ {
+  "id": "new_03_0031",
+  "en": "Bundled custom agents and subagents appear in the"
+ },
+ {
+  "id": "new_03_0032",
+  "en": "Bundled local logo"
+ },
+ {
+  "id": "new_03_0033",
+  "en": "Bundled rules appear in the"
+ },
+ {
+  "id": "new_03_0034",
+  "en": "Bundles equip your agent for a specific stack. To ground its answers about any Google developer product in current documentation, pair them with the"
+ },
+ {
+  "id": "new_03_0035",
+  "en": "Business and enterprise accounts use the behavior described in this section."
+ },
+ {
+  "id": "new_03_0036",
+  "en": "Business and enterprise accounts use the following settings instead of the permission presets above."
+ },
+ {
+  "id": "new_03_0037",
+  "en": "Business and enterprise accounts use the permission system described in this section."
+ },
+ {
+  "id": "new_03_0038",
+  "en": "Business and enterprise accounts, including"
+ },
+ {
+  "id": "new_03_0039",
+  "en": "Business, GTM &amp; Operations"
+ },
+ {
+  "id": "new_03_0040",
+  "en": "By combining FarArray’s hardware atomics with thread-local"
+ },
+ {
+  "id": "new_03_0041",
+  "en": "By default, Antigravity waits up to 5 minutes for an MCP server to connect and list its tools, and up to 3 minutes for each tool call. A tool call that runs longer fails with an error that names the server and the limit, for example:"
+ },
+ {
+  "id": "new_03_0042",
+  "en": "By default, agents ask before sensitive actions and limit their file access to your project’s folders. The details differ by surface:"
+ },
+ {
+  "id": "new_03_0043",
+  "en": "By default, the agent shares a widget as a standalone artifact. It embeds a\nwidget inline only when the widget is compact and illustrates the surrounding\nexplanation. The following table compares the two placements:"
+ },
+ {
+  "id": "new_03_0044",
+  "en": "By holding mutable quantized embeddings in low-latency globally addressable memory rather than write-once MapReduce stages, FarArray speeds up per-hop latency by 12.90×–30.26× and 8-hop iteration wall time by 11.29×–26.46×."
+ },
+ {
+  "id": "new_03_0045",
+  "en": "CLI settings"
+ },
+ {
+  "id": "new_03_0046",
+  "en": "CLI to validate your manifest and install the plugin\nlocally:"
+ },
+ {
+  "id": "new_03_0047",
+  "en": "Calling MCP tools"
+ },
+ {
+  "id": "new_03_0048",
+  "en": "Canva (Design, Creative &amp; Media)"
+ },
+ {
+  "id": "new_03_0049",
+  "en": "Canva logo"
+ },
+ {
+  "id": "new_03_0050",
+  "en": "Carousel slides"
+ },
+ {
+  "id": "new_03_0051",
+  "en": "Center &amp; Track"
+ },
+ {
+  "id": "new_03_0052",
+  "en": "Change your permission preset"
+ },
+ {
+  "id": "new_03_0053",
+  "en": "Changes"
+ },
+ {
+  "id": "new_03_0054",
+  "en": "Changes Overview"
+ },
+ {
+  "id": "new_03_0055",
+  "en": "Check"
+ },
+ {
+  "id": "new_03_0056",
+  "en": "Check the following:"
+ },
+ {
+  "id": "new_03_0057",
+  "en": "Check what Antigravity loaded"
+ },
+ {
+  "id": "new_03_0058",
+  "en": "Check what the agent changed before you keep it. Review the diffs file by file,\nsend line-by-line feedback to the agent, and, in the Antigravity App, commit the\nresult to Git without leaving Antigravity."
+ },
+ {
+  "id": "new_03_0059",
+  "en": "Choose Region"
+ },
+ {
+  "id": "new_03_0060",
+  "en": "Choose inline or standalone"
+ },
+ {
+  "id": "new_03_0061",
+  "en": "Choose what to compare"
+ },
+ {
+  "id": "new_03_0062",
+  "en": "Choose your preferred reasoning model (persists across sessions). To run a single prompt on another model without changing your default, use"
+ },
+ {
+  "id": "new_03_0063",
+  "en": "Chooses where to show it"
+ },
+ {
+  "id": "new_03_0064",
+  "en": "Chrome DevTools (Web Debugging)"
+ },
+ {
+  "id": "new_03_0065",
+  "en": "Chrome DevTools logo"
+ },
+ {
+  "id": "new_03_0066",
+  "en": "Clear filter"
+ },
+ {
+  "id": "new_03_0067",
+  "en": "Clear the search, or exit Diff Viewer"
+ },
+ {
+  "id": "new_03_0068",
+  "en": "Clear the search, or return to File List View"
+ },
+ {
+  "id": "new_03_0069",
+  "en": "Click a file in the sidebar to scroll to its diff."
+ },
+ {
+  "id": "new_03_0070",
+  "en": "Click the arrow next to"
+ },
+ {
+  "id": "new_03_0071",
+  "en": "Click the category name at the left of the search box, and then select a\ndifferent category."
+ },
+ {
+  "id": "new_03_0072",
+  "en": "Client Services"
+ },
+ {
+  "id": "new_03_0073",
+  "en": "CliqueMap"
+ },
+ {
+  "id": "new_03_0074",
+  "en": "Close the suggestions and keep what you typed."
+ },
+ {
+  "id": "new_03_0075",
+  "en": "Closing the Loop on Tail Latency"
+ },
+ {
+  "id": "new_03_0076",
+  "en": "Cloud Code Telemetry"
+ },
+ {
+  "id": "new_03_0077",
+  "en": "Code and architecture diagrams"
+ },
+ {
+  "id": "new_03_0078",
+  "en": "Code search command ("
+ },
+ {
+  "id": "new_03_0079",
+  "en": "CodeRabbit (Developer Tools)"
+ },
+ {
+  "id": "new_03_0080",
+  "en": "CodeRabbit logo"
+ },
+ {
+  "id": "new_03_0081",
+  "en": "Collapse All"
+ },
+ {
+  "id": "new_03_0082",
+  "en": "Collapses every file’s diff. Choose"
+ },
+ {
+  "id": "new_03_0083",
+  "en": "Combine with"
+ },
+ {
+  "id": "new_03_0084",
+  "en": "Combine with /plan"
+ },
+ {
+  "id": "new_03_0085",
+  "en": "Command hooks run with their working directory ("
+ },
+ {
+  "id": "new_03_0086",
+  "en": "Command-line arguments passed to the"
+ },
+ {
+  "id": "new_03_0087",
+  "en": "Command-line flags"
+ },
+ {
+  "id": "new_03_0088",
+  "en": "Commands outside the sandbox"
+ },
+ {
+  "id": "new_03_0089",
+  "en": "Commands run in an AppContainer inside a process security environment, which restricts filesystem and network access. Requires Windows 11 24H2 or later with the August 2026 update or later."
+ },
+ {
+  "id": "new_03_0090",
+  "en": "Comment"
+ },
+ {
+  "id": "new_03_0091",
+  "en": "Comment on lines"
+ },
+ {
+  "id": "new_03_0092",
+  "en": "Comment on specific lines to tell the agent what to change:"
+ },
+ {
+  "id": "new_03_0093",
+  "en": "Comment or quote"
+ },
+ {
+  "id": "new_03_0094",
+  "en": "Comments are attached to your next message, and a chip such as"
+ },
+ {
+  "id": "new_03_0095",
+  "en": "Commit Tree"
+ },
+ {
+  "id": "new_03_0096",
+  "en": "Commit Tree view"
+ },
+ {
+  "id": "new_03_0097",
+  "en": "Commit your changes"
+ },
+ {
+  "id": "new_03_0098",
+  "en": "Committing…"
+ },
+ {
+  "id": "new_03_0099",
+  "en": "Common"
+ },
+ {
+  "id": "new_03_0100",
+  "en": "Compare views"
+ },
+ {
+  "id": "new_03_0101",
+  "en": "Complete the following steps to install the Google Antigravity extension in\nEclipse:"
+ },
+ {
+  "id": "new_03_0102",
+  "en": "Completed using only"
+ },
+ {
+  "id": "new_03_0103",
+  "en": "Component"
+ },
+ {
+  "id": "new_03_0104",
+  "en": "Configure a private Cloud DNS zone"
+ },
+ {
+  "id": "new_03_0105",
+  "en": "Configure and monitor your PingOne environments without leaving Antigravity. Built on Ping Identity’s AI-first headless identity foundation, the plugin combines the PingOne remote MCP server and bundled skills so agents can inspect applications, users, and sign-on policies while helping you seamlessly build identity into your apps."
+ },
+ {
+  "id": "new_03_0106",
+  "en": "Configure how the Antigravity agent executes terminal commands, modifies files, and uses the terminal sandbox across the desktop application and CLI."
+ },
+ {
+  "id": "new_03_0107",
+  "en": "Configure plugin credentials (API keys and OAuth)"
+ },
+ {
+  "id": "new_03_0108",
+  "en": "Configure the CLI in"
+ },
+ {
+  "id": "new_03_0109",
+  "en": "Configure your preferred agent execution settings in"
+ },
+ {
+  "id": "new_03_0110",
+  "en": "Connect Antigravity to Dropbox to search and organize files and folders, inspect metadata, and turn documents into actionable context for seamless collaboration."
+ },
+ {
+  "id": "new_03_0111",
+  "en": "Connect Antigravity to the CrowdStrike Falcon platform through the CrowdStrike MCP server to triage detections, research threat intelligence, prioritize vulnerabilities, research identities, and more using natural-language prompts."
+ },
+ {
+  "id": "new_03_0112",
+  "en": "Connect Antigravity to your Databricks environment so agents can ask Genie for trusted, semantically driven answers, execute queries against SQL warehouses, and accelerate notebook, app, and pipeline development, all governed through Unity Catalog permissions."
+ },
+ {
+  "id": "new_03_0113",
+  "en": "Connect Antigravity to your Stripe account through the Stripe MCP server to look up customers, payments, and subscriptions, search Stripe documentation, and build or debug payment integrations."
+ },
+ {
+  "id": "new_03_0114",
+  "en": "Connect Antigravity to your monday.com AI workspaces through the official monday.com MCP server and deliver better outcomes faster and smarter, across every use case."
+ },
+ {
+  "id": "new_03_0115",
+  "en": "Connect Unity to Antigravity in a single click to build, simulate, and manage real-time 3D development workflows."
+ },
+ {
+  "id": "new_03_0116",
+  "en": "Connected Components"
+ },
+ {
+  "id": "new_03_0117",
+  "en": "Contains the"
+ },
+ {
+  "id": "new_03_0118",
+  "en": "Context7 (Developer Tools)"
+ },
+ {
+  "id": "new_03_0119",
+  "en": "Context7 logo"
+ },
+ {
+  "id": "new_03_0120",
+  "en": "Continue"
+ },
+ {
+  "id": "new_03_0121",
+  "en": "Continue the most recent conversation."
+ },
+ {
+  "id": "new_03_0122",
+  "en": "Continue with defaults this session"
+ },
+ {
+  "id": "new_03_0123",
+  "en": "Contributors to the Graph Mining and GNN acceleration work featured in this post include Brandon Mayer, Kuba Lacki, Laxman Dhulipala, Michael Galkin, Simon Meierhans, Ben Finkelshtein, Yogesh Tewari, Mathieu Guillame-Bert, Bryan Perozzi, and Vahab Mirrokni, in collaboration with the Google Antigravity and Teamwork teams."
+ },
+ {
+  "id": "new_03_0124",
+  "en": "Control"
+ },
+ {
+  "id": "new_03_0125",
+  "en": "Control how follow-up messages are sent and how past conversations are listed:"
+ },
+ {
+  "id": "new_03_0126",
+  "en": "Controls whether the agent inherits workspace MCP servers ("
+ },
+ {
+  "id": "new_03_0127",
+  "en": "Conversation Picker Grouping ("
+ },
+ {
+  "id": "new_03_0128",
+  "en": "Conversation navigator and third party tools notice"
+ },
+ {
+  "id": "new_03_0129",
+  "en": "Copy on Select ("
+ },
+ {
+  "id": "new_03_0130",
+  "en": "Create a PSC regional endpoint"
+ },
+ {
+  "id": "new_03_0131",
+  "en": "Create a new project for this session."
+ },
+ {
+  "id": "new_03_0132",
+  "en": "Create a widget"
+ },
+ {
+  "id": "new_03_0133",
+  "en": "Create a working Antigravity plugin with a custom skill and validate it locally\nin three steps:"
+ },
+ {
+  "id": "new_03_0134",
+  "en": "Create file"
+ },
+ {
+  "id": "new_03_0135",
+  "en": "Create new skills"
+ },
+ {
+  "id": "new_03_0136",
+  "en": "Create the plugin directory and"
+ },
+ {
+  "id": "new_03_0137",
+  "en": "Create with Prompt"
+ },
+ {
+  "id": "new_03_0138",
+  "en": "CrowdStrike (Developer Tools)"
+ },
+ {
+  "id": "new_03_0139",
+  "en": "CrowdStrike logo"
+ },
+ {
+  "id": "new_03_0140",
+  "en": "Crucially,"
+ },
+ {
+  "id": "new_03_0141",
+  "en": "Current session"
+ },
+ {
+  "id": "new_03_0142",
+  "en": "Custom HTTP request headers sent with remote"
+ },
+ {
+  "id": "new_03_0143",
+  "en": "Custom O(N)-Memory TPU Kernels for Sparse GNNs"
+ },
+ {
+  "id": "new_03_0144",
+  "en": "Custom System Instruction Section Titles ("
+ },
+ {
+  "id": "new_03_0145",
+  "en": "Custom agents"
+ },
+ {
+  "id": "new_03_0146",
+  "en": "Custom agents ("
+ },
+ {
+  "id": "new_03_0147",
+  "en": "Custom agents and subagents"
+ },
+ {
+  "id": "new_03_0148",
+  "en": "Custom status line script. Refer to"
+ },
+ {
+  "id": "new_03_0149",
+  "en": "Custom terminal title script. Refer to"
+ },
+ {
+  "id": "new_03_0150",
+  "en": "Customization discovery"
+ },
+ {
+  "id": "new_03_0151",
+  "en": "Customization discovery Antigravity App Features"
+ },
+ {
+  "id": "new_03_0152",
+  "en": "Customization discovery | Google Antigravity Docs"
+ },
+ {
+  "id": "new_03_0153",
+  "en": "Customizations >\nInstalled"
+ },
+ {
+  "id": "new_03_0154",
+  "en": "Customizations >\nMarketplace"
+ },
+ {
+  "id": "new_03_0155",
+  "en": "Customizations > Installed"
+ },
+ {
+  "id": "new_03_0156",
+  "en": "Customizations > Installed > Custom Agents"
+ },
+ {
+  "id": "new_03_0157",
+  "en": "Customizations to hide. Antigravity skips matching items in every location, including your personal folder. For an exception in the Antigravity CLI, see"
+ },
+ {
+  "id": "new_03_0158",
+  "en": "Customize with"
+ },
+ {
+  "id": "new_03_0159",
+  "en": "Customize with settings.json"
+ },
+ {
+  "id": "new_03_0160",
+  "en": "Cycles between execution modes ("
+ },
+ {
+  "id": "new_03_0161",
+  "en": "Dart &amp; Flutter (Multiplatform UI)"
+ },
+ {
+  "id": "new_03_0162",
+  "en": "Dart &amp; Flutter logo"
+ },
+ {
+  "id": "new_03_0163",
+  "en": "Dashboards, simulations, and app prototypes"
+ },
+ {
+  "id": "new_03_0164",
+  "en": "Data Agent Kit (Data Engineering)"
+ },
+ {
+  "id": "new_03_0165",
+  "en": "Data Agent Kit logo"
+ },
+ {
+  "id": "new_03_0166",
+  "en": "Data visualizations"
+ },
+ {
+  "id": "new_03_0167",
+  "en": "Data, SQL &amp; Analytics"
+ },
+ {
+  "id": "new_03_0168",
+  "en": "Databricks"
+ },
+ {
+  "id": "new_03_0169",
+  "en": "Databricks (Business)"
+ },
+ {
+  "id": "new_03_0170",
+  "en": "Databricks logo"
+ },
+ {
+  "id": "new_03_0171",
+  "en": "Datadog"
+ },
+ {
+  "id": "new_03_0172",
+  "en": "Datadog (Developer Tools)"
+ },
+ {
+  "id": "new_03_0173",
+  "en": "Datadog logo"
+ },
+ {
+  "id": "new_03_0174",
+  "en": "Debugging &amp; Reliability"
+ },
+ {
+  "id": "new_03_0175",
+  "en": "Dec 17, 2025"
+ },
+ {
+  "id": "new_03_0176",
+  "en": "Default path"
+ },
+ {
+  "id": "new_03_0177",
+  "en": "Default project"
+ },
+ {
+  "id": "new_03_0178",
+  "en": "Default rendering"
+ },
+ {
+  "id": "new_03_0179",
+  "en": "Default startup"
+ },
+ {
+  "id": "new_03_0180",
+  "en": "Define specialized"
+ },
+ {
+  "id": "new_03_0181",
+  "en": "Define synchronous"
+ },
+ {
+  "id": "new_03_0182",
+  "en": "Deleted"
+ },
+ {
+  "id": "new_03_0183",
+  "en": "Denylist of tool names withheld from the agent."
+ },
+ {
+  "id": "new_03_0184",
+  "en": "Deployment."
+ },
+ {
+  "id": "new_03_0185",
+  "en": "Depth"
+ },
+ {
+  "id": "new_03_0186",
+  "en": "Design trade-offs"
+ },
+ {
+  "id": "new_03_0187",
+  "en": "Design, Creative"
+ },
+ {
+  "id": "new_03_0188",
+  "en": "Developer &amp; Engineering"
+ },
+ {
+  "id": "new_03_0189",
+  "en": "Developer Knowledge API"
+ },
+ {
+  "id": "new_03_0190",
+  "en": "Developer Tools"
+ },
+ {
+  "id": "new_03_0191",
+  "en": "Device Name"
+ },
+ {
+  "id": "new_03_0192",
+  "en": "Dictate over SSH"
+ },
+ {
+  "id": "new_03_0193",
+  "en": "Diff command ("
+ },
+ {
+  "id": "new_03_0194",
+  "en": "Diffs now highlight the exact words and characters that changed within a line, including in edits that span several lines, and added text is easier to see in dark mode."
+ },
+ {
+  "id": "new_03_0195",
+  "en": "Direct messages"
+ },
+ {
+  "id": "new_03_0196",
+  "en": "Directly query Google DeepMind frontier models and databases such as AlphaGenome, AlphaFold Database, and Atlas inside your research workspace—from generating Sashimi splice-disruption plots to condensing hours of manual structural analysis into minutes."
+ },
+ {
+  "id": "new_03_0197",
+  "en": "Directory"
+ },
+ {
+  "id": "new_03_0198",
+  "en": "Directory the CLI was started in."
+ },
+ {
+  "id": "new_03_0199",
+  "en": "Disable slash command and skill expansion in print mode."
+ },
+ {
+  "id": "new_03_0200",
+  "en": "Disabled plugins now show an Enable button on their details page, so you can turn them back on without opening the more-actions menu."
+ },
+ {
+  "id": "new_03_0201",
+  "en": "Discard unstaged changes"
+ },
+ {
+  "id": "new_03_0202",
+  "en": "Discover tab to group marketplace plugins into the same sections as the Antigravity plugin marketplace instead of one flat list, listing a plugin under every section it belongs to."
+ },
+ {
+  "id": "new_03_0203",
+  "en": "Discovery manifests"
+ },
+ {
+  "id": "new_03_0204",
+  "en": "Displays helpful usage tips while the agent is generating responses."
+ },
+ {
+  "id": "new_03_0205",
+  "en": "Distributed"
+ },
+ {
+  "id": "new_03_0206",
+  "en": "Distributed Graph Flow"
+ },
+ {
+  "id": "new_03_0207",
+  "en": "Don’t set these keys to"
+ },
+ {
+  "id": "new_03_0208",
+  "en": "Dropbox"
+ },
+ {
+  "id": "new_03_0209",
+  "en": "Dropbox (Productivity &amp; Project Management)"
+ },
+ {
+  "id": "new_03_0210",
+  "en": "Dropbox logo"
+ },
+ {
+  "id": "new_03_0211",
+  "en": "Dynatrace (Developer Tools)"
+ },
+ {
+  "id": "new_03_0212",
+  "en": "Dynatrace logo"
+ },
+ {
+  "id": "new_03_0213",
+  "en": "Each action matches its target as follows:"
+ },
+ {
+  "id": "new_03_0214",
+  "en": "Each answer shapes the next question."
+ },
+ {
+  "id": "new_03_0215",
+  "en": "Each execution mode makes a different tradeoff between conversational autonomy and developer oversight. The following table shows how Antigravity CLI handles file operations, command execution, and planning in each mode:"
+ },
+ {
+  "id": "new_03_0216",
+  "en": "Each file in the sidebar shows a status letter. Hover over the letter to see\nits meaning:"
+ },
+ {
+  "id": "new_03_0217",
+  "en": "Each object in"
+ },
+ {
+  "id": "new_03_0218",
+  "en": "Each question appears in a card above the message box, with the agent’s\nrecommended answer listed first:"
+ },
+ {
+  "id": "new_03_0219",
+  "en": "Each question offers a few answers, with\nthe agent’s recommendation listed first and marked"
+ },
+ {
+  "id": "new_03_0220",
+  "en": "Each question opens a numbered list of answers in the terminal, with the\nagent’s recommended answer first:"
+ },
+ {
+  "id": "new_03_0221",
+  "en": "Each result shows the conversation title, its project, when it was last\nupdated, and a snippet of the matching text with your search terms\nhighlighted. For example, searching for"
+ },
+ {
+  "id": "new_03_0222",
+  "en": "Eclipse"
+ },
+ {
+  "id": "new_03_0223",
+  "en": "Eclipse (Preview)"
+ },
+ {
+  "id": "new_03_0224",
+  "en": "Eclipse - IDE Extensions"
+ },
+ {
+  "id": "new_03_0225",
+  "en": "Eclipse - IDE Extensions IDE Extensions Get Started"
+ },
+ {
+  "id": "new_03_0226",
+  "en": "Eclipse - IDE Extensions | Google Antigravity Docs"
+ },
+ {
+  "id": "new_03_0227",
+  "en": "Eclipse 2026-06 or later on macOS, Linux, or Windows (Public Preview)."
+ },
+ {
+  "id": "new_03_0228",
+  "en": "Eclipse Guide"
+ },
+ {
+  "id": "new_03_0229",
+  "en": "Eclipse Marketplace"
+ },
+ {
+  "id": "new_03_0230",
+  "en": "Eclipse Marketplace…"
+ },
+ {
+  "id": "new_03_0231",
+  "en": "Eclipse guide"
+ },
+ {
+  "id": "new_03_0232",
+  "en": "Edit > Undo Antigravity Agent Edit"
+ },
+ {
+  "id": "new_03_0233",
+  "en": "Edit either file directly using the standard"
+ },
+ {
+  "id": "new_03_0234",
+  "en": "Editor Mode › Insert First ("
+ },
+ {
+  "id": "new_03_0235",
+  "en": "Editor autocomplete and validation"
+ },
+ {
+  "id": "new_03_0236",
+  "en": "Editor extensions (VS Code, JetBrains, VS, Zed, Xcode, Eclipse)"
+ },
+ {
+  "id": "new_03_0237",
+  "en": "Eliminating that O(|E| × D) intermediate tensor requires custom low-level"
+ },
+ {
+  "id": "new_03_0238",
+  "en": "Email address of the signed-in account."
+ },
+ {
+  "id": "new_03_0239",
+  "en": "Empty sidecar-managed projects are now automatically hidden from the sidebar to reduce clutter."
+ },
+ {
+  "id": "new_03_0240",
+  "en": "Enable AI developer tools for your region"
+ },
+ {
+  "id": "new_03_0241",
+  "en": "Enabled Gemini 4 Argon in Antigravity IDE for eligible tiers, bringing Google's next-generation reasoning model directly into your development workflow."
+ },
+ {
+  "id": "new_03_0242",
+  "en": "Enabled automatic recovery by default when the language server crashes or stops responding, displaying an in-panel"
+ },
+ {
+  "id": "new_03_0243",
+  "en": "Enabled non-Gemini third-party models in the model picker for Android Studio."
+ },
+ {
+  "id": "new_03_0244",
+  "en": "Enabled non-Gemini third-party models in the model picker for Xcode, JetBrains IDEs, and Zed when advertised by the backend."
+ },
+ {
+  "id": "new_03_0245",
+  "en": "End-to-end forward (10.45×–14.66×) and backward / forward+backward (7.96×–11.98×) speedups on TPU v6e across single- and four-layer GIN and GCN variants."
+ },
+ {
+  "id": "new_03_0246",
+  "en": "End-to-end kernel-bypass datapath: application threads post work queue elements (WQEs) via PCIe MMIO doorbells directly to the local RDMA NIC, which executes one-sided DMA reads, writes, and 64-bit atomics directly against pinned remote DRAM with zero remote CPU interrupts."
+ },
+ {
+  "id": "new_03_0247",
+  "en": "Endor Labs (Developer Tools)"
+ },
+ {
+  "id": "new_03_0248",
+  "en": "Endor Labs logo"
+ },
+ {
+  "id": "new_03_0249",
+  "en": "Endpoint URL of a remote MCP server that uses the Streamable HTTP transport. You can also use"
+ },
+ {
+  "id": "new_03_0250",
+  "en": "Enforce private networking security perimeters by adding the Business AI Code API ("
+ },
+ {
+  "id": "new_03_0251",
+  "en": "Ensure that you meet the following prerequisites before installing the\nextension:"
+ },
+ {
+  "id": "new_03_0252",
+  "en": "Enter a"
+ },
+ {
+  "id": "new_03_0253",
+  "en": "Enterprise LLM gateway routing, real-time token usage streaming, and third-party model support for Xcode, JetBrains, and Zed"
+ },
+ {
+  "id": "new_03_0254",
+  "en": "Enterprise accounts"
+ },
+ {
+  "id": "new_03_0255",
+  "en": "Enterprise accounts, such as Google Workspace and Gemini Enterprise accounts,\nare managed by your organization. Your administrator must give your account\naccess to Antigravity before you can sign in. If sign-in fails, check the\nfollowing:"
+ },
+ {
+  "id": "new_03_0256",
+  "en": "Enterprise or other signed or accepted terms do not apply to the use of the Antigravity Marketplace within the Service."
+ },
+ {
+  "id": "new_03_0257",
+  "en": "Enterprise terminal command sandboxing, Gemini Enterprise license picker refinements, and regional license routing fixes"
+ },
+ {
+  "id": "new_03_0258",
+  "en": "Estimated spend in US dollars:"
+ },
+ {
+  "id": "new_03_0259",
+  "en": "Evaluated on TPU v6e across progressive edge-scaling sweeps (50K nodes, 256-dimensional features, 214K to 20.97M edges) and multi-layer GNN architectures (GIN with SUM and MEAN aggregators, plus 4-layer GNN stacks), the custom Pallas kernels delivered:"
+ },
+ {
+  "id": "new_03_0260",
+  "en": "Event or conference"
+ },
+ {
+  "id": "new_03_0261",
+  "en": "Every change on the current branch since it split from its base branch, such as"
+ },
+ {
+  "id": "new_03_0262",
+  "en": "Every widget is saved as an HTML artifact, including inline widgets. To open\none, click its artifact card in the conversation. The widget opens in the side\npanel, where you can use it at full size. In this example, the toggle is set to\nan invalid key, so the request stops at"
+ },
+ {
+  "id": "new_03_0263",
+  "en": "Exabeam (Developer Tools)"
+ },
+ {
+  "id": "new_03_0264",
+  "en": "Exabeam logo"
+ },
+ {
+  "id": "new_03_0265",
+  "en": "Example configuration"
+ },
+ {
+  "id": "new_03_0266",
+  "en": "Example: search Google developer docs"
+ },
+ {
+  "id": "new_03_0267",
+  "en": "Executable path or command name used to launch a local"
+ },
+ {
+  "id": "new_03_0268",
+  "en": "Execution modes and the terminal sandbox"
+ },
+ {
+  "id": "new_03_0269",
+  "en": "Exit and fix manually"
+ },
+ {
+  "id": "new_03_0270",
+  "en": "Exit without sending comments"
+ },
+ {
+  "id": "new_03_0271",
+  "en": "Expand All"
+ },
+ {
+  "id": "new_03_0272",
+  "en": "Expands agy plugin validate to check skills, subagents, and rules, adds syntax highlighting and background tints to inline diff previews, reduces CPU usage during prompt rendering, and fixes Business account telemetry settings, Windows sandbox fallback, and network socket retry handling."
+ },
+ {
+  "id": "new_03_0273",
+  "en": "Explains both"
+ },
+ {
+  "id": "new_03_0274",
+  "en": "Explains when and why the parent agent should delegate work to this agent (or what the agent does when selected in the UI/CLI)."
+ },
+ {
+  "id": "new_03_0275",
+  "en": "Explicit allow, ask, and deny rules configured using"
+ },
+ {
+  "id": "new_03_0276",
+  "en": "Explore related planning and workflow documentation:"
+ },
+ {
+  "id": "new_03_0277",
+  "en": "Explore the codebase, clarify requirements, and draft a reviewable"
+ },
+ {
+  "id": "new_03_0278",
+  "en": "Export Artifact"
+ },
+ {
+  "id": "new_03_0279",
+  "en": "Exposed user subscription tier metadata ("
+ },
+ {
+  "id": "new_03_0280",
+  "en": "Extend what the agent knows and can do. These customizations work in both the App and the CLI:"
+ },
+ {
+  "id": "new_03_0281",
+  "en": "External editor for opening artifacts and files and for composing prompts ("
+ },
+ {
+  "id": "new_03_0282",
+  "en": "Extra models for the Gemini API key setup. Refer to"
+ },
+ {
+  "id": "new_03_0283",
+  "en": "Extra skill directories, relative to"
+ },
+ {
+  "id": "new_03_0284",
+  "en": "FarArray"
+ },
+ {
+  "id": "new_03_0285",
+  "en": "FarArray Symmetric PGAS vs. Dedicated Worker/Server Architectures"
+ },
+ {
+  "id": "new_03_0286",
+  "en": "FarArray User-Space RDMA Silicon Datapath"
+ },
+ {
+  "id": "new_03_0287",
+  "en": "FarArray maintains a flat, constant memory footprint throughout InstantEmbedding runs—reducing peak concurrent RAM by 8.69× on ClueWeb12 and 13.85× on Hyperlink 2012, and cutting cumulative memory by up to 55.87× compared to MapReduce + Remote KV tandem servers."
+ },
+ {
+  "id": "new_03_0288",
+  "en": "FarArray supports both Symmetric PGAS (left, where workers also host globally addressable memory) and dedicated Worker/Server topologies (right, where dedicated memory targets can also run custom native extensions to extend hardware-accelerated operations and minimize network hops)."
+ },
+ {
+  "id": "new_03_0289",
+  "en": "Features in the App and CLI"
+ },
+ {
+  "id": "new_03_0290",
+  "en": "Feb 19, 2026"
+ },
+ {
+  "id": "new_03_0291",
+  "en": "Figma"
+ },
+ {
+  "id": "new_03_0292",
+  "en": "Figma (Design, Creative &amp; Media)"
+ },
+ {
+  "id": "new_03_0293",
+  "en": "Figma logo"
+ },
+ {
+  "id": "new_03_0294",
+  "en": "File list view (All Changes and Per Turn views)"
+ },
+ {
+  "id": "new_03_0295",
+  "en": "File name"
+ },
+ {
+  "id": "new_03_0296",
+  "en": "Files"
+ },
+ {
+  "id": "new_03_0297",
+  "en": "Files and diffs"
+ },
+ {
+  "id": "new_03_0298",
+  "en": "Files and folders"
+ },
+ {
+  "id": "new_03_0299",
+  "en": "Files outside your workspace"
+ },
+ {
+  "id": "new_03_0300",
+  "en": "Filter"
+ },
+ {
+  "id": "new_03_0301",
+  "en": "Fin (Business)"
+ },
+ {
+  "id": "new_03_0302",
+  "en": "Fin logo"
+ },
+ {
+  "id": "new_03_0303",
+  "en": "Find a past conversation, a file, or a command without leaving the keyboard.\nIn the Antigravity App, the command palette searches the full text of your\nconversations, including your prompts and the agent’s responses. In the\nAntigravity CLI,"
+ },
+ {
+  "id": "new_03_0304",
+  "en": "Find files"
+ },
+ {
+  "id": "new_03_0305",
+  "en": "Find in Conversation"
+ },
+ {
+  "id": "new_03_0306",
+  "en": "Find past conversations"
+ },
+ {
+  "id": "new_03_0307",
+  "en": "Find text in a conversation or file"
+ },
+ {
+  "id": "new_03_0308",
+  "en": "Find text in the current conversation or open file"
+ },
+ {
+  "id": "new_03_0309",
+  "en": "Finds text in the diffs."
+ },
+ {
+  "id": "new_03_0310",
+  "en": "Fine-grained allow, ask, and deny rules (refer to"
+ },
+ {
+  "id": "new_03_0311",
+  "en": "Firebase (Google Cloud &amp; App)"
+ },
+ {
+  "id": "new_03_0312",
+  "en": "Firebase logo"
+ },
+ {
+  "id": "new_03_0313",
+  "en": "Fires when"
+ },
+ {
+  "id": "new_03_0314",
+  "en": "Fixed Gemini 4 Argon not shown in"
+ },
+ {
+  "id": "new_03_0315",
+  "en": "Fixed Gemini API key authentication in Xcode by reading client-supplied API keys from"
+ },
+ {
+  "id": "new_03_0316",
+  "en": "Fixed Gemini Enterprise session initialization failing with a false permission error for regional ("
+ },
+ {
+  "id": "new_03_0317",
+  "en": "Fixed MCP client sessions and background connection routines leaking when"
+ },
+ {
+  "id": "new_03_0318",
+  "en": "Fixed MCP tool call"
+ },
+ {
+  "id": "new_03_0319",
+  "en": "Fixed Remote Control on iPhone and iPad asking you to accept the"
+ },
+ {
+  "id": "new_03_0320",
+  "en": "Fixed Vim mode's"
+ },
+ {
+  "id": "new_03_0321",
+  "en": "Fixed a UI thread deadlock that could occur during extension package and telemetry initialization."
+ },
+ {
+  "id": "new_03_0322",
+  "en": "Fixed a memory leak in long sessions with plugins that run sidecars, where every sidecar run left a background task running for the rest of the session."
+ },
+ {
+  "id": "new_03_0323",
+  "en": "Fixed agent commands failing to start on Windows versions that don't support the terminal sandbox (Windows 10 and Windows 11 before version 24H2) when a sandboxed permission mode was selected: the CLI now turns off the terminal sandbox and falls back to asking before running commands, and the Remote Control browser Settings modal hides sandboxed permission options on those systems."
+ },
+ {
+  "id": "new_03_0324",
+  "en": "Fixed always-allow rules for multi-line commands, such as a"
+ },
+ {
+  "id": "new_03_0325",
+  "en": "Fixed an MCP server continuing to show as"
+ },
+ {
+  "id": "new_03_0326",
+  "en": "Fixed an issue where Mermaid diagrams were missing from documents exported as PDF."
+ },
+ {
+  "id": "new_03_0327",
+  "en": "Fixed an issue where a Markdown code block that contained its own code blocks ended early and broke the formatting of the rest of the response."
+ },
+ {
+  "id": "new_03_0328",
+  "en": "Fixed an issue where a conversation could switch to a different model after Antigravity restarted or reconnected."
+ },
+ {
+  "id": "new_03_0329",
+  "en": "Fixed an issue where a corrupted summaries database caused conversation search to fail instead of recovering automatically."
+ },
+ {
+  "id": "new_03_0330",
+  "en": "Fixed an issue where a failed plugin install, removal, or toggle on the Marketplace tab showed no error there, and the error appeared later on another plugin's page."
+ },
+ {
+  "id": "new_03_0331",
+  "en": "Fixed an issue where a failed undo on a conversation turn silently reset the transcript and overwrote your draft in the message box instead of showing an error notification."
+ },
+ {
+  "id": "new_03_0332",
+  "en": "Fixed an issue where a turn that was still running could collapse its latest Worked for section and hide the Working indicator."
+ },
+ {
+  "id": "new_03_0333",
+  "en": "Fixed an issue where action buttons in the plugin and skill detail dialog sat on a separate row under the description and shifted layout after installation."
+ },
+ {
+  "id": "new_03_0334",
+  "en": "Fixed an issue where an invalid saved session at startup kept later sign-in attempts from working, and where the license or project picker did not reappear when a selection was still needed."
+ },
+ {
+  "id": "new_03_0335",
+  "en": "Fixed an issue where bold, italic, and strikethrough text next to punctuation in Chinese, Japanese, or Korean showed the raw markdown markers."
+ },
+ {
+  "id": "new_03_0336",
+  "en": "Fixed an issue where caret placement and line navigation with Home, End, or arrow keys behaved erratically around prompt chips."
+ },
+ {
+  "id": "new_03_0337",
+  "en": "Fixed an issue where changing the telemetry or marketing email settings could be undone by a slow server response."
+ },
+ {
+  "id": "new_03_0338",
+  "en": "Fixed an issue where closing the last window on macOS could cause the application dock presence to disappear."
+ },
+ {
+  "id": "new_03_0339",
+  "en": "Fixed an issue where copying a Mermaid diagram or some SVG images produced a small, low-resolution image, and where Copy Image failed on SVG artifacts."
+ },
+ {
+  "id": "new_03_0340",
+  "en": "Fixed an issue where holding Backspace to clear a search in the command palette also removed its category, such as Files or Conversations."
+ },
+ {
+  "id": "new_03_0341",
+  "en": "Fixed an issue where images and videos embedded in responses showed \"Preview unavailable\" when they used relative file paths."
+ },
+ {
+  "id": "new_03_0342",
+  "en": "Fixed an issue where inline HTML previews in a conversation did not refresh when the agent changed the file."
+ },
+ {
+  "id": "new_03_0343",
+  "en": "Fixed an issue where installing a plugin failed with no way forward when its folder held a broken copy, such as one left by a failed update. The install dialog now offers Replace."
+ },
+ {
+  "id": "new_03_0344",
+  "en": "Fixed an issue where installing or updating a plugin could fail right after that plugin was updated in the Marketplace."
+ },
+ {
+  "id": "new_03_0345",
+  "en": "Fixed an issue where long words in the header of a question prompt ran outside the card."
+ },
+ {
+  "id": "new_03_0346",
+  "en": "Fixed an issue where long-running turns with multiple background wakeups rendered as several consecutive Worked for rows with nothing visible between them."
+ },
+ {
+  "id": "new_03_0347",
+  "en": "Fixed an issue where mentions and quotes in a queued follow-up message showed as raw text instead of pills."
+ },
+ {
+  "id": "new_03_0348",
+  "en": "Fixed an issue where menu tooltips and submenus could cover the rows directly below them when horizontal space was tight."
+ },
+ {
+  "id": "new_03_0349",
+  "en": "Fixed an issue where opening an artifact in the side panel showed an empty view instead of a loading spinner while its contents loaded."
+ }
+]

@@ -1,0 +1,1110 @@
+[
+  {
+    "id": 0,
+    "zh": "Antigravity Mobile 文件"
+  },
+  {
+    "id": 1,
+    "zh": "Antigravity Mobile 資格"
+  },
+  {
+    "id": 2,
+    "zh": "Antigravity Mobile 實施與 Remote Agents\n或您已配對的 Remote Control 工作站相同的權限邊界，將待決事項以原生\n核准卡片呈現，並"
+  },
+  {
+    "id": 3,
+    "zh": "Antigravity Mobile 功能"
+  },
+  {
+    "id": 4,
+    "zh": "Antigravity Mobile 專注於隨時隨地啟動執行、分類處理通知、檢視交付成果並解除代理的阻礙，而更深入的 IDE 編輯與主機設定仍留在桌面與 CLI。"
+  },
+  {
+    "id": 5,
+    "zh": "Antigravity Mobile 內建原生檢視器，專為在大小螢幕上都能清楚閱讀交付成果而打造："
+  },
+  {
+    "id": 6,
+    "zh": "iOS 上的 Antigravity Mobile 互動式產出物預覽，以及 iOS 與 Android 上的 Review Changes 統一差異"
+  },
+  {
+    "id": 7,
+    "zh": "iOS（iPhone）上 Antigravity Mobile 即時 Cloud 代理執行，顯示互動式產出物預覽，以及 Android（Pixel）上的 Review Changes 統一差異"
+  },
+  {
+    "id": 8,
+    "zh": "iPhone 上 Antigravity Mobile 即時產出物預覽，以及 Pixel 上的 Review Changes 統一差異"
+  },
+  {
+    "id": 9,
+    "zh": "iPhone 18 Pro 與 Google Pixel 11 Pro 上的 Antigravity Mobile，顯示即時互動式 Canary 推出儀表板產出物預覽，以及 Review Changes 統一差異"
+  },
+  {
+    "id": 10,
+    "zh": "iPhone 與 Android Pixel 上的 Antigravity Mobile，顯示即時互動式 API 狀態與延遲監控產出物預覽，以及 Review Changes 統一差異"
+  },
+  {
+    "id": 11,
+    "zh": "Antigravity Mobile 總覽"
+  },
+  {
+    "id": 12,
+    "zh": "Antigravity Mobile 總覽 Antigravity Mobile 開始使用"
+  },
+  {
+    "id": 13,
+    "zh": "Antigravity Mobile 總覽 | Google Antigravity 文件"
+  },
+  {
+    "id": 14,
+    "zh": "Antigravity Mobile 產品頁面"
+  },
+  {
+    "id": 15,
+    "zh": "Antigravity Mobile 在 Android、iOS 與 iPadOS 上原生算繪交付成果，讓您隨時隨地驗證進度："
+  },
+  {
+    "id": 16,
+    "zh": "Antigravity Mobile 在 iOS 與 iPadOS 上即時運行，涵蓋 iPhone 18 Pro、展開的 iPhone Duo 與 iPad Pro，採雙窗格分割檢視"
+  },
+  {
+    "id": 17,
+    "zh": "Antigravity Mobile 並排即時運行，涵蓋 iPhone 18 Pro、展開的 iPhone Duo 與 iPad Pro"
+  },
+  {
+    "id": 18,
+    "zh": "Antigravity Mobile 在 Android 上並排即時運行，涵蓋 Pixel 11 Pro 與展開的 Pixel 11 Pro Fold，採雙窗格分割檢視"
+  },
+  {
+    "id": 19,
+    "zh": "Antigravity Mobile 並排運行，涵蓋 iPhone 18 Pro、展開的 iPhone Duo 與橫向 iPad Pro，採原生雙窗格分割檢視"
+  },
+  {
+    "id": 20,
+    "zh": "Antigravity Mobile 在 Android 上並排運行，涵蓋 Google Pixel 11 Pro 與展開的 Pixel 11 Pro Fold，採原生雙窗格分割檢視"
+  },
+  {
+    "id": 21,
+    "zh": "Antigravity Mobile 在 Android 上並排運行，涵蓋 Pixel 11 Pro 與展開的 Pixel 11 Pro Fold，採雙窗格分割檢視"
+  },
+  {
+    "id": 22,
+    "zh": "Antigravity Mobile 在 iOS 與 iPadOS 上並排運行，涵蓋 iPhone 18 Pro、展開的 iPhone Duo 與橫向 iPad Pro"
+  },
+  {
+    "id": 23,
+    "zh": "Antigravity Mobile 在每個平台的裝置家族上原生擴展——從單手手機分類處理，搭配裝置、分支、模型與核准的快速底部面板，到展開的摺疊裝置與 iPad 上的雙窗格並排工作區："
+  },
+  {
+    "id": 24,
+    "zh": "Antigravity Mobile 將通知分為兩個獨立頻道，讓您只會因重要的事被打擾："
+  },
+  {
+    "id": 25,
+    "zh": "Antigravity Mobile 與桌面共享相同的帳戶狀態、對話記錄與代理 harness"
+  },
+  {
+    "id": 26,
+    "zh": "iOS 26 與 Android 深色模式下的 Antigravity Mobile 歡迎畫面，顯示 Cloud 代理與遠端控制、「觀看它工作」與「由您核准」"
+  },
+  {
+    "id": 27,
+    "zh": "Antigravity Remote Control 讓您能安全地連線並驅動\n在您的各台機器上運行的 Antigravity 桌面工作階段與 CLI 執行個體，\n透過原生"
+  },
+  {
+    "id": 28,
+    "zh": "Antigravity 透過專為各用途打造的產品介面提供原生代理式協助，具備動態推理控制、多代理協調與企業級安全性。它由 Agent Manager 演進為獨立的桌面指揮中心（Antigravity App）、原生 Android、iOS 與 iPadOS 應用程式（"
+  },
+  {
+    "id": 29,
+    "zh": "Antigravity 在您已經工作的地方與您相會：桌面應用程式、原生行動應用程式、\n瀏覽器、終端機、您的程式碼編輯器，或 Python 程式碼。您不必\n永遠只選一個，因為 Antigravity App、Antigravity Mobile、Antigravity\nWeb、Antigravity CLI（終端機中的命令列介面）與 IDE\n擴充功能（適用於 VS Code 等程式碼編輯器）共享相同的助理與登入。"
+  },
+  {
+    "id": 30,
+    "zh": "Googlebook 上的 Antigravity"
+  },
+  {
+    "id": 31,
+    "zh": "核准與提醒"
+  },
+  {
+    "id": 32,
+    "zh": "核准與推播提醒"
+  },
+  {
+    "id": 33,
+    "zh": "產出物與程式碼差異"
+  },
+  {
+    "id": 34,
+    "zh": "詢問 Antigravity"
+  },
+  {
+    "id": 35,
+    "zh": "詢問任何問題，或開始一次執行"
+  },
+  {
+    "id": 36,
+    "zh": "附加相片或檔案，並使用以下方式提及工作區檔案、資料夾、執行或規則"
+  },
+  {
+    "id": 37,
+    "zh": "在 Antigravity App、Antigravity Mobile、Antigravity CLI、IDE 擴充功能與 Antigravity SDK 之間驗證身分並管理憑證。"
+  },
+  {
+    "id": 38,
+    "zh": "適用於 Free、Google AI Plus、"
+  },
+  {
+    "id": 39,
+    "zh": "可在何處使用"
+  },
+  {
+    "id": 40,
+    "zh": "因為專案可以位於本機或遠端，目標是跨兩者提供單一、連通的體驗。首頁頂端的一個切換器將已配對的機器與遠端環境匯集到一處，清楚顯示任務正在何處運行。"
+  },
+  {
+    "id": 41,
+    "zh": "Bigdata.com 外部文件"
+  },
+  {
+    "id": 42,
+    "zh": "生物辨識與螢幕鎖定安全性"
+  },
+  {
+    "id": 43,
+    "zh": "生物辨識或螢幕鎖定主機解鎖、App Links、通知內回覆、分享面板，以及"
+  },
+  {
+    "id": 44,
+    "zh": "兩款應用程式都提供相同的核心代理儀表板、雲端代理、生物辨識保護的 Remote Control、內建 QR 掃描器、核准、行內 Markdown 產出物留言、差異、Swarm 面板、即時瀏覽器串流、localhost 預覽、"
+  },
+  {
+    "id": 45,
+    "zh": "兩款 Android 與 iOS/iPadOS 應用程式皆可在下方列出的所有 Google Antigravity 國家與地區使用，歐洲經濟區（EEA）、英國（UK）與瑞士（包括相關地區）除外。請參閱"
+  },
+  {
+    "id": 46,
+    "zh": "兩款 Android 與 iOS/iPadOS 應用程式皆可在所有提供 Google Antigravity 的國家與地區使用，歐洲經濟區（EEA）、英國（UK）與瑞士（包括相關地區）除外。"
+  },
+  {
+    "id": 47,
+    "zh": "跨環境的「瀏覽」與「已安裝」分頁"
+  },
+  {
+    "id": 48,
+    "zh": "在 Android 與 iOS 上瀏覽並授權外掛程式"
+  },
+  {
+    "id": 49,
+    "zh": "隨時隨地瀏覽並授權外掛程式"
+  },
+  {
+    "id": 50,
+    "zh": "瀏覽並連接 Google Workspace、Build with Google、GitHub 與開發人員外掛程式，透過應用程式內 OAuth 供遠端執行與已配對的 Remote Control 主機使用。"
+  },
+  {
+    "id": 51,
+    "zh": "瀏覽並連接 Google Workspace、Build with Google、GitHub 與合作夥伴外掛程式，透過應用程式內 OAuth 供"
+  },
+  {
+    "id": 52,
+    "zh": "在 Android 與 iOS 上瀏覽並連接外掛程式"
+  },
+  {
+    "id": 53,
+    "zh": "從原生挑選器瀏覽本機存放庫、從 GitHub 複製、開啟或建立主機資料夾、選取分支，或建立隔離的 Git worktree。"
+  },
+  {
+    "id": 54,
+    "zh": "瀏覽、切換並連接外掛程式，供"
+  },
+  {
+    "id": 55,
+    "zh": "內建 QR 掃描器與即時交接連結"
+  },
+  {
+    "id": 56,
+    "zh": "內建輸入框聽寫"
+  },
+  {
+    "id": 57,
+    "zh": "內建語音聽寫與 Live Voice 的比較"
+  },
+  {
+    "id": 58,
+    "zh": "功能會依每個介面的執行目標量身打造。Remote Agents 與 Remote Control 適用於所有個人 Google 帳戶方案，以及符合資格的 Gemini Team 方案與 Google Workspace 隨用隨付帳戶（在 Antigravity Web 與 Android 版 Antigravity Mobile 上，且須由管理員啟用；預設關閉；iOS 與 iPadOS 版 Antigravity Mobile 的 Google Workspace 支援即將推出）。Web 或 Mobile 不支援 Gemini Enterprise。兩者皆支援 /swarm、精選 Marketplace 外掛程式與雲端 Automations（App 與 Web 上的 /automation；需要 Google AI Pro、Google AI Ultra 或符合資格的工作方案），以及 Mobile 透過 Remote Control 選取 Git worktree。本機 MCP 用戶端設定、本機 cron sidecar 與 /teamwork 適用於本機介面。IDE Ext. 下的企業功能適用於 Antigravity IDE 擴充功能（VS Code、Visual Studio、JetBrains、Zed、Xcode 與 Eclipse 為 GA；Android Studio 為 Preview）。"
+  },
+  {
+    "id": 59,
+    "zh": "在 Android、iOS 與 iPadOS 上隨時查看作用中的代理並進行建置。從您的手機、摺疊裝置、iPhone Duo 或 iPad 引導雲端代理與 Remote Control 工作階段。"
+  },
+  {
+    "id": 60,
+    "zh": "查看作用中的代理、引導 Remote Agents 與 Remote Control 工作階段、檢視程式碼差異與產出物，並從 Android、iOS 與 iPadOS 核准動作。"
+  },
+  {
+    "id": 61,
+    "zh": "在 iPhone 上單手查看即時預覽，並在展開的 iPhone Duo 上自動擴展為雙窗格對話與預覽版面配置。"
+  },
+  {
+    "id": 62,
+    "zh": "選擇已連接的 GitHub 存放庫與分支（在個人 Google 帳戶上；如有需要，透過應用程式內 OAuth 授權 GitHub）——或在沒有專案的情況下開始獨立的遠端執行（"
+  },
+  {
+    "id": 63,
+    "zh": "選擇模型、思考程度（支援的模型上有 Low、Medium、High、Extra 或 Max）與權限預設值（"
+  },
+  {
+    "id": 64,
+    "zh": "選擇您要如何執行第一個工作階段："
+  },
+  {
+    "id": 65,
+    "zh": "選擇您要如何從行動裝置運行工作階段（或隨時在兩者之間切換）："
+  },
+  {
+    "id": 66,
+    "zh": "針對公司、產業、國家與市場的附引用財務研究：財報、估值、可比公司、風險、主題與總體經濟，來自授權資料。"
+  },
+  {
+    "id": 67,
+    "zh": "澄清問題"
+  },
+  {
+    "id": 68,
+    "zh": "從 GitHub 複製…"
+  },
+  {
+    "id": 69,
+    "zh": "比較 Antigravity App、Antigravity Mobile、Antigravity Web、Antigravity CLI、IDE 擴充功能與 Python SDK，讓您選對工作地點，並了解切換時哪些內容會延續。"
+  },
+  {
+    "id": 70,
+    "zh": "在以下位置設定雲端沙箱與存放庫"
+  },
+  {
+    "id": 71,
+    "zh": "在以下位置設定雲端沙箱"
+  },
+  {
+    "id": 72,
+    "zh": "設定通知與隱私權"
+  },
+  {
+    "id": 73,
+    "zh": "設定預設值與規則"
+  },
+  {
+    "id": 74,
+    "zh": "確認桌面 Antigravity App（"
+  },
+  {
+    "id": 75,
+    "zh": "確認您已使用以下帳戶登入"
+  },
+  {
+    "id": 76,
+    "zh": "在個人帳戶上，於 Remote Plugins 下透過應用程式內 OAuth 連接 Gmail、Docs、Slides、Calendar、Drive、Sheets、Firebase 與 Gemini API。"
+  },
+  {
+    "id": 77,
+    "zh": "在以下位置連接 Google Workspace、GitHub 與合作夥伴工具"
+  },
+  {
+    "id": 78,
+    "zh": "連接電腦…"
+  },
+  {
+    "id": 79,
+    "zh": "透過加密的 WebRTC，直接從您的行動裝置連線到線上的 Antigravity 桌面、Googlebook，或在您自己工作站上運行的 CLI 主機。"
+  },
+  {
+    "id": 80,
+    "zh": "已連接的機器"
+  },
+  {
+    "id": 81,
+    "zh": "已連接的機器"
+  },
+  {
+    "id": 82,
+    "zh": "已連接 · 直接"
+  },
+  {
+    "id": 83,
+    "zh": "已連接 · 經中繼"
+  },
+  {
+    "id": 84,
+    "zh": "上下文、指令與聽寫"
+  },
+  {
+    "id": 85,
+    "zh": "以以下身分繼續"
+  },
+  {
+    "id": 86,
+    "zh": "當您回到桌面 Antigravity App、CLI 或網路儀表板時，繼續完全相同的對話。"
+  },
+  {
+    "id": 87,
+    "zh": "控制 / 功能"
+  },
+  {
+    "id": 88,
+    "zh": "從 Antigravity Mobile 控制本機主機"
+  },
+  {
+    "id": 89,
+    "zh": "複製 CLI 安裝指令：agy plugin install bigdata-com@antigravity-plugins-partners"
+  },
+  {
+    "id": 90,
+    "zh": "複製：agy plugin install bigdata-com@antigravity-plugins-partners"
+  },
+  {
+    "id": 91,
+    "zh": "核心行動工作流程"
+  },
+  {
+    "id": 92,
+    "zh": "自訂項目與 Fork"
+  },
+  {
+    "id": 93,
+    "zh": "2026年12月21日"
+  },
+  {
+    "id": 94,
+    "zh": "預設 Remote 權限"
+  },
+  {
+    "id": 95,
+    "zh": "拒絕\n並附上指示…"
+  },
+  {
+    "id": 96,
+    "zh": "拒絕並附上指示…"
+  },
+  {
+    "id": 97,
+    "zh": "桌面與 CLI"
+  },
+  {
+    "id": 98,
+    "zh": "開發人員整合與主機範圍"
+  },
+  {
+    "id": 99,
+    "zh": "iPhone 深色與淺色模式下的裝置切換器，以及 Android Pixel 在「所有裝置」、Remote 與已配對的 Remote Control 電腦之間切換"
+  },
+  {
+    "id": 100,
+    "zh": "差異與檔案"
+  },
+  {
+    "id": 101,
+    "zh": "透過 Google Play 發行（"
+  },
+  {
+    "id": 102,
+    "zh": "免費下載 Google Antigravity。安裝由 Gemini 驅動的桌面應用程式、Android 與 iOS 行動應用程式、獨立 IDE、CLI、IDE 擴充功能或 Python SDK。"
+  },
+  {
+    "id": 103,
+    "zh": "下載適用於 macOS、Windows、Linux、Android、iOS 的 Google Antigravity"
+  },
+  {
+    "id": 104,
+    "zh": "下載適用於 macOS、Windows、Linux、Android、iOS &amp; IDE 的 Google Antigravity"
+  },
+  {
+    "id": 105,
+    "zh": "在 App Store 下載"
+  },
+  {
+    "id": 106,
+    "zh": "下載選項"
+  },
+  {
+    "id": 107,
+    "zh": "在新手引導期間，點按"
+  },
+  {
+    "id": 108,
+    "zh": "空專案"
+  },
+  {
+    "id": 109,
+    "zh": "加密的 WebRTC 傳輸與即時主機狀態"
+  },
+  {
+    "id": 110,
+    "zh": "每次代理執行從頭到尾都可檢視，具備安心檢視與核准變更所需的能見度與保障。將 GitHub 存放庫連接到遠端代理，在既有專案中啟動程式設計任務，透過易於掃讀的檢查清單而非原始記錄追蹤進度，並以全螢幕開啟計畫與文件，醒目提示段落並留下行內留言。"
+  },
+  {
+    "id": 111,
+    "zh": "從結果中排除 Antigravity Mobile"
+  },
+  {
+    "id": 112,
+    "zh": "探索 Antigravity Mobile"
+  },
+  {
+    "id": 113,
+    "zh": "探索 Antigravity Mobile 總覽"
+  },
+  {
+    "id": 114,
+    "zh": "在以下位置探索所有手勢、雙窗格摺疊裝置與 iPad 版面配置，以及通知控制項"
+  },
+  {
+    "id": 115,
+    "zh": "從提示詞或運行中的應用程式，在即時畫布上探索設計、以視覺方式迭代，並建置成程式碼。"
+  },
+  {
+    "id": 116,
+    "zh": "探索支援的 Android、iOS 與 iPadOS 裝置、外形規格與行動功能。"
+  },
+  {
+    "id": 117,
+    "zh": "Face ID、Touch ID（iPhone Duo）或密碼主機解鎖、已遮蔽的鎖定畫面提醒，以及應用程式內 QR 掃描器"
+  },
+  {
+    "id": 118,
+    "zh": "功能總覽"
+  },
+  {
+    "id": 119,
+    "zh": "檔案樹、終端機與 Git UI"
+  },
+  {
+    "id": 120,
+    "zh": "將首頁篩選為跨 Remote 與已配對電腦、正在等待指令核准、外掛程式權限或澄清問題的執行。"
+  },
+  {
+    "id": 121,
+    "zh": "將統一儀表板篩選為正在 Needs you 中等待的執行，直接跳入暫停的對話串，並單手核准動作或回答澄清問題。"
+  },
+  {
+    "id": 122,
+    "zh": "Finished runs"
+  },
+  {
+    "id": 123,
+    "zh": "浮動的 Android Bubbles、"
+  },
+  {
+    "id": 124,
+    "zh": "摺疊裝置分割檢視與輸入框輔助工具"
+  },
+  {
+    "id": 125,
+    "zh": "摺疊裝置、iPhone Duo 與 iPad 分割檢視"
+  },
+  {
+    "id": 126,
+    "zh": "追蹤即時工具呼叫、作用中的子代理，以及"
+  },
+  {
+    "id": 127,
+    "zh": "追蹤即時工具呼叫、測試執行、互動式 HTML 與"
+  },
+  {
+    "id": 128,
+    "zh": "追蹤串流更新、開啟互動式 HTML 與"
+  },
+  {
+    "id": 129,
+    "zh": "如需本機外掛程式目錄與自訂 MCP 伺服器的詳細資訊，請使用"
+  },
+  {
+    "id": 130,
+    "zh": "如需完整設定指示與支援的功能，請造訪"
+  },
+  {
+    "id": 131,
+    "zh": "如需以下項目的並排比較"
+  },
+  {
+    "id": 132,
+    "zh": "如需支援的 Google 帳戶（Android 與 iOS/iPadOS 上的個人帳戶；Android 上符合資格且由管理員啟用的 Google Workspace 帳戶，iOS/iPadOS 即將推出；不支援 Gemini Enterprise）、方案限制、主機版本需求與地區可用性，請參閱"
+  },
+  {
+    "id": 133,
+    "zh": "如需支援的帳戶（包括 Google Workspace 資格）、主機版本與地區可用性，請參閱"
+  },
+  {
+    "id": 134,
+    "zh": "從 GitHub 存放庫…"
+  },
+  {
+    "id": 135,
+    "zh": "前沿模型、思考層級與 Orchestrator（透過 Remote Control 的自訂規劃器）"
+  },
+  {
+    "id": 136,
+    "zh": "Gemini Enterprise 與 Antigravity Mobile"
+  },
+  {
+    "id": 137,
+    "zh": "開始使用 Antigravity Mobile"
+  },
+  {
+    "id": 138,
+    "zh": "開始使用 Antigravity Mobile Antigravity Mobile 開始使用"
+  },
+  {
+    "id": 139,
+    "zh": "開始使用 Antigravity Mobile | Google Antigravity 文件"
+  },
+  {
+    "id": 140,
+    "zh": "GitHub 存放庫、生物辨識鎖定的主機、QR 配對、分支與 worktree 挑選器"
+  },
+  {
+    "id": 141,
+    "zh": "GitHub 存放庫與獨立執行"
+  },
+  {
+    "id": 142,
+    "zh": "GitHub 存放庫連接"
+  },
+  {
+    "id": 143,
+    "zh": "Google 帳戶登入（Android 與 iOS）"
+  },
+  {
+    "id": 144,
+    "zh": "Google Antigravity 是管理代理的任務控制台：在本機或遠端建置、觀看即時進度，並在行動裝置上即時引導代理。行動應用程式以平靜的能見度、快速的單手決策與舒適的檢視為設計核心，讓您能離開辦公桌仍保持掌控。"
+  },
+  {
+    "id": 145,
+    "zh": "Google Antigravity 現已推出 Android 與 iOS 原生行動應用程式。"
+  },
+  {
+    "id": 146,
+    "zh": "Google Antigravity 現已在 Android 與 iOS 上推出"
+  },
+  {
+    "id": 147,
+    "zh": "Google Antigravity 已支援"
+  },
+  {
+    "id": 148,
+    "zh": "iPhone 與 Android Pixel 並排的 Google Antigravity 歡迎畫面，準備使用 Google 帳戶登入"
+  },
+  {
+    "id": 149,
+    "zh": "Google Cloud：\nAntigravity 應用程式"
+  },
+  {
+    "id": 150,
+    "zh": "Google Cloud：Antigravity 應用程式"
+  },
+  {
+    "id": 151,
+    "zh": "Google Play 以同一個上架項目同時服務 Android 行動裝置（手機與摺疊裝置）與 Googlebook 桌面（"
+  },
+  {
+    "id": 152,
+    "zh": "Googlebook OS（透過與 Android 相同的 Google Play 應用程式提供；預先安裝於 Googlebook）"
+  },
+  {
+    "id": 153,
+    "zh": "細緻的核准卡片"
+  },
+  {
+    "id": 154,
+    "zh": "分組依據"
+  },
+  {
+    "id": 155,
+    "zh": "依狀態或專案分組；依 Needs you、已封存或裝置篩選"
+  },
+  {
+    "id": 156,
+    "zh": "交還"
+  },
+  {
+    "id": 157,
+    "zh": "交還"
+  },
+  {
+    "id": 158,
+    "zh": "展開的摺疊裝置上感知鉸鏈的雙窗格分割（"
+  },
+  {
+    "id": 159,
+    "zh": "應用程式內 OAuth 與憑證登入"
+  },
+  {
+    "id": 160,
+    "zh": "繼承的專案設定"
+  },
+  {
+    "id": 161,
+    "zh": "行內 PDF 與影片播放、一鍵"
+  },
+  {
+    "id": 162,
+    "zh": "行內 PDF 與影片播放、語音聽寫、"
+  },
+  {
+    "id": 163,
+    "zh": "行內產出物留言與引用"
+  },
+  {
+    "id": 164,
+    "zh": "通知內回覆"
+  },
+  {
+    "id": 165,
+    "zh": "輸入、斜線指令、提及與聽寫"
+  },
+  {
+    "id": 166,
+    "zh": "檢視乾淨、具語法醒目提示的逐行程式碼差異、檔案編輯與測試結果，並核准或拒絕桌面與遠端工作階段的終端機指令。"
+  },
+  {
+    "id": 167,
+    "zh": "在手機、摺疊裝置、iPhone Duo 與 iPad 上檢視差異"
+  },
+  {
+    "id": 168,
+    "zh": "檢視差異、產出物與子代理"
+  },
+  {
+    "id": 169,
+    "zh": "檢視差異、開啟互動式 HTML 與"
+  },
+  {
+    "id": 170,
+    "zh": "檢視每個新增、編輯與刪除的檔案，搭配具語法醒目提示的行差異，並將引用意見直接傳回提示詞。"
+  },
+  {
+    "id": 171,
+    "zh": "檢視即時逐字稿"
+  },
+  {
+    "id": 172,
+    "zh": "檢視具語法醒目提示的統一差異，在以下項目之間切換互動式產出物"
+  },
+  {
+    "id": 173,
+    "zh": "在 Pixel 11 Pro 上檢視具語法醒目提示的 Review Changes SQL 差異並在計畫上留下行內留言，同時在 iPhone 18 Pro 上核准推送前驗證動作"
+  },
+  {
+    "id": 174,
+    "zh": "在 Android 14+、iOS 26 或 iPadOS 26 上安裝 Antigravity Mobile，使用您的 Google 帳戶登入、配對 Remote Control，並設定通知。"
+  },
+  {
+    "id": 175,
+    "zh": "在 Android 手機或摺疊裝置、iPhone、iPhone Duo 或 iPad 上安裝 Antigravity Mobile，查看作用中的代理、開始新的 Cloud 或 Remote Control 執行，並從任何地方核准步驟。"
+  },
+  {
+    "id": 176,
+    "zh": "安裝並使用以下方式登入"
+  },
+  {
+    "id": 177,
+    "zh": "安裝 Antigravity App 或行動應用程式、啟動 Antigravity Web、設定 CLI 與 SDK，並設定 IDE 擴充功能。"
+  },
+  {
+    "id": 178,
+    "zh": "安裝應用程式"
+  },
+  {
+    "id": 179,
+    "zh": "已安裝的外掛程式技能可透過以下方式使用"
+  },
+  {
+    "id": 180,
+    "zh": "即時提醒與快速回覆"
+  },
+  {
+    "id": 181,
+    "zh": "Antigravity Mobile 不必讓您翻找聊天記錄，而是透過儀表板、鎖定畫面提醒與互動式核准卡片呈現待決事項："
+  },
+  {
+    "id": 182,
+    "zh": "直接在執行中與產生的應用程式、圖表與文件互動，在 Preview 與 Code 之間切換，或留下行內意見。"
+  },
+  {
+    "id": 183,
+    "zh": "互動式 HTML 與"
+  },
+  {
+    "id": 184,
+    "zh": "互動式核准卡片"
+  },
+  {
+    "id": 185,
+    "zh": "Android 與 iOS 上的互動式核准"
+  },
+  {
+    "id": 186,
+    "zh": "互動式產出物預覽"
+  },
+  {
+    "id": 187,
+    "zh": "Remote Control 上的互動式接管"
+  },
+  {
+    "id": 188,
+    "zh": "安全中斷"
+  },
+  {
+    "id": 189,
+    "zh": "介紹 Android 與 iOS 上的 Google Antigravity"
+  },
+  {
+    "id": 190,
+    "zh": "介紹 Android 與 iOS 上的 Google Antigravity - 部落格"
+  },
+  {
+    "id": 191,
+    "zh": "介紹 Android 與 iOS 上的 Google Antigravity | Google Antigravity 部落格"
+  },
+  {
+    "id": 192,
+    "zh": "使用以下方式直接從行動輸入框叫用已安裝的外掛程式技能"
+  },
+  {
+    "id": 193,
+    "zh": "叫用已安裝的技能與指令；在桌面或 CLI 上編輯規則、MCP、掛鉤與 Fork"
+  },
+  {
+    "id": 194,
+    "zh": "透過分開的 Needs you 與 Finished runs 推播頻道直接跳回，具備鎖定畫面遮蔽、行內回覆與浮動的 Android Bubbles。"
+  },
+  {
+    "id": 195,
+    "zh": "在 iPadOS 26+ 上同時保持完整的代理逐字稿、子代理活動與 Review Changes 統一差異開啟。"
+  },
+  {
+    "id": 196,
+    "zh": "大螢幕分割檢視"
+  },
+  {
+    "id": 197,
+    "zh": "啟動隔離的雲端執行，搭配已連接的 GitHub 存放庫、即時預覽與既有雲端專案。"
+  },
+  {
+    "id": 198,
+    "zh": "Live Voice 模式"
+  },
+  {
+    "id": 199,
+    "zh": "即時代理儀表板"
+  },
+  {
+    "id": 200,
+    "zh": "即時代理儀表板與推播分類處理"
+  },
+  {
+    "id": 201,
+    "zh": "即時瀏覽器與本機預覽"
+  },
+  {
+    "id": 202,
+    "zh": "即時瀏覽器串流（在 Remote Control 上可接管）與"
+  },
+  {
+    "id": 203,
+    "zh": "即時瀏覽器串流"
+  },
+  {
+    "id": 204,
+    "zh": "即時瀏覽器串流與"
+  },
+  {
+    "id": 205,
+    "zh": "即時瀏覽器串流與 localhost 預覽"
+  },
+  {
+    "id": 206,
+    "zh": "即時瀏覽器接管與 localhost 預覽"
+  },
+  {
+    "id": 207,
+    "zh": "即時儀表板分類處理"
+  },
+  {
+    "id": 208,
+    "zh": "本機外掛程式目錄"
+  },
+  {
+    "id": 209,
+    "zh": "本機預覽缺乏即時重新載入"
+  },
+  {
+    "id": 210,
+    "zh": "鎖定畫面隱私權"
+  },
+  {
+    "id": 211,
+    "zh": "MCP 伺服器設定會在桌面上\n管理"
+  },
+  {
+    "id": 212,
+    "zh": "管理訂閱"
+  },
+  {
+    "id": 213,
+    "zh": "手動安裝本機外掛程式資料夾（"
+  },
+  {
+    "id": 214,
+    "zh": "Material 3 UI，具備系統、淺色與深色主題，以及 Full color、Zenith 與 Graphite 應用程式標誌飾面"
+  },
+  {
+    "id": 215,
+    "zh": "媒體與輸入框"
+  },
+  {
+    "id": 216,
+    "zh": "提及檔案、資料夾、規則與對話（"
+  },
+  {
+    "id": 217,
+    "zh": "提及檔案、資料夾、規則與對話（@）"
+  },
+  {
+    "id": 218,
+    "zh": "每次執行的任務控制台"
+  },
+  {
+    "id": 219,
+    "zh": "行動應用程式"
+  },
+  {
+    "id": 220,
+    "zh": "行動雲端注意事項"
+  },
+  {
+    "id": 221,
+    "zh": "行動控制項與快速動作"
+  },
+  {
+    "id": 222,
+    "zh": "行動作業系統"
+  },
+  {
+    "id": 223,
+    "zh": "行動總覽"
+  },
+  {
+    "id": 224,
+    "zh": "行動設定"
+  },
+  {
+    "id": 225,
+    "zh": "行動設定指南"
+  },
+  {
+    "id": 226,
+    "zh": "行動工作流程"
+  },
+  {
+    "id": 227,
+    "zh": "行動工作流程與 UI"
+  },
+  {
+    "id": 228,
+    "zh": "行動工作流程與 UI - Antigravity Mobile"
+  },
+  {
+    "id": 229,
+    "zh": "行動工作流程與 UI - Antigravity Mobile Antigravity Mobile 開始使用"
+  },
+  {
+    "id": 230,
+    "zh": "行動工作流程與 UI - Antigravity Mobile | Google Antigravity 文件"
+  },
+  {
+    "id": 231,
+    "zh": "模型與思考程度"
+  },
+  {
+    "id": 232,
+    "zh": "模型、思考程度與權限"
+  },
+  {
+    "id": 233,
+    "zh": "在行動裝置上監控並停止子代理"
+  },
+  {
+    "id": 234,
+    "zh": "從 Android 手機（及摺疊的封面顯示器）上精簡的單手工作流程，移至展開的 Android 摺疊裝置上具可拖曳分隔線、感知鉸鏈的雙窗格 Material 3 工作區（"
+  },
+  {
+    "id": 235,
+    "zh": "從 Pixel 11 Pro 等 Android 手機上的單手 Review Changes 分類處理，移至展開的 Pixel 11 Pro Fold 上感知鉸鏈的雙窗格 Material 3 工作區。"
+  },
+  {
+    "id": 236,
+    "zh": "多資料夾本機專案定義與各專案權限覆寫會在桌面上\n設定"
+  },
+  {
+    "id": 237,
+    "zh": "多工處理與快速鍵"
+  },
+  {
+    "id": 238,
+    "zh": "Antigravity Mobile 在 Android（Pixel 11 Pro 與 Pixel 11 Pro Fold）以及 iOS 與 iPadOS（iPhone 18 Pro、展開的 iPhone Duo 與 iPad Pro）上的旁白導覽——涵蓋即時雲端執行、Remote Control 的裝置切換器、Review Changes 差異、互動式預覽、自適應分割檢視與外掛程式。此影片有聲音。"
+  },
+  {
+    "id": 239,
+    "zh": "Google Antigravity 在 Android 上原生運行於 Pixel 11 Pro 與 Pixel 11 Pro Fold，以及在 iOS 與 iPadOS 上運行於 iPhone 18 Pro、iPhone Duo 與 iPad Pro 的旁白導覽"
+  },
+  {
+    "id": 240,
+    "zh": "原生 Android 與 iOS 整合"
+  },
+  {
+    "id": 241,
+    "zh": "原生 Android、iOS 與 iPadOS 應用程式（以及瀏覽器存取），供雲端代理與"
+  },
+  {
+    "id": 242,
+    "zh": "原生 Android、iOS 與 iPadOS 應用程式，可啟動並引導雲端 Remote Agents 與已連接的 Remote Control 機器，具備即時核准、差異與互動式預覽。"
+  },
+  {
+    "id": 243,
+    "zh": "適用於 iPhone、iPhone Duo 與 iPad 的原生 SwiftUI 體驗——具備 Face ID / Touch ID 保護的 Remote Control、私密的 Needs you 與 Finished runs 推播提醒，以及 iPad 與展開的 iPhone Duo 上的自適應雙窗格分割檢視。"
+  },
+  {
+    "id": 244,
+    "zh": "Apple App Store 上的原生 SwiftUI 體驗，包括 iPad 與展開的 iPhone Duo 上的自適應分割檢視版面配置。"
+  },
+  {
+    "id": 245,
+    "zh": "原生行動應用程式（Android、iOS、iPadOS）"
+  },
+  {
+    "id": 246,
+    "zh": "原生存放庫、資料夾、分支與 worktree 挑選器"
+  },
+  {
+    "id": 247,
+    "zh": "原生支援 Android 與 iOS"
+  },
+  {
+    "id": 248,
+    "zh": "需要重新連接"
+  },
+  {
+    "id": 249,
+    "zh": "Needs you 核准佇列"
+  },
+  {
+    "id": 250,
+    "zh": "新增資料夾"
+  },
+  {
+    "id": 251,
+    "zh": "新增執行"
+  },
+  {
+    "id": 252,
+    "zh": "新加入的外掛程式會在新對話中生效。您的 OAuth 憑證會\n加密儲存，並在代理向已授權服務發出請求時安全提供。OAuth Marketplace 外掛程式（包括 GitHub、Gmail、Google\nDocs、Sheets、Slides、Drive 與 Calendar）與第三方 Marketplace 外掛程式\n需要個人 Google 帳戶，在 Gemini Team 或 Google\nWorkspace 隨用隨付帳戶上無法使用；"
+  },
+  {
+    "id": 253,
+    "zh": "無專案"
+  },
+  {
+    "id": 254,
+    "zh": "不支援（僅輸入框聽寫）"
+  },
+  {
+    "id": 255,
+    "zh": "不支援（檢視差異並回覆或引用以要求編輯）"
+  },
+  {
+    "id": 256,
+    "zh": "在 Android 上，從 Pixel 11 Pro 上的單手檢視擴展為開啟的 Pixel 11 Pro Fold 上的並排工作區，讓具語法醒目提示的程式碼差異緊鄰作用中的對話串。"
+  },
+  {
+    "id": 257,
+    "zh": "在兩者上"
+  },
+  {
+    "id": 258,
+    "zh": "在 iOS 與 iPadOS 上，自動從 iPhone 18 Pro 上的單手查看，擴展至展開的 iPhone Duo 與 iPad Pro 上的並排分割檢視。"
+  },
+  {
+    "id": 259,
+    "zh": "在鎖定畫面上，敏感的核准摘要與提示詞詳細資料預設會自動遮蔽，讓私人程式碼與存放庫名稱在您解鎖裝置前保持隱藏。在 Android 上，代理提醒會整齊地彙整為單一通知群組。"
+  },
+  {
+    "id": 260,
+    "zh": "在首頁儀表板上，點按底部輸入框（"
+  },
+  {
+    "id": 261,
+    "zh": "在展開的"
+  },
+  {
+    "id": 262,
+    "zh": "在展開的 Android 摺疊裝置上（"
+  },
+  {
+    "id": 263,
+    "zh": "在您的工作站上，啟用"
+  },
+  {
+    "id": 264,
+    "zh": "在 Antigravity App 中開啟 Bigdata.com"
+  },
+  {
+    "id": 265,
+    "zh": "在 Antigravity 中開啟 Bigdata.com 外掛程式"
+  },
+  {
+    "id": 266,
+    "zh": "開啟資料夾…"
+  },
+  {
+    "id": 267,
+    "zh": "開啟具備 Preview 與 Code 切換的即時互動式產出物預覽，並直接在 Android 與 iOS 上檢視統一的 Review Changes 差異。"
+  },
+  {
+    "id": 268,
+    "zh": "直接開啟依以下方式分組的即時儀表板"
+  },
+  {
+    "id": 269,
+    "zh": "在 iPhone 18 Pro 上開啟統一儀表板並篩選至 Needs you 等待中的任務，同時在 Pixel 11 Pro 上單手核准動作並回答澄清問題"
+  },
+  {
+    "id": 270,
+    "zh": "Orchestrator（Neon）"
+  },
+  {
+    "id": 271,
+    "zh": "配對桌面 App、CLI 與 Googlebook 機器，具備生物辨識保護與即時交接。"
+  },
+  {
+    "id": 272,
+    "zh": "直接透過使用內建的應用程式內 QR 掃描器掃描主機 QR 碼，或開啟"
+  },
+  {
+    "id": 273,
+    "zh": "與您的桌面配對"
+  },
+  {
+    "id": 274,
+    "zh": "已配對的 Remote Control 執行"
+  },
+  {
+    "id": 275,
+    "zh": "已配對的電腦顯示可用"
+  },
+  {
+    "id": 276,
+    "zh": "已配對的電腦顯示已鎖定"
+  }
+]

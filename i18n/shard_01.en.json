@@ -1,0 +1,3846 @@
+[
+ {
+  "id": 961,
+  "en": "3.6-Flash---Square.png"
+ },
+ {
+  "id": 962,
+  "en": "3.7-Flash---Square.jpg"
+ },
+ {
+  "id": 963,
+  "en": "3.8-Flash---Square.png"
+ },
+ {
+  "id": 964,
+  "en": "4 min read"
+ },
+ {
+  "id": 965,
+  "en": "4-Argon---Square.png"
+ },
+ {
+  "id": 966,
+  "en": "4. Provable Hadamard Quantization"
+ },
+ {
+  "id": 967,
+  "en": "5 IDEs"
+ },
+ {
+  "id": 968,
+  "en": "5 min read"
+ },
+ {
+  "id": 969,
+  "en": "5. Erdős Unit Distance Problem"
+ },
+ {
+  "id": 970,
+  "en": "6 min read"
+ },
+ {
+  "id": 971,
+  "en": "6. Prefix-Matrix Factorizations"
+ },
+ {
+  "id": 972,
+  "en": "7. Knuth’s Cycles Conjecture"
+ },
+ {
+  "id": 973,
+  "en": "71% on TCSBench"
+ },
+ {
+  "id": 974,
+  "en": ":\nBackground event triggers."
+ },
+ {
+  "id": 975,
+  "en": ":\nBasic agent setup and single-turn chat."
+ },
+ {
+  "id": 976,
+  "en": ":\nBuild multi-agent systems using dynamic self-cloning or static subagents."
+ },
+ {
+  "id": 977,
+  "en": ":\nConnect external Model Context Protocol (MCP) servers to your agents."
+ },
+ {
+  "id": 978,
+  "en": ":\nCustom Python function tools."
+ },
+ {
+  "id": 979,
+  "en": ":\nCustomize agent identity using templated or custom system instructions."
+ },
+ {
+  "id": 980,
+  "en": ":\nDeclarative tool access policies."
+ },
+ {
+  "id": 981,
+  "en": ":\nDiscover, install, and package reusable agent extensions."
+ },
+ {
+  "id": 982,
+  "en": ":\nEnforce explicit tool execution policies and interactive approval flows."
+ },
+ {
+  "id": 983,
+  "en": ":\nFilesystem SKILL.md integration."
+ },
+ {
+  "id": 984,
+  "en": ":\nFill out this interest form to learn more about how to get your plugin listed\nin the Antigravity Marketplace."
+ },
+ {
+  "id": 985,
+  "en": ":\nGetting-started script for"
+ },
+ {
+  "id": 986,
+  "en": ":\nHandle multimodal input, stream model thoughts, and validate output."
+ },
+ {
+  "id": 987,
+  "en": ":\nHybrid workflow that pairs a cloud Gemini planner with local Gemma 4 26B\nagents for on-device code auditing and patching."
+ },
+ {
+  "id": 988,
+  "en": ":\nImage and PDF attachment handling."
+ },
+ {
+  "id": 989,
+  "en": ":\nInteractive user approval."
+ },
+ {
+  "id": 990,
+  "en": ":\nLifecycle and error handling hooks."
+ },
+ {
+  "id": 991,
+  "en": ":\nManage background event triggers, session persistence, and custom hooks."
+ },
+ {
+  "id": 992,
+  "en": ":\nModel Context Protocol tools."
+ },
+ {
+  "id": 993,
+  "en": ":\nMulti-agent delegation and isolation."
+ },
+ {
+  "id": 994,
+  "en": ":\nOn-device execution with LiteRT and OpenAI-compatible local servers."
+ },
+ {
+  "id": 995,
+  "en": ":\nPydantic schema validation."
+ },
+ {
+  "id": 996,
+  "en": ":\nRegister custom Python functions, use built-in tools, and load skills."
+ },
+ {
+  "id": 997,
+  "en": ":\nRun agents on-device with LiteRT or local OpenAI-compatible servers."
+ },
+ {
+  "id": 998,
+  "en": ":\nSaving and restoring session state."
+ },
+ {
+  "id": 999,
+  "en": ":\nTemplated and custom system instructions."
+ },
+ {
+  "id": 1000,
+  "en": ":\nToken streaming and reasoning thoughts."
+ },
+ {
+  "id": 1001,
+  "en": ":\nWeb search and URL context."
+ },
+ {
+  "id": 1002,
+  "en": ":\ncustomize how model and effort indicators appear in your status bar."
+ },
+ {
+  "id": 1003,
+  "en": ": A"
+ },
+ {
+  "id": 1004,
+  "en": ": A Google Account with any Antigravity plan (including the free tier) or"
+ },
+ {
+  "id": 1005,
+  "en": ": A Google Account with any Antigravity plan (including the free tier) or an enterprise account enabled for"
+ },
+ {
+  "id": 1006,
+  "en": ": A JSON map associating absolute workspace directory paths with their most recently active conversation ID:"
+ },
+ {
+  "id": 1007,
+  "en": ": A breakdown of credits consumed in the current billing cycle."
+ },
+ {
+  "id": 1008,
+  "en": ": A breakdown of your usage limits and remaining requests/tokens for each supported model (such as Gemini 3.5 Flash and Gemini 3.1 Pro)."
+ },
+ {
+  "id": 1009,
+  "en": ": A dedicated manager spawned to run the project.\nIt breaks the approved brief into structured milestones, coordinates parallel\nwork tracks, delegates every unit of work, and hands off to a fresh\nsuccessor between milestones to prevent context degradation."
+ },
+ {
+  "id": 1010,
+  "en": ": A direct clone of the calling agent, sharing identical system instructions and toolsets."
+ },
+ {
+  "id": 1011,
+  "en": ": A dispatch-only manager (that is, it never writes code or executes builds itself). It focuses on decomposing requirements into milestones, kicking off other specialized subagents, and synthesizing reports."
+ },
+ {
+  "id": 1012,
+  "en": ": A folder that doesn’t have Git configured."
+ },
+ {
+  "id": 1013,
+  "en": ": A folder that is a Git repository checkout."
+ },
+ {
+  "id": 1014,
+  "en": ": A full-screen code audit interface supporting inline commenting, syntax highlighting, and diagram scaling."
+ },
+ {
+  "id": 1015,
+  "en": ": A general-purpose assistant doesn’t know your specific project’s testing conventions or dependency management rules unless you explain them every single time."
+ },
+ {
+  "id": 1016,
+  "en": ": A green circle ("
+ },
+ {
+  "id": 1017,
+  "en": ": A green dot ("
+ },
+ {
+  "id": 1018,
+  "en": ": A high-level checklist menu containing review status markers, quick preview toggles, and collapsible folders."
+ },
+ {
+  "id": 1019,
+  "en": ": A maximum nesting depth of"
+ },
+ {
+  "id": 1020,
+  "en": ": A real-time summary of the tool or reasoning step currently being executed."
+ },
+ {
+  "id": 1021,
+  "en": ": A valid Google Account with any Antigravity plan (including the free tier) or a"
+ },
+ {
+  "id": 1022,
+  "en": ": Access live model reasoning alongside output. Iterate with"
+ },
+ {
+  "id": 1023,
+  "en": ": Access quick reference sheets\nlisting all configuration options, commands, and default key maps."
+ },
+ {
+  "id": 1024,
+  "en": ": Access standard parameter lists and slash command mappings."
+ },
+ {
+  "id": 1025,
+  "en": ": Access the"
+ },
+ {
+  "id": 1026,
+  "en": ": Access the feedback form to send reports directly to the team."
+ },
+ {
+  "id": 1027,
+  "en": ": Access thinking traces alongside output to observe the model’s live reasoning process."
+ },
+ {
+  "id": 1028,
+  "en": ": Access to files outside the workspace is disabled.\nThe agent can only view and edit files within the designated workspace."
+ },
+ {
+  "id": 1029,
+  "en": ": Account or organization policy has not enabled the Remote Control feature flag. Contact your workspace administrator or verify that your account plan supports Remote Control."
+ },
+ {
+  "id": 1030,
+  "en": ": Across all supported action types (such as"
+ },
+ {
+  "id": 1031,
+  "en": ": Actions for"
+ },
+ {
+  "id": 1032,
+  "en": ": Actions to buy more credits or upgrade your plan (which open the relevant web portals)."
+ },
+ {
+  "id": 1033,
+  "en": ": Actively executing tools or generating reasoning steps."
+ },
+ {
+  "id": 1034,
+  "en": ": Actively stress-tests the code by building adversarial test\nsuites, edge cases, failure-path probes, and worst-case inputs that stress\nruntime and memory."
+ },
+ {
+  "id": 1035,
+  "en": ": Adaptive mode. Uses Alt-screen on advanced local terminals and\ndegrades to inline mode over SSH."
+ },
+ {
+  "id": 1036,
+  "en": ": Add"
+ },
+ {
+  "id": 1037,
+  "en": ": Add all related folders into a single project so the agent has full context across your codebases."
+ },
+ {
+  "id": 1038,
+  "en": ": Added"
+ },
+ {
+  "id": 1039,
+  "en": ": Added a session startup warning when"
+ },
+ {
+  "id": 1040,
+  "en": ": Added an"
+ },
+ {
+  "id": 1041,
+  "en": ": Added configuration support to set custom timeouts (in seconds) for individual MCP servers ("
+ },
+ {
+  "id": 1042,
+  "en": ": Added extra execution buffer to local connections during agent shutdown, ensuring safe persistent state storage actions."
+ },
+ {
+  "id": 1043,
+  "en": ": Added getting-started guide and references demonstrating OS-level command sandboxing using"
+ },
+ {
+  "id": 1044,
+  "en": ": Added getting-started guides and end-to-end examples demonstrating on-device execution with"
+ },
+ {
+  "id": 1045,
+  "en": ": Added guides and tutorials for running agents locally with Gemma models using LiteRT and OpenAI-compatible endpoints."
+ },
+ {
+  "id": 1046,
+  "en": ": Added input validation to prevent SDK unresponsiveness on empty or whitespace-only prompts."
+ },
+ {
+  "id": 1047,
+  "en": ": Added native support for Express Mode authentication using"
+ },
+ {
+  "id": 1048,
+  "en": ": Added per-connection environment dictionary resolution for"
+ },
+ {
+  "id": 1049,
+  "en": ": Added programmatic stream cancellation using"
+ },
+ {
+  "id": 1050,
+  "en": ": Added schema normalization support for OpenAPI and JSON Schema Draft 7 / 2020-12 keywords (such as"
+ },
+ {
+  "id": 1051,
+  "en": ": Added support for"
+ },
+ {
+  "id": 1052,
+  "en": ": Added support for assigning dedicated model configurations to individual subagents via"
+ },
+ {
+  "id": 1053,
+  "en": ": Added support for configuring and passing custom environment variables to launched stdio servers using the new"
+ },
+ {
+  "id": 1054,
+  "en": ": Added the"
+ },
+ {
+  "id": 1055,
+  "en": ": Adds"
+ },
+ {
+  "id": 1056,
+  "en": ": Adds a standardized, benchmark-ready preset that configures autonomous permissions, benchmark retry behavior, daemon execution in commands, and strips image generation and subagents to focus on core coding evaluations."
+ },
+ {
+  "id": 1057,
+  "en": ": Adds base"
+ },
+ {
+  "id": 1058,
+  "en": ": Adds capability to specify custom system instructions and allowlisted tool configurations for spawned subagents in multi-agent workflows."
+ },
+ {
+  "id": 1059,
+  "en": ": Adjusts the speed of the progress\nindicator animation ("
+ },
+ {
+  "id": 1060,
+  "en": ": Agents can communicate with parent agents, subagents, or peer agents whose ID is known."
+ },
+ {
+  "id": 1061,
+  "en": ": Agents can read each other’s conversation transcripts to audit multi-step workflows."
+ },
+ {
+  "id": 1062,
+  "en": ": Agents now support the"
+ },
+ {
+  "id": 1063,
+  "en": ": Agrees on an objective check for each\nrequirement—a test suite, reference benchmark or metric script, or an\nindependent agent judging against an explicit rubric."
+ },
+ {
+  "id": 1064,
+  "en": ": All active global and"
+ },
+ {
+  "id": 1065,
+  "en": ": All agent interactions operate under the enterprise-grade Google Cloud Terms of Service."
+ },
+ {
+  "id": 1066,
+  "en": ": All commands run without prompting with no isolation or restrictions, and the agent has full read and write access to your filesystem."
+ },
+ {
+  "id": 1067,
+  "en": ": All operations run inside dedicated\nworkspace folders (defaulting to"
+ },
+ {
+  "id": 1068,
+  "en": ": All other unconfigured actions ("
+ },
+ {
+  "id": 1069,
+  "en": ": Allowing"
+ },
+ {
+  "id": 1070,
+  "en": ": Allows developers to assign specific model targets to subagents independently of the root agent configuration."
+ },
+ {
+  "id": 1071,
+  "en": ": Allows the tool call to proceed, delegating to the next hook or default policy."
+ },
+ {
+  "id": 1072,
+  "en": ": Always prompts for all non-read operations, providing complete line-by-line transparency."
+ },
+ {
+  "id": 1073,
+  "en": ": Always prompts you for approval, ignoring cached permissions."
+ },
+ {
+  "id": 1074,
+  "en": ": Always use AI credits when the baseline quota is exhausted (automatically switches back to using the baseline quota once it refreshes)."
+ },
+ {
+  "id": 1075,
+  "en": ": An idle agent automatically re-awakens to the"
+ },
+ {
+  "id": 1076,
+  "en": ": An independent investigator that verifies the authenticity and robustness of the generated solutions."
+ },
+ {
+  "id": 1077,
+  "en": ": An old script-installed daemon may still be registered and competing with this one for the connection. Run"
+ },
+ {
+  "id": 1078,
+  "en": ": Analyzes requirements and previous logs to write formal strategies for the Orchestrator to act on, but never writes code itself."
+ },
+ {
+  "id": 1079,
+  "en": ": Antigravity\ninjects only the rule’s path and"
+ },
+ {
+  "id": 1080,
+  "en": ": Antigravity automatically activates rules packaged inside\ninstalled plugins under"
+ },
+ {
+  "id": 1081,
+  "en": ": Antigravity defaults to"
+ },
+ {
+  "id": 1082,
+  "en": ": Antigravity injects the full\ncontent into the system prompt on every turn. Prefer placing"
+ },
+ {
+  "id": 1083,
+  "en": ": Antigravity never loads these\nrules automatically. The agent injects the rule only when you explicitly"
+ },
+ {
+  "id": 1084,
+  "en": ": Antigravity resolves relative paths from the\ndirectory containing the rule file. Paths starting with"
+ },
+ {
+  "id": 1085,
+  "en": ": Antigravity runs locally on your machine, which means you have full control over your filesystem, versions, and terminal."
+ },
+ {
+  "id": 1086,
+  "en": ": Antigravity scans only immediate"
+ },
+ {
+  "id": 1087,
+  "en": ": Antigravity truncates any single\nrule file that exceeds 24,000 bytes (after expanding"
+ },
+ {
+  "id": 1088,
+  "en": ": Any IntelliJ-based IDE version 2026.2.1 or later on macOS, Linux, or Windows."
+ },
+ {
+  "id": 1089,
+  "en": ": Any domain granted under"
+ },
+ {
+  "id": 1090,
+  "en": ": Any temporary Git worktrees generated for the subagent are automatically cleaned up."
+ },
+ {
+  "id": 1091,
+  "en": ": Approve the system permission dialog, or grant access under"
+ },
+ {
+  "id": 1092,
+  "en": ": As you speak, your words are transcribed in real time directly into the input field."
+ },
+ {
+  "id": 1093,
+  "en": ": Ask multiple-choice questions."
+ },
+ {
+  "id": 1094,
+  "en": ": Ask quick background\nquestions without adding to your conversation history."
+ },
+ {
+  "id": 1095,
+  "en": ": Ask the agent to break down tasks into smaller steps or\nremove optional work items before proceeding."
+ },
+ {
+  "id": 1096,
+  "en": ": Ask the agent to explain how the target codebase resolves a particular problem or where an interface is defined before writing any changes."
+ },
+ {
+  "id": 1097,
+  "en": ": Attach permission grants to projects to control what the agents are allowed to access. Permissions manually granted during a conversation can persist, allowing the agent to learn trusted actions and enabling a more seamless experience over time."
+ },
+ {
+  "id": 1098,
+  "en": ": Audio is streamed uncompressed across the SSH tunnel; high latency or bandwidth saturation on the SSH connection can result in dropped audio packets."
+ },
+ {
+  "id": 1099,
+  "en": ": Author and execute multi-step agent workflows with typed workflow primitives ("
+ },
+ {
+  "id": 1100,
+  "en": ": Auto-generated timestamped logs from stdout and stderr."
+ },
+ {
+  "id": 1101,
+  "en": ": Automate routine\nmaintenance with cron expressions."
+ },
+ {
+  "id": 1102,
+  "en": ": Automatically activates when the agent\ninteracts with files matching any comma-separated pattern in"
+ },
+ {
+  "id": 1103,
+  "en": ": Automatically approves the tool call when the default policy would otherwise prompt, while honoring explicit user-configured rules."
+ },
+ {
+  "id": 1104,
+  "en": ": Automatically coerces stringified numbers, booleans, and nested models returned by LLMs into strict Python types declared in tool signatures."
+ },
+ {
+  "id": 1105,
+  "en": ": Automatically enables the"
+ },
+ {
+  "id": 1106,
+  "en": ": Automatically flattens nested policy lists during interactive REPL upgrades so nested command authorization rules correctly upgrade to prompt the user."
+ },
+ {
+  "id": 1107,
+  "en": ": Automatically runs terminal commands if they are\nsandboxed; otherwise prompts for review."
+ },
+ {
+  "id": 1108,
+  "en": ": Available across all projects on your workstation."
+ },
+ {
+  "id": 1109,
+  "en": ": Available on"
+ },
+ {
+  "id": 1110,
+  "en": ": Background step tracing, trigger execution logs, and richer telemetry for debugging and optimizing agent behavior at scale."
+ },
+ {
+  "id": 1111,
+  "en": ": Because each interactive CLI process generates its own session instance ID and session hostname, you can run"
+ },
+ {
+  "id": 1112,
+  "en": ": Because the model has context from your conversation, you can use project-specific terminology and expect accurate results."
+ },
+ {
+  "id": 1113,
+  "en": ": Before starting to implement, ask questions back to align on the specific details of the plan."
+ },
+ {
+  "id": 1114,
+  "en": ": Breaking large tasks into\nmodular milestones where agents coordinate through clean artifact handoffs\ninstead of overloading a single conversation context."
+ },
+ {
+  "id": 1115,
+  "en": ": Browse and install available plugins from the catalog:"
+ },
+ {
+  "id": 1116,
+  "en": ": Browse every available\nslash command."
+ },
+ {
+  "id": 1117,
+  "en": ": Building complex systems—such as\ncycle-accurate CPU simulators, distributed consensus engines, or kernel\nsubsystems—that require continuous testing against hardware oracles."
+ },
+ {
+  "id": 1118,
+  "en": ": By default, agents request your explicit permission before running terminal commands outside the isolated"
+ },
+ {
+  "id": 1119,
+  "en": ": By default, your agent can only read and write within the provided folders of a project. If you broaden your permission settings (for example, the “Turbo” preset on macOS and Linux, or the “Full machine” or “Unrestricted” security presets on Windows), the agent has read and write access over your full machine."
+ },
+ {
+  "id": 1120,
+  "en": ": Bypasses shell profile"
+ },
+ {
+  "id": 1121,
+  "en": ": Bypasses shell profile alias purging (prevents the script from purging or updating legacy"
+ },
+ {
+  "id": 1122,
+  "en": ": Cancel and keep editing."
+ },
+ {
+  "id": 1123,
+  "en": ": Captures your initial prompt, goals, constraints, and\ntestable acceptance criteria."
+ },
+ {
+  "id": 1124,
+  "en": ": Central standalone application for managing, monitoring, and orchestrating agents"
+ },
+ {
+  "id": 1125,
+  "en": ": Centralized default tool boundaries that apply to all\nconversations."
+ },
+ {
+  "id": 1126,
+  "en": ": Certain settings can be overridden at launch using CLI flags (such as"
+ },
+ {
+  "id": 1127,
+  "en": ": Check out our"
+ },
+ {
+  "id": 1128,
+  "en": ": Check the country listed on the"
+ },
+ {
+  "id": 1129,
+  "en": ": Choose"
+ },
+ {
+  "id": 1130,
+  "en": ": Choose and configure default reasoning models."
+ },
+ {
+  "id": 1131,
+  "en": ": Choose between the default agent and custom workflow-specific agents, or discover where to define new agents locally and globally."
+ },
+ {
+  "id": 1132,
+  "en": ": Clarifies what you want built, its purpose (demo,\nproduction, eval, exploration), and the audience."
+ },
+ {
+  "id": 1133,
+  "en": ": Cleaned up redundant base overrides in LocalAgentConfig and corrected Pydantic validation failures arising from None initialization variables."
+ },
+ {
+  "id": 1134,
+  "en": ": Cleared a misleading reference to API keys in"
+ },
+ {
+  "id": 1135,
+  "en": ": Click"
+ },
+ {
+  "id": 1136,
+  "en": ": Click the Antigravity icon in your editor’s activity bar or tool window (or select"
+ },
+ {
+  "id": 1137,
+  "en": ": Click the gear icon located next to a specific project."
+ },
+ {
+  "id": 1138,
+  "en": ": Click the microphone button next to the text input box to start recording, and click it again to stop."
+ },
+ {
+  "id": 1139,
+  "en": ": Click the refresh button."
+ },
+ {
+  "id": 1140,
+  "en": ": Click the toggle switch next to the MCP server in the list."
+ },
+ {
+  "id": 1141,
+  "en": ": Click the trash can icon next to the MCP server in the list."
+ },
+ {
+  "id": 1142,
+  "en": ": Clone and stage a plugin directly from a\nGitHub repository URL:"
+ },
+ {
+  "id": 1143,
+  "en": ": Clone and stage a plugin directly from a GitHub repository URL:"
+ },
+ {
+  "id": 1144,
+  "en": ": Collaborative multi-agent teams for\nrepository-scale migrations."
+ },
+ {
+  "id": 1145,
+  "en": ": Combine timers with\nlong-running autonomous goals."
+ },
+ {
+  "id": 1146,
+  "en": ": Command execution policies and file access controls."
+ },
+ {
+  "id": 1147,
+  "en": ": Command execution settings are now consolidated under"
+ },
+ {
+  "id": 1148,
+  "en": ": Commands can only write to your designated workspace\ndirectory and essential system locations. This prevents the agent from\naccidentally deleting or modifying files outside your project."
+ },
+ {
+  "id": 1149,
+  "en": ": Commands matching an"
+ },
+ {
+  "id": 1150,
+  "en": ": Commands run without prompting inside the"
+ },
+ {
+  "id": 1151,
+  "en": ": Communicate with other agents."
+ },
+ {
+  "id": 1152,
+  "en": ": Completed its assigned background task."
+ },
+ {
+  "id": 1153,
+  "en": ": Conduct structured planning,\nrequirement discovery, and interactive interviews."
+ },
+ {
+  "id": 1154,
+  "en": ": Configure agents to utilize Gemini Prioritized Inference service tiers for high-priority model execution with automated graceful fallback."
+ },
+ {
+  "id": 1155,
+  "en": ": Configure allow, deny, and ask rules."
+ },
+ {
+  "id": 1156,
+  "en": ": Configure byte thresholds for Model Context Protocol (MCP) tool responses via"
+ },
+ {
+  "id": 1157,
+  "en": ": Configure dynamic terminal window titles."
+ },
+ {
+  "id": 1158,
+  "en": ": Configure dynamic window titles."
+ },
+ {
+  "id": 1159,
+  "en": ": Configure fine-grained allowed and denied action policies."
+ },
+ {
+  "id": 1160,
+  "en": ": Configure fine-grained tool approval rules and wildcard matching."
+ },
+ {
+  "id": 1161,
+  "en": ": Configure how the agent interacts with web surfaces."
+ },
+ {
+  "id": 1162,
+  "en": ": Configure per-step output generation limits via"
+ },
+ {
+  "id": 1163,
+  "en": ": Configure permission presets and tool access rules."
+ },
+ {
+  "id": 1164,
+  "en": ": Configure permissions at the project level. As\nyou interact with an agent, you accumulate permission requests that can be\nautomatically added to project permissions."
+ },
+ {
+  "id": 1165,
+  "en": ": Configure project-specific agent behaviors:"
+ },
+ {
+  "id": 1166,
+  "en": ": Configure rendering buffers and override JSON preferences."
+ },
+ {
+  "id": 1167,
+  "en": ": Configure rendering modes and customize keyboard shortcuts."
+ },
+ {
+  "id": 1168,
+  "en": ": Configure review behavior and\nauto-proceed settings."
+ },
+ {
+  "id": 1169,
+  "en": ": Configure security guardrails and approval rules for background subagents."
+ },
+ {
+  "id": 1170,
+  "en": ": Configure security parameters and containment lists."
+ },
+ {
+  "id": 1171,
+  "en": ": Configure the native OS container for running commands."
+ },
+ {
+  "id": 1172,
+  "en": ": Configure the rest of your preferences and remap keys."
+ },
+ {
+  "id": 1173,
+  "en": ": Configure whether the agent pauses for plan\napproval using your project’s"
+ },
+ {
+  "id": 1174,
+  "en": ": Configure your default models and credit usage preferences."
+ },
+ {
+  "id": 1175,
+  "en": ": Configured in"
+ },
+ {
+  "id": 1176,
+  "en": ": Configured in your active project under"
+ },
+ {
+  "id": 1177,
+  "en": ": Confirm that you trust the repository directory before the agent begins file indexing."
+ },
+ {
+  "id": 1178,
+  "en": ": Conflicting rules are strictly evaluated in priority order:"
+ },
+ {
+  "id": 1179,
+  "en": ": Connect any"
+ },
+ {
+  "id": 1180,
+  "en": ": Connect directly using a Google Cloud project with an invoiced Cloud Billing account and the"
+ },
+ {
+  "id": 1181,
+  "en": ": Connect with your"
+ },
+ {
+  "id": 1182,
+  "en": ": Connects\nto an external local server with an OpenAI-compatible API, such as"
+ },
+ {
+  "id": 1183,
+  "en": ": Consolidated the base hooks implementation by exporting"
+ },
+ {
+  "id": 1184,
+  "en": ": Construct candidate code solutions, apply\nrefactoring, and generate unit tests."
+ },
+ {
+  "id": 1185,
+  "en": ": Control reasoning depth per request —"
+ },
+ {
+  "id": 1186,
+  "en": ": Control the agent's behavior with"
+ },
+ {
+  "id": 1187,
+  "en": ": Control what the status line reports alongside the Vim mode badge."
+ },
+ {
+  "id": 1188,
+  "en": ": Control which browser tools run\nautomatically and which ask first."
+ },
+ {
+  "id": 1189,
+  "en": ": Controls detail level."
+ },
+ {
+  "id": 1190,
+  "en": ": Controls how the TUI utilizes your\nterminal buffer:"
+ },
+ {
+  "id": 1191,
+  "en": ": Controls the authorization flow for\ntools (such as running terminal commands):"
+ },
+ {
+  "id": 1192,
+  "en": ": Controls the responsiveness of suggestions:"
+ },
+ {
+  "id": 1193,
+  "en": ": Controls when the agent prompts\nyou to review generated artifacts (such as code files) before writing them to\ndisk:"
+ },
+ {
+  "id": 1194,
+  "en": ": Controls whether the\nagent can read or write files outside your active project directories. Set to"
+ },
+ {
+  "id": 1195,
+  "en": ": Conventions, style guidelines, and checklists to follow."
+ },
+ {
+  "id": 1196,
+  "en": ": Corrected premature agent shutdown situations by properly checking and clearing idling flags once a TrajectoryStateUpdate signals transition to running."
+ },
+ {
+  "id": 1197,
+  "en": ": Craft your commit message and commit your changes directly from\nthe sidebar without switching contexts."
+ },
+ {
+  "id": 1198,
+  "en": ": Create a custom subagent."
+ },
+ {
+  "id": 1199,
+  "en": ": Create a project with a folder and then configure its settings."
+ },
+ {
+  "id": 1200,
+  "en": ": Create local commits with the option to automatically generate commit messages."
+ },
+ {
+  "id": 1201,
+  "en": ": Create new files."
+ },
+ {
+  "id": 1202,
+  "en": ": Create or edit images."
+ },
+ {
+  "id": 1203,
+  "en": ": Create your own custom skills and\nimport legacy plugins."
+ },
+ {
+  "id": 1204,
+  "en": ": Create your own custom skills and slash commands."
+ },
+ {
+  "id": 1205,
+  "en": ": Create your own custom skills slash commands."
+ },
+ {
+  "id": 1206,
+  "en": ": Create your own custom skills."
+ },
+ {
+  "id": 1207,
+  "en": ": Create your own custom slash commands."
+ },
+ {
+  "id": 1208,
+  "en": ": Created a new top-level policy package to clean up hook and workspace path validation dependencies."
+ },
+ {
+  "id": 1209,
+  "en": ": Creates a new Git worktree for the conversation. Best for complex tasks, keeping your active working folder untouched and preventing parallel subagents from conflicting."
+ },
+ {
+  "id": 1210,
+  "en": ": Creates a new conversation. Sidecars\ncreating conversations must have a"
+ },
+ {
+  "id": 1211,
+  "en": ": Crucial navigation shortcuts such as"
+ },
+ {
+  "id": 1212,
+  "en": ": Custom Python tools now produce standard OpenAPI / JSON Schema compliant parameter definitions with lowercase types and camelCase combiners, eliminating schema errors when connecting to local OpenAI-compatible engines such as Ollama, LM Studio, or vLLM."
+ },
+ {
+  "id": 1213,
+  "en": ": Custom tools can now be registered directly on subagents without requiring registration on the root agent, strictly isolating them to the subagent's context and reducing root context tokens."
+ },
+ {
+  "id": 1214,
+  "en": ": Customize configuration overrides and interactive preferences."
+ },
+ {
+  "id": 1215,
+  "en": ": Customize dynamic TUI status bars."
+ },
+ {
+  "id": 1216,
+  "en": ": Customize key maps, buffering, and JSON rules."
+ },
+ {
+  "id": 1217,
+  "en": ": Customize keyboard hotkeys and buffers."
+ },
+ {
+  "id": 1218,
+  "en": ": Customize keyboard hotkeys and visual buffers."
+ },
+ {
+  "id": 1219,
+  "en": ": Customize keyboard hotkeys, themes, and screen buffers."
+ },
+ {
+  "id": 1220,
+  "en": ": Customize visual themes and panel layouts."
+ },
+ {
+  "id": 1221,
+  "en": ": Customize your TUI status line."
+ },
+ {
+  "id": 1222,
+  "en": ": Customize your TUI theme, alt-screen preferences, and keybindings."
+ },
+ {
+  "id": 1223,
+  "en": ": Declarations connecting Antigravity to external tool\nservers."
+ },
+ {
+  "id": 1224,
+  "en": ": Decorate hook handlers ("
+ },
+ {
+  "id": 1225,
+  "en": ": Decoupled tool calls and safety policy engines from legacy"
+ },
+ {
+  "id": 1226,
+  "en": ": Default visual parameters and rendering buffers map automatically to your new settings profile."
+ },
+ {
+  "id": 1227,
+  "en": ": Define a response schema (as a JSON schema, dict, or Pydantic model) and the agent returns validated, typed data using"
+ },
+ {
+  "id": 1228,
+  "en": ": Define and register in-memory skills directly on agent configurations using"
+ },
+ {
+  "id": 1229,
+  "en": ": Define persistent scheduled\njobs with the"
+ },
+ {
+  "id": 1230,
+  "en": ": Define the list of local folders associated with the project.\nAntigravity automatically detects Git configurations for these folders to\nhandle conversation targets:"
+ },
+ {
+  "id": 1231,
+  "en": ": Defines clear, testable criteria for considering the\nproject complete."
+ },
+ {
+  "id": 1232,
+  "en": ": Delegate web tasks\nand UI verification to the browser subagent."
+ },
+ {
+  "id": 1233,
+  "en": ": Delegate work to specialized agents."
+ },
+ {
+  "id": 1234,
+  "en": ": Denies dangerous or malicious URLs."
+ },
+ {
+  "id": 1235,
+  "en": ": Denies execution unless the resource was previously approved in a prior grant."
+ },
+ {
+  "id": 1236,
+  "en": ": Denying"
+ },
+ {
+  "id": 1237,
+  "en": ": Deploy SDK agents to Google Cloud — persistent, scalable, accessible through the Interactions API. Build locally, deploy remotely."
+ },
+ {
+  "id": 1238,
+  "en": ": Deprecated"
+ },
+ {
+  "id": 1239,
+  "en": ": Derived from both global and project-specific\ncustomizations. You can view all skills originating from each folder added to\nthe project."
+ },
+ {
+  "id": 1240,
+  "en": ": Developers can now configure an"
+ },
+ {
+  "id": 1241,
+  "en": ": Developers can now connect to Vertex AI using Express mode by providing an API key directly on"
+ },
+ {
+  "id": 1242,
+  "en": ": Developers can now pass custom environment variables directly to isolated agent instances using"
+ },
+ {
+  "id": 1243,
+  "en": ": Developers can now safely read and mutate shared context variables across multi-threaded tools ("
+ },
+ {
+  "id": 1244,
+  "en": ": Developers using local Gemma ("
+ },
+ {
+  "id": 1245,
+  "en": ": Discover how to bundle custom agents, skills, and MCP configurations into shareable plugins."
+ },
+ {
+  "id": 1246,
+  "en": ": Dive deep into the three-tier\nmulti-agent reasoning hierarchy."
+ },
+ {
+  "id": 1247,
+  "en": ": Does"
+ },
+ {
+  "id": 1248,
+  "en": ": Draft a reviewable implementation plan\nbefore running a long goal."
+ },
+ {
+  "id": 1249,
+  "en": ": Drafts several requirement blocks covering only what you\nactually care about."
+ },
+ {
+  "id": 1250,
+  "en": ": Dynamic output truncation and removal of WebSocket frame limits to resolve connection termination on large tool responses."
+ },
+ {
+  "id": 1251,
+  "en": ": Dynamically scales LiteRT engine warm-up timeouts based on context size and synchronizes warm-up cleanup."
+ },
+ {
+  "id": 1252,
+  "en": ": Each interactive CLI session uses a distinct session hostname so you can control multiple terminal windows simultaneously."
+ },
+ {
+  "id": 1253,
+  "en": ": Each subagent has its own working directory\nand writes its helper scripts, notes, and logs there rather than in the\nproject root."
+ },
+ {
+  "id": 1254,
+  "en": ": Each subagent row displays a live lifecycle state:"
+ },
+ {
+  "id": 1255,
+  "en": ": Edit a single contiguous block of text in a file."
+ },
+ {
+  "id": 1256,
+  "en": ": Enable clipboard access in your terminal settings:"
+ },
+ {
+  "id": 1257,
+  "en": ": Enable full audit logging with one toggle to capture prompts, agent tool executions, and generated artifacts. All agent activity remains strictly inside your enterprise boundary under Google Cloud Terms of Service—your code is never used to train base models."
+ },
+ {
+  "id": 1258,
+  "en": ": Enable microphone access under"
+ },
+ {
+  "id": 1259,
+  "en": ": Enable native addition ("
+ },
+ {
+  "id": 1260,
+  "en": ": Enable the Gemini Enterprise API ("
+ },
+ {
+  "id": 1261,
+  "en": ": Enabled custom tools to return media assets ("
+ },
+ {
+  "id": 1262,
+  "en": ": Enabled single-instance registration across multiple hook interfaces ("
+ },
+ {
+  "id": 1263,
+  "en": ": Enables Tab features (suggestions and jumping) within files listed in your"
+ },
+ {
+  "id": 1264,
+  "en": ": Enables periodic brief\nsurveys after task completions to help improve the experience."
+ },
+ {
+  "id": 1265,
+  "en": ": Enables registering sequences of hooks at once during"
+ },
+ {
+  "id": 1266,
+  "en": ": Enables the"
+ },
+ {
+  "id": 1267,
+  "en": ": Encountered a terminal failure during execution."
+ },
+ {
+  "id": 1268,
+  "en": ": Enforce OS-level container isolation boundaries."
+ },
+ {
+  "id": 1269,
+  "en": ": Enforce command-line containment rules."
+ },
+ {
+  "id": 1270,
+  "en": ": Enforce filesystem containment."
+ },
+ {
+  "id": 1271,
+  "en": ": Enforce security containment rings on background processes."
+ },
+ {
+  "id": 1272,
+  "en": ": Enforce typed"
+ },
+ {
+  "id": 1273,
+  "en": ": Enforce workspace sandboxing and restrict browser or MCP (Model Context Protocol) server permissions so agents execute strictly within authorized environments."
+ },
+ {
+  "id": 1274,
+  "en": ": Enhanced"
+ },
+ {
+  "id": 1275,
+  "en": ": Enhances automatic tool registration and docstring parsing for custom Python functions."
+ },
+ {
+  "id": 1276,
+  "en": ": Ensure custom tools properly trigger pre-tool policy checks and cleanly report denials."
+ },
+ {
+  "id": 1277,
+  "en": ": Ensure that Cloud Billing is active for your selected Google Cloud project. You can inspect your project’s billing status in the Google Cloud Console."
+ },
+ {
+  "id": 1278,
+  "en": ": Ensure you are running the latest release of the"
+ },
+ {
+  "id": 1279,
+  "en": ": Ensure your user profile owns and has write permissions inside the target installation directory ("
+ },
+ {
+  "id": 1280,
+  "en": ": Ensured historical step absorption is properly drained during initialization to prevent persistence non-linearity issues in"
+ },
+ {
+  "id": 1281,
+  "en": ": Ephemeral port race conditions in test and example server startup were resolved by binding directly to port 0."
+ },
+ {
+  "id": 1282,
+  "en": ": Establishes a dedicated workspace folder,\ndefaulting to"
+ },
+ {
+  "id": 1283,
+  "en": ": Event handlers executing shell commands before or after tool\ncalls."
+ },
+ {
+  "id": 1284,
+  "en": ": Every state change, command run,\nreview comment, and verification log is recorded in the project plan and\nprogress artifacts, alongside conversation logs. You can monitor live progress\nacross agent tracks in the UI subagent panel or CLI status bar."
+ },
+ {
+  "id": 1285,
+  "en": ": Excluded"
+ },
+ {
+  "id": 1286,
+  "en": ": Exit without sending."
+ },
+ {
+  "id": 1287,
+  "en": ": Expanded"
+ },
+ {
+  "id": 1288,
+  "en": ": Explicit protocols for how to approach a specific task."
+ },
+ {
+  "id": 1289,
+  "en": ": Explicitly allows trusted URLs."
+ },
+ {
+  "id": 1290,
+  "en": ": Explore configuration options across Antigravity."
+ },
+ {
+  "id": 1291,
+  "en": ": Explore core features and workflows in\nAntigravity."
+ },
+ {
+  "id": 1292,
+  "en": ": Explore curated Google\nplugins for Firebase, Android, Flutter, Chrome DevTools, BigQuery, and more."
+ },
+ {
+  "id": 1293,
+  "en": ": Explore on-demand deep\nreasoning for interactive pair programming."
+ },
+ {
+  "id": 1294,
+  "en": ": Explore on-demand multi-agent reasoning."
+ },
+ {
+  "id": 1295,
+  "en": ": Explore terminal\nkeybindings and the command reference for the CLI."
+ },
+ {
+  "id": 1296,
+  "en": ": Explore the complete catalog\nof slash commands in Antigravity."
+ },
+ {
+  "id": 1297,
+  "en": ": Explore the complete catalog of\nslash commands."
+ },
+ {
+  "id": 1298,
+  "en": ": Explore the full overview, installation guides, and enterprise authentication setup for all IDE extensions."
+ },
+ {
+  "id": 1299,
+  "en": ": Explore the rest of the interactive TUI capabilities."
+ },
+ {
+  "id": 1300,
+  "en": ": Exploring theoretical proofs, deriving\nmathematical bounds, and running automated counterexample searches."
+ },
+ {
+  "id": 1301,
+  "en": ": Export"
+ },
+ {
+  "id": 1302,
+  "en": ": Exported the"
+ },
+ {
+  "id": 1303,
+  "en": ": Exports"
+ },
+ {
+  "id": 1304,
+  "en": ": Exposed"
+ },
+ {
+  "id": 1305,
+  "en": ": Exposed core SDK constructs (including"
+ },
+ {
+  "id": 1306,
+  "en": ": Exposes"
+ },
+ {
+  "id": 1307,
+  "en": ": Exposes configurable retry and backoff parameters in"
+ },
+ {
+  "id": 1308,
+  "en": ": Exposes the"
+ },
+ {
+  "id": 1309,
+  "en": ": Failed drafts remain available to the next attempt, while verifier findings are distilled into an answer-agnostic pitfall registry. A shared knowledge directory records proved results, useful observations, failed approaches, and relevant references for later use."
+ },
+ {
+  "id": 1310,
+  "en": ": Fetch text content of a public URL."
+ },
+ {
+  "id": 1311,
+  "en": ": File I/O, code editing, shell execution, directory search, image generation, sub-agent delegation, and more."
+ },
+ {
+  "id": 1312,
+  "en": ": Find screenshots and session recordings the\nsubagent produces."
+ },
+ {
+  "id": 1313,
+  "en": ": Fix race conditions where multiple idle states could cause"
+ },
+ {
+  "id": 1314,
+  "en": ": Fixed"
+ },
+ {
+  "id": 1315,
+  "en": ": Fixed HTTP 400 \"Invalid discriminator value\" errors on local OpenAI endpoints by canonicalizing tool parameter schemas to standard JSON Schema."
+ },
+ {
+  "id": 1316,
+  "en": ": Fixed a bug in"
+ },
+ {
+  "id": 1317,
+  "en": ": Fixed a bug where token"
+ },
+ {
+  "id": 1318,
+  "en": ": Fixed a race condition where the HTTP port was exposed before uvicorn server startup completed, which previously caused intermittent"
+ },
+ {
+  "id": 1319,
+  "en": ": Fixed a runtime"
+ },
+ {
+  "id": 1320,
+  "en": ": Fixed an"
+ },
+ {
+  "id": 1321,
+  "en": ": Fixed an issue in"
+ },
+ {
+  "id": 1322,
+  "en": ": Fixed an unhandled"
+ },
+ {
+  "id": 1323,
+  "en": ": Fixed client rendering issues by filtering out custom tool events from StepUpdate payloads to prevent duplicate event dispatches."
+ },
+ {
+  "id": 1324,
+  "en": ": Fixed dropped tool arguments during tool call handling when incoming payloads provide structured dictionary arguments rather than serialized JSON strings."
+ },
+ {
+  "id": 1325,
+  "en": ": Fixed host GCP OAuth bearer token leakage and environment variable collisions when using custom"
+ },
+ {
+  "id": 1326,
+  "en": ": Fixed interactive SDK examples ("
+ },
+ {
+  "id": 1327,
+  "en": ": Fixed issue where compaction notifications were suppressed in external SDK releases, causing"
+ },
+ {
+  "id": 1328,
+  "en": ": Fixed missing provenance metadata by forwarding"
+ },
+ {
+  "id": 1329,
+  "en": ": Fixed relative workspace paths in"
+ },
+ {
+  "id": 1330,
+  "en": ": Fixed test collection failures on minimal environments lacking"
+ },
+ {
+  "id": 1331,
+  "en": ": Fixed tool dispatch failures when subagents defined tools not registered on the root agent."
+ },
+ {
+  "id": 1332,
+  "en": ": Fixes processing for user audio payloads in interactive agent sessions."
+ },
+ {
+  "id": 1333,
+  "en": ": For"
+ },
+ {
+  "id": 1334,
+  "en": ": For complete details on subagent lifecycle states, inter-agent communication, and custom Markdown agent specifications ("
+ },
+ {
+  "id": 1335,
+  "en": ": For database migrations, authentication overhauls, or\nsecurity-sensitive patches where an upfront checklist is critical."
+ },
+ {
+  "id": 1336,
+  "en": ": For database migrations, core protocol changes, or\nsecurity-sensitive updates where an upfront checklist and risk assessment are\ncritical."
+ },
+ {
+  "id": 1337,
+  "en": ": For decomposable engineering tasks that fan out across parallel workers with critic review."
+ },
+ {
+  "id": 1338,
+  "en": ": For depth-first mathematical reasoning with rigorous self-checking at every step."
+ },
+ {
+  "id": 1339,
+  "en": ": For leaving precise, inline feedback on plans, code diffs, and deliverables."
+ },
+ {
+  "id": 1340,
+  "en": ": For non-decomposable problems solved through tight agent–test–refine loops."
+ },
+ {
+  "id": 1341,
+  "en": ": For open-ended mathematics and theoretical computer science, where each candidate is stress-tested before it can advance."
+ },
+ {
+  "id": 1342,
+  "en": ": For starting conversations and sending prompt updates."
+ },
+ {
+  "id": 1343,
+  "en": ": For structured analysis and critique of papers and technical documents."
+ },
+ {
+  "id": 1344,
+  "en": ": Forces Alt-screen mode, providing an immersive, page-based\ninterface with mouse support and scrollbars."
+ },
+ {
+  "id": 1345,
+  "en": ": Forces the loop to continue."
+ },
+ {
+  "id": 1346,
+  "en": ": Forces the loop to terminate."
+ },
+ {
+  "id": 1347,
+  "en": ": Forking clones the"
+ },
+ {
+  "id": 1348,
+  "en": ": Full command and flag reference."
+ },
+ {
+  "id": 1349,
+  "en": ": Full guide on creating, configuring, and organizing skills."
+ },
+ {
+  "id": 1350,
+  "en": ": Generating website-ready animated SVGs from a text prompt built to scale in pure code rather than pixels."
+ },
+ {
+  "id": 1351,
+  "en": ": Global application and CLI preferences."
+ },
+ {
+  "id": 1352,
+  "en": ": Global rules applying to all your sessions."
+ },
+ {
+  "id": 1353,
+  "en": ": Global wildcard matching any MCP tool across all connected servers."
+ },
+ {
+  "id": 1354,
+  "en": ": Handled subagent fatal errors in the localagent executor to prevent deadlocks when subagents terminate abnormally."
+ },
+ {
+  "id": 1355,
+  "en": ": Hard blocks execution immediately."
+ },
+ {
+  "id": 1356,
+  "en": ": Harmonized"
+ },
+ {
+  "id": 1357,
+  "en": ": Helps Google improve the tool by\nsending anonymous usage statistics and crash reports."
+ },
+ {
+  "id": 1358,
+  "en": ": Hid internal validation methods on media and error classes by prefixing them with an underscore ("
+ },
+ {
+  "id": 1359,
+  "en": ": High-difficulty concurrency bugs, algorithmic\noptimization, subtle regressions, and multi-file architecture puzzles that\nbenefit from multi-agent exploration and iterative verification."
+ },
+ {
+  "id": 1360,
+  "en": ": Highlight"
+ },
+ {
+  "id": 1361,
+  "en": ": Highlight a plugin and press"
+ },
+ {
+  "id": 1362,
+  "en": ": Highlight a specific subagent row and press"
+ },
+ {
+  "id": 1363,
+  "en": ": Highlight text or select specific plan steps to add\ntargeted feedback."
+ },
+ {
+  "id": 1364,
+  "en": ": Highlight your target session and press"
+ },
+ {
+  "id": 1365,
+  "en": ": Historical conversation transcripts remain readable in JSONL logs."
+ },
+ {
+  "id": 1366,
+  "en": ": Hydrates GCP/Vertex parameters (project, location, routing) dynamically from standard GOOGLE_CLOUD environment variables when not explicitly passed during LocalAgentConfig initialization."
+ },
+ {
+  "id": 1367,
+  "en": ": If a file in"
+ },
+ {
+  "id": 1368,
+  "en": ": If a skill looks relevant to your task, the agent reads the\nfull"
+ },
+ {
+  "id": 1369,
+  "en": ": If a subagent encounters a tool execution requiring user authorization, the request automatically bubbles up to the main UI or subagent panel."
+ },
+ {
+  "id": 1370,
+  "en": ": If an ID is found, the CLI queries the backend to verify the conversation still exists."
+ },
+ {
+  "id": 1371,
+  "en": ": If an artifact (such as an implementation plan) doesn’t align with your goal, you can provide inline text feedback to steer the agent’s thinking in the proper direction before it modifies any local files."
+ },
+ {
+  "id": 1372,
+  "en": ": If an included file contains YAML frontmatter,\nAntigravity strips the frontmatter and splices in only the Markdown body."
+ },
+ {
+  "id": 1373,
+  "en": ": If details are underspecified or\narchitectural decisions are ambiguous, the agent conducts a focused interview\nwith you (leveraging interactive question prompts or structured options) to\nclarify requirements and trade-offs."
+ },
+ {
+  "id": 1374,
+  "en": ": If requirements are underspecified, the agent asks\ntargeted questions to clarify trade-offs."
+ },
+ {
+  "id": 1375,
+  "en": ": If running inside"
+ },
+ {
+  "id": 1376,
+  "en": ": If specifications are ambiguous or multiple technical approaches are viable,\nthe agent initiates a focused interview using interactive question prompts and\nstructured options."
+ },
+ {
+  "id": 1377,
+  "en": ": If you experience deployment issues, try re-authenticating with the Firebase CLI or verifying your project secrets."
+ },
+ {
+  "id": 1378,
+  "en": ": If you type a class or function that isn’t imported, Antigravity suggests the import."
+ },
+ {
+  "id": 1379,
+  "en": ": If your project contains custom workspace skills defined in"
+ },
+ {
+  "id": 1380,
+  "en": ": If you’re using Apple Terminal (which doesn’t forward"
+ },
+ {
+  "id": 1381,
+  "en": ": Implementation agents equipped with terminal and file tools to\nbuild components, refactor code, and write unit tests in focused,\nnon-overlapping tracks."
+ },
+ {
+  "id": 1382,
+  "en": ": Implemented"
+ },
+ {
+  "id": 1383,
+  "en": ": Import aliases ending in"
+ },
+ {
+  "id": 1384,
+  "en": ": Improved support for the"
+ },
+ {
+  "id": 1385,
+  "en": ": Improved type resolution for closure-scoped tools and forward-referenced"
+ },
+ {
+  "id": 1386,
+  "en": ": Improves runtime safety by removing dynamic post-initialization hook and trigger registration in favor of session creation-time declarations."
+ },
+ {
+  "id": 1387,
+  "en": ": In Antigravity, you can seamlessly execute workflows and continue your work with the model by typing"
+ },
+ {
+  "id": 1388,
+  "en": ": In sandbox mode, any domain granted under"
+ },
+ {
+  "id": 1389,
+  "en": ": In standard operation, reading and writing files inside your active project directory is automatically allowed."
+ },
+ {
+  "id": 1390,
+  "en": ": In the right sidebar, click modified files, toggle"
+ },
+ {
+  "id": 1391,
+  "en": ": In the top left corner, click the"
+ },
+ {
+  "id": 1392,
+  "en": ": In the top left corner, use the dropdown at the top to toggle between"
+ },
+ {
+  "id": 1393,
+  "en": ": Increased"
+ },
+ {
+  "id": 1394,
+  "en": ": Independently reviews the Worker’s changes for design correctness, edge cases, and interface contract compliance."
+ },
+ {
+  "id": 1395,
+  "en": ": Inlines the target file’s contents\ndirectly into the rule before prompt evaluation and size-limit checks."
+ },
+ {
+  "id": 1396,
+  "en": ": Inspect"
+ },
+ {
+  "id": 1397,
+  "en": ": Inspect diffs originating specifically from agent tool edits."
+ },
+ {
+  "id": 1398,
+  "en": ": Inspect the daemon logs for your operating system:"
+ },
+ {
+  "id": 1399,
+  "en": ": Install from the official marketplace\n("
+ },
+ {
+  "id": 1400,
+  "en": ": Instantiating"
+ },
+ {
+  "id": 1401,
+  "en": ": Instead of global levels, define specific allowed or denied commands:"
+ },
+ {
+  "id": 1402,
+  "en": ": Integrate natively with Chrome DevTools MCP."
+ },
+ {
+  "id": 1403,
+  "en": ": Integrated native support for Vertex AI authentication in the Python SDK."
+ },
+ {
+  "id": 1404,
+  "en": ": Integrated scrollback, mouse-wheel scrolling support,\ncustom rendered scrollbar, and clean terminal state restoration on exit."
+ },
+ {
+  "id": 1405,
+  "en": ": Integrated the"
+ },
+ {
+  "id": 1406,
+  "en": ": Integrates OpenTelemetry tracing into the SDK to translate session, turn, step, and tool lifecycle events into standard GenAI-compliant semantic spans for advanced monitoring and performance debugging, with custom task-safe active span propagation for tool execution."
+ },
+ {
+  "id": 1407,
+  "en": ": Interact with background tasks."
+ },
+ {
+  "id": 1408,
+  "en": ": Interactive feature development, codebase\nnavigation, refactoring, and general programming workflows where speed and\nversatility shine."
+ },
+ {
+  "id": 1409,
+  "en": ": Interactive requirement interviews and reviewable\nplans before modifying code."
+ },
+ {
+  "id": 1410,
+  "en": ": Introduced"
+ },
+ {
+  "id": 1411,
+  "en": ": Introduced a structconverter to support media blocks from"
+ },
+ {
+  "id": 1412,
+  "en": ": Introduced real-time"
+ },
+ {
+  "id": 1413,
+  "en": ": Introduces"
+ },
+ {
+  "id": 1414,
+  "en": ": Introduces the"
+ },
+ {
+  "id": 1415,
+  "en": ": Invoke the browser subagent through the"
+ },
+ {
+  "id": 1416,
+  "en": ": JSON files recorded for"
+ },
+ {
+  "id": 1417,
+  "en": ": Keep"
+ },
+ {
+  "id": 1418,
+  "en": ": Keep full access to your workstation’s local filesystem, toolchains, credentials, and Git worktrees without duplicating environments."
+ },
+ {
+  "id": 1419,
+  "en": ": Keep interactive tool permissions and"
+ },
+ {
+  "id": 1420,
+  "en": ": Keybindings"
+ },
+ {
+  "id": 1421,
+  "en": ": Launch collaborative multi-agent teams for long-horizon projects."
+ },
+ {
+  "id": 1422,
+  "en": ": Launch from a terminal with"
+ },
+ {
+  "id": 1423,
+  "en": ": Launch long-running agent workflows on your desktop workstation and continue monitoring or approving actions from a mobile device or laptop."
+ },
+ {
+  "id": 1424,
+  "en": ": Learn about credit consumption, alerts, and settings."
+ },
+ {
+  "id": 1425,
+  "en": ": Learn about the background work that a"
+ },
+ {
+  "id": 1426,
+  "en": ": Learn about the security model, action types, and wildcard matching."
+ },
+ {
+  "id": 1427,
+  "en": ": Learn about workspace scoping and branching with"
+ },
+ {
+  "id": 1428,
+  "en": ": Learn how\ncollaborative agent teams tackle large-scale migrations."
+ },
+ {
+  "id": 1429,
+  "en": ": Learn how asynchronous subagent\nworkers operate in parallel."
+ },
+ {
+  "id": 1430,
+  "en": ": Learn how background subagents\nexecute parallel workstreams."
+ },
+ {
+  "id": 1431,
+  "en": ": Learn how built-in and custom subagents run in\nisolated contexts."
+ },
+ {
+  "id": 1432,
+  "en": ": Learn how rules are discovered, scoped, and activated."
+ },
+ {
+  "id": 1433,
+  "en": ": Learn how the agent delegates work that goal\nmode waits for."
+ },
+ {
+  "id": 1434,
+  "en": ": Learn how to\nmanage the status indicator panel and construct custom formatted status line\nshell scripts."
+ },
+ {
+  "id": 1435,
+  "en": ": Learn how to\ntoggle window title outputs and pipe live agent states into your window\nheaders."
+ },
+ {
+  "id": 1436,
+  "en": ": Learn how to author custom"
+ },
+ {
+  "id": 1437,
+  "en": ": Learn how to define persistent workspace and global rules."
+ },
+ {
+  "id": 1438,
+  "en": ": Learn how to direct the agent to search and edit code for you."
+ },
+ {
+  "id": 1439,
+  "en": ": Learn how to manage, fork, and rewind conversation threads."
+ },
+ {
+  "id": 1440,
+  "en": ": Learn how to resolve authentication lockouts or path issues."
+ },
+ {
+  "id": 1441,
+  "en": ": Learn how to review,\ncomment on, and approve plan artifacts."
+ },
+ {
+  "id": 1442,
+  "en": ": Learn how to use Antigravity natively inside VS Code, Visual Studio 2026, JetBrains, Zed, and Xcode."
+ },
+ {
+  "id": 1443,
+  "en": ": Learn how to write custom scripts and handle the JSON payload."
+ },
+ {
+  "id": 1444,
+  "en": ": Learn how to write custom scripts to format the window title."
+ },
+ {
+  "id": 1445,
+  "en": ": Learn more about the multi-threaded asynchronous execution architecture."
+ },
+ {
+  "id": 1446,
+  "en": ": Learn the"
+ },
+ {
+  "id": 1447,
+  "en": ": Learn to inspect and manage file edits, plans, and test executions."
+ },
+ {
+  "id": 1448,
+  "en": ": Leverage multi-agent reasoning\nloops for tough engineering challenges."
+ },
+ {
+  "id": 1449,
+  "en": ": Licenses are assigned by your organization’s Google Cloud administrator. If the License Selector is empty, contact your administrator to ensure your account has been granted access to a Gemini Enterprise Standard or Plus license."
+ },
+ {
+  "id": 1450,
+  "en": ": Lifecycle hook decorators now accept standard synchronous functions alongside asynchronous coroutines without raising runtime await errors."
+ },
+ {
+  "id": 1451,
+  "en": ": Lightweight command-line interface for developers to work with agents"
+ },
+ {
+  "id": 1452,
+  "en": ": List or terminate active subagents."
+ },
+ {
+  "id": 1453,
+  "en": ": List the contents of a directory."
+ },
+ {
+  "id": 1454,
+  "en": ": Live status indicators (running, done, killed, or error)."
+ },
+ {
+  "id": 1455,
+  "en": ": Loading a massive, monolithic prompt containing all your coding guidelines, linters, and testing rules into every single chat turns into a token budget disaster."
+ },
+ {
+  "id": 1456,
+  "en": ": Loads the appropriate session:"
+ },
+ {
+  "id": 1457,
+  "en": ": Look up every configuration key and default keybinding."
+ },
+ {
+  "id": 1458,
+  "en": ": MP4, MOV, WebM, and AVI."
+ },
+ {
+  "id": 1459,
+  "en": ": Make multiple, non-contiguous edits to the same file."
+ },
+ {
+  "id": 1460,
+  "en": ": Manage Model Context Protocol (MCP) servers, custom\nskills, and plugins."
+ },
+ {
+  "id": 1461,
+  "en": ": Manage authentication sessions and toggle telemetry\n(enable or disable sharing interaction logs to improve models)."
+ },
+ {
+  "id": 1462,
+  "en": ": Manage parallel subagent execution and asynchronous task queues."
+ },
+ {
+  "id": 1463,
+  "en": ": Manage plugins directly from the prompt without opening the interactive panel:"
+ },
+ {
+  "id": 1464,
+  "en": ": Manage rules interactively in the TUI."
+ },
+ {
+  "id": 1465,
+  "en": ": Manage secure directory permissions."
+ },
+ {
+  "id": 1466,
+  "en": ": Manage secure execution\ncontainment boundaries."
+ },
+ {
+  "id": 1467,
+  "en": ": Manage security profiles and system command lists."
+ },
+ {
+  "id": 1468,
+  "en": ": Manage skills in the Antigravity CLI."
+ },
+ {
+  "id": 1469,
+  "en": ": Many candidate strategies are generated in parallel, each paired with a falsifier whose sole job is to break it. A synthesis tree then combines the candidates and their reports. Refuted routes remain in the process with their objections attached — a broken route may still contain a useful idea."
+ },
+ {
+  "id": 1470,
+  "en": ": Mapping out a complete architectural plan before touching a single line of code."
+ },
+ {
+  "id": 1471,
+  "en": ": Markdown files defining behavioral constraints or style guidelines."
+ },
+ {
+  "id": 1472,
+  "en": ": Markdown files defining custom subagents and persona configurations."
+ },
+ {
+  "id": 1473,
+  "en": ": Master reviewable\nplanning artifacts and structured workflows."
+ },
+ {
+  "id": 1474,
+  "en": ": Match all tools."
+ },
+ {
+  "id": 1475,
+  "en": ": Match any tool starting with"
+ },
+ {
+  "id": 1476,
+  "en": ": Match either tool."
+ },
+ {
+  "id": 1477,
+  "en": ": Match exactly"
+ },
+ {
+  "id": 1478,
+  "en": ": Matches a specific tool on a specific server."
+ },
+ {
+  "id": 1479,
+  "en": ": Matches all tools on a specified server."
+ },
+ {
+  "id": 1480,
+  "en": ": Metadata indexed upfront; body loaded on demand"
+ },
+ {
+  "id": 1481,
+  "en": ": Modifying, blocking. Reshape data in transit for sanitization or error recovery."
+ },
+ {
+  "id": 1482,
+  "en": ": Monitor asynchronous background agents."
+ },
+ {
+  "id": 1483,
+  "en": ": Monitor subagents and handle fast-path approvals."
+ },
+ {
+  "id": 1484,
+  "en": ": Monitor your model-specific API quotas."
+ },
+ {
+  "id": 1485,
+  "en": ": Move beyond basic code completion. Antigravity provides agentic development workflows that can autonomously format, test, and implement entire tasks across your codebase."
+ },
+ {
+  "id": 1486,
+  "en": ": Moved the"
+ },
+ {
+  "id": 1487,
+  "en": ": Multi-agent exploration and independent verification."
+ },
+ {
+  "id": 1488,
+  "en": ": Multi-folder configuration and per-project settings."
+ },
+ {
+  "id": 1489,
+  "en": ": Multiline editing, interrupts, and pasting media into the prompt."
+ },
+ {
+  "id": 1490,
+  "en": ": Native compatibility added for Windows x86_64 and ARM64 environments. Path and file URI resolution now correctly handles drive letters and directory separators under Windows."
+ },
+ {
+  "id": 1491,
+  "en": ": Navigate and manage your past conversations."
+ },
+ {
+  "id": 1492,
+  "en": ": Navigate to"
+ },
+ {
+  "id": 1493,
+  "en": ": Navigating long-horizon tasks across entire codebases while maintaining perfect context."
+ },
+ {
+  "id": 1494,
+  "en": ": Network connectivity can be independently controlled. Use\nthe “Sandbox Network Access” toggle in Antigravity user settings to allow or\ndeny network access while maintaining file system restrictions."
+ },
+ {
+  "id": 1495,
+  "en": ": Never use AI credits automatically; wait until the baseline quota refreshes before using this model further."
+ },
+ {
+  "id": 1496,
+  "en": ": New"
+ },
+ {
+  "id": 1497,
+  "en": ": New Gemini Enterprise license purchases can fail or fail to provision if the"
+ },
+ {
+  "id": 1498,
+  "en": ": No process is listening on the forwarded port. Verify that both"
+ },
+ {
+  "id": 1499,
+  "en": ": None"
+ },
+ {
+  "id": 1500,
+  "en": ": Notoriously, if a task is too hard, LLMs might hardcode a test output or write a mock facade that makes tests pass without actually implementing the logic. The Auditor subagent type runs strict static analysis checks on the code to detect cheating, independent of the actual code correctness. When the Orchestrator believes it has finished all milestones, a final audit is forced before the Sentinel notifies the user."
+ },
+ {
+  "id": 1501,
+  "en": ": Offers a balanced pace."
+ },
+ {
+  "id": 1502,
+  "en": ": Official local model support is now ready to use with first-class"
+ },
+ {
+  "id": 1503,
+  "en": ": Once invoked, the subagent immediately begins executing its task. A parent agent can invoke multiple subagents concurrently."
+ },
+ {
+  "id": 1504,
+  "en": ": Once requirements are clear, the agent generates an"
+ },
+ {
+  "id": 1505,
+  "en": ": Once you approve the initial prompt,\nthe team works through milestones autonomously, with the"
+ },
+ {
+  "id": 1506,
+  "en": ": Once you approve the structured plan, direct the agent to apply the edits."
+ },
+ {
+  "id": 1507,
+  "en": ": One is the editor, and one is this daemon. They’re separate on purpose; rename whichever one you want to distinguish."
+ },
+ {
+  "id": 1508,
+  "en": ": Open the"
+ },
+ {
+  "id": 1509,
+  "en": ": Operates sandboxed web browsers to perform interactive browser testing (invoked exclusively using the"
+ },
+ {
+  "id": 1510,
+  "en": ": Opt into overages with strict caps so active workflows aren’t cut off mid-task."
+ },
+ {
+  "id": 1511,
+  "en": ": Opt out of lazy tool-search loading to force all tools from an MCP server into the model's eager tool list."
+ },
+ {
+  "id": 1512,
+  "en": ": Optimized for codebase research, file navigation, and structural exploration."
+ },
+ {
+  "id": 1513,
+  "en": ": Optional helper scripts and data schemas the agent\ncan execute."
+ },
+ {
+  "id": 1514,
+  "en": ": Out-of-the-box support for setting custom base URLs and HTTP headers."
+ },
+ {
+  "id": 1515,
+  "en": ": Overloaded"
+ },
+ {
+  "id": 1516,
+  "en": ": PNG, JPEG, GIF, WebP, BMP, TIFF, and SVG."
+ },
+ {
+  "id": 1517,
+  "en": ": Package rules and skills to share across projects\nand teams."
+ },
+ {
+  "id": 1518,
+  "en": ": Packaged inside an installed plugin’s"
+ },
+ {
+  "id": 1519,
+  "en": ": Parent agents retain full access to their subagents’ workspaces, including isolated Git worktrees."
+ },
+ {
+  "id": 1520,
+  "en": ": Pass images, PDFs, audio, and video alongside text prompts. Auto-detect from file paths with"
+ },
+ {
+  "id": 1521,
+  "en": ": Per-turn and cumulative usage — prompt, candidate, cached, and thinking tokens — available using"
+ },
+ {
+  "id": 1522,
+  "en": ": Perform a general web search."
+ },
+ {
+  "id": 1523,
+  "en": ": Perform root-cause debugging, trace execution\ncall graphs, and analyze unfamiliar dependencies without modifying files."
+ },
+ {
+  "id": 1524,
+  "en": ": Performance optimizations contributed and merged directly into upstream libraries, including"
+ },
+ {
+  "id": 1525,
+  "en": ": Performs independent code reviews, evaluating correctness,\nlogical completeness, robustness, interface conformance, and adherence to\nproject code style."
+ },
+ {
+  "id": 1526,
+  "en": ": Persist project-wide\npatterns and conventions."
+ },
+ {
+  "id": 1527,
+  "en": ": Persist session corrections\nas rules and skills through a reviewable proposal."
+ },
+ {
+  "id": 1528,
+  "en": ": Place your plugin folder in"
+ },
+ {
+  "id": 1529,
+  "en": ": Plain string instructions default to appending to built-in instructions. To override and completely replace built-in instructions, pass"
+ },
+ {
+  "id": 1530,
+  "en": ": Plugins installed in the"
+ },
+ {
+  "id": 1531,
+  "en": ": Plugins installed in the Antigravity App are\nautomatically updated and shown in the Antigravity CLI’s"
+ },
+ {
+  "id": 1532,
+  "en": ": Plugins installed in the Antigravity App are\nautomatically updated and shown in the CLI’s"
+ },
+ {
+  "id": 1533,
+  "en": ": Populate client OS and version information in telemetry headers to improve diagnostic tracking."
+ },
+ {
+  "id": 1534,
+  "en": ": Pre-tool lifecycle hooks can now sanitize, transform, or override tool input arguments before tool execution begins."
+ },
+ {
+  "id": 1535,
+  "en": ": Preserved"
+ },
+ {
+  "id": 1536,
+  "en": ": Preserves entire session history inside your emulator’s\nnative scrollback buffer, does not capture mouse inputs, and works seamlessly\nalongside standard command outputs."
+ },
+ {
+  "id": 1537,
+  "en": ": Preserves function signature, module name, annotations, and original callable references using"
+ },
+ {
+  "id": 1538,
+  "en": ": Preserves original asynchronous and synchronous execution interfaces of tools when accessed using ToolRunner.get_public_callable."
+ },
+ {
+  "id": 1539,
+  "en": ": Press"
+ },
+ {
+  "id": 1540,
+  "en": ": Prevent duplicate workspace policy prepending during deep copies of"
+ },
+ {
+  "id": 1541,
+  "en": ": Projects inherit global permissions, and you can augment them at the project level so agents only have the exact access required for that specific project’s tasks."
+ },
+ {
+  "id": 1542,
+  "en": ": Projects natively support Git worktrees, allowing agents to operate in isolated background folders."
+ },
+ {
+  "id": 1543,
+  "en": ": Prompts for all non-read tools, ensuring maximum control."
+ },
+ {
+  "id": 1544,
+  "en": ": Prompts submitted from your remote device stream live into your local terminal TUI as they happen, and thoughts, tool executions, and diffs generated in the terminal appear live in the remote UI."
+ },
+ {
+  "id": 1545,
+  "en": ": Prompts you for approval, but respects “Always Allow” settings."
+ },
+ {
+  "id": 1546,
+  "en": ": Propagated"
+ },
+ {
+  "id": 1547,
+  "en": ": Propose a Bash command to run."
+ },
+ {
+  "id": 1548,
+  "en": ": Provide paths to reusable skill packages of instructions, tools, and context using"
+ },
+ {
+  "id": 1549,
+  "en": ": Provides rapid-fire suggestions."
+ },
+ {
+  "id": 1550,
+  "en": ": Purge the background lock file manually:"
+ },
+ {
+  "id": 1551,
+  "en": ": Quick reference for all slash commands and default shortcuts."
+ },
+ {
+  "id": 1552,
+  "en": ": Raise"
+ },
+ {
+  "id": 1553,
+  "en": ": Re-exported"
+ },
+ {
+  "id": 1554,
+  "en": ": Read-only research agents that explore the repository, trace\ncall chains from entry points, and evaluate candidate solutions without\nmodifying any source files."
+ },
+ {
+  "id": 1555,
+  "en": ": Read-only, blocking. Approve or deny actions (policies are built on this)."
+ },
+ {
+  "id": 1556,
+  "en": ": Read-only, non-blocking. Observe events for logging, metrics, or audit trails."
+ },
+ {
+  "id": 1557,
+  "en": ": Reading and writing files inside your active project directory is allowed without prompting, while non-workspace files require approval."
+ },
+ {
+  "id": 1558,
+  "en": ": Receive browser push notifications when tasks complete or when your input is needed."
+ },
+ {
+  "id": 1559,
+  "en": ": Record browser sessions as WebM videos."
+ },
+ {
+  "id": 1560,
+  "en": ": Records live milestone status and completed tracks."
+ },
+ {
+  "id": 1561,
+  "en": ": Rectified local engine initialization bugs, including a missing protobuf import, a token constructor argument mismatch, and OpenAITool inheritance."
+ },
+ {
+  "id": 1562,
+  "en": ": Reference tables listing all slash commands and visual settings keys."
+ },
+ {
+  "id": 1563,
+  "en": ": Register any Python callable as a tool the agent can invoke."
+ },
+ {
+  "id": 1564,
+  "en": ": Remote SSH terminals, terminal multiplexers such as"
+ },
+ {
+  "id": 1565,
+  "en": ": Remove the plugin files and clean up configuration\nregistries:"
+ },
+ {
+  "id": 1566,
+  "en": ": Removed the legacy"
+ },
+ {
+  "id": 1567,
+  "en": ": Removed the legacy JSON string fallback in tool hook interception in favor of"
+ },
+ {
+  "id": 1568,
+  "en": ": Removed the unused"
+ },
+ {
+  "id": 1569,
+  "en": ": Renders an interactive commit graph/tree of your repository:"
+ },
+ {
+  "id": 1570,
+  "en": ": Renders diagrams natively as inline graphics within Kitty-compatible terminal emulators."
+ },
+ {
+  "id": 1571,
+  "en": ": Replaced"
+ },
+ {
+  "id": 1572,
+  "en": ": Replaces legacy singular"
+ },
+ {
+  "id": 1573,
+  "en": ": Repository-scale migrations, large subsystem\nbuilds, and multi-day exploratory research."
+ },
+ {
+  "id": 1574,
+  "en": ": Request additional scoped permissions."
+ },
+ {
+  "id": 1575,
+  "en": ": Request an implementation plan. The agent lists targeted files, required dependencies, and logic overrides in an implementation plan artifact."
+ },
+ {
+  "id": 1576,
+  "en": ": Resolved"
+ },
+ {
+  "id": 1577,
+  "en": ": Resolved an issue in exported SDK examples where"
+ },
+ {
+  "id": 1578,
+  "en": ": Resolved client-side deserialization errors where the bundled binary emitted"
+ },
+ {
+  "id": 1579,
+  "en": ": Resolved detached"
+ },
+ {
+  "id": 1580,
+  "en": ": Resolved from"
+ },
+ {
+  "id": 1581,
+  "en": ": Resolved in order from (1)"
+ },
+ {
+  "id": 1582,
+  "en": ": Resolved namespace class conflicts and typing normalization issues in"
+ },
+ {
+  "id": 1583,
+  "en": ": Resolved potential name shadowing in the"
+ },
+ {
+  "id": 1584,
+  "en": ": Resolved using the"
+ },
+ {
+  "id": 1585,
+  "en": ": Respects your organization’s IAM policies, VPC Service Controls (VPC-SC), and custom dual-region or sovereign cloud boundaries."
+ },
+ {
+  "id": 1586,
+  "en": ": Restricts all terminal executions to a secure sandbox containment ring. Safe commands execute autonomously, while risky commands prompt for reviews."
+ },
+ {
+  "id": 1587,
+  "en": ": Resume conversations from saved session IDs by passing"
+ },
+ {
+  "id": 1588,
+  "en": ": Resume prior sessions and fork branches."
+ },
+ {
+  "id": 1589,
+  "en": ": Resume prior threads and fork active sessions."
+ },
+ {
+  "id": 1590,
+  "en": ": Retries socket connections by resolving to both \"localhost\" and \"127.0.0.1\", ensuring dependable harness discovery under containerized setups."
+ },
+ {
+  "id": 1591,
+  "en": ": Returns an empty JSON object"
+ },
+ {
+  "id": 1592,
+  "en": ": Reusable packages of instructions, tools, and context that you can compose into agents programmatically or load from the community."
+ },
+ {
+  "id": 1593,
+  "en": ": Review all available\nslash commands across Antigravity surfaces."
+ },
+ {
+  "id": 1594,
+  "en": ": Review all available slash commands across Antigravity surfaces."
+ },
+ {
+  "id": 1595,
+  "en": ": Review changes made on the current branch."
+ },
+ {
+  "id": 1596,
+  "en": ": Review the following enterprise protections:"
+ },
+ {
+  "id": 1597,
+  "en": ": Rules applying only to the active project (disabled if no project is open)."
+ },
+ {
+  "id": 1598,
+  "en": ": Rules shared across all Antigravity products."
+ },
+ {
+  "id": 1599,
+  "en": ": Run"
+ },
+ {
+  "id": 1600,
+  "en": ": Run agents directly on-device using"
+ },
+ {
+  "id": 1601,
+  "en": ": Run an instruction as a one-time timer in the future or on some recurring schedule (using Scheduled Tasks)."
+ },
+ {
+  "id": 1602,
+  "en": ": Run background tasks that react to external events and push messages into the agent."
+ },
+ {
+  "id": 1603,
+  "en": ": Run collaborative\nagent teams for repository-scale projects."
+ },
+ {
+  "id": 1604,
+  "en": ": Run fast text searches within specific paths."
+ },
+ {
+  "id": 1605,
+  "en": ": Run long-horizon tasks\nautonomously until every deliverable is verified."
+ },
+ {
+  "id": 1606,
+  "en": ": Run the"
+ },
+ {
+  "id": 1607,
+  "en": ": Run the\nfollowing commands ("
+ },
+ {
+  "id": 1608,
+  "en": ": Run the following commands:"
+ },
+ {
+  "id": 1609,
+  "en": ": Run until the specified task is completely finished, not asking for intermediate input from the user."
+ },
+ {
+  "id": 1610,
+  "en": ": Runs"
+ },
+ {
+  "id": 1611,
+  "en": ": Runs agent terminal commands inside the sandbox."
+ },
+ {
+  "id": 1612,
+  "en": ": Runs all tools without prompting (highest risk, use with\ncaution)."
+ },
+ {
+  "id": 1613,
+  "en": ": Same as"
+ },
+ {
+  "id": 1614,
+  "en": ": Same runtime, additional language support."
+ },
+ {
+  "id": 1615,
+  "en": ": Sandboxed browser research, scheduled automations, and\nside queries."
+ },
+ {
+  "id": 1616,
+  "en": ": Sandboxed commands run without network access by default. Domains allowed under"
+ },
+ {
+  "id": 1617,
+  "en": ": Save plugin folders to"
+ },
+ {
+  "id": 1618,
+  "en": ": Saved comments are marked in the diff. You can delete a comment by highlighting the line and pressing"
+ },
+ {
+  "id": 1619,
+  "en": ": Scoped to a single project and committed to version\ncontrol to share across your engineering team."
+ },
+ {
+  "id": 1620,
+  "en": ": Scroll page-by-page or line-by-line using"
+ },
+ {
+  "id": 1621,
+  "en": ": Scroll to the line you want to comment on."
+ },
+ {
+  "id": 1622,
+  "en": ": Search for files and directories using glob patterns."
+ },
+ {
+  "id": 1623,
+  "en": ": Select an existing project or create a dedicated project for your team’s Antigravity workloads."
+ },
+ {
+  "id": 1624,
+  "en": ": Select and stage modified files right from the\nlist."
+ },
+ {
+  "id": 1625,
+  "en": ": Select the checkboxes for the stacks you plan to use."
+ },
+ {
+  "id": 1626,
+  "en": ": Select the configuration scope you want to edit:"
+ },
+ {
+  "id": 1627,
+  "en": ": Select the extensions and global configurations you want to convert."
+ },
+ {
+  "id": 1628,
+  "en": ": Select this in the new conversation view to work directly in the\nexisting folders."
+ },
+ {
+  "id": 1629,
+  "en": ": Select this to start a new worktree in the folders. If a\nfolder does not have Git, the existing local folder is used instead."
+ },
+ {
+  "id": 1630,
+  "en": ": Select your visual preference (Dark, Solarized Dark, Solarized Light, or terminal default)."
+ },
+ {
+  "id": 1631,
+  "en": ": Selects the visual theme. Options include"
+ },
+ {
+  "id": 1632,
+  "en": ": Send branch commits to a remote repository."
+ },
+ {
+  "id": 1633,
+  "en": ": Sending a message to an idle subagent automatically re-awakens it to process incoming instructions."
+ },
+ {
+  "id": 1634,
+  "en": ": Sends a message to an existing conversation."
+ },
+ {
+  "id": 1635,
+  "en": ": Server-side skill lookups were misclassified as"
+ },
+ {
+  "id": 1636,
+  "en": ": Servers are defined inside a standalone"
+ },
+ {
+  "id": 1637,
+  "en": ": Servers were declared inline within"
+ },
+ {
+  "id": 1638,
+  "en": ": Set"
+ },
+ {
+  "id": 1639,
+  "en": ": Set monthly budget thresholds in Google Cloud Billing across projects, teams, and individuals. Shared token pools prevent purchased quota from sitting idle while ensuring high-demand teams have resources when they need them."
+ },
+ {
+  "id": 1640,
+  "en": ": Set one-shot\ntimers and recurring cron schedules within a conversation."
+ },
+ {
+  "id": 1641,
+  "en": ": Set the"
+ },
+ {
+  "id": 1642,
+  "en": ": Set timers and\nrecurring check-ins during long-running work."
+ },
+ {
+  "id": 1643,
+  "en": ": Set timers or recurring cron jobs."
+ },
+ {
+  "id": 1644,
+  "en": ": Set to"
+ },
+ {
+  "id": 1645,
+  "en": ": Set to “Request Review”. The agent always\nprompts for permission before executing JavaScript in the browser."
+ },
+ {
+  "id": 1646,
+  "en": ": Set to “Request Review”. The agent always prompts\nfor permission before executing any terminal command. The terminal allowlist\nis ignored when strict mode is enabled."
+ },
+ {
+  "id": 1647,
+  "en": ": Set to “Request Review”. The agent always prompts for\nconfirmation before acting on plans laid out in artifacts."
+ },
+ {
+  "id": 1648,
+  "en": ": Set up time-based triggers to start conversations periodically."
+ },
+ {
+  "id": 1649,
+  "en": ": Set your Gemini API key in the environment before initializing"
+ },
+ {
+  "id": 1650,
+  "en": ": Setting Alt-screen mode to"
+ },
+ {
+  "id": 1651,
+  "en": ": Settings are scoped, allowing you to have different security settings per project. This means you can have a more permissive setting for a trusted project and a more restrictive security setting for an untrusted folder. The three main presets are “Default”, “Full machine”, and “Unrestricted” (refer to the"
+ },
+ {
+  "id": 1652,
+  "en": ": Shifted core orchestration of"
+ },
+ {
+  "id": 1653,
+  "en": ": Shows a list of all modified and untracked files in your active workspace:"
+ },
+ {
+  "id": 1654,
+  "en": ": Shows the changes introduced by the agent in each turn of the current conversation:"
+ },
+ {
+  "id": 1655,
+  "en": ": Shows the raw Markdown code block fences."
+ },
+ {
+  "id": 1656,
+  "en": ": Sign-in flows, including the remote SSH OAuth loop."
+ },
+ {
+  "id": 1657,
+  "en": ": Simplified"
+ },
+ {
+  "id": 1658,
+  "en": ": Spawn child agents with independent tools, instructions, and contexts — the building blocks behind agent teams."
+ },
+ {
+  "id": 1659,
+  "en": ": Spawn specialized subagents."
+ },
+ {
+  "id": 1660,
+  "en": ": Speak naturally without worrying about pauses or perfect phrasing. Once you stop recording, the system automatically cleans up the transcription, resolving self-corrections, repetitions, and filler words into a cohesive prompt."
+ },
+ {
+  "id": 1661,
+  "en": ": Specify"
+ },
+ {
+  "id": 1662,
+  "en": ": Specifying an unmapped or misspelled tool\nname in the"
+ },
+ {
+  "id": 1663,
+  "en": ": Stage a local plugin folder into your\nprofile:"
+ },
+ {
+  "id": 1664,
+  "en": ": Stage a local plugin package into your profile:"
+ },
+ {
+  "id": 1665,
+  "en": ": Stage, unstage, or discard changes per file."
+ },
+ {
+  "id": 1666,
+  "en": ": Standalone conversations can have their own settings (such as\nterminal execution, file access policies, and permissions) similar to\nprojects, but operate independently of any project structure."
+ },
+ {
+  "id": 1667,
+  "en": ": Standalone conversations do not have a configurable folder and\ninstead run in a local scratch directory."
+ },
+ {
+  "id": 1668,
+  "en": ": Standard local development sessions in advanced terminal\nemulators (such as iTerm2, Ghostty, or WezTerm)."
+ },
+ {
+  "id": 1669,
+  "en": ": Standard programming code, configuration files, and plan Markdown files that require explicit approvals."
+ },
+ {
+  "id": 1670,
+  "en": ": Standard prompts for interactive feature\ndevelopment, navigation, and refactoring."
+ },
+ {
+  "id": 1671,
+  "en": ": Standard software development kit to construct specialized autonomous agent systems"
+ },
+ {
+  "id": 1672,
+  "en": ": Standardize subagent invocation around"
+ },
+ {
+  "id": 1673,
+  "en": ": Start a Remote Control connection in an active CLI instance using"
+ },
+ {
+  "id": 1674,
+  "en": ": Start a connection to an always-on headless CLI instance with"
+ },
+ {
+  "id": 1675,
+  "en": ": Start a session with"
+ },
+ {
+  "id": 1676,
+  "en": ": Start typing to filter your installed plugins."
+ },
+ {
+  "id": 1677,
+  "en": ": Start typing to instantly filter conversations by their title, preview text, or unique ID."
+ },
+ {
+  "id": 1678,
+  "en": ": Start typing to search and filter for specific plugins."
+ },
+ {
+  "id": 1679,
+  "en": ": Stored in a plain JSON file at"
+ },
+ {
+  "id": 1680,
+  "en": ": Stress-tests the solution and runs adversarial tests to find gaps in coverage."
+ },
+ {
+  "id": 1681,
+  "en": ": Strips null bytes ("
+ },
+ {
+  "id": 1682,
+  "en": ": Subagents automatically inherit the parent’s allowed terminal command prefixes, file read/write directory scopes, and sandbox settings."
+ },
+ {
+  "id": 1683,
+  "en": ": Subagents execute build targets and test suites\nlocally to validate hypotheses before reporting results."
+ },
+ {
+  "id": 1684,
+  "en": ": Subagents execute in isolated memory spaces, preventing\nverbose debug logs and scratch diffs from cluttering your primary chat\nhistory."
+ },
+ {
+  "id": 1685,
+  "en": ": Subagents have full access to tools such as code search, file editing, terminal commands, and web searches to complete their assigned tasks. The main agent decides what tools and permissions subagents get, including whether they can use MCP tools and whether they can write files."
+ },
+ {
+  "id": 1686,
+  "en": ": Subagents inherit file access rules and command\npermission policies configured for your active workspace or project."
+ },
+ {
+  "id": 1687,
+  "en": ": Subdirectories containing a"
+ },
+ {
+  "id": 1688,
+  "en": ": Subdirectory for any persistent data. This path is available through the"
+ },
+ {
+  "id": 1689,
+  "en": ": Subscribe to a paid"
+ },
+ {
+  "id": 1690,
+  "en": ": Suggestions can modify code throughout the document, handling tasks like changing variable names or updating separate function definitions simultaneously."
+ },
+ {
+  "id": 1691,
+  "en": ": Supports standard Python arithmetic protocols on"
+ },
+ {
+  "id": 1692,
+  "en": ": Suppress verbose C++ LiteRT engine diagnostic output by default."
+ },
+ {
+  "id": 1693,
+  "en": ": Suppressed unhandled"
+ },
+ {
+  "id": 1694,
+  "en": ": Tasks and commands are managed and can run asynchronously to not block the main agent from continuing its work."
+ },
+ {
+  "id": 1695,
+  "en": ": Tasks repeat on the exact minute you set them."
+ },
+ {
+  "id": 1696,
+  "en": ": Terminated manually by you or the parent process."
+ },
+ {
+  "id": 1697,
+  "en": ": The"
+ },
+ {
+  "id": 1698,
+  "en": ": The CLI automatically triggers a fresh check of your quotas on disk and from the backend service when you open this panel."
+ },
+ {
+  "id": 1699,
+  "en": ": The CLI migrates your active session tokens securely into your operating system’s native keyring storage."
+ },
+ {
+  "id": 1700,
+  "en": ": The CLI reads"
+ },
+ {
+  "id": 1701,
+  "en": ": The Read URL tool only auto-executes for allowed URLs."
+ },
+ {
+  "id": 1702,
+  "en": ": The SDK now automatically namespaces and prefixes MCP tools ("
+ },
+ {
+  "id": 1703,
+  "en": ": The SDK now raises explicit, descriptive exceptions for terminal errors rather than failing silently."
+ },
+ {
+  "id": 1704,
+  "en": ": The SDK now supports both"
+ },
+ {
+  "id": 1705,
+  "en": ": The SDK's"
+ },
+ {
+  "id": 1706,
+  "en": ": The action is allowed without prompting."
+ },
+ {
+  "id": 1707,
+  "en": ": The action is auto-approved without prompting."
+ },
+ {
+  "id": 1708,
+  "en": ": The action is blocked immediately."
+ },
+ {
+  "id": 1709,
+  "en": ": The active terminal process lacks operating system microphone permissions (the terminal running the CLI for local sessions, or the terminal running"
+ },
+ {
+  "id": 1710,
+  "en": ": The actual coder that implements the strategies, builds the code, and runs tests."
+ },
+ {
+  "id": 1711,
+  "en": ": The agent always prompts for confirmation before\nexecuting any terminal command (except those explicitly added to your\nconfigurable allowlist)."
+ },
+ {
+  "id": 1712,
+  "en": ": The agent analyzes your prompt, inspects workspace configuration, and examines\naffected files."
+ },
+ {
+  "id": 1713,
+  "en": ": The agent automatically consults and enforces your global constraints located at"
+ },
+ {
+  "id": 1714,
+  "en": ": The agent automatically reads and follows relevant\nskills based on your prompt."
+ },
+ {
+  "id": 1715,
+  "en": ": The agent continues to parse and enforce rule constraints defined inside your active directory’s"
+ },
+ {
+  "id": 1716,
+  "en": ": The agent creates a comprehensive"
+ },
+ {
+  "id": 1717,
+  "en": ": The agent decides whether to prompt based on the complexity\nof the change."
+ },
+ {
+  "id": 1718,
+  "en": ": The agent drafts a structured"
+ },
+ {
+  "id": 1719,
+  "en": ": The agent examines your prompt, analyzes the\nworkspace, reads relevant source files, and discovers dependencies or\npotential roadblocks."
+ },
+ {
+  "id": 1720,
+  "en": ": The agent executes commands automatically without\nprompting (except those explicitly added to your configurable denylist). High\nautonomy, high risk."
+ },
+ {
+  "id": 1721,
+  "en": ": The agent executes commands without prompting (except those explicitly added to your configurable Deny list)."
+ },
+ {
+  "id": 1722,
+  "en": ": The agent executes tasks directly without a dedicated planning phase. Use this for simple, highly localized tasks that can be completed quickly, such as variable renaming, running a specific Bash command, or small refactors."
+ },
+ {
+  "id": 1723,
+  "en": ": The agent follows the skill’s instructions while working on\nyour task."
+ },
+ {
+  "id": 1724,
+  "en": ": The agent never executes terminal commands without prompting (except those explicitly added to your configurable Allow list)."
+ },
+ {
+  "id": 1725,
+  "en": ": The agent only renders images from URLs that\nare allowed."
+ },
+ {
+  "id": 1726,
+  "en": ": The agent operates directly in your active folders."
+ },
+ {
+  "id": 1727,
+  "en": ": The agent operates in an isolated Git worktree."
+ },
+ {
+  "id": 1728,
+  "en": ": The agent pauses and prompts for your explicit approval before proceeding."
+ },
+ {
+  "id": 1729,
+  "en": ": The agent pauses mid-task to ask structured questions with predefined options and branches on the response."
+ },
+ {
+  "id": 1730,
+  "en": ": The agent plans thoroughly before executing tasks. In this mode, the agent organizes its work in"
+ },
+ {
+  "id": 1731,
+  "en": ": The agent presents the plan artifact for your\nreview. Once you review, comment on, or approve the plan, the agent\ntransitions into execution mode."
+ },
+ {
+  "id": 1732,
+  "en": ": The agent presents the plan artifact in the review pane. You can review the\nproposed steps, leave inline annotations, or adjust individual tasks."
+ },
+ {
+  "id": 1733,
+  "en": ": The agent reads files, inspects call\ngraphs, and analyzes dependencies without writing code prematurely."
+ },
+ {
+  "id": 1734,
+  "en": ": The agent respects"
+ },
+ {
+  "id": 1735,
+  "en": ": The agent works directly in your active local folders or Git checkouts. Best for quick, interactive edits in your current working folder."
+ },
+ {
+  "id": 1736,
+  "en": ": The agent writes changes directly without prompting\n(maximizes autonomy, but increases risk of overwriting code without review)."
+ },
+ {
+  "id": 1737,
+  "en": ": The confirmation prompt includes a specific option to"
+ },
+ {
+  "id": 1738,
+  "en": ": The coordinator that takes over once you approve the prompt.\nSentinel records your request, routes tasks, posts periodic progress\nupdates, and spawns the"
+ },
+ {
+  "id": 1739,
+  "en": ": The default model for new agents and configurations has been updated to"
+ },
+ {
+  "id": 1740,
+  "en": ": The editing model used inside the CLI prompt\nitself. Defaults to"
+ },
+ {
+  "id": 1741,
+  "en": ": The final reviewer spawned by"
+ },
+ {
+  "id": 1742,
+  "en": ": The local connection now propagates terminal trajectory errors from the"
+ },
+ {
+  "id": 1743,
+  "en": ": The main agent automatically spawns subagents to perform background operations such as looking up documentation, running builds, or validating a fix."
+ },
+ {
+  "id": 1744,
+  "en": ": The main agent can dynamically choose to define and invoke subagents to complete focused subtasks, thereby not polluting the main agents’ context window and allowing for parallelism of work."
+ },
+ {
+  "id": 1745,
+  "en": ": The microphone server is intended for local connections forwarded through SSH tunnels. Keep it bound to loopback so external devices on your network can’t access the audio stream."
+ },
+ {
+  "id": 1746,
+  "en": ": The name is read when the daemon starts; run"
+ },
+ {
+  "id": 1747,
+  "en": ": The newest"
+ },
+ {
+  "id": 1748,
+  "en": ": The panel shows a list of active and completed subagents, including surface-level details such as their status (such as running, done, or killed) and the current step they’re executing."
+ },
+ {
+  "id": 1749,
+  "en": ": The parent agent can interrupt a subagent by sending a message or terminating it."
+ },
+ {
+  "id": 1750,
+  "en": ": The plugin name appears in the"
+ },
+ {
+  "id": 1751,
+  "en": ": The prompt includes an option to"
+ },
+ {
+  "id": 1752,
+  "en": ": The right side of the CLI statusline displays your remaining credit count (for example,"
+ },
+ {
+  "id": 1753,
+  "en": ": The same agent can be dynamically called as a tool by a coordinator agent, as is standard."
+ },
+ {
+  "id": 1754,
+  "en": ": The sandbox is off and every terminal command requires approval. The agent can read and write the workspace, and needs approval for anything else."
+ },
+ {
+  "id": 1755,
+  "en": ": The selected strategy is expanded into a proof plan whose subproblems have clear goals and explicit dependencies. The resulting dependency graph allows independent subproblems to run in parallel, while dependent ones follow topological order."
+ },
+ {
+  "id": 1756,
+  "en": ": The server process terminated or the network tunnel dropped. Inspect the output of"
+ },
+ {
+  "id": 1757,
+  "en": ": The specialized role of the agent (such as “Codebase Researcher” or “Database Debugger”)."
+ },
+ {
+  "id": 1758,
+  "en": ": The subagent can either inherit the same workspace as its parent ("
+ },
+ {
+  "id": 1759,
+  "en": ": The subagent detail view features an interaction\nsection containing all pending approvals, where you can selectively approve\nor deny requests."
+ },
+ {
+  "id": 1760,
+  "en": ": The subagent runs using the specified model tier but does not inherit the parent’s existing conversation history (context window), starting with a clean slate."
+ },
+ {
+  "id": 1761,
+  "en": ": The text editor used to view artifacts or compose\nprompts (using"
+ },
+ {
+  "id": 1762,
+  "en": ": The unique target subagent ID."
+ },
+ {
+  "id": 1763,
+  "en": ": The “front-desk manager” of the project that does not write code, analyze logs, or make technical decisions. It focuses entirely on structuring user intent, spawning the Orchestrator, and supervising overall task completion."
+ },
+ {
+  "id": 1764,
+  "en": ": These emulators support advanced clip channels."
+ },
+ {
+  "id": 1765,
+  "en": ": This approval loop ensures that you remain in the driver’s seat, allowing the agent to operate with high autonomy while maintaining strict human-in-the-loop validation."
+ },
+ {
+  "id": 1766,
+  "en": ": This file lives in"
+ },
+ {
+  "id": 1767,
+  "en": ": To allow developers to use"
+ },
+ {
+  "id": 1768,
+  "en": ": To authenticate using Gemini Enterprise or Vertex AI, set your project configuration:"
+ },
+ {
+  "id": 1769,
+  "en": ": To keep you in your flow, Antigravity CLI displays a\nfast-path alert directly above your prompt box when a subagent requests\npermission."
+ },
+ {
+  "id": 1770,
+  "en": ": To let specific commands run outside the sandbox without disabling it entirely, add an"
+ },
+ {
+  "id": 1771,
+  "en": ": To prevent merge conflicts and race conditions,\nthe"
+ },
+ {
+  "id": 1772,
+  "en": ": To reset to default, delete the"
+ },
+ {
+  "id": 1773,
+  "en": ": To switch to a different Google Cloud project or location, log out of Antigravity App and log back in to select your new project or region. Ensure the"
+ },
+ {
+  "id": 1774,
+  "en": ": To switch to a different Google Cloud project or location, log out of the Antigravity CLI or the Antigravity App, then log back in to select your new project or region."
+ },
+ {
+  "id": 1775,
+  "en": ": Toggle a plugin without removing its files:"
+ },
+ {
+  "id": 1776,
+  "en": ": Toggle or set the terminal title interactively."
+ },
+ {
+  "id": 1777,
+  "en": ": Toggle status line elements interactively."
+ },
+ {
+  "id": 1778,
+  "en": ": Toggles the display of helpful usage tips while\nthe agent is generating responses."
+ },
+ {
+  "id": 1779,
+  "en": ": Track context window compaction notifications over WebSockets and intercept them using"
+ },
+ {
+  "id": 1780,
+  "en": ": Track, inspect, or terminate background subagents running concurrently during your active session."
+ },
+ {
+  "id": 1781,
+  "en": ": Tracks the milestone roadmap, active workstreams,\nand dependency flow."
+ },
+ {
+  "id": 1782,
+  "en": ": Turning high-level concepts into interactive UI components and dynamic data visualizations that improve your user experience."
+ },
+ {
+  "id": 1783,
+  "en": ": Turns the sandbox on for the session, overriding"
+ },
+ {
+  "id": 1784,
+  "en": ": Type"
+ },
+ {
+  "id": 1785,
+  "en": ": Type a trailing backslash"
+ },
+ {
+  "id": 1786,
+  "en": ": Type or edit a rule in the input field:"
+ },
+ {
+  "id": 1787,
+  "en": ": Type your feedback and press"
+ },
+ {
+  "id": 1788,
+  "en": ": Type-annotated policies, hooks, and triggers parameters on"
+ },
+ {
+  "id": 1789,
+  "en": ": Unconfigured MCP tool calls prompt for approval."
+ },
+ {
+  "id": 1790,
+  "en": ": Unconfigured terminal commands ("
+ },
+ {
+  "id": 1791,
+  "en": ": Under"
+ },
+ {
+  "id": 1792,
+  "en": ": Under the"
+ },
+ {
+  "id": 1793,
+  "en": ": Update your CLI installation."
+ },
+ {
+  "id": 1794,
+  "en": ": Updated"
+ },
+ {
+  "id": 1795,
+  "en": ": Updated CLI interactive loop spinner to list all active tool names when running concurrent tool calls (for example,"
+ },
+ {
+  "id": 1796,
+  "en": ": Updated the SDK model config and wrapper to support specifying"
+ },
+ {
+  "id": 1797,
+  "en": ": Updated the default image generation model ("
+ },
+ {
+  "id": 1798,
+  "en": ": Upgraded the default inference model to"
+ },
+ {
+  "id": 1799,
+  "en": ": Upgrades the default generative text model in the Python SDK to"
+ },
+ {
+  "id": 1800,
+  "en": ": Upgrading frameworks, modernizing\nlegacy APIs, or changing dozens of files across coupled subsystems."
+ },
+ {
+  "id": 1801,
+  "en": ": Use"
+ },
+ {
+  "id": 1802,
+  "en": ": Use the keyboard shortcut"
+ },
+ {
+  "id": 1803,
+  "en": ": Used by the generative image tool when the agent produces a UI mockup, generates images to populate a web page or application, creates system or architecture diagrams, or performs other generative image tasks."
+ },
+ {
+  "id": 1804,
+  "en": ": Validates work against the selected integrity mode and checks\ntest evidence against real command output, ensuring tests genuinely passed\nrather than being mocked or skipped."
+ },
+ {
+  "id": 1805,
+  "en": ": Version 0.140.0 or later on macOS or Linux."
+ },
+ {
+  "id": 1806,
+  "en": ": Version 1.90 or later on macOS, Linux, or Windows."
+ },
+ {
+  "id": 1807,
+  "en": ": View all available slash commands and default keybindings."
+ },
+ {
+  "id": 1808,
+  "en": ": View all available slash commands and keybindings."
+ },
+ {
+  "id": 1809,
+  "en": ": View all available slash commands."
+ },
+ {
+  "id": 1810,
+  "en": ": View all installed plugins, their enabled or\ndisabled state, version, source, and component counts. Pass"
+ },
+ {
+  "id": 1811,
+  "en": ": View all slash commands and\nkeyboard shortcuts in the Antigravity CLI."
+ },
+ {
+  "id": 1812,
+  "en": ": View all staged and unstaged working tree changes."
+ },
+ {
+  "id": 1813,
+  "en": ": View and configure your installed plugins:"
+ },
+ {
+  "id": 1814,
+  "en": ": View and customize keyboard shortcut configurations."
+ },
+ {
+  "id": 1815,
+  "en": ": View and manage your credits interactively in the TUI."
+ },
+ {
+  "id": 1816,
+  "en": ": View current resource access grants."
+ },
+ {
+  "id": 1817,
+  "en": ": View the contents of a file."
+ },
+ {
+  "id": 1818,
+  "en": ": View the rules configured for the selected scope:"
+ },
+ {
+  "id": 1819,
+  "en": ": Visit the"
+ },
+ {
+  "id": 1820,
+  "en": ": Visual Studio 2026 (version 17.8 or later) on Windows 10 or 11."
+ },
+ {
+  "id": 1821,
+  "en": ": Visual asset files (such as PNG, JPG, WebP, SVG, MP4, or WebM media) are grouped into a dedicated"
+ },
+ {
+  "id": 1822,
+  "en": ": Voice dictation requires an updated\nauthentication permission granted at sign-in. If your active session was\nauthenticated before voice dictation became available, transcription fails. Run"
+ },
+ {
+  "id": 1823,
+  "en": ": Waits for more context before suggesting."
+ },
+ {
+  "id": 1824,
+  "en": ": We heard the feedback that the agents were still not capable enough to determine exactly when to be using the browser. So for now, we’ve made it such that an explicit slash command controls these behaviors. When used, the agent diligently uses the browser primitives, and when not, it ignores them."
+ },
+ {
+  "id": 1825,
+  "en": ": We’re working on Gemma support — bringing the full agent runtime to open models you can run and fine-tune yourself."
+ },
+ {
+  "id": 1826,
+  "en": ": When Kitty graphics image mode is active, press"
+ },
+ {
+  "id": 1827,
+  "en": ": When a conversation starts, the agent sees a list of available\nskills with their names and descriptions."
+ },
+ {
+  "id": 1828,
+  "en": ": When a project is created, it starts with the"
+ },
+ {
+  "id": 1829,
+  "en": ": When a worker proposes a protected terminal command\nor file edit outside trusted scopes, the authorization prompt surfaces to your\ninterface for confirmation."
+ },
+ {
+  "id": 1830,
+  "en": ": When awoken, the agent retains all context from its prior execution turns."
+ },
+ {
+  "id": 1831,
+  "en": ": When declaring remote SSE, Streamable HTTP, or WebSocket-based MCP connections, you must define the"
+ },
+ {
+  "id": 1832,
+  "en": ": When driving Chrome sessions,"
+ },
+ {
+  "id": 1833,
+  "en": ": When enabled ("
+ },
+ {
+  "id": 1834,
+  "en": ": When enabled, Antigravity uses the contents of your clipboard to improve completion accuracy."
+ },
+ {
+  "id": 1835,
+  "en": ": When enabled, text inserted using Tab is highlighted so you can track changes easily."
+ },
+ {
+  "id": 1836,
+  "en": ": When network access is enabled, domains allowed under"
+ },
+ {
+  "id": 1837,
+  "en": ": When refactoring architectural components across\nmultiple files or packages."
+ },
+ {
+  "id": 1838,
+  "en": ": When restructuring modules, upgrading libraries, or\nrefactoring interfaces across multiple files."
+ },
+ {
+  "id": 1839,
+  "en": ": When starting a feature with open questions,\ntrade-offs, or missing specifications."
+ },
+ {
+  "id": 1840,
+  "en": ": When starting a feature with open questions,\nunknown constraints, or competing architectural approaches."
+ },
+ {
+  "id": 1841,
+  "en": ": When the agent generates or modifies files that require your approval, a notification appears in your terminal status bar."
+ },
+ {
+  "id": 1842,
+  "en": ": When the agent pauses for a tool confirmation ("
+ },
+ {
+  "id": 1843,
+  "en": ": When the agent uses the internal"
+ },
+ {
+  "id": 1844,
+  "en": ": When using"
+ },
+ {
+  "id": 1845,
+  "en": ": When you exit the interactive CLI ("
+ },
+ {
+  "id": 1846,
+  "en": ": When you want to review and guide the agent’s\nproposed steps before any code modifications occur."
+ },
+ {
+  "id": 1847,
+  "en": ": When you want to review and shape the agent’s\nstrategy before any code modifications occur."
+ },
+ {
+  "id": 1848,
+  "en": ": When your remaining AI credits drop below the warning threshold, the statusline indicator highlights to warn you that your limits are near."
+ },
+ {
+  "id": 1849,
+  "en": ": While Antigravity CLI preserves support for workspace skills, rules, and MCP servers, certain customized terminal themes or experimental visual overlays from Gemini CLI might not be supported."
+ },
+ {
+  "id": 1850,
+  "en": ": While in a conversation, type ‘/btw’ in the input and select the ‘btw’ option in the menu to write a message to an ephemeral, single-response agent that has the context of your current conversation."
+ },
+ {
+  "id": 1851,
+  "en": ": With so many parallel processes, in a naive implementation, if a subagent enters an infinite loop, hangs during a compile, or gets stuck in blocked I/O, it would stall the entire team. We use the new Scheduled Tasks primitive to set a background recurring cron that checks progress files that the various subagents contribute to, and if the timestamp has been stale for too long, the Sentinel terminates and respawns it."
+ },
+ {
+  "id": 1852,
+  "en": ": With tasks this large and complex, context windows rapidly fill up, so the Orchestrator tracks its cumulative subagent spawn count. Once it hits a limit, it dumps its complete state into handoff files, kills its own background tasks, and invokes a subagent with the same goals and permissions. This successor subagent resumes execution smoothly from the files while the parent Orchestrator terminates, minimizing context length limitations."
+ },
+ {
+  "id": 1853,
+  "en": ": Within the synthesis tree, each node reads a sample of candidates together with their critiques and produces an improved solution. If the synthesized solution fails, the network reruns with the accumulated objections."
+ },
+ {
+  "id": 1854,
+  "en": ": Working locally operates directly in the existing folders. Using"
+ },
+ {
+  "id": 1855,
+  "en": ": Workspace folders and paths allowed under"
+ },
+ {
+  "id": 1856,
+  "en": ": Write a"
+ },
+ {
+  "id": 1857,
+  "en": ": Write effective prompts for the agent."
+ },
+ {
+  "id": 1858,
+  "en": ": Xcode 27 beta 6 or later on macOS."
+ },
+ {
+  "id": 1859,
+  "en": ": You can approve a pending subagent permission instantly using"
+ },
+ {
+  "id": 1860,
+  "en": ": You can cancel a running subagent by clicking"
+ },
+ {
+  "id": 1861,
+  "en": ": You can configure a project to work in multiple folders, allowing agents to operate across different codebases within the same conversation."
+ },
+ {
+  "id": 1862,
+  "en": ": You can directly monitor the progress of any subagent by clicking into its conversation in the subagent panel or pressing"
+ },
+ {
+  "id": 1863,
+  "en": ": You can explicitly trigger structured planning and generate an implementation plan artifact at any time using the"
+ },
+ {
+  "id": 1864,
+  "en": ": You can individually turn off Autocomplete, Tab-to-Jump, Supercomplete, or Tab-to-Import."
+ },
+ {
+  "id": 1865,
+  "en": ": You can inspect interactive plans, review visual code diffs, and play back browser recordings of the agent’s UI actions directly within the app interface."
+ },
+ {
+  "id": 1866,
+  "en": ": You can now define hooks in a simple JSON format, allowing you to intercept and control the Antigravity agent’s behavior."
+ },
+ {
+  "id": 1867,
+  "en": ": You can pipe live agent metadata (JSON format containing the current working directory, active model, token usage, state, and more) directly into your own custom shell scripts to generate dynamic status bars or terminal window titles."
+ },
+ {
+  "id": 1868,
+  "en": ": You can purchase AI credits or upgrade your subscription, which opens a panel containing direct pricing and subscription portal links."
+ },
+ {
+  "id": 1869,
+  "en": ": You can seamlessly deploy your apps directly through the agent using agent skills, or by using the platform-agnostic Firebase CLI and GitHub."
+ },
+ {
+  "id": 1870,
+  "en": ": You can select"
+ },
+ {
+  "id": 1871,
+  "en": ": You can start recording by pressing"
+ },
+ {
+  "id": 1872,
+  "en": ": You can still easily deploy your projects to Firebase, communicate with Firebase services using the Firebase CLI, and test your functions locally as you always have."
+ },
+ {
+  "id": 1873,
+  "en": ": You cannot toggle settings in the settings panel from the remote web interface; to change settings, use the CLI."
+ },
+ {
+  "id": 1874,
+  "en": ": You retain full control to leave inline comments,\nrequest adjustments, or click"
+ },
+ {
+  "id": 1875,
+  "en": ": You run"
+ },
+ {
+  "id": 1876,
+  "en": ": Your code, prompts, and agent transcripts are"
+ },
+ {
+  "id": 1877,
+  "en": ": Your comments are delivered to the agent as your next message, formatted as"
+ },
+ {
+  "id": 1878,
+  "en": ": Your customer telemetry and model interactions are logged directly to the Google Cloud project corresponding to the license you select. You can maintain"
+ },
+ {
+  "id": 1879,
+  "en": ": Your project folders are mounted read-write. Paths allowed under"
+ },
+ {
+  "id": 1880,
+  "en": ": Your remaining AI Premium credits."
+ },
+ {
+  "id": 1881,
+  "en": ": Your stored credentials predate voice dictation support. Execute"
+ },
+ {
+  "id": 1882,
+  "en": ": a message you send while earlier messages are still queued now goes to the agent together with them, in order, instead of joining the queue, and a message that fails to send mid-turn goes back to the queue instead of being lost."
+ },
+ {
+  "id": 1883,
+  "en": ": ask background\nquestions without adding tokens to your active trajectory."
+ },
+ {
+  "id": 1884,
+  "en": ": balanced speed and reasoning quality for everyday software\nengineering tasks."
+ },
+ {
+  "id": 1885,
+  "en": ": before concluding, the agent is instructed to\nmap every deliverable in your original request to concrete evidence, such as\nfile contents, test results, and build logs."
+ },
+ {
+  "id": 1886,
+  "en": ": browse all cross-surface\nslash commands in Google Antigravity."
+ },
+ {
+  "id": 1887,
+  "en": ": deeper reasoning for complex architecture, subtle bug\ninvestigations, and multi-file refactoring."
+ },
+ {
+  "id": 1888,
+  "en": ": displays the active in-context checkpoint along with a count\nof historical checkpoints that have already been summarized. Use"
+ },
+ {
+  "id": 1889,
+  "en": ": every browser session is recorded and saved to the\nconversation’s artifacts as a WebM video. The recording is generated\nasynchronously, and the agent lets you know when it’s available."
+ },
+ {
+  "id": 1890,
+  "en": ": extra-high reasoning, available only for models that publish an"
+ },
+ {
+  "id": 1891,
+  "en": ": faster responses and lighter reasoning, well suited for quick\nlookups, syntax checks, and straightforward edits."
+ },
+ {
+  "id": 1892,
+  "en": ": for recurring check-ins during a long goal, use"
+ },
+ {
+  "id": 1893,
+  "en": ": goal mode doesn’t force the agent to continue while\nsubagents or background tasks it depends on are still running, so delegated\nwork finishes normally."
+ },
+ {
+  "id": 1894,
+  "en": ": if"
+ },
+ {
+  "id": 1895,
+  "en": ": if an existing rule or skill was used but\nfailed, was outdated, or missed an edge case, the agent updates it rather\nthan creating a duplicate."
+ },
+ {
+  "id": 1896,
+  "en": ": instead of failing with an error asking for"
+ },
+ {
+  "id": 1897,
+  "en": ": keep the default"
+ },
+ {
+  "id": 1898,
+  "en": ": learn about supported models and reasoning\ncapabilities."
+ },
+ {
+  "id": 1899,
+  "en": ": like other"
+ },
+ {
+  "id": 1900,
+  "en": ": list the packages, services, or files in scope so the\nagent doesn’t stop early or expand indefinitely."
+ },
+ {
+  "id": 1901,
+  "en": ": lists loaded"
+ },
+ {
+  "id": 1902,
+  "en": ": neither your"
+ },
+ {
+  "id": 1903,
+  "en": ": on a highlighted setting they switch to the previous or next value and save it right away, without opening the dropdown, and the footer shows a"
+ },
+ {
+  "id": 1904,
+  "en": ": only after you explicitly approve does the agent create or update\nthe files."
+ },
+ {
+  "id": 1905,
+  "en": ": pass the"
+ },
+ {
+  "id": 1906,
+  "en": ": remaining token capacity before reaching the model’s context\nlimit."
+ },
+ {
+  "id": 1907,
+  "en": ": represents remaining available capacity in the model’s\ncontext window."
+ },
+ {
+  "id": 1908,
+  "en": ": represents tokens currently in use, color-coded by\ncategory (system instructions, user messages, agent responses, tool calls, and\nloaded customizations)."
+ },
+ {
+  "id": 1909,
+  "en": ": run"
+ },
+ {
+  "id": 1910,
+  "en": ": switch between\nsaved conversation threads."
+ },
+ {
+  "id": 1911,
+  "en": ": tell the agent to list or cancel its schedules. It uses\nits task manager tool to show active timers and jobs and to kill the one you\nname."
+ },
+ {
+  "id": 1912,
+  "en": ": the"
+ },
+ {
+  "id": 1913,
+  "en": ": the CLI now sets"
+ },
+ {
+  "id": 1914,
+  "en": ": the agent analyzes your recent messages for explicit\ncorrections (“no,” “instead,” “that failed”), compares failed attempts with\nthe eventual fix, and isolates the pivotal change and its root cause."
+ },
+ {
+  "id": 1915,
+  "en": ": the agent creates a"
+ },
+ {
+  "id": 1916,
+  "en": ": the agent decides whether the lesson is a"
+ },
+ {
+  "id": 1917,
+  "en": ": the agent ends its turn after creating the schedule rather\nthan idling in a shell"
+ },
+ {
+  "id": 1918,
+  "en": ": the agent inspects your existing rules and skills, or the\nbuilt-in customizations guide, so new files match the exact frontmatter and\ndirectory conventions your project already uses."
+ },
+ {
+  "id": 1919,
+  "en": ": the agent never edits configuration files\nimmediately. It drafts a proposal artifact for your review first."
+ },
+ {
+  "id": 1920,
+  "en": ": the artifact requests feedback. Add inline comments to\nadjust the scope, wording, or location."
+ },
+ {
+  "id": 1921,
+  "en": ": the highest reasoning budget, available only for models that\npublish a"
+ }
+]

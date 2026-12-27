@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "en": "Copy CLI install command: agy plugin install courtlistener@antigravity-plugins-partners"
+ },
+ {
+  "id": 1,
+  "en": "Copy CLI install command: agy plugin install courtroom5@antigravity-plugins-partners"
+ },
+ {
+  "id": 2,
+  "en": "Copy CLI install command: agy plugin install forge-agent-lens@antigravity-plugins-partners"
+ },
+ {
+  "id": 3,
+  "en": "Copy CLI install command: agy plugin install harvey@antigravity-plugins-partners"
+ },
+ {
+  "id": 4,
+  "en": "Copy CLI install command: agy plugin install lawve@antigravity-plugins-partners"
+ },
+ {
+  "id": 5,
+  "en": "Copy CLI install command: agy plugin install legal-data-hunter@antigravity-plugins-partners"
+ },
+ {
+  "id": 6,
+  "en": "Copy CLI install command: agy plugin install legalquants@antigravity-plugins-partners"
+ },
+ {
+  "id": 7,
+  "en": "Copy CLI install command: agy plugin install trellis-law@antigravity-plugins-partners"
+ },
+ {
+  "id": 8,
+  "en": "Copy deep link URL"
+ },
+ {
+  "id": 9,
+  "en": "Copy: agy plugin install courtlistener@antigravity-plugins-partners"
+ },
+ {
+  "id": 10,
+  "en": "Copy: agy plugin install courtroom5@antigravity-plugins-partners"
+ },
+ {
+  "id": 11,
+  "en": "Copy: agy plugin install forge-agent-lens@antigravity-plugins-partners"
+ },
+ {
+  "id": 12,
+  "en": "Copy: agy plugin install harvey@antigravity-plugins-partners"
+ },
+ {
+  "id": 13,
+  "en": "Copy: agy plugin install lawve@antigravity-plugins-partners"
+ },
+ {
+  "id": 14,
+  "en": "Copy: agy plugin install legal-data-hunter@antigravity-plugins-partners"
+ },
+ {
+  "id": 15,
+  "en": "Copy: agy plugin install legalquants@antigravity-plugins-partners"
+ },
+ {
+  "id": 16,
+  "en": "Copy: agy plugin install trellis-law@antigravity-plugins-partners"
+ },
+ {
+  "id": 17,
+  "en": "CoreWeave Forge Agent Lens external documentation"
+ },
+ {
+  "id": 18,
+  "en": "Count prefixes also work with"
+ },
+ {
+  "id": 19,
+  "en": "CourtListener external documentation"
+ },
+ {
+  "id": 20,
+  "en": "Courtroom5 external documentation"
+ },
+ {
+  "id": 21,
+  "en": "Create a button that opens a pre-filled prompt directly in the Antigravity app. Add it to your README, docs, or website with light, dark, or automatic theme support."
+ },
+ {
+  "id": 22,
+  "en": "Cursor source"
+ },
+ {
+  "id": 23,
+  "en": "Cursor user rules and settings in its app database"
+ },
+ {
+  "id": 24,
+  "en": "Default (32px)"
+ },
+ {
+  "id": 25,
+  "en": "Describe what Antigravity should build or paste an antigravity://open?prompt= URL"
+ },
+ {
+  "id": 26,
+  "en": "Destination in plugin"
+ },
+ {
+  "id": 27,
+  "en": "Direct access to the US state trial court system, enabling legal research and insights on cases, verdicts, judges, attorneys, motions, litigation trends, and more - all grounded and sourced from tr…"
+ },
+ {
+  "id": 28,
+  "en": "Disable or revert a migration"
+ },
+ {
+  "id": 29,
+  "en": "Discovered when a workspace is open (agent warns that importing makes it global)"
+ },
+ {
+  "id": 30,
+  "en": "Do not abuse, harm, interfere with, or disrupt the Service. This includes, but is not limited to: (a) using entitlements or credentials (such as OAuth tokens) provided by the Antigravity service directly within third-party software, tools, or services outside the official Antigravity runtime; (b) modifying or bypassing the Antigravity runtime, or repurposing the Antigravity harness to act as a raw model proxy for an external agent loop or inference backend; or (c) sharing, pooling, or reselling individual entitlements across multiple users. However, running the unmodified Antigravity harness through its supported interfaces—such as wrapping it with a third-party user interface (e.g., via agent client protocol), calling it as a tool or subagent from another harness, using the Antigravity CLI in headless mode, or configuring it through supported customization and extension mechanisms (such as custom agents, MCP servers, skills, rules, hooks, plugins, or supported prompt extensions)—is permitted. Violations may result in suspension of your Antigravity access with an appeal path for re-enablement. This will have no impact on your broader Google account."
+ },
+ {
+  "id": 31,
+  "en": "Download official Google Antigravity logos, product icons, wordmarks, and generate customizable Open in Antigravity buttons."
+ },
+ {
+  "id": 32,
+  "en": "Dynamic Client Registration with a redirect URI allowlist"
+ },
+ {
+  "id": 33,
+  "en": "Each row reports the full conversation"
+ },
+ {
+  "id": 34,
+  "en": "Each row shows its own disk size, while the"
+ },
+ {
+  "id": 35,
+  "en": "Embed snippet format"
+ },
+ {
+  "id": 36,
+  "en": "End-to-end CLI walkthrough: inspecting ~/.claude/plugins/release-tools, importing it with agy plugin import claude, checking agy plugin list, and invoking /release-tools:deploy-check inside agy."
+ },
+ {
+  "id": 37,
+  "en": "Environment-backed headers and bearer tokens"
+ },
+ {
+  "id": 38,
+  "en": "Example output:"
+ },
+ {
+  "id": 39,
+  "en": "Execute a multi-agent workflow script."
+ },
+ {
+  "id": 40,
+  "en": "Expand or collapse a group"
+ },
+ {
+  "id": 41,
+  "en": "Experimental APIs and beta namespace"
+ },
+ {
+  "id": 42,
+  "en": "Explicit confirmation"
+ },
+ {
+  "id": 43,
+  "en": "Export Google Antigravity agent, model, tool, and sub-agent spans through the CoreWeave Forge SDK."
+ },
+ {
+  "id": 44,
+  "en": "Extract repeatable logic into"
+ },
+ {
+  "id": 45,
+  "en": "Find files by pattern (legacy; off by default)."
+ },
+ {
+  "id": 46,
+  "en": "Finish and configure MCP variables"
+ },
+ {
+  "id": 47,
+  "en": "Fixed an issue where a plugin that needs sign-in showed no sign-in button and no explanation when its authorization link was missing. The plugin page now shows a notice with a Try again button."
+ },
+ {
+  "id": 48,
+  "en": "Fixed an issue where an Always allow rule that your organization's administrator had blocked could be restored during a turn and approve an action without asking."
+ },
+ {
+  "id": 49,
+  "en": "Fixed an issue where conversations with a very large number of artifact files could stall for several seconds before every turn."
+ },
+ {
+  "id": 50,
+  "en": "Fixed an issue where pressing Send or Stop right after speaking quickly could cut the last word or two from your dictated prompt."
+ },
+ {
+  "id": 51,
+  "en": "Fixed an issue where some emoji and words in Persian, Urdu, Hindi, and Malayalam in your prompts were altered before they reached the agent."
+ },
+ {
+  "id": 52,
+  "en": "Fixed an issue where the Swarm panel could get stuck on Reconnecting in long-running swarms with hundreds of members."
+ },
+ {
+  "id": 53,
+  "en": "Fixed an issue where the agent's reply could stay hidden inside the collapsed Worked for section when an MCP App appeared at the end of the same turn."
+ },
+ {
+  "id": 54,
+  "en": "Flag / Argument"
+ },
+ {
+  "id": 55,
+  "en": "Follow these guidelines when writing negative triggers:"
+ },
+ {
+  "id": 56,
+  "en": "For IntelliJ-based IDEs, Zed, or Xcode, refer to"
+ },
+ {
+  "id": 57,
+  "en": "For a complete walkthrough of the interactive picker, workspace grouping,\nkeyboard shortcuts, and how the directory-scoped session cache works, refer to\nthe dedicated"
+ },
+ {
+  "id": 58,
+  "en": "For example, you can register turn, tool-decision, post-tool, and error hooks\ntogether in a single list:"
+ },
+ {
+  "id": 59,
+  "en": "From the Home screen"
+ },
+ {
+  "id": 60,
+  "en": "Gemini 4 Neon or Gemini 4 Carbon"
+ },
+ {
+  "id": 61,
+  "en": "Generate button"
+ },
+ {
+  "id": 62,
+  "en": "Global instructions ("
+ },
+ {
+  "id": 63,
+  "en": "Greyed-out models are shown for reference and require a paid Google AI Pro or Google AI Ultra plan. See"
+ },
+ {
+  "id": 64,
+  "en": "Grouped\nView"
+ },
+ {
+  "id": 65,
+  "en": "Grouped View"
+ },
+ {
+  "id": 66,
+  "en": "Grouping conversations by workspace"
+ },
+ {
+  "id": 67,
+  "en": "Handle interactive"
+ },
+ {
+  "id": 68,
+  "en": "Harvey external documentation"
+ },
+ {
+  "id": 69,
+  "en": "Hong Kong"
+ },
+ {
+  "id": 70,
+  "en": "Hooks and permissions in"
+ },
+ {
+  "id": 71,
+  "en": "Hosted HTTPS MCP plugins can authenticate users across both local surfaces\n(Antigravity App, Antigravity CLI, and Antigravity IDE) and"
+ },
+ {
+  "id": 72,
+  "en": "Hosted HTTPS MCP plugins using OAuth either support open"
+ },
+ {
+  "id": 73,
+  "en": "How Claude Code files are converted"
+ },
+ {
+  "id": 74,
+  "en": "How Codex"
+ },
+ {
+  "id": 75,
+  "en": "How Codex config.toml MCP servers convert"
+ },
+ {
+  "id": 76,
+  "en": "How Cursor"
+ },
+ {
+  "id": 77,
+  "en": "How Cursor .mdc rules map to Antigravity rules"
+ },
+ {
+  "id": 78,
+  "en": "How it imports"
+ },
+ {
+  "id": 79,
+  "en": "How to fit skills within limits"
+ },
+ {
+  "id": 80,
+  "en": "If any migrated MCP server uses"
+ },
+ {
+  "id": 81,
+  "en": "If any server declares"
+ },
+ {
+  "id": 82,
+  "en": "If no MCP server declares"
+ },
+ {
+  "id": 83,
+  "en": "If no conversation matches the ID—or if a short prefix matches more than one\nconversation—the CLI reports an error instead of opening the picker."
+ },
+ {
+  "id": 84,
+  "en": "If no server declares"
+ },
+ {
+  "id": 85,
+  "en": "If no variables are needed, the plugin loads automatically and is ready on your next turn."
+ },
+ {
+  "id": 86,
+  "en": "If the experiment fails, run the printed"
+ },
+ {
+  "id": 87,
+  "en": "If you are accessing the Service through Gemini for business, Google Cloud Platform, or Google Workspace, then you are subject to the terms of use accepted or signed by your administrator applicable to such service. Your use of Antigravity Marketplace remains subject to the terms below."
+ },
+ {
+  "id": 88,
+  "en": "If you are building an interactive human-in-the-loop agent and want the model to\nask clarifying questions, explicitly include"
+ },
+ {
+  "id": 89,
+  "en": "If you provide client credentials manually or register a pre-registered OAuth client, ensure the matching redirect URI is registered in your OAuth provider (register both if your MCP server is also used with"
+ },
+ {
+  "id": 90,
+  "en": "If you selected"
+ },
+ {
+  "id": 91,
+  "en": "If you want to use Antigravity without leaving Cursor, you can install the"
+ },
+ {
+  "id": 92,
+  "en": "If your"
+ },
+ {
+  "id": 93,
+  "en": "If your organization authenticates through an external identity provider (such as Okta or Microsoft Entra ID),"
+ },
+ {
+  "id": 94,
+  "en": "Image format"
+ },
+ {
+  "id": 95,
+  "en": "Import in the Antigravity App"
+ },
+ {
+  "id": 96,
+  "en": "Import plugins via CLI (optional)"
+ },
+ {
+  "id": 97,
+  "en": "Import your Claude Code MCP servers, skills, slash commands, custom subagents, and"
+ },
+ {
+  "id": 98,
+  "en": "Import your Claude Code MCP servers, skills, slash commands, subagents, CLAUDE.md instructions, and plugins into Google Antigravity in one reversible plugin."
+ },
+ {
+  "id": 99,
+  "en": "Import your Codex"
+ },
+ {
+  "id": 100,
+  "en": "Import your Codex config.toml MCP servers, skills, custom prompts, and AGENTS.md instructions into Google Antigravity in one reversible plugin."
+ },
+ {
+  "id": 101,
+  "en": "Import your Cursor MCP servers and"
+ },
+ {
+  "id": 102,
+  "en": "Import your Cursor MCP servers and .cursor/rules/*.mdc files into Google Antigravity as one reversible plugin, or use Antigravity directly inside Cursor."
+ },
+ {
+  "id": 103,
+  "en": "In Gemini Enterprise, Orchestrator only runs Gemini 4 Carbon (High) as the planner paired with Gemini 4 Hydrogen (High) as the executor (requires both models to be available); custom planner and executor selection (such as Gemini 4 Neon or Claude models) is available on Google AI Pro and Google AI Ultra only."
+ },
+ {
+  "id": 104,
+  "en": "In NORMAL mode, you can prefix motions, operators, single-key actions, and text\nobjects with a numeric count (up to"
+ },
+ {
+  "id": 105,
+  "en": "In VS Code, Visual Studio, or Eclipse, open the Antigravity panel and select"
+ },
+ {
+  "id": 106,
+  "en": "Inspect or block incoming user prompts ("
+ },
+ {
+  "id": 107,
+  "en": "Instruction files larger than 24 KB"
+ },
+ {
+  "id": 108,
+  "en": "Invoke a child subagent ("
+ },
+ {
+  "id": 109,
+  "en": "Invoked only when explicitly referenced"
+ },
+ {
+  "id": 110,
+  "en": "Jump to the first file of the previous or next turn (Per Turn view)"
+ },
+ {
+  "id": 111,
+  "en": "Jump to the next or previous change block across files, or to the next or previous match while a search is active"
+ },
+ {
+  "id": 112,
+  "en": "Keep exclusions brief"
+ },
+ {
+  "id": 113,
+  "en": "Keep using Cursor with the Antigravity extension"
+ },
+ {
+  "id": 114,
+  "en": "Lawve external documentation"
+ },
+ {
+  "id": 115,
+  "en": "Legacy SSE MCP servers"
+ },
+ {
+  "id": 116,
+  "en": "Legal Data Hunter external documentation"
+ },
+ {
+  "id": 117,
+  "en": "LegalQuants external documentation"
+ },
+ {
+  "id": 118,
+  "en": "Lifecycle stage"
+ },
+ {
+  "id": 119,
+  "en": "List available"
+ },
+ {
+  "id": 120,
+  "en": "List available custom agents."
+ },
+ {
+  "id": 121,
+  "en": "List directory contents (legacy; off by default)."
+ },
+ {
+  "id": 122,
+  "en": "List, clean, and compact saved conversations"
+ },
+ {
+  "id": 123,
+  "en": "Listing saved conversations"
+ },
+ {
+  "id": 124,
+  "en": "Listing, cleaning, and compacting saved conversations"
+ },
+ {
+  "id": 125,
+  "en": "Loaded automatically when relevant to the task"
+ },
+ {
+  "id": 126,
+  "en": "Loaded in every conversation"
+ },
+ {
+  "id": 127,
+  "en": "Log errors or return a custom recovery message string to the model."
+ },
+ {
+  "id": 128,
+  "en": "MCP servers and OAuth authorization servers can use CIMD to authenticate local Antigravity clients without requiring dynamic client registration or manual per-user"
+ },
+ {
+  "id": 129,
+  "en": "MCP servers convert"
+ },
+ {
+  "id": 130,
+  "en": "MCP servers, skills, custom prompts, and global"
+ },
+ {
+  "id": 131,
+  "en": "MCP servers, skills, prompts, and"
+ },
+ {
+  "id": 132,
+  "en": "Manage the"
+ },
+ {
+  "id": 133,
+  "en": "Manual or pre-registered client credentials"
+ },
+ {
+  "id": 134,
+  "en": "Marking and inspecting beta symbols"
+ },
+ {
+  "id": 135,
+  "en": "Match conversations older than the specified duration (for example,"
+ },
+ {
+  "id": 136,
+  "en": "Match conversations whose combined on-disk footprint is at least this size (for example,"
+ },
+ {
+  "id": 137,
+  "en": "Maximum number of conversations to display. Pass"
+ },
+ {
+  "id": 138,
+  "en": "Migrate from Claude Code"
+ },
+ {
+  "id": 139,
+  "en": "Migrate from Claude Code Antigravity App Get Started"
+ },
+ {
+  "id": 140,
+  "en": "Migrate from Claude Code | Google Antigravity Docs"
+ },
+ {
+  "id": 141,
+  "en": "Migrate from Codex"
+ },
+ {
+  "id": 142,
+  "en": "Migrate from Codex Antigravity App Get Started"
+ },
+ {
+  "id": 143,
+  "en": "Migrate from Codex | Google Antigravity Docs"
+ },
+ {
+  "id": 144,
+  "en": "Migrate from Cursor"
+ },
+ {
+  "id": 145,
+  "en": "Migrate from Cursor Antigravity App Get Started"
+ },
+ {
+  "id": 146,
+  "en": "Migrate from Cursor | Google Antigravity Docs"
+ },
+ {
+  "id": 147,
+  "en": "Migrate from Gemini CLI"
+ },
+ {
+  "id": 148,
+  "en": "Model selector upgrade prompts and drag-in links and conversations"
+ },
+ {
+  "id": 149,
+  "en": "Module-level preview symbols ("
+ },
+ {
+  "id": 150,
+  "en": "Name collisions"
+ },
+ {
+  "id": 151,
+  "en": "Name the right alternative"
+ },
+ {
+  "id": 152,
+  "en": "Natural language"
+ },
+ {
+  "id": 153,
+  "en": "No Dynamic Client Registration"
+ },
+ {
+  "id": 154,
+  "en": "No Dynamic Client Registration (pre-registered OAuth client)"
+ },
+ {
+  "id": 155,
+  "en": "November 30, 2026"
+ },
+ {
+  "id": 156,
+  "en": "OAuth for local surfaces and Remote Agents"
+ },
+ {
+  "id": 157,
+  "en": "OAuth redirect URI"
+ },
+ {
+  "id": 158,
+  "en": "OAuth redirect URIs"
+ },
+ {
+  "id": 159,
+  "en": "Observe completed model response text."
+ },
+ {
+  "id": 160,
+  "en": "Offload deep content to"
+ },
+ {
+  "id": 161,
+  "en": "On Windows shells ("
+ },
+ {
+  "id": 162,
+  "en": "Once created, your migrated plugin works in both the"
+ },
+ {
+  "id": 163,
+  "en": "One or more full conversation IDs (from"
+ },
+ {
+  "id": 164,
+  "en": "Open CoreWeave Forge Agent Lens in the Antigravity App"
+ },
+ {
+  "id": 165,
+  "en": "Open CoreWeave Forge Agent Lens plugin in Antigravity"
+ },
+ {
+  "id": 166,
+  "en": "Open CourtListener in the Antigravity App"
+ },
+ {
+  "id": 167,
+  "en": "Open CourtListener plugin in Antigravity"
+ },
+ {
+  "id": 168,
+  "en": "Open Courtroom5 in the Antigravity App"
+ },
+ {
+  "id": 169,
+  "en": "Open Courtroom5 plugin in Antigravity"
+ },
+ {
+  "id": 170,
+  "en": "Open Dynamic Client Registration (RFC 7591)"
+ },
+ {
+  "id": 171,
+  "en": "Open Harvey in the Antigravity App"
+ },
+ {
+  "id": 172,
+  "en": "Open Harvey plugin in Antigravity"
+ },
+ {
+  "id": 173,
+  "en": "Open Lawve in the Antigravity App"
+ },
+ {
+  "id": 174,
+  "en": "Open Lawve plugin in Antigravity"
+ },
+ {
+  "id": 175,
+  "en": "Open Legal Data Hunter in the Antigravity App"
+ },
+ {
+  "id": 176,
+  "en": "Open Legal Data Hunter plugin in Antigravity"
+ },
+ {
+  "id": 177,
+  "en": "Open LegalQuants in the Antigravity App"
+ },
+ {
+  "id": 178,
+  "en": "Open LegalQuants plugin in Antigravity"
+ },
+ {
+  "id": 179,
+  "en": "Open Trellis Law in the Antigravity App"
+ },
+ {
+  "id": 180,
+  "en": "Open Trellis Law plugin in Antigravity"
+ },
+ {
+  "id": 181,
+  "en": "Open in Antigravity Button"
+ },
+ {
+  "id": 182,
+  "en": "Open the previous or next turn’s diff (Per Turn view)"
+ },
+ {
+  "id": 183,
+  "en": "Opting in to interactive user questions ("
+ },
+ {
+  "id": 184,
+  "en": "Opting in to interactive user questions (ASK_QUESTION)"
+ },
+ {
+  "id": 185,
+  "en": "Optional full conversation IDs or unambiguous prefixes. For compaction, targets only these conversations (ignoring the 10 MB threshold). Required with"
+ },
+ {
+  "id": 186,
+  "en": "Outside-workspace file reads ("
+ },
+ {
+  "id": 187,
+  "en": "PL/I"
+ },
+ {
+  "id": 188,
+  "en": "Pass a sequence of decorated functions or"
+ },
+ {
+  "id": 189,
+  "en": "Pass at least one rule filter ("
+ },
+ {
+  "id": 190,
+  "en": "Paste the Workforce Identity Provider resource name provided by your administrator (for example,"
+ },
+ {
+  "id": 191,
+  "en": "Per-read file ceiling"
+ },
+ {
+  "id": 192,
+  "en": "Permanently delete pre-compact backups (all backups, or only the specified IDs) so disk space is freed. Once deleted, compaction cannot be undone. Mutually exclusive with"
+ },
+ {
+  "id": 193,
+  "en": "Pre-registered OAuth client or DCR"
+ },
+ {
+  "id": 194,
+  "en": "Preloaded body limit"
+ },
+ {
+  "id": 195,
+  "en": "Preview and experimental SDK capabilities are isolated under the"
+ },
+ {
+  "id": 196,
+  "en": "Preview background"
+ },
+ {
+  "id": 197,
+  "en": "Preview matched conversations and active skips without deleting or modifying any files on disk."
+ },
+ {
+  "id": 198,
+  "en": "Preview matched conversations or backups without modifying disk."
+ },
+ {
+  "id": 199,
+  "en": "Prompt or deep link URL"
+ },
+ {
+  "id": 200,
+  "en": "Prompt user for input (opt-in; excluded from"
+ },
+ {
+  "id": 201,
+  "en": "Proxy Certificate Fallback: Added fallback support for standard Node.js trusted certificate environment variables during sign-in and proxy connections."
+ },
+ {
+  "id": 202,
+  "en": "Public PKCE clients (no client secret)"
+ },
+ {
+  "id": 203,
+  "en": "RFC 7591"
+ },
+ {
+  "id": 204,
+  "en": "RFC 7591 Dynamic Client Registration"
+ },
+ {
+  "id": 205,
+  "en": "Recommended by the Agent Skills open standard for cross-tool portability and reliable single-read loading."
+ },
+ {
+  "id": 206,
+  "en": "Recommended standard bounds"
+ },
+ {
+  "id": 207,
+  "en": "Redirect URIs and Dynamic Client Registration"
+ },
+ {
+  "id": 208,
+  "en": "Remote Agents compatibility"
+ },
+ {
+  "id": 209,
+  "en": "Remote HTTP servers"
+ },
+ {
+  "id": 210,
+  "en": "Restore the specified conversation IDs from their pre-compact backups. Mutually exclusive with"
+ },
+ {
+  "id": 211,
+  "en": "Restoring with"
+ },
+ {
+  "id": 212,
+  "en": "Resume prior development threads, scope active histories to local workspaces, fork or compact sessions, and list, clean, or compact saved conversations from the command line."
+ },
+ {
+  "id": 213,
+  "en": "Resume prior development threads, scope active histories to local workspaces, fork or compact sessions, and list, clean, or compact saved conversations from…"
+ },
+ {
+  "id": 214,
+  "en": "Reversible and non-destructive"
+ },
+ {
+  "id": 215,
+  "en": "Reversible compaction"
+ },
+ {
+  "id": 216,
+  "en": "Revert file changes"
+ },
+ {
+  "id": 217,
+  "en": "Review tables listing all TUI slash commands, default keyboard shortcuts, command-line flags, command-line subcommands, and JSON configuration parameters."
+ },
+ {
+  "id": 218,
+  "en": "Rewinding a conversation with"
+ },
+ {
+  "id": 219,
+  "en": "Rewinding a conversation with /rewind"
+ },
+ {
+  "id": 220,
+  "en": "Rewinding also reverts files"
+ },
+ {
+  "id": 221,
+  "en": "Rule files larger than 24 KB"
+ },
+ {
+  "id": 222,
+  "en": "Rule filters ("
+ },
+ {
+  "id": 223,
+  "en": "Run initialization or logging when a session opens."
+ },
+ {
+  "id": 224,
+  "en": "Run standalone"
+ },
+ {
+  "id": 225,
+  "en": "Running the unmodified Antigravity harness through its supported interfaces is permitted—including wrapping it with a third-party UI (for example, via"
+ },
+ {
+  "id": 226,
+  "en": "SSO Endpoint:"
+ },
+ {
+  "id": 227,
+  "en": "Safety guarantees"
+ },
+ {
+  "id": 228,
+  "en": "Schedule a timer or recurring cron job."
+ },
+ {
+  "id": 229,
+  "en": "Search U.S. case law, federal dockets and filings, judges and oral arguments from CourtListener, and verify legal citations."
+ },
+ {
+  "id": 230,
+  "en": "Search and resolve primary legal sources across 230+ jurisdictions: legislation, case law, and citations, via the Legal Data Hunter MCP."
+ },
+ {
+  "id": 231,
+  "en": "Search what LegalQuants members know about legal AI: community discussions, curated notes and your member profile. Sign in with your LegalQuants account."
+ },
+ {
+  "id": 232,
+  "en": "Search within files (legacy; off by default)."
+ },
+ {
+  "id": 233,
+  "en": "Search, synthesize, and review scientific literature, clinical trials, and preprints."
+ },
+ {
+  "id": 234,
+  "en": "Section titled “Add negative triggers”"
+ },
+ {
+  "id": 235,
+  "en": "Section titled “Bulk hook registration”"
+ },
+ {
+  "id": 236,
+  "en": "Section titled “CLI import options”"
+ },
+ {
+  "id": 237,
+  "en": "Section titled “Can I use Antigravity CLI headless mode from another harness or share accounts?”"
+ },
+ {
+  "id": 238,
+  "en": "Section titled “Can I use third-party software (such as Claude Code, OpenClaw, or OpenCode) with my Antigravity account?”"
+ },
+ {
+  "id": 239,
+  "en": "Section titled “Cleaning saved conversations”"
+ },
+ {
+  "id": 240,
+  "en": "Section titled “Command-line subcommands”"
+ },
+ {
+  "id": 241,
+  "en": "Section titled “Compacting saved conversations”"
+ },
+ {
+  "id": 242,
+  "en": "Section titled “Configuring subagent skills (skills_config)”"
+ },
+ {
+  "id": 243,
+  "en": "Section titled “Context compaction”"
+ },
+ {
+  "id": 244,
+  "en": "Section titled “Disable or revert a migration”"
+ },
+ {
+  "id": 245,
+  "en": "Section titled “Experimental APIs and beta namespace”"
+ },
+ {
+  "id": 246,
+  "en": "Section titled “Grouping conversations by workspace”"
+ },
+ {
+  "id": 247,
+  "en": "Section titled “How Claude Code files are converted”"
+ },
+ {
+  "id": 248,
+  "en": "Section titled “How Codex config.toml MCP servers convert”"
+ },
+ {
+  "id": 249,
+  "en": "Section titled “How Cursor .mdc rules map to Antigravity rules”"
+ },
+ {
+  "id": 250,
+  "en": "Section titled “How to fit skills within limits”"
+ },
+ {
+  "id": 251,
+  "en": "Section titled “Import in the Antigravity App”"
+ },
+ {
+  "id": 252,
+  "en": "Section titled “Import plugins via CLI (optional)”"
+ },
+ {
+  "id": 253,
+  "en": "Section titled “Keep using Cursor with the Antigravity extension”"
+ },
+ {
+  "id": 254,
+  "en": "Section titled “Listing saved conversations”"
+ },
+ {
+  "id": 255,
+  "en": "Section titled “Listing, cleaning, and compacting saved conversations”"
+ },
+ {
+  "id": 256,
+  "en": "Section titled “Migrate from Claude Code”"
+ },
+ {
+  "id": 257,
+  "en": "Section titled “Migrate from Codex”"
+ },
+ {
+  "id": 258,
+  "en": "Section titled “Migrate from Cursor”"
+ },
+ {
+  "id": 259,
+  "en": "Section titled “OAuth for local surfaces and Remote Agents”"
+ },
+ {
+  "id": 260,
+  "en": "Section titled “Opting in to interactive user questions (ASK_QUESTION)”"
+ },
+ {
+  "id": 261,
+  "en": "Section titled “Redirect URIs and Dynamic Client Registration”"
+ },
+ {
+  "id": 262,
+  "en": "Section titled “Rewinding a conversation with /rewind”"
+ },
+ {
+  "id": 263,
+  "en": "Section titled “Safety guarantees”"
+ },
+ {
+  "id": 264,
+  "en": "Section titled “Subagent tree preview”"
+ },
+ {
+  "id": 265,
+  "en": "Section titled “What does not migrate automatically”"
+ },
+ {
+  "id": 266,
+  "en": "Section titled “What migrates automatically”"
+ },
+ {
+  "id": 267,
+  "en": "Serve this machine’s microphone to an Antigravity CLI session on another host."
+ },
+ {
+  "id": 268,
+  "en": "Session end"
+ },
+ {
+  "id": 269,
+  "en": "Session start"
+ },
+ {
+  "id": 270,
+  "en": "Set a persistent default in the configuration file"
+ },
+ {
+  "id": 271,
+  "en": "Set a persistent default in the settings panel"
+ },
+ {
+  "id": 272,
+  "en": "Show help for subcommands."
+ },
+ {
+  "id": 273,
+  "en": "Sign In with SSO"
+ },
+ {
+  "id": 274,
+  "en": "Skills ("
+ },
+ {
+  "id": 275,
+  "en": "Skip the interactive"
+ },
+ {
+  "id": 276,
+  "en": "Skip “Continue with Google Cloud” for BYOID / WIF"
+ },
+ {
+  "id": 277,
+  "en": "Slash commands ("
+ },
+ {
+  "id": 278,
+  "en": "Small (20px)"
+ },
+ {
+  "id": 279,
+  "en": "Some Claude Code settings differ enough from Antigravity’s model that they are intentionally skipped and reported in your migration summary:"
+ },
+ {
+  "id": 280,
+  "en": "Sort order:"
+ },
+ {
+  "id": 281,
+  "en": "Split broad skills into focused ones"
+ },
+ {
+  "id": 282,
+  "en": "Standard Google Cloud, Google Workspace, or Cloud Identity accounts"
+ },
+ {
+  "id": 283,
+  "en": "Start a business sign-in: select"
+ },
+ {
+  "id": 284,
+  "en": "Start the"
+ },
+ {
+  "id": 285,
+  "en": "Start the import"
+ },
+ {
+  "id": 286,
+  "en": "Stdio servers"
+ },
+ {
+  "id": 287,
+  "en": "Stopped suggesting plugins on the home screen or offering to add them from chat when an organization administrator disables the Marketplace, and updated plugin suggestions in chat to explain why they are unavailable."
+ },
+ {
+  "id": 288,
+  "en": "Subagent tree preview"
+ },
+ {
+  "id": 289,
+  "en": "Subagents ("
+ },
+ {
+  "id": 290,
+  "en": "Supported client registration"
+ },
+ {
+  "id": 291,
+  "en": "Switch to the next or previous file (preserving each file’s cursor and scroll position)"
+ },
+ {
+  "id": 292,
+  "en": "Switch views temporarily"
+ },
+ {
+  "id": 293,
+  "en": "System theme uses an HTML"
+ },
+ {
+  "id": 294,
+  "en": "TUI overlay\n("
+ },
+ {
+  "id": 295,
+  "en": "Terminal walkthrough inspecting a Claude Code plugin under ~/.claude/plugins/release-tools, importing it with agy plugin import claude, listing the enabled plugin with agy plugin list, and launching the Antigravity CLI where /deploy autocompletes the imported /release-tools:deploy-check skill."
+ },
+ {
+  "id": 296,
+  "en": "The CLI allocates a new unique session ID and copies the conversation history\nand context up to that point while keeping the existing workspace. When you\nspecify a"
+ },
+ {
+  "id": 297,
+  "en": "The SDK provides mechanisms for lifecycle hooks, automatic context compaction,\nbackground event scheduling, session state persistence, and preview features\nunder the"
+ },
+ {
+  "id": 298,
+  "en": "The SDK provides mechanisms for lifecycle hooks, automatic context compaction, background event scheduling, session state persistence, and preview features…"
+ },
+ {
+  "id": 299,
+  "en": "The agent inspects"
+ },
+ {
+  "id": 300,
+  "en": "The agent lists the MCP servers and"
+ },
+ {
+  "id": 301,
+  "en": "The agent scans your Claude Code paths (and your open workspace’s"
+ },
+ {
+  "id": 302,
+  "en": "The agent’s default working directory for commands (not the hook process’s working directory). Empty when the conversation has no workspace."
+ },
+ {
+  "id": 303,
+  "en": "The fastest way to migrate is directly inside the"
+ },
+ {
+  "id": 304,
+  "en": "The following configuration makes workspace grouping the default whenever you\nopen"
+ },
+ {
+  "id": 305,
+  "en": "The following examples show common count multipliers in NORMAL mode:"
+ },
+ {
+  "id": 306,
+  "en": "The following tool searches the web:"
+ },
+ {
+  "id": 307,
+  "en": "The following tools read, create, and edit files:"
+ },
+ {
+  "id": 308,
+  "en": "The following tools run commands, manage tasks, and invoke MCP servers:"
+ },
+ {
+  "id": 309,
+  "en": "The hook event being run, as written in"
+ },
+ {
+  "id": 310,
+  "en": "The name for the new plugin (defaults to"
+ },
+ {
+  "id": 311,
+  "en": "The tool call ID, matching the"
+ },
+ {
+  "id": 312,
+  "en": "The walkthrough below imports a"
+ },
+ {
+  "id": 313,
+  "en": "This release adds a keybinding scheme selector in"
+ },
+ {
+  "id": 314,
+  "en": "This release adds plan upgrade prompts to the model selector and resolves links and conversations you drag into the message box. It includes 4 improvements and 7 fixes."
+ },
+ {
+  "id": 315,
+  "en": "To keep the context window responsive and ensure skills load reliably in a\nsingle pass, Antigravity enforces runtime size and budget limits alongside the"
+ },
+ {
+  "id": 316,
+  "en": "To undo a wrong turn in place instead of branching into a second conversation,\nrun"
+ },
+ {
+  "id": 317,
+  "en": "Toggle grouping"
+ },
+ {
+  "id": 318,
+  "en": "Tool failure"
+ },
+ {
+  "id": 319,
+  "en": "Tools to analyze protein sequence, structure, function, interactions, and pathways."
+ },
+ {
+  "id": 320,
+  "en": "Tools to work with molecules, their properties, and the data associated with them."
+ },
+ {
+  "id": 321,
+  "en": "Translates supported hook events and tool matchers into"
+ },
+ {
+  "id": 322,
+  "en": "Trellis Law external documentation"
+ },
+ {
+  "id": 323,
+  "en": "Trim boilerplate and generic advice"
+ },
+ {
+  "id": 324,
+  "en": "URL without Streamable HTTP are flagged during discovery. Switch to Streamable HTTP or use the stdio bridge"
+ },
+ {
+  "id": 325,
+  "en": "Under our"
+ },
+ {
+  "id": 326,
+  "en": "Update Antigravity CLI to the latest version."
+ },
+ {
+  "id": 327,
+  "en": "Updated dragged links in the message box to show their titles the same way pasted links do, and added support for dragging a conversation from the sidebar into the message box to mention it."
+ },
+ {
+  "id": 328,
+  "en": "Updated the View Usage panel in the model selector to highlight any quota with 20% or less remaining, and to show an upgrade option when a quota is running low on plans that have an upgrade available."
+ },
+ {
+  "id": 329,
+  "en": "Updated the model selector to group models that are not included in your current plan under an upgrade prompt and show your current plan with an upgrade button in its footer. This appears only on plans that have an upgrade available."
+ },
+ {
+  "id": 330,
+  "en": "Use legal methods and guidance shared by practitioners directly in Antigravity. Discover legal agent skills and apply their authors"
+ },
+ {
+  "id": 331,
+  "en": "User prompt"
+ },
+ {
+  "id": 332,
+  "en": "VS Code and Cursor extension"
+ },
+ {
+  "id": 333,
+  "en": "View release 2.37.0"
+ },
+ {
+  "id": 334,
+  "en": "View release 2.9.0"
+ },
+ {
+  "id": 335,
+  "en": "Violations may result in suspension of your Antigravity access with an appeal path for re-enablement, and have no impact on your broader Google account. To connect a third-party coding agent directly to Gemini models outside Antigravity, use a Gemini API key from Google AI Studio or Gemini Enterprise Agent Platform."
+ },
+ {
+  "id": 336,
+  "en": "Voice Dictation Support: Added microphone capture support in the chat input for dictating prompts directly inside the Agent panel."
+ },
+ {
+  "id": 337,
+  "en": "Voice Permission Timeouts: Fixed voice capture freezing indefinitely when microphone permission prompts remain pending."
+ },
+ {
+  "id": 338,
+  "en": "WIF Config"
+ },
+ {
+  "id": 339,
+  "en": "What does not migrate automatically"
+ },
+ {
+  "id": 340,
+  "en": "What migrates automatically"
+ },
+ {
+  "id": 341,
+  "en": "What to name the generated plugin (defaults to"
+ },
+ {
+  "id": 342,
+  "en": "When Antigravity parses and inlines a skill body directly (for example, for preloaded skills), it truncates the Markdown body after YAML frontmatter at 24,000 bytes from the bottom, keeping the top of the file. Plugin validation also warns when a"
+ },
+ {
+  "id": 343,
+  "en": "When engineering a complex feature, you might want to explore multiple design\nalternatives without losing your progress. The"
+ },
+ {
+  "id": 344,
+  "en": "When importing a Claude Code plugin,"
+ },
+ {
+  "id": 345,
+  "en": "When the active trajectory exceeds"
+ },
+ {
+  "id": 346,
+  "en": "When the agent activates a skill on demand (autonomously or via"
+ },
+ {
+  "id": 347,
+  "en": "Whether to import everything or leave specific items out (for example, workspace-only MCP servers that would otherwise apply globally inside the new plugin)."
+ },
+ {
+  "id": 348,
+  "en": "Whether to import everything or leave specific items out."
+ },
+ {
+  "id": 349,
+  "en": "Why the execution loop stopped:"
+ }
+]

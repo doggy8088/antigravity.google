@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "s20261106_0350",
+  "en": "AI Chat"
+ },
+ {
+  "id": "s20261106_0351",
+  "en": "Accelerating cheminformatics"
+ },
+ {
+  "id": "s20261106_0352",
+  "en": "Accept Changes in All Files"
+ },
+ {
+  "id": "s20261106_0353",
+  "en": "Accept Changes in Current File"
+ },
+ {
+  "id": "s20261106_0354",
+  "en": "Accept Focused Change"
+ },
+ {
+  "id": "s20261106_0355",
+  "en": "Access from anywhere"
+ },
+ {
+  "id": "s20261106_0356",
+  "en": "Across science and engineering, millions of lines of hard-won mathematical models are at risk of becoming unmaintainable as the people who wrote them in the 1970s and 1980s retire. Until now, labs had to choose between nursing fragile 40-year-old code or pausing research for years to rewrite it by hand."
+ },
+ {
+  "id": "s20261106_0357",
+  "en": "Add Antigravity as a custom agent server in your Zed"
+ },
+ {
+  "id": "s20261106_0358",
+  "en": "Add Comment to Chat"
+ },
+ {
+  "id": "s20261106_0359",
+  "en": "Add Custom Agent"
+ },
+ {
+  "id": "s20261106_0360",
+  "en": "Add MCP Server"
+ },
+ {
+  "id": "s20261106_0361",
+  "en": "Add Resource"
+ },
+ {
+  "id": "s20261106_0362",
+  "en": "Add a directory to the workspace. Repeat for more directories."
+ },
+ {
+  "id": "s20261106_0363",
+  "en": "Add an Agent"
+ },
+ {
+  "id": "s20261106_0364",
+  "en": "Add flags after"
+ },
+ {
+  "id": "s20261106_0365",
+  "en": "Added ACP server mode, remote agent sessions, local project management, and MCP plugin sign-in"
+ },
+ {
+  "id": "s20261106_0366",
+  "en": "Added a billing model choice after you sign in with Google Cloud, so you can pick either a Gemini subscription or Pay As You Go."
+ },
+ {
+  "id": "s20261106_0367",
+  "en": "Added a built-in"
+ },
+ {
+  "id": "s20261106_0368",
+  "en": "Added local projects to"
+ },
+ {
+  "id": "s20261106_0369",
+  "en": "Added sign-in for a partner plugin's MCP servers when you install it from"
+ },
+ {
+  "id": "s20261106_0370",
+  "en": "Added support for opening read-only side-by-side file comparisons directly from conversation review cards and deduplicated open comparison tabs."
+ },
+ {
+  "id": "s20261106_0371",
+  "en": "Added three quick-access command surfaces in VS Code: a grouped status bar menu ("
+ },
+ {
+  "id": "s20261106_0372",
+  "en": "Adds Google Cloud sign-in billing model selection (Gemini subscription or Pay As You Go), PreInvocation hook turn termination and custom error messages, a finished_reason field in JSON output modes, collapsible shelves in the /plugin Discover tab, and expanded Claude Code marketplace plugin and remote MCP server import."
+ },
+ {
+  "id": "s20261106_0373",
+  "en": "Adds an allow rule for the site to your Browser Actuation Rules."
+ },
+ {
+  "id": "s20261106_0374",
+  "en": "Adds optional API key support in plugin auth.json configurations for services with unauthenticated free tiers, and keeps streaming Markdown tables in the live view until complete so terminal scrollback renders with aligned column widths."
+ },
+ {
+  "id": "s20261106_0375",
+  "en": "After we posted that clip on"
+ },
+ {
+  "id": "s20261106_0376",
+  "en": "After you connect, prompt the agent the same way you would in the terminal. The editor shows each step of the turn:"
+ },
+ {
+  "id": "s20261106_0377",
+  "en": "Agent Client Protocol"
+ },
+ {
+  "id": "s20261106_0378",
+  "en": "Agent Client Protocol (ACP)"
+ },
+ {
+  "id": "s20261106_0379",
+  "en": "Agent Client Protocol (ACP) - Antigravity CLI"
+ },
+ {
+  "id": "s20261106_0380",
+  "en": "Agent Client Protocol (ACP) - Antigravity CLI Antigravity CLI Features"
+ },
+ {
+  "id": "s20261106_0381",
+  "en": "Agent Client Protocol (ACP) - Antigravity CLI | Google Antigravity Docs"
+ },
+ {
+  "id": "s20261106_0382",
+  "en": "Agent panel):"
+ },
+ {
+  "id": "s20261106_0383",
+  "en": "Agent question cards can now be collapsed while you read earlier messages and are automatically canceled if you send a new reply instead, and each permission preset in the message box now has its own icon."
+ },
+ {
+  "id": "s20261106_0384",
+  "en": "Agent to use for ACP sessions (refer to"
+ },
+ {
+  "id": "s20261106_0385",
+  "en": "Allow for this conversation"
+ },
+ {
+  "id": "s20261106_0386",
+  "en": "Allow for this project"
+ },
+ {
+  "id": "s20261106_0387",
+  "en": "Allow globally"
+ },
+ {
+  "id": "s20261106_0388",
+  "en": "Allow once"
+ },
+ {
+  "id": "s20261106_0389",
+  "en": "Allow remote debugging for this browser instance"
+ },
+ {
+  "id": "s20261106_0390",
+  "en": "Allows the site for the rest of the subagent’s current task."
+ },
+ {
+  "id": "s20261106_0391",
+  "en": "Allows the site until the conversation ends."
+ },
+ {
+  "id": "s20261106_0392",
+  "en": "An Implementation Plan card in an Antigravity App conversation, followed by Proceeded with Implementation Plan after the plan was approved"
+ },
+ {
+  "id": "s20261106_0393",
+  "en": "An active conversation in the Agent side panel showing the agent&#x27;s summary, a 1 file changed card with a Review button, and the 1 File With Changes bar with Reject all and Accept all, next to script.js with the agent&#x27;s edits highlighted inline"
+ },
+ {
+  "id": "s20261106_0394",
+  "en": "An implementation plan open in the side panel of the Antigravity App with two passages highlighted. A comment box under the second highlight reads Use the same 404 body as DELETE so clients only handle one shape, with Cancel and Add Comment buttons, and the message box shows a 1 Comment chip"
+ },
+ {
+  "id": "s20261106_0395",
+  "en": "An inline comment in the Review pane of the Antigravity App. Below line 18 of bookmarks.js, which returns a 404 not_found error, a comment card reads Return 400 with error invalid_id when the id is not a number, with Delete and Edit Comment buttons"
+ },
+ {
+  "id": "s20261106_0396",
+  "en": "Android Studio uses the same"
+ },
+ {
+  "id": "s20261106_0397",
+  "en": "Answer by voice"
+ },
+ {
+  "id": "s20261106_0398",
+  "en": "Answer permission prompts and questions by voice"
+ },
+ {
+  "id": "s20261106_0399",
+  "en": "Antigravity CLI 1.5.0 introduces"
+ },
+ {
+  "id": "s20261106_0400",
+  "en": "Antigravity CLI 1.5.1 expands model availability across all ACP clients, speeds up terminal command completion when background processes stay open, hardens plugin OAuth token protection in the sandbox, and resolves several ACP session, Windows encoding/CRLF, and plugin authentication bugs."
+ },
+ {
+  "id": "s20261106_0401",
+  "en": "Antigravity Remote Agents run your agent sessions and tools in an isolated,\nGoogle-managed remote environment rather than on your local machine."
+ },
+ {
+  "id": "s20261106_0402",
+  "en": "Antigravity also works in other editors that support the"
+ },
+ {
+  "id": "s20261106_0403",
+  "en": "Antigravity asks you before the browser subagent opens a site that you haven't allowed. To decide ahead of time, add sites to the Browser Actuation Rules…"
+ },
+ {
+  "id": "s20261106_0404",
+  "en": "Antigravity asks you before the browser subagent opens a site that you haven’t\nallowed. To decide ahead of time, add sites to the"
+ },
+ {
+  "id": "s20261106_0405",
+  "en": "Antigravity automatically handles OAuth 2.0 with Proof Key for Code Exchange (PKCE) for remote MCP servers that support"
+ },
+ {
+  "id": "s20261106_0406",
+  "en": "Antigravity checks"
+ },
+ {
+  "id": "s20261106_0407",
+  "en": "Antigravity now launches faster on cold start, and opening or closing the sidebar and side panel animates smoothly without layout jumps."
+ },
+ {
+  "id": "s20261106_0408",
+  "en": "Antigravity provides two ways to work with agents remotely depending on where\nyour code and tools live. Use the following table to compare"
+ },
+ {
+  "id": "s20261106_0409",
+  "en": "Antigravity publishes its OAuth Client ID Metadata Document at the following URL. In the Antigravity IDE, CIMD support requires version 2.6.0 or later:"
+ },
+ {
+  "id": "s20261106_0410",
+  "en": "Antigravity scanned all 264 files across the repository at once, tracing cross-file dependencies and following how every global variable moved through the 2D and 3D solver loops. Before writing any Rust, it generated a six-part architectural blueprint artifact in the workspace, logging latent bugs in the legacy code and organizing global arrays into clean Rust modules."
+ },
+ {
+  "id": "s20261106_0411",
+  "en": "Antigravity voice mode"
+ },
+ {
+  "id": "s20261106_0412",
+  "en": "Antigravity&#x27;s inline diff, python3 run, and execution output in the Zed Agent Panel next to the edited main.py"
+ },
+ {
+  "id": "s20261106_0413",
+  "en": "Antigravity: Show Menu"
+ },
+ {
+  "id": "s20261106_0414",
+  "en": "Antigravity: Sign In"
+ },
+ {
+  "id": "s20261106_0415",
+  "en": "Any ACP client can launch Antigravity CLI. Configure it to run this command with the project directory as the working directory:"
+ },
+ {
+  "id": "s20261106_0416",
+  "en": "As Antigravity completed each optimization pass, it logged runtime and memory telemetry and generated a standalone interactive HTML scorecard artifact right in the workspace so we could see what actually moved the needle:"
+ },
+ {
+  "id": "s20261106_0417",
+  "en": "Ask what’s happening"
+ },
+ {
+  "id": "s20261106_0418",
+  "en": "Attach any of the following resources:"
+ },
+ {
+  "id": "s20261106_0419",
+  "en": "Attach repositories and files"
+ },
+ {
+  "id": "s20261106_0420",
+  "en": "Authenticate a server"
+ },
+ {
+  "id": "s20261106_0421",
+  "en": "Background\nTasks"
+ },
+ {
+  "id": "s20261106_0422",
+  "en": "Background Tasks"
+ },
+ {
+  "id": "s20261106_0423",
+  "en": "Because Antigravity runs in a closed agentic loop over the terminal and editor, it didn’t stop to ask a human what to do. The agent captured the panic trace from the test runner, opened the vertical solver module, added a guard for single-layer grids, and re-ran"
+ },
+ {
+  "id": "s20261106_0424",
+  "en": "Because execution happens remotely, Remote Agents continue working on\nlong-running tasks and executing commands even when you close your browser, put\nyour laptop to sleep, or switch between desktop and mobile devices."
+ },
+ {
+  "id": "s20261106_0425",
+  "en": "Because the subagent works in your own Chrome, it uses the same cookies and\nsign-ins as your normal browsing. It can open pages on sites where you’re signed\nin, so allow only the sites that you want it to act on. For details, refer to"
+ },
+ {
+  "id": "s20261106_0426",
+  "en": "Below the rows, the panel groups what the conversation produced into sections:"
+ },
+ {
+  "id": "s20261106_0427",
+  "en": "Broader ACP model access, faster terminal exits, sandbox OAuth hardening, and Windows fixes."
+ },
+ {
+  "id": "s20261106_0428",
+  "en": "Browse available plugins, such as"
+ },
+ {
+  "id": "s20261106_0429",
+  "en": "Browser\nSubagent"
+ },
+ {
+  "id": "s20261106_0430",
+  "en": "Browser Actuation\nRules"
+ },
+ {
+  "id": "s20261106_0431",
+  "en": "Browser Actuation Rules"
+ },
+ {
+  "id": "s20261106_0432",
+  "en": "Browser Javascript Execution Policy"
+ },
+ {
+  "id": "s20261106_0433",
+  "en": "Browser command"
+ },
+ {
+  "id": "s20261106_0434",
+  "en": "Browsing History"
+ },
+ {
+  "id": "s20261106_0435",
+  "en": "Buffer and integer overflows:"
+ },
+ {
+  "id": "s20261106_0436",
+  "en": "Built-in\nBrowser"
+ },
+ {
+  "id": "s20261106_0437",
+  "en": "Built-in browser in the Antigravity App"
+ },
+ {
+  "id": "s20261106_0438",
+  "en": "By default, a run has no time limit and waits until the turn completes. Set a limit with"
+ },
+ {
+  "id": "s20261106_0439",
+  "en": "By default, the CLI respects the execution and permission modes in your settings. In"
+ },
+ {
+  "id": "s20261106_0440",
+  "en": "By default, the agent works quietly and speaks only when it has an answer or\nneeds your input. The first time you give it a task in voice mode, it tells you\nthat it’s working quietly and that you can ask for updates. When spoken updates\nare on, the agent gives a short update about every 30 seconds, unless you ask\nfor a different interval."
+ },
+ {
+  "id": "s20261106_0441",
+  "en": "Cancel Task"
+ },
+ {
+  "id": "s20261106_0442",
+  "en": "Catching six silent bugs from the 1990s"
+ },
+ {
+  "id": "s20261106_0443",
+  "en": "Change the speed"
+ },
+ {
+  "id": "s20261106_0444",
+  "en": "Change the voice"
+ },
+ {
+  "id": "s20261106_0445",
+  "en": "Change the volume"
+ },
+ {
+  "id": "s20261106_0446",
+  "en": "Change voice settings"
+ },
+ {
+  "id": "s20261106_0447",
+  "en": "Changed headless"
+ },
+ {
+  "id": "s20261106_0448",
+  "en": "Changed the"
+ },
+ {
+  "id": "s20261106_0449",
+  "en": "Changed the tabs in"
+ },
+ {
+  "id": "s20261106_0450",
+  "en": "Choose Antigravity’s Voice"
+ },
+ {
+  "id": "s20261106_0451",
+  "en": "Choose a Subscription"
+ },
+ {
+  "id": "s20261106_0452",
+  "en": "Choose a remote project"
+ },
+ {
+  "id": "s20261106_0453",
+  "en": "Choose a repository from the list. Antigravity automatically selects an\nexisting remote project for that repository or creates a new one."
+ },
+ {
+  "id": "s20261106_0454",
+  "en": "Choose what you hear"
+ },
+ {
+  "id": "s20261106_0455",
+  "en": "Choose which sections to show"
+ },
+ {
+  "id": "s20261106_0456",
+  "en": "Chrome profile"
+ },
+ {
+  "id": "s20261106_0457",
+  "en": "Chrome profile - Antigravity IDE"
+ },
+ {
+  "id": "s20261106_0458",
+  "en": "Chrome profile - Antigravity IDE Antigravity IDE Features"
+ },
+ {
+  "id": "s20261106_0459",
+  "en": "Chrome profile | Google Antigravity Docs"
+ },
+ {
+  "id": "s20261106_0460",
+  "en": "Click a"
+ },
+ {
+  "id": "s20261106_0461",
+  "en": "Click the agent picker at the top of the panel and choose"
+ },
+ {
+  "id": "s20261106_0462",
+  "en": "Click the glowing orb to go back to that conversation. Its tooltip shows the\nconversation’s title."
+ },
+ {
+  "id": "s20261106_0463",
+  "en": "Click the microphone in the message box, or press"
+ },
+ {
+  "id": "s20261106_0464",
+  "en": "Click the pencil to type a message or add files for the conversation that\nyou’re talking in."
+ },
+ {
+  "id": "s20261106_0465",
+  "en": "Click the subagent’s name in your conversation to follow its progress in the\nside panel. Screenshots appear in its steps; to comment on one, ask the agent\nto save it to the conversation’s artifacts. For details, refer to"
+ },
+ {
+  "id": "s20261106_0466",
+  "en": "Clickable terminal context pills, status bar and editor menus, scoped diff review commands, and multi-window sign-in sync"
+ },
+ {
+  "id": "s20261106_0467",
+  "en": "Client ID Metadata Document (CIMD)"
+ },
+ {
+  "id": "s20261106_0468",
+  "en": "Client ID Metadata Documents (CIMD)"
+ },
+ {
+  "id": "s20261106_0469",
+  "en": "Close a tab"
+ },
+ {
+  "id": "s20261106_0470",
+  "en": "Close several tabs"
+ },
+ {
+  "id": "s20261106_0471",
+  "en": "Close the current tab"
+ },
+ {
+  "id": "s20261106_0472",
+  "en": "Code blocks and diffs now load syntax highlighting on demand across 173 languages, and the file tree and tabs include file icons for more than 30 additional languages and config formats."
+ },
+ {
+  "id": "s20261106_0473",
+  "en": "Code cells"
+ },
+ {
+  "id": "s20261106_0474",
+  "en": "Code search ("
+ },
+ {
+  "id": "s20261106_0475",
+  "en": "Collapses the panel to just the call bar until voice mode ends. To show the whole panel again, click"
+ },
+ {
+  "id": "s20261106_0476",
+  "en": "Commands run in the sandbox in"
+ },
+ {
+  "id": "s20261106_0477",
+  "en": "Comment on notebook cells"
+ },
+ {
+  "id": "s20261106_0478",
+  "en": "Comments are anchored to the corresponding lines in the underlying"
+ },
+ {
+  "id": "s20261106_0479",
+  "en": "Connect GitHub"
+ },
+ {
+  "id": "s20261106_0480",
+  "en": "Connect VS Code, Zed, JetBrains IDEs, Android Studio, Xcode, and other ACP clients to Antigravity CLI."
+ },
+ {
+  "id": "s20261106_0481",
+  "en": "Connect the subagent to Chrome"
+ },
+ {
+  "id": "s20261106_0482",
+  "en": "Connect your editor"
+ },
+ {
+  "id": "s20261106_0483",
+  "en": "Controls the execution flow before calling the model:"
+ },
+ {
+  "id": "s20261106_0484",
+  "en": "Conversation titles"
+ },
+ {
+  "id": "s20261106_0485",
+  "en": "Copy Config File Path"
+ },
+ {
+  "id": "s20261106_0486",
+  "en": "Copy transcript"
+ },
+ {
+  "id": "s20261106_0487",
+  "en": "Create Project"
+ },
+ {
+  "id": "s20261106_0488",
+  "en": "Create or edit notebooks"
+ },
+ {
+  "id": "s20261106_0489",
+  "en": "Create or update cells"
+ },
+ {
+  "id": "s20261106_0490",
+  "en": "Customize Sections"
+ },
+ {
+  "id": "s20261106_0491",
+  "en": "Dan Gruhl"
+ },
+ {
+  "id": "s20261106_0492",
+  "en": "Denies the request. You can tell the agent what to do instead."
+ },
+ {
+  "id": "s20261106_0493",
+  "en": "Dictate a prompt"
+ },
+ {
+  "id": "s20261106_0494",
+  "en": "Disable telemetry for this server"
+ },
+ {
+  "id": "s20261106_0495",
+  "en": "Discover tab for long shelves: each shelf now shows its first 6 plugins followed by a"
+ },
+ {
+  "id": "s20261106_0496",
+  "en": "Do this"
+ },
+ {
+  "id": "s20261106_0497",
+  "en": "During the 3-minute blueprint stage, Argon read the codebase with the eye of a systems engineer and a physicist. At one point, it flagged a comment left in the Fortran momentum solver decades ago:"
+ },
+ {
+  "id": "s20261106_0498",
+  "en": "Dynamic Client Registration (DCR)"
+ },
+ {
+  "id": "s20261106_0499",
+  "en": "Each conversation has an"
+ },
+ {
+  "id": "s20261106_0500",
+  "en": "Each pane has its own"
+ },
+ {
+  "id": "s20261106_0501",
+  "en": "Edit the rules"
+ },
+ {
+  "id": "s20261106_0502",
+  "en": "Editor settings files are stored in plain text and are often synced or shared. Don’t commit a settings file that contains an API key. Where possible, sign in with"
+ },
+ {
+  "id": "s20261106_0503",
+  "en": "Elapsed time"
+ },
+ {
+  "id": "s20261106_0504",
+  "en": "Eliminate heap allocations inside hot simulation loops and use cache-friendly Struct-of-Arrays (SoA) layouts."
+ },
+ {
+  "id": "s20261106_0505",
+  "en": "Enable In-Place Inline Diff"
+ },
+ {
+  "id": "s20261106_0506",
+  "en": "Enabled syntax highlighting for deleted code blocks within inline diff views."
+ },
+ {
+  "id": "s20261106_0507",
+  "en": "End voice mode"
+ },
+ {
+  "id": "s20261106_0508",
+  "en": "Ends voice mode."
+ },
+ {
+  "id": "s20261106_0509",
+  "en": "Enter a name for the project, and then press the right arrow key to choose\nits resources."
+ },
+ {
+  "id": "s20261106_0510",
+  "en": "Enter a name in"
+ },
+ {
+  "id": "s20261106_0511",
+  "en": "Enter a prompt in the message box to start a standalone remote conversation,\nor click"
+ },
+ {
+  "id": "s20261106_0512",
+  "en": "Enter a prompt to start a remote conversation."
+ },
+ {
+  "id": "s20261106_0513",
+  "en": "Enter authorization code"
+ },
+ {
+  "id": "s20261106_0514",
+  "en": "Error outputs"
+ },
+ {
+  "id": "s20261106_0515",
+  "en": "Even with a frontier model, a full codebase migration is a systems engineering job that can’t happen in a text box alone. An agent needs an environment where it can explore a repository, compile legacy binaries in the terminal, author a multi-file workspace, run test suites, read its own stack traces, compare binary outputs side by side, and run compiler profilers without a human copying and pasting between tools."
+ },
+ {
+  "id": "s20261106_0516",
+  "en": "Every client registers the same command:"
+ },
+ {
+  "id": "s20261106_0517",
+  "en": "Every conversation that you start in the session runs on a remote agent, and the\nstatus line shows"
+ },
+ {
+  "id": "s20261106_0518",
+  "en": "Exception names, messages, and tracebacks highlighted in error styling."
+ },
+ {
+  "id": "s20261106_0519",
+  "en": "Execute URLs"
+ },
+ {
+  "id": "s20261106_0520",
+  "en": "Execute notebooks"
+ },
+ {
+  "id": "s20261106_0521",
+  "en": "Executing against its blueprint artifact, Antigravity scaffolded the Cargo workspace, rewrote the core solver into 13 Rust modules (each under 240 lines), and drove an automated verification loop in the terminal: running"
+ },
+ {
+  "id": "s20261106_0522",
+  "en": "Execution count gutter ("
+ },
+ {
+  "id": "s20261106_0523",
+  "en": "Execution environment"
+ },
+ {
+  "id": "s20261106_0524",
+  "en": "Explore other capabilities in"
+ },
+ {
+  "id": "s20261106_0525",
+  "en": "Explore the migrate-to-rust skill"
+ },
+ {
+  "id": "s20261106_0526",
+  "en": "Features not available in\nremote agent sessions"
+ },
+ {
+  "id": "s20261106_0527",
+  "en": "Features not available in remote agent sessions"
+ },
+ {
+  "id": "s20261106_0528",
+  "en": "File > Reload All from Disk"
+ },
+ {
+  "id": "s20261106_0529",
+  "en": "Files With Changes"
+ },
+ {
+  "id": "s20261106_0530",
+  "en": "Files that you attached to your prompts, other than PDFs. This section is hidden by default."
+ },
+ {
+  "id": "s20261106_0531",
+  "en": "Find and open a file"
+ },
+ {
+  "id": "s20261106_0532",
+  "en": "Find the absolute path to"
+ },
+ {
+  "id": "s20261106_0533",
+  "en": "Fixed Markdown tables in long streaming replies leaving misaligned borders and repeated text in your terminal scrollback: a table's rows now stay in the live view until the table is complete, so they reach scrollback with their final column widths."
+ },
+ {
+  "id": "s20261106_0534",
+  "en": "Fixed agent-run commands on Windows failing or returning garbled text when their output contains non-ASCII characters, by running Python in UTF-8 mode ("
+ },
+ {
+  "id": "s20261106_0535",
+  "en": "Fixed an issue on macOS where dragging the window from gaps between buttons or static breadcrumbs in the title bar did not move the window."
+ },
+ {
+  "id": "s20261106_0536",
+  "en": "Fixed an issue where Antigravity did not restore its window size, position, maximized state, or full-screen state after restarting."
+ },
+ {
+  "id": "s20261106_0537",
+  "en": "Fixed an issue where Sign in with Google redirects and OAuth sign-in popups failed inside the built-in browser."
+ },
+ {
+  "id": "s20261106_0538",
+  "en": "Fixed an issue where a background conversation database watcher could loop repeatedly and cause high CPU usage."
+ },
+ {
+  "id": "s20261106_0539",
+  "en": "Fixed an issue where conversations from deleted local project folders disappeared from the sidebar when project grouping was off, and where selecting a sidebar conversation while holding Shift opened the external browser."
+ },
+ {
+  "id": "s20261106_0540",
+  "en": "Fixed an issue where generated Hebrew conversation titles could contain stray Arabic characters, and where switching Marketplace tabs briefly flashed the full catalog while a search was active."
+ },
+ {
+  "id": "s20261106_0541",
+  "en": "Fixed an issue where mailto: links and links that open external apps failed with a \"File not found\" error instead of opening your mail app or asking before opening the external app."
+ },
+ {
+  "id": "s20261106_0542",
+  "en": "Fixed an issue where sending a message while the agent was idle could place it in the queue instead of starting a turn right away, and where editing a queued message did not load its text into the message box immediately."
+ },
+ {
+  "id": "s20261106_0543",
+  "en": "Fixed an issue where shell variables in command approval options and dollar prices in Markdown tables or sentences broke text and math formatting."
+ },
+ {
+  "id": "s20261106_0544",
+  "en": "Fixed an issue where some file types such as .json were blocked from being attached, dragged in-app images inserted links instead of image attachments, and draft image previews failed to load on Windows."
+ },
+ {
+  "id": "s20261106_0545",
+  "en": "Fixed an issue where subagent rows in a conversation and subagent tabs in the side panel stopped updating their live working or waiting status."
+ },
+ {
+  "id": "s20261106_0546",
+  "en": "Fixed an issue where switching to a deleted Git branch could overwrite a file of the same name, and where Git worktrees created for subagents did not carry over uncommitted local changes."
+ },
+ {
+  "id": "s20261106_0547",
+  "en": "Fixed an issue where the built-in browser shifted its address bar layout when switching between tabs."
+ },
+ {
+  "id": "s20261106_0548",
+  "en": "Fixed an issue where the editor typing caret remained visible during active inline diff sessions."
+ },
+ {
+  "id": "s20261106_0549",
+  "en": "Fixed certain models failing a turn on rate-limit ("
+ },
+ {
+  "id": "s20261106_0550",
+  "en": "Fixed conversations using a"
+ },
+ {
+  "id": "s20261106_0551",
+  "en": "Fixed copy-on-select and"
+ },
+ {
+  "id": "s20261106_0552",
+  "en": "Fixed false"
+ },
+ {
+  "id": "s20261106_0553",
+  "en": "Fixed file edits on Windows failing with"
+ },
+ {
+  "id": "s20261106_0554",
+  "en": "Fixed inline diff reviews on new files and pure-addition edits with"
+ },
+ {
+  "id": "s20261106_0555",
+  "en": "Fixed multi-turn diff review tracking when follow-up prompts are queued while an agent turn is still editing files so Non-Cumulative mode ("
+ },
+ {
+  "id": "s20261106_0556",
+  "en": "Fixed several"
+ },
+ {
+  "id": "s20261106_0557",
+  "en": "Fixed side-by-side diff reviews ("
+ },
+ {
+  "id": "s20261106_0558",
+  "en": "Fixed signing in, signing out, or switching Google Accounts in one VS Code window leaving other open VS Code windows showing stale account state in the sidebar chat,"
+ },
+ {
+  "id": "s20261106_0559",
+  "en": "Fixed startup failures on Windows when an OS-allocated ephemeral port collides with a Hyper-V, WSL2, or system reserved port range ("
+ },
+ {
+  "id": "s20261106_0560",
+  "en": "Fixed stdio MCP servers on Windows leaving their child processes running after the server stops, which could lock plugin folders and make plugin upgrades fail because the files were in use."
+ },
+ {
+  "id": "s20261106_0561",
+  "en": "For browser tasks, you can ask the agent to embed screenshots of what it built or checked in the browser in the walkthrough. When you plan with"
+ },
+ {
+  "id": "s20261106_0562",
+  "en": "For fewer prompts, switch to"
+ },
+ {
+  "id": "s20261106_0563",
+  "en": "For reference,"
+ },
+ {
+  "id": "s20261106_0564",
+  "en": "For setup steps for each editor, permissions, authentication methods, flags, and troubleshooting, refer to the full guide:"
+ },
+ {
+  "id": "s20261106_0565",
+  "en": "Formatted Markdown, including headings, lists, links, inline code, tables, and images resolved relative to the notebook’s directory."
+ },
+ {
+  "id": "s20261106_0566",
+  "en": "Formerly Vertex AI. Uses Application Default Credentials with"
+ },
+ {
+  "id": "s20261106_0567",
+  "en": "Fortran also lets you get away with memory hazards that Rust refuses to compile. As Argon mapped FVCOM’s arrays into strict Rust types, six real bugs in the original Fortran and C code surfaced immediately:"
+ },
+ {
+  "id": "s20261106_0568",
+  "en": "From that single prompt, Antigravity orchestrated a 59-minute autonomous run across three stages:"
+ },
+ {
+  "id": "s20261106_0569",
+  "en": "From the dock, you can do the following:"
+ },
+ {
+  "id": "s20261106_0570",
+  "en": "Full Duplex"
+ },
+ {
+  "id": "s20261106_0571",
+  "en": "Gemini 4 Argon in Google Antigravity modernizes a 40-year-old Fortran ocean model into memory-safe Rust."
+ },
+ {
+  "id": "s20261106_0572",
+  "en": "Gemini 4 Argon launch in Google Antigravity"
+ },
+ {
+  "id": "s20261106_0573",
+  "en": "Gemini Enterprise Agent Platform"
+ },
+ {
+  "id": "s20261106_0574",
+  "en": "Gemini Live"
+ },
+ {
+  "id": "s20261106_0575",
+  "en": "Gemini models are available in every client. Third-party models are only offered to JetBrains IDEs (including JetBrains Air), Android Studio, Android Performance Analyzer, Zed, and Xcode."
+ },
+ {
+  "id": "s20261106_0576",
+  "en": "Get spoken progress updates"
+ },
+ {
+  "id": "s20261106_0577",
+  "en": "GitHub Repositories"
+ },
+ {
+  "id": "s20261106_0578",
+  "en": "Give Feedback"
+ },
+ {
+  "id": "s20261106_0579",
+  "en": "Give a task"
+ },
+ {
+  "id": "s20261106_0580",
+  "en": "Give and steer tasks"
+ },
+ {
+  "id": "s20261106_0581",
+  "en": "Google Calendar"
+ },
+ {
+  "id": "s20261106_0582",
+  "en": "Google Cloud billing model selection, PreInvocation hook termination, JSON finished_reason reporting, and Claude plugin MCP import fixes"
+ },
+ {
+  "id": "s20261106_0583",
+  "en": "Google Docs"
+ },
+ {
+  "id": "s20261106_0584",
+  "en": "Google Drive"
+ },
+ {
+  "id": "s20261106_0585",
+  "en": "Google Sheets"
+ },
+ {
+  "id": "s20261106_0586",
+  "en": "Google Skills repository on GitHub"
+ },
+ {
+  "id": "s20261106_0587",
+  "en": "Google Slides"
+ },
+ {
+  "id": "s20261106_0588",
+  "en": "Hear fewer updates"
+ },
+ {
+  "id": "s20261106_0589",
+  "en": "Hear it word for word"
+ },
+ {
+  "id": "s20261106_0590",
+  "en": "Hear more updates"
+ },
+ {
+  "id": "s20261106_0591",
+  "en": "Hear progress when you want it"
+ },
+ {
+  "id": "s20261106_0592",
+  "en": "Hear the previous or next voice in the voice dialog"
+ },
+ {
+  "id": "s20261106_0593",
+  "en": "Help > Antigravity: Provide Feedback"
+ },
+ {
+  "id": "s20261106_0594",
+  "en": "Holds a spoken conversation with the agent."
+ },
+ {
+  "id": "s20261106_0595",
+  "en": "Host machine requirement"
+ },
+ {
+  "id": "s20261106_0596",
+  "en": "Hover over a cell or select lines in the rendered notebook, then click"
+ },
+ {
+  "id": "s20261106_0597",
+  "en": "How it renders"
+ },
+ {
+  "id": "s20261106_0598",
+  "en": "How rules match"
+ },
+ {
+  "id": "s20261106_0599",
+  "en": "How the agent answers"
+ },
+ {
+  "id": "s20261106_0600",
+  "en": "How to start"
+ },
+ {
+  "id": "s20261106_0601",
+  "en": "How voice mode works"
+ },
+ {
+  "id": "s20261106_0602",
+  "en": "If no remote project has that name or ID, the CLI shows a warning and uses the\nmachine’s default remote project instead."
+ },
+ {
+  "id": "s20261106_0603",
+  "en": "If remote debugging is off, the App shows"
+ },
+ {
+  "id": "s20261106_0604",
+  "en": "If the Antigravity App asks for access to your microphone, allow it."
+ },
+ {
+  "id": "s20261106_0605",
+  "en": "If the editor doesn’t show a change that the agent made, choose"
+ },
+ {
+  "id": "s20261106_0606",
+  "en": "If the server supports neither CIMD nor dynamic client registration, you can provide your client credentials manually:"
+ },
+ {
+  "id": "s20261106_0607",
+  "en": "If voice mode doesn’t work as expected, try the following solutions:"
+ },
+ {
+  "id": "s20261106_0608",
+  "en": "If you also use"
+ },
+ {
+  "id": "s20261106_0609",
+  "en": "If you haven't picked your own, Antigravity now uses the Onyx theme and the Google Sans font. You can change both under Settings > Appearance."
+ },
+ {
+  "id": "s20261106_0610",
+  "en": "If you haven’t chosen a voice or volume in the CLI, it uses the ones that you\nchose in the Antigravity App."
+ },
+ {
+  "id": "s20261106_0611",
+  "en": "If you run a slash command that isn’t available, the CLI reports that it’s not\navailable in remote agent sessions."
+ },
+ {
+  "id": "s20261106_0612",
+  "en": "If your organization’s administrator has disabled the browser subagent, the\nsection shows a notice instead of these settings. In the Antigravity IDE, the\nsame settings are on the"
+ },
+ {
+  "id": "s20261106_0613",
+  "en": "If your organization’s administrator sets the domains that the browser subagent\ncan use, the subagent can’t open any other site. The administrator’s domains\nappear under"
+ },
+ {
+  "id": "s20261106_0614",
+  "en": "Image outputs"
+ },
+ {
+  "id": "s20261106_0615",
+  "en": "Images and embedded resources"
+ },
+ {
+  "id": "s20261106_0616",
+  "en": "Improved Auto mode's review of commands that would leave the terminal sandbox so it times out and asks less often on safe commands, such as uploads that don't request a review, stopping a job the agent started, installing or removing packages from a registry, and removing files that can be restored from version control."
+ },
+ {
+  "id": "s20261106_0617",
+  "en": "Improved how plugin OAuth credentials are protected in the terminal sandbox: a plugin's real token now replaces its stand-in only in a request's"
+ },
+ {
+  "id": "s20261106_0618",
+  "en": "Improved how quickly the agent moves on after a terminal command exits while a background process it started still holds the command's output open, which now takes at most about 1 second instead of 5."
+ },
+ {
+  "id": "s20261106_0619",
+  "en": "Improved startup in Cloud Shell and Cloud Workstations by using the pre-installed"
+ },
+ {
+  "id": "s20261106_0620",
+  "en": "Improved subagent rows above the prompt so a subagent that is blocked waiting on you names the tool it is waiting on, such as"
+ },
+ {
+  "id": "s20261106_0621",
+  "en": "Improved the error for a stdio MCP server whose command isn't installed, which now says, for example,"
+ },
+ {
+  "id": "s20261106_0622",
+  "en": "In Antigravity IDE, the browser subagent runs when you type"
+ },
+ {
+  "id": "s20261106_0623",
+  "en": "In Antigravity IDE, the browser subagent runs when you type /browser in the Agent panel. It drives your own Google Chrome through the Chrome DevTools MCP…"
+ },
+ {
+  "id": "s20261106_0624",
+  "en": "In a remote agent session in the Antigravity CLI, run"
+ },
+ {
+  "id": "s20261106_0625",
+  "en": "In a remote agent session,"
+ },
+ {
+  "id": "s20261106_0626",
+  "en": "In conversation search, you can now unarchive an archived conversation directly from its row, and the Automations filter includes archived automation runs."
+ },
+ {
+  "id": "s20261106_0627",
+  "en": "In the Antigravity App,"
+ },
+ {
+  "id": "s20261106_0628",
+  "en": "In the Antigravity App, click"
+ },
+ {
+  "id": "s20261106_0629",
+  "en": "In the Antigravity App, go to"
+ },
+ {
+  "id": "s20261106_0630",
+  "en": "In the Antigravity App, the side panel shows your work next to the\nconversation. Artifacts, files, diffs, terminals, subagent conversations, and\nweb pages each open in their own tab. The"
+ },
+ {
+  "id": "s20261106_0631",
+  "en": "In the Antigravity App, voice mode is available only in local\nconversations. It isn’t available in"
+ },
+ {
+  "id": "s20261106_0632",
+  "en": "In the Antigravity App, you can manage your MCP servers in the"
+ },
+ {
+  "id": "s20261106_0633",
+  "en": "In the Antigravity CLI, run"
+ },
+ {
+  "id": "s20261106_0634",
+  "en": "In the Antigravity CLI, voice mode isn’t available in print mode or in\nsessions with a remote agent."
+ },
+ {
+  "id": "s20261106_0635",
+  "en": "In the Antigravity CLI, you can reference, inspect, create, update, and run\nJupyter notebooks ("
+ },
+ {
+  "id": "s20261106_0636",
+  "en": "In the Antigravity IDE, you can open"
+ },
+ {
+  "id": "s20261106_0637",
+  "en": "In the conversation, a Stopped voice chat · 3m 35s divider above a Voice transcript card that shows 8 PM · 3m 35s and an Open button"
+ },
+ {
+  "id": "s20261106_0638",
+  "en": "In the message box, click the project selector dropdown."
+ },
+ {
+  "id": "s20261106_0639",
+  "en": "In the original code, missing neighbor triangles along the coastline were indexed at cell"
+ },
+ {
+  "id": "s20261106_0640",
+  "en": "In voice mode, you can do any of the following:"
+ },
+ {
+  "id": "s20261106_0641",
+  "en": "In writing, after you send the message."
+ },
+ {
+  "id": "s20261106_0642",
+  "en": "In writing, after you send the prompt."
+ },
+ {
+  "id": "s20261106_0643",
+  "en": "In your conversation, the subagent appears in a row that reads"
+ },
+ {
+  "id": "s20261106_0644",
+  "en": "Inline diffs enabled by default with syntax highlighting, Tools Options configuration, review card diffs, Help menu feedback"
+ },
+ {
+  "id": "s20261106_0645",
+  "en": "Inline preview"
+ },
+ {
+  "id": "s20261106_0646",
+  "en": "Inspect Jupyter notebooks ("
+ },
+ {
+  "id": "s20261106_0647",
+  "en": "Inspect diffs or review artifacts at any time:"
+ },
+ {
+  "id": "s20261106_0648",
+  "en": "Inspect workspace edits in"
+ },
+ {
+  "id": "s20261106_0649",
+  "en": "Install Plugin"
+ },
+ {
+  "id": "s20261106_0650",
+  "en": "Install Update"
+ },
+ {
+  "id": "s20261106_0651",
+  "en": "IntelliJ IDEA AI Chat with Antigravity selected as the agent, showing a permission request with Allow and Deny buttons for an edit to main.py"
+ },
+ {
+  "id": "s20261106_0652",
+  "en": "Interactive execution"
+ },
+ {
+  "id": "s20261106_0653",
+  "en": "Introduces clickable terminal context pills with snippet previews and dedicated terminal shortcuts, adds quick-access status bar, editor context, and view title menus, disambiguates diff accept and reject commands by scope, and delivers faster Cloud Workstation startup alongside multi-turn diff review, Auto Save, and multi-window authentication fixes."
+ },
+ {
+  "id": "s20261106_0654",
+  "en": "Introduces in-editor inline diffs enabled by default with syntax-highlighted deletion blocks, read-only side-by-side diff views from conversation review cards, and a"
+ },
+ {
+  "id": "s20261106_0655",
+  "en": "Isolated, Google-managed remote environment"
+ },
+ {
+  "id": "s20261106_0656",
+  "en": "Iterating on trusted code when you still want to approve every shell command manually."
+ },
+ {
+  "id": "s20261106_0657",
+  "en": "JSON text."
+ },
+ {
+  "id": "s20261106_0658",
+  "en": "JetBrains IDEs (IntelliJ IDEA, PyCharm, GoLand, WebStorm, and others) run ACP agents in the"
+ },
+ {
+  "id": "s20261106_0659",
+  "en": "Jupyter notebook .ipynb files now open natively in the file viewer, rendering code cells, Markdown, tables, images, and cell outputs without leaving Antigravity."
+ },
+ {
+  "id": "s20261106_0660",
+  "en": "Jupyter notebooks"
+ },
+ {
+  "id": "s20261106_0661",
+  "en": "Jupyter notebooks Antigravity App Features"
+ },
+ {
+  "id": "s20261106_0662",
+  "en": "Jupyter notebooks | Google Antigravity Docs"
+ },
+ {
+  "id": "s20261106_0663",
+  "en": "Just like with artifacts, you can comment on the code to communicate with the agent. Select the lines, press"
+ },
+ {
+  "id": "s20261106_0664",
+  "en": "Keep every Rust file under 400 lines of code, with runnable doc-tests for every module."
+ },
+ {
+  "id": "s20261106_0665",
+  "en": "Keep talking in another conversation"
+ },
+ {
+  "id": "s20261106_0666",
+  "en": "Keep this process running while you use voice mode or dictation. In voice mode,"
+ },
+ {
+  "id": "s20261106_0667",
+  "en": "Launches an interactive session with an initial prompt."
+ },
+ {
+  "id": "s20261106_0668",
+  "en": "Learn how to reference files and quote selections in"
+ },
+ {
+  "id": "s20261106_0669",
+  "en": "Learn more about Jupyter notebooks"
+ },
+ {
+  "id": "s20261106_0670",
+  "en": "Learn more about Remote Agents"
+ },
+ {
+  "id": "s20261106_0671",
+  "en": "Learn more about the side panel and the Overview panel"
+ },
+ {
+  "id": "s20261106_0672",
+  "en": "Learn more about voice mode"
+ },
+ {
+  "id": "s20261106_0673",
+  "en": "Let yourself interrupt the agent"
+ },
+ {
+  "id": "s20261106_0674",
+  "en": "Listen to the agent’s summary of the action and its recommendation."
+ },
+ {
+  "id": "s20261106_0675",
+  "en": "Listening. Ask anything."
+ },
+ {
+  "id": "s20261106_0676",
+  "en": "Lists the views that your installed"
+ },
+ {
+  "id": "s20261106_0677",
+  "en": "Live Mode"
+ },
+ {
+  "id": "s20261106_0678",
+  "en": "Local filesystem folders, local toolchains, and Git worktrees"
+ },
+ {
+  "id": "s20261106_0679",
+  "en": "Log in from the terminal"
+ },
+ {
+  "id": "s20261106_0680",
+  "en": "Log in with Gemini Enterprise"
+ },
+ {
+  "id": "s20261106_0681",
+  "en": "Log in with Google"
+ },
+ {
+  "id": "s20261106_0682",
+  "en": "Long conversations in the conversation navigator now label each collapsed chapter card with a short AI-generated title instead of only a date."
+ },
+ {
+  "id": "s20261106_0683",
+  "en": "MCP servers and OAuth authorization servers can use CIMD to authenticate Antigravity clients without requiring dynamic client registration or manual per-user"
+ },
+ {
+  "id": "s20261106_0684",
+  "en": "MCP servers, plugins, and agent skills installed on your machine"
+ },
+ {
+  "id": "s20261106_0685",
+  "en": "Make sure that you’re running Antigravity CLI 1.4.12 or later. To update the\nCLI, run"
+ },
+ {
+  "id": "s20261106_0686",
+  "en": "Manage tabs"
+ },
+ {
+  "id": "s20261106_0687",
+  "en": "Manual client credentials"
+ },
+ {
+  "id": "s20261106_0688",
+  "en": "Markdown cells"
+ },
+ {
+  "id": "s20261106_0689",
+  "en": "Maximize or restore the side panel"
+ },
+ {
+  "id": "s20261106_0690",
+  "en": "Maximize the side panel"
+ },
+ {
+  "id": "s20261106_0691",
+  "en": "Maximum time to wait for a response ("
+ },
+ {
+  "id": "s20261106_0692",
+  "en": "Missing imports"
+ },
+ {
+  "id": "s20261106_0693",
+  "en": "Models &#x26; Quota panel"
+ },
+ {
+  "id": "s20261106_0694",
+  "en": "Models and thinking level"
+ },
+ {
+  "id": "s20261106_0695",
+  "en": "Modernizing 40-year-old scientific code with Gemini 4 Argon"
+ },
+ {
+  "id": "s20261106_0696",
+  "en": "Modernizing 40-year-old scientific code with Gemini 4 Argon - Blog"
+ },
+ {
+  "id": "s20261106_0697",
+  "en": "Modernizing 40-year-old scientific code with Gemini 4 Argon | Google Antigravity Blog"
+ },
+ {
+  "id": "s20261106_0698",
+  "en": "Modified Files"
+ },
+ {
+  "id": "s20261106_0699",
+  "en": "More Actions..."
+ }
+]

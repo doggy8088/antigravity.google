@@ -1,0 +1,1186 @@
+[
+ {
+  "id": 0,
+  "en": "YAML frontmatter on every"
+ },
+ {
+  "id": 1,
+  "en": "YAML lists are flattened into a comma-separated string, brace globs ("
+ },
+ {
+  "id": 2,
+  "en": "Yes, running the unmodified Antigravity CLI in"
+ },
+ {
+  "id": 3,
+  "en": "You can also jump directly to a specific thread from the prompt without opening\nthe picker by passing its conversation ID (or any unique prefix, such as the\nshort ID shown in the status line):"
+ },
+ {
+  "id": 4,
+  "en": "You can intercept agent turns, gate or inspect tool calls, handle tool errors,\nand audit token usage using lifecycle hook decorators from"
+ },
+ {
+  "id": 5,
+  "en": "You can use the SDK to define subagents with dedicated tools, model overrides,\nskill configurations, or specific system instructions that differ from the main\nagent. Custom tools passed to a subagent’s"
+ },
+ {
+  "id": 6,
+  "en": "You only need this step if you also have Claude Code plugins installed under"
+ },
+ {
+  "id": 7,
+  "en": "Your active terminal switches immediately to the new branch and prints the"
+ },
+ {
+  "id": 8,
+  "en": "above the composer."
+ },
+ {
+  "id": 9,
+  "en": "after another digit\ncontinues a multi-digit count (such as"
+ },
+ {
+  "id": 10,
+  "en": "allow rule matches)."
+ },
+ {
+  "id": 11,
+  "en": "allow rule matches). Set to"
+ },
+ {
+  "id": 12,
+  "en": "allow rule matches). Your"
+ },
+ {
+  "id": 13,
+  "en": "allow rule)."
+ },
+ {
+  "id": 14,
+  "en": "also prints the total backup count, size, directory, and undo/delete commands."
+ },
+ {
+  "id": 15,
+  "en": "also removes its pre-compact backup."
+ },
+ {
+  "id": 16,
+  "en": "also skips conversations modified within the last 10 minutes and skips any conversation that already has a pre-compact backup so the true original is never overwritten."
+ },
+ {
+  "id": 17,
+  "en": "and accepts any"
+ },
+ {
+  "id": 18,
+  "en": "and any"
+ },
+ {
+  "id": 19,
+  "en": "and any extra skill folders listed in the manifest’s"
+ },
+ {
+  "id": 20,
+  "en": "and augmented with additional\nfilesystem directories in"
+ },
+ {
+  "id": 21,
+  "en": "and leaves"
+ },
+ {
+  "id": 22,
+  "en": "and legacy directory listing/search tools)."
+ },
+ {
+  "id": 23,
+  "en": "and lists what it found by count and name (without printing secret values in chat), along with anything that will be skipped. Before writing any files, confirm:"
+ },
+ {
+  "id": 24,
+  "en": "and maps its trigger frontmatter as follows:"
+ },
+ {
+  "id": 25,
+  "en": "and never edits or deletes your\nexisting"
+ },
+ {
+  "id": 26,
+  "en": "and never modifies or deletes your"
+ },
+ {
+  "id": 27,
+  "en": "and select your login method:"
+ },
+ {
+  "id": 28,
+  "en": "and start the built-in migration in any of three ways:"
+ },
+ {
+  "id": 29,
+  "en": "and starts the plugin"
+ },
+ {
+  "id": 30,
+  "en": "and their effort levels), and press"
+ },
+ {
+  "id": 31,
+  "en": "and their effort levels)."
+ },
+ {
+  "id": 32,
+  "en": "and trigger the built-in migration in any of three ways:"
+ },
+ {
+  "id": 33,
+  "en": "are converted to"
+ },
+ {
+  "id": 34,
+  "en": "are dropped so stdio servers inherit from your environment)."
+ },
+ {
+  "id": 35,
+  "en": "are exported under"
+ },
+ {
+  "id": 36,
+  "en": "are mounted read-only, on top of the default system mounts. Denied paths are blocked, and everything else is inaccessible, except that on Windows, folders outside your user profile stay readable. Use absolute paths (or"
+ },
+ {
+  "id": 37,
+  "en": "are mounted read-write, on top of the default system mounts (use absolute paths or"
+ },
+ {
+  "id": 38,
+  "en": "are rewritten into natural-language instructions."
+ },
+ {
+  "id": 39,
+  "en": "are supported on local surfaces (Antigravity App, Antigravity CLI, and\nAntigravity IDE 2.6.0 or later), but are not used by Remote Agents. For full\nOAuth discovery, PKCE, CIMD, and DCR details, see"
+ },
+ {
+  "id": 40,
+  "en": "arguments, the 10 MB size threshold is ignored while the idle, active-session, and existing-backup checks still apply."
+ },
+ {
+  "id": 41,
+  "en": "as\nboth the orchestrator and executor at different thinking levels (for example,"
+ },
+ {
+  "id": 42,
+  "en": "attribute (for example,"
+ },
+ {
+  "id": 43,
+  "en": "automatically:"
+ },
+ {
+  "id": 44,
+  "en": "background daemon ("
+ },
+ {
+  "id": 45,
+  "en": "before deleting, compacting, restoring, or removing backups. Non-interactive shells (such as piped commands or CI jobs) refuse to modify files unless you pass"
+ },
+ {
+  "id": 46,
+  "en": "body exceeds 24,000 bytes."
+ },
+ {
+  "id": 47,
+  "en": "by default; in"
+ },
+ {
+  "id": 48,
+  "en": "bytes)"
+ },
+ {
+  "id": 49,
+  "en": "callback URIs (keep your local entry when adding the Remote Agents\nentry):"
+ },
+ {
+  "id": 50,
+  "en": "changelog and release notes"
+ },
+ {
+  "id": 51,
+  "en": "checkbox. Uncheck"
+ },
+ {
+  "id": 52,
+  "en": "class or instance\naccessors ("
+ },
+ {
+  "id": 53,
+  "en": "command\nor open"
+ },
+ {
+  "id": 54,
+  "en": "command clones your entire conversation history up to the current\nturn into a new, independent session and prints a"
+ },
+ {
+  "id": 55,
+  "en": "command enables safe,\nparallel experimentation in the current workspace or across projects."
+ },
+ {
+  "id": 56,
+  "en": "command for your original thread."
+ },
+ {
+  "id": 57,
+  "en": "command so you can jump back to the original thread at any time."
+ },
+ {
+  "id": 58,
+  "en": "commands are blocked on POSIX shells (on Windows PowerShell or Command Prompt, where commands require an exact match, use"
+ },
+ {
+  "id": 59,
+  "en": "commands directly from your shell without starting the interactive TUI:"
+ },
+ {
+  "id": 60,
+  "en": "confirmation prompt. Required when running non-interactive commands unless"
+ },
+ {
+  "id": 61,
+  "en": "counts\ntoward the shared 20,000-token customization budget on every turn, verbose\ndescriptions make your skill the first candidate for eviction when many skills\nor MCP tools are enabled."
+ },
+ {
+  "id": 62,
+  "en": "covers several\nunrelated workflows, break it into separate single-purpose skills. Each skill\nstays shorter and triggers more accurately."
+ },
+ {
+  "id": 63,
+  "en": "credentials in"
+ },
+ {
+  "id": 64,
+  "en": "credentials, CIMD, or DCR"
+ },
+ {
+  "id": 65,
+  "en": "decorator from"
+ },
+ {
+  "id": 66,
+  "en": "deduplicates repeated metadata and reclaims free database pages offline while keeping your original files as restorable backups."
+ },
+ {
+  "id": 67,
+  "en": "dialog with a"
+ },
+ {
+  "id": 68,
+  "en": "directly in your plugin’s"
+ },
+ {
+  "id": 69,
+  "en": "directly inside Cursor (which supports VS Code extensions). The extension shares your"
+ },
+ {
+  "id": 70,
+  "en": "directly instead)."
+ },
+ {
+  "id": 71,
+  "en": "do not"
+ },
+ {
+  "id": 72,
+  "en": "during registration, allowlist"
+ },
+ {
+  "id": 73,
+  "en": "endpoint without Streamable HTTP are flagged during discovery. Update them to Streamable HTTP or bridge them via"
+ },
+ {
+  "id": 74,
+  "en": "endpoint without Streamable HTTP are flagged rather than copied verbatim. Switch to the server’s Streamable HTTP URL, or wrap it with the stdio bridge"
+ },
+ {
+  "id": 75,
+  "en": "entry (redundant pass-through entries like"
+ },
+ {
+  "id": 76,
+  "en": "entry in"
+ },
+ {
+  "id": 77,
+  "en": "errors. Use"
+ },
+ {
+  "id": 78,
+  "en": "example above)."
+ },
+ {
+  "id": 79,
+  "en": "exceeds 24 KB, the agent informs you rather than truncating it so you can split it into smaller rules or skills."
+ },
+ {
+  "id": 80,
+  "en": "exceeds 24 KB, the agent reports it instead of truncating it silently so you can split it into focused rules or skills."
+ },
+ {
+  "id": 81,
+  "en": "field in the App, or at the"
+ },
+ {
+  "id": 82,
+  "en": "file into"
+ },
+ {
+  "id": 83,
+  "en": "file is approaching or exceeding these limits, refactor it\nusing progressive disclosure:"
+ },
+ {
+  "id": 84,
+  "en": "files and must be copied manually into"
+ },
+ {
+  "id": 85,
+  "en": "files are flagged so you can split them."
+ },
+ {
+  "id": 86,
+  "en": "files are found, the agent notes that placing them in your global plugin applies them across every workspace so you can choose to exclude them or keep them workspace-scoped in"
+ },
+ {
+  "id": 87,
+  "en": "files inside your open project repositories, so you do not need to migrate per-project"
+ },
+ {
+  "id": 88,
+  "en": "files work automatically"
+ },
+ {
+  "id": 89,
+  "en": "files. You can disable or delete the plugin at any time\nwithout affecting the rest of your setup."
+ },
+ {
+  "id": 90,
+  "en": "files. You can turn off or delete the plugin at any time."
+ },
+ {
+  "id": 91,
+  "en": "first to review matched conversations, subagents, and total disk space before confirming."
+ },
+ {
+  "id": 92,
+  "en": "first. If you use a Google Workspace account without Gemini Enterprise, refer to"
+ },
+ {
+  "id": 93,
+  "en": "first.)"
+ },
+ {
+  "id": 94,
+  "en": "focused on\nexact commands, decision points, and project-specific edge cases."
+ },
+ {
+  "id": 95,
+  "en": "for all configuration options)."
+ },
+ {
+  "id": 96,
+  "en": "for execution), Orchestrator hands off between\nthem as usual; if you set both to the same thinking level, Antigravity runs that\nmodel directly without a separate hand-off. In the"
+ },
+ {
+  "id": 97,
+  "en": "for planning and"
+ },
+ {
+  "id": 98,
+  "en": "for project\nconfiguration details)."
+ },
+ {
+  "id": 99,
+  "en": "for the same call."
+ },
+ {
+  "id": 100,
+  "en": "frontmatter (up to 24 KB per rule file)"
+ },
+ {
+  "id": 101,
+  "en": "frontmatter to Antigravity rule triggers"
+ },
+ {
+  "id": 102,
+  "en": "guidelines:"
+ },
+ {
+  "id": 103,
+  "en": "headers in chat."
+ },
+ {
+  "id": 104,
+  "en": "hook ("
+ },
+ {
+  "id": 105,
+  "en": "if open in another Antigravity CLI or Antigravity App process, otherwise"
+ },
+ {
+  "id": 106,
+  "en": "if the authorization server metadata includes a"
+ },
+ {
+  "id": 107,
+  "en": "imports enabled"
+ },
+ {
+  "id": 108,
+  "en": "imports everything below into"
+ },
+ {
+  "id": 109,
+  "en": "in a published plugin’s"
+ },
+ {
+  "id": 110,
+  "en": "in any conversation to run the built-in migration"
+ },
+ {
+  "id": 111,
+  "en": "in base-1024 units). Evaluated against the total size of a main conversation and all of its descendant subagents."
+ },
+ {
+  "id": 112,
+  "en": "in the Antigravity App (or in VS Code, Visual Studio, or Eclipse), or"
+ },
+ {
+  "id": 113,
+  "en": "in the App (or press"
+ },
+ {
+  "id": 114,
+  "en": "in the App, or select"
+ },
+ {
+  "id": 115,
+  "en": "in the CLI), then complete sign-in through your federated identity provider in your browser."
+ },
+ {
+  "id": 116,
+  "en": "in the model selector to override the planner for a single conversation:"
+ },
+ {
+  "id": 117,
+  "en": "inside the\npicker to toggle between"
+ },
+ {
+  "id": 118,
+  "en": "inside your app data directory. After compacting, the CLI prints the before/after sizes and the commands to undo or delete backups."
+ },
+ {
+  "id": 119,
+  "en": "inside your migrated plugin:"
+ },
+ {
+  "id": 120,
+  "en": "installs and top-level directories under"
+ },
+ {
+  "id": 121,
+  "en": "instead. Matches command prefixes word-by-word literally by default on POSIX shells (or with"
+ },
+ {
+  "id": 122,
+  "en": "instructions directly inside the"
+ },
+ {
+  "id": 123,
+  "en": "into Antigravity skills."
+ },
+ {
+  "id": 124,
+  "en": "into a native"
+ },
+ {
+  "id": 125,
+  "en": "is\nusually enough to prevent false triggers without inflating your customization\ntoken budget."
+ },
+ {
+  "id": 126,
+  "en": "is enabled or a"
+ },
+ {
+  "id": 127,
+  "en": "is enabled, use absolute paths or"
+ },
+ {
+  "id": 128,
+  "en": "is excluded from"
+ },
+ {
+  "id": 129,
+  "en": "is hidden from"
+ },
+ {
+  "id": 130,
+  "en": "is mounted read-only and"
+ },
+ {
+  "id": 131,
+  "en": "is mounted read-write inside the sandbox."
+ },
+ {
+  "id": 132,
+  "en": "is omitted or"
+ },
+ {
+  "id": 133,
+  "en": "is omitted when only one file changed). To move around the\ndiff, use the following keys:"
+ },
+ {
+  "id": 134,
+  "en": "is retained as a deprecated alias)."
+ },
+ {
+  "id": 135,
+  "en": "is set."
+ },
+ {
+  "id": 136,
+  "en": "is strictly read-only and does not modify conversation files or timestamps."
+ },
+ {
+  "id": 137,
+  "en": "isn’t supported."
+ },
+ {
+  "id": 138,
+  "en": "jumps to line 3). Repeating the last change with"
+ },
+ {
+  "id": 139,
+  "en": "keeps each original database in"
+ },
+ {
+  "id": 140,
+  "en": "list are automatically\nregistered with the runtime and scoped to that subagent’s context unless also\nincluded in the parent agent’s"
+ },
+ {
+  "id": 141,
+  "en": "list, the plugin starts"
+ },
+ {
+  "id": 142,
+  "en": "locally and"
+ },
+ {
+  "id": 143,
+  "en": "macOS/Linux,"
+ },
+ {
+  "id": 144,
+  "en": "map directly. Relative or"
+ },
+ {
+  "id": 145,
+  "en": "maps to"
+ },
+ {
+  "id": 146,
+  "en": "may change between minor releases prior to stabilization."
+ },
+ {
+  "id": 147,
+  "en": "metadata whenever conversation history is compacted."
+ },
+ {
+  "id": 148,
+  "en": "mode in"
+ },
+ {
+  "id": 149,
+  "en": "mode is available): Automatically approves\nworkspace file edits, allows reading files outside your workspace without\nprompting in"
+ },
+ {
+  "id": 150,
+  "en": "mode is available): Automatically approves workspace file edits, allows reading files outside the workspace without prompting ("
+ },
+ {
+  "id": 151,
+  "en": "mode, workspace file edits, outside-workspace file reads ("
+ },
+ {
+  "id": 152,
+  "en": "module namespace and"
+ },
+ {
+  "id": 153,
+  "en": "most recently modified main conversations (and their subagents), even if they match other filters."
+ },
+ {
+  "id": 154,
+  "en": "must\nbe non-empty."
+ },
+ {
+  "id": 155,
+  "en": "negative triggers"
+ },
+ {
+  "id": 156,
+  "en": "on Remote Agents) and sends the\nmatching redirect URI automatically."
+ },
+ {
+  "id": 157,
+  "en": "on Remote Agents) and sends the matching callback URI automatically."
+ },
+ {
+  "id": 158,
+  "en": "on Windows, outside built-in developer toolchains such as Git, Go, npm, and Python), are blocked by default, and network access is limited to domains you’ve approved. On macOS and Linux, anything not explicitly mounted is invisible inside the sandbox. On Windows, folders outside your user profile are readable but not writable inside the sandbox, and other files in your user profile and other users’ profiles stay hidden."
+ },
+ {
+  "id": 159,
+  "en": "on Windows, outside built-in developer toolchains such as Git, Go, npm, and Python), are blocked by default, and network access is limited to domains you’ve approved. On macOS and Linux, anything not explicitly mounted is invisible inside the sandbox. On Windows, the sandbox requires Windows 11 24H2 or later with the August 2026 update or later, and folders outside your user profile are readable but not writable inside it."
+ },
+ {
+  "id": 160,
+  "en": "on Windows; requires the terminal sandbox; auto-approves workspace edits, allows reading files outside the workspace without prompting in"
+ },
+ {
+  "id": 161,
+  "en": "on a group header or any conversation in that\ngroup to expand or collapse it."
+ },
+ {
+  "id": 162,
+  "en": "on an earlier turn opens the"
+ },
+ {
+  "id": 163,
+  "en": "on disk, have not been modified in the last"
+ },
+ {
+  "id": 164,
+  "en": "on existing SDK classes (such as"
+ },
+ {
+  "id": 165,
+  "en": "on local\nsurfaces and"
+ },
+ {
+  "id": 166,
+  "en": "on macOS and Linux) so your tools keep working. Sensitive files and directories, such as"
+ },
+ {
+  "id": 167,
+  "en": "opens in your default view. In"
+ },
+ {
+  "id": 168,
+  "en": "options—are available only on Google AI Ultra and Google AI Pro."
+ },
+ {
+  "id": 169,
+  "en": "or a legacy"
+ },
+ {
+  "id": 170,
+  "en": "or in-memory"
+ },
+ {
+  "id": 171,
+  "en": "or pay-as-you-go billing."
+ },
+ {
+  "id": 172,
+  "en": "or provide manual"
+ },
+ {
+  "id": 173,
+  "en": "or your Google partner contact instead."
+ },
+ {
+  "id": 174,
+  "en": "panel opens and streams results progressively as matches are\nfound, showing a live result count in the header and grouping matches by file.\nEach match is displayed with one line of context above and below, with the\nmatched text highlighted:"
+ },
+ {
+  "id": 175,
+  "en": "paths are resolved to absolute paths."
+ },
+ {
+  "id": 176,
+  "en": "patterns such as"
+ },
+ {
+  "id": 177,
+  "en": "payloads after execution completes."
+ },
+ {
+  "id": 178,
+  "en": "picker displays a single flat list ordered from most\nrecent to oldest ("
+ },
+ {
+  "id": 179,
+  "en": "placeholders in"
+ },
+ {
+  "id": 180,
+  "en": "placeholders in its"
+ },
+ {
+  "id": 181,
+  "en": "placeholders into plugin"
+ },
+ {
+  "id": 182,
+  "en": "placeholders, Antigravity declares those entries in"
+ },
+ {
+  "id": 183,
+  "en": "plugin from"
+ },
+ {
+  "id": 184,
+  "en": "plugins, rules, skills, and MCP servers with the Antigravity App and Antigravity CLI."
+ },
+ {
+  "id": 185,
+  "en": "plus an"
+ },
+ {
+  "id": 186,
+  "en": "prefix across the full command line\n(for example,"
+ },
+ {
+  "id": 187,
+  "en": "process. To support Remote Agents,\nship a hosted HTTPS MCP server with OAuth or user-prompted header"
+ },
+ {
+  "id": 188,
+  "en": "project rules directly inside the"
+ },
+ {
+  "id": 189,
+  "en": "prompt in the CLI."
+ },
+ {
+  "id": 190,
+  "en": "prompt, and press"
+ },
+ {
+  "id": 191,
+  "en": "rather than expanding arbitrary OS environment variables, Codex"
+ },
+ {
+  "id": 192,
+  "en": "redirect URI), allowlist both"
+ },
+ {
+  "id": 193,
+  "en": "redirect URI, no\nmanual allowlisting or pre-registered client is needed. Antigravity\ndynamically registers its own OAuth client ("
+ },
+ {
+  "id": 194,
+  "en": "redirect URI, no manual allowlist entry or pre-registered client is needed. Antigravity dynamically registers its own client ("
+ },
+ {
+  "id": 195,
+  "en": "redirect URIs ("
+ },
+ {
+  "id": 196,
+  "en": "requests programmatically."
+ },
+ {
+  "id": 197,
+  "en": "row also displays the combined subtree total when subagents are present. Subtrees are removed bottom-up (subagents before their parent conversation) so an interrupted deletion does not leave orphaned subagent sessions."
+ },
+ {
+  "id": 198,
+  "en": "row where\nyou can choose a"
+ },
+ {
+  "id": 199,
+  "en": "rules and"
+ },
+ {
+  "id": 200,
+  "en": "rules budget"
+ },
+ {
+  "id": 201,
+  "en": "rules it discovered without printing secret values in chat. If workspace-level"
+ },
+ {
+  "id": 202,
+  "en": "rules map to Antigravity rules"
+ },
+ {
+  "id": 203,
+  "en": "rules when the sandbox is enabled). Everything else is inaccessible, except that on Windows, folders outside your user profile stay readable."
+ },
+ {
+  "id": 204,
+  "en": "rules when the sandbox is enabled."
+ },
+ {
+  "id": 205,
+  "en": "rules). Grants recursive read access to all contained files and folders."
+ },
+ {
+  "id": 206,
+  "en": "rules). Grants recursive read access to all contained files and folders. Using"
+ },
+ {
+  "id": 207,
+  "en": "rules, protected configuration files, and organization policies), and asks before creating or editing files outside your workspace. In other modes, the agent asks before reading or editing files outside your workspace unless you turn on"
+ },
+ {
+  "id": 208,
+  "en": "runs in\nan isolated, headless environment and cannot complete interactive local\nbrowser logins inside a CLI or"
+ },
+ {
+  "id": 209,
+  "en": "s legal AI to Antigravity for general legal Q"
+ },
+ {
+  "id": 210,
+  "en": "sent to"
+ },
+ {
+  "id": 211,
+  "en": "server definitions and resolves"
+ },
+ {
+  "id": 212,
+  "en": "servers; rewrites"
+ },
+ {
+  "id": 213,
+  "en": "setting: after the current step instead of queued until the turn ends, or queued instead of mid-turn ("
+ },
+ {
+  "id": 214,
+  "en": "settings with standardized commands and shortcuts, microphone voice dictation in the Agent panel, and Explorer file attachment actions. It also resolves image download, inline diff, authentication, voice capture, and layout issues."
+ },
+ {
+  "id": 215,
+  "en": "skill from the slash-command menu:"
+ },
+ {
+  "id": 216,
+  "en": "skill in the Antigravity App to bring over MCP servers, skills, rules, and instructions into one reversible plugin."
+ },
+ {
+  "id": 217,
+  "en": "skills and rewrites"
+ },
+ {
+  "id": 218,
+  "en": "skip conversations currently open in another Antigravity CLI or Antigravity App process (for"
+ },
+ {
+  "id": 219,
+  "en": "so that autonomous and headless SDK agents do not\nunexpectedly block on interactive user prompts."
+ },
+ {
+  "id": 220,
+  "en": "stdio server."
+ },
+ {
+  "id": 221,
+  "en": "still moves to the start of the line, while"
+ },
+ {
+  "id": 222,
+  "en": "subclass instances to"
+ },
+ {
+  "id": 223,
+  "en": "subcommand from your shell to check how much disk space saved conversations use, safely remove old or oversized sessions, or shrink large idle conversation databases without launching the interactive TUI."
+ },
+ {
+  "id": 224,
+  "en": "subcommand)."
+ },
+ {
+  "id": 225,
+  "en": "tables from"
+ },
+ {
+  "id": 226,
+  "en": "tag so GitHub READMEs and websites automatically switch between light and dark modes."
+ },
+ {
+  "id": 227,
+  "en": "that isolates shell commands executed by agents. Sandboxed commands can write to your project folders, temporary directories, and common build caches, and read system directories so your tools keep working. Sensitive files and directories, such as"
+ },
+ {
+  "id": 228,
+  "en": "timestamp,"
+ },
+ {
+  "id": 229,
+  "en": "to allow"
+ },
+ {
+  "id": 230,
+  "en": "to avoid infinite loops."
+ },
+ {
+  "id": 231,
+  "en": "to cancel a pending count."
+ },
+ {
+  "id": 232,
+  "en": "to check at runtime whether a symbol is marked as beta."
+ },
+ {
+  "id": 233,
+  "en": "to choose\nan"
+ },
+ {
+  "id": 234,
+  "en": "to choose a"
+ },
+ {
+  "id": 235,
+  "en": "to choose a message in the rewind panel and press"
+ },
+ {
+  "id": 236,
+  "en": "to choose an"
+ },
+ {
+  "id": 237,
+  "en": "to define clear boundaries and steer the agent toward\nthe right alternative."
+ },
+ {
+  "id": 238,
+  "en": "to delete saved conversations by age, recency, disk size, or explicit conversation ID:"
+ },
+ {
+  "id": 239,
+  "en": "to expand or collapse the workspace group under the cursor."
+ },
+ {
+  "id": 240,
+  "en": "to extend the selection by three words. Standalone"
+ },
+ {
+  "id": 241,
+  "en": "to fork into another project:"
+ },
+ {
+  "id": 242,
+  "en": "to import MCP servers, skills, rules, and instructions from"
+ },
+ {
+  "id": 243,
+  "en": "to inspect your saved conversations, their on-disk footprint, and whether any are currently open in another session:"
+ },
+ {
+  "id": 244,
+  "en": "to inspect, toggle, configure MCP variables, or uninstall"
+ },
+ {
+  "id": 245,
+  "en": "to invoke the imported"
+ },
+ {
+  "id": 246,
+  "en": "to jump to the next or\nprevious change block, continuing automatically into the next or previous\nfile’s changes and wrapping around the file list."
+ },
+ {
+  "id": 247,
+  "en": "to jump to the previous or\nnext turn’s diff without leaving the detail view."
+ },
+ {
+  "id": 248,
+  "en": "to list every model identifier available to your account.\nBecause Orchestrator planner and executor effort levels are configured inside"
+ },
+ {
+  "id": 249,
+  "en": "to load\nit."
+ },
+ {
+  "id": 250,
+  "en": "to mark preview symbols or class members, and use"
+ },
+ {
+  "id": 251,
+  "en": "to one of three modes (or wrapping one in"
+ },
+ {
+  "id": 252,
+  "en": "to page backward and forward through\nolder history blocks."
+ },
+ {
+  "id": 253,
+  "en": "to pause it, or"
+ },
+ {
+  "id": 254,
+  "en": "to plan with Gemini 4 Neon and hand\nimplementation steps to a faster executor, or choose Gemini 4 Neon as the\nexecutor itself (in Gemini Enterprise, Orchestrator only pairs Gemini 4 Carbon\nwith Gemini 4 Hydrogen)."
+ },
+ {
+  "id": 255,
+  "en": "to remove it completely."
+ },
+ {
+  "id": 256,
+  "en": "to remove it."
+ },
+ {
+  "id": 257,
+  "en": "to resume the loop, or"
+ },
+ {
+  "id": 258,
+  "en": "to rewind only\nthe conversation history while keeping your workspace file edits intact. The\nCLI doesn’t have a conversation-only option."
+ },
+ {
+  "id": 259,
+  "en": "to scroll through the filtered\nlist."
+ },
+ {
+  "id": 260,
+  "en": "to show all saved conversations."
+ },
+ {
+  "id": 261,
+  "en": "to shrink large idle conversation databases on disk without deleting your conversation history. Unlike"
+ },
+ {
+  "id": 262,
+  "en": "to switch between a\nflat chronological list ("
+ },
+ {
+  "id": 263,
+  "en": "to switch between files without returning to the\nlist. Each file opens at its first change with leading context in view and\nremembers your cursor and scroll position when you switch files or go back to\nthe file list."
+ },
+ {
+  "id": 264,
+  "en": "to target another configured project)\ninside the prompt panel and press"
+ },
+ {
+  "id": 265,
+  "en": "to toggle between\na flat list and workspace-grouped view (or set"
+ },
+ {
+  "id": 266,
+  "en": "to view staged components,"
+ },
+ {
+  "id": 267,
+  "en": "to your YAML"
+ },
+ {
+  "id": 268,
+  "en": "tools, non-workspace file writes (and non-workspace file reads outside"
+ },
+ {
+  "id": 269,
+  "en": "toward this budget. When exceeded, Antigravity evicts the largest items first, reducing evicted skills to name-only entries without descriptions."
+ },
+ {
+  "id": 270,
+  "en": "undoes the file changes\nmade after the point you rewind to, along with the conversation history. To\nkeep those edits, commit or copy them before you rewind."
+ },
+ {
+  "id": 271,
+  "en": "until you fill in those values on the plugin page and toggle it on."
+ },
+ {
+  "id": 272,
+  "en": "until you verify your conversations and run"
+ },
+ {
+  "id": 273,
+  "en": "untouched.\nYou can disable or delete the plugin at any time."
+ },
+ {
+  "id": 274,
+  "en": "using a full ID or unique prefix), and command-line\nflags ("
+ },
+ {
+  "id": 275,
+  "en": "using phrases like"
+ },
+ {
+  "id": 276,
+  "en": "values from declared"
+ },
+ {
+  "id": 277,
+  "en": "view, use"
+ },
+ {
+  "id": 278,
+  "en": "when prompted)."
+ },
+ {
+  "id": 279,
+  "en": "when this turn is already a continuation triggered by an earlier"
+ },
+ {
+  "id": 280,
+  "en": "while Orchestrator is selected reports that effort isn’t adjustable\nfor it, for example"
+ },
+ {
+  "id": 281,
+  "en": "while a search\nis active;"
+ },
+ {
+  "id": 282,
+  "en": "while outside-workspace writes still prompt, runs commands in the terminal sandbox by default, and automatically checks any command that needs to run outside the sandbox so safe, reversible commands run without prompting while irreversible actions still prompt; not available for business or enterprise accounts; if it isn’t available, the CLI runs in"
+ },
+ {
+  "id": 283,
+  "en": "with a matching"
+ },
+ {
+  "id": 284,
+  "en": "with a short note on when to read each file, so the agent only\nloads them when needed."
+ },
+ {
+  "id": 285,
+  "en": "with an"
+ },
+ {
+  "id": 286,
+  "en": "with no arguments to branch in your current project, or pass a\nconfigured"
+ },
+ {
+  "id": 287,
+  "en": "without\nchanging your saved configuration. The toggle lasts until you close the\npicker, and the next"
+ },
+ {
+  "id": 288,
+  "en": "without conversation IDs, it selects all idle SQLite conversations that are at least"
+ },
+ {
+  "id": 289,
+  "en": "—and in"
+ },
+ {
+  "id": 290,
+  "en": "—no CLI commands or manual conversion required."
+ },
+ {
+  "id": 291,
+  "en": "—no CLI commands required. If you also have Claude Code plugins installed under"
+ },
+ {
+  "id": 292,
+  "en": "—no CLI commands required—or install the Antigravity extension inside Cursor to keep your current editor."
+ },
+ {
+  "id": 293,
+  "en": "—no terminal commands or manual file copying needed."
+ },
+ {
+  "id": 294,
+  "en": "—the CLI prints a tree showing each matched main conversation and its nested subagents:"
+ },
+ {
+  "id": 295,
+  "en": "’s built-in"
+ }
+]

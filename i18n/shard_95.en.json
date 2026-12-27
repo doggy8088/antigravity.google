@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "en": "account to subscribe to"
+ },
+ {
+  "id": 1,
+  "en": "account, or selected a personal plan on"
+ },
+ {
+  "id": 2,
+  "en": "account. Run"
+ },
+ {
+  "id": 3,
+  "en": "accounts"
+ },
+ {
+  "id": 4,
+  "en": "accounts (including personal accounts and Google Workspace Individual) use"
+ },
+ {
+  "id": 5,
+  "en": "accounts (the Antigravity CLI uses its own separate startup trust prompt). If\nyour project folders don’t contain any repository-level executable\ncustomizations, you can work normally without seeing a trust prompt or banner."
+ },
+ {
+  "id": 6,
+  "en": "accounts managed through"
+ },
+ {
+  "id": 7,
+  "en": "accounts on Google Cloud use local Antigravity App, CLI, IDE extensions, or"
+ },
+ {
+  "id": 8,
+  "en": "accounts on Google Cloud."
+ },
+ {
+  "id": 9,
+  "en": "accounts under the"
+ },
+ {
+  "id": 10,
+  "en": "accounts when enabled by your administrator in the"
+ },
+ {
+  "id": 11,
+  "en": "accounts yet)."
+ },
+ {
+  "id": 12,
+  "en": "accounts yet). If"
+ },
+ {
+  "id": 13,
+  "en": "accounts yet). Starting in"
+ },
+ {
+  "id": 14,
+  "en": "accounts) and the standalone Antigravity IDE (personal Google Accounts only)."
+ },
+ {
+  "id": 15,
+  "en": "accounts):"
+ },
+ {
+  "id": 16,
+  "en": "accounts, and the standalone consumer Antigravity IDE is for personal Google\nAccounts only."
+ },
+ {
+  "id": 17,
+  "en": "account—no Google Cloud project required. A Workspace administrator can enable Antigravity in the"
+ },
+ {
+  "id": 18,
+  "en": "across all plans (Free, Google AI Plus, Google AI Pro, Google AI Ultra, and\nGemini Enterprise), or"
+ },
+ {
+  "id": 19,
+  "en": "across design rounds as shown in B. Dotted line,"
+ },
+ {
+  "id": 20,
+  "en": "across seats (for first-party Gemini models only) plus optional pay-as-you-go overages"
+ },
+ {
+  "id": 21,
+  "en": "across your directory hierarchy up to the repo root, but does not read Codex-specific"
+ },
+ {
+  "id": 22,
+  "en": "add Google Cloud billing, identity, data residency, and governance under the"
+ },
+ {
+  "id": 23,
+  "en": "add-on) in a"
+ },
+ {
+  "id": 24,
+  "en": "addresses) can use Google\nAntigravity on any individual plan, including the free tier"
+ },
+ {
+  "id": 25,
+  "en": "administrator setup"
+ },
+ {
+  "id": 26,
+  "en": "after credit top-ups). Notify any users who requested access so they can sign in with"
+ },
+ {
+  "id": 27,
+  "en": "after purchase, are non-refundable (except as allowed by the"
+ },
+ {
+  "id": 28,
+  "en": "after you move your secrets into Antigravity."
+ },
+ {
+  "id": 29,
+  "en": "after your secrets are stored in Antigravity, and rotate any credentials you don’t want kept in local backups."
+ },
+ {
+  "id": 30,
+  "en": "again to send\nit like a regular message."
+ },
+ {
+  "id": 31,
+  "en": "against the"
+ },
+ {
+  "id": 32,
+  "en": "agent plugins"
+ },
+ {
+  "id": 33,
+  "en": "agent skills"
+ },
+ {
+  "id": 34,
+  "en": "allowlists, and locked-off telemetry."
+ },
+ {
+  "id": 35,
+  "en": "allows"
+ },
+ {
+  "id": 36,
+  "en": "alone without"
+ },
+ {
+  "id": 37,
+  "en": "also blocks"
+ },
+ {
+  "id": 38,
+  "en": "also support"
+ },
+ {
+  "id": 39,
+  "en": "also support isolated branch workspaces so concurrent edits do not collide on disk."
+ },
+ {
+  "id": 40,
+  "en": "and Google Cloud projects operate under the"
+ },
+ {
+  "id": 41,
+  "en": "and Google Cloud projects, Antigravity respects your organization’s IAM policies, VPC Service Controls (VPC-SC), and custom dual-region or sovereign cloud boundaries."
+ },
+ {
+  "id": 42,
+  "en": "and add prepaid credits in the"
+ },
+ {
+  "id": 43,
+  "en": "and adds prepaid credits in the"
+ },
+ {
+  "id": 44,
+  "en": "and are billed by token consumption across four thinking levels (low, medium, high, and max)."
+ },
+ {
+  "id": 45,
+  "en": "and authenticate in your browser."
+ },
+ {
+  "id": 46,
+  "en": "and back"
+ },
+ {
+  "id": 47,
+  "en": "and bind"
+ },
+ {
+  "id": 48,
+  "en": "and choose a multi-region ("
+ },
+ {
+  "id": 49,
+  "en": "and choose your organization’s sign-in method:"
+ },
+ {
+  "id": 50,
+  "en": "and click a theme bar such as"
+ },
+ {
+  "id": 51,
+  "en": "and complete browser sign-in with your"
+ },
+ {
+  "id": 52,
+  "en": "and complete sign-in in your browser."
+ },
+ {
+  "id": 53,
+  "en": "and complete your purchase using your Workspace payment profile."
+ },
+ {
+  "id": 54,
+  "en": "and confirm your organization’s plan on"
+ },
+ {
+  "id": 55,
+  "en": "and evolutionary models to create 224 variants targeting faster carboxylation. Of those designs,"
+ },
+ {
+  "id": 56,
+  "en": "and global skills to"
+ },
+ {
+  "id": 57,
+  "en": "and initialize"
+ },
+ {
+  "id": 58,
+  "en": "and install it."
+ },
+ {
+  "id": 59,
+  "en": "and later also supports its portable"
+ },
+ {
+  "id": 60,
+  "en": "and link an eligible"
+ },
+ {
+  "id": 61,
+  "en": "and location ("
+ },
+ {
+  "id": 62,
+  "en": "and location, and click"
+ },
+ {
+  "id": 63,
+  "en": "and must be added by your admin."
+ },
+ {
+  "id": 64,
+  "en": "and no Gemini Enterprise license required—matching the"
+ },
+ {
+  "id": 65,
+  "en": "and no included quota; all usage is billed by token consumption with centralized Gemini Enterprise admin controls"
+ },
+ {
+  "id": 66,
+  "en": "and open a new terminal."
+ },
+ {
+  "id": 67,
+  "en": "and open machine-learning force fields like"
+ },
+ {
+  "id": 68,
+  "en": "and optionally configure"
+ },
+ {
+  "id": 69,
+  "en": "and optionally enforces a JSON allowlist of"
+ },
+ {
+  "id": 70,
+  "en": "and our most advanced models. Maintainers are already using it to review contributions, parallelize"
+ },
+ {
+  "id": 71,
+  "en": "and paste\nit into the message box. Swap"
+ },
+ {
+  "id": 72,
+  "en": "and pay-as-you-go billing. Available on Gemini Enterprise managed in the"
+ },
+ {
+  "id": 73,
+  "en": "and pick"
+ },
+ {
+  "id": 74,
+  "en": "and pick your personal plan,"
+ },
+ {
+  "id": 75,
+  "en": "and purchases shared"
+ },
+ {
+  "id": 76,
+  "en": "and select your subscription’s multi-region ("
+ },
+ {
+  "id": 77,
+  "en": "and set a"
+ },
+ {
+  "id": 78,
+  "en": "and sign back in to change projects or regions in the CLI."
+ },
+ {
+  "id": 79,
+  "en": "and sign back in when using the CLI). When connecting a Google Cloud project directly, ensure the"
+ },
+ {
+  "id": 80,
+  "en": "and sign in\nwith a personal Google Account on an eligible plan (Google AI Pro or Google\nAI Ultra) or an eligible"
+ },
+ {
+  "id": 81,
+  "en": "and sign in again in the Antigravity CLI)."
+ },
+ {
+  "id": 82,
+  "en": "and sign in with your"
+ },
+ {
+  "id": 83,
+  "en": "and subagents to"
+ },
+ {
+  "id": 84,
+  "en": "and the enterprise endpoints above allowed:"
+ },
+ {
+  "id": 85,
+  "en": "and third-party Marketplace plugins aren’t available. Free, Google AI Plus, and"
+ },
+ {
+  "id": 86,
+  "en": "and update the event names:"
+ },
+ {
+  "id": 87,
+  "en": "and use the same endpoints. Only apply this block if your organization exclusively uses"
+ },
+ {
+  "id": 88,
+  "en": "and wait ~5 minutes before purchasing. For pay-as-you-go overages or third-party models, also enable"
+ },
+ {
+  "id": 89,
+  "en": "appears automatically in the App and CLI whenever both"
+ },
+ {
+  "id": 90,
+  "en": "appears on"
+ },
+ {
+  "id": 91,
+  "en": "apply to"
+ },
+ {
+  "id": 92,
+  "en": "are allowed."
+ },
+ {
+  "id": 93,
+  "en": "are available on"
+ },
+ {
+  "id": 94,
+  "en": "are available to your account (including via"
+ },
+ {
+  "id": 95,
+  "en": "are available via"
+ },
+ {
+  "id": 96,
+  "en": "are enabled."
+ },
+ {
+  "id": 97,
+  "en": "are not supported on Gemini Team plans."
+ },
+ {
+  "id": 98,
+  "en": "are open to any business, Workspace pay-as-you-go with prepaid credits has specific subscription requirements:"
+ },
+ {
+  "id": 99,
+  "en": "are turned on (enabled by default)."
+ },
+ {
+  "id": 100,
+  "en": "aren’t available"
+ },
+ {
+  "id": 101,
+  "en": "aren’t available."
+ },
+ {
+  "id": 102,
+  "en": "aren’t used here)."
+ },
+ {
+  "id": 103,
+  "en": "array starts background dev servers"
+ },
+ {
+  "id": 104,
+  "en": "array, and an optional"
+ },
+ {
+  "id": 105,
+  "en": "as well."
+ },
+ {
+  "id": 106,
+  "en": "at\nfull height in the side panel (CLI users: open the saved"
+ },
+ {
+  "id": 107,
+  "en": "at the repository root and shared skills in"
+ },
+ {
+  "id": 108,
+  "en": "attaches to or starts the shared server automatically (pass"
+ },
+ {
+  "id": 109,
+  "en": "auto reload"
+ },
+ {
+  "id": 110,
+  "en": "base quotas. Your organization\nmust be on a"
+ },
+ {
+  "id": 111,
+  "en": "before developers sign in:"
+ },
+ {
+  "id": 112,
+  "en": "before purchasing new subscriptions"
+ },
+ {
+  "id": 113,
+  "en": "before running unattended jobs."
+ },
+ {
+  "id": 114,
+  "en": "below for included Gemini 4 models and administrator-managed third-party models."
+ },
+ {
+  "id": 115,
+  "en": "best for"
+ },
+ {
+  "id": 116,
+  "en": "billing under the"
+ },
+ {
+  "id": 117,
+  "en": "binding"
+ },
+ {
+  "id": 118,
+  "en": "budget spend alerts"
+ },
+ {
+  "id": 119,
+  "en": "business"
+ },
+ {
+  "id": 120,
+  "en": "business,\ntrusted Google Workspace plugins from"
+ },
+ {
+  "id": 121,
+  "en": "by allowing or blocking"
+ },
+ {
+  "id": 122,
+  "en": "by running"
+ },
+ {
+  "id": 123,
+  "en": "by up to 54% on representative bundles of workflows and"
+ },
+ {
+  "id": 124,
+  "en": "can also run directly against a"
+ },
+ {
+  "id": 125,
+  "en": "candidate antimicrobials"
+ },
+ {
+  "id": 126,
+  "en": "can’t run shell scripts such as"
+ },
+ {
+  "id": 127,
+  "en": "capabilities"
+ },
+ {
+  "id": 128,
+  "en": "carries roughly 28 look-alike cell-wall proteins, that shortcut mixes up the true partners—and standard searches also flood the conserved SLPH anchor with over 50 times more unique sequences than the variable SLPL-ΔD2 subunit (more than 10,000 vs. around 200), pulling the four-chain complex into the wrong orientation. Recognizing biologically that both chains are translated from one single precursor gene ("
+ },
+ {
+  "id": 129,
+  "en": "cat"
+ },
+ {
+  "id": 130,
+  "en": "catalytic efficiency. Gemini’s filters may have focused too much on covalent intermediate states at the expense of non-covalent substrate binding."
+ },
+ {
+  "id": 131,
+  "en": "changes stopping behavior only and does not bypass approval prompts"
+ },
+ {
+  "id": 132,
+  "en": "check the account requirements for your account type:"
+ },
+ {
+  "id": 133,
+  "en": "combined across Standard and Premium (see"
+ },
+ {
+  "id": 134,
+  "en": "compared with Gemini-designed mutants."
+ },
+ {
+  "id": 135,
+  "en": "construct (249 amino acids per chain) assembles into a three-fold symmetric carboxypeptidase regulatory-like homotrimer whose extended arms interlock across neighboring subunits."
+ },
+ {
+  "id": 136,
+  "en": "consumer accounts only (not Google Workspace or enterprise accounts—for work accounts, see"
+ },
+ {
+  "id": 137,
+  "en": "consumer or"
+ },
+ {
+  "id": 138,
+  "en": "context files"
+ },
+ {
+  "id": 139,
+  "en": "continue to work alongside Workspace plans."
+ },
+ {
+  "id": 140,
+  "en": "controls for first-party Gemini and third-party partner models."
+ },
+ {
+  "id": 141,
+  "en": "controls which tools run automatically, prompt for approval, or stay blocked using presets and"
+ },
+ {
+  "id": 142,
+  "en": "converts your global"
+ },
+ {
+  "id": 143,
+  "en": "covered where eligible (see"
+ },
+ {
+  "id": 144,
+  "en": "credentials (business and enterprise sign-in is available in IDE extensions—GA in VS Code, Visual Studio, JetBrains, Zed, Xcode, and Eclipse, and in"
+ },
+ {
+  "id": 145,
+  "en": "credentials, create an API key for your target surface:"
+ },
+ {
+  "id": 146,
+  "en": "credentials. For editor-specific setup and business sign-in steps, see"
+ },
+ {
+  "id": 147,
+  "en": "customers, get started with Antigravity"
+ },
+ {
+  "id": 148,
+  "en": "customization discovery"
+ },
+ {
+  "id": 149,
+  "en": "cutoff for hit calling."
+ },
+ {
+  "id": 150,
+  "en": "dashed target line), and filter by region."
+ },
+ {
+  "id": 151,
+  "en": "data"
+ },
+ {
+  "id": 152,
+  "en": "de novo"
+ },
+ {
+  "id": 153,
+  "en": "definitions and Python workflow scripts"
+ },
+ {
+  "id": 154,
+  "en": "delivered 1.7B core-hours in FY2025, and NERSC’s"
+ },
+ {
+  "id": 155,
+  "en": "delivers ~3.0B/year. Actual gains could be much higher (this estimate excludes four of the nine packages we sped up, since their usage is not tracked in national HPC logs, as well as private industry and operational weather forecasting) or lower (single-node speed-ups can narrow at multi-node scale, and adoption typically lags releases)."
+ },
+ {
+  "id": 156,
+  "en": "deployments (governed by the Google Cloud Terms of Service), Antigravity routes personal consumer plan sessions and Gemini Enterprise or Google Cloud project sessions to separate API domains. To prevent users on your corporate network or managed workstations from using personal Google Accounts or consumer plans, block outbound access to the consumer endpoints at your DNS filter, corporate firewall, or proxy—while keeping"
+ },
+ {
+  "id": 157,
+  "en": "deployments run on the"
+ },
+ {
+  "id": 158,
+  "en": "deployments use"
+ },
+ {
+  "id": 159,
+  "en": "deployments, use the reference guides below:"
+ },
+ {
+  "id": 160,
+  "en": "deploys Cap19 (target T2404), a blind 17-chain homo-oligomer whose experimental structure has not yet been released. AF3 can fold all 17 chains directly using the baseline MSA, suggesting a curved transmembrane α-helical ring architecture, but folding 4,471 residues across 17 identical copies simultaneously yields low confidence (pLDDT = 71.2, ipTM = 0.34) and leaves the assembly as a distorted, unclosed arc (Fig. 2a)."
+ },
+ {
+  "id": 161,
+  "en": "derived from Google’s Terms of Service. For organizations, the"
+ },
+ {
+  "id": 162,
+  "en": "design filters. Its ability to troubleshoot wet-lab assays was remarkable. Designing functional enzymes without specialist models such as pLMs and optimizing multiple parameters at once remain key challenges."
+ },
+ {
+  "id": 163,
+  "en": "designed enzymes, 113 of which are robustly active. Because"
+ },
+ {
+  "id": 164,
+  "en": "designs stayed soluble and active (Fig. 2A–B), while providing feedback on its hypotheses, for example:"
+ },
+ {
+  "id": 165,
+  "en": "developers can select:"
+ },
+ {
+  "id": 166,
+  "en": "directly at"
+ },
+ {
+  "id": 167,
+  "en": "directly for side questions that do not pollute your main thread. When a side question turns into a separate line of work, use"
+ },
+ {
+  "id": 168,
+  "en": "directly in the Antigravity App\nside panel using the official Google Workspace plugins in"
+ },
+ {
+  "id": 169,
+  "en": "directly in the left navigation for Antigravity-only organizations) at"
+ },
+ {
+  "id": 170,
+  "en": "does not grant end-user access. Grant the administrator"
+ },
+ {
+  "id": 171,
+  "en": "does not import"
+ },
+ {
+  "id": 172,
+  "en": "download now"
+ },
+ {
+  "id": 173,
+  "en": "drug molecules"
+ },
+ {
+  "id": 174,
+  "en": "eligibility"
+ },
+ {
+  "id": 175,
+  "en": "enabled by your administrator. In the CLI, run"
+ },
+ {
+  "id": 176,
+  "en": "enabled first on Standard and Plus), Google Cloud project Pay As You Go via Model Garden, and on"
+ },
+ {
+  "id": 177,
+  "en": "endpoint today."
+ },
+ {
+  "id": 178,
+  "en": "endpoint, wrap it as a stdio server with"
+ },
+ {
+  "id": 179,
+  "en": "enforce sandboxed execution with prompts outside the sandbox and workspace."
+ },
+ {
+  "id": 180,
+  "en": "entry passed as a separate argument.\nAntigravity expands"
+ },
+ {
+  "id": 181,
+  "en": "environment variable (and"
+ },
+ {
+  "id": 182,
+  "en": "enzyme activity prediction."
+ },
+ {
+  "id": 183,
+  "en": "enzyme design"
+ },
+ {
+  "id": 184,
+  "en": "enzyme design. Because structures are generated from scratch around a minimal catalytic motif, identifying active candidates relies on 3D structure prediction and filtering by confidence and catalytic geometry. Choosing filtering metrics is slow, manual, and requires problem-specific expertise. Can Gemini outperform human researchers to achieve state-of-the-art hit rates?"
+ },
+ {
+  "id": 185,
+  "en": "errors. Expand"
+ },
+ {
+  "id": 186,
+  "en": "esterases using the AP Novo pipeline. By iteratively diversifying nearly passing designs using partial diffusion, Gemini raised overall"
+ },
+ {
+  "id": 187,
+  "en": "events. Handlers receive the native"
+ },
+ {
+  "id": 188,
+  "en": "events. See"
+ },
+ {
+  "id": 189,
+  "en": "existing data"
+ },
+ {
+  "id": 190,
+  "en": "fails with a connection error, and the App stops updating without showing an error."
+ },
+ {
+  "id": 191,
+  "en": "far faster than anyone can test them. As a result, the bottleneck in science is shifting"
+ },
+ {
+  "id": 192,
+  "en": "faster than our first-round hits, and our fastest Family 2 design (~61% identity; Fig. 3C) was faster still. Full Michaelis–Menten kinetics showed the best Family 2 design exceeded the turnover rate of the fast"
+ },
+ {
+  "id": 193,
+  "en": "features and benefits available with this plan."
+ },
+ {
+  "id": 194,
+  "en": "field on"
+ },
+ {
+  "id": 195,
+  "en": "field) or"
+ },
+ {
+  "id": 196,
+  "en": "file and open it in your browser, or\nopen the project in the Antigravity App."
+ },
+ {
+  "id": 197,
+  "en": "file and terminal sandboxing"
+ },
+ {
+  "id": 198,
+  "en": "file in a\nbrowser)."
+ },
+ {
+  "id": 199,
+  "en": "file so collaborators share the same setup:"
+ },
+ {
+  "id": 200,
+  "en": "file to open in your browser."
+ },
+ {
+  "id": 201,
+  "en": "files automatically?"
+ },
+ {
+  "id": 202,
+  "en": "files committed to Git remain intact, and you can start directly with"
+ },
+ {
+  "id": 203,
+  "en": "files in your workspace root, parent directories, and"
+ },
+ {
+  "id": 204,
+  "en": "files locally if you still need those edits."
+ },
+ {
+  "id": 205,
+  "en": "files or workspace skills already stored in"
+ },
+ {
+  "id": 206,
+  "en": "files stay blocked in Restricted Mode until you trust every folder in the project. See"
+ },
+ {
+  "id": 207,
+  "en": "files to"
+ },
+ {
+  "id": 208,
+  "en": "files, pushed branches, and pull requests already live in GitHub. Export your Jules-only state before December 31, 2026, and then set up your projects in Antigravity."
+ },
+ {
+  "id": 209,
+  "en": "files. If a subdirectory needs scoped overrides, place a dedicated"
+ },
+ {
+  "id": 210,
+  "en": "files. While"
+ },
+ {
+  "id": 211,
+  "en": "finishes active work before restarting). If you already run"
+ },
+ {
+  "id": 212,
+  "en": "first if switching accounts). On earlier CLI versions, select"
+ },
+ {
+  "id": 213,
+  "en": "first if you need to switch accounts)."
+ },
+ {
+  "id": 214,
+  "en": "first if you need to switch accounts."
+ },
+ {
+  "id": 215,
+  "en": "first so plaintext secrets stay off the agent’s context window. Inspect your variable names locally (for example, with a local editor or"
+ },
+ {
+  "id": 216,
+  "en": "flag is interactive and doesn’t support"
+ },
+ {
+  "id": 217,
+  "en": "folder before sending. If\nyou are trying the guide with the auto-generated sample packet and have not\nconnected the Gmail plugin yet, ask Antigravity to write the pre-read as a\ncopy-ready Markdown artifact instead."
+ },
+ {
+  "id": 218,
+  "en": "folder is saved and verified."
+ },
+ {
+  "id": 219,
+  "en": "folder, and click"
+ },
+ {
+  "id": 220,
+  "en": "folder, but it ignores workspace"
+ },
+ {
+  "id": 221,
+  "en": "folder, move"
+ },
+ {
+  "id": 222,
+  "en": "folds (blue)."
+ },
+ {
+  "id": 223,
+  "en": "for\ncross-tool Agent Skills. These customizations apply to every project, in both\nthe Antigravity App and the Antigravity CLI. On Windows,"
+ },
+ {
+  "id": 224,
+  "en": "for CI and scripts?"
+ },
+ {
+  "id": 225,
+  "en": "for Claude 5.5;"
+ },
+ {
+  "id": 226,
+  "en": "for a custom endpoint):"
+ },
+ {
+  "id": 227,
+  "en": "for a personal account or"
+ },
+ {
+  "id": 228,
+  "en": "for access to resume (or ask your Cloud Billing administrator for self-serve Gemini Enterprise credits). If the switch is disabled with"
+ },
+ {
+  "id": 229,
+  "en": "for alternative paths."
+ },
+ {
+  "id": 230,
+  "en": "for approval prompts on external paths."
+ },
+ {
+  "id": 231,
+  "en": "for approval prompts)"
+ },
+ {
+  "id": 232,
+  "en": "for automated UI testing."
+ },
+ {
+  "id": 233,
+  "en": "for business accounts)"
+ },
+ {
+  "id": 234,
+  "en": "for cloud conversations and"
+ },
+ {
+  "id": 235,
+  "en": "for cloud schedules that run in Remote Agents while your computer is offline. Each cloud automation starts a fresh conversation on its cron schedule and begins"
+ },
+ {
+  "id": 236,
+  "en": "for current certifications)"
+ },
+ {
+  "id": 237,
+  "en": "for full setup steps, included models, and compliance scope."
+ },
+ {
+  "id": 238,
+  "en": "for full transport and authentication options."
+ },
+ {
+  "id": 239,
+  "en": "for glob-scoped or model-decision rules ("
+ },
+ {
+  "id": 240,
+  "en": "for headless/API key configuration."
+ },
+ {
+  "id": 241,
+  "en": "for hosts that should skip the proxy), then start the App from that same terminal so it picks them up."
+ },
+ {
+  "id": 242,
+  "en": "for implementation—custom planner/executor selection,"
+ },
+ {
+  "id": 243,
+  "en": "for individual accounts, and"
+ },
+ {
+  "id": 244,
+  "en": "for individual accounts, and in"
+ },
+ {
+  "id": 245,
+  "en": "for initial access to activate (and up to"
+ },
+ {
+  "id": 246,
+  "en": "for interactive and scripted terminal work"
+ },
+ {
+  "id": 247,
+  "en": "for longer, reusable workflows."
+ },
+ {
+  "id": 248,
+  "en": "for machine-readable output, and add"
+ },
+ {
+  "id": 249,
+  "en": "for more detail on each preset. For repository-level customizations such as workspace MCP servers, hooks, custom agents, and plugins, see"
+ },
+ {
+  "id": 250,
+  "en": "for more information."
+ },
+ {
+  "id": 251,
+  "en": "for organizations whose"
+ },
+ {
+  "id": 252,
+  "en": "for parallel multi-agent tasks,"
+ },
+ {
+  "id": 253,
+  "en": "for planning and review with"
+ },
+ {
+  "id": 254,
+  "en": "for quick side questions?"
+ },
+ {
+  "id": 255,
+  "en": "for schema details."
+ },
+ {
+  "id": 256,
+  "en": "for standalone recurring background runs"
+ },
+ {
+  "id": 257,
+  "en": "for the exact schema and matcher syntax."
+ },
+ {
+  "id": 258,
+  "en": "for the full catalog."
+ },
+ {
+  "id": 259,
+  "en": "for the full command list, and tell us what works well or where you still hit friction on"
+ },
+ {
+  "id": 260,
+  "en": "for the schema, payload contract, and current limitations."
+ },
+ {
+  "id": 261,
+  "en": "for timed or cron wakeups, and"
+ },
+ {
+  "id": 262,
+  "en": "for uninterrupted autonomous runs,"
+ },
+ {
+  "id": 263,
+  "en": "for unlimited seats, pooled model quotas (shared across Gemini and Antigravity) or usage-based pay-as-you-go billing, and centralized administrator controls under the"
+ },
+ {
+  "id": 264,
+  "en": "for up to"
+ },
+ {
+  "id": 265,
+  "en": "for your billing country, which in some countries differs from your Google Workspace billing entity."
+ },
+ {
+  "id": 266,
+  "en": "for your location ("
+ },
+ {
+  "id": 267,
+  "en": "for your own folder and thread names (click"
+ },
+ {
+  "id": 268,
+  "en": "format ("
+ },
+ {
+  "id": 269,
+  "en": "format. If you are\nbuilding a cross-client plugin that targets the Agent Plugins 1.1.0\nspecification ("
+ },
+ {
+  "id": 270,
+  "en": "formatting rule + unsent Gmail pre-read draft"
+ },
+ {
+  "id": 271,
+  "en": "free trial"
+ },
+ {
+  "id": 272,
+  "en": "free trial can sign in to Antigravity, but the app displays"
+ },
+ {
+  "id": 273,
+  "en": "free trials (organizations without another active paid Google Workspace subscription) include"
+ },
+ {
+  "id": 274,
+  "en": "free trials (organizations without another active paid Google Workspace subscription). Organizations with an existing active paid Google Workspace subscription receive full quota during a Team Standard trial. Verifying your domain doesn’t change trial quota."
+ },
+ {
+  "id": 275,
+  "en": "from 1,524"
+ },
+ {
+  "id": 276,
+  "en": "from Form II-only fine-tuning versus"
+ },
+ {
+  "id": 277,
+  "en": "from Google AI Studio or the Gemini Platform API."
+ },
+ {
+  "id": 278,
+  "en": "from Round 10."
+ },
+ {
+  "id": 279,
+  "en": "from a webhook handler or cron trigger."
+ },
+ {
+  "id": 280,
+  "en": "from another tool, remove"
+ },
+ {
+  "id": 281,
+  "en": "from attached repositories automatically. Keep each rule file under 24 KB, and use"
+ },
+ {
+  "id": 282,
+  "en": "from broader superfamily training—preserving activity down to"
+ },
+ {
+  "id": 283,
+  "en": "from generating ideas to validating them"
+ },
+ {
+  "id": 284,
+  "en": "from the menu that pops up (or press"
+ },
+ {
+  "id": 285,
+  "en": "from your CI secrets and revoke any third-party keys created for Jules (such as Render or MCP provider keys)."
+ },
+ {
+  "id": 286,
+  "en": "from your config so you don’t carry over retired entries."
+ },
+ {
+  "id": 287,
+  "en": "from your personal and organization"
+ },
+ {
+  "id": 288,
+  "en": "from your repository root in both local sessions and Remote Agents. Unlike Jules Knowledge, Antigravity doesn’t silently save memories across conversations. When you want the agent to remember a correction or convention from a local session, run"
+ },
+ {
+  "id": 289,
+  "en": "from your workspace, parent directories up to the repository root, and"
+ },
+ {
+  "id": 290,
+  "en": "frontmatter ("
+ },
+ {
+  "id": 291,
+  "en": "frontmatter) into"
+ },
+ {
+  "id": 292,
+  "en": "funding acknowledgments and published UK, German, and US cluster capacity). For scale, NCAR’s"
+ },
+ {
+  "id": 293,
+  "en": "gene encodes a 491-amino-acid precursor that is trimmed to a 471-residue mature two-domain protein. With an 8-residue purification tag attached, the 479-residue CASP17 construct self-assembles into a homodimer."
+ },
+ {
+  "id": 294,
+  "en": "generated autonomously from a single prompt and four audit cycles. In the secondary assay,"
+ },
+ {
+  "id": 295,
+  "en": "globally ("
+ },
+ {
+  "id": 296,
+  "en": "govern"
+ },
+ {
+  "id": 297,
+  "en": "govern\nAntigravity when you use a"
+ },
+ {
+  "id": 298,
+  "en": "govern usage, and by default, your company data is not used to train AI models."
+ },
+ {
+  "id": 299,
+  "en": "has a TM-score of 0.39 (no similarity) to the closest natural protein, making it the fastest known fully"
+ },
+ {
+  "id": 300,
+  "en": "headless"
+ },
+ {
+  "id": 301,
+  "en": "hierarchy"
+ },
+ {
+  "id": 302,
+  "en": "hooks ("
+ },
+ {
+  "id": 303,
+  "en": "if one is shown with the message."
+ },
+ {
+  "id": 304,
+  "en": "if prompted)."
+ },
+ {
+  "id": 305,
+  "en": "if they aren’t already enabled)."
+ },
+ {
+  "id": 306,
+  "en": "if you no longer need them. Before running"
+ },
+ {
+  "id": 307,
+  "en": "if you want an isolated session). Existing"
+ },
+ {
+  "id": 308,
+  "en": "imports"
+ },
+ {
+  "id": 309,
+  "en": "imports user-global"
+ },
+ {
+  "id": 310,
+  "en": "in\nearlier 2.x layouts). If you want to try the guide before connecting live work\nfiles, the starter prompt generates a realistic fictional Q4 2026 sample\npacket locally."
+ },
+ {
+  "id": 311,
+  "en": "in Antigravity App"
+ },
+ {
+  "id": 312,
+  "en": "in Antigravity rather than full Team Standard quota. Organizations with an existing active paid Google Workspace subscription receive full quota during a Team Standard trial. Full quota starts after you upgrade to a paid subscription (typically updating within"
+ },
+ {
+  "id": 313,
+  "en": "in CLI"
+ },
+ {
+  "id": 314,
+  "en": "in Claude Code. What is the equivalent in Antigravity?"
+ },
+ {
+  "id": 315,
+  "en": "in Command Prompt)."
+ },
+ {
+  "id": 316,
+  "en": "in Eclipse, or select Antigravity in JetBrains AI, Android Studio’s"
+ },
+ {
+  "id": 317,
+  "en": "in Gemini Enterprise."
+ },
+ {
+  "id": 318,
+  "en": "in PowerShell) and restart your terminal session."
+ },
+ {
+  "id": 319,
+  "en": "in Windows PowerShell)."
+ },
+ {
+  "id": 320,
+  "en": "in a\nstep-by-step Knowledge Work guide."
+ },
+ {
+  "id": 321,
+  "en": "in a remote chat to generate the config automatically."
+ },
+ {
+  "id": 322,
+  "en": "in a trusted ephemeral CI runner."
+ },
+ {
+  "id": 323,
+  "en": "in an"
+ },
+ {
+  "id": 324,
+  "en": "in earlier\n2.x layouts), scroll to the"
+ },
+ {
+  "id": 325,
+  "en": "in historical"
+ },
+ {
+  "id": 326,
+  "en": "in protein dynamics, to"
+ },
+ {
+  "id": 327,
+  "en": "in silico"
+ },
+ {
+  "id": 328,
+  "en": "in that directory or create a glob-triggered rule under"
+ },
+ {
+  "id": 329,
+  "en": "in the ADC JSON file, (2)"
+ },
+ {
+  "id": 330,
+  "en": "in the Antigravity App (or run"
+ },
+ {
+  "id": 331,
+  "en": "in the Antigravity App 2.12.0\nor later, or by following the"
+ },
+ {
+  "id": 332,
+  "en": "in the Antigravity App and click"
+ },
+ {
+  "id": 333,
+  "en": "in the Antigravity App for recurring background runs. For parallel changes across a codebase, use"
+ },
+ {
+  "id": 334,
+  "en": "in the Antigravity App or"
+ },
+ {
+  "id": 335,
+  "en": "in the Antigravity App to register a background scheduled automation managed in the"
+ },
+ {
+  "id": 336,
+  "en": "in the Antigravity App) to branch the conversation history."
+ },
+ {
+  "id": 337,
+  "en": "in the App (or select"
+ },
+ {
+  "id": 338,
+  "en": "in the App and Web, or"
+ },
+ {
+  "id": 339,
+  "en": "in the App or Web (or"
+ },
+ {
+  "id": 340,
+  "en": "in the CLI) and click"
+ },
+ {
+  "id": 341,
+  "en": "in the CLI) instead."
+ },
+ {
+  "id": 342,
+  "en": "in the CLI) to discover or self-assign a license on that project."
+ },
+ {
+  "id": 343,
+  "en": "in the CLI): Connect a Google Cloud project directly:"
+ },
+ {
+  "id": 344,
+  "en": "in the CLI): Enter your"
+ },
+ {
+  "id": 345,
+  "en": "in the CLI; in Gemini Enterprise, Orchestrator only runs Gemini 4 Carbon paired with Gemini 4 Hydrogen (custom role selection isn’t available). Orchestrator is available on Google AI Ultra, Google AI Pro (paid plans, or trials with eligible premium devices),"
+ },
+ {
+  "id": 346,
+  "en": "in the Gemini Admin Console are available to eligible organizations in select regions. Organizations in unsupported regions can deploy"
+ },
+ {
+  "id": 347,
+  "en": "in the Google Cloud console (as well as earlier client versions) show these three individual controls instead of a bundled"
+ },
+ {
+  "id": 348,
+  "en": "in the Google Cloud console show individual\nfile, terminal, and sandbox settings instead of a bundled"
+ },
+ {
+  "id": 349,
+  "en": "in the Google Cloud console show individual file, terminal, and sandbox settings instead of a bundled preset (and don’t include"
+ }
+]

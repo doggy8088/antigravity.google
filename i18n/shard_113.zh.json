@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 0,
+    "zh": "：支援"
+  },
+  {
+    "id": 1,
+    "zh": "：團隊、CI/CD、區域端點 ("
+  },
+  {
+    "id": 2,
+    "zh": "：代理會直接執行指令，不再詢問（但您明確加入 Deny 清單的指令除外）。"
+  },
+  {
+    "id": 3,
+    "zh": "：代理絕不會在未詢問的情況下執行終端機指令（但您明確加入 Allow 清單的指令除外）。"
+  },
+  {
+    "id": 4,
+    "zh": "：子代理不會建立獨立的 Chrome\n設定檔。相反地，它會透過遠端偵錯連線到您電腦上已在執行的 Google Chrome，並與您平常的 Chrome 瀏覽共用相同的 Cookie 與\n登入狀態。由於它能開啟您已登入的網站頁面，請只允許您希望它操作的網站，設定於"
+  },
+  {
+    "id": 5,
+    "zh": "：檢視器會呈現警示提示框、把輪播攤平為有標籤的投影片，並讓您按下"
+  },
+  {
+    "id": 6,
+    "zh": "：透過 Chrome DevTools MCP，\n子代理支援效能追蹤、Lighthouse 稽核、堆積快照、\n網路與 CPU 節流、自訂指令碼評估 ("
+  },
+  {
+    "id": 7,
+    "zh": "：以互動方式切換狀態列更新。"
+  },
+  {
+    "id": 8,
+    "zh": "：無人值守的自動化執行會\n自動拒絕任何通常需要核准的工具、檔案、URL 或 MCP 動作。請執行引導式測試流程（或設定具範圍的"
+  },
+  {
+    "id": 9,
+    "zh": "：查看所有 CLI 斜線指令、旗標與"
+  },
+  {
+    "id": 10,
+    "zh": "：查看所有可用的斜線指令、旗標與設定鍵。"
+  },
+  {
+    "id": 11,
+    "zh": "：您目前的 Google One AI 點數餘額"
+  },
+  {
+    "id": 12,
+    "zh": "：允許子代理不經詢問即可開啟或\n下載的網站，並拒絕它絕對不得使用的網站。"
+  },
+  {
+    "id": 13,
+    "zh": "：因為"
+  },
+  {
+    "id": 14,
+    "zh": "：更新至最新版\nAntigravity CLI ("
+  },
+  {
+    "id": 15,
+    "zh": "；Claude 5.5 透過"
+  },
+  {
+    "id": 16,
+    "zh": "；Claude Sonnet 5.5 與 Opus 5.5 透過"
+  },
+  {
+    "id": 17,
+    "zh": "；Claude Sonnet 5.5 與 Opus 5.5 透過預付點數 ("
+  },
+  {
+    "id": 18,
+    "zh": "；僅依用量，透過共用的"
+  },
+  {
+    "id": 19,
+    "zh": "；在 Gemini API 金鑰工作階段中，它會回報"
+  },
+  {
+    "id": 20,
+    "zh": "；依權杖計費的 Cloud Billing 或 Google AI Studio ("
+  },
+  {
+    "id": 21,
+    "zh": "；建議的預設選項，若您偏好自行產生美術素材則可選用)"
+  },
+  {
+    "id": 22,
+    "zh": "；點按"
+  },
+  {
+    "id": 23,
+    "zh": "；與符合資格的進階裝置綁定的試用方案可獲得付費 Pro 權益"
+  },
+  {
+    "id": 24,
+    "zh": "一個雲端資料庫，儲存每位鄰居的店鋪、\n動物店主、鈴聲與門口小點心，讓更新在重新整理與\n再次造訪後仍能保留。"
+  },
+  {
+    "id": 25,
+    "zh": "提示詞框下方自訂的狀態列，顯示 READY、Gemini Helium (Medium)、3.5% 的上下文用量列、產出物、子代理與工作計數，以及沙箱狀態"
+  },
+  {
+    "id": 26,
+    "zh": "已知原因之一是防毒或端點安全軟體在 App 載入時造成干擾。"
+  },
+  {
+    "id": 27,
+    "zh": "繪本圖片看起來怪怪的或遺失了："
+  },
+  {
+    "id": 28,
+    "zh": "ADC"
+  },
+  {
+    "id": 29,
+    "zh": "AI Studio 金鑰："
+  },
+  {
+    "id": 30,
+    "zh": "AI Studio："
+  },
+  {
+    "id": 31,
+    "zh": "AI 點數與超額用量"
+  },
+  {
+    "id": 32,
+    "zh": "APBS"
+  },
+  {
+    "id": 33,
+    "zh": "用於快速上手的 API 金鑰，無需設定 Google Cloud 專案。"
+  },
+  {
+    "id": 34,
+    "zh": "API 金鑰位於"
+  },
+  {
+    "id": 35,
+    "zh": "API 定價"
+  },
+  {
+    "id": 36,
+    "zh": "ATLAS"
+  },
+  {
+    "id": 37,
+    "zh": "逐項接受或拒絕行內差異，並直接從編輯器排入行註解。"
+  },
+  {
+    "id": 38,
+    "zh": "帳戶與帳單差異"
+  },
+  {
+    "id": 39,
+    "zh": "帳戶與方案資格："
+  },
+  {
+    "id": 40,
+    "zh": "帳戶不符合 Starter Tier 資格："
+  },
+  {
+    "id": 41,
+    "zh": "帳戶方案"
+  },
+  {
+    "id": 42,
+    "zh": "動作或功能"
+  },
+  {
+    "id": 43,
+    "zh": "將\n螢幕截圖加入對話"
+  },
+  {
+    "id": 44,
+    "zh": "加入行註解"
+  },
+  {
+    "id": 45,
+    "zh": "在設定中加入您的金鑰"
+  },
+  {
+    "id": 46,
+    "zh": "遷移後：檢視外掛程式與進階設定"
+  },
+  {
+    "id": 47,
+    "zh": "代理行為"
+  },
+  {
+    "id": 48,
+    "zh": "Agent Client Protocol (ACP) 編輯器 ("
+  },
+  {
+    "id": 49,
+    "zh": "Agent Platform API"
+  },
+  {
+    "id": 50,
+    "zh": "代理工作流程"
+  },
+  {
+    "id": 51,
+    "zh": "代理會產生結構化的交付成果——例如"
+  },
+  {
+    "id": 52,
+    "zh": "所有個人方案皆包含以下基本功能："
+  },
+  {
+    "id": 53,
+    "zh": "所有個人使用介面"
+  },
+  {
+    "id": 54,
+    "zh": "Allow 規則位於"
+  },
+  {
+    "id": 55,
+    "zh": "Allow 規則 vs."
+  },
+  {
+    "id": 56,
+    "zh": "Allow 規則 vs. PreToolUse 掛鉤"
+  },
+  {
+    "id": 57,
+    "zh": "允許\n瀏覽器代理下載檔案嗎？"
+  },
+  {
+    "id": 58,
+    "zh": "Android"
+  },
+  {
+    "id": 59,
+    "zh": "Android、iOS 與 iPadOS"
+  },
+  {
+    "id": 60,
+    "zh": "關於下列主題的常見問題解答"
+  },
+  {
+    "id": 61,
+    "zh": "關於登入與帳戶、方案與配額、企業與 Google Workspace、地理可用性、隱私權與使用方式等常見問題的解答…"
+  },
+  {
+    "id": 62,
+    "zh": "Antigravity App（桌面版）"
+  },
+  {
+    "id": 63,
+    "zh": "Antigravity App 工作區，訊息框中顯示 Gemini Neon High，右側為 Overview 面板，含 Review、Files、Terminal、Browser、Plugins 與 Artifacts"
+  },
+  {
+    "id": 64,
+    "zh": "Antigravity App、CLI、"
+  },
+  {
+    "id": 65,
+    "zh": "Antigravity Apps 支援"
+  },
+  {
+    "id": 66,
+    "zh": "Antigravity CLI 工作階段，顯示完整的 Antigravity 像素標誌、即時工具串流、結構化的程式碼庫摘要，以及 Gemini Helium 狀態列"
+  },
+  {
+    "id": 67,
+    "zh": "Antigravity CLI 顯示選擇加入的用量指標，底部提示詞分隔線上為 ctx 3%，狀態列中 Gemini Helium 旁有 96% 配額列與 5h 重置倒數"
+  },
+  {
+    "id": 68,
+    "zh": "Antigravity CLI 將偏好設定儲存在 JSON 設定檔中，並在 TUI 內提供互動式設定選單："
+  },
+  {
+    "id": 69,
+    "zh": "Antigravity CLI 透過以下方式支援自訂按鍵綁定"
+  },
+  {
+    "id": 70,
+    "zh": "Antigravity CLI、Antigravity IDE，以及\nAntigravity App 中的 Chrome 備援方案（Chrome DevTools MCP）"
+  },
+  {
+    "id": 71,
+    "zh": "Antigravity IDE 與 VS Code"
+  },
+  {
+    "id": 72,
+    "zh": "Antigravity IDE 與 VS Code ("
+  },
+  {
+    "id": 73,
+    "zh": "Antigravity Mobile 或 CLI："
+  },
+  {
+    "id": 74,
+    "zh": "Antigravity Mobile 共用同一個帳戶點數池；可從 Antigravity App、Web 或 CLI 開啟或關閉超額用量。"
+  },
+  {
+    "id": 75,
+    "zh": "Antigravity Mobile 工作流程"
+  },
+  {
+    "id": 76,
+    "zh": "Antigravity Mobile："
+  },
+  {
+    "id": 77,
+    "zh": "Antigravity Web："
+  },
+  {
+    "id": 78,
+    "zh": "Antigravity 一律先使用您的基準模型配額。當超額用量開啟且某個模型的基準配額用盡時，Antigravity 會自動從您的 AI 點數中扣除，並在基準配額刷新後立即切換回來。當超額用量關閉時，請求會等到基準配額刷新為止。"
+  },
+  {
+    "id": 79,
+    "zh": "Antigravity 會在瀏覽器子代理開啟網站或從您尚未允許的網域下載檔案\n之前先詢問。若要事先決定，請將規則加入"
+  },
+  {
+    "id": 80,
+    "zh": "Antigravity 會檢查可用性、對應網域、更新 Google 登入，並\n在聊天中貼出您的新即時連結。"
+  },
+  {
+    "id": 81,
+    "zh": "Antigravity 會解開\n預先繪製的 30 檔案"
+  },
+  {
+    "id": 82,
+    "zh": "Antigravity 會跨以下範圍評估敏感的工具操作"
+  },
+  {
+    "id": 83,
+    "zh": "Antigravity 會處理圖片、設定\nCloud Firestore 與 Google 登入、打造網站，並發佈到\nCloud Run。這需要幾分鐘；等 Antigravity 貼出您的即時連結後，再前往步驟 4"
+  },
+  {
+    "id": 84,
+    "zh": "Antigravity 使用 Google DeepMind 的尖端 Gemini 模型，並提供動態推理控制。可依每一輪調整推理強度，或將長時間執行的工作委派給自主"
+  },
+  {
+    "id": 85,
+    "zh": "Antigravity：開啟\n設定"
+  },
+  {
+    "id": 86,
+    "zh": "任何桌面或行動裝置網頁瀏覽器"
+  },
+  {
+    "id": 87,
+    "zh": "任何開啟您連結的人都能沿著\n黃昏的人行道漫步、走進您的店鋪搖鈴、留下一份\n門口小點心（例如熱可可或肉桂捲），並下載一張\n您店面的紀念明信片。"
+  },
+  {
+    "id": 88,
+    "zh": "Apache-2.0"
+  },
+  {
+    "id": 89,
+    "zh": "App 層"
+  },
+  {
+    "id": 90,
+    "zh": "App 面板與分割檢視"
+  },
+  {
+    "id": 91,
+    "zh": "App 面板與分割檢視 Antigravity App 功能"
+  },
+  {
+    "id": 92,
+    "zh": "App 面板與分割檢視 | Google Antigravity 文件"
+  },
+  {
+    "id": 93,
+    "zh": "在實作建置指南中運用提示詞技巧、群集協作與即時瀏覽器檢查。"
+  },
+  {
+    "id": 94,
+    "zh": "核准 ("
+  },
+  {
+    "id": 95,
+    "zh": "核准計畫，讓代理繼續進行。"
+  },
+  {
+    "id": 96,
+    "zh": "核准您的 Google Cloud 專案。"
+  },
+  {
+    "id": 97,
+    "zh": "已封存的對話不會出現在最近對話清單中，但\n會出現在搜尋結果中，排名較低，並標有封存\n圖示。"
+  },
+  {
+    "id": 98,
+    "zh": "產出物與檢視"
+  },
+  {
+    "id": 99,
+    "zh": "產出物主要產生於您與以下對象規劃工作時"
+  },
+  {
+    "id": 100,
+    "zh": "Antigravity 準備代管服務時，會\n在聊天中提示您選擇專案並檢視 Google Cloud 服務\n條款："
+  },
+  {
+    "id": 101,
+    "zh": "在聊天中請 Antigravity 列出您\n已部署的 App，並移除未使用的測試 App（或在"
+  },
+  {
+    "id": 102,
+    "zh": "在同一\n聊天中請 Antigravity 指派一個獨特的"
+  },
+  {
+    "id": 103,
+    "zh": "請伺服器保留一份\n暫時的 15 秒街道清單副本（並在有人開店、搖鈴或留下小點心時清除該快取），可讓許多朋友同時造訪時頁面載入依然流暢，且不會耗盡免費的每日資料庫\n讀取次數。"
+  },
+  {
+    "id": 104,
+    "zh": "附加檔案、螢幕截圖與 @terminal 上下文、切換模型，並從編輯器側邊面板引導代理執行。"
+  },
+  {
+    "id": 105,
+    "zh": "透過以下方式驗證身分"
+  },
+  {
+    "id": 106,
+    "zh": "自動完成檔案路徑"
+  },
+  {
+    "id": 107,
+    "zh": "自動核准工作區檔案編輯、不經詢問讀取工作區外的檔案、自動核准其他版本控制存放庫內安全的工作區外編輯，以及安全、非隱藏、非系統路徑上的非取代式新增（其他工作區外寫入仍會詢問）、預設在沙箱中執行終端機指令，並自動評估沙箱外的指令，讓安全、可逆的指令無需詢問即可執行。需要終端機沙箱與個人帳戶。"
+  },
+  {
+    "id": 108,
+    "zh": "自動化 ("
+  },
+  {
+    "id": 109,
+    "zh": "可用的 AI 點數"
+  },
+  {
+    "id": 110,
+    "zh": "適用於"
+  },
+  {
+    "id": 111,
+    "zh": "與 Antigravity App 一併管理的背景指令碼與排程輔助程式。"
+  },
+  {
+    "id": 112,
+    "zh": "背景 Sidecar"
+  },
+  {
+    "id": 113,
+    "zh": "基準速率限制主要取決於可用容量，目的是防止濫用。限制與代理每個提示詞所執行的工作量相關——簡單的工作能為更多提示詞留出空間，而複雜的多步驟工作則消耗更多配額。使用限制可能會為了管理系統容量與維持服務穩定性而調整。"
+  },
+  {
+    "id": 114,
+    "zh": "由於每個工作者都執行自己的代理迴圈，請讓工作者數量與\n真正獨立的檔案或工作線成比例，並請協調者指派\n更快、更輕量的模型（例如"
+  },
+  {
+    "id": 115,
+    "zh": "由於 Chrome DevTools MCP 伺服器與工作區代理\n程序並行執行，"
+  },
+  {
+    "id": 116,
+    "zh": "在隔夜或離開辦公桌時依賴排程自動化之前，\n請確認四件事："
+  },
+  {
+    "id": 117,
+    "zh": "在無人值守執行自動化之前"
+  },
+  {
+    "id": 118,
+    "zh": "已啟用帳單的 Google Cloud 專案："
+  },
+  {
+    "id": 119,
+    "zh": "帳單與用量"
+  },
+  {
+    "id": 120,
+    "zh": "花開\n春季"
+  },
+  {
+    "id": 121,
+    "zh": "花開春季"
+  },
+  {
+    "id": 122,
+    "zh": "在 Antigravity App 或 Antigravity CLI 中，於最新回覆或較早的輪次分支既有對話 ("
+  },
+  {
+    "id": 123,
+    "zh": "自備透過 Google AI Studio 依權杖計費的個人 Gemini API 金鑰——無需 Google Cloud 專案。"
+  },
+  {
+    "id": 124,
+    "zh": "自備 Gemini API 金鑰（App）"
+  },
+  {
+    "id": 125,
+    "zh": "瀏覽器自動化（/browser 與內建瀏覽器）"
+  },
+  {
+    "id": 126,
+    "zh": "瀏覽器設定檔與 Cookie"
+  },
+  {
+    "id": 127,
+    "zh": "瀏覽器網頁介面 ("
+  },
+  {
+    "id": 128,
+    "zh": "瀏覽器網頁介面 (--hub)"
+  },
+  {
+    "id": 129,
+    "zh": "瀏覽器網頁介面 (agy --hub)"
+  },
+  {
+    "id": 130,
+    "zh": "用 Antigravity Apps 打造節日虛擬壁爐"
+  },
+  {
+    "id": 131,
+    "zh": "用 Antigravity Apps 打造節日虛擬壁爐 - 部落格"
+  },
+  {
+    "id": 132,
+    "zh": "用 Antigravity Apps 打造節日虛擬壁爐 | Google Antigravity 部落格"
+  },
+  {
+    "id": 133,
+    "zh": "與朋友一起打造虛擬街道：連接 Google Cloud：Remote Agents 中的 Antigravity Apps，使用可下載的素材包（或自訂 Nano Banana 美術素材）執行一個起始提示詞，部署到 Google Cloud Starter Tier 的即時 .cloud.run 連結，搖響店鋪鈴、留下門口小點心、下載明信片、用 Google 登入在隔壁開店，並在雪日節慶、雨天黃昏、金色秋日與花開春季之間切換。影片有聲音。"
+  },
+  {
+    "id": 134,
+    "zh": "打造並代管您自己的可分享主街道"
+  },
+  {
+    "id": 135,
+    "zh": "打造並代管您自己的可分享主街道 Antigravity App 學習"
+  },
+  {
+    "id": 136,
+    "zh": "打造並代管您自己的可分享主街道 | Google Antigravity 文件"
+  },
+  {
+    "id": 137,
+    "zh": "打造與發佈"
+  },
+  {
+    "id": 138,
+    "zh": "打造並發佈 Cozy Main Street，一個共用的虛擬社區，具備 Nano Banana 繪本美術素材、Cloud Firestore 與 Google 登入，直接從 Google Antigravity Remote Agents 發佈到即時的 .cloud.run 連結。"
+  },
+  {
+    "id": 139,
+    "zh": "打造並發佈 Cozy Main Street，一個共用的虛擬社區，具備 Nano Banana 繪本美術素材、Cloud Firestore 與 Google 登入，直接從 Remote Agents 發佈到即時的 .cloud.run 連結。"
+  },
+  {
+    "id": 140,
+    "zh": "在即時的 .cloud.run URL 上打造、自訂並部署互動式節日虛擬壁爐。"
+  },
+  {
+    "id": 141,
+    "zh": "在雲端\n端到端打造與部署代管式網頁 App"
+  },
+  {
+    "id": 142,
+    "zh": "為熱門上線預留的內建流量緩衝："
+  },
+  {
+    "id": 143,
+    "zh": "批次核准或批次拒絕所有待處理的可操作檔案。"
+  },
+  {
+    "id": 144,
+    "zh": "企業與 Google Workspace"
+  },
+  {
+    "id": 145,
+    "zh": "商務與企業"
+  },
+  {
+    "id": 146,
+    "zh": "透過以下方式管理的商務與企業帳戶"
+  },
+  {
+    "id": 147,
+    "zh": "商務與企業帳戶使用主要文件所載的相同核心工作流程，並在其上疊加組織政策："
+  },
+  {
+    "id": 148,
+    "zh": "商務與企業方案"
+  },
+  {
+    "id": 149,
+    "zh": "預設情況下，CLI 會遵循您設定中的執行與權限模式。如果"
+  },
+  {
+    "id": 150,
+    "zh": "預設情況下，代理只能存取您專案內的資料夾，以及應用程式的本機 App 資料目錄"
+  },
+  {
+    "id": 151,
+    "zh": "CAM"
+  },
+  {
+    "id": 152,
+    "zh": "CESM"
+  },
+  {
+    "id": 153,
+    "zh": "CI 指令碼範例"
+  },
+  {
+    "id": 154,
+    "zh": "CIMD"
+  },
+  {
+    "id": 155,
+    "zh": "僅限 CLI 與 ACP IDE。自動核准工作區檔案編輯與建立；依下列規則評估 Shell 指令"
+  },
+  {
+    "id": 156,
+    "zh": "CLI 旗標與指令、斜線指令、模型規格、設定結構描述，以及 Python SDK 參考文件。"
+  },
+  {
+    "id": 157,
+    "zh": "CLI 參考文件（預設按鍵綁定）"
+  },
+  {
+    "id": 158,
+    "zh": "CLI 設定與快速提示"
+  },
+  {
+    "id": 159,
+    "zh": "CLI 設定與快速提示 - Antigravity CLI"
+  },
+  {
+    "id": 160,
+    "zh": "CLI 設定與快速提示 - Antigravity CLI Antigravity CLI 開始使用"
+  },
+  {
+    "id": 161,
+    "zh": "CLI 設定與快速提示 - Antigravity CLI | Google Antigravity 文件"
+  },
+  {
+    "id": 162,
+    "zh": "僅限 CLI"
+  },
+  {
+    "id": 163,
+    "zh": "COBOL"
+  },
+  {
+    "id": 164,
+    "zh": "CTSM"
+  },
+  {
+    "id": 165,
+    "zh": "擷取無障礙快照與螢幕截圖、列出主控台訊息與網路請求，並錄製選用的互動影片（Antigravity CLI 中的 MP4）。"
+  },
+  {
+    "id": 166,
+    "zh": "即時改變整條街道的氛圍："
+  },
+  {
+    "id": 167,
+    "zh": "在程式碼旁聊天，並可控制使用中的存放庫、Git 分支與 Gemini 模型。"
+  },
+  {
+    "id": 168,
+    "zh": "查看餘額並儲值"
+  },
+  {
+    "id": 169,
+    "zh": "先查看可用額度與重置計時器"
+  },
+  {
+    "id": 170,
+    "zh": "查看\n訊息框下方的執行階段選取器，位於"
+  },
+  {
+    "id": 171,
+    "zh": "在 Antigravity CLI 內以互動方式查看您剩餘的 Google One AI 點數餘額，並開啟購買或活動連結。"
+  },
+  {
+    "id": 172,
+    "zh": "直接從瀏覽器訊息框，依對話選擇 Gemini 模型與權限預設集。"
+  },
+  {
+    "id": 173,
+    "zh": "選擇 Google Cloud 專案帳單"
+  },
+  {
+    "id": 174,
+    "zh": "選擇遠端工作流程"
+  },
+  {
+    "id": 175,
+    "zh": "選擇使用介面"
+  },
+  {
+    "id": 176,
+    "zh": "依您輸入的位置與 Antigravity 工作的地點，在 Connect over SSH、Remote Control、Remote Agents 與 CLI 瀏覽器網頁介面 (--hub) 之間選擇。"
+  },
+  {
+    "id": 177,
+    "zh": "在 Antigravity CLI 中於 Gemini、Orchestrator 與合作夥伴模型之間選擇，讓推理深度符合複雜的系統工作。"
+  },
+  {
+    "id": 178,
+    "zh": "選擇擴充方式"
+  },
+  {
+    "id": 179,
+    "zh": "有意識地選擇本機或雲端執行"
+  },
+  {
+    "id": 180,
+    "zh": "選擇權限與自動化"
+  },
+  {
+    "id": 181,
+    "zh": "選擇您的美術素材路徑並傳送起始提示詞。"
+  },
+  {
+    "id": 182,
+    "zh": "聖誕樹"
+  },
+  {
+    "id": 183,
+    "zh": "Chrome 設定檔與工作階段錄影"
+  },
+  {
+    "id": 184,
+    "zh": "領取您的自訂"
+  },
+  {
+    "id": 185,
+    "zh": "清除非空的提示詞。在空白的閒置提示詞上，開啟逐字稿模式（全螢幕）或僅聊天的倒回選取器（行內模式）。"
+  },
+  {
+    "id": 186,
+    "zh": "清除篩選條件"
+  },
+  {
+    "id": 187,
+    "zh": "清除版本篩選條件"
+  },
+  {
+    "id": 188,
+    "zh": "清除設定篩選條件"
+  },
+  {
+    "id": 189,
+    "zh": "點按 6 間內建產生的範例店鋪中的任一間（例如"
+  },
+  {
+    "id": 190,
+    "zh": "Cloud Firestore："
+  },
+  {
+    "id": 191,
+    "zh": "雲端代管速查表"
+  },
+  {
+    "id": 192,
+    "zh": "雲端代管、資料與登入"
+  },
+  {
+    "id": 193,
+    "zh": "雲端代管的代理，在隔離、由 Google 管理的雲端環境中自主執行，無需本機機器——即使闔上筆記型電腦，工作也會持續進行。可從 Web、App、Mobile 或 CLI 啟動（不同於操控您自己電腦的 Remote Control）。"
+  },
+  {
+    "id": 194,
+    "zh": "與 Google DeepMind 共同訓練。以尖端速度、可設定的推理等級與大型上下文容量，驅動所有本機代理，涵蓋 Gemini Neon、Gemini Carbon、Gemini Helium 與 Gemini Hydrogen。"
+  },
+  {
+    "id": 195,
+    "zh": "常見權限規則（設定介面）"
+  },
+  {
+    "id": 196,
+    "zh": "常見 settings.json 設定範例"
+  },
+  {
+    "id": 197,
+    "zh": "比較 Connect over SSH、Remote Control 與 Remote Agents，挑選合適的雲端工作流程。"
+  },
+  {
+    "id": 198,
+    "zh": "比較 Gemini Team 方案、Google Workspace 依用量付費與 Gemini Enterprise。"
+  },
+  {
+    "id": 199,
+    "zh": "比較 Gemini Team 方案、Workspace 依用量付費、Gemini Enterprise 與 Gemini API 選項。"
+  },
+  {
+    "id": 200,
+    "zh": "比較 Gemini 模型、推理等級與方案可用性。"
+  },
+  {
+    "id": 201,
+    "zh": "比較適用於團隊與企業的 Google Antigravity 選項——Gemini Team 方案、Google Workspace 依用量付費、Gemini Enterprise 方案，以及依用量付費（Gemini API）。"
+  },
+  {
+    "id": 202,
+    "zh": "在下列位置比較所有工作帳戶路徑"
+  },
+  {
+    "id": 203,
+    "zh": "比較 Individual、Business 與 API 金鑰分頁目前的本機定價。"
+  },
+  {
+    "id": 204,
+    "zh": "比較個人 Free、Google AI Pro 與 Ultra 方案、基準配額與 AI 點數超額用量。"
+  },
+  {
+    "id": 205,
+    "zh": "比較個人 Google Antigravity 方案（Free、Google AI Plus、Pro 與 Ultra）、基準配額、App 與 CLI 的 AI 點數超額用量，以及用量追蹤。"
+  },
+  {
+    "id": 206,
+    "zh": "比較桌面 App、Mobile、Web、終端機 CLI、程式碼編輯器擴充功能與 Python SDK，並查看切換時哪些內容會延續。"
+  },
+  {
+    "id": 207,
+    "zh": "比較這兩條路徑"
+  },
+  {
+    "id": 208,
+    "zh": "完成重新導向回 Antigravity App。首次啟動時，選擇您的工作角色（或點按"
+  },
+  {
+    "id": 209,
+    "zh": "設定路徑與優先順序"
+  },
+  {
+    "id": 210,
+    "zh": "設定檔 ("
+  },
+  {
+    "id": 211,
+    "zh": "設定 Antigravity CLI 偏好設定，並在不離開終端機的情況下使用日常 TUI 快捷鍵。"
+  },
+  {
+    "id": 212,
+    "zh": "使用 /config 或 settings.json 設定 Antigravity CLI，學習日常 TUI 快捷鍵與提示詞前綴，並前往完整的 CLI 設定與按鍵綁定參考文件。"
+  },
+  {
+    "id": 213,
+    "zh": "設定 Gemini Team 方案、Google Workspace、Gemini Enterprise 登入、IAM 政策與 VPC Service Controls。"
+  },
+  {
+    "id": 214,
+    "zh": "設定 IDE 瀏覽器設定"
+  },
+  {
+    "id": 215,
+    "zh": "在「設定 > 模型 > API 金鑰」中設定個人 Google AI Studio 金鑰，並檢視本機路由限制。"
+  },
+  {
+    "id": 216,
+    "zh": "在應用程式偏好設定中全域設定此選項，或依專案覆寫。請參閱"
+  },
+  {
+    "id": 217,
+    "zh": "確認即時 HTTPS 回應、持久的 Firestore 寫入、已授權的"
+  },
+  {
+    "id": 218,
+    "zh": "連接 Antigravity Apps"
+  },
+  {
+    "id": 219,
+    "zh": "連接 Google Drive、Sheets 與 Gmail 外掛程式，用 /generative_ui 打造可點按的 4 分頁檢視中心，並用 /learn 儲存團隊規則。"
+  },
+  {
+    "id": 220,
+    "zh": "將 JetBrains IDE、Android Studio、Zed、Xcode 與其他 ACP 用戶端連接到 Antigravity CLI (agy acp)。"
+  },
+  {
+    "id": 221,
+    "zh": "連接 Google Cloud 專案或依 Cloud Billing 計費的 Cloud API 金鑰，其帳單歸屬為"
+  },
+  {
+    "id": 222,
+    "zh": "連接 Google Cloud 專案，將請求透過下列方式路由"
+  },
+  {
+    "id": 223,
+    "zh": "連接您的用戶端"
+  },
+  {
+    "id": 224,
+    "zh": "控制 allow/ask/deny 規則、作業系統終端機沙箱、陌生存放庫的 Restricted Mode、各介面偏好設定與自訂主題。"
+  },
+  {
+    "id": 225,
+    "zh": "使用下列方式從 TUI 控制終端機視窗標題更新"
+  },
+  {
+    "id": 226,
+    "zh": "複製 CLI 安裝指令：agy plugin install boost"
+  },
+  {
+    "id": 227,
+    "zh": "複製店鋪連結"
+  },
+  {
+    "id": 228,
+    "zh": "街道上線後，將下列任一後續提示詞複製貼到同一個 Remote Agents\n聊天中："
+  },
+  {
+    "id": 229,
+    "zh": "複製：agy plugin install boost"
+  },
+  {
+    "id": 230,
+    "zh": "核心代理模型"
+  },
+  {
+    "id": 231,
+    "zh": "企業 SSO 與 BYOID（Workforce Identity）"
+  },
+  {
+    "id": 232,
+    "zh": "Cozy Main Street"
+  },
+  {
+    "id": 233,
+    "zh": "Cozy Main Street 以 Ambient Dark 背景為中心，位於磨砂深色玻璃的「與朋友一起打造虛擬街道」藥丸按鈕下方，展示三間金色秋日黃昏店面，飄著楓葉，動物店主揮手迎客（Midnight Book Emporium 的貓頭鷹、Sugarplum Bakehouse 的柯基犬，以及 Fireside Cat Cafe 的虎斑貓），上方懸著發光的新月。"
+  },
+  {
+    "id": 234,
+    "zh": "溫馨的主街道"
+  },
+  {
+    "id": 235,
+    "zh": "建立 Google Cloud API 金鑰"
+  },
+  {
+    "id": 236,
+    "zh": "建立 API 金鑰"
+  },
+  {
+    "id": 237,
+    "zh": "自訂介面色彩配置、桌布與終端機配色方案。"
+  },
+  {
+    "id": 238,
+    "zh": "自訂技能 (SKILL.md) 與規則檔"
+  },
+  {
+    "id": 239,
+    "zh": "自訂主題 ("
+  },
+  {
+    "id": 240,
+    "zh": "用可組合成外掛程式的基礎元件自訂代理行為、連接外部 MCP 工具與互動式介面面板、瀏覽 Marketplace 套件、查看設定查詢優先順序，或打造您自己的外掛程式與 MCP 伺服器。"
+  },
+  {
+    "id": 241,
+    "zh": "使用下列方式自訂 Antigravity 在實作計畫上暫停的方式"
+  },
+  {
+    "id": 242,
+    "zh": "自訂 Google Antigravity 的色彩、語法醒目提示與視覺風格。執行"
+  },
+  {
+    "id": 243,
+    "zh": "自訂提示詞"
+  },
+  {
+    "id": 244,
+    "zh": "自訂您的壁爐"
+  },
+  {
+    "id": 245,
+    "zh": "DCR"
+  },
+  {
+    "id": 246,
+    "zh": "第一天設定"
+  },
+  {
+    "id": 247,
+    "zh": "2026年12月24日"
+  },
+  {
+    "id": 248,
+    "zh": "決策指南"
+  },
+  {
+    "id": 249,
+    "zh": "決策指南"
+  },
+  {
+    "id": 250,
+    "zh": "DeepSeek-V4"
+  },
+  {
+    "id": 251,
+    "zh": "在沒有終端機沙箱的主機上，以及組織管理的環境中為預設值"
+  },
+  {
+    "id": 252,
+    "zh": "在個人帳戶與下列環境上為預設值"
+  },
+  {
+    "id": 253,
+    "zh": "預設終端機行為"
+  },
+  {
+    "id": 254,
+    "zh": "各介面的預設值"
+  },
+  {
+    "id": 255,
+    "zh": "定義明確的範圍與停止條件"
+  },
+  {
+    "id": 256,
+    "zh": "刪除對話選取器中醒目提示的對話。"
+  },
+  {
+    "id": 257,
+    "zh": "在下列平台上為您的團隊或組織部署 Google Antigravity"
+  },
+  {
+    "id": 258,
+    "zh": "僅限桌面 Antigravity App"
+  },
+  {
+    "id": 259,
+    "zh": "桌面 App 在本機執行，而非部署到 Google Cloud："
+  },
+  {
+    "id": 260,
+    "zh": "DevTools 功能與錄影"
+  },
+  {
+    "id": 261,
+    "zh": "Antigravity App 中的開發人員可選擇所選預設集或更嚴格的預設集（萬用字元 allow 規則會在下列層級以下被移除"
+  },
+  {
+    "id": 262,
+    "zh": "開發人員、CI/CD 管線，或無組織席位的直接依權杖計費"
+  },
+  {
+    "id": 263,
+    "zh": "圖表區分您與 Antigravity 對話的位置（桌面上的 Google Antigravity App 與手機或平板上的 Antigravity Mobile），以及您透過 Remote Agents 發佈的內容（在 .cloud.run 上代管、可在任何瀏覽器開啟的 Antigravity Apps 網站）"
+  },
+  {
+    "id": 264,
+    "zh": "不要同時傳入"
+  },
+  {
+    "id": 265,
+    "zh": "下載明信片"
+  },
+  {
+    "id": 266,
+    "zh": "從官方下列位置下載可適應版面的指令碼"
+  },
+  {
+    "id": 267,
+    "zh": "從任何地方操作您的工作站、透過 OpenSSH 開啟遠端 Linux 主機，或執行自主雲端工作階段。"
+  },
+  {
+    "id": 268,
+    "zh": "Google Antigravity 的每個部分在此工作流程中都扮演特定角色："
+  },
+  {
+    "id": 269,
+    "zh": "編輯器代理側邊面板"
+  },
+  {
+    "id": 270,
+    "zh": "編輯器代理側邊面板 - IDE 擴充功能"
+  },
+  {
+    "id": 271,
+    "zh": "編輯器代理側邊面板 - IDE 擴充功能 IDE 擴充功能 功能"
+  },
+  {
+    "id": 272,
+    "zh": "編輯器代理側邊面板 | Google Antigravity 文件"
+  },
+  {
+    "id": 273,
+    "zh": "編輯器整合 ("
+  },
+  {
+    "id": 274,
+    "zh": "編輯器"
+  },
+  {
+    "id": 275,
+    "zh": "符合資格的個人 Google 帳戶可獲得一個\n由 Google 管理的免費 Starter Tier 專案（與 Google AI Studio、Antigravity Remote Agents 等支援的 Google\n工具共用，並共用其免費配額），可在 Google Cloud Run 上建立多達 10 個免費的即時網頁 App，並可使用自訂"
+  },
+  {
+    "id": 276,
+    "zh": "一步啟用 Knowledge Work 版面"
+  },
+  {
+    "id": 277,
+    "zh": "啟用超額用量與狀態列追蹤"
+  },
+  {
+    "id": 278,
+    "zh": "在下列位置啟用"
+  },
+  {
+    "id": 279,
+    "zh": "強制執行此邊界可保護您的敏感本機資料。啟用非工作區存取時請謹慎。"
+  },
+  {
+    "id": 280,
+    "zh": "輸入您的專案 ID 與多區域"
+  },
+  {
+    "id": 281,
+    "zh": "企業安全性與治理"
+  },
+  {
+    "id": 282,
+    "zh": "常青花圈"
+  },
+  {
+    "id": 283,
+    "zh": "每 5 小時"
+  },
+  {
+    "id": 284,
+    "zh": "每年 12 月，數百萬人會在電視上播放循環的聖誕柴火影片。那樣固然可行，不過身為勇於嘗試的代理式程式設計者，您可以擁有一款專為自家客廳量身打造的版本。"
+  },
+  {
+    "id": 285,
+    "zh": "代理執行的每個敏感操作在內部都以下列形式表示"
+  },
+  {
+    "id": 286,
+    "zh": "每個介面都共用同一個與 Gemini 模型共同訓練的代理框架，支援互動式程式設計、背景子代理與自動化驗證："
+  },
+  {
+    "id": 287,
+    "zh": "從結果中排除 Business"
+  },
+  {
+    "id": 288,
+    "zh": "希望席位費為 $0 且完全不需設定 Google Cloud 的既有 Google Workspace 組織"
+  },
+  {
+    "id": 289,
+    "zh": "結束代碼與錯誤"
+  },
+  {
+    "id": 290,
+    "zh": "將待處理的 Shell 指令展開為 CLI 內的完整畫面編輯器，讓您在核准前編輯（固定快捷鍵；不會開啟您的外部編輯器）。"
+  },
+  {
+    "id": 291,
+    "zh": "探索 Google Antigravity 的 Antigravity App、Antigravity Mobile、Antigravity Web、Antigravity CLI、IDE 擴充功能與 Python SDK——比較各介面、功能與快速入門。"
+  },
+  {
+    "id": 292,
+    "zh": "探索 Google Antigravity 在 Antigravity App、Antigravity Mobile、Antigravity Web、Antigravity CLI 與 IDE 擴充功能中的功能。"
+  },
+  {
+    "id": 293,
+    "zh": "探索相關指南，自訂您的終端機顯示："
+  },
+  {
+    "id": 294,
+    "zh": "匯出您的金鑰並啟動"
+  },
+  {
+    "id": 295,
+    "zh": "擴充代理所知、其外觀，以及它可呼叫的外部工具："
+  },
+  {
+    "id": 296,
+    "zh": "FVCOM"
+  },
+  {
+    "id": 297,
+    "zh": "最快打造方式，零圖片產生呼叫，使用 30 張手繪"
+  },
+  {
+    "id": 298,
+    "zh": "功能與相容性"
+  },
+  {
+    "id": 299,
+    "zh": "檔案存取規則"
+  },
+  {
+    "id": 300,
+    "zh": "檔案讀取"
+  },
+  {
+    "id": 301,
+    "zh": "檔案寫入"
+  },
+  {
+    "id": 302,
+    "zh": "依更新類型篩選"
+  },
+  {
+    "id": 303,
+    "zh": "篩選此分頁中的設定"
+  },
+  {
+    "id": 304,
+    "zh": "篩選此分頁中的設定..."
+  },
+  {
+    "id": 305,
+    "zh": "Firebase Auth（Google 登入）："
+  },
+  {
+    "id": 306,
+    "zh": "隨時在下列模式之間\n翻轉整個社區"
+  },
+  {
+    "id": 307,
+    "zh": "對於沒有瀏覽器 OAuth 的自動化環境，請透過下列方式驗證身分"
+  },
+  {
+    "id": 308,
+    "zh": "如需內建瀏覽器工作流程、平行分頁、登入交接、瀏覽器\n設定檔、IDE 瀏覽器設定與錄影，以及 App、CLI 與 IDE 的\nallowlist/denylist 規則，請參閱"
+  },
+  {
+    "id": 309,
+    "zh": "若要自訂視窗標題格式，請將使用中的 TUI 狀態詳細資料路由到自訂 Shell 指令碼。"
+  },
+  {
+    "id": 310,
+    "zh": "如需資格、定價，以及 AI 點數超額用量在 Antigravity App 與 CLI 中的運作方式，請參閱"
+  },
+  {
+    "id": 311,
+    "zh": "如需完整設定詳細資料，請參閱"
+  },
+  {
+    "id": 312,
+    "zh": "如需模型目標與自訂端點，請參閱"
+  },
+  {
+    "id": 313,
+    "zh": "如需多代理、結構化工作流程與自訂指令——包括"
+  },
+  {
+    "id": 314,
+    "zh": "另有四個夥伴與此技術堆疊並肩運作："
+  },
+  {
+    "id": 315,
+    "zh": "釋放磁碟空間。磁碟已滿可能導致 App 在寫入記錄時當機（2.40.0 版已修復磁碟已滿的當機問題）。"
+  },
+  {
+    "id": 316,
+    "zh": "從聊天直接取得即時網頁連結："
+  },
+  {
+    "id": 317,
+    "zh": "尖端 Gemini 模型——Gemini Neon、Gemini Carbon、Gemini Helium 與 Gemini Hydrogen（包括"
+  },
+  {
+    "id": 318,
+    "zh": "完整存取尖端 Gemini 模型（包括"
+  },
+  {
+    "id": 319,
+    "zh": "完整瀏覽器指南"
+  },
+  {
+    "id": 320,
+    "zh": "六間店鋪的完整 Cozy Main Street 街道景觀，處於節慶的雪日節慶模式，展示閃爍的屋簷燈串、常青花圈、聖誕樹、發光的光明節燈台，以及各店主的節日配件，店鋪包括 Midnight Book Emporium（貓頭鷹）、Sugarplum Bakehouse（柯基犬）、Fireside Cat Cafe（虎斑貓）、Pine Greenhouse（紅狐狸）、Velvet Vinyl Den（小熊貓）與 Starlight Noodle House（揮手的兔子）"
+  },
+  {
+    "id": 321,
+    "zh": "完整面板擴充功能 ("
+  },
+  {
+    "id": 322,
+    "zh": "GEOM"
+  },
+  {
+    "id": 323,
+    "zh": "Gemini API 附加條款"
+  },
+  {
+    "id": 324,
+    "zh": "Gemini API 附加服務條款"
+  },
+  {
+    "id": 325,
+    "zh": "Gemini Admin Console Antigravity App 商務版"
+  },
+  {
+    "id": 326,
+    "zh": "Gemini Admin Console | Google Antigravity 文件"
+  },
+  {
+    "id": 327,
+    "zh": "Gemini Enterprise 與 Google Cloud 專案"
+  },
+  {
+    "id": 328,
+    "zh": "Gemini Helium 與 Gemini Hydrogen"
+  },
+  {
+    "id": 329,
+    "zh": "Gemini Helium 為 Google Antigravity 帶來更快的執行速度、更專注的工作表現，以及更強的子代理效能。"
+  },
+  {
+    "id": 330,
+    "zh": "Gemini Neon、Carbon、Helium、Hydrogen、"
+  },
+  {
+    "id": 331,
+    "zh": "Gemini Neon、Carbon、Helium、Hydrogen 與"
+  },
+  {
+    "id": 332,
+    "zh": "Gemini Team 方案、Google Workspace、Gemini Enterprise SSO 與 BYOID、資料落地、VPC Service Controls，以及 Cloud Logging。"
+  },
+  {
+    "id": 333,
+    "zh": "Gemini 模型"
+  },
+  {
+    "id": 334,
+    "zh": "僅限 Gemini 模型"
+  },
+  {
+    "id": 335,
+    "zh": "產生您自己的美術素材"
+  },
+  {
+    "id": 336,
+    "zh": "產生自訂"
+  },
+  {
+    "id": 337,
+    "zh": "地理可用性"
+  },
+  {
+    "id": 338,
+    "zh": "取得更多 AI 點數"
+  },
+  {
+    "id": 339,
+    "zh": "直接在終端機中取得附檔案與行號引用的精簡摘要，或在不中斷執行中工作的情況下，於輪次中途提出 /btw 問題。"
+  },
+  {
+    "id": 340,
+    "zh": "薑餅烘焙坊"
+  },
+  {
+    "id": 341,
+    "zh": "金色秋日"
+  },
+  {
+    "id": 342,
+    "zh": "Google Antigravity VS Code 擴充功能"
+  },
+  {
+    "id": 343,
+    "zh": "Google Antigravity 現已推出 Android 與 iOS 原生行動 App。在本機或遠端打造、觀看即時進度，並在行動裝置上即時引導代理。"
+  },
+  {
+    "id": 344,
+    "zh": "Google Antigravity 提供個人 Google 帳戶方案，速率限制與模型可用性取決於您的"
+  },
+  {
+    "id": 345,
+    "zh": "Google Cloud API 金鑰"
+  },
+  {
+    "id": 346,
+    "zh": "Google Cloud API 金鑰（綁定專案或 Gemini Platform API Express Mode）："
+  },
+  {
+    "id": 347,
+    "zh": "適用於 Gemini Platform API 的 Google Cloud API 金鑰 ("
+  },
+  {
+    "id": 348,
+    "zh": "Google Cloud Console"
+  },
+  {
+    "id": 349,
+    "zh": "Google Cloud Run："
+  }
+]

@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "new_06_0000",
+  "en": "Reduces terminal streaming output by ~70% using native scrollback and batched text wrapping, reclaims ~100 MB of startup memory after launch, reports full post-compaction context size in /context, and automatically resizes large attached images to prevent request size errors."
+ },
+ {
+  "id": "new_06_0001",
+  "en": "Refactoring &amp; Migrations"
+ },
+ {
+  "id": "new_06_0002",
+  "en": "Reference a past conversation"
+ },
+ {
+  "id": "new_06_0003",
+  "en": "Reference a past conversation in a prompt"
+ },
+ {
+  "id": "new_06_0004",
+  "en": "Refines collapsed thought blocks in agent responses, counts hidden matches inside folded lines during /diff search, adds per-schedule jitter offsets to recurring cron schedules, and cuts idle and streaming CPU usage, alongside fixes for content safety retry loops and marketplace plugin download retries."
+ },
+ {
+  "id": "new_06_0005",
+  "en": "Relative path to a bundled 1:1 square icon inside the plugin ("
+ },
+ {
+  "id": "new_06_0006",
+  "en": "Release Notes"
+ },
+ {
+  "id": "new_06_0007",
+  "en": "Reload"
+ },
+ {
+  "id": "new_06_0008",
+  "en": "Remote Control allows you to drive and monitor your Antigravity App sessions and Antigravity CLI instances across multiple machines from any web browser:"
+ },
+ {
+  "id": "new_06_0009",
+  "en": "Remote Control daemon mode conversation history fix"
+ },
+ {
+  "id": "new_06_0010",
+  "en": "Remote HTTPS ("
+ },
+ {
+  "id": "new_06_0011",
+  "en": "Remote HTTPS or local"
+ },
+ {
+  "id": "new_06_0012",
+  "en": "Remote MCP servers must use the Streamable HTTP transport. Set the server’s endpoint in"
+ },
+ {
+  "id": "new_06_0013",
+  "en": "Remote servers"
+ },
+ {
+  "id": "new_06_0014",
+  "en": "Renamed"
+ },
+ {
+  "id": "new_06_0015",
+  "en": "Rendering Mode"
+ },
+ {
+  "id": "new_06_0016",
+  "en": "Required fields"
+ },
+ {
+  "id": "new_06_0017",
+  "en": "Required for"
+ },
+ {
+  "id": "new_06_0018",
+  "en": "Required for remote"
+ },
+ {
+  "id": "new_06_0019",
+  "en": "Required. In"
+ },
+ {
+  "id": "new_06_0020",
+  "en": "Requirement and fix"
+ },
+ {
+  "id": "new_06_0021",
+  "en": "Requirements and limitations"
+ },
+ {
+  "id": "new_06_0022",
+  "en": "Resolves to"
+ },
+ {
+  "id": "new_06_0023",
+  "en": "Restart Eclipse when prompted. On first launch after installation, the"
+ },
+ {
+  "id": "new_06_0024",
+  "en": "Restored open conversations automatically by reconnecting if the background service is interrupted."
+ },
+ {
+  "id": "new_06_0025",
+  "en": "Restricts all local execution commands launched by agents to OS containment rings (in"
+ },
+ {
+  "id": "new_06_0026",
+  "en": "Results are sorted by relevance. Conversations that contain your words as an\nexact phrase come first. Matches in titles and in project or folder names\ncount more than matches in your prompts or the agent’s responses, and\nrecently updated conversations rank higher."
+ },
+ {
+  "id": "new_06_0027",
+  "en": "Resume a previous conversation by ID."
+ },
+ {
+  "id": "new_06_0028",
+  "en": "Resumed conversations"
+ },
+ {
+  "id": "new_06_0029",
+  "en": "Return"
+ },
+ {
+  "id": "new_06_0030",
+  "en": "Review Changes"
+ },
+ {
+  "id": "new_06_0031",
+  "en": "Review a single turn"
+ },
+ {
+  "id": "new_06_0032",
+  "en": "Review changes Antigravity App Features"
+ },
+ {
+  "id": "new_06_0033",
+  "en": "Review changes in the editor"
+ },
+ {
+  "id": "new_06_0034",
+  "en": "Review changes in the editor - Antigravity IDE"
+ },
+ {
+  "id": "new_06_0035",
+  "en": "Review changes in the editor - Antigravity IDE Antigravity IDE Features"
+ },
+ {
+  "id": "new_06_0036",
+  "en": "Review changes in the editor | Google Antigravity Docs"
+ },
+ {
+  "id": "new_06_0037",
+  "en": "Review changes with"
+ },
+ {
+  "id": "new_06_0038",
+  "en": "Review changes with /diff"
+ },
+ {
+  "id": "new_06_0039",
+  "en": "Review tables listing all TUI slash commands, default keyboard shortcuts, command-line flags, and JSON configuration parameters."
+ },
+ {
+  "id": "new_06_0040",
+  "en": "Review the agent's code changes in the Google Antigravity App: compare diffs, stage or discard files, commit with a generated message, push, and send line comments back to the agent. In the Antigravity CLI, use /diff."
+ },
+ {
+  "id": "new_06_0041",
+  "en": "Reviewing turn history (Per Turn view)"
+ },
+ {
+  "id": "new_06_0042",
+  "en": "Reviewing workspace changes (All Changes view)"
+ },
+ {
+  "id": "new_06_0043",
+  "en": "Rings the terminal bell and shows a desktop notification when the agent needs your approval or an answer, or finishes its turn."
+ },
+ {
+  "id": "new_06_0044",
+  "en": "Risky refactors"
+ },
+ {
+  "id": "new_06_0045",
+  "en": "Rules and lifecycle hooks"
+ },
+ {
+  "id": "new_06_0046",
+  "en": "Rules are Markdown instructions ("
+ },
+ {
+  "id": "new_06_0047",
+  "en": "Rules don’t replace each other: Antigravity loads every rule it finds. Skills\nfrom a plugin are named"
+ },
+ {
+  "id": "new_06_0048",
+  "en": "Run Now"
+ },
+ {
+  "id": "new_06_0049",
+  "en": "Run a single prompt non-interactively in"
+ },
+ {
+  "id": "new_06_0050",
+  "en": "Run an initial prompt interactively and continue the session."
+ },
+ {
+  "id": "new_06_0051",
+  "en": "Run automatically in the background while the plugin is enabled—enforcing coding conventions, SDK standards, and pre- or post-tool policy checks without manual invocation."
+ },
+ {
+  "id": "new_06_0052",
+  "en": "Run commands"
+ },
+ {
+  "id": "new_06_0053",
+  "en": "Run in a terminal sandbox with OS containment restrictions enabled (in"
+ },
+ {
+  "id": "new_06_0054",
+  "en": "Run on demand"
+ },
+ {
+  "id": "new_06_0055",
+  "en": "Run the CLI non-interactively to script agent tasks, integrate with CI pipelines, and capture machine-readable output. Pass a prompt with"
+ },
+ {
+  "id": "new_06_0056",
+  "en": "Run your own script to draw the status line below the prompt box, or to set the\nterminal window title. Both keys take an object with these properties:"
+ },
+ {
+  "id": "new_06_0057",
+  "en": "Running a plugin agent directly"
+ },
+ {
+  "id": "new_06_0058",
+  "en": "Running and finished subagents, each with"
+ },
+ {
+  "id": "new_06_0059",
+  "en": "Running either command outputs:"
+ },
+ {
+  "id": "new_06_0060",
+  "en": "SNAP microkernel"
+ },
+ {
+  "id": "new_06_0061",
+  "en": "SPDX license identifier (for example,"
+ },
+ {
+  "id": "new_06_0062",
+  "en": "Same value as"
+ },
+ {
+  "id": "new_06_0063",
+  "en": "Sandbox Mode"
+ },
+ {
+  "id": "new_06_0064",
+  "en": "Sandboxed"
+ },
+ {
+  "id": "new_06_0065",
+  "en": "Sandboxed execution by default"
+ },
+ {
+  "id": "new_06_0066",
+  "en": "Saved by the"
+ },
+ {
+  "id": "new_06_0067",
+  "en": "Scan depth"
+ },
+ {
+  "id": "new_06_0068",
+  "en": "Science &amp; Research"
+ },
+ {
+  "id": "new_06_0069",
+  "en": "Science (Scientific Computing)"
+ },
+ {
+  "id": "new_06_0070",
+  "en": "Science logo"
+ },
+ {
+  "id": "new_06_0071",
+  "en": "Screen readers now announce what the agent is doing while it works, including how long it has been thinking, each response, and when a turn is canceled or fails."
+ },
+ {
+  "id": "new_06_0072",
+  "en": "Scroll diff by half a page"
+ },
+ {
+  "id": "new_06_0073",
+  "en": "Scroll to the"
+ },
+ {
+  "id": "new_06_0074",
+  "en": "Search\nConversations"
+ },
+ {
+  "id": "new_06_0075",
+  "en": "Search Google developer docs"
+ },
+ {
+  "id": "new_06_0076",
+  "en": "Search and act on your Datadog data. Debug production with logs, traces, monitors, and incidents, then trace the problem back to your code and get a suggested fix."
+ },
+ {
+  "id": "new_06_0077",
+  "en": "Search and command palette"
+ },
+ {
+  "id": "new_06_0078",
+  "en": "Search and command palette Antigravity App Features"
+ },
+ {
+  "id": "new_06_0079",
+  "en": "Search and command palette | Google Antigravity Docs"
+ },
+ {
+  "id": "new_06_0080",
+  "en": "Search and run app commands"
+ },
+ {
+  "id": "new_06_0081",
+  "en": "Search code"
+ },
+ {
+  "id": "new_06_0082",
+  "en": "Search covers the text of your prompts and the agent’s responses, including\nany code blocks in them. It doesn’t include the agent’s thinking, artifacts,\nthe commands that the agent ran or their output, or the contents of files that\nit read or changed."
+ },
+ {
+  "id": "new_06_0083",
+  "en": "Search engine"
+ },
+ {
+  "id": "new_06_0084",
+  "en": "Search files in the current project by name and open one"
+ },
+ {
+  "id": "new_06_0085",
+  "en": "Search isn’t case-sensitive."
+ },
+ {
+  "id": "new_06_0086",
+  "en": "Search past conversations"
+ },
+ {
+  "id": "new_06_0087",
+  "en": "Search past conversations by title or full text and switch to one"
+ },
+ {
+  "id": "new_06_0088",
+  "en": "Search the diff"
+ },
+ {
+  "id": "new_06_0089",
+  "en": "Search the diffs of all listed files, and then open the first match"
+ },
+ {
+  "id": "new_06_0090",
+  "en": "Search the full text of past conversations, find files, run commands, and switch projects from the command palette in the Google Antigravity App, and find past conversations and code in the Antigravity CLI."
+ },
+ {
+  "id": "new_06_0091",
+  "en": "Searching Google developer docs?"
+ },
+ {
+  "id": "new_06_0092",
+  "en": "Section titled “/generative_ui”"
+ },
+ {
+  "id": "new_06_0093",
+  "en": "Section titled “/teamwork”"
+ },
+ {
+  "id": "new_06_0094",
+  "en": "Section titled “Adjust the diff view”"
+ },
+ {
+  "id": "new_06_0095",
+  "en": "Section titled “Agent execution and permission settings”"
+ },
+ {
+  "id": "new_06_0096",
+  "en": "Section titled “Antigravity features”"
+ },
+ {
+  "id": "new_06_0097",
+  "en": "Section titled “Attach a rule”"
+ },
+ {
+  "id": "new_06_0098",
+  "en": "Section titled “Authoring plugin components”"
+ },
+ {
+  "id": "new_06_0099",
+  "en": "Section titled “Automatically evaluate commands with auto mode”"
+ },
+ {
+  "id": "new_06_0100",
+  "en": "Section titled “Automations”"
+ },
+ {
+  "id": "new_06_0101",
+  "en": "Section titled “Browse and manage plugins in the App”"
+ },
+ {
+  "id": "new_06_0102",
+  "en": "Section titled “Browser subagent”"
+ },
+ {
+  "id": "new_06_0103",
+  "en": "Section titled “Build and publish your own plugin”"
+ },
+ {
+  "id": "new_06_0104",
+  "en": "Section titled “Build plugins”"
+ },
+ {
+  "id": "new_06_0105",
+  "en": "Section titled “Built-in browser”"
+ },
+ {
+  "id": "new_06_0106",
+  "en": "Section titled “Change your permission preset”"
+ },
+ {
+  "id": "new_06_0107",
+  "en": "Section titled “Check what Antigravity loaded”"
+ },
+ {
+  "id": "new_06_0108",
+  "en": "Section titled “Choose inline or standalone”"
+ },
+ {
+  "id": "new_06_0109",
+  "en": "Section titled “Choose what to compare”"
+ },
+ {
+  "id": "new_06_0110",
+  "en": "Section titled “Combine with /plan”"
+ },
+ {
+  "id": "new_06_0111",
+  "en": "Section titled “Command-line flags”"
+ },
+ {
+  "id": "new_06_0112",
+  "en": "Section titled “Comment on lines”"
+ },
+ {
+  "id": "new_06_0113",
+  "en": "Section titled “Commit Tree view”"
+ },
+ {
+  "id": "new_06_0114",
+  "en": "Section titled “Commit your changes”"
+ },
+ {
+  "id": "new_06_0115",
+  "en": "Section titled “Configure plugin credentials (API keys and OAuth)”"
+ },
+ {
+  "id": "new_06_0116",
+  "en": "Section titled “Conversations”"
+ },
+ {
+  "id": "new_06_0117",
+  "en": "Section titled “Create a widget”"
+ },
+ {
+  "id": "new_06_0118",
+  "en": "Section titled “Custom agents and subagents”"
+ },
+ {
+  "id": "new_06_0119",
+  "en": "Section titled “Customization discovery”"
+ },
+ {
+  "id": "new_06_0120",
+  "en": "Section titled “Customize with settings.json”"
+ },
+ {
+  "id": "new_06_0121",
+  "en": "Section titled “Discovery manifests”"
+ },
+ {
+  "id": "new_06_0122",
+  "en": "Section titled “Eclipse”"
+ },
+ {
+  "id": "new_06_0123",
+  "en": "Section titled “Editor autocomplete and validation”"
+ },
+ {
+  "id": "new_06_0124",
+  "en": "Section titled “Example configuration”"
+ },
+ {
+  "id": "new_06_0125",
+  "en": "Section titled “Example: search Google developer docs”"
+ },
+ {
+  "id": "new_06_0126",
+  "en": "Section titled “Execution modes and the terminal sandbox”"
+ },
+ {
+  "id": "new_06_0127",
+  "en": "Section titled “Features in the App and CLI”"
+ },
+ {
+  "id": "new_06_0128",
+  "en": "Section titled “File list view (All Changes and Per Turn views)”"
+ },
+ {
+  "id": "new_06_0129",
+  "en": "Section titled “Find files”"
+ },
+ {
+  "id": "new_06_0130",
+  "en": "Section titled “Find past conversations”"
+ },
+ {
+  "id": "new_06_0131",
+  "en": "Section titled “Find text in a conversation or file”"
+ },
+ {
+  "id": "new_06_0132",
+  "en": "Section titled “For a single project”"
+ },
+ {
+  "id": "new_06_0133",
+  "en": "Section titled “For all projects”"
+ },
+ {
+  "id": "new_06_0134",
+  "en": "Section titled “From the message box”"
+ },
+ {
+  "id": "new_06_0135",
+  "en": "Section titled “Generative UI command (/generative_ui)”"
+ },
+ {
+  "id": "new_06_0136",
+  "en": "Section titled “Grill me command (/grill-me)”"
+ },
+ {
+  "id": "new_06_0137",
+  "en": "Section titled “How an interview works”"
+ },
+ {
+  "id": "new_06_0138",
+  "en": "Section titled “How the CLI reads and saves settings.json”"
+ },
+ {
+  "id": "new_06_0139",
+  "en": "Section titled “How to use /teamwork”"
+ },
+ {
+  "id": "new_06_0140",
+  "en": "Section titled “How widgets work”"
+ },
+ {
+  "id": "new_06_0141",
+  "en": "Section titled “If a customization doesn’t load”"
+ },
+ {
+  "id": "new_06_0142",
+  "en": "Section titled “If the sandbox isn’t available”"
+ },
+ {
+  "id": "new_06_0143",
+  "en": "Section titled “Interactive conversation picker”"
+ },
+ {
+  "id": "new_06_0144",
+  "en": "Section titled “Lifecycle hooks”"
+ },
+ {
+  "id": "new_06_0145",
+  "en": "Section titled “MCP server timeouts”"
+ },
+ {
+  "id": "new_06_0146",
+  "en": "Section titled “MCP servers”"
+ },
+ {
+  "id": "new_06_0147",
+  "en": "Section titled “MCP tools and credential setup”"
+ },
+ {
+  "id": "new_06_0148",
+  "en": "Section titled “Manifest fields”"
+ },
+ {
+  "id": "new_06_0149",
+  "en": "Section titled “Mention files and directories”"
+ },
+ {
+  "id": "new_06_0150",
+  "en": "Section titled “Mention files and folders”"
+ },
+ {
+  "id": "new_06_0151",
+  "en": "Section titled “Mentioning files and subagents”"
+ },
+ {
+  "id": "new_06_0152",
+  "en": "Section titled “Mentions and quoting”"
+ },
+ {
+  "id": "new_06_0153",
+  "en": "Section titled “Message a subagent”"
+ },
+ {
+  "id": "new_06_0154",
+  "en": "Section titled “Multi-agent teamwork (/teamwork)”"
+ },
+ {
+  "id": "new_06_0155",
+  "en": "Section titled “Navigating the commit tree (Commit Tree view)”"
+ },
+ {
+  "id": "new_06_0156",
+  "en": "Section titled “Object settings”"
+ },
+ {
+  "id": "new_06_0157",
+  "en": "Section titled “Open a widget in the side panel”"
+ },
+ {
+  "id": "new_06_0158",
+  "en": "Section titled “Open the Review pane”"
+ },
+ {
+  "id": "new_06_0159",
+  "en": "Section titled “Open the command palette”"
+ },
+ {
+  "id": "new_06_0160",
+  "en": "Section titled “Open the diff viewer”"
+ },
+ {
+  "id": "new_06_0161",
+  "en": "Section titled “Other configuration files”"
+ },
+ {
+  "id": "new_06_0162",
+  "en": "Section titled “PDF viewer”"
+ },
+ {
+  "id": "new_06_0163",
+  "en": "Section titled “Paths and patterns”"
+ },
+ {
+  "id": "new_06_0164",
+  "en": "Section titled “Personal folders in a shared repository”"
+ },
+ {
+  "id": "new_06_0165",
+  "en": "Section titled “Plugin path variables”"
+ },
+ {
+  "id": "new_06_0166",
+  "en": "Section titled “Pre-publish checklist and common pitfalls”"
+ },
+ {
+  "id": "new_06_0167",
+  "en": "Section titled “Previous permission settings”"
+ },
+ {
+  "id": "new_06_0168",
+  "en": "Section titled “Private Service Connect (PSC) for regional endpoints”"
+ },
+ {
+  "id": "new_06_0169",
+  "en": "Section titled “Publish to the Antigravity Marketplace”"
+ },
+ {
+  "id": "new_06_0170",
+  "en": "Section titled “Quickstart: create your first plugin”"
+ },
+ {
+  "id": "new_06_0171",
+  "en": "Section titled “Quote a selection”"
+ },
+ {
+  "id": "new_06_0172",
+  "en": "Section titled “Quote from files, diffs, and artifacts”"
+ },
+ {
+  "id": "new_06_0173",
+  "en": "Section titled “Quote terminal output”"
+ },
+ {
+  "id": "new_06_0174",
+  "en": "Section titled “Reference a past conversation in a prompt”"
+ },
+ {
+  "id": "new_06_0175",
+  "en": "Section titled “Reference a past conversation”"
+ },
+ {
+  "id": "new_06_0176",
+  "en": "Section titled “Requirements and limitations”"
+ },
+ {
+  "id": "new_06_0177",
+  "en": "Section titled “Review a single turn”"
+ },
+ {
+  "id": "new_06_0178",
+  "en": "Section titled “Review changes in the editor”"
+ },
+ {
+  "id": "new_06_0179",
+  "en": "Section titled “Review changes with /diff”"
+ },
+ {
+  "id": "new_06_0180",
+  "en": "Section titled “Reviewing turn history (Per Turn view)”"
+ },
+ {
+  "id": "new_06_0181",
+  "en": "Section titled “Reviewing workspace changes (All Changes view)”"
+ },
+ {
+  "id": "new_06_0182",
+  "en": "Section titled “Rules and lifecycle hooks”"
+ },
+ {
+  "id": "new_06_0183",
+  "en": "Section titled “Run commands”"
+ },
+ {
+  "id": "new_06_0184",
+  "en": "Section titled “Scan depth”"
+ },
+ {
+  "id": "new_06_0185",
+  "en": "Section titled “Search and command palette”"
+ },
+ {
+  "id": "new_06_0186",
+  "en": "Section titled “Search code”"
+ },
+ {
+  "id": "new_06_0187",
+  "en": "Section titled “Search past conversations”"
+ },
+ {
+  "id": "new_06_0188",
+  "en": "Section titled “Send feedback to the agent”"
+ },
+ {
+  "id": "new_06_0189",
+  "en": "Section titled “Sending a message to a subagent”"
+ },
+ {
+  "id": "new_06_0190",
+  "en": "Section titled “Settings available only in settings.json”"
+ },
+ {
+  "id": "new_06_0191",
+  "en": "Section titled “Share customizations across projects”"
+ },
+ {
+  "id": "new_06_0192",
+  "en": "Section titled “Skills, rules, and MCP servers”"
+ },
+ {
+  "id": "new_06_0193",
+  "en": "Section titled “Slash commands”"
+ },
+ {
+  "id": "new_06_0194",
+  "en": "Section titled “Sort and filter conversations”"
+ },
+ {
+  "id": "new_06_0195",
+  "en": "Section titled “Stage, unstage, and discard files”"
+ },
+ {
+  "id": "new_06_0196",
+  "en": "Section titled “Start an interview”"
+ },
+ {
+  "id": "new_06_0197",
+  "en": "Section titled “Starter prompts and skills”"
+ },
+ {
+  "id": "new_06_0198",
+  "en": "Section titled “Subagents”"
+ },
+ {
+  "id": "new_06_0199",
+  "en": "Section titled “Switch projects”"
+ },
+ {
+  "id": "new_06_0200",
+  "en": "Section titled “Switch views”"
+ },
+ {
+  "id": "new_06_0201",
+  "en": "Section titled “Teamwork agent teams (/teamwork)”"
+ },
+ {
+  "id": "new_06_0202",
+  "en": "Section titled “Terminal UI and commands”"
+ },
+ {
+  "id": "new_06_0203",
+  "en": "Section titled “Unsent Comments screen”"
+ },
+ {
+  "id": "new_06_0204",
+  "en": "Section titled “Updated permission settings”"
+ },
+ {
+  "id": "new_06_0205",
+  "en": "Section titled “Using installed plugins”"
+ },
+ {
+  "id": "new_06_0206",
+  "en": "Section titled “Validate and test locally (agy plugin validate)”"
+ },
+ {
+  "id": "new_06_0207",
+  "en": "Section titled “Validating and publishing plugins”"
+ },
+ {
+  "id": "new_06_0208",
+  "en": "Section titled “What a plugin bundles”"
+ },
+ {
+  "id": "new_06_0209",
+  "en": "Section titled “What the agent receives”"
+ },
+ {
+  "id": "new_06_0210",
+  "en": "Section titled “What you can add”"
+ },
+ {
+  "id": "new_06_0211",
+  "en": "Section titled “What you can ask for”"
+ },
+ {
+  "id": "new_06_0212",
+  "en": "Section titled “When changes take effect”"
+ },
+ {
+  "id": "new_06_0213",
+  "en": "Section titled “When to use /grill-me”"
+ },
+ {
+  "id": "new_06_0214",
+  "en": "Section titled “Where Antigravity looks”"
+ },
+ {
+  "id": "new_06_0215",
+  "en": "Section titled “Which customization wins”"
+ },
+ {
+  "id": "new_06_0216",
+  "en": "Section titled “Why can’t I sign in with my enterprise account?”"
+ },
+ {
+  "id": "new_06_0217",
+  "en": "Section titled “Why can’t I sign in with my personal Google Account?”"
+ },
+ {
+  "id": "new_06_0218",
+  "en": "Section titled “Workspace folders and parent directories”"
+ },
+ {
+  "id": "new_06_0219",
+  "en": "Section titled “customModelsConfig and gcp”"
+ },
+ {
+  "id": "new_06_0220",
+  "en": "Section titled “permissions”"
+ },
+ {
+  "id": "new_06_0221",
+  "en": "Section titled “sandboxProxy”"
+ },
+ {
+  "id": "new_06_0222",
+  "en": "Section titled “statusLine and title”"
+ },
+ {
+  "id": "new_06_0223",
+  "en": "Security &amp; Governance"
+ },
+ {
+  "id": "new_06_0224",
+  "en": "See plans for details"
+ },
+ {
+  "id": "new_06_0225",
+  "en": "See which Google Antigravity features work in both the Antigravity App and the Antigravity CLI, and which features are specific to the App or the CLI."
+ },
+ {
+  "id": "new_06_0226",
+  "en": "Select a conversation to add it to your prompt as a chip with the\nconversation’s title. The agent can then look up what you discussed and decided\nthere, so you don’t have to restate earlier work."
+ },
+ {
+  "id": "new_06_0227",
+  "en": "Select a result to open that conversation."
+ },
+ {
+  "id": "new_06_0228",
+  "en": "Select an answer, or type your own in"
+ },
+ {
+  "id": "new_06_0229",
+  "en": "Select output in the integrated terminal and click"
+ },
+ {
+  "id": "new_06_0230",
+  "en": "Select text in an agent response."
+ },
+ {
+  "id": "new_06_0231",
+  "en": "Select the agent for the current CLI session (refer to"
+ },
+ {
+  "id": "new_06_0232",
+  "en": "Select the model for the current CLI session (refer to"
+ },
+ {
+  "id": "new_06_0233",
+  "en": "Select the text, then click"
+ },
+ {
+  "id": "new_06_0234",
+  "en": "Selected text"
+ },
+ {
+  "id": "new_06_0235",
+  "en": "Selecting a quote in a message now scrolls the conversation to the quoted text and briefly highlights it."
+ },
+ {
+  "id": "new_06_0236",
+  "en": "Semantic Versioning recommended, such as"
+ },
+ {
+  "id": "new_06_0237",
+  "en": "Semrush (Business)"
+ },
+ {
+  "id": "new_06_0238",
+  "en": "Semrush logo"
+ },
+ {
+  "id": "new_06_0239",
+  "en": "Send Immediately"
+ },
+ {
+  "id": "new_06_0240",
+  "en": "Send comments to the agent and exit"
+ },
+ {
+  "id": "new_06_0241",
+  "en": "Send feedback to the agent"
+ },
+ {
+  "id": "new_06_0242",
+  "en": "Send to Terminal"
+ },
+ {
+  "id": "new_06_0243",
+  "en": "Sending a message to a subagent"
+ },
+ {
+  "id": "new_06_0244",
+  "en": "Sends network traffic from sandboxed terminal commands through your own HTTP\nproxy instead of the CLI’s built-in proxy. It applies only while the"
+ },
+ {
+  "id": "new_06_0245",
+  "en": "Sent message to"
+ },
+ {
+  "id": "new_06_0246",
+  "en": "SentinelOne"
+ },
+ {
+  "id": "new_06_0247",
+  "en": "SentinelOne (Developer Tools)"
+ },
+ {
+  "id": "new_06_0248",
+  "en": "SentinelOne logo"
+ },
+ {
+  "id": "new_06_0249",
+  "en": "Sentry (Developer Tools)"
+ },
+ {
+  "id": "new_06_0250",
+  "en": "Sentry logo"
+ },
+ {
+  "id": "new_06_0251",
+  "en": "Sep 1, 2026"
+ },
+ {
+  "id": "new_06_0252",
+  "en": "Sep 28, 2026"
+ },
+ {
+  "id": "new_06_0253",
+  "en": "Set the"
+ },
+ {
+  "id": "new_06_0254",
+  "en": "Set the agent"
+ },
+ {
+  "id": "new_06_0255",
+  "en": "Settings\nError"
+ },
+ {
+  "id": "new_06_0256",
+  "en": "Settings > Account"
+ },
+ {
+  "id": "new_06_0257",
+  "en": "Settings available only in settings.json"
+ },
+ {
+  "id": "new_06_0258",
+  "en": "Settings…"
+ },
+ {
+  "id": "new_06_0259",
+  "en": "Share customizations across projects"
+ },
+ {
+  "id": "new_06_0260",
+  "en": "Shared-memory multicore libraries like our open-source"
+ },
+ {
+  "id": "new_06_0261",
+  "en": "Show Active Tasks"
+ },
+ {
+  "id": "new_06_0262",
+  "en": "Show Active Tasks ("
+ },
+ {
+  "id": "new_06_0263",
+  "en": "Show All"
+ },
+ {
+  "id": "new_06_0264",
+  "en": "Show Whitespace Changes"
+ },
+ {
+  "id": "new_06_0265",
+  "en": "Show or hide the unchanged lines folded nearest the cursor"
+ },
+ {
+  "id": "new_06_0266",
+  "en": "Shows"
+ },
+ {
+  "id": "new_06_0267",
+  "en": "Shows only archived conversations."
+ },
+ {
+  "id": "new_06_0268",
+  "en": "Shows only conversations that Automations started."
+ },
+ {
+  "id": "new_06_0269",
+  "en": "Shows only conversations with updates that you haven’t viewed."
+ },
+ {
+  "id": "new_06_0270",
+  "en": "Shows the old and new versions side by side. Choose"
+ },
+ {
+  "id": "new_06_0271",
+  "en": "Shows the unchanged lines that are hidden between changes, such as"
+ },
+ {
+  "id": "new_06_0272",
+  "en": "Sized to fit"
+ },
+ {
+  "id": "new_06_0273",
+  "en": "Skill folder names"
+ },
+ {
+  "id": "new_06_0274",
+  "en": "Skills are modular packages of domain knowledge, multi-step procedures, and optional helper scripts defined in a"
+ },
+ {
+  "id": "new_06_0275",
+  "en": "Skills, rules, and MCP servers"
+ },
+ {
+  "id": "new_06_0276",
+  "en": "Skip the matching items."
+ },
+ {
+  "id": "new_06_0277",
+  "en": "Slash command invocation"
+ },
+ {
+  "id": "new_06_0278",
+  "en": "Small diagrams, plots, and explainers"
+ },
+ {
+  "id": "new_06_0279",
+  "en": "Some answers are easier to follow visually: how a request moves through\nmiddleware, how two database tables relate, or how changing a value affects a\nresult. With generative UI, the agent answers with a widget that you can click\nthrough, alongside its explanation."
+ },
+ {
+  "id": "new_06_0280",
+  "en": "Some commands appear only when a conversation is open, such as"
+ },
+ {
+  "id": "new_06_0281",
+  "en": "Some commands cannot work inside the sandbox—for example, those needing network access or talking to system services. The agent can request to run such commands outside the sandbox, where they run on your host with full privileges:"
+ },
+ {
+  "id": "new_06_0282",
+  "en": "Some models require a paid"
+ },
+ {
+  "id": "new_06_0283",
+  "en": "Some plugins connect to external services that require authentication before their MCP tools can run:"
+ },
+ {
+  "id": "new_06_0284",
+  "en": "Some teams keep a folder for each person inside a shared repository. To make\nAntigravity load each person’s customizations from their own folder, add a"
+ },
+ {
+  "id": "new_06_0285",
+  "en": "Sort Conversations"
+ },
+ {
+  "id": "new_06_0286",
+  "en": "Sort and filter conversations"
+ },
+ {
+  "id": "new_06_0287",
+  "en": "Sorting applies to the list that appears when the search box is empty, so the"
+ },
+ {
+  "id": "new_06_0288",
+  "en": "Source"
+ },
+ {
+  "id": "new_06_0289",
+  "en": "Specialized agents with dedicated system prompts, model tiers, and tool allowlists that can run as background subagents or as your primary session agent."
+ },
+ {
+  "id": "new_06_0290",
+  "en": "Specialized custom agents and subagents with dedicated system prompts, model tiers, and tool allowlists."
+ },
+ {
+  "id": "new_06_0291",
+  "en": "Stage change"
+ },
+ {
+  "id": "new_06_0292",
+  "en": "Stage, unstage, and discard files"
+ },
+ {
+  "id": "new_06_0293",
+  "en": "Staged Changes"
+ },
+ {
+  "id": "new_06_0294",
+  "en": "Staged and unstaged changes in your working tree, grouped under"
+ },
+ {
+  "id": "new_06_0295",
+  "en": "Standalone artifact (default)"
+ },
+ {
+  "id": "new_06_0296",
+  "en": "Standalone configs vs. plugin bundles"
+ },
+ {
+  "id": "new_06_0297",
+  "en": "Standalone user ("
+ },
+ {
+  "id": "new_06_0298",
+  "en": "Start New Chat"
+ },
+ {
+  "id": "new_06_0299",
+  "en": "Start an interview"
+ },
+ {
+  "id": "new_06_0300",
+  "en": "Start dictation"
+ },
+ {
+  "id": "new_06_0301",
+  "en": "Start quick, one-off conversations outside of any project. These sessions run in a local scratch folder. They have their own settings and permissions in addition to inheriting from global permissions."
+ },
+ {
+  "id": "new_06_0302",
+  "en": "Start your prompt with"
+ },
+ {
+  "id": "new_06_0303",
+  "en": "Starter prompt chips"
+ },
+ {
+  "id": "new_06_0304",
+  "en": "Starter prompts"
+ },
+ {
+  "id": "new_06_0305",
+  "en": "Starter prompts and skills"
+ },
+ {
+  "id": "new_06_0306",
+  "en": "Starting in"
+ },
+ {
+  "id": "new_06_0307",
+  "en": "Status\nline customization"
+ },
+ {
+  "id": "new_06_0308",
+  "en": "Storing quantized embeddings as globally addressable mutable state in FarArray reduced"
+ },
+ {
+  "id": "new_06_0309",
+  "en": "Streaming COO Edges via SMEM with Scoped VMEM"
+ },
+ {
+  "id": "new_06_0310",
+  "en": "Streamlined collapsed thought blocks, folded-line match counts in /diff search, jittered cron schedules, and lower idle CPU usage"
+ },
+ {
+  "id": "new_06_0311",
+  "en": "Strict CLI validation"
+ },
+ {
+  "id": "new_06_0312",
+  "en": "String or Object"
+ },
+ {
+  "id": "new_06_0313",
+  "en": "String or String[]"
+ },
+ {
+  "id": "new_06_0314",
+  "en": "String[]"
+ },
+ {
+  "id": "new_06_0315",
+  "en": "Stripe (Business)"
+ },
+ {
+  "id": "new_06_0316",
+  "en": "Stripe logo"
+ },
+ {
+  "id": "new_06_0317",
+  "en": "Subagent messages"
+ },
+ {
+  "id": "new_06_0318",
+  "en": "Submit a request to cancel your trial"
+ },
+ {
+  "id": "new_06_0319",
+  "en": "Suggested prompts on a plugin's page now display the plugin's logo and automatically install or enable the plugin when selected."
+ },
+ {
+  "id": "new_06_0320",
+  "en": "Supabase (Developer Tools)"
+ },
+ {
+  "id": "new_06_0321",
+  "en": "Supabase logo"
+ },
+ {
+  "id": "new_06_0322",
+  "en": "Superpowers (Developer Tools)"
+ },
+ {
+  "id": "new_06_0323",
+  "en": "Superpowers logo"
+ },
+ {
+  "id": "new_06_0324",
+  "en": "Switch between the changes only and the full file"
+ },
+ {
+  "id": "new_06_0325",
+  "en": "Switch projects"
+ },
+ {
+  "id": "new_06_0326",
+  "en": "Switch views (All Changes > Per Turn > Commit Tree)"
+ },
+ {
+  "id": "new_06_0327",
+  "en": "Synchronous shell commands or prompt evaluations that inspect, block, or augment agent lifecycle events and tool calls."
+ },
+ {
+  "id": "new_06_0328",
+  "en": "TLS certificate or connection errors in"
+ },
+ {
+  "id": "new_06_0329",
+  "en": "TPU Scalar Memory (SMEM)"
+ },
+ {
+  "id": "new_06_0330",
+  "en": "TPU kernels that never materialize edge-sized feature tensors in HBM. Using Teamwork with Gemini 4 Argon, researchers dispatched an iterative kernel-design and verification loop that co-designed a drop-in message passing engine for GIN and GCN layers:"
+ },
+ {
+  "id": "new_06_0331",
+  "en": "Task-specific procedural instructions, scripts, and reference docs loaded on demand or via"
+ },
+ {
+  "id": "new_06_0332",
+  "en": "Task-specific workflows, helper scripts, and reference docs loaded on demand or invoked explicitly via"
+ },
+ {
+  "id": "new_06_0333",
+  "en": "Teamwork agent teams (/teamwork)"
+ },
+ {
+  "id": "new_06_0334",
+  "en": "Teamwork agent teams (/teamwork) Antigravity App Features"
+ },
+ {
+  "id": "new_06_0335",
+  "en": "Teamwork agent teams (/teamwork) | Google Antigravity Docs"
+ },
+ {
+  "id": "new_06_0336",
+  "en": "Telemetry"
+ },
+ {
+  "id": "new_06_0337",
+  "en": "Terminal UI and commands"
+ },
+ {
+  "id": "new_06_0338",
+  "en": "Terminal agent commands &amp; flag updates"
+ },
+ {
+  "id": "new_06_0339",
+  "en": "Terminal and Output window context (@terminal), Send to Terminal chat action, VSIX changelog, and unified telemetry settings"
+ },
+ {
+  "id": "new_06_0340",
+  "en": "Terminal output"
+ },
+ {
+  "id": "new_06_0341",
+  "en": "Terminal title\ncustomization"
+ },
+ {
+  "id": "new_06_0342",
+  "en": "Testing &amp; Verification"
+ },
+ {
+  "id": "new_06_0343",
+  "en": "Testing your own design"
+ },
+ {
+  "id": "new_06_0344",
+  "en": "Text selected on a web page in the built-in browser, with a popup that offers Comment (C) and Quote (Ctrl+L)"
+ },
+ {
+  "id": "new_06_0345",
+  "en": "Thanks for letting us know!"
+ },
+ {
+  "id": "new_06_0346",
+  "en": "The /diff file list for commit 9af53ab, showing one changed file, file2.txt, with one added line"
+ },
+ {
+  "id": "new_06_0347",
+  "en": "The /skills panel in the Antigravity CLI, listing the workspace skills add-endpoint and migrate-schema, the built-in skills, write-commit-message from ~/.gemini/config/skills, fix-lint-errors from /home/developer/team-config/skills, and seed-data from tools/agent-skills"
+ },
+ {
+  "id": "new_06_0348",
+  "en": "The @ menu above the Antigravity App message box after typing @ru, listing the Rules category followed by the routes folder and the users.js, tags.js, bookmarks.js, and auth.js files, each with its folder path"
+ },
+ {
+  "id": "new_06_0349",
+  "en": "The Agent side panel in the editor showing conversation history controls, the prompt input box, the mode selector, and the model picker"
+ }
+]

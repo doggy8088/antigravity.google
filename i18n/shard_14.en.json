@@ -1,0 +1,3822 @@
+[
+ {
+  "id": 13454,
+  "en": "provides inline"
+ },
+ {
+  "id": 13455,
+  "en": "purchased AI credits"
+ },
+ {
+  "id": 13456,
+  "en": "question can be\nin flight at a time; if you ask another before the first finishes, the CLI\nasks you to wait."
+ },
+ {
+  "id": 13457,
+  "en": "question nor its\nanswer is added to the main conversation, so later turns don’t pay for it.\nThe temporary branch is deleted once the answer arrives."
+ },
+ {
+  "id": 13458,
+  "en": "questions in the current session yet, running\nbare"
+ },
+ {
+  "id": 13459,
+  "en": "quick inline file preview"
+ },
+ {
+  "id": 13460,
+  "en": "quota reset times in the local time zone, scopes"
+ },
+ {
+  "id": 13461,
+  "en": "rate limits, and mid-stream interruptions) automatically retry in-process with exponential backoff while preserving completed tool call outputs, and unrecovered"
+ },
+ {
+  "id": 13462,
+  "en": "rather than\nreplacement-based: Antigravity combines all discovered rules across global,\nworkspace, and directory scopes into the prompt. When instructions conflict,\nmore specific directory rules take priority."
+ },
+ {
+  "id": 13463,
+  "en": "rather than failing immediately, allowing discovery of valid projects."
+ },
+ {
+  "id": 13464,
+  "en": "re a professional developer working in a large enterprise codebase, a hobbyist vibe-coding in their spare time, or anyone in between."
+ },
+ {
+  "id": 13465,
+  "en": "re giving 10,000 scientists our highest usage tier in Google Antigravity and our most advanced Gemini 4 Argon model, free of charge."
+ },
+ {
+  "id": 13466,
+  "en": "read more"
+ },
+ {
+  "id": 13467,
+  "en": "reasoning effort level"
+ },
+ {
+  "id": 13468,
+  "en": "receiving an empty MCP server list instead of inheriting the parent agent's configured MCP servers, and fixed declarative subagent configurations failing to resolve relative config file paths ("
+ },
+ {
+  "id": 13469,
+  "en": "recording an empty undo step and clearing redo history when they changed nothing."
+ },
+ {
+  "id": 13470,
+  "en": "references inside AGENTS.md and custom rule files."
+ },
+ {
+  "id": 13471,
+  "en": "references to"
+ },
+ {
+  "id": 13472,
+  "en": "regular expressions"
+ },
+ {
+  "id": 13473,
+  "en": "reject"
+ },
+ {
+  "id": 13474,
+  "en": "rejects them, and"
+ },
+ {
+  "id": 13475,
+  "en": "reliability and security by extracting binaries into the user cache directory instead of"
+ },
+ {
+  "id": 13476,
+  "en": "remote-control-square.png"
+ },
+ {
+  "id": 13477,
+  "en": "renders your script below the built-in line instead of replacing it."
+ },
+ {
+  "id": 13478,
+  "en": "repeats, the"
+ },
+ {
+  "id": 13479,
+  "en": "replaces the built-in one, and the mode badge goes with it. You have two ways to get the mode back."
+ },
+ {
+  "id": 13480,
+  "en": "reported the context cleared while nothing was cleared; each now fails with the flag or subcommand that replaces it."
+ },
+ {
+  "id": 13481,
+  "en": "reports"
+ },
+ {
+  "id": 13482,
+  "en": "requires"
+ },
+ {
+  "id": 13483,
+  "en": "requires an Administrator prompt. PowerShell and Command Prompt both work."
+ },
+ {
+  "id": 13484,
+  "en": "resilience by falling back to a local search when the"
+ },
+ {
+  "id": 13485,
+  "en": "resolution while leaving it discoverable and invocable by the model, so a large skill library no longer floods the command menu."
+ },
+ {
+  "id": 13486,
+  "en": "resolving against the default model instead of the model you actually have selected, which could silently move you to a different model."
+ },
+ {
+  "id": 13487,
+  "en": "response to the clipboard"
+ },
+ {
+  "id": 13488,
+  "en": "response, so the agent gets that tool directly instead of discovering it on demand."
+ },
+ {
+  "id": 13489,
+  "en": "responses are stored in an ephemeral session\nhistory so you can revisit earlier side answers at any time during your\nconversation."
+ },
+ {
+  "id": 13490,
+  "en": "responses in the current session."
+ },
+ {
+  "id": 13491,
+  "en": "responses surface clear user-facing error messages."
+ },
+ {
+  "id": 13492,
+  "en": "result, session ends"
+ },
+ {
+  "id": 13493,
+  "en": "results, and file links in agent responses now open the right file, and workspace trust and project-scoped custom agents now recognize projects created in the Antigravity desktop app in such folders."
+ },
+ {
+  "id": 13494,
+  "en": "resume across retries."
+ },
+ {
+  "id": 13495,
+  "en": "returns a shell terminal error:"
+ },
+ {
+  "id": 13496,
+  "en": "reverse proxies or enterprise gateways without leaking ambient Google Cloud Application Default Credentials (ADC) OAuth tokens or conflicting with project/location configurations."
+ },
+ {
+  "id": 13497,
+  "en": "reverse tunnel are running."
+ },
+ {
+  "id": 13498,
+  "en": "reverts."
+ },
+ {
+  "id": 13499,
+  "en": "review hunk instead of triggering save-conflict dialogs."
+ },
+ {
+  "id": 13500,
+  "en": "right-side panel"
+ },
+ {
+  "id": 13501,
+  "en": "root exports and surfaced"
+ },
+ {
+  "id": 13502,
+  "en": "root module for easier access."
+ },
+ {
+  "id": 13503,
+  "en": "row in"
+ },
+ {
+  "id": 13504,
+  "en": "row stands out, and"
+ },
+ {
+  "id": 13505,
+  "en": "rows are always\nshown; the remaining rows appear only when that category is consuming tokens.\nEach row is prefixed with a marker:"
+ },
+ {
+  "id": 13506,
+  "en": "rule"
+ },
+ {
+  "id": 13507,
+  "en": "rule exceeds the token budget."
+ },
+ {
+  "id": 13508,
+  "en": "rule files"
+ },
+ {
+  "id": 13509,
+  "en": "rule instead of a plain"
+ },
+ {
+  "id": 13510,
+  "en": "rule takes precedence and prompts before every command."
+ },
+ {
+  "id": 13511,
+  "en": "rule under"
+ },
+ {
+  "id": 13512,
+  "en": "rule, the agent requested it, or the sandbox is disabled—the command runs on your host with full privileges. Depending on your execution policy, the agent pauses for your approval first."
+ },
+ {
+  "id": 13513,
+  "en": "rule."
+ },
+ {
+  "id": 13514,
+  "en": "rules"
+ },
+ {
+  "id": 13515,
+  "en": "rules directly in"
+ },
+ {
+  "id": 13516,
+  "en": "rules or skills"
+ },
+ {
+  "id": 13517,
+  "en": "rules share a 20,000-token budget separate from the customization budget\n(plugins such as skills and MCP). If the total exceeds 20,000 tokens,\nAntigravity automatically demotes the largest rule files from inline text to\nlightweight pointers ("
+ },
+ {
+  "id": 13518,
+  "en": "rules unless you fully trust the prompt and environment.\nRefer to"
+ },
+ {
+  "id": 13519,
+  "en": "rules), and otherwise falls back to"
+ },
+ {
+  "id": 13520,
+  "en": "rules, and uses it as fallback context if an"
+ },
+ {
+  "id": 13521,
+  "en": "rules, preventing it\nfrom accessing ignored files."
+ },
+ {
+  "id": 13522,
+  "en": "rules, such as"
+ },
+ {
+  "id": 13523,
+  "en": "rules."
+ },
+ {
+  "id": 13524,
+  "en": "run before the built-in termination checks, which lets"
+ },
+ {
+  "id": 13525,
+  "en": "run inside the sandbox."
+ },
+ {
+  "id": 13526,
+  "en": "runs local models using the LiteRT runtime. When the agent\nstarts, the SDK spins up and manages a local loopback server backed by your"
+ },
+ {
+  "id": 13527,
+  "en": "runs now exit with code 1 and list the available agents, and interactive sessions show an"
+ },
+ {
+  "id": 13528,
+  "en": "runs outside the sandbox using"
+ },
+ {
+  "id": 13529,
+  "en": "runs skip these questions so the subagent can continue."
+ },
+ {
+  "id": 13530,
+  "en": "runs so the agent settles a choice itself where it would otherwise ask, instead of stalling on a question nobody is there to answer."
+ },
+ {
+  "id": 13531,
+  "en": "runs sometimes exiting before the agent could respond to a background command that finished after its first turn."
+ },
+ {
+  "id": 13532,
+  "en": "runs without prompting, while"
+ },
+ {
+  "id": 13533,
+  "en": "runs, where a valid value such as"
+ },
+ {
+  "id": 13534,
+  "en": "runs, where the flags were applied after model configuration had already been initialized so the run silently fell back to the persisted or default model."
+ },
+ {
+  "id": 13535,
+  "en": "runtime."
+ },
+ {
+  "id": 13536,
+  "en": "s 6-axis robotics control software from legacy LabVIEW into Go. Translating the control logic into a standard Go codebase with unit tests has made it much faster for our engineers to debug hardware issues and add new control routines.”"
+ },
+ {
+  "id": 13537,
+  "en": "s AI-led delivery engine to turn legacy complexity into a launchpad for transformation.\""
+ },
+ {
+  "id": 13538,
+  "en": "s Editor view offers tab autocompletion, natural language code commands, and a configurable, and context-aware configurable agent."
+ },
+ {
+  "id": 13539,
+  "en": "s agentic engineering capabilities with Cognizant"
+ },
+ {
+  "id": 13540,
+  "en": "s architectural patterns and review expectations."
+ },
+ {
+  "id": 13541,
+  "en": "s autonomous agent execution, our team ran a multi-step mobile integration test suite with built-in recovery. When our remote test device lease expired mid-run, the agent read the ADB disconnection error, re-acquired the device lease, reconnected the bridge, and finished running the test suite.”"
+ },
+ {
+  "id": 13542,
+  "en": "s autonomous capabilities directly into Gemini Enterprise development environments allows our internal and Forward Deployed Engineering teams to automate complex tasks... our teams can confidently focus on orchestrating high-value, secure and cost-efficient outcomes.\""
+ },
+ {
+  "id": 13543,
+  "en": "s environment and schemas to provide more relevant and accurate help."
+ },
+ {
+  "id": 13544,
+  "en": "s industry vertical before the meeting starts."
+ },
+ {
+  "id": 13545,
+  "en": "s task list,review the implementation plan post-research and pre-implementation,or scan the walkthrough at completion."
+ },
+ {
+  "id": 13546,
+  "en": "safe execution"
+ },
+ {
+  "id": 13547,
+  "en": "sandbox access, hook ordering improvements, and fixes for subagent tree termination,"
+ },
+ {
+  "id": 13548,
+  "en": "save conflicts."
+ },
+ {
+  "id": 13549,
+  "en": "saves knowledge"
+ },
+ {
+  "id": 13550,
+  "en": "says otherwise."
+ },
+ {
+  "id": 13551,
+  "en": "schedule builtin"
+ },
+ {
+  "id": 13552,
+  "en": "schema file, or a primitive type name ("
+ },
+ {
+  "id": 13553,
+  "en": "scopes in"
+ },
+ {
+  "id": 13554,
+  "en": "screen to inspect plans and diffs"
+ },
+ {
+  "id": 13555,
+  "en": "screen to inspect the proposed code:"
+ },
+ {
+  "id": 13556,
+  "en": "scrollback clearing failed by restoring the use of cached fields rather than shared pointer comparisons for trajectory toggle detection."
+ },
+ {
+  "id": 13557,
+  "en": "sdk"
+ },
+ {
+  "id": 13558,
+  "en": "search in the file and artifact viewer highlighting the wrong characters, or crashing, on lines with letters whose lowercase form has a different length such as"
+ },
+ {
+  "id": 13559,
+  "en": "seat license to get access to included first-party quotas, managed overages, and centralized administrative controls across the Antigravity App, Antigravity CLI ("
+ },
+ {
+  "id": 13560,
+  "en": "section appears in the Agent panel’s"
+ },
+ {
+  "id": 13561,
+  "en": "section below."
+ },
+ {
+  "id": 13562,
+  "en": "section displaying the wrong global configuration directory ("
+ },
+ {
+  "id": 13563,
+  "en": "section for details."
+ },
+ {
+  "id": 13564,
+  "en": "section lists all agents currently available to your session."
+ },
+ {
+  "id": 13565,
+  "en": "section of the panel shows how many times this\nhas happened."
+ },
+ {
+  "id": 13566,
+  "en": "section of the user settings."
+ },
+ {
+  "id": 13567,
+  "en": "section of your"
+ },
+ {
+  "id": 13568,
+  "en": "section."
+ },
+ {
+  "id": 13569,
+  "en": "section. When toggled on, Antigravity collects interactions for use\nin evaluating, developing, and improving Antigravity and models that support\nAntigravity."
+ },
+ {
+  "id": 13570,
+  "en": "section:"
+ },
+ {
+  "id": 13571,
+  "en": "secure mode"
+ },
+ {
+  "id": 13572,
+  "en": "security item."
+ },
+ {
+  "id": 13573,
+  "en": "separate Chrome profile"
+ },
+ {
+  "id": 13574,
+  "en": "server ("
+ },
+ {
+  "id": 13575,
+  "en": "server process."
+ },
+ {
+  "id": 13576,
+  "en": "servers."
+ },
+ {
+  "id": 13577,
+  "en": "session first. In a non-interactive environment with no\nterminal (for example, CI), a run that isn’t already authenticated exits with\nan"
+ },
+ {
+  "id": 13578,
+  "en": "session initialization and within"
+ },
+ {
+  "id": 13579,
+  "en": "session initialization to accept collections of hooks in addition to individual registrations."
+ },
+ {
+  "id": 13580,
+  "en": "session, the Antigravity Hub, or the"
+ },
+ {
+  "id": 13581,
+  "en": "sessions failing a turn as if you had cancelled it when the connection to the Gemini API was dropped internally; the CLI now retries the request instead."
+ },
+ {
+  "id": 13582,
+  "en": "sessions now use your saved"
+ },
+ {
+  "id": 13583,
+  "en": "sessions so background servers stay running after the turn finishes."
+ },
+ {
+  "id": 13584,
+  "en": "sessions still warn and continue."
+ },
+ {
+  "id": 13585,
+  "en": "sessions to reduce behavior discrepancies with the non-API-key sign-in path."
+ },
+ {
+  "id": 13586,
+  "en": "sessions to stop immediately when the Gemini API reports an exhausted daily quota, a project or billing-account spend cap, or depleted prepaid credits, instead of spending several minutes on retries that cannot succeed; short-lived per-minute rate limits are still retried."
+ },
+ {
+  "id": 13587,
+  "en": "set in its YAML frontmatter, the primary agent can invoke it using"
+ },
+ {
+  "id": 13588,
+  "en": "set to"
+ },
+ {
+  "id": 13589,
+  "en": "set."
+ },
+ {
+  "id": 13590,
+  "en": "set. Deletes fill it, so"
+ },
+ {
+  "id": 13591,
+  "en": "setting"
+ },
+ {
+  "id": 13592,
+  "en": "setting (default on, toggleable in"
+ },
+ {
+  "id": 13593,
+  "en": "setting (defaulting to"
+ },
+ {
+  "id": 13594,
+  "en": "setting (enabled by default) to automatically accept pending inline diffs in background files when sending a new chat message, while keeping the active file's inline diff open for review."
+ },
+ {
+  "id": 13595,
+  "en": "setting above, which only selects an external\nprogram."
+ },
+ {
+  "id": 13596,
+  "en": "setting from"
+ },
+ {
+  "id": 13597,
+  "en": "setting from global user settings on startup."
+ },
+ {
+  "id": 13598,
+  "en": "setting in"
+ },
+ {
+  "id": 13599,
+  "en": "setting in the"
+ },
+ {
+  "id": 13600,
+  "en": "setting in the agent's frontmatter."
+ },
+ {
+  "id": 13601,
+  "en": "setting is located in the Settings panel under the"
+ },
+ {
+  "id": 13602,
+  "en": "setting to"
+ },
+ {
+  "id": 13603,
+  "en": "setting to allow pinning a fixed port for the background language server in remote and port-forwarded environments."
+ },
+ {
+  "id": 13604,
+  "en": "setting to enable automatic credit usage and a real-time display of remaining credits in the status bar."
+ },
+ {
+  "id": 13605,
+  "en": "setting, preventing background file writes from queueing for manual approval."
+ },
+ {
+  "id": 13606,
+  "en": "settings panel."
+ },
+ {
+  "id": 13607,
+  "en": "setup guide"
+ },
+ {
+  "id": 13608,
+  "en": "shape"
+ },
+ {
+  "id": 13609,
+  "en": "shell aliases)."
+ },
+ {
+  "id": 13610,
+  "en": "shell to compose your prompt."
+ },
+ {
+  "id": 13611,
+  "en": "shortcut ("
+ },
+ {
+  "id": 13612,
+  "en": "shortcut being hardcoded to background shell commands even when none were running, so a remapped"
+ },
+ {
+  "id": 13613,
+  "en": "shortcut) where users can review, accept, or reject individual code modifications before they are saved to disk."
+ },
+ {
+  "id": 13614,
+  "en": "shortcuts tab by sorting shortcuts by keybinding key, adding missing keybindings (like"
+ },
+ {
+  "id": 13615,
+  "en": "shortcuts to"
+ },
+ {
+  "id": 13616,
+  "en": "show"
+ },
+ {
+  "id": 13617,
+  "en": "showing"
+ },
+ {
+  "id": 13618,
+  "en": "showing the error from"
+ },
+ {
+  "id": 13619,
+  "en": "shows full agent\nthoughts and tool steps;"
+ },
+ {
+  "id": 13620,
+  "en": "shows its PID and"
+ },
+ {
+  "id": 13621,
+  "en": "shows only minimal progress indicators."
+ },
+ {
+  "id": 13622,
+  "en": "shows the current name."
+ },
+ {
+  "id": 13623,
+  "en": "shuts it down."
+ },
+ {
+  "id": 13624,
+  "en": "side question always reporting"
+ },
+ {
+  "id": 13625,
+  "en": "side question in the background"
+ },
+ {
+  "id": 13626,
+  "en": "side questions in conversations with an active"
+ },
+ {
+  "id": 13627,
+  "en": "side questions running your user and workspace hooks, which could make hooks such as stop hooks loop or add extra steps to a quick question."
+ },
+ {
+  "id": 13628,
+  "en": "side questions with active goals."
+ },
+ {
+  "id": 13629,
+  "en": "side-question response to the clipboard even when the response card is collapsed or scrolled, along with argument ghost hints when typing"
+ },
+ {
+  "id": 13630,
+  "en": "side-questions leaking into the conversation list as duplicate entries that carried the parent conversation's title."
+ },
+ {
+  "id": 13631,
+  "en": "sidebar."
+ },
+ {
+  "id": 13632,
+  "en": "sidecar builtin."
+ },
+ {
+  "id": 13633,
+  "en": "sidecar or Automation"
+ },
+ {
+  "id": 13634,
+  "en": "silent execution gap"
+ },
+ {
+  "id": 13635,
+  "en": "silently doing nothing when the configured editor can't be found; it now shows an error."
+ },
+ {
+  "id": 13636,
+  "en": "silently running the default agent when the name matches no agent: headless"
+ },
+ {
+  "id": 13637,
+  "en": "silently skipping tool actions they were not permitted to take, which now end with a notice naming the refused actions and report them as"
+ },
+ {
+  "id": 13638,
+  "en": "simulator and Teamwork generated solution. Validated against BOOM hardware execution ground truth, the Teamwork Simulator achieved an average cycle alignment error of 0.71% on unseen test workloads."
+ },
+ {
+  "id": 13639,
+  "en": "simulator source code. Teamwork’s solution addresses the execution gap by maintaining continuous lockstep co-simulation against the air-gapped Spike reference simulator."
+ },
+ {
+  "id": 13640,
+  "en": "simultaneously is validated and rejected."
+ },
+ {
+  "id": 13641,
+  "en": "sized the same way."
+ },
+ {
+  "id": 13642,
+  "en": "skill"
+ },
+ {
+  "id": 13643,
+  "en": "skill filters when runtime skill filtering is applied."
+ },
+ {
+  "id": 13644,
+  "en": "skill to properly handle Windows path separators and home directories."
+ },
+ {
+  "id": 13645,
+  "en": "skill, and enabled ASCII Git log graphs."
+ },
+ {
+  "id": 13646,
+  "en": "skill, leaving out unrelated tools (like browser automation or database query\ntools). This helps your agent stay focused on the exact task at hand."
+ },
+ {
+  "id": 13647,
+  "en": "skill:"
+ },
+ {
+  "id": 13648,
+  "en": "skills"
+ },
+ {
+  "id": 13649,
+  "en": "skills easily available so that web developers can use Antigravity’s agents to develop with the most up-to-date web standards."
+ },
+ {
+  "id": 13650,
+  "en": "slash command"
+ },
+ {
+  "id": 13651,
+  "en": "slash command (alias"
+ },
+ {
+  "id": 13652,
+  "en": "slash command (or its alias"
+ },
+ {
+  "id": 13653,
+  "en": "slash command activates an on-demand multi-agent reasoning\npipeline designed for challenging software engineering tasks. When standard\nsingle-turn coding assistance falls short on complex bugs, race conditions, or\nintricate refactoring,"
+ },
+ {
+  "id": 13654,
+  "en": "slash command facilitates structured planning, codebase\nexploration, and requirements discovery before jumping directly into execution.\nIt makes sure complex tasks are well-understood, properly scoped, and organized\nbefore code changes are made."
+ },
+ {
+  "id": 13655,
+  "en": "slash command in chat."
+ },
+ {
+  "id": 13656,
+  "en": "slash command to enhance thinking effort by using a multi-agent reasoning pipeline."
+ },
+ {
+  "id": 13657,
+  "en": "slash command to take advantage\nof progressive disclosure, directory-based asset bundling, and open ecosystem\ninteroperability."
+ },
+ {
+  "id": 13658,
+  "en": "slash command) to create a session-scoped remote connection for following and controlling your active terminal session from another device. Typing"
+ },
+ {
+  "id": 13659,
+  "en": "slash command."
+ },
+ {
+  "id": 13660,
+  "en": "slash command:"
+ },
+ {
+  "id": 13661,
+  "en": "slash commands"
+ },
+ {
+  "id": 13662,
+  "en": "slash commands."
+ },
+ {
+  "id": 13663,
+  "en": "slash commands: consolidated and simplified execution mode switching around"
+ },
+ {
+  "id": 13664,
+  "en": "slash subcommand to copy the full text of the active"
+ },
+ {
+  "id": 13665,
+  "en": "smart"
+ },
+ {
+  "id": 13666,
+  "en": "snapshot resolution."
+ },
+ {
+  "id": 13667,
+  "en": "so"
+ },
+ {
+  "id": 13668,
+  "en": "so future\nsessions benefit automatically."
+ },
+ {
+  "id": 13669,
+  "en": "so identical changes stay separate, accepted insertions restore at the exact line without off-by-one shifts, and whitespace-only edits that already match the file do not reopen an empty review."
+ },
+ {
+  "id": 13670,
+  "en": "so it adjusts reasoning effort for Gemini 3.6 Flash and Gemini 3.7 Flash when you sign in with a Gemini API key, a route that previously reported those models as not adjustable even though the same models were adjustable on every other sign-in path."
+ },
+ {
+  "id": 13671,
+  "en": "so it checks a plugin with the same rules the CLI uses to load it, instead of simplified checks that rejected valid plugins (such as a manifest without a"
+ },
+ {
+  "id": 13672,
+  "en": "so it reliably focuses the chat input when opening the Antigravity sidebar and toggles the sidebar closed when the chat input is already focused."
+ },
+ {
+  "id": 13673,
+  "en": "so that a plugin whose MCP server needs configuration variables now starts disabled until you enable it, matching plugins installed through"
+ },
+ {
+  "id": 13674,
+  "en": "so the model knows which lines you mean."
+ },
+ {
+  "id": 13675,
+  "en": "so two sessions no longer interleave writes into one trajectory."
+ },
+ {
+  "id": 13676,
+  "en": "so unsandboxed shell commands, external file modifications, and MCP tool calls require explicit developer approval. Use unrestricted auto-approval ("
+ },
+ {
+  "id": 13677,
+  "en": "so your tools keep working. Sensitive files such as"
+ },
+ {
+  "id": 13678,
+  "en": "sometimes leaving it stopped, with an error such as"
+ },
+ {
+  "id": 13679,
+  "en": "sparse persistence"
+ },
+ {
+  "id": 13680,
+  "en": "spawns a new Git worktree for all active Git checkouts, allowing the agent to operate inside the new worktrees and the existing non-Git local folders simultaneously."
+ },
+ {
+  "id": 13681,
+  "en": "specify what, not how"
+ },
+ {
+  "id": 13682,
+  "en": "staged changes"
+ },
+ {
+  "id": 13683,
+  "en": "standard ADC search order"
+ },
+ {
+  "id": 13684,
+  "en": "start at boot"
+ },
+ {
+  "id": 13685,
+  "en": "starter example and explicitly configure Gemini Developer API defaults."
+ },
+ {
+  "id": 13686,
+  "en": "starting a brand-new conversation when launched from a subdirectory, after a crash, or while another session is open in the same workspace; it now falls back to the most recent non-empty conversation in the current workspace or its parent/child directories."
+ },
+ {
+  "id": 13687,
+  "en": "starts with a UTF-8 byte order mark, as files saved by Notepad or PowerShell"
+ },
+ {
+  "id": 13688,
+  "en": "startup flag or"
+ },
+ {
+  "id": 13689,
+  "en": "startup responsiveness when opening a large conversation history with a cold or stale summary cache."
+ },
+ {
+  "id": 13690,
+  "en": "state management: memorizes selected options, write-in values, and UI states when navigating back and forth ("
+ },
+ {
+  "id": 13691,
+  "en": "state upon receiving a message from another agent."
+ },
+ {
+  "id": 13692,
+  "en": "static custom subagents"
+ },
+ {
+  "id": 13693,
+  "en": "status bar item and the"
+ },
+ {
+  "id": 13694,
+  "en": "status bar item to open extension settings and submit feedback or issue reports directly from VS Code."
+ },
+ {
+  "id": 13695,
+  "en": "status line"
+ },
+ {
+  "id": 13696,
+  "en": "status so a pinned pipeline fails loudly instead of running the wrong model."
+ },
+ {
+  "id": 13697,
+  "en": "status."
+ },
+ {
+  "id": 13698,
+  "en": "statusline.sh example on GitHub"
+ },
+ {
+  "id": 13699,
+  "en": "stdin"
+ },
+ {
+  "id": 13700,
+  "en": "stdout"
+ },
+ {
+  "id": 13701,
+  "en": "step\nwhose status updates from"
+ },
+ {
+  "id": 13702,
+  "en": "step emits one or more"
+ },
+ {
+  "id": 13703,
+  "en": "step visualization by displaying the query while the search is in progress rather than only after completion."
+ },
+ {
+  "id": 13704,
+  "en": "steps (such as failed tool executions or timeouts) being omitted from"
+ },
+ {
+  "id": 13705,
+  "en": "still appearing in the available-subagents list and being invocable as subagents."
+ },
+ {
+  "id": 13706,
+  "en": "still copy the latest."
+ },
+ {
+  "id": 13707,
+  "en": "still forces image mode for setups with image passthrough configured."
+ },
+ {
+  "id": 13708,
+  "en": "still forces image mode."
+ },
+ {
+  "id": 13709,
+  "en": "still insert newlines:"
+ },
+ {
+  "id": 13710,
+  "en": "still move a full page."
+ },
+ {
+  "id": 13711,
+  "en": "still opens shortcuts on an empty prompt."
+ },
+ {
+  "id": 13712,
+  "en": "still require the exact command."
+ },
+ {
+  "id": 13713,
+  "en": "still works, but if your machine gets logged out or restarted, the daemon resumes only after you log back in; it cannot start on boot."
+ },
+ {
+  "id": 13714,
+  "en": "string"
+ },
+ {
+  "id": 13715,
+  "en": "string annotation inspection to resolve qualified typing wrappers ("
+ },
+ {
+  "id": 13716,
+  "en": "string synthesis, resolving name mismatch issues by utilizing explicit"
+ },
+ {
+  "id": 13717,
+  "en": "string[]"
+ },
+ {
+  "id": 13718,
+  "en": "sub-object."
+ },
+ {
+  "id": 13719,
+  "en": "subagent"
+ },
+ {
+  "id": 13720,
+  "en": "subagent is hidden from the agent’s normal\nsubagent list. The main agent uses it only when you invoke"
+ },
+ {
+  "id": 13721,
+  "en": "subagent is purpose-built for this work:"
+ },
+ {
+  "id": 13722,
+  "en": "subagent isn’t available in the Antigravity IDE, and your\norganization’s administrator can disable browser access, in which case"
+ },
+ {
+  "id": 13723,
+  "en": "subagent through its"
+ },
+ {
+  "id": 13724,
+  "en": "subagent, refines"
+ },
+ {
+  "id": 13725,
+  "en": "subagent, which writes the prompt, checks each result with up to three attempts, and saves the images to the conversation's artifacts, so image generation appears as a subagent run in the conversation."
+ },
+ {
+  "id": 13726,
+  "en": "subagents"
+ },
+ {
+  "id": 13727,
+  "en": "subagents launched from unconfigured sessions re-resolving configurations from scratch and drifting from parent autonomous execution modes."
+ },
+ {
+  "id": 13728,
+  "en": "subagents only"
+ },
+ {
+  "id": 13729,
+  "en": "subcommand pipeline to install and manage extensions from your shell:"
+ },
+ {
+  "id": 13730,
+  "en": "subcommand resolves this by streaming audio from your local microphone over a\nlocal loopback socket, which is forwarded to the remote CLI through a reverse\nSSH tunnel."
+ },
+ {
+  "id": 13731,
+  "en": "subcommand to asynchronously reload discovered skills and slash commands without restarting the session or blocking user input."
+ },
+ {
+  "id": 13732,
+  "en": "subcommand to forward a local microphone over SSH, and improved quota messaging for concurrent stream limits."
+ },
+ {
+  "id": 13733,
+  "en": "subcommand to install downloaded plugins directly to the shared configuration directory ("
+ },
+ {
+  "id": 13734,
+  "en": "subcommand to list available models."
+ },
+ {
+  "id": 13735,
+  "en": "subcommand to register an always-on headless CLI instance that starts automatically in the background and stays connected whenever your machine is powered on:"
+ },
+ {
+  "id": 13736,
+  "en": "subcommand, allowing users to select a custom agent at launch and list available agents."
+ },
+ {
+  "id": 13737,
+  "en": "subcommand, which doesn’t require a prompt:"
+ },
+ {
+  "id": 13738,
+  "en": "subcommands ("
+ },
+ {
+  "id": 13739,
+  "en": "subcommands such as"
+ },
+ {
+  "id": 13740,
+  "en": "subcommands through an"
+ },
+ {
+  "id": 13741,
+  "en": "subcommands to register the CLI with your operating system's service manager as a background daemon that persists across logouts and reboots, including"
+ },
+ {
+  "id": 13742,
+  "en": "subcommands when offering to always allow a command."
+ },
+ {
+  "id": 13743,
+  "en": "subcommands without needing to open the interactive Plugins Manager panel."
+ },
+ {
+  "id": 13744,
+  "en": "submit a request"
+ },
+ {
+  "id": 13745,
+  "en": "submit an upgrade request"
+ },
+ {
+  "id": 13746,
+  "en": "submit. Requires"
+ },
+ {
+  "id": 13747,
+  "en": "submits and a modified key such as"
+ },
+ {
+  "id": 13748,
+  "en": "submits from NORMAL and VISUAL mode, matching the muscle memory of writing and quitting a buffer."
+ },
+ {
+  "id": 13749,
+  "en": "submits from NORMAL mode and inserts a newline in INSERT mode, so you can type freely and submit with a single"
+ },
+ {
+  "id": 13750,
+  "en": "submits it as usual."
+ },
+ {
+  "id": 13751,
+  "en": "subscription and are not included in free trials. To upgrade:"
+ },
+ {
+  "id": 13752,
+  "en": "subscription plans"
+ },
+ {
+  "id": 13753,
+  "en": "suggestions getting stuck on"
+ },
+ {
+  "id": 13754,
+  "en": "suggests"
+ },
+ {
+  "id": 13755,
+  "en": "summarization failures, tool schema validation recovery, and daemon conversation resumption."
+ },
+ {
+  "id": 13756,
+  "en": "summarizes it and then answers your message. While it runs the CLI shows a"
+ },
+ {
+  "id": 13757,
+  "en": "support along with"
+ },
+ {
+  "id": 13758,
+  "en": "support the following YAML frontmatter keys:"
+ },
+ {
+  "id": 13759,
+  "en": "support to"
+ },
+ {
+  "id": 13760,
+  "en": "support to expose preview classes, methods, and properties under dedicated"
+ },
+ {
+  "id": 13761,
+  "en": "support."
+ },
+ {
+  "id": 13762,
+  "en": "supports all standard"
+ },
+ {
+  "id": 13763,
+  "en": "supports inline commands to"
+ },
+ {
+  "id": 13764,
+  "en": "supports the\nofficial marketplace,"
+ },
+ {
+  "id": 13765,
+  "en": "supports the following options:"
+ },
+ {
+  "id": 13766,
+  "en": "supports the following properties."
+ },
+ {
+  "id": 13767,
+  "en": "supports the official marketplace\n("
+ },
+ {
+  "id": 13768,
+  "en": "supports the official marketplace,"
+ },
+ {
+  "id": 13769,
+  "en": "suspends the script while keeping the command on file, and"
+ },
+ {
+  "id": 13770,
+  "en": "switch that controls whether an agent adopts skills, rules, plugins, subagents, and MCP servers, replacing inconsistent per-kind defaults."
+ },
+ {
+  "id": 13771,
+  "en": "switches between showing only the changes and the whole file. Both keys work on uncommitted changes when the file on disk still matches the diff, and the footer explains when they can't be used."
+ },
+ {
+  "id": 13772,
+  "en": "switches the preset to"
+ },
+ {
+  "id": 13773,
+  "en": "switching with inline ghost text autocompletion, dynamic"
+ },
+ {
+  "id": 13774,
+  "en": "switching, and"
+ },
+ {
+  "id": 13775,
+  "en": "syntax within"
+ },
+ {
+  "id": 13776,
+  "en": "syntaxes for referencing files:"
+ },
+ {
+  "id": 13777,
+  "en": "t have to choose between developer speed and enterprise-grade governance.\""
+ },
+ {
+  "id": 13778,
+  "en": "tab (below"
+ },
+ {
+  "id": 13779,
+  "en": "tab (which displays only your installed\nplugins)."
+ },
+ {
+  "id": 13780,
+  "en": "tab and"
+ },
+ {
+  "id": 13781,
+  "en": "tab and click"
+ },
+ {
+  "id": 13782,
+  "en": "tab and the"
+ },
+ {
+  "id": 13783,
+  "en": "tab bar compacts to fit."
+ },
+ {
+  "id": 13784,
+  "en": "tab denoting its installed status, and the plugin name appears in the"
+ },
+ {
+  "id": 13785,
+  "en": "tab for a full cheat sheet."
+ },
+ {
+  "id": 13786,
+  "en": "tab for the full list)."
+ },
+ {
+  "id": 13787,
+  "en": "tab in\nthe left sidebar."
+ },
+ {
+  "id": 13788,
+  "en": "tab list."
+ },
+ {
+  "id": 13789,
+  "en": "tab of the"
+ },
+ {
+  "id": 13790,
+  "en": "tab on a narrow terminal, and conversation titles with CJK characters being cut off mid-character."
+ },
+ {
+  "id": 13791,
+  "en": "tab to browse the Marketplace catalog and install new\nplugins:"
+ },
+ {
+  "id": 13792,
+  "en": "tab to inspect and manage the plugins you have installed:"
+ },
+ {
+  "id": 13793,
+  "en": "tab to the"
+ },
+ {
+  "id": 13794,
+  "en": "tab to the help overlay and a mode badge to the"
+ },
+ {
+  "id": 13795,
+  "en": "tab to view available plugins:"
+ },
+ {
+  "id": 13796,
+  "en": "tab, and verify that"
+ },
+ {
+  "id": 13797,
+  "en": "tab, click the"
+ },
+ {
+  "id": 13798,
+  "en": "tab, install plugins from a local directory, or enable, disable,\nand uninstall plugins in the"
+ },
+ {
+  "id": 13799,
+  "en": "tab, located below the"
+ },
+ {
+  "id": 13800,
+  "en": "tab."
+ },
+ {
+  "id": 13801,
+  "en": "tab. For more details, refer to the"
+ },
+ {
+  "id": 13802,
+  "en": "tab:"
+ },
+ {
+  "id": 13803,
+  "en": "tabs using"
+ },
+ {
+  "id": 13804,
+  "en": "tabs), or Zellij; the CLI no longer sends its image-support probe through a multiplexer, and"
+ },
+ {
+  "id": 13805,
+  "en": "tabs,\nkeyboard shortcuts, and inline marketplace commands, refer to the"
+ },
+ {
+  "id": 13806,
+  "en": "tabs,\nor executes inline subcommands directly ("
+ },
+ {
+  "id": 13807,
+  "en": "tabs:"
+ },
+ {
+  "id": 13808,
+  "en": "tabula rasa"
+ },
+ {
+  "id": 13809,
+  "en": "task groups"
+ },
+ {
+  "id": 13810,
+  "en": "task status bar, editor warnings, and Windows fixes"
+ },
+ {
+  "id": 13811,
+  "en": "tasks"
+ },
+ {
+  "id": 13812,
+  "en": "teamwork-square.jpg"
+ },
+ {
+  "id": 13813,
+  "en": "telemetry logging"
+ },
+ {
+  "id": 13814,
+  "en": "terminal"
+ },
+ {
+  "id": 13815,
+  "en": "terminal clients"
+ },
+ {
+  "id": 13816,
+  "en": "terminal process:"
+ },
+ {
+  "id": 13817,
+  "en": "terminal sandbox"
+ },
+ {
+  "id": 13818,
+  "en": "terminal session without restarting the CLI."
+ },
+ {
+  "id": 13819,
+  "en": "terms"
+ },
+ {
+  "id": 13820,
+  "en": "text deltas."
+ },
+ {
+  "id": 13821,
+  "en": "text objects."
+ },
+ {
+  "id": 13822,
+  "en": "that boots an operating system from scratch."
+ },
+ {
+  "id": 13823,
+  "en": "that extend your agent with reusable"
+ },
+ {
+  "id": 13824,
+  "en": "that isolates shell commands executed by agents. Sandboxed commands can write to your project folders, temporary directories, and common build caches, and read system directories so your tools keep working. Sensitive files such as"
+ },
+ {
+  "id": 13825,
+  "en": "that isolates shell commands executed by agents. Sandboxed commands can write to your project folders, temporary directories, and common build caches, and read system directories such as"
+ },
+ {
+  "id": 13826,
+  "en": "that submits. Refer to"
+ },
+ {
+  "id": 13827,
+  "en": "that submits. This keeps the default typing experience while leaving NORMAL mode one"
+ },
+ {
+  "id": 13828,
+  "en": "that wakes the agent with an instruction."
+ },
+ {
+  "id": 13829,
+  "en": "the\nskill does and"
+ },
+ {
+  "id": 13830,
+  "en": "the Agent Manager in the Antigravity IDE remain available. In an upcoming release, we plan to remove the Agent Manager from the Antigravity IDE, turning the IDE into a purely agent-powered IDE."
+ },
+ {
+  "id": 13831,
+  "en": "the Antigravity CLI docs"
+ },
+ {
+  "id": 13832,
+  "en": "the Flutter AI documentation"
+ },
+ {
+  "id": 13833,
+  "en": "the agent should use it:"
+ },
+ {
+  "id": 13834,
+  "en": "the current side question."
+ },
+ {
+  "id": 13835,
+  "en": "the model is, even if it takes more effort to build the orchestration to tap into its full potential."
+ },
+ {
+  "id": 13836,
+  "en": "the panel. Minimized side questions appear as an"
+ },
+ {
+  "id": 13837,
+  "en": "the question and answer to your clipboard."
+ },
+ {
+  "id": 13838,
+  "en": "the schema applies to the final"
+ },
+ {
+  "id": 13839,
+  "en": "these guides"
+ },
+ {
+  "id": 13840,
+  "en": "thinking severity level for complex reasoning tasks without needing to specify or override the model name:"
+ },
+ {
+  "id": 13841,
+  "en": "this blog post"
+ },
+ {
+  "id": 13842,
+  "en": "this deep-dive"
+ },
+ {
+  "id": 13843,
+  "en": "through"
+ },
+ {
+  "id": 13844,
+  "en": "through a reviewable proposal."
+ },
+ {
+  "id": 13845,
+  "en": "through self-play using multi-TPU pods, and then created an immersive full-stack app for a user to play against the AI. Here is what the full-stack app ended up looking like:"
+ },
+ {
+  "id": 13846,
+  "en": "timeline\ngauge, pre-positioned on your active effort level:"
+ },
+ {
+  "id": 13847,
+  "en": "title.sh example on GitHub"
+ },
+ {
+  "id": 13848,
+  "en": "to"
+ },
+ {
+  "id": 13849,
+  "en": "to\nactivate them across all IDE windows."
+ },
+ {
+  "id": 13850,
+  "en": "to\nexpand its details view. The details view displays the following information:"
+ },
+ {
+  "id": 13851,
+  "en": "to\nexplore an alternative approach from an earlier checkpoint."
+ },
+ {
+  "id": 13852,
+  "en": "to\nroll back to an earlier checkpoint."
+ },
+ {
+  "id": 13853,
+  "en": "to Google Antigravity for Android developers to build applications end-to-end."
+ },
+ {
+  "id": 13854,
+  "en": "to MCP server configuration to disable lazy tool search and load all server tools immediately."
+ },
+ {
+  "id": 13855,
+  "en": "to SDK error types for explicit tool failure handling."
+ },
+ {
+  "id": 13856,
+  "en": "to a different shortcut; the on-screen hint\nautomatically updates to reflect your custom keybinding."
+ },
+ {
+  "id": 13857,
+  "en": "to a single"
+ },
+ {
+  "id": 13858,
+  "en": "to accept a base model name without"
+ },
+ {
+  "id": 13859,
+  "en": "to accept server configurations ("
+ },
+ {
+  "id": 13860,
+  "en": "to accept the changes and save the file to disk."
+ },
+ {
+  "id": 13861,
+  "en": "to accept the changes."
+ },
+ {
+  "id": 13862,
+  "en": "to accept the jump."
+ },
+ {
+  "id": 13863,
+  "en": "to add a new rule."
+ },
+ {
+  "id": 13864,
+  "en": "to add or remove integrations at any time."
+ },
+ {
+  "id": 13865,
+  "en": "to align on the approach, then hand the approved plan to goal\nmode for execution."
+ },
+ {
+  "id": 13866,
+  "en": "to align with Bubble Tea v2 canonical names."
+ },
+ {
+  "id": 13867,
+  "en": "to allow any"
+ },
+ {
+  "id": 13868,
+  "en": "to allow developers to execute terminal commands within an OS-level sandbox environment:"
+ },
+ {
+  "id": 13869,
+  "en": "to allow the CLI to use your personal credits when plan quotas are exhausted, or set it to"
+ },
+ {
+  "id": 13870,
+  "en": "to apply the updated permission."
+ },
+ {
+  "id": 13871,
+  "en": "to approve and exit. Your comments are formatted and sent to the agent as your next prompt, allowing you to steer its next turn."
+ },
+ {
+  "id": 13872,
+  "en": "to approve or"
+ },
+ {
+  "id": 13873,
+  "en": "to approve the creation of"
+ },
+ {
+  "id": 13874,
+  "en": "to author workstation-wide rules, or"
+ },
+ {
+  "id": 13875,
+  "en": "to be more token efficient and support streaming responses for a smoother user experience and fixed premature truncation."
+ },
+ {
+  "id": 13876,
+  "en": "to be rebound in"
+ },
+ {
+  "id": 13877,
+  "en": "to begin implementation."
+ },
+ {
+  "id": 13878,
+  "en": "to bind"
+ },
+ {
+  "id": 13879,
+  "en": "to build a functional operating system capable of running FreeDoom, from the kernel to the process and memory management to the filesystem to the video and keyboard drivers. The future of multi-agent teams tackling multi-week sprint projects is around the corner."
+ },
+ {
+  "id": 13880,
+  "en": "to build across Apple platforms (including macOS, iOS, iPadOS, watchOS, and visionOS) without leaving your native development environment."
+ },
+ {
+  "id": 13881,
+  "en": "to build across Apple’s ecosystem (such as macOS, iOS, and iPadOS) without leaving Xcode. To get started, onboard through the Intelligence settings panel in Xcode 27 beta 6 or later."
+ },
+ {
+  "id": 13882,
+  "en": "to bypass the renderer's dirty-rectangle and diffing optimizations."
+ },
+ {
+  "id": 13883,
+  "en": "to cancel)."
+ },
+ {
+  "id": 13884,
+  "en": "to cancel."
+ },
+ {
+  "id": 13885,
+  "en": "to change your associated region."
+ },
+ {
+  "id": 13886,
+  "en": "to choose which mode each prompt starts in. Leave it"
+ },
+ {
+  "id": 13887,
+  "en": "to clear it, and"
+ },
+ {
+  "id": 13888,
+  "en": "to clear the prompt and start a new conversation session"
+ },
+ {
+  "id": 13889,
+  "en": "to clear your prompt box (when no streaming is active)"
+ },
+ {
+  "id": 13890,
+  "en": "to close the detail viewer and return to the primary picker checklist."
+ },
+ {
+  "id": 13891,
+  "en": "to close the panel and apply your selection."
+ },
+ {
+  "id": 13892,
+  "en": "to close the panel and return to the main prompt."
+ },
+ {
+  "id": 13893,
+  "en": "to close the picker and return to the active prompt."
+ },
+ {
+  "id": 13894,
+  "en": "to close the review panel and return to the primary prompt."
+ },
+ {
+  "id": 13895,
+  "en": "to complete authentication in your default web browser."
+ },
+ {
+  "id": 13896,
+  "en": "to complete the word and immediately add the import statement to the top of the file."
+ },
+ {
+  "id": 13897,
+  "en": "to configure MCP servers directly using a URL."
+ },
+ {
+  "id": 13898,
+  "en": "to configure the default conversation list view in"
+ },
+ {
+  "id": 13899,
+  "en": "to confirm and execute"
+ },
+ {
+  "id": 13900,
+  "en": "to connect to"
+ },
+ {
+  "id": 13901,
+  "en": "to connect to authorized hosts."
+ },
+ {
+  "id": 13902,
+  "en": "to constrain the answer to a schema. The parsed object appears in"
+ },
+ {
+  "id": 13903,
+  "en": "to continue using Antigravity."
+ },
+ {
+  "id": 13904,
+  "en": "to continue with the agent’s plan. Alternatively, you can click"
+ },
+ {
+  "id": 13905,
+  "en": "to control agent actions."
+ },
+ {
+  "id": 13906,
+  "en": "to copy side-question responses directly to the clipboard, translates tool-choice constraints to native backend function calling, and fixes plugin hook discovery, subagent MCP server inheritance, relative config path resolution, and premature proactive feedback prompts."
+ },
+ {
+  "id": 13907,
+  "en": "to create a new global workflow that you can access\nacross all your workspaces, or click"
+ },
+ {
+  "id": 13908,
+  "en": "to create a workflow\nspecific to your current workspace."
+ },
+ {
+  "id": 13909,
+  "en": "to create global rules, or"
+ },
+ {
+  "id": 13910,
+  "en": "to create project-specific rules."
+ },
+ {
+  "id": 13911,
+  "en": "to create rules\nscoped to the active project."
+ },
+ {
+  "id": 13912,
+  "en": "to create your key first."
+ },
+ {
+  "id": 13913,
+  "en": "to cycle between Image, ASCII, and Raw views."
+ },
+ {
+  "id": 13914,
+  "en": "to cycle modes or type"
+ },
+ {
+  "id": 13915,
+  "en": "to cycle modes. Auto mode is available on Linux and macOS, with Windows support coming later."
+ },
+ {
+  "id": 13916,
+  "en": "to cycle through the following visual rendering modes:"
+ },
+ {
+  "id": 13917,
+  "en": "to debug multithreaded timing issues, deadlocks, and cache\nsynchronization bugs where reproduction requires careful trace analysis and\nisolated verification:"
+ },
+ {
+  "id": 13918,
+  "en": "to define explicit tool execution rules:"
+ },
+ {
+  "id": 13919,
+  "en": "to define session-level usage limits (total tokens, turns, and cost) and"
+ },
+ {
+  "id": 13920,
+  "en": "to deny directly from the list."
+ },
+ {
+  "id": 13921,
+  "en": "to disable servers you don’t need for the current\nproject."
+ },
+ {
+  "id": 13922,
+  "en": "to disable the hook without removing it. Defaults to"
+ },
+ {
+  "id": 13923,
+  "en": "to disable the timeout completely."
+ },
+ {
+  "id": 13924,
+  "en": "to discover, install, enable, disable, or uninstall plugins."
+ },
+ {
+  "id": 13925,
+  "en": "to download and install"
+ },
+ {
+  "id": 13926,
+  "en": "to edit the prompt in a full-screen terminal editor such as"
+ },
+ {
+  "id": 13927,
+  "en": "to emit one JSON object per line (NDJSON) as the run progresses. Use this format to observe tool calls and token usage in real time."
+ },
+ {
+  "id": 13928,
+  "en": "to enable AI Developer tools for Antigravity."
+ },
+ {
+  "id": 13929,
+  "en": "to enable Antigravity across your organization."
+ },
+ {
+  "id": 13930,
+  "en": "to enforce model call and token budgets across newly resumed execution turns without counting previous historical usage."
+ },
+ {
+  "id": 13931,
+  "en": "to exit and return to the main Agent Manager list."
+ },
+ {
+  "id": 13932,
+  "en": "to exit."
+ },
+ {
+  "id": 13933,
+  "en": "to expand its details; start typing again to resume the search."
+ },
+ {
+  "id": 13934,
+  "en": "to expand or collapse the drawer list."
+ },
+ {
+  "id": 13935,
+  "en": "to explore what multi-agent collaboration can do for your own research and engineering challenges."
+ },
+ {
+  "id": 13936,
+  "en": "to fail on warnings and"
+ },
+ {
+  "id": 13937,
+  "en": "to finish searching, then use"
+ },
+ {
+  "id": 13938,
+  "en": "to get a single JSON envelope after the run completes. The CLI emits it on one line; pipe through"
+ },
+ {
+  "id": 13939,
+  "en": "to get help and list all slash commands"
+ },
+ {
+  "id": 13940,
+  "en": "to govern sliding-window conversation history compaction through an explicit token ceiling dial ("
+ },
+ {
+  "id": 13941,
+  "en": "to group related tool calls and thoughts into concise summaries, aligns"
+ },
+ {
+  "id": 13942,
+  "en": "to handle large payloads without truncation."
+ },
+ {
+  "id": 13943,
+  "en": "to hang indefinitely."
+ },
+ {
+  "id": 13944,
+  "en": "to have the agent report progress on\nan interval."
+ },
+ {
+  "id": 13945,
+  "en": "to help transfer many of your existing skills, MCP servers, and more customizations."
+ },
+ {
+  "id": 13946,
+  "en": "to highlight"
+ },
+ {
+  "id": 13947,
+  "en": "to highlight an agent ("
+ },
+ {
+  "id": 13948,
+  "en": "to highlight the conversation you want to rename."
+ },
+ {
+  "id": 13949,
+  "en": "to hold follow-up messages until the current turn ends, or choose"
+ },
+ {
+  "id": 13950,
+  "en": "to immediately approve the pending fast-path action without switching panels or opening overlays."
+ },
+ {
+  "id": 13951,
+  "en": "to immediately halt the session."
+ },
+ {
+  "id": 13952,
+  "en": "to immediately move your cursor to that location."
+ },
+ {
+  "id": 13953,
+  "en": "to implement high-performance algorithms, custom data structures,\ngraph traversals, or mathematical routines with rigorous boundary testing:"
+ },
+ {
+  "id": 13954,
+  "en": "to import a conversation from the"
+ },
+ {
+  "id": 13955,
+  "en": "to insert a clean newline within your active prompt window without submitting."
+ },
+ {
+  "id": 13956,
+  "en": "to inspect completed logs instead"
+ },
+ {
+  "id": 13957,
+  "en": "to install"
+ },
+ {
+  "id": 13958,
+  "en": "to install the Antigravity CLI. For users of Gemini CLI, follow"
+ },
+ {
+  "id": 13959,
+  "en": "to install the headless daemon."
+ },
+ {
+  "id": 13960,
+  "en": "to instantiate and run an autonomous agent:"
+ },
+ {
+  "id": 13961,
+  "en": "to instantly switch to"
+ },
+ {
+  "id": 13962,
+  "en": "to interact with it using the Antigravity desktop UI."
+ },
+ {
+  "id": 13963,
+  "en": "to interrupt active operations or exit, and providing instructions on how to resolve the warning."
+ },
+ {
+  "id": 13964,
+  "en": "to interrupt the agent with them; it can also be set with"
+ },
+ {
+  "id": 13965,
+  "en": "to jump directly to the bottom."
+ },
+ {
+  "id": 13966,
+  "en": "to jump from the main conversation directly to the detailed view of the next subagent waiting for your approval."
+ },
+ {
+  "id": 13967,
+  "en": "to jump to the next/previous diff hunk."
+ },
+ {
+  "id": 13968,
+  "en": "to jump to the top of the file, and"
+ },
+ {
+  "id": 13969,
+  "en": "to kill it, press"
+ },
+ {
+  "id": 13970,
+  "en": "to learn\nmore."
+ },
+ {
+  "id": 13971,
+  "en": "to learn how to sign in with Google Cloud."
+ },
+ {
+  "id": 13972,
+  "en": "to let sandboxed commands run without approval; commands that need to run outside the sandbox still ask first. The other options are"
+ },
+ {
+  "id": 13973,
+  "en": "to list and resume previous conversation logs"
+ },
+ {
+  "id": 13974,
+  "en": "to load and review its diff:"
+ },
+ {
+  "id": 13975,
+  "en": "to load it."
+ },
+ {
+  "id": 13976,
+  "en": "to load the diff for the selected commit."
+ },
+ {
+  "id": 13977,
+  "en": "to maintain a single, continuous conversation process, feeding it prompts one by one on standard input (stdin). Each prompt executes a full turn and emits its own"
+ },
+ {
+  "id": 13978,
+  "en": "to make them accessible across all your workspaces."
+ },
+ {
+  "id": 13979,
+  "en": "to manage your global rules:"
+ },
+ {
+  "id": 13980,
+  "en": "to minimize outputs from numerous tool calls"
+ },
+ {
+  "id": 13981,
+  "en": "to monitor\nany background shell commands, timers, or subagents it starts along the way."
+ },
+ {
+  "id": 13982,
+  "en": "to navigate the commit chain."
+ },
+ {
+  "id": 13983,
+  "en": "to navigate the file list, and"
+ },
+ {
+  "id": 13984,
+  "en": "to navigate to adjacent branches in the graph."
+ },
+ {
+  "id": 13985,
+  "en": "to navigate, and"
+ },
+ {
+  "id": 13986,
+  "en": "to open a full-screen overlay menu listing all available options:"
+ },
+ {
+  "id": 13987,
+  "en": "to open an inline, multi-line text editor buffer attached directly to that line."
+ },
+ {
+  "id": 13988,
+  "en": "to open that file in the built-in file viewer, scrolled to the matching line. Use"
+ },
+ {
+  "id": 13989,
+  "en": "to open the"
+ },
+ {
+  "id": 13990,
+  "en": "to open the CLI settings panel. Set the"
+ },
+ {
+  "id": 13991,
+  "en": "to open the Task Manager. Use the arrow keys\nto select a timer or recurring job, press"
+ },
+ {
+  "id": 13992,
+  "en": "to open the browser authentication flow."
+ },
+ {
+  "id": 13993,
+  "en": "to open the commit dialog and preview auto-generated commit messages."
+ },
+ {
+  "id": 13994,
+  "en": "to open the dedicated credits panel. This panel displays your detailed credit usage statistics."
+ },
+ {
+  "id": 13995,
+  "en": "to open the detail view."
+ },
+ {
+  "id": 13996,
+  "en": "to open the file inside your"
+ },
+ {
+  "id": 13997,
+  "en": "to open the file inside your operating system’s native media viewer."
+ },
+ {
+  "id": 13998,
+  "en": "to open the full-screen"
+ },
+ {
+  "id": 13999,
+  "en": "to open the inline comment editor for that line."
+ },
+ {
+  "id": 14000,
+  "en": "to open the interactive"
+ },
+ {
+  "id": 14001,
+  "en": "to opt out."
+ },
+ {
+  "id": 14002,
+  "en": "to output\nthe list as a JSON array with full component names ("
+ },
+ {
+  "id": 14003,
+  "en": "to output a\nJSON array with installation paths and component names:"
+ },
+ {
+  "id": 14004,
+  "en": "to override these settings for that project. Each setting gains an"
+ },
+ {
+  "id": 14005,
+  "en": "to page backward and forward through older history blocks."
+ },
+ {
+  "id": 14006,
+  "en": "to pick from building blocks that you can use in your own custom agent."
+ },
+ {
+  "id": 14007,
+  "en": "to pretty-print:"
+ },
+ {
+  "id": 14008,
+  "en": "to prevent concurrent process collisions. If a background updater process hangs, crashes without releasing the lock, or has insufficient user filesystem permissions inside the executable directory, subsequent updates are blocked."
+ },
+ {
+  "id": 14009,
+  "en": "to prevent damage to files outside the workspace."
+ },
+ {
+  "id": 14010,
+  "en": "to prevent the agent from stopping and re-enter the execution loop. Any other value allows the stop."
+ },
+ {
+  "id": 14011,
+  "en": "to print mode, which reads newline-delimited JSON prompts from stdin and runs one turn per message in a single conversation, so a driver can keep a session open."
+ },
+ {
+  "id": 14012,
+  "en": "to provide a local filesystem path for\nplugin installation."
+ },
+ {
+  "id": 14013,
+  "en": "to re-copy an active selection,"
+ },
+ {
+  "id": 14014,
+  "en": "to reconnect and automatic recovery polling."
+ },
+ {
+  "id": 14015,
+  "en": "to refactor tightly coupled modules, modernize legacy interfaces,\nor migrate synchronous APIs to asynchronous patterns across multiple files:"
+ },
+ {
+  "id": 14016,
+  "en": "to reject and exit, discarding the comments."
+ },
+ {
+  "id": 14017,
+  "en": "to reject plain text, bare type names such as"
+ },
+ {
+  "id": 14018,
+  "en": "to reject the edit and tell the agent what to do differently."
+ },
+ {
+  "id": 14019,
+  "en": "to reject the edits and keep the existing file unchanged."
+ },
+ {
+  "id": 14020,
+  "en": "to remove finished entries, and press"
+ },
+ {
+  "id": 14021,
+  "en": "to render results progressively as they stream in, showing a live count while loading and letting you cancel an in-flight search with"
+ },
+ {
+  "id": 14022,
+  "en": "to repeat the last change."
+ },
+ {
+  "id": 14023,
+  "en": "to report"
+ },
+ {
+  "id": 14024,
+  "en": "to resolve conflicts with the global exit keybinding ("
+ },
+ {
+  "id": 14025,
+  "en": "to restore your original, stable conversation branch."
+ },
+ {
+  "id": 14026,
+  "en": "to restrict fallback billing. To learn more, refer to the"
+ },
+ {
+  "id": 14027,
+  "en": "to return to NORMAL."
+ },
+ {
+  "id": 14028,
+  "en": "to return to the"
+ },
+ {
+  "id": 14029,
+  "en": "to return to the file list. Press"
+ },
+ {
+  "id": 14030,
+  "en": "to return to the list."
+ },
+ {
+  "id": 14031,
+  "en": "to return to your primary thread."
+ },
+ {
+  "id": 14032,
+  "en": "to review changes and steer the agent."
+ },
+ {
+  "id": 14033,
+  "en": "to rewind the conversation history"
+ },
+ {
+  "id": 14034,
+  "en": "to route requests through the Gemini Enterprise API ("
+ },
+ {
+  "id": 14035,
+  "en": "to save (or"
+ },
+ {
+  "id": 14036,
+  "en": "to save and close the editor."
+ },
+ {
+  "id": 14037,
+  "en": "to save and submit the comment. The line is updated with a visual comment indicator ("
+ },
+ {
+  "id": 14038,
+  "en": "to save it."
+ },
+ {
+  "id": 14039,
+  "en": "to save your modifications and close the editor."
+ },
+ {
+  "id": 14040,
+  "en": "to save, or"
+ },
+ {
+  "id": 14041,
+  "en": "to save. Modifying this option synchronizes your runtime"
+ },
+ {
+  "id": 14042,
+  "en": "to save. The new rule replaces the old one."
+ },
+ {
+  "id": 14043,
+  "en": "to scope to the active login session."
+ },
+ {
+  "id": 14044,
+  "en": "to scroll through the filtered list."
+ },
+ {
+  "id": 14045,
+  "en": "to see every tool call, command, and thought in full again."
+ },
+ {
+  "id": 14046,
+  "en": "to see how Antigravity categorizes changes."
+ },
+ {
+  "id": 14047,
+  "en": "to select"
+ },
+ {
+  "id": 14048,
+  "en": "to select and load previous threads."
+ },
+ {
+  "id": 14049,
+  "en": "to select one or more local Git repositories or working directories."
+ },
+ {
+  "id": 14050,
+  "en": "to select your default ("
+ },
+ {
+  "id": 14051,
+  "en": "to select, and"
+ },
+ {
+  "id": 14052,
+  "en": "to select, move with any motion, then apply a command. Press"
+ },
+ {
+  "id": 14053,
+  "en": "to self-assign a license by entering your Google Cloud Project ID and selecting a location ("
+ },
+ {
+  "id": 14054,
+  "en": "to self-assign a license by entering your project ID and selecting a location ("
+ },
+ {
+  "id": 14055,
+  "en": "to set model when launching CLI. Also a new"
+ },
+ {
+  "id": 14056,
+  "en": "to show a"
+ },
+ {
+  "id": 14057,
+  "en": "to show a relative timestamp for each step and to focus the most recent step when the panel opens."
+ },
+ {
+  "id": 14058,
+  "en": "to show only the status without details such as the pending command or question."
+ },
+ {
+  "id": 14059,
+  "en": "to show quota reset times in your local time zone when printing to a terminal; piped and"
+ },
+ {
+  "id": 14060,
+  "en": "to sign out):"
+ },
+ {
+  "id": 14061,
+  "en": "to spin up a duplicate parallel session."
+ },
+ {
+  "id": 14062,
+  "en": "to spin up a separate workspace and branch the conversation from an earlier point"
+ },
+ {
+  "id": 14063,
+  "en": "to start a console session that prompts for user approval whenever any write\ntool (file creation, editing, or shell execution) is requested:"
+ },
+ {
+  "id": 14064,
+  "en": "to start authentication."
+ },
+ {
+  "id": 14065,
+  "en": "to start in Insert mode with a bare"
+ },
+ {
+  "id": 14066,
+  "en": "to start in Normal mode, or set it"
+ },
+ {
+  "id": 14067,
+  "en": "to stop auto-approving the agent's implementation plan in"
+ },
+ {
+  "id": 14068,
+  "en": "to stop recording."
+ },
+ {
+  "id": 14069,
+  "en": "to support constructing static subagents with declarative instructions and tools directly."
+ },
+ {
+  "id": 14070,
+  "en": "to support custom authentication headers and token overrides when routing inference requests through API gateways or proxy servers."
+ },
+ {
+  "id": 14071,
+  "en": "to support long decodes exceeding 64k tokens."
+ },
+ {
+  "id": 14072,
+  "en": "to support multi-model routing, fallback strategies, and automated selection helpers."
+ },
+ {
+  "id": 14073,
+  "en": "to support reverse subtraction against numeric zero values."
+ },
+ {
+  "id": 14074,
+  "en": "to swap back to your stable main branch."
+ },
+ {
+  "id": 14075,
+  "en": "to switch between the"
+ },
+ {
+  "id": 14076,
+  "en": "to switch custom agents and monitor background subagents."
+ },
+ {
+  "id": 14077,
+  "en": "to switch from the"
+ },
+ {
+  "id": 14078,
+  "en": "to switch into the\nsubagent’s conversation and watch it work."
+ },
+ {
+  "id": 14079,
+  "en": "to switch to"
+ },
+ {
+  "id": 14080,
+  "en": "to switch to a paid"
+ },
+ {
+  "id": 14081,
+  "en": "to switch to the previous view in every"
+ },
+ {
+  "id": 14082,
+  "en": "to target the canonical"
+ },
+ {
+  "id": 14083,
+  "en": "to terminate the active subagent and all its child threads."
+ },
+ {
+  "id": 14084,
+  "en": "to the artifact viewer."
+ },
+ {
+  "id": 14085,
+  "en": "to the connection layer, implementing the Python-side"
+ },
+ {
+  "id": 14086,
+  "en": "to the core list of dangerous paths, preventing unauthorized or destructive repository modifications."
+ },
+ {
+  "id": 14087,
+  "en": "to the parent directory"
+ },
+ {
+  "id": 14088,
+  "en": "to the specialized triggers package."
+ },
+ {
+  "id": 14089,
+  "en": "to toggle enabling or disabling a plugin."
+ },
+ {
+  "id": 14090,
+  "en": "to toggle the line number gutter on and off for a cleaner presentation of the raw code."
+ },
+ {
+  "id": 14091,
+  "en": "to toggle the selected plugin and"
+ },
+ {
+  "id": 14092,
+  "en": "to trace execution paths across unfamiliar or large codebases to\nisolate the exact origin of an unexpected failure:"
+ },
+ {
+  "id": 14093,
+  "en": "to transition the agent into execution mode. The\nagent follows the approved plan step-by-step, validating each milestone with\ntests."
+ },
+ {
+  "id": 14094,
+  "en": "to turn it off,"
+ },
+ {
+  "id": 14095,
+  "en": "to type, and"
+ },
+ {
+  "id": 14096,
+  "en": "to use Google Application Default Credentials (ADC):"
+ },
+ {
+  "id": 14097,
+  "en": "to use the default authentication"
+ },
+ {
+  "id": 14098,
+  "en": "to v2.0.1 for cleaner headings and block padding."
+ },
+ {
+  "id": 14099,
+  "en": "to validate and save the rule."
+ },
+ {
+  "id": 14100,
+  "en": "to view changes, turns, and commits."
+ },
+ {
+  "id": 14101,
+  "en": "to view details."
+ },
+ {
+  "id": 14102,
+  "en": "to view stdout logs."
+ },
+ {
+  "id": 14103,
+  "en": "to view this machine’s instance name, then select it from the"
+ },
+ {
+  "id": 14104,
+  "en": "to you as well!"
+ },
+ {
+  "id": 14105,
+  "en": "to zoom in and scale up the image, and"
+ },
+ {
+  "id": 14106,
+  "en": "to zoom out."
+ },
+ {
+  "id": 14107,
+  "en": "together with"
+ },
+ {
+  "id": 14108,
+  "en": "toggle shortcuts, introduced the"
+ },
+ {
+  "id": 14109,
+  "en": "toggle that opens the prompt in Insert mode where a bare"
+ },
+ {
+  "id": 14110,
+  "en": "toggling, adds Gemini 3.8 Flash to the model catalog for"
+ },
+ {
+  "id": 14111,
+  "en": "tool"
+ },
+ {
+  "id": 14112,
+  "en": "tool by default across standard tool groups, and pairs background task management with command execution."
+ },
+ {
+  "id": 14113,
+  "en": "tool by default across standard tool groups, permitting agents and subagents to set timers and cron-based background jobs alongside task management."
+ },
+ {
+  "id": 14114,
+  "en": "tool by dropping the redundant"
+ },
+ {
+  "id": 14115,
+  "en": "tool directly within the SDK, enabling agents to leverage Google Search for grounded real-time information retrieval, complete with new developer examples ("
+ },
+ {
+  "id": 14116,
+  "en": "tool end-to-end for fetching structured web content natively with the"
+ },
+ {
+  "id": 14117,
+  "en": "tool leaking a connection on every call, which could eventually exhaust the machine's available ports."
+ },
+ {
+  "id": 14118,
+  "en": "tool permission mode. Auto-approves terminal commands that run inside the secure sandbox, requesting manual approval only when a command attempts to bypass the sandbox."
+ },
+ {
+  "id": 14119,
+  "en": "tool permissions"
+ },
+ {
+  "id": 14120,
+  "en": "tool responses to prevent unintended polling loops."
+ },
+ {
+  "id": 14121,
+  "en": "tool supports two mutually exclusive modes. The agent picks the\nmode from your instruction, but you can name the parameters directly if you\nwant precise control."
+ },
+ {
+  "id": 14122,
+  "en": "tool to accept"
+ },
+ {
+  "id": 14123,
+  "en": "tool to fetch web page Markdown for research, it checks your"
+ },
+ {
+  "id": 14124,
+  "en": "tool to spawn a new concurrent session with a dedicated role and initial prompt:"
+ },
+ {
+  "id": 14125,
+  "en": "tool whenever"
+ },
+ {
+  "id": 14126,
+  "en": "tool window button in the right margin, or press"
+ },
+ {
+  "id": 14127,
+  "en": "tool."
+ },
+ {
+  "id": 14128,
+  "en": "tools from the default baseline while keeping them available to custom agents that explicitly list them in"
+ },
+ {
+  "id": 14129,
+  "en": "tracking to fail; compaction events now emit properly over WebSockets."
+ },
+ {
+  "id": 14130,
+  "en": "tracks the entire session, and"
+ },
+ {
+  "id": 14131,
+  "en": "transport."
+ },
+ {
+  "id": 14132,
+  "en": "triggers path suggestions"
+ },
+ {
+  "id": 14133,
+  "en": "turned on in"
+ },
+ {
+  "id": 14134,
+  "en": "typing and zero-value identity behavior to align with"
+ },
+ {
+  "id": 14135,
+  "en": "under"
+ },
+ {
+  "id": 14136,
+  "en": "under Python 3.14 deferred annotations evaluation."
+ },
+ {
+  "id": 14137,
+  "en": "until you restarted it when the service was briefly unavailable or rate-limited at launch; the check now retries temporary errors and no longer locks the session."
+ },
+ {
+  "id": 14138,
+  "en": "upfront (progressive\ndisclosure). The agent reads the full rule on demand when your task matches\nthe description."
+ },
+ {
+  "id": 14139,
+  "en": "upon creation, which follows your global preset."
+ },
+ {
+  "id": 14140,
+  "en": "upon uninstall."
+ },
+ {
+  "id": 14141,
+  "en": "use cases"
+ },
+ {
+  "id": 14142,
+  "en": "use the standard Antigravity artifact format. You can\ninteract with the plan in several ways:"
+ },
+ {
+  "id": 14143,
+  "en": "used to train Google foundation models."
+ },
+ {
+  "id": 14144,
+  "en": "user setting in"
+ },
+ {
+  "id": 14145,
+  "en": "user setting, which you can set to one of the following options:"
+ },
+ {
+  "id": 14146,
+  "en": "users, updates Markdown-defined custom agents to inherit ambient skills, rules, and subagents by default, and delivers fixes for long MCP OAuth authorization codes, Windows skill path separators,"
+ },
+ {
+  "id": 14147,
+  "en": "uses"
+ },
+ {
+  "id": 14148,
+  "en": "using"
+ },
+ {
+  "id": 14149,
+  "en": "using simple configuration flags:"
+ },
+ {
+  "id": 14150,
+  "en": "using the"
+ },
+ {
+  "id": 14151,
+  "en": "vLLM"
+ },
+ {
+  "id": 14152,
+  "en": "validation error messages, limiting fields to project and location."
+ },
+ {
+  "id": 14153,
+  "en": "validation errors when prior turns were generated by non-Gemini models."
+ },
+ {
+  "id": 14154,
+  "en": "validation, and fixes unicode cursor drift, special file hangs, and corrupted transcript step recovery."
+ },
+ {
+  "id": 14155,
+  "en": "value (such as\ncamelCase"
+ },
+ {
+  "id": 14156,
+  "en": "values include"
+ },
+ {
+  "id": 14157,
+  "en": "variable)."
+ },
+ {
+  "id": 14158,
+  "en": "variant mappings, and deprecated model replacements in"
+ },
+ {
+  "id": 14159,
+  "en": "variant."
+ },
+ {
+  "id": 14160,
+  "en": "variety of agent models"
+ },
+ {
+  "id": 14161,
+  "en": "verbosity mode to"
+ },
+ {
+  "id": 14162,
+  "en": "verbosity taking many seconds and lagging while history replayed: earlier tool groups now appear already finished instead of each re-animating, and keys pressed during the replay no longer refresh a half-loaded transcript."
+ },
+ {
+  "id": 14163,
+  "en": "verify your age"
+ },
+ {
+  "id": 14164,
+  "en": "verifying results before\nfinal handoff."
+ },
+ {
+  "id": 14165,
+  "en": "versioned CLI release notes"
+ },
+ {
+  "id": 14166,
+  "en": "via Google Cloud"
+ },
+ {
+  "id": 14167,
+  "en": "view (which displays all plugins available\nto you) and the"
+ },
+ {
+  "id": 14168,
+  "en": "view and in the artifact viewer: dragging past the top or bottom now auto-scrolls, the selection stays on its text while the agent streams or you scroll with the wheel, and copying includes lines that scrolled off screen, without line numbers or comment previews from the artifact viewer."
+ },
+ {
+  "id": 14169,
+  "en": "view header displaying"
+ },
+ {
+  "id": 14170,
+  "en": "viewer defects in Jujutsu (jj) workspaces by correctly prioritizing"
+ },
+ {
+  "id": 14171,
+  "en": "viewer so paging through a diff no longer jitters or pushes the status line off the screen when lines wrap or comments expand."
+ },
+ {
+  "id": 14172,
+  "en": "visualizing-with-antigravity-square.png"
+ },
+ {
+  "id": 14173,
+  "en": "voice dictation"
+ },
+ {
+  "id": 14174,
+  "en": "vs"
+ },
+ {
+  "id": 14175,
+  "en": "want to build."
+ },
+ {
+  "id": 14176,
+  "en": "warning before falling back to the default agent."
+ },
+ {
+  "id": 14177,
+  "en": "warning."
+ },
+ {
+  "id": 14178,
+  "en": "warnings (including"
+ },
+ {
+  "id": 14179,
+  "en": "warnings and set-status race conditions by removing"
+ },
+ {
+  "id": 14180,
+  "en": "warnings."
+ },
+ {
+  "id": 14181,
+  "en": "was never applied and an unrecognized value produced no warning at all."
+ },
+ {
+  "id": 14182,
+  "en": "was not correctly returned when structured output ("
+ },
+ {
+  "id": 14183,
+  "en": "was run from a non-Administrator prompt. Re-run"
+ },
+ {
+  "id": 14184,
+  "en": "what"
+ },
+ {
+  "id": 14185,
+  "en": "wheel platform tags for x86_64 and aarch64 architectures, enabling direct installation using pip on Alpine Linux containers."
+ },
+ {
+  "id": 14186,
+  "en": "when"
+ },
+ {
+  "id": 14187,
+  "en": "when a model emits them as bare JSON numbers rather than strings, accepting integral values and rejecting non-integral ones with a clear error instead of failing the call."
+ },
+ {
+  "id": 14188,
+  "en": "when a tool call fails schema validation, allowing the agent loop to return the validation error and self-correct."
+ },
+ {
+  "id": 14189,
+  "en": "when an unquoted"
+ },
+ {
+  "id": 14190,
+  "en": "when connecting using gateways reporting unlisted backend service tiers (such as Vertex AI"
+ },
+ {
+  "id": 14191,
+  "en": "when conversation search is slow; after 2 seconds the list now falls back to your local conversations."
+ },
+ {
+  "id": 14192,
+  "en": "when creating new subagents."
+ },
+ {
+  "id": 14193,
+  "en": "when decorating synchronous functions with"
+ },
+ {
+  "id": 14194,
+  "en": "when encountering an unrecognized setting value or syntax error on startup."
+ },
+ {
+  "id": 14195,
+  "en": "when finished."
+ },
+ {
+  "id": 14196,
+  "en": "when importing"
+ },
+ {
+  "id": 14197,
+  "en": "when it finishes:"
+ },
+ {
+  "id": 14198,
+  "en": "when killing subagents or deleting conversations."
+ },
+ {
+  "id": 14199,
+  "en": "when launching the CLI."
+ },
+ {
+  "id": 14200,
+  "en": "when notified to review generated artifacts:"
+ },
+ {
+  "id": 14201,
+  "en": "when prompted instead of"
+ },
+ {
+  "id": 14202,
+  "en": "when prompted."
+ },
+ {
+  "id": 14203,
+  "en": "when registering tools with"
+ },
+ {
+  "id": 14204,
+  "en": "when running using"
+ },
+ {
+  "id": 14205,
+  "en": "when signed in with Application Default Credentials and using a model that has a thinking level."
+ },
+ {
+  "id": 14206,
+  "en": "when starting an agent so that all of your agents work in the same active folders."
+ },
+ {
+  "id": 14207,
+  "en": "when starting an agent so that separate, isolated Git worktrees are provisioned for each agent session, avoiding conflicts between agents."
+ },
+ {
+  "id": 14208,
+  "en": "when the outer terminal supports Kitty graphics; the CLI now falls back to ASCII diagrams unless images actually reach the terminal, and"
+ },
+ {
+  "id": 14209,
+  "en": "when the session is already using that model, instead of reporting a switch that did not happen."
+ },
+ {
+  "id": 14210,
+  "en": "when the summarization model emits leading thought parts."
+ },
+ {
+  "id": 14211,
+  "en": "when they shared the same server name by automatically namespacing plugin MCP servers as"
+ },
+ {
+  "id": 14212,
+  "en": "when you do not need frontmatter."
+ },
+ {
+  "id": 14213,
+  "en": "when you toggled a server on or off; it now preserves any field it does not recognize, so configuration written by a newer client survives an edit."
+ },
+ {
+  "id": 14214,
+  "en": "when you want each new prompt to begin in INSERT mode with a bare"
+ },
+ {
+  "id": 14215,
+  "en": "where"
+ },
+ {
+  "id": 14216,
+  "en": "where background spinner animation frames ("
+ },
+ {
+  "id": 14217,
+  "en": "where previously no completions were suggested."
+ },
+ {
+  "id": 14218,
+  "en": "where tool calls with empty string IDs ("
+ },
+ {
+  "id": 14219,
+  "en": "while a step runs and"
+ },
+ {
+  "id": 14220,
+  "en": "while a turn is already running switching the active model immediately in the middle of the in-flight turn; the one-shot model switch now waits until the queued prompt begins executing so the running turn and any earlier queued prompts finish on the session's original model."
+ },
+ {
+  "id": 14221,
+  "en": "while it was still the default; set"
+ },
+ {
+  "id": 14222,
+  "en": "while preserving running background daemons."
+ },
+ {
+  "id": 14223,
+  "en": "while retaining automatic coercion and dictionary lookup compatibility."
+ },
+ {
+  "id": 14224,
+  "en": "while the shipped Python proto lacked the corresponding field, ensuring robust protobuf parsing across image generation steps."
+ },
+ {
+  "id": 14225,
+  "en": "while the suggestions dropdown is open interrupting the agent's turn; it now closes the dropdown, and a second"
+ },
+ {
+  "id": 14226,
+  "en": "while using a model with a fixed\nreasoning budget, the CLI reports that effort isn’t adjustable for the current\nmodel."
+ },
+ {
+  "id": 14227,
+  "en": "with"
+ },
+ {
+  "id": 14228,
+  "en": "with Gemini 3.5 Flash, otherwise you incur a particularly hefty bill. Even with Gemini 3.5 Flash on the AI Ultra plan, we recommend you purchase additional AI credits as you exhaust your entire weekly quota within a couple of tasks (or likely even mid-way through your first one, depending on the complexity). If the agent team stops in the middle due to lack of quota or credits, you can simply purchase more credits and then tell the team to “Continue” and it picks up where it left off."
+ },
+ {
+  "id": 14229,
+  "en": "with a backtick to select inline code."
+ },
+ {
+  "id": 14230,
+  "en": "with a new value renames the machine."
+ },
+ {
+  "id": 14231,
+  "en": "with a specific task prompt or without arguments to start an\nopen-ended discovery session."
+ },
+ {
+  "id": 14232,
+  "en": "with access restricted to your workspace and temp directories and"
+ },
+ {
+  "id": 14233,
+  "en": "with an ID from a previous run’s"
+ },
+ {
+  "id": 14234,
+  "en": "with any questions or suggestions."
+ },
+ {
+  "id": 14235,
+  "en": "with clear task breakdowns and\nverification checkpoints."
+ },
+ {
+  "id": 14236,
+  "en": "with compliant metadata."
+ },
+ {
+  "id": 14237,
+  "en": "with consumption-based pricing"
+ },
+ {
+  "id": 14238,
+  "en": "with custom agents, and finished task status tracking."
+ },
+ {
+  "id": 14239,
+  "en": "with eligible"
+ },
+ {
+  "id": 14240,
+  "en": "with extended exponential backoff to prevent brief hiccups from aborting sessions."
+ },
+ {
+  "id": 14241,
+  "en": "with first-class support in Antigravity 2.0 and the Antigravity CLI, with the Antigravity IDE following shortly."
+ },
+ {
+  "id": 14242,
+  "en": "with natural-language\ninstructions to enable, disable, install, or scaffold custom plugins."
+ },
+ {
+  "id": 14243,
+  "en": "with no argument doing nothing when run before the session had finished starting up, so it now opens the model picker."
+ },
+ {
+  "id": 14244,
+  "en": "with no arguments to toggle the status line on and off:"
+ },
+ {
+  "id": 14245,
+  "en": "with no arguments:"
+ },
+ {
+  "id": 14246,
+  "en": "with no link; the verification or appeal link now always appears, and the CLI no longer suggests logging out and back in when that would not help."
+ },
+ {
+  "id": 14247,
+  "en": "with no wrapping:"
+ },
+ {
+  "id": 14248,
+  "en": "with or without a focus."
+ },
+ {
+  "id": 14249,
+  "en": "with stale caches, automatically namespaces plugin MCP servers to avoid collision, resolves step-cache goroutine leaks, and fixes critical issues with Gemini API thinking block retention, oversized binary file loading, artifact reviews, and database cleanup."
+ },
+ {
+  "id": 14250,
+  "en": "with the file path to your extracted project folder or the original"
+ },
+ {
+  "id": 14251,
+  "en": "with the following subcommands:"
+ },
+ {
+  "id": 14252,
+  "en": "with the reason, and the error clears once the subagent makes further progress."
+ },
+ {
+  "id": 14253,
+  "en": "with the rest of the Antigravity ecosystem."
+ },
+ {
+  "id": 14254,
+  "en": "with the view it switches to (diagram, LaTeX, ASCII, or raw), and fixing hints that contain arrow symbols wrapping onto a new line too early."
+ },
+ {
+  "id": 14255,
+  "en": "with their individual token counts, followed by\nauto-detected"
+ },
+ {
+  "id": 14256,
+  "en": "with this input mode."
+ },
+ {
+  "id": 14257,
+  "en": "with your goal:"
+ },
+ {
+  "id": 14258,
+  "en": "with your objective:"
+ },
+ {
+  "id": 14259,
+  "en": "within\nyour project or subdirectories."
+ },
+ {
+  "id": 14260,
+  "en": "within an SSH terminal returns a failure notification:"
+ },
+ {
+  "id": 14261,
+  "en": "within the active virtual environment."
+ },
+ {
+  "id": 14262,
+  "en": "within the image creation tool configuration."
+ },
+ {
+  "id": 14263,
+  "en": "within your prompt box to trigger the"
+ },
+ {
+  "id": 14264,
+  "en": "without"
+ },
+ {
+  "id": 14265,
+  "en": "without a made-up exit code."
+ },
+ {
+  "id": 14266,
+  "en": "without arguments to open the interactive"
+ },
+ {
+  "id": 14267,
+  "en": "without arguments:"
+ },
+ {
+  "id": 14268,
+  "en": "without ever having to switch away from the main conversation."
+ },
+ {
+  "id": 14269,
+  "en": "without hand-editing it, covering both stdio and HTTP servers through"
+ },
+ {
+  "id": 14270,
+  "en": "without interrupting the active conversation."
+ },
+ {
+  "id": 14271,
+  "en": "without interrupting the main conversation."
+ },
+ {
+  "id": 14272,
+  "en": "without overwrite): renders new content as an addition-only diff preview."
+ },
+ {
+  "id": 14273,
+  "en": "without starting an interactive session\nor consuming model quota."
+ },
+ {
+  "id": 14274,
+  "en": "work from a normal prompt."
+ },
+ {
+  "id": 14275,
+  "en": "work inside the sandbox out of the box."
+ },
+ {
+  "id": 14276,
+  "en": "work;"
+ },
+ {
+  "id": 14277,
+  "en": "worker tools, and runtime nil pointer crashes."
+ },
+ {
+  "id": 14278,
+  "en": "workflow helps bridge the gap between initial idea and code execution:"
+ },
+ {
+  "id": 14279,
+  "en": "workflows:"
+ },
+ {
+  "id": 14280,
+  "en": "works"
+ },
+ {
+  "id": 14281,
+  "en": "workspace directories. The CLI now stores workspace-to-project mappings in a centralized"
+ },
+ {
+  "id": 14282,
+  "en": "workspace in a multi-repository workspace silently working in your real checkout; each repository now gets its own isolated copy."
+ },
+ {
+  "id": 14283,
+  "en": "workspace instructions"
+ },
+ {
+  "id": 14284,
+  "en": "workspace resolution, inline terminal screen flashes, Remote Control auth display, and sandbox status indicators."
+ },
+ {
+  "id": 14285,
+  "en": "workspaces, and added support for switching workspaces directly from the chat view."
+ },
+ {
+  "id": 14286,
+  "en": "workspaces."
+ },
+ {
+  "id": 14287,
+  "en": "writes to the same locations that Antigravity discovers\ncustomizations from. The agent chooses the scope, workspace or global, based\non whether the lesson is specific to this project or applies everywhere, and\nconfirms the location in the proposal."
+ },
+ {
+  "id": 14288,
+  "en": "xv6"
+ },
+ {
+  "id": 14289,
+  "en": "xv6 kernel booting"
+ },
+ {
+  "id": 14290,
+  "en": "you"
+ },
+ {
+  "id": 14291,
+  "en": "your custom agent."
+ },
+ {
+  "id": 14292,
+  "en": "– a high-performance open-source concurrent hash table. Compared to ParlayHash, Swiss Parlay achieved the following results:"
+ },
+ {
+  "id": 14293,
+  "en": "— a single async"
+ },
+ {
+  "id": 14294,
+  "en": "— at a lower cost per token than 3.5 Flash."
+ },
+ {
+  "id": 14295,
+  "en": "— configured in code here instead of the UI."
+ },
+ {
+  "id": 14296,
+  "en": "— including sparse convex optimization (JMLR), subspace approximation (FOCS), provable LLM quantization, vector embeddings, Prefix-Matrix Factorizations, and Knuth’s Cycles Conjecture (verified in Lean) — alongside 71% on TCSBench (the highest score in our internal testing)."
+ },
+ {
+  "id": 14297,
+  "en": "— matching every command and silently auto-approving anything the agent ran; such an entry now matches nothing."
+ },
+ {
+  "id": 14298,
+  "en": "— the first time a Flash-tier model has produced such PhD-level mathematical research with the right orchestration framework. Some of these results used higher parallelism than the default. The version available on Antigravity balances cost and capability, while still supporting the same workflow."
+ },
+ {
+  "id": 14299,
+  "en": "— up from the 67.7% reported in the TCSBench paper with Gemini 3.6 Flash and 3.1 Pro, and the highest score in our internal testing. The ability to combine Flash and Pro models within the Long Proof pattern is coming in upcoming updates."
+ },
+ {
+  "id": 14300,
+  "en": "— using"
+ },
+ {
+  "id": 14301,
+  "en": "— we have addressed several open problems in theoretical computer science, including questions from top venues such as"
+ },
+ {
+  "id": 14302,
+  "en": "— without starting an agent turn, spending quota or leaving a conversation behind, with"
+ },
+ {
+  "id": 14303,
+  "en": "— without starting an agent turn, spending quota, or leaving a conversation behind."
+ },
+ {
+  "id": 14304,
+  "en": "—a blueprint defining which agents participate, what roles they serve, and the criteria required for work to move forward."
+ },
+ {
+  "id": 14305,
+  "en": "—and each level appears as a separate entry in the model picker (for example,"
+ },
+ {
+  "id": 14306,
+  "en": "—controlling how the agent runs shell commands, accesses files, and\nuses the"
+ },
+ {
+  "id": 14307,
+  "en": "—including IntelliJ IDEA, PyCharm, WebStorm, GoLand, CLion, Rider, and more—starting with version"
+ },
+ {
+  "id": 14308,
+  "en": "’s"
+ },
+ {
+  "id": 14309,
+  "en": "“A dashboard refactoring project had been sitting in our backlog until a backend data source deprecation forced us to prioritize it. We used Antigravity to update both the backend data pipelines and the frontend components together, completing the migration in a few hours while keeping existing dashboards and user workflows intact.”"
+ },
+ {
+  "id": 14310,
+  "en": "“After a service migration, we still had a legacy codebase that could not be turned down because of remaining build and library references. Antigravity traced the remaining callers, helped us decouple the shared dependencies, and prepared the pull requests to remove roughly 40,000 lines of deprecated code.”"
+ },
+ {
+  "id": 14311,
+  "en": "“Antigravity helped me build an internal metrics review web app by scaffolding both the data interface and the presentation layer from our existing schema. What normally takes a couple of days of frontend boilerplate was ready for team feedback the same afternoon.”"
+ },
+ {
+  "id": 14312,
+  "en": "“As a PM, I used Antigravity to tackle a long-standing backlog item to update our public developer documentation. The agent helped me rewrite the outdated sections, fix 12 doc linter errors, and prepare a clean pull request for the engineering team to review.”"
+ },
+ {
+  "id": 14313,
+  "en": "“Before filing engineering requests for a new recommendation ranking model, I used Antigravity over two days to analyze historical benchmark datasets and prototype a candidate scoring rule. Running behavioral replay simulations showed a clear precision improvement, giving us solid data to scope the engineering work.”"
+ },
+ {
+  "id": 14314,
+  "en": "“Before finalizing a new service architecture doc, I asked Antigravity to review the proposal against our existing codebase and failure modes. Instead of generic style feedback, it pointed out concrete edge cases around state recovery and quota handling that we addressed before implementation.”"
+ },
+ {
+  "id": 14315,
+  "en": "“Before starting a redesign of our cluster scheduler filtering logic, we used Antigravity to trace the git history and call graph of the existing filters. Together we verified that one of the legacy filters was unreachable code, surfaced a separate TTL configuration edge case, and drafted two pull requests for team review.”"
+ },
+ {
+  "id": 14316,
+  "en": "“By using Antigravity to join warehouse usage logs, regional capacity tables, and CRM records across active deployments, our customer engineering team quickly spotted accounts hitting capacity bottlenecks and identified expansion opportunities without manually stitching exports together.”"
+ },
+ {
+  "id": 14317,
+  "en": "“Drafting complex engineering design docs requires accurate context from across the repository. Because Antigravity reads our actual service definitions and protobuf schemas before helping us draft a specification, the resulting design docs accurately reflect our existing interfaces and make team reviews faster.”"
+ },
+ {
+  "id": 14318,
+  "en": "“Drafting incident postmortems used to take several hours of piecing together chat logs, monitoring graphs, and rollback PRs. We now use Antigravity to gather those sources into a structured first draft with an accurate timeline and impact summary in about 15 minutes.”"
+ },
+ {
+  "id": 14319,
+  "en": "“During a cloud migration assessment covering 70,000 resources, we used Antigravity to write analysis scripts over raw inventory exports and SQL Server performance logs. It took about an hour to process the datasets and identify that the core database cluster was over-provisioned by roughly 75%, saving three days of manual spreadsheet work.”"
+ },
+ {
+  "id": 14320,
+  "en": "“During a recent security initiative, we used Antigravity to design and prototype an automated patching service. We iterated on the state machine design in an artifact first, then used subagents to implement the backend workers and UI views, reaching a working full-stack MVP in two weeks.”"
+ },
+ {
+  "id": 14321,
+  "en": "“During a review of a distributed batch pipeline change, we had Antigravity cross-reference the pull request against our production configuration files. It caught two job definitions sharing the same queue identifier, which would have caused duplicate task enqueuing in production.”"
+ },
+ {
+  "id": 14322,
+  "en": "“During a security initiative, we used Antigravity to prototype a service that suggests patches for reported vulnerabilities. After agreeing on the state machine design in an implementation plan artifact, we used subagents to build out the worker modules and shipped a working MVP in two weeks.”"
+ },
+ {
+  "id": 14323,
+  "en": "“During an on-call event involving unexpected cross-region database replication latency, we fed the distributed system logs into Antigravity. Within about 15 minutes, it helped our team correlate the log anomalies with a specific replication handler in the codebase, allowing us to roll out a verified mitigation in half an hour.”"
+ },
+ {
+  "id": 14324,
+  "en": "“During hardware bringup for an accelerator block, we hit a failure that crossed the driver and RTL boundary. By having Antigravity inspect both the C++ driver code and the Verilog source together, we isolated subtle driver-to-RTL state mismatches across the C++ driver stack and Verilog modules within a day.”"
+ },
+ {
+  "id": 14325,
+  "en": "“During quarterly planning, we used Antigravity to independently re-derive our net and gross retention metrics from raw billing tables. It wrote the verification queries and cross-checked our reporting numbers in under six hours, compared to the week of manual auditing it usually takes.”"
+ },
+ {
+  "id": 14326,
+  "en": "“Filtering and categorizing large interaction logs for UX research used to take weeks of manual tagging. We used Antigravity to write filtering scripts that analyzed the interaction datasets in an afternoon, helping our researchers isolate key user-journey patterns and group the most common UX friction points.”"
+ },
+ {
+  "id": 14327,
+  "en": "“For a payments gateway migration spanning 49 RPC methods, we pointed Antigravity at our migration guide, code generators, and 18 prior pull requests. It first flagged 10 undocumented edge cases in the guide, and then helped us run a repeatable workflow that produced 47 tested pull requests across three microservices over two days.”"
+ },
+ {
+  "id": 14328,
+  "en": "“For a payments gateway migration spanning 49 RPC methods, we pointed Antigravity at our migration guide, code generators, and 18 prior pull requests. Using a repeatable subagent workflow, we generated and tested 47 pull requests across three microservices over two days, significantly speeding up a repetitive migration.”"
+ },
+ {
+  "id": 14329,
+  "en": "“For our partnership finance reviews, we use Antigravity to pull action items from meeting notes, update our Google Sheets deal trackers, and draft follow-up summaries. Automating that administrative prep saves our team five to six hours each week.”"
+ },
+ {
+  "id": 14330,
+  "en": "“For spatial design prototyping, I used Antigravity to script 3D scene layouts in Blender. By rendering viewport previews and checking for object overlaps after each script run, the agent could adjust coordinates iteratively until the scene layout matched our spec.”"
+ },
+ {
+  "id": 14331,
+  "en": "“Help me visualize the dependencies in my project”"
+ },
+ {
+  "id": 14332,
+  "en": "“I configured a background review workflow in Antigravity that checks incoming pull requests against our directory-scoped team rules. Having it flag obvious logic and convention issues before I start my manual review saves me roughly 45 minutes a day.”"
+ },
+ {
+  "id": 14333,
+  "en": "“I used Antigravity to prototype a self-contained interactive web app using canvas rendering and the Web Audio API. The agent wrote the frontend code and tested the interactive states in headless Chrome, giving me a working demo in about 15 minutes.”"
+ },
+ {
+  "id": 14334,
+  "en": "“I used Antigravity to scaffold a lightweight, zero-dependency web utility from a short specification. It wrote the frontend code and verified the DOM state and UI transitions in headless Chrome, giving us a clean starting implementation in a fraction of the usual setup time.”"
+ },
+ {
+  "id": 14335,
+  "en": "“In a single session, I used Antigravity to analyze workflow metrics across our developer cohorts, summarize the findings for a roadmap review, and build an interactive web dashboard with cohort filters so stakeholders could explore the data directly.”"
+ },
+ {
+  "id": 14336,
+  "en": "“In an afternoon, our commercial operations lead used Antigravity to turn a complex pricing spreadsheet into an internal deal-modeling web tool. Sales reps can now generate localized multi-year quote estimates in moments instead of manually copying formulas across spreadsheets.”"
+ },
+ {
+  "id": 14337,
+  "en": "“Joining a distributed query engine team meant learning a large, unfamiliar C++ codebase. I used Antigravity to walk through query execution paths, trace historical commits behind key design choices, and locate the right test harnesses so I could land my first changes in week one.”"
+ },
+ {
+  "id": 14338,
+  "en": "“Migrating a set of legacy SQL scripts into modular, schema-checked queries had been sitting in our backlog for months. We used Antigravity to inspect the upstream table definitions, update the build targets, and run the SQL unit tests until the migrated modules passed.”"
+ },
+ {
+  "id": 14339,
+  "en": "“Our TPM team used Antigravity to build and maintain an internal operations portal combining our program tracking views and automated status scripts. Being able to build and update these internal tools ourselves saves the team roughly 15 to 20 hours of manual spreadsheet updates each week.”"
+ },
+ {
+  "id": 14340,
+  "en": "“Our billing platform team needed to migrate legacy account-management test suites off a deprecated testing framework, a task that had been deferred for over a year. Working alongside our engineers, Antigravity subagents helped port the tests across reviewed pull requests over a four-hour session and cut median test runtime by more than half.”"
+ },
+ {
+  "id": 14341,
+  "en": "“Our infrastructure capital modeling dashboard was taking several seconds to recalculate across hundreds of infrastructure programs. In an afternoon session with Antigravity, we profiled the frontend data aggregation and restructured how thousands of time-series rows were indexed, making scenario switching feel instantaneous.”"
+ },
+ {
+  "id": 14342,
+  "en": "“Our investment team used Antigravity over a six-hour session to build an internal pipeline that extracts and normalizes financial tables from board decks, PDFs, and spreadsheets. Automating that data cleanup saves us hundreds of hours of manual copy-pasting over the course of a year.”"
+ },
+ {
+  "id": 14343,
+  "en": "“Our monthly evaluation workflow required updating thousands of lines of configuration across 80 metric bundles and often stalled on slow database queries. In a two-hour session with Antigravity, we scripted the config generation and optimized the underlying queries, cutting the monthly job runtime from two days to about 15 minutes.”"
+ },
+ {
+  "id": 14344,
+  "en": "“Our team built an internal developer productivity extension spanning a browser UI, a backend service, and a custom agent workflow. Antigravity helped us wire the components together and add security checks in a couple of hours, which now saves us 30 to 60 minutes a day during on-call triage and code reviews.”"
+ },
+ {
+  "id": 14345,
+  "en": "“Our team had accumulated 43 open tickets for flaky and order-dependent tests. We pointed Antigravity at the CI failure logs and build dependency graphs, and in about two hours it grouped the failures into three underlying issues: gRPC load-balancer teardown races, test runner configuration mismatches, and shared state leaks between tests.”"
+ },
+ {
+  "id": 14346,
+  "en": "“Our team used Antigravity to refactor our user intent models from TensorFlow to JAX. We had the agent translate the model layers alongside numerical parity tests for each block, which helped us catch shape and precision differences early in the migration.”"
+ },
+ {
+  "id": 14347,
+  "en": "“Our verification team used Antigravity to review parameterized RTL and testbench hierarchies across six sub-blocks of an accelerator subsystem. During the review, it helped us surface two subtle arbiter corner cases early in pre-silicon verification and consolidate our test plan from 107 cases down to 85 targeted tests.”"
+ },
+ {
+  "id": 14348,
+  "en": "“Over a couple of sessions, our design and research team used Antigravity to analyze multi-turn interaction logs and prototype a multi-persona evaluation viewer, allowing us to explore context-retrieval patterns early before handing validated requirements to engineering.”"
+ },
+ {
+  "id": 14349,
+  "en": "“Over a couple of working sessions, we used Antigravity to consolidate our legacy reporting dashboards into a single web application. We had the agent cross-check the underlying SQL metric queries against our historical baseline tables to make sure the reporting matched before launch.”"
+ },
+ {
+  "id": 14350,
+  "en": "“Over a week-long close cycle, our analysts partnered with Antigravity to write and run reconciliation scripts across dozens of finance workflows. With our team reviewing the outputs, the scripts cross-checked our control tables directly against the source ledgers and flagged every discrepancy down to the cent.”"
+ },
+ {
+  "id": 14351,
+  "en": "“Over the course of a day, we used Antigravity to build a web-based content formatting tool that connects to our email templates. It replaced fragile manual HTML editing with a simple visual editor that lets the team preview and publish drafts directly.”"
+ },
+ {
+  "id": 14352,
+  "en": "“Ramping up on our custom accelerator architecture usually means piecing together specs scattered across multiple repositories. I used Antigravity to summarize the RTL modules and generate a clear overview of the sub-block communication paths and instruction dataflow.”"
+ },
+ {
+  "id": 14353,
+  "en": "“Removing an unlaunched feature that touched more than 300 source files, string tables, and database schemas had been put off for years. We used Antigravity to map the cross-repo references, draft a phased removal sequence, and generate the cleanup PRs to delete 16,000 lines of unused code.”"
+ },
+ {
+  "id": 14354,
+  "en": "“Standardizing field commissioning checklists across 96 data center equipment types previously required months of manual cross-referencing. We used Antigravity to build a document processing script that parses Sequence of Operations specs, deduplicates inspection steps, and outputs standardized review workbooks.”"
+ },
+ {
+  "id": 14355,
+  "en": "“Through scheduled tasks and CI/CD integration, we run Antigravity jobs to execute combinatorial UI test suites across our analytics platform. Each morning, engineers review the captured browser screenshots, failure summaries, and draft fixes ready for code review.”"
+ },
+ {
+  "id": 14356,
+  "en": "“To evaluate improvements to our test runner workflow, we used Antigravity subagents to prototype a CLI wrapper around our testing tools and benchmark it against baseline runs. It built the CLI prototype and compiled a side-by-side benchmark comparison table for our team review.”"
+ },
+ {
+  "id": 14357,
+  "en": "“To reduce network flakiness in our integration tests, I worked with Antigravity over a couple of days to prototype a record-and-replay mocking layer. While wiring up the prototype, it also helped identify and fix a few serialization bugs in our existing gRPC replay utilities.”"
+ },
+ {
+  "id": 14358,
+  "en": "“To unify UX evaluation rubrics across multiple product surfaces, we used Antigravity to compare the scoring formulas against our benchmark tables. It helped us document the edge cases where the metrics diverged and synthesize the comparison charts into an interactive report for our cross-team review.”"
+ },
+ {
+  "id": 14359,
+  "en": "“Use a very large team of agents”"
+ },
+ {
+  "id": 14360,
+  "en": "“Using Antigravity"
+ },
+ {
+  "id": 14361,
+  "en": "“Using Antigravity to help address code review comments has noticeably shortened our PR turnaround times. Engineers can pass reviewer notes to the agent to apply the requested refactors and update unit tests, saving several hours of back-and-forth each week.”"
+ },
+ {
+  "id": 14362,
+  "en": "“Using custom skills and MCP integrations in Antigravity, our business systems team pulls related context from our issue tracker, docs, and reporting tables into a unified summary. Having those cross-system links gathered in one place cuts down on manual lookup time throughout the week.”"
+ },
+ {
+  "id": 14363,
+  "en": "“We configured Antigravity subagents to assist with initial ticket investigation for our enterprise billing on-call rotation. For recurring production tickets, the workflow queries database state, checks recent release logs, and posts structured diagnostic summaries to the issue tracker for engineer review, saving an hour or two per shift.”"
+ },
+ {
+  "id": 14364,
+  "en": "“We had a growing backlog of end-to-end UI test cases and bug reports for an internal support tool. By having Antigravity step through the live UI in Chrome while checking backend database records, we worked through the queue in an afternoon and logged nine reproducible bugs with screenshots and network traces.”"
+ },
+ {
+  "id": 14365,
+  "en": "“We had several recurring mobile client crashes that had been difficult to reproduce locally. Starting from the production stack traces and crash reports, we used Antigravity to trace the lifecycle issues across historical commits and draft fixes that reduced our client crash rate by 70% over the following month.”"
+ },
+ {
+  "id": 14366,
+  "en": "“We run scheduled background agents in Antigravity to summarize new bug reports, draft responses to straightforward review comments, and run initial checks on open PRs. Offloading that routine coordination gives each engineer a few extra hours of uninterrupted focus time a week.”"
+ },
+ {
+  "id": 14367,
+  "en": "“We set up Antigravity subagents to assist with incoming production tickets for our billing infrastructure. The agents query database state, check recent release logs, look for duplicate issues, and post initial diagnostic notes to our issue tracker for our on-call engineers to review, saving 1 to 2 hours per shift.”"
+ },
+ {
+  "id": 14368,
+  "en": "“We use Antigravity during sprint prep to cross-reference PRDs and design specs against our repositories. Having it draft initial acceptance criteria and list the relevant codebase files cuts our backlog grooming prep from half a day to about 30 minutes.”"
+ },
+ {
+  "id": 14369,
+  "en": "“We use Antigravity to maintain our regional territory capacity planning scripts across our sales teams, cutting down on weekly manual data prep. Recently, it also helped us quickly spot and fix a pagination bug in our scheduling data sync.”"
+ },
+ {
+  "id": 14370,
+  "en": "“We use Antigravity to turn rough technical notes and design docs into working web prototypes and internal dashboards. Because the agent opens its own rendered UI in Chrome and inspects the layout via screenshots, it catches and fixes most spacing and component alignment issues before we review the code.”"
+ },
+ {
+  "id": 14371,
+  "en": "“We used Antigravity over three days to build comprehensive fault-injection validation suites for our NVMe storage firmware, inspecting the firmware source, writing the C++ fault-injection test and log parser code, and running recovery validation against our lab hardware.”"
+ },
+ {
+  "id": 14372,
+  "en": "“We used Antigravity to analyze common patterns in our past Go code reviews and codify them into a workspace review skill. Running that pre-review check on new pull requests catches recurring style and error-handling issues early, saving about 30 minutes of review time a day.”"
+ },
+ {
+  "id": 14373,
+  "en": "“We used Antigravity to analyze production API usage across 400 endpoints to inform our CLI roadmap priorities, and then used it over the next few days to scaffold a multi-surface demo app connecting a mobile view, backend service, and admin console for an upcoming product review.”"
+ },
+ {
+  "id": 14374,
+  "en": "“We used Antigravity to audit a six-month backlog of 134 open bug reports across our microservices. Over a three-hour session, parallel subagents checked git commit history, deployment manifests, and recent logs to identify 97 tickets that had already been fixed or obsoleted, linking the resolving commits so we could close them out.”"
+ },
+ {
+  "id": 14375,
+  "en": "“We used Antigravity to audit historical customer emails and refine our core communication templates. Over two days of testing across hundreds of sample drafts, we streamlined average email copy length and added validation checks to eliminate unfilled template placeholders before send.”"
+ },
+ {
+  "id": 14376,
+  "en": "“We used Antigravity to build a shared prototyping template for our design and research team, and then used it in an afternoon to update our existing web prototypes to match our current accessibility and typography tokens.”"
+ },
+ {
+  "id": 14377,
+  "en": "“We used Antigravity to build an account-scoring pipeline across our commercial accounts. It helped us write the reconciliation logic to clean up parent-child account hierarchies and seat mappings, finishing a data preparation task in a single session that normally takes our RevOps team weeks.”"
+ },
+ {
+  "id": 14378,
+  "en": "“We used Antigravity to build an internal code review pipeline and engineering dashboard that checks roughly 120 pull requests a week. Automating the initial lint, test, and rule checks saves our team over 20 hours of manual review effort each week while keeping our verification standards consistent.”"
+ },
+ {
+  "id": 14379,
+  "en": "“We used Antigravity to consolidate system metrics, architecture notes, and benchmark results from our multi-million-task quality pipeline into a single technical review document, including system flowcharts and data-backed answers to reviewer questions.”"
+ },
+ {
+  "id": 14380,
+  "en": "“We used Antigravity to help build and tune an evaluation data pipeline processing millions of daily event records across dozens of partitions. When our initial implementation started hitting multi-hour query timeouts, we worked with the agent to restructure the job into a high-concurrency batched pipeline, bringing daily runtimes down to a few minutes.”"
+ },
+ {
+  "id": 14381,
+  "en": "“We used Antigravity to help port our lab"
+ },
+ {
+  "id": 14382,
+  "en": "“We used Antigravity to inspect a slow First Pass Yield analytics query covering 980 hardware manufacturing programs. Within an hour, it helped us rewrite the partitioning and join logic to reduce warehouse data scanned per query by 70% while matching six months of historical test totals.”"
+ },
+ {
+  "id": 14383,
+  "en": "“We used Antigravity to migrate a legacy support chatbot onto our newer retrieval-augmented generation framework. By grounding the agent in our internal SDK headers and architecture docs, we were able to port the search client, add topic-filtering rules, and complete the migration in an afternoon instead of the several weeks we had budgeted.”"
+ },
+ {
+  "id": 14384,
+  "en": "“We used Antigravity to port a legacy MATLAB scientific simulation codebase into Python. Having the agent translate the numerical routines and generate comparison tests against the original MATLAB outputs made the migration much more predictable and easier to verify.”"
+ },
+ {
+  "id": 14385,
+  "en": "“We used Antigravity to set up an end-to-end integration test suite for our web services over a few days. It scaffolded the test runner, wrote browser-based tests against our staging environment, and captured screen recordings of failing flows, saving our team about three hours of manual QA testing each week.”"
+ },
+ {
+  "id": 14386,
+  "en": "“We were seeing intermittent cache corruption errors across worker tasks in our distributed SQL and cloud data warehouse pipelines. Antigravity helped our team trace the bug to a race condition in protobuf descriptor pool loading and implement worker-side schema caching over a few hours.”"
+ },
+ {
+  "id": 14387,
+  "en": "“We were seeing nearly 60% timing variance when running multi-worker GPU kernel benchmarks on containerized H100 nodes. In an afternoon session, Antigravity helped us trace the noise to container linker paths and concurrent GPU context contention, and we implemented a two-tier device lock that brought run-to-run variance below 0.2%.”"
+ },
+ {
+  "id": 14388,
+  "en": "“When I joined our cloud infrastructure team, I used Antigravity to trace service dependencies across several repositories and compile an internal component reference guide. Having a single document linked directly to source files made ramping up for on-call shadowing much easier.”"
+ },
+ {
+  "id": 14389,
+  "en": "“When a scheduling discrepancy blocked an upcoming rollout, we used Antigravity to audit the transaction records and trace the upstream data pipeline. In a single session, our team isolated a concurrency issue in the sync job along with underlying SQL aggregation bugs and got the verified fix deployed.”"
+ },
+ {
+  "id": 14390,
+  "en": "“When an SLO alert triggered on our distributed services platform, initial alerts pointed to quota exhaustion. We used Antigravity to inspect the detailed request logs and trace the code path, which showed the actual cause was a permission propagation race condition during grant delegation. Working with the agent, we prepared and shipped a retry fix within two hours to restore full service reliability.”"
+ },
+ {
+  "id": 14391,
+  "en": "“When our quarterly rollups needed reconciliation across our regional commercial programs, we used Antigravity in an afternoon session to query the raw account-level data. It helped our team identify an aggregation shift across regional cohorts and run simulations across multiple policy alternatives.”"
+ },
+ {
+  "id": 14392,
+  "en": "“When we needed to turn an early prototype into a maintainable internal web application, we used Antigravity to draft the implementation plan and break the work into small, reviewable pull requests across our frontend and backend services.”"
+ },
+ {
+  "id": 14393,
+  "en": "“While modernizing a diagnostic service for our cluster placement engine, we used Antigravity across the stack to build a diagnostics CLI, optimize C++ queries, update the TypeScript UI extension, and write a benchmark suite. During testing, it also helped us spot and fix a data-leakage bug in our evaluation harness.”"
+ },
+ {
+  "id": 14394,
+  "en": "“While scaling robotics pretraining runs, we hit performance drops tied to distributed data loading. Instead of manually combing through logs across multiple repositories, we used Antigravity to test several hypotheses in parallel, trace the pipeline bottleneck, and draft a fix with unit tests in an afternoon.”"
+ },
+ {
+  "id": 14395,
+  "en": "“critique this design doc”"
+ },
+ {
+  "id": 14396,
+  "en": "“keep it focused”"
+ },
+ {
+  "id": 14397,
+  "en": "“keep it small”"
+ },
+ {
+  "id": 14398,
+  "en": "“prove theorem X”"
+ },
+ {
+  "id": 14399,
+  "en": "“review this paper”"
+ },
+ {
+  "id": 14400,
+  "en": "“verify mathematical bounds”"
+ },
+ {
+  "id": 14401,
+  "en": "” and “Call"
+ },
+ {
+  "id": 14402,
+  "en": "”. Upon invocation, the agent sequentially processes each step\ndefined in the workflow, performing actions or generating responses as\nspecified."
+ },
+ {
+  "id": 14403,
+  "en": "”: a window of up to hundreds of cycles where the microarchitectural state may diverge silently before an architectural failure becomes visible. To prevent cheating, we sandboxed the"
+ },
+ {
+  "id": 14404,
+  "en": "”Fast-path” confirmations ("
+ },
+ {
+  "id": 14405,
+  "en": "… and more"
+ },
+ {
+  "id": 14406,
+  "en": "👥 Teamwork ("
+ },
+ {
+  "id": 14407,
+  "en": "🚀 Boost ("
+ },
+ {
+  "id": 14408,
+  "en": "🚀 Launch Remote Control"
+ }
+]

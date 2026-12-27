@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "do expand"
+ },
+ {
+  "id": 2,
+  "en": "do not abort the turn: the runtime captures them, invokes any"
+ },
+ {
+  "id": 3,
+  "en": "documents and reports), scratch files, and generated\nor uploaded media."
+ },
+ {
+  "id": 4,
+  "en": "does not affect"
+ },
+ {
+  "id": 5,
+  "en": "does not apply"
+ },
+ {
+  "id": 6,
+  "en": "does not exist. Always pass a full\npath or wrap the path in"
+ },
+ {
+  "id": 7,
+  "en": "does not expand tilde ("
+ },
+ {
+  "id": 8,
+  "en": "does not have a separate"
+ },
+ {
+  "id": 9,
+  "en": "does not include the compiled"
+ },
+ {
+  "id": 10,
+  "en": "does not override a policy denial. Internal orchestration calls ("
+ },
+ {
+  "id": 11,
+  "en": "dominance probes;"
+ },
+ {
+  "id": 12,
+  "en": "during runtime\ninitialization if"
+ },
+ {
+  "id": 13,
+  "en": "emit"
+ },
+ {
+  "id": 14,
+  "en": "enabled alongside"
+ },
+ {
+  "id": 15,
+  "en": "enables"
+ },
+ {
+  "id": 16,
+  "en": "enables the 11 tools in"
+ },
+ {
+  "id": 17,
+  "en": "endpoints with IAM access control, authenticate with\nApplication Default Credentials (ADC) and provide your Google Cloud"
+ },
+ {
+  "id": 18,
+  "en": "enforce both the"
+ },
+ {
+  "id": 19,
+  "en": "enforcing structured output through"
+ },
+ {
+  "id": 20,
+  "en": "engine. Calling"
+ },
+ {
+  "id": 21,
+  "en": "enterprise architecture"
+ },
+ {
+  "id": 22,
+  "en": "enters and cancels every running trigger task when the session exits:"
+ },
+ {
+  "id": 23,
+  "en": "entries by default, trimming the\noldest entries (and shifting turn and compaction indices) as newer steps arrive."
+ },
+ {
+  "id": 24,
+  "en": "entries in the same"
+ },
+ {
+  "id": 25,
+  "en": "entries to"
+ },
+ {
+  "id": 26,
+  "en": "enum outcome ("
+ },
+ {
+  "id": 27,
+  "en": "env var or"
+ },
+ {
+  "id": 28,
+  "en": "environment variable (in"
+ },
+ {
+  "id": 29,
+  "en": "environment variables\nso shell defaults do not conflict with Express Mode."
+ },
+ {
+  "id": 30,
+  "en": "error, or"
+ },
+ {
+  "id": 31,
+  "en": "events from"
+ },
+ {
+  "id": 32,
+  "en": "events from connected servers. When a server adds, removes, or updates its tools at runtime and emits"
+ },
+ {
+  "id": 33,
+  "en": "events."
+ },
+ {
+  "id": 34,
+  "en": "everywhere in the script (including nested helpers). Use"
+ },
+ {
+  "id": 35,
+  "en": "examples directory"
+ },
+ {
+  "id": 36,
+  "en": "exceeds dynamic rate limits, the backend\ncan automatically serve overflow requests on"
+ },
+ {
+  "id": 37,
+  "en": "executes them concurrently with"
+ },
+ {
+  "id": 38,
+  "en": "executes with"
+ },
+ {
+  "id": 39,
+  "en": "execution mode in the CLI) isn’t available on Remote Agents yet."
+ },
+ {
+  "id": 40,
+  "en": "execution with"
+ },
+ {
+  "id": 41,
+  "en": "executions (also consulted for"
+ },
+ {
+  "id": 42,
+  "en": "executions."
+ },
+ {
+  "id": 43,
+  "en": "existing Pallas reference kernel"
+ },
+ {
+  "id": 44,
+  "en": "expansion) and enforces a specific media class such as"
+ },
+ {
+  "id": 45,
+  "en": "explaining the safety risk that triggered review. Handlers can be sync or async and accept"
+ },
+ {
+  "id": 46,
+  "en": "explicitly\nto prune system instructions, limit built-in tools to"
+ },
+ {
+  "id": 47,
+  "en": "explicitly for small-context models):"
+ },
+ {
+  "id": 48,
+  "en": "explicitly on subagents to keep each specialist’s tool boundary predictable."
+ },
+ {
+  "id": 49,
+  "en": "explicitly."
+ },
+ {
+  "id": 50,
+  "en": "exponential multiplier, and"
+ },
+ {
+  "id": 51,
+  "en": "export):"
+ },
+ {
+  "id": 52,
+  "en": "exports"
+ },
+ {
+  "id": 53,
+  "en": "exposes"
+ },
+ {
+  "id": 54,
+  "en": "exposes an optional"
+ },
+ {
+  "id": 55,
+  "en": "extends"
+ },
+ {
+  "id": 56,
+  "en": "extra to instrument agent sessions with OpenTelemetry spans:"
+ },
+ {
+  "id": 57,
+  "en": "fails on macOS with an SSL certificate verification\nerror, install"
+ },
+ {
+  "id": 58,
+  "en": "fails or is denied. Exposes"
+ },
+ {
+  "id": 59,
+  "en": "fails or targets an unsupported or disabled tool."
+ },
+ {
+  "id": 60,
+  "en": "fallback default)"
+ },
+ {
+  "id": 61,
+  "en": "fan-out,"
+ },
+ {
+  "id": 62,
+  "en": "fast and non-blocking."
+ },
+ {
+  "id": 63,
+  "en": "fast inner loop"
+ },
+ {
+  "id": 64,
+  "en": "field."
+ },
+ {
+  "id": 65,
+  "en": "field:"
+ },
+ {
+  "id": 66,
+  "en": "fields"
+ },
+ {
+  "id": 67,
+  "en": "fields (such as"
+ },
+ {
+  "id": 68,
+  "en": "fields aren’t supported."
+ },
+ {
+  "id": 69,
+  "en": "fields reference"
+ },
+ {
+  "id": 70,
+  "en": "fields using the"
+ },
+ {
+  "id": 71,
+  "en": "fields:"
+ },
+ {
+  "id": 72,
+  "en": "file ("
+ },
+ {
+  "id": 73,
+  "en": "file in"
+ },
+ {
+  "id": 74,
+  "en": "file inside the first writable workspace (falling back to the system temp directory on read-only mounts) and deletes it automatically when the call completes."
+ },
+ {
+  "id": 75,
+  "en": "file or local"
+ },
+ {
+  "id": 76,
+  "en": "file with YAML frontmatter ("
+ },
+ {
+  "id": 77,
+  "en": "file, up to 2 MiB and 100 files) from"
+ },
+ {
+  "id": 78,
+  "en": "files and execute them with"
+ },
+ {
+  "id": 79,
+  "en": "files and writes into"
+ },
+ {
+  "id": 80,
+  "en": "files from your workspace. For MCP setup in the Antigravity App, CLI, and IDE extensions, see the product"
+ },
+ {
+  "id": 81,
+  "en": "files in a target directory with conditional"
+ },
+ {
+  "id": 82,
+  "en": "files in attached GitHub\nrepositories and in your persistent remote"
+ },
+ {
+  "id": 83,
+  "en": "files in attached repositories and in\nyour persistent"
+ },
+ {
+  "id": 84,
+  "en": "files or skill subfolders. Mutually exclusive with"
+ },
+ {
+  "id": 85,
+  "en": "filtering, and overloaded"
+ },
+ {
+  "id": 86,
+  "en": "finance"
+ },
+ {
+  "id": 87,
+  "en": "finance and accounting"
+ },
+ {
+  "id": 88,
+  "en": "fires when the root trajectory finishes generating and is about to become idle. It receives"
+ },
+ {
+  "id": 89,
+  "en": "first matching rule wins"
+ },
+ {
+  "id": 90,
+  "en": "first, then"
+ },
+ {
+  "id": 91,
+  "en": "first, then resolved against the current working directory. The SDK reads and validates the file with"
+ },
+ {
+  "id": 92,
+  "en": "flags lying yardsticks or edge-case regressions"
+ },
+ {
+  "id": 93,
+  "en": "flags)"
+ },
+ {
+  "id": 94,
+  "en": "flattens nested policy lists automatically."
+ },
+ {
+  "id": 95,
+  "en": "floats raise"
+ },
+ {
+  "id": 96,
+  "en": "for\non-device vision support):"
+ },
+ {
+  "id": 97,
+  "en": "for\nterminal prompts, implement a custom"
+ },
+ {
+  "id": 98,
+  "en": "for Gemini Enterprise Agent Platform when"
+ },
+ {
+  "id": 99,
+  "en": "for LM\nStudio, or"
+ },
+ {
+  "id": 100,
+  "en": "for Layer 2 sessions."
+ },
+ {
+  "id": 101,
+  "en": "for Ollama,"
+ },
+ {
+  "id": 102,
+  "en": "for a human-readable per-invocation label in progress logs when multiple parallel calls share one"
+ },
+ {
+  "id": 103,
+  "en": "for a runnable script covering both Express Mode and Standard Mode."
+ },
+ {
+  "id": 104,
+  "en": "for a single\nturn, or"
+ },
+ {
+  "id": 105,
+  "en": "for a static subagent) to tune\nhow the runtime frames planning, autonomy, and prompt size."
+ },
+ {
+  "id": 106,
+  "en": "for a tool string or"
+ },
+ {
+  "id": 107,
+  "en": "for all steps, so check"
+ },
+ {
+  "id": 108,
+  "en": "for all tools, or a"
+ },
+ {
+  "id": 109,
+  "en": "for alternative authentication setups."
+ },
+ {
+  "id": 110,
+  "en": "for an MCP server config."
+ },
+ {
+  "id": 111,
+  "en": "for argument-dependent guardrails, workspace confinement, or human approval."
+ },
+ {
+  "id": 112,
+  "en": "for auditing and transcripts even after they leave\nthe model’s active prompt window:"
+ },
+ {
+  "id": 113,
+  "en": "for automatic history compaction (replaces deprecated"
+ },
+ {
+  "id": 114,
+  "en": "for built-in and custom tools."
+ },
+ {
+  "id": 115,
+  "en": "for child subagents on backends that report depth; on local agent configs,"
+ },
+ {
+  "id": 116,
+  "en": "for compound read-modify-write operations:"
+ },
+ {
+  "id": 117,
+  "en": "for constant backoff), and"
+ },
+ {
+  "id": 118,
+  "en": "for customizing"
+ },
+ {
+  "id": 119,
+  "en": "for defense in depth."
+ },
+ {
+  "id": 120,
+  "en": "for evaluation precedence and examples."
+ },
+ {
+  "id": 121,
+  "en": "for every subagent at every tier in the hierarchy."
+ },
+ {
+  "id": 122,
+  "en": "for everything else."
+ },
+ {
+  "id": 123,
+  "en": "for fallback."
+ },
+ {
+  "id": 124,
+  "en": "for full custom tool typing, async\nexecution, and"
+ },
+ {
+  "id": 125,
+  "en": "for gateways without an\nAPI key)."
+ },
+ {
+  "id": 126,
+  "en": "for general browser agent capabilities."
+ },
+ {
+  "id": 127,
+  "en": "for hook patterns and"
+ },
+ {
+  "id": 128,
+  "en": "for human-in-the-loop shell execution, or pair"
+ },
+ {
+  "id": 129,
+  "en": "for image vision; see"
+ },
+ {
+  "id": 130,
+  "en": "for installation, hardware\nrequirements, on-device vision, and configuration options."
+ },
+ {
+  "id": 131,
+  "en": "for internal reasoning deltas, or await"
+ },
+ {
+  "id": 132,
+  "en": "for local\ndevelopment and debugging. The helper sets"
+ },
+ {
+  "id": 133,
+  "en": "for multi-turn)"
+ },
+ {
+  "id": 134,
+  "en": "for non-MCP tools)."
+ },
+ {
+  "id": 135,
+  "en": "for on-demand reading with"
+ },
+ {
+  "id": 136,
+  "en": "for on-device vision). See"
+ },
+ {
+  "id": 137,
+  "en": "for real-time text tokens, iterate"
+ },
+ {
+  "id": 138,
+  "en": "for registering\nclass-based"
+ },
+ {
+  "id": 139,
+  "en": "for resumed sessions"
+ },
+ {
+  "id": 140,
+  "en": "for root steps)."
+ },
+ {
+  "id": 141,
+  "en": "for root steps."
+ },
+ {
+  "id": 142,
+  "en": "for session accounting."
+ },
+ {
+  "id": 143,
+  "en": "for structured application audit trails (see"
+ },
+ {
+  "id": 144,
+  "en": "for subagent steps on local agent configs, so filter subagent trajectories with"
+ },
+ {
+  "id": 145,
+  "en": "for subagent steps on local agent configs; filter subagent steps using"
+ },
+ {
+  "id": 146,
+  "en": "for subagent tool scoping, model overrides,\nand skill inheritance."
+ },
+ {
+  "id": 147,
+  "en": "for terminal prompts, or attach a custom"
+ },
+ {
+  "id": 148,
+  "en": "for the\nfull precedence model."
+ },
+ {
+  "id": 149,
+  "en": "for the compaction) and after a turn through"
+ },
+ {
+  "id": 150,
+  "en": "for the config."
+ },
+ {
+  "id": 151,
+  "en": "for the root agent conversation ("
+ },
+ {
+  "id": 152,
+  "en": "for the root agent; unique per subagent)."
+ },
+ {
+  "id": 153,
+  "en": "for the root conversation; remains"
+ },
+ {
+  "id": 154,
+  "en": "for the session lifetime."
+ },
+ {
+  "id": 155,
+  "en": "for tools an agent should never call, and use"
+ },
+ {
+  "id": 156,
+  "en": "for transient\nnetwork and rate-limit backoff; see"
+ },
+ {
+  "id": 157,
+  "en": "for vLLM. If"
+ },
+ {
+  "id": 158,
+  "en": "forwards only the model"
+ },
+ {
+  "id": 159,
+  "en": "from Google AI\nStudio (used in the steps below)."
+ },
+ {
+  "id": 160,
+  "en": "from PyPI inside a Python 3.10+ virtual environment. Always install from PyPI rather than cloning the repository directly, because the platform wheels for macOS, Linux, and Windows bundle the compiled local runtime binary:"
+ },
+ {
+  "id": 161,
+  "en": "from PyPI, export your Gemini API key, and clone the repository to run the example scripts:"
+ },
+ {
+  "id": 162,
+  "en": "from an\ninitial session or supply your own deterministic"
+ },
+ {
+  "id": 163,
+  "en": "from its default 65,536-token KV\ncache capacity (reserving 16,384 output tokens and an 8,192-token safety\nbuffer) unless you override"
+ },
+ {
+  "id": 164,
+  "en": "from streaming Chat Completions\nSSE chunks, accessible through"
+ },
+ {
+  "id": 165,
+  "en": "from the SDK repository."
+ },
+ {
+  "id": 166,
+  "en": "from the default"
+ },
+ {
+  "id": 167,
+  "en": "from the root agent, while"
+ },
+ {
+  "id": 168,
+  "en": "from the top-level"
+ },
+ {
+  "id": 169,
+  "en": "from your machine."
+ },
+ {
+  "id": 170,
+  "en": "from your shell environment\n(preventing unintended"
+ },
+ {
+  "id": 171,
+  "en": "full-stack prototyping"
+ },
+ {
+  "id": 172,
+  "en": "function ("
+ },
+ {
+  "id": 173,
+  "en": "function accepting a single"
+ },
+ {
+  "id": 174,
+  "en": "functions"
+ },
+ {
+  "id": 175,
+  "en": "functions and as bare"
+ },
+ {
+  "id": 176,
+  "en": "functions into concrete hook instances. Optionally declare a"
+ },
+ {
+  "id": 177,
+  "en": "functions returning"
+ },
+ {
+  "id": 178,
+  "en": "functions that run concurrently as background"
+ },
+ {
+  "id": 179,
+  "en": "functions,"
+ },
+ {
+  "id": 180,
+  "en": "gRPC record-and-replay mocking"
+ },
+ {
+  "id": 181,
+  "en": "geometric-mean speedup across all three evaluation regimes (single-core full bandwidth, single-core limited bandwidth, and multi-core), exceeding both the best human-crafted entry,"
+ },
+ {
+  "id": 182,
+  "en": "getting started guide"
+ },
+ {
+  "id": 183,
+  "en": "glibc and"
+ },
+ {
+  "id": 184,
+  "en": "globals inside standalone"
+ },
+ {
+  "id": 185,
+  "en": "grades allowlisted diffs on a pristine baseline branch and publishes verified best-solution updates. When the campaign stops, an independent"
+ },
+ {
+  "id": 186,
+  "en": "greenfield development"
+ },
+ {
+  "id": 187,
+  "en": "handle when assigned and called with"
+ },
+ {
+  "id": 188,
+  "en": "handler (see"
+ },
+ {
+  "id": 189,
+  "en": "handler for web\nor app UIs, or launch the session with"
+ },
+ {
+  "id": 190,
+  "en": "handler raises an exception (including a Pydantic validation error when parsing unexpected arguments), policy evaluation fails closed and denies the tool call rather than allowing it through."
+ },
+ {
+  "id": 191,
+  "en": "handler) call back into your Python process."
+ },
+ {
+  "id": 192,
+  "en": "handlers and combining compaction with other\nsession hooks."
+ },
+ {
+  "id": 193,
+  "en": "handles"
+ },
+ {
+  "id": 194,
+  "en": "handling"
+ },
+ {
+  "id": 195,
+  "en": "handling, and"
+ },
+ {
+  "id": 196,
+  "en": "hardware roofline"
+ },
+ {
+  "id": 197,
+  "en": "has no effect on local agent configs)."
+ },
+ {
+  "id": 198,
+  "en": "headers and your configured"
+ },
+ {
+  "id": 199,
+  "en": "hierarchy."
+ },
+ {
+  "id": 200,
+  "en": "higher steady-state throughput,"
+ },
+ {
+  "id": 201,
+  "en": "history APIs, see"
+ },
+ {
+  "id": 202,
+  "en": "hook factory"
+ },
+ {
+  "id": 203,
+  "en": "hook interface and lifecycle stages, see"
+ },
+ {
+  "id": 204,
+  "en": "hook runs and passed to"
+ },
+ {
+  "id": 205,
+  "en": "hook that\naccepts"
+ },
+ {
+  "id": 206,
+  "en": "hook whenever tool hooks need a shared"
+ },
+ {
+  "id": 207,
+  "en": "hook with a"
+ },
+ {
+  "id": 208,
+  "en": "hooks and recorded"
+ },
+ {
+  "id": 209,
+  "en": "hooks as a"
+ },
+ {
+  "id": 210,
+  "en": "hooks with a"
+ },
+ {
+  "id": 211,
+  "en": "how"
+ },
+ {
+  "id": 212,
+  "en": "how to evaluate progress efficiently"
+ },
+ {
+  "id": 213,
+  "en": "identifies the MCP server), plus"
+ },
+ {
+  "id": 214,
+  "en": "if invalid."
+ },
+ {
+  "id": 215,
+  "en": "if missing or"
+ },
+ {
+  "id": 216,
+  "en": "if needed."
+ },
+ {
+  "id": 217,
+  "en": "if no structured finish payload was\nproduced (for example, if a"
+ },
+ {
+  "id": 218,
+  "en": "if none is reported). You can override that\nchoice with"
+ },
+ {
+  "id": 219,
+  "en": "if prompted and click"
+ },
+ {
+  "id": 220,
+  "en": "if the\nturn has not finished or produced no payload. Each new"
+ },
+ {
+  "id": 221,
+  "en": "if the MIME type\ncannot be inferred or is unsupported."
+ },
+ {
+  "id": 222,
+  "en": "if the checkpoint supports vision."
+ },
+ {
+  "id": 223,
+  "en": "if the file’s MIME type\nbelongs to a different category."
+ },
+ {
+  "id": 224,
+  "en": "if write tools or MCP servers are active without a policy or"
+ },
+ {
+  "id": 225,
+  "en": "if your\ncode must target the Gemini Developer API even in shells where"
+ },
+ {
+  "id": 226,
+  "en": "if zero or unavailable."
+ },
+ {
+  "id": 227,
+  "en": "if zero tokens were recorded)."
+ },
+ {
+  "id": 228,
+  "en": "ignores\nambient"
+ },
+ {
+  "id": 229,
+  "en": "immediately without\nwaiting for generation to finish. Iterate over"
+ },
+ {
+  "id": 230,
+  "en": "immediately without blocking on local connections ("
+ },
+ {
+  "id": 231,
+  "en": "immediately. Raises"
+ },
+ {
+  "id": 232,
+  "en": "implementations that support background wakeups ("
+ },
+ {
+  "id": 233,
+  "en": "import is needed), and top-level"
+ },
+ {
+  "id": 234,
+  "en": "improvement), serving interruptions by"
+ },
+ {
+  "id": 235,
+  "en": "in\ncommitted files or notebooks."
+ },
+ {
+  "id": 236,
+  "en": "in\nreal time and then call"
+ },
+ {
+  "id": 237,
+  "en": "in\nthe desktop sidebar, or in the top bar on mobile) to switch between"
+ },
+ {
+  "id": 238,
+  "en": "in\nthe left sidebar to create a project with GitHub repositories, Google Drive\nfiles, or uploaded files."
+ },
+ {
+  "id": 239,
+  "en": "in Standard Mode when neither"
+ },
+ {
+  "id": 240,
+  "en": "in Standard Mode). Except for"
+ },
+ {
+  "id": 241,
+  "en": "in a"
+ },
+ {
+  "id": 242,
+  "en": "in a remote conversation to\nsplit a task across a coordinated team of parallel agents on a shared message\nboard inside your cloud environment."
+ },
+ {
+  "id": 243,
+  "en": "in a tool are not visible inside lifecycle hooks, and hook state is not visible inside tools."
+ },
+ {
+  "id": 244,
+  "en": "in any remote chat to have the agent inspect your attached\nrepositories, uploaded files, or Google Drive files, verify the install\ncommands, and save either"
+ },
+ {
+  "id": 245,
+  "en": "in attached\nGitHub repositories and personal skills uploaded in"
+ },
+ {
+  "id": 246,
+  "en": "in attached\nrepositories are available in remote conversations."
+ },
+ {
+  "id": 247,
+  "en": "in chat to have the agent configure a schedule and prompt for you."
+ },
+ {
+  "id": 248,
+  "en": "in either\ncase."
+ },
+ {
+  "id": 249,
+  "en": "in interactive mode to generate a plan artifact."
+ },
+ {
+  "id": 250,
+  "en": "in its overflow menu."
+ },
+ {
+  "id": 251,
+  "en": "in new configurations, policies, and hooks."
+ },
+ {
+  "id": 252,
+  "en": "in paired trace replays with zero change to placement decisions."
+ },
+ {
+  "id": 253,
+  "en": "in session)"
+ },
+ {
+  "id": 254,
+  "en": "in the CLI) and sign\nback in to refresh your account permissions (CLI"
+ },
+ {
+  "id": 255,
+  "en": "in the CLI), default to"
+ },
+ {
+  "id": 256,
+  "en": "in the SDK repository for the canonical starter script."
+ },
+ {
+  "id": 257,
+  "en": "in the left sidebar), then\nselect"
+ },
+ {
+  "id": 258,
+  "en": "in your environment (or pass"
+ },
+ {
+  "id": 259,
+  "en": "in your virtual environment. For custom deployments that stage the binary separately, set"
+ },
+ {
+  "id": 260,
+  "en": "incident triage and debugging"
+ },
+ {
+  "id": 261,
+  "en": "included in the active built-in tools (calling"
+ },
+ {
+  "id": 262,
+  "en": "inherit from"
+ },
+ {
+  "id": 263,
+  "en": "inherit from the root config)."
+ },
+ {
+  "id": 264,
+  "en": "inherit the same core runtime\nfields from"
+ },
+ {
+  "id": 265,
+  "en": "inherits from"
+ },
+ {
+  "id": 266,
+  "en": "inherits the root agent’s"
+ },
+ {
+  "id": 267,
+  "en": "injected into custom Python tools. State written inside a hook is not visible inside custom tools, and"
+ },
+ {
+  "id": 268,
+  "en": "injection, and"
+ },
+ {
+  "id": 269,
+  "en": "injection."
+ },
+ {
+  "id": 270,
+  "en": "input tokens ("
+ },
+ {
+  "id": 271,
+  "en": "inputs in the same turn."
+ },
+ {
+  "id": 272,
+  "en": "inserts a new line."
+ },
+ {
+  "id": 273,
+  "en": "inside a"
+ },
+ {
+  "id": 274,
+  "en": "inside dynamic policy"
+ },
+ {
+  "id": 275,
+  "en": "inside the OS-level command sandbox with"
+ },
+ {
+  "id": 276,
+  "en": "inside your active virtual environment rather than adding the cloned repository root alone to"
+ },
+ {
+  "id": 277,
+  "en": "inspects your checkpoint using"
+ },
+ {
+  "id": 278,
+  "en": "installs the latest version)."
+ },
+ {
+  "id": 279,
+  "en": "instance (for server-wide"
+ },
+ {
+  "id": 280,
+  "en": "instance (the union type"
+ },
+ {
+  "id": 281,
+  "en": "instance at execution time and strips that parameter from the model-facing schema."
+ },
+ {
+  "id": 282,
+  "en": "instance to grant broader or narrower built-in tools:"
+ },
+ {
+  "id": 283,
+  "en": "instance):"
+ },
+ {
+  "id": 284,
+  "en": "instance, or a"
+ },
+ {
+  "id": 285,
+  "en": "instance."
+ },
+ {
+  "id": 286,
+  "en": "instance. Raises"
+ },
+ {
+  "id": 287,
+  "en": "instances"
+ },
+ {
+  "id": 288,
+  "en": "instances and routes messages between them."
+ },
+ {
+  "id": 289,
+  "en": "instances are registered, they run in registration order before declarative"
+ },
+ {
+  "id": 290,
+  "en": "instances either directly or inside a"
+ },
+ {
+  "id": 291,
+  "en": "instances inheriting from"
+ },
+ {
+  "id": 292,
+  "en": "instances or nested lists of policies to"
+ },
+ {
+  "id": 293,
+  "en": "instances, and SDK media primitives ("
+ },
+ {
+  "id": 294,
+  "en": "instead\nof setting"
+ },
+ {
+  "id": 295,
+  "en": "instead of connecting"
+ },
+ {
+  "id": 296,
+  "en": "instead of exporting ambient shell\nvariables when enabling shell execution, and restrict"
+ },
+ {
+  "id": 297,
+  "en": "instead)."
+ },
+ {
+  "id": 298,
+  "en": "instead). Direct"
+ },
+ {
+  "id": 299,
+  "en": "interfaces (for example,"
+ },
+ {
+  "id": 300,
+  "en": "into"
+ },
+ {
+  "id": 301,
+  "en": "invoke"
+ },
+ {
+  "id": 302,
+  "en": "is\npassed,"
+ },
+ {
+  "id": 303,
+  "en": "is a deprecated alias),"
+ },
+ {
+  "id": 304,
+  "en": "is a safe no-op."
+ },
+ {
+  "id": 305,
+  "en": "is active, the local runtime automatically enables its paired"
+ },
+ {
+  "id": 306,
+  "en": "is active."
+ },
+ {
+  "id": 307,
+  "en": "is added only if no\nearlier entry covers"
+ },
+ {
+  "id": 308,
+  "en": "is added only if no earlier entry covers"
+ },
+ {
+  "id": 309,
+  "en": "is allowed to execute; OS-level sandboxing confines what an approved shell command can access on the host filesystem and system interfaces. Configure"
+ },
+ {
+  "id": 310,
+  "en": "is also part of the"
+ },
+ {
+  "id": 311,
+  "en": "is an integer"
+ },
+ {
+  "id": 312,
+  "en": "is at least 32 alphanumeric or hyphen characters (or captured from"
+ },
+ {
+  "id": 313,
+  "en": "is awaited directly; omitting"
+ },
+ {
+  "id": 314,
+  "en": "is called."
+ },
+ {
+  "id": 315,
+  "en": "is completely isolated from the"
+ },
+ {
+  "id": 316,
+  "en": "is configured."
+ },
+ {
+  "id": 317,
+  "en": "is denied and"
+ },
+ {
+  "id": 318,
+  "en": "is deprecated and emits a deprecation\nwarning. Pass"
+ },
+ {
+  "id": 319,
+  "en": "is deprecated because a single model call can emit multiple steps. Always read"
+ },
+ {
+  "id": 320,
+  "en": "is deprecated because token usage is reported per model\ninvocation rather than per step. Read"
+ },
+ {
+  "id": 321,
+  "en": "is disabled (or blocked by"
+ },
+ {
+  "id": 322,
+  "en": "is disabled (see"
+ },
+ {
+  "id": 323,
+  "en": "is disabled):"
+ },
+ {
+  "id": 324,
+  "en": "is enabled), while"
+ },
+ {
+  "id": 325,
+  "en": "is enabled, and passing an empty list"
+ },
+ {
+  "id": 326,
+  "en": "is enabled:"
+ },
+ {
+  "id": 327,
+  "en": "is exported."
+ },
+ {
+  "id": 328,
+  "en": "is included in"
+ },
+ {
+  "id": 329,
+  "en": "is lazy: execution advances as you consume an iterator or await"
+ },
+ {
+  "id": 330,
+  "en": "is left as"
+ },
+ {
+  "id": 331,
+  "en": "is non-empty, the"
+ },
+ {
+  "id": 332,
+  "en": "is not"
+ },
+ {
+  "id": 333,
+  "en": "is not\nincluded in"
+ },
+ {
+  "id": 334,
+  "en": "is not expanded automatically, and"
+ },
+ {
+  "id": 335,
+  "en": "is not forwarded separately; pass"
+ },
+ {
+  "id": 336,
+  "en": "is not invoked or ends with"
+ },
+ {
+  "id": 337,
+  "en": "is not passed explicitly, switching the default endpoint to"
+ },
+ {
+  "id": 338,
+  "en": "is not passed in code."
+ },
+ {
+  "id": 339,
+  "en": "is not set on"
+ },
+ {
+  "id": 340,
+  "en": "is not tilde-expanded automatically. Wrap paths with"
+ },
+ {
+  "id": 341,
+  "en": "is omitted\n(and not supplied on"
+ },
+ {
+  "id": 342,
+  "en": "is omitted ("
+ },
+ {
+  "id": 343,
+  "en": "is omitted."
+ },
+ {
+  "id": 344,
+  "en": "is omitted:"
+ },
+ {
+  "id": 345,
+  "en": "is populated. To attach in-memory"
+ },
+ {
+  "id": 346,
+  "en": "is set (registered automatically rather than toggled by"
+ },
+ {
+  "id": 347,
+  "en": "is set (see"
+ },
+ {
+  "id": 348,
+  "en": "is set on"
+ },
+ {
+  "id": 349,
+  "en": "is set on the instance), and the description is taken from"
+ },
+ {
+  "id": 350,
+  "en": "is set without"
+ }
+]

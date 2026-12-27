@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": ". Each hook (and any subsequent policy rule) sees the cumulative"
+ },
+ {
+  "id": 2,
+  "en": ". Each specialist can define its own instructions, built-in capabilities, custom Python tools, model name, and skill visibility."
+ },
+ {
+  "id": 3,
+  "en": ". Emit final outputs with"
+ },
+ {
+  "id": 4,
+  "en": ". Falls back to"
+ },
+ {
+  "id": 5,
+  "en": ". For\nGemini Enterprise Agent Platform (Express Mode and Standard Mode with ADC),\ncustom endpoints, or offline execution, see"
+ },
+ {
+  "id": 6,
+  "en": ". For\nthe complete"
+ },
+ {
+  "id": 7,
+  "en": ". However, declarative safety policies still apply to"
+ },
+ {
+  "id": 8,
+  "en": ". If a"
+ },
+ {
+  "id": 9,
+  "en": ". If no supported GPU is detected and you intentionally want CPU fallback, set"
+ },
+ {
+  "id": 10,
+  "en": ". If you start a new turn before\ndraining the previous response,"
+ },
+ {
+  "id": 11,
+  "en": ". Inspect"
+ },
+ {
+  "id": 12,
+  "en": ". It reframes optimization under expensive evaluation around three tightly coupled mechanisms:"
+ },
+ {
+  "id": 13,
+  "en": ". It runs at"
+ },
+ {
+  "id": 14,
+  "en": ". Lazily imports"
+ },
+ {
+  "id": 15,
+  "en": ". Likewise, custom tools registered only on the root agent are hidden from static subagents unless listed (as the callable or its string name) in"
+ },
+ {
+  "id": 16,
+  "en": ". On local agent configs ("
+ },
+ {
+  "id": 17,
+  "en": ". On local configs in"
+ },
+ {
+  "id": 18,
+  "en": ". Override the image model by passing a"
+ },
+ {
+  "id": 19,
+  "en": ". Pair with specific"
+ },
+ {
+  "id": 20,
+  "en": ". Pass"
+ },
+ {
+  "id": 21,
+  "en": ". Pass keys through"
+ },
+ {
+  "id": 22,
+  "en": ". Pass runtime inputs through"
+ },
+ {
+  "id": 23,
+  "en": ". Provide either"
+ },
+ {
+  "id": 24,
+  "en": ". Raises"
+ },
+ {
+  "id": 25,
+  "en": ". Raw"
+ },
+ {
+  "id": 26,
+  "en": ". Reads walk up"
+ },
+ {
+  "id": 27,
+  "en": ". Records exceptions and sets"
+ },
+ {
+  "id": 28,
+  "en": ". Register both declaratively through"
+ },
+ {
+  "id": 29,
+  "en": ". Register the tracing hook suite with"
+ },
+ {
+  "id": 30,
+  "en": ". Replaces"
+ },
+ {
+  "id": 31,
+  "en": ". Required when"
+ },
+ {
+  "id": 32,
+  "en": ". Requires"
+ },
+ {
+  "id": 33,
+  "en": ". Returning a non-empty string replaces the error text sent back to the model; returning"
+ },
+ {
+  "id": 34,
+  "en": ". Root"
+ },
+ {
+  "id": 35,
+  "en": ". Runtime defaults: 8 API retries ("
+ },
+ {
+  "id": 36,
+  "en": ". Sets the"
+ },
+ {
+  "id": 37,
+  "en": ". Specify"
+ },
+ {
+  "id": 38,
+  "en": ". Supports"
+ },
+ {
+  "id": 39,
+  "en": ". The SDK flattens nested sequences automatically."
+ },
+ {
+  "id": 40,
+  "en": ". The SDK loads skills on demand when a task matches a skill’s description, keeping your base system instructions compact. For authoring conventions shared across Google Antigravity surfaces, see"
+ },
+ {
+  "id": 41,
+  "en": ". The agent keeps its\ndefault runtime instructions, workspace context, skill discovery guidelines, and\ntool usage conventions."
+ },
+ {
+  "id": 42,
+  "en": ". The evaluator copies only the allowlisted mutable files onto a pristine baseline branch, audits the diff for benchmark gaming (such as input-keyed lookup tables, timer manipulation, or loosened numerical tolerances), runs the full test suite and canonical benchmark, and records the median true score in an append-only evaluation ledger."
+ },
+ {
+  "id": 43,
+  "en": ". To allow autonomous tool and shell execution while keeping"
+ },
+ {
+  "id": 44,
+  "en": ". To let the local agent\ncreate files and run shell commands inside a dedicated project folder, set"
+ },
+ {
+  "id": 45,
+  "en": ". To put this margin in perspective, single-core CPU performance currently advances by"
+ },
+ {
+  "id": 46,
+  "en": ". Unlike"
+ },
+ {
+  "id": 47,
+  "en": ". Unlike open-ended"
+ },
+ {
+  "id": 48,
+  "en": ". Use the"
+ },
+ {
+  "id": 49,
+  "en": ". Use the default"
+ },
+ {
+  "id": 50,
+  "en": ". Used alone ("
+ },
+ {
+  "id": 51,
+  "en": ". Uses up to"
+ },
+ {
+  "id": 52,
+  "en": ". Values written with"
+ },
+ {
+  "id": 53,
+  "en": ". When"
+ },
+ {
+  "id": 54,
+  "en": ". When multiple\nentries declare the same"
+ },
+ {
+  "id": 55,
+  "en": ". When replacing"
+ },
+ {
+  "id": 56,
+  "en": ". Without a confirmation handler,"
+ },
+ {
+  "id": 57,
+  "en": ". Without registering any custom"
+ },
+ {
+  "id": 58,
+  "en": ". You can also\nstream model reasoning deltas from"
+ },
+ {
+  "id": 59,
+  "en": "/ built-in"
+ },
+ {
+  "id": 60,
+  "en": "/schedule compared with automations"
+ },
+ {
+  "id": 61,
+  "en": "/teamwork Router"
+ },
+ {
+  "id": 62,
+  "en": "1 (highest)"
+ },
+ {
+  "id": 63,
+  "en": "1. Co-Discover Target"
+ },
+ {
+  "id": 64,
+  "en": "1. Stage allowlisted diff"
+ },
+ {
+  "id": 65,
+  "en": "1.00× Pallas Reference Baseline"
+ },
+ {
+  "id": 66,
+  "en": "15 min read"
+ },
+ {
+  "id": 67,
+  "en": "2,244 graded candidates"
+ },
+ {
+  "id": 68,
+  "en": "2. Audit against gaming"
+ },
+ {
+  "id": 69,
+  "en": "2.67× cheaper per token"
+ },
+ {
+  "id": 70,
+  "en": "20× to 50× faster than true eval"
+ },
+ {
+  "id": 71,
+  "en": "3 Dec 2026"
+ },
+ {
+  "id": 72,
+  "en": "3. Run full tests"
+ },
+ {
+  "id": 73,
+  "en": "3.4× as many output tokens"
+ },
+ {
+  "id": 74,
+  "en": "32 characters"
+ },
+ {
+  "id": 75,
+  "en": "4 retries"
+ },
+ {
+  "id": 76,
+  "en": "4. Rank fidelity test"
+ },
+ {
+  "id": 77,
+  "en": "5-Kernel Campaign Metric"
+ },
+ {
+  "id": 78,
+  "en": "60-second ring race (intermediate)"
+ },
+ {
+  "id": 79,
+  "en": "80% of edits cheaply"
+ },
+ {
+  "id": 80,
+  "en": "9 (lowest)"
+ },
+ {
+  "id": 81,
+  "en": "9.6 days"
+ },
+ {
+  "id": 82,
+  "en": ":\nAttaching local images and other media with"
+ },
+ {
+  "id": 83,
+  "en": ":\nBrowse the"
+ },
+ {
+  "id": 84,
+  "en": ":\nRunnable starter script covering both"
+ },
+ {
+  "id": 85,
+  "en": ":\nSynchronous accessor on"
+ },
+ {
+  "id": 86,
+  "en": ":\nUse the managed cloud REST and gRPC Antigravity Agent API instead of the local\nPython SDK runtime."
+ },
+ {
+  "id": 87,
+  "en": ":\nView published versions, supported platform wheels, and dependency metadata."
+ },
+ {
+  "id": 88,
+  "en": ": A bash script saved to your project under"
+ },
+ {
+  "id": 89,
+  "en": ": A remote environment starts\nwith the first message. After you send one message,"
+ },
+ {
+  "id": 90,
+  "en": ": Absolute path string of the affected file."
+ },
+ {
+  "id": 91,
+  "en": ": Accumulated usage across all model calls in that turn. Snapshotted onto each"
+ },
+ {
+  "id": 92,
+  "en": ": All 10 lifecycle hooks wired together (including"
+ },
+ {
+  "id": 93,
+  "en": ": All five"
+ },
+ {
+  "id": 94,
+  "en": ": Annotate the first parameter with"
+ },
+ {
+  "id": 95,
+  "en": ": Annotate the first parameter with a"
+ },
+ {
+  "id": 96,
+  "en": ": Asks before every command."
+ },
+ {
+  "id": 97,
+  "en": ": Asks for confirmation before sensitive operations."
+ },
+ {
+  "id": 98,
+  "en": ": Attach"
+ },
+ {
+  "id": 99,
+  "en": ": Attach files or folders from Google Drive (such as Google\nDocs, Sheets, Slides, PDFs, or folders). The agent reads attached Drive files\non demand during conversations."
+ },
+ {
+  "id": 100,
+  "en": ": Audit token usage\nacross trajectories, export OpenTelemetry spans, and handle SDK exceptions."
+ },
+ {
+  "id": 101,
+  "en": ": Authorize GitHub with OAuth and select one or more repositories to\nattach. Conversations clone and mount your connected repositories into the\ncloud workspace automatically. All private repositories within the same\nproject must belong to the same GitHub user or organization owner; to work\nwith private repositories from multiple owners, create a separate project for\neach owner."
+ },
+ {
+  "id": 102,
+  "en": ": Avoid"
+ },
+ {
+  "id": 103,
+  "en": ": Bind"
+ },
+ {
+  "id": 104,
+  "en": ": Blocking gate ("
+ },
+ {
+  "id": 105,
+  "en": ": Blocking handler ("
+ },
+ {
+  "id": 106,
+  "en": ": Blocks termination, injects"
+ },
+ {
+  "id": 107,
+  "en": ": Browse all exported classes,\ndecorators, enums, and error types."
+ },
+ {
+  "id": 108,
+  "en": ": Build custom tools and author"
+ },
+ {
+  "id": 109,
+  "en": ": Built-in"
+ },
+ {
+  "id": 110,
+  "en": ": Canonical tool name ("
+ },
+ {
+  "id": 111,
+  "en": ": Clear the stored OAuth token for an authenticated server (confirm with"
+ },
+ {
+  "id": 112,
+  "en": ": Cloning"
+ },
+ {
+  "id": 113,
+  "en": ": Close the inline action menu or exit the"
+ },
+ {
+  "id": 114,
+  "en": ": Combine MCP rules with workspace confinement, predicates, and interactive confirmation."
+ },
+ {
+  "id": 115,
+  "en": ": Complete class, method, and enum\nreference for"
+ },
+ {
+  "id": 116,
+  "en": ": Complete runnable example covering"
+ },
+ {
+  "id": 117,
+  "en": ": Configure Gemini API keys,\nGemini Enterprise Agent Platform (Express Mode and Standard ADC), custom\ngateways, and SDK environment variables."
+ },
+ {
+  "id": 118,
+  "en": ": Configure setup scripts via"
+ },
+ {
+  "id": 119,
+  "en": ": Configures"
+ },
+ {
+  "id": 120,
+  "en": ": Configuring sliding-window trajectory compaction with"
+ },
+ {
+  "id": 121,
+  "en": ": Connect local"
+ },
+ {
+  "id": 122,
+  "en": ": Connect projects to GitHub repositories, Google Drive files, and uploaded files, and connect"
+ },
+ {
+  "id": 123,
+  "en": ": Connects\nto an external local server that exposes an OpenAI-compatible API, such as"
+ },
+ {
+  "id": 124,
+  "en": ": Connects to an external local server exposing an\nOpenAI-compatible API, such as Ollama ("
+ },
+ {
+  "id": 125,
+  "en": ": Constrain agent responses to\na Pydantic model or JSON Schema."
+ },
+ {
+  "id": 126,
+  "en": ": Control"
+ },
+ {
+  "id": 127,
+  "en": ": Control model-visible built-in tools and output truncation through"
+ },
+ {
+  "id": 128,
+  "en": ": Control when long trajectories summarize earlier turns using"
+ },
+ {
+  "id": 129,
+  "en": ": Controls how the spawned agent accesses your workspace ("
+ },
+ {
+  "id": 130,
+  "en": ": Controls whether the agent asks you to review\ndocuments such as implementation plans ("
+ },
+ {
+  "id": 131,
+  "en": ": Correlated step identifier ("
+ },
+ {
+  "id": 132,
+  "en": ": Creates a separate working tree sharing the parent’s underlying Git repository storage (requires a Git/VCS repository; useful when parallel agents edit or test simultaneously). Created worktrees remain on disk after the workflow completes so you can inspect, integrate, or prune them."
+ },
+ {
+  "id": 133,
+  "en": ": Custom"
+ },
+ {
+  "id": 134,
+  "en": ": Cycle through the available actions for the selected server:"
+ },
+ {
+  "id": 135,
+  "en": ": Defaults to"
+ },
+ {
+  "id": 136,
+  "en": ": Define declarative tool\npolicies, conditional predicates, and OS command sandboxing."
+ },
+ {
+  "id": 137,
+  "en": ": Directing"
+ },
+ {
+  "id": 138,
+  "en": ": Disables all skills and skill lookup for the subagent, keeping its prompt minimal."
+ },
+ {
+  "id": 139,
+  "en": ": Drains the"
+ },
+ {
+  "id": 140,
+  "en": ": Dynamic self-delegation, static"
+ },
+ {
+  "id": 141,
+  "en": ": Either"
+ },
+ {
+  "id": 142,
+  "en": ": Enabling"
+ },
+ {
+  "id": 143,
+  "en": ": End-to-end"
+ },
+ {
+  "id": 144,
+  "en": ": Enforce runtime policies across workflow-spawned agents and tool calls."
+ },
+ {
+  "id": 145,
+  "en": ": Enforce runtime tool\napprovals, workspace confinement, and OS command sandboxing."
+ },
+ {
+  "id": 146,
+  "en": ": Enforce runtime tool rules, interactive approvals, and OS command sandboxing."
+ },
+ {
+  "id": 147,
+  "en": ": Enforcing a nested Pydantic"
+ },
+ {
+  "id": 148,
+  "en": ": Expands"
+ },
+ {
+  "id": 149,
+  "en": ": Experimental SDK symbols live under"
+ },
+ {
+  "id": 150,
+  "en": ": Explicit allowlist. Only the listed tools are exposed (plus"
+ },
+ {
+  "id": 151,
+  "en": ": Explicit denylist subtracted from"
+ },
+ {
+  "id": 152,
+  "en": ": Extracts, strips qualifiers from, validates, and returns the standalone Python source for a zero-argument function or"
+ },
+ {
+  "id": 153,
+  "en": ": Flagged calls invoke"
+ },
+ {
+  "id": 154,
+  "en": ": Flagged tool calls are automatically denied ("
+ },
+ {
+  "id": 155,
+  "en": ": For Gemini Enterprise Agent Platform (formerly Vertex AI), use Express Mode with"
+ },
+ {
+  "id": 156,
+  "en": ": Forks an isolated workspace copy (a git worktree for Git repositories, or a directory copy for non-Git directories). Forked worktrees are not deleted automatically when the workflow finishes."
+ },
+ {
+  "id": 157,
+  "en": ": Full reference for"
+ },
+ {
+  "id": 158,
+  "en": ": Hook session start/end,\ncompaction, turns, and background triggers."
+ },
+ {
+  "id": 159,
+  "en": ": Hybrid workflow\npairing a cloud Gemini planner with local Gemma 4 26B agents for on-device\ncode auditing and patching."
+ },
+ {
+  "id": 160,
+  "en": ": Identifier of the parent trajectory that spawned the subagent, or"
+ },
+ {
+  "id": 161,
+  "en": ": Identifier of the trajectory that owns the step."
+ },
+ {
+  "id": 162,
+  "en": ": If write tools or MCP servers are active and you pass an empty"
+ },
+ {
+  "id": 163,
+  "en": ": Image, document, and audio inputs, image generation with"
+ },
+ {
+  "id": 164,
+  "en": ": Immutable"
+ },
+ {
+  "id": 165,
+  "en": ": Implement"
+ },
+ {
+  "id": 166,
+  "en": ": Include at most one"
+ },
+ {
+  "id": 167,
+  "en": ": Inherits parent skills, optionally restricted to an allowlist of"
+ },
+ {
+  "id": 168,
+  "en": ": Install"
+ },
+ {
+  "id": 169,
+  "en": ": Instantiate"
+ },
+ {
+  "id": 170,
+  "en": ": Interactive clarification prompts with"
+ },
+ {
+  "id": 171,
+  "en": ": Intercept interactions,\nturns, and tool calls with hooks."
+ },
+ {
+  "id": 172,
+  "en": ": Intercept tool errors with"
+ },
+ {
+  "id": 173,
+  "en": ": Intercept, rewrite, or audit MCP tool calls and errors."
+ },
+ {
+  "id": 174,
+  "en": ": Lets the turn conclude normally (the default)."
+ },
+ {
+  "id": 175,
+  "en": ": Loading a"
+ },
+ {
+  "id": 176,
+  "en": ": Loads a local file (with"
+ },
+ {
+  "id": 177,
+  "en": ": Look up every public class, method, enum, and environment variable."
+ },
+ {
+  "id": 178,
+  "en": ": MCP server name ("
+ },
+ {
+  "id": 179,
+  "en": ": Monitor compaction events,\npersist local trajectories, and enforce token budgets."
+ },
+ {
+  "id": 180,
+  "en": ": No project matches the name or ID\npassed to"
+ },
+ {
+  "id": 181,
+  "en": ": Open the inline action menu for the selected server, or confirm the highlighted action."
+ },
+ {
+  "id": 182,
+  "en": ": Open the project selector in the message box, select"
+ },
+ {
+  "id": 183,
+  "en": ": Optional section tag name ("
+ },
+ {
+  "id": 184,
+  "en": ": Optionally override the Gemini model identifier used for safety assessment. Leave"
+ },
+ {
+  "id": 185,
+  "en": ": Orchestrate registered"
+ },
+ {
+  "id": 186,
+  "en": ": Override the permission preset for an individual\nremote conversation from the conversation composer without changing your\nglobal default."
+ },
+ {
+  "id": 187,
+  "en": ": Pair interactive agents with"
+ },
+ {
+  "id": 188,
+  "en": ": Parses and validates raw standalone workflow script text, raising"
+ },
+ {
+  "id": 189,
+  "en": ": Pass explicit"
+ },
+ {
+  "id": 190,
+  "en": ": Periodic"
+ },
+ {
+  "id": 191,
+  "en": ": Persist conversations across restarts with"
+ },
+ {
+  "id": 192,
+  "en": ": Platforms with a no-op sandbox backend execute"
+ },
+ {
+  "id": 193,
+  "en": ": Policies configured on the root agent also enforce every tool call made inside"
+ },
+ {
+  "id": 194,
+  "en": ": Programmatic"
+ },
+ {
+  "id": 195,
+  "en": ": Raw system prompt body sent directly to the runtime."
+ },
+ {
+  "id": 196,
+  "en": ": Read API keys and gateway tokens from\nenvironment variables or a secret manager instead of hardcoding"
+ },
+ {
+  "id": 197,
+  "en": ": Read-only observability hook ("
+ },
+ {
+  "id": 198,
+  "en": ": Real-time streaming of"
+ },
+ {
+  "id": 199,
+  "en": ": Receive"
+ },
+ {
+  "id": 200,
+  "en": ": Recommended for GitHub\nrepositories shared with collaborators. Define an"
+ },
+ {
+  "id": 201,
+  "en": ": Reconnect and reload the server (or enable and start a disabled server)."
+ },
+ {
+  "id": 202,
+  "en": ": Register custom Python functions and\nload"
+ },
+ {
+  "id": 203,
+  "en": ": Remote Agents render\ninteractive HTML artifacts and visual previews directly in the conversation\nand artifact pane."
+ },
+ {
+  "id": 204,
+  "en": ": Replaces parent skills completely with subagent-specific"
+ },
+ {
+  "id": 205,
+  "en": ": Resolves raw"
+ },
+ {
+  "id": 206,
+  "en": ": Rewrite tool arguments with"
+ },
+ {
+  "id": 207,
+  "en": ": Run agents without API keys using"
+ },
+ {
+  "id": 208,
+  "en": ": Run multimodal vision and streaming\nlocally with"
+ },
+ {
+  "id": 209,
+  "en": ": Run offline agents with Gemma 4 on\nLiteRT or local OpenAI-compatible servers."
+ },
+ {
+  "id": 210,
+  "en": ": Run recurring prompts on a schedule in a remote\nenvironment—even when your local machine is asleep or offline. Manage\nschedules from"
+ },
+ {
+  "id": 211,
+  "en": ": Running total across every turn and subagent in the active session."
+ },
+ {
+  "id": 212,
+  "en": ": Runs all commands without asking."
+ },
+ {
+  "id": 213,
+  "en": ": Sandbox initialization failures (including restricted containers where preflight reports"
+ },
+ {
+  "id": 214,
+  "en": ": Saving"
+ },
+ {
+  "id": 215,
+  "en": ": Scope custom tools and skills to specialist child agents."
+ },
+ {
+  "id": 216,
+  "en": ": Select a configured or plugin MCP server."
+ },
+ {
+  "id": 217,
+  "en": ": Select models with"
+ },
+ {
+  "id": 218,
+  "en": ": Shell execution and interactive prompts."
+ },
+ {
+  "id": 219,
+  "en": ": Skills committed under"
+ },
+ {
+  "id": 220,
+  "en": ": Stage, commit, and push Git changes, open an interactive terminal, inspect live app and interactive HTML previews, run browser automation, schedule recurring automations, and coordinate parallel"
+ },
+ {
+  "id": 221,
+  "en": ": Start the interactive"
+ },
+ {
+  "id": 222,
+  "en": ": Starts a terminal REPL ("
+ },
+ {
+  "id": 223,
+  "en": ": Stateless custom tools and multi-turn"
+ },
+ {
+  "id": 224,
+  "en": ": Stream response tokens and\nthoughts, attach media, and cancel in-flight turns."
+ },
+ {
+  "id": 225,
+  "en": ": Stream turn chunks and cancel\nactive turns with"
+ },
+ {
+  "id": 226,
+  "en": ": Synchronized and fully asynchronous peer-to-peer multi-agent loops."
+ },
+ {
+  "id": 227,
+  "en": ": Templated system instructions with custom sections alongside a full"
+ },
+ {
+  "id": 228,
+  "en": ": The ID passed to"
+ },
+ {
+  "id": 229,
+  "en": ": The SDK checks for Metal (Apple Silicon) or CUDA (Linux/Windows) when"
+ },
+ {
+  "id": 230,
+  "en": ": The command isn’t\nsupported in"
+ },
+ {
+  "id": 231,
+  "en": ": Toggle the server’s"
+ },
+ {
+  "id": 232,
+  "en": ": Tool call identifier ("
+ },
+ {
+  "id": 233,
+  "en": ": Tool error recovery and composable hook middleware."
+ },
+ {
+  "id": 234,
+  "en": ": Trace nested subagent executions with OpenTelemetry and inspect trajectory usage."
+ },
+ {
+  "id": 235,
+  "en": ": Trace tool executions with OpenTelemetry and enforce token and call budgets."
+ },
+ {
+  "id": 236,
+  "en": ": Track new features, model defaults, and\nbreaking changes across Antigravity SDK releases (also available in"
+ },
+ {
+  "id": 237,
+  "en": ": Tune"
+ },
+ {
+  "id": 238,
+  "en": ": Two-agent pipeline combining image generation with multimodal visual analysis."
+ },
+ {
+  "id": 239,
+  "en": ": Unreachable HTTP endpoints, bad commands, or slow initialization fail fast when the server initializes on the first turn, surfacing as"
+ },
+ {
+  "id": 240,
+  "en": ": Upload your own skill folders (each containing a"
+ },
+ {
+  "id": 241,
+  "en": ": Use Standard Mode ("
+ },
+ {
+  "id": 242,
+  "en": ": Verify you’re\nsigned in with a personal Google Account on an eligible plan (Google AI Pro or\nGoogle AI Ultra). In the CLI, run"
+ },
+ {
+  "id": 243,
+  "en": ": When an MCP tool returns an error or times out during execution, the runtime invokes any registered"
+ },
+ {
+  "id": 244,
+  "en": ": When an agent starts a web server on a\nlocalhost port inside the cloud environment, preview the running web app\ndirectly in a desktop browser at"
+ },
+ {
+  "id": 245,
+  "en": ": When host preflight checks detect that OS-level sandboxing cannot be enforced (for example, Linux without unprivileged user namespaces or Windows builds without process security environments), the SDK logs a startup warning and sets"
+ },
+ {
+  "id": 246,
+  "en": ": Work with"
+ },
+ {
+  "id": 247,
+  "en": ": Workspace path operations (file and directory tools,"
+ },
+ {
+  "id": 248,
+  "en": ": Wrap either synchronous"
+ },
+ {
+  "id": 249,
+  "en": ": Your local CLI interface settings (hides"
+ },
+ {
+  "id": 250,
+  "en": ": as an agent optimizes against a fixed proxy, it learns to exploit small gaps between the proxy and the true benchmark, driving the proxy score up while real performance stagnates or regresses. Simply throwing more parallel agents at the problem does not fix it either; without fast feedback to iterate on and coordination across branches, independent agents crowd onto the same obvious hotspots, duplicate each other’s search, and spend most of their budget idling on slow benchmarks."
+ },
+ {
+  "id": 251,
+  "en": ": closely trailing on MLA (2.05× vs. 2.11×) and MLA SWA (1.82× vs. 1.85×), while pulling ahead on Masked Dense MLA (2.69× vs. 2.56×), Sparse MLA (2.31× vs. 2.00×), and Streamindex TopK (1.76× vs. 1.50×) for a 2.10× overall geometric mean versus Carbon’s 1.97×."
+ },
+ {
+  "id": 252,
+  "en": ": do not add"
+ },
+ {
+  "id": 253,
+  "en": ": frozen models with"
+ },
+ {
+  "id": 254,
+  "en": ": replaces all default system instructions; optional"
+ },
+ {
+  "id": 255,
+  "en": ": supports"
+ },
+ {
+  "id": 256,
+  "en": ": the root agent can spawn subagents, and those subagents cannot spawn further children). To build multi-tier trees, combine:"
+ },
+ {
+  "id": 257,
+  "en": ";\npassing both raises"
+ },
+ {
+  "id": 258,
+  "en": "; a missing"
+ },
+ {
+  "id": 259,
+  "en": "; adds"
+ },
+ {
+  "id": 260,
+  "en": "; also required by"
+ },
+ {
+  "id": 261,
+  "en": "; attach a standard Python logging handler such as"
+ },
+ {
+  "id": 262,
+  "en": "; call"
+ },
+ {
+  "id": 263,
+  "en": "; containment always enforces"
+ },
+ {
+  "id": 264,
+  "en": "; defaults to"
+ },
+ {
+  "id": 265,
+  "en": "; expand user or relative\npaths with"
+ },
+ {
+  "id": 266,
+  "en": "; local harness steps do not populate"
+ },
+ {
+  "id": 267,
+  "en": "; local workspace containment also validates directory tools,"
+ },
+ {
+  "id": 268,
+  "en": "; mutually exclusive with"
+ },
+ {
+  "id": 269,
+  "en": "; non-serializable values or"
+ },
+ {
+  "id": 270,
+  "en": "; omitting it auto-denies at runtime on local configs and raises"
+ },
+ {
+  "id": 271,
+  "en": "; pass"
+ },
+ {
+  "id": 272,
+  "en": "; pass inputs through"
+ },
+ {
+  "id": 273,
+  "en": "; preserves prefix, truncates tail;"
+ },
+ {
+  "id": 274,
+  "en": "; requires"
+ },
+ {
+  "id": 275,
+  "en": "; sets"
+ },
+ {
+  "id": 276,
+  "en": "; still gated by safety policies)."
+ },
+ {
+  "id": 277,
+  "en": "; still requires"
+ },
+ {
+  "id": 278,
+  "en": "; supplying both or neither raises"
+ },
+ {
+  "id": 279,
+  "en": "; uses the model’s registered output limit or falls back to"
+ },
+ {
+  "id": 280,
+  "en": "; without one, each tool hook dispatch receives an independent temporary"
+ },
+ {
+  "id": 281,
+  "en": "; you can also switch with"
+ },
+ {
+  "id": 282,
+  "en": "> defaults ("
+ },
+ {
+  "id": 283,
+  "en": "A few examples use optional packages or credentials:"
+ },
+ {
+  "id": 284,
+  "en": "A focused region of code with meaningful score-weighted headroom."
+ },
+ {
+  "id": 285,
+  "en": "A local model checkpoint with LiteRT or a local OpenAI-compatible server\n(no API key required). See"
+ },
+ {
+  "id": 286,
+  "en": "A proxy evaluator built by the worker itself that checks local correctness and scores candidate edits 20× to 50× faster than the true evaluation."
+ },
+ {
+  "id": 287,
+  "en": "A target-specific yardstick:"
+ },
+ {
+  "id": 288,
+  "en": "AI cluster and kernel optimization"
+ },
+ {
+  "id": 289,
+  "en": "AI interaction design"
+ },
+ {
+  "id": 290,
+  "en": "AI platform operations"
+ },
+ {
+  "id": 291,
+  "en": "AI web services"
+ },
+ {
+  "id": 292,
+  "en": "API exponential backoff and model output retry settings."
+ },
+ {
+  "id": 293,
+  "en": "API key for Gemini Developer API (default) or Gemini Enterprise Express Mode (when"
+ },
+ {
+  "id": 294,
+  "en": "API key for the Gemini Developer API (falls back to"
+ },
+ {
+  "id": 295,
+  "en": "API key for the default Gemini Developer API backend (validated from"
+ },
+ {
+  "id": 296,
+  "en": "API key string"
+ },
+ {
+  "id": 297,
+  "en": "API reference - Antigravity SDK"
+ },
+ {
+  "id": 298,
+  "en": "API reference - Antigravity SDK Antigravity SDK Antigravity SDK"
+ },
+ {
+  "id": 299,
+  "en": "API reference - Antigravity SDK | Google Antigravity Docs"
+ },
+ {
+  "id": 300,
+  "en": "API retries ("
+ },
+ {
+  "id": 301,
+  "en": "API usage analysis and product demo"
+ },
+ {
+  "id": 302,
+  "en": "API, disk-backed session persistence ("
+ },
+ {
+  "id": 303,
+  "en": "APIs, client libraries, and programmatic agent updates"
+ },
+ {
+  "id": 304,
+  "en": "AST rules before execution and raise"
+ },
+ {
+  "id": 305,
+  "en": "AST validation rules and source helpers"
+ },
+ {
+  "id": 306,
+  "en": "Aborting turns with"
+ },
+ {
+  "id": 307,
+  "en": "Aborts the active turn on the backend (no-op if already finished), raising"
+ },
+ {
+  "id": 308,
+  "en": "Aborts the active turn on the backend (safe no-op if already finished)."
+ },
+ {
+  "id": 309,
+  "en": "Absolute path override for the"
+ },
+ {
+  "id": 310,
+  "en": "Absolute path overriding default"
+ },
+ {
+  "id": 311,
+  "en": "Absolute path to a"
+ },
+ {
+  "id": 312,
+  "en": "Abstract base class for model endpoints."
+ },
+ {
+  "id": 313,
+  "en": "Accepted values"
+ },
+ {
+  "id": 314,
+  "en": "Accepts a JSON Schema mapping"
+ },
+ {
+  "id": 315,
+  "en": "Access plugins, MCP, skills, and hooks configurations instantly with slash commands, quickly enhancing your workflow."
+ },
+ {
+  "id": 316,
+  "en": "Accessible through"
+ },
+ {
+  "id": 317,
+  "en": "Account hierarchy and targeting pipeline"
+ },
+ {
+  "id": 318,
+  "en": "Account whitespace and territory sizing"
+ },
+ {
+  "id": 319,
+  "en": "Accumulated token usage across all model calls in the turn, snapshotted when the stream finishes."
+ },
+ {
+  "id": 320,
+  "en": "Accumulated token usage snapshot for the workflow turn (inherited from"
+ },
+ {
+  "id": 321,
+  "en": "Acquires and releases the reentrant lock as a context manager."
+ },
+ {
+  "id": 322,
+  "en": "Across all five DeepSeek-V4 kernels, the agents consistently unlocked 1.50× to 2.69× speedups while passing every correctness and tolerance test. Rather than making narrow parameter tweaks, worker agents isolated individual kernel stages, built fast per-stage yardsticks, explored different tiling, memory-layout, and scheduling strategies in parallel, and combined complementary gains into verified end-to-end kernels."
+ },
+ {
+  "id": 323,
+  "en": "Active Layer 2"
+ },
+ {
+  "id": 324,
+  "en": "Active conversation identifier reported by the connection ("
+ },
+ {
+  "id": 325,
+  "en": "Active step span"
+ },
+ {
+  "id": 326,
+  "en": "Active turn aborted programmatically using"
+ },
+ {
+  "id": 327,
+  "en": "Add Skill"
+ },
+ {
+  "id": 328,
+  "en": "Add or update an MCP server in"
+ },
+ {
+  "id": 329,
+  "en": "Added a Hide name and email toggle in Settings under Account to mask your display name, email address, and profile photo across Antigravity when screen-sharing or streaming."
+ },
+ {
+  "id": 330,
+  "en": "Added a toggle for the message box context and quota indicator in Settings under Appearance and Advanced Settings. The toggle is available by default on personal plans and stays off until you enable it."
+ },
+ {
+  "id": 331,
+  "en": "Added seasonal Frost and Snow Dust effects on the message box through January 1, 2027, with a hover-reveal Hide snow button in the top-right corner of the snowfall area to dismiss them."
+ },
+ {
+  "id": 332,
+  "en": "Added support in Settings under Browser for listing cookies by site, deleting cookies for an individual site, and clearing all built-in browser data for the signed-in account."
+ },
+ {
+  "id": 333,
+  "en": "Added thumbs up and thumbs down buttons below the post-call transcript card to rate a Live Voice call."
+ },
+ {
+  "id": 334,
+  "en": "Additional exports in"
+ },
+ {
+  "id": 335,
+  "en": "Advanced cases that require full control over every token in the system prompt."
+ },
+ {
+  "id": 336,
+  "en": "Advanced endpoint options with"
+ },
+ {
+  "id": 337,
+  "en": "Advanced endpoint options with GeminiAPIEndpoint"
+ },
+ {
+  "id": 338,
+  "en": "Adversarial yardstick"
+ },
+ {
+  "id": 339,
+  "en": "After"
+ },
+ {
+  "id": 340,
+  "en": "After a tool call succeeds, with its output (failed or cancelled calls dispatch"
+ },
+ {
+  "id": 341,
+  "en": "After a turn finishes, with the aggregated response text."
+ },
+ {
+  "id": 342,
+  "en": "After draining a"
+ },
+ {
+  "id": 343,
+  "en": "Agent Skills package reusable instructions and domain workflows following the"
+ },
+ {
+  "id": 344,
+  "en": "Agent behavior"
+ },
+ {
+  "id": 345,
+  "en": "Agent capabilities overview - IDE extensions"
+ },
+ {
+  "id": 346,
+  "en": "Agent capabilities overview - IDE extensions IDE extensions Features"
+ },
+ {
+  "id": 347,
+  "en": "Agent capabilities overview | Google Antigravity Docs"
+ },
+ {
+  "id": 348,
+  "en": "Agent configuration classes"
+ },
+ {
+  "id": 349,
+  "en": "Agent customizations"
+ },
+ {
+  "id": 350,
+  "en": "Agent skills and rules"
+ }
+]

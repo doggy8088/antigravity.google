@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "Per-user 5-hour and weekly quota shared with Gemini agent ("
+ },
+ {
+  "id": 2,
+  "en": "Per-user quota activity"
+ },
+ {
+  "id": 3,
+  "en": "Permission checked"
+ },
+ {
+  "id": 4,
+  "en": "Permissions and agent settings"
+ },
+ {
+  "id": 5,
+  "en": "Permissions, Appearance, and Environment"
+ },
+ {
+  "id": 6,
+  "en": "Perplexity API external documentation"
+ },
+ {
+  "id": 7,
+  "en": "Persistent remote server managed from a desktop window (VS Code Remote - SSH model)"
+ },
+ {
+  "id": 8,
+  "en": "Personal Gemini API key"
+ },
+ {
+  "id": 9,
+  "en": "Personal Google Accounts and eligible Google Workspace accounts (Android, iOS, and iPadOS)"
+ },
+ {
+  "id": 10,
+  "en": "Personal Google Accounts and eligible admin-enabled Google Workspace accounts work on Android, iOS, and iPadOS (Gemini Enterprise is not supported on mobile). See"
+ },
+ {
+  "id": 11,
+  "en": "Pick"
+ },
+ {
+  "id": 12,
+  "en": "Pick a built-in dark or light preset or select a custom theme plugin."
+ },
+ {
+  "id": 13,
+  "en": "Pick a category and start from a standalone prompt in a new conversation. Click"
+ },
+ {
+  "id": 14,
+  "en": "Pick your model, thinking effort (Low, Medium, High, Extra, or Max where supported), and permission preset ("
+ },
+ {
+  "id": 15,
+  "en": "Picking a single past conversation to reopen, grouping by workspace, or importing a conversation from the Antigravity App"
+ },
+ {
+  "id": 16,
+  "en": "Pin or unpin"
+ },
+ {
+  "id": 17,
+  "en": "Pinned conversations."
+ },
+ {
+  "id": 18,
+  "en": "Pinning and archiving stay in sync with the\nAntigravity App and the web."
+ },
+ {
+  "id": 19,
+  "en": "Plan and AI credits"
+ },
+ {
+  "id": 20,
+  "en": "Plan details, model quota, and AI credit overages ("
+ },
+ {
+  "id": 21,
+  "en": "Plan or setting"
+ },
+ {
+  "id": 22,
+  "en": "Planner (Orchestrator Model)"
+ },
+ {
+  "id": 23,
+  "en": "Planner plans first"
+ },
+ {
+  "id": 24,
+  "en": "Plans and quota usage across surfaces"
+ },
+ {
+  "id": 25,
+  "en": "Plugins and agent skills"
+ },
+ {
+  "id": 26,
+  "en": "Plugins in the Antigravity Marketplace"
+ },
+ {
+  "id": 27,
+  "en": "Plugins, Permissions, Environment, and Appearance"
+ },
+ {
+  "id": 28,
+  "en": "Polish"
+ },
+ {
+  "id": 29,
+  "en": "Port for the local"
+ },
+ {
+  "id": 30,
+  "en": "Port for the web UI in"
+ },
+ {
+  "id": 31,
+  "en": "Portuguese (Brazil)"
+ },
+ {
+  "id": 32,
+  "en": "Prefer the terminal? Follow the"
+ },
+ {
+  "id": 33,
+  "en": "Preferences"
+ },
+ {
+  "id": 34,
+  "en": "Preferences /\nAgent / System"
+ },
+ {
+  "id": 35,
+  "en": "Prepaid credits expire"
+ },
+ {
+  "id": 36,
+  "en": "Prepends the waiting count to your window title\n(including custom"
+ },
+ {
+  "id": 37,
+  "en": "Preset availability and"
+ },
+ {
+  "id": 38,
+  "en": "Preset availability and v2.39.0 consolidation"
+ },
+ {
+  "id": 39,
+  "en": "Preset consolidation and Auto availability"
+ },
+ {
+  "id": 40,
+  "en": "Prevent sleep"
+ },
+ {
+  "id": 41,
+  "en": "Preview and approve inline"
+ },
+ {
+  "id": 42,
+  "en": "Previous section"
+ },
+ {
+  "id": 43,
+  "en": "Print and headless flags"
+ },
+ {
+  "id": 44,
+  "en": "Prints status ("
+ },
+ {
+  "id": 45,
+  "en": "Pro Paid"
+ },
+ {
+  "id": 46,
+  "en": "Pro Trial"
+ },
+ {
+  "id": 47,
+  "en": "Progress reviews"
+ },
+ {
+  "id": 48,
+  "en": "Project settings and standalone conversations"
+ },
+ {
+  "id": 49,
+  "en": "Project settings apply exclusively within a single project and can override\nglobal defaults:"
+ },
+ {
+  "id": 50,
+  "en": "Project switcher"
+ },
+ {
+  "id": 51,
+  "en": "Prompts for confirmation in the footer, then permanently deletes the conversation."
+ },
+ {
+  "id": 52,
+  "en": "Prompts for interactive diff review before editing/creating files; evaluates shell commands against"
+ },
+ {
+  "id": 53,
+  "en": "Push your local app to a GitHub repository (or upload the files as a"
+ },
+ {
+  "id": 54,
+  "en": "Put global flags before the subcommand:"
+ },
+ {
+  "id": 55,
+  "en": "QR code"
+ },
+ {
+  "id": 56,
+  "en": "QR pairing button in the top bar,"
+ },
+ {
+  "id": 57,
+  "en": "Quick\nSettings tiles and floating Bubbles."
+ },
+ {
+  "id": 58,
+  "en": "Quick check inside chat"
+ },
+ {
+  "id": 59,
+  "en": "Quickest setup using the Gemini Developer API:"
+ },
+ {
+  "id": 60,
+  "en": "Quota and Console"
+ },
+ {
+  "id": 61,
+  "en": "Quote and invoice builder"
+ },
+ {
+  "id": 62,
+  "en": "Reached the 10-app Starter Tier limit"
+ },
+ {
+  "id": 63,
+  "en": "Read the"
+ },
+ {
+  "id": 64,
+  "en": "Read the Agent View docs"
+ },
+ {
+  "id": 65,
+  "en": "Reading a digest inspects stored turn steps directly and"
+ },
+ {
+  "id": 66,
+  "en": "Reading and writing inside your project directory is allowed. Non-workspace files ask, except under"
+ },
+ {
+  "id": 67,
+  "en": "Record work, get insights about your time."
+ },
+ {
+  "id": 68,
+  "en": "Reference files with @, run / actions, pick Gemini models, and toggle Auto permissions right from your browser tab."
+ },
+ {
+  "id": 69,
+  "en": "Remap shortcuts"
+ },
+ {
+  "id": 70,
+  "en": "Remote 64-bit Linux host"
+ },
+ {
+  "id": 71,
+  "en": "Remote Agents (cloud)"
+ },
+ {
+  "id": 72,
+  "en": "Remote Agents option missing or won’t start"
+ },
+ {
+  "id": 73,
+  "en": "Remote Agents sessions"
+ },
+ {
+  "id": 74,
+  "en": "Remote Control and scope"
+ },
+ {
+  "id": 75,
+  "en": "Remote Control integration"
+ },
+ {
+  "id": 76,
+  "en": "Remote Control sessions"
+ },
+ {
+  "id": 77,
+  "en": "Rename"
+ },
+ {
+  "id": 78,
+  "en": "Rename, archive, restore, or delete the selected row with\nits function key (see"
+ },
+ {
+  "id": 79,
+  "en": "Reply"
+ },
+ {
+  "id": 80,
+  "en": "Reply in chat (for example,"
+ },
+ {
+  "id": 81,
+  "en": "Requirements and fallback"
+ },
+ {
+  "id": 82,
+  "en": "Requires"
+ },
+ {
+  "id": 83,
+  "en": "Requires Android biometrics or your device screen lock before connecting to paired computers."
+ },
+ {
+  "id": 84,
+  "en": "Research legal topics, compare business structures, explore LLC formation packages, and connect with licensed LegalZoom attorneys via MCP."
+ },
+ {
+  "id": 85,
+  "en": "Reseller-managed (resold) Google Workspace accounts"
+ },
+ {
+  "id": 86,
+  "en": "Resize panes:"
+ },
+ {
+  "id": 87,
+  "en": "Resolution order"
+ },
+ {
+  "id": 88,
+  "en": "Resource"
+ },
+ {
+  "id": 89,
+  "en": "Restores the Language setting in Appearance for returning signed-in users."
+ },
+ {
+  "id": 90,
+  "en": "Restores the most recently archived conversation while the"
+ },
+ {
+  "id": 91,
+  "en": "Return focus to the list with"
+ },
+ {
+  "id": 92,
+  "en": "Review and confirm acceptance in chat so Antigravity can finish provisioning your no-cost Starter Tier project."
+ },
+ {
+  "id": 93,
+  "en": "Review pull requests, triage issues, debug GitHub Actions runs, and call the GitHub API from your AI tools. Sets up the official gh CLI for you."
+ },
+ {
+  "id": 94,
+  "en": "Reviewable artifacts"
+ },
+ {
+  "id": 95,
+  "en": "Rings the terminal bell and shows a desktop notification when a session needs input or finishes while unfocused."
+ },
+ {
+  "id": 96,
+  "en": "Role setting"
+ },
+ {
+  "id": 97,
+  "en": "Romanian"
+ },
+ {
+  "id": 98,
+  "en": "Row shows"
+ },
+ {
+  "id": 99,
+  "en": "Run /config (or /settings) in any CLI session to filter, inspect, and save non-default settings without editing JSON manually."
+ },
+ {
+  "id": 100,
+  "en": "Run a slash command:"
+ },
+ {
+  "id": 101,
+  "en": "Run agy --hub to open Antigravity’s visual workspace in any browser at http://localhost:4400—ideal for headless Linux, WSL, containers, ssh -L devboxes, or non-VS Code editors."
+ },
+ {
+  "id": 102,
+  "en": "Run an always-on daemon"
+ },
+ {
+  "id": 103,
+  "en": "Run persistent background scripts, recurring automations, and event handlers alongside Antigravity, with automatic startup and restarts."
+ },
+ {
+  "id": 104,
+  "en": "Run with an embedded local server instead of attaching to or starting a"
+ },
+ {
+  "id": 105,
+  "en": "Running the browser subagent in the Antigravity App (using /browser or plain language on eligible accounts): watch the subagent open localhost:5174/checkout in a built-in browser tab, reproduce a calculation bug with the live animated cursor, and verify the updated total after applying a code fix."
+ },
+ {
+  "id": 106,
+  "en": "Runs agent commands inside the sandbox ("
+ },
+ {
+  "id": 107,
+  "en": "Runs on localhost:4400 directly from the CLI binary—giving you the conversation stream, test verification, and file change summary with zero desktop install."
+ },
+ {
+  "id": 108,
+  "en": "Runs the shared server in the foreground (same as running"
+ },
+ {
+  "id": 109,
+  "en": "Russian"
+ },
+ {
+  "id": 110,
+  "en": "Safely restarts the server (or starts one if inactive). Lists active conversations and prompts"
+ },
+ {
+  "id": 111,
+  "en": "Same"
+ },
+ {
+  "id": 112,
+  "en": "Scaling and deployment"
+ },
+ {
+  "id": 113,
+  "en": "Scan QR code to download Google Antigravity"
+ },
+ {
+  "id": 114,
+  "en": "Scan QR code to download Google Antigravity on the App Store"
+ },
+ {
+  "id": 115,
+  "en": "Scan QR code to get Google Antigravity on Google Play"
+ },
+ {
+  "id": 116,
+  "en": "Scan the pairing QR code shown under"
+ },
+ {
+  "id": 117,
+  "en": "Scan with Antigravity Mobile to connect directly to this device."
+ },
+ {
+  "id": 118,
+  "en": "Scan with your phone"
+ },
+ {
+  "id": 119,
+  "en": "Scenario"
+ },
+ {
+  "id": 120,
+  "en": "Scheduled recurring tasks"
+ },
+ {
+  "id": 121,
+  "en": "Scroll the list:"
+ },
+ {
+  "id": 122,
+  "en": "Search across settings or jump to Preferences, Agent (Models, Usage, Permissions, Browser), and System."
+ },
+ {
+  "id": 123,
+  "en": "Search and filter"
+ },
+ {
+  "id": 124,
+  "en": "Search and sidebar"
+ },
+ {
+  "id": 125,
+  "en": "Search bar actions:"
+ },
+ {
+  "id": 126,
+  "en": "Search filter"
+ },
+ {
+  "id": 127,
+  "en": "Search global trademark registers, patent databases, and IP litigation records with Clarivate IPOne (CompuMark, Derwent, and Darts-IP)."
+ },
+ {
+  "id": 128,
+  "en": "Search the live web and read public pages with Bright Data. Pages come back as clean markdown, one at a time or up to five in a single call."
+ },
+ {
+  "id": 129,
+  "en": "Search the live web, fetch content from known URLs, and get cited answers, step-by-step reasoning, and deep research in Antigravity via Perplexity"
+ },
+ {
+  "id": 130,
+  "en": "Search your firm"
+ },
+ {
+  "id": 131,
+  "en": "Search, summarise and answer questions about the contracts in your Juro repository, create contracts from your Juro templates, update contract details, upload and download documents, and send contr…"
+ },
+ {
+  "id": 132,
+  "en": "Second press (grow or close):"
+ },
+ {
+  "id": 133,
+  "en": "Section titled “Access a remote machine over SSH”"
+ },
+ {
+  "id": 134,
+  "en": "Section titled “Account and feedback”"
+ },
+ {
+  "id": 135,
+  "en": "Section titled “Adaptive foldable, tablet, iPhone Duo, and iPad split view”"
+ },
+ {
+  "id": 136,
+  "en": "Section titled “Agent View and shared local server”"
+ },
+ {
+  "id": 137,
+  "en": "Section titled “Agent View”"
+ },
+ {
+  "id": 138,
+  "en": "Section titled “Antigravity Web”"
+ },
+ {
+  "id": 139,
+  "en": "Section titled “Backends and Google Cloud APIs”"
+ },
+ {
+  "id": 140,
+  "en": "Section titled “Booking portal”"
+ },
+ {
+  "id": 141,
+  "en": "Section titled “Browser game”"
+ },
+ {
+  "id": 142,
+  "en": "Section titled “Business”"
+ },
+ {
+  "id": 143,
+  "en": "Section titled “Check quota and usage”"
+ },
+ {
+  "id": 144,
+  "en": "Section titled “Check your usage and quota”"
+ },
+ {
+  "id": 145,
+  "en": "Section titled “Choose how to access Antigravity”"
+ },
+ {
+  "id": 146,
+  "en": "Section titled “ChromeOS display errors”"
+ },
+ {
+  "id": 147,
+  "en": "Section titled “Compatible and incompatible flags”"
+ },
+ {
+  "id": 148,
+  "en": "Section titled “Custom .cloud.run domains”"
+ },
+ {
+  "id": 149,
+  "en": "Section titled “Deploy and host apps”"
+ },
+ {
+  "id": 150,
+  "en": "Section titled “Detach and reattach”"
+ },
+ {
+  "id": 151,
+  "en": "Section titled “Differences from the desktop app”"
+ },
+ {
+  "id": 152,
+  "en": "Section titled “Display language”"
+ },
+ {
+  "id": 153,
+  "en": "Section titled “Full-screen mode”"
+ },
+ {
+  "id": 154,
+  "en": "Section titled “Inspect diffs on phones, foldables, tablets, iPhone Duo, and iPad”"
+ },
+ {
+  "id": 155,
+  "en": "Section titled “Just for fun”"
+ },
+ {
+  "id": 156,
+  "en": "Section titled “Launch options”"
+ },
+ {
+  "id": 157,
+  "en": "Section titled “Layouts and display”"
+ },
+ {
+  "id": 158,
+  "en": "Section titled “Manage conversations”"
+ },
+ {
+  "id": 159,
+  "en": "Section titled “Manage the server”"
+ },
+ {
+  "id": 160,
+  "en": "Section titled “Managing live apps in the sidecar”"
+ },
+ {
+  "id": 161,
+  "en": "Section titled “Mobile settings”"
+ },
+ {
+  "id": 162,
+  "en": "Section titled “Preferences”"
+ },
+ {
+  "id": 163,
+  "en": "Section titled “Preview and approve inline”"
+ },
+ {
+  "id": 164,
+  "en": "Section titled “Project settings and standalone conversations”"
+ },
+ {
+  "id": 165,
+  "en": "Section titled “Remap shortcuts”"
+ },
+ {
+  "id": 166,
+  "en": "Section titled “Remote Agents sessions”"
+ },
+ {
+  "id": 167,
+  "en": "Section titled “Remote Control integration”"
+ },
+ {
+  "id": 168,
+  "en": "Section titled “Search and filter”"
+ },
+ {
+  "id": 169,
+  "en": "Section titled “Sections and status”"
+ },
+ {
+  "id": 170,
+  "en": "Section titled “Settings areas”"
+ },
+ {
+  "id": 171,
+  "en": "Section titled “Shared data and customizations”"
+ },
+ {
+  "id": 172,
+  "en": "Section titled “Shared local CLI server”"
+ },
+ {
+  "id": 173,
+  "en": "Section titled “Supported languages”"
+ },
+ {
+  "id": 174,
+  "en": "Section titled “System”"
+ },
+ {
+  "id": 175,
+  "en": "Section titled “Teams and groups”"
+ },
+ {
+  "id": 176,
+  "en": "Section titled “Tier limits”"
+ },
+ {
+  "id": 177,
+  "en": "Section titled “Update a running server”"
+ },
+ {
+  "id": 178,
+  "en": "Section titled “Using /usage in ACP editors”"
+ },
+ {
+  "id": 179,
+  "en": "Section titled “Web UI ()”"
+ },
+ {
+  "id": 180,
+  "en": "Section titled “Web UI (agy --hub)”"
+ },
+ {
+  "id": 181,
+  "en": "Section titled “Web settings”"
+ },
+ {
+  "id": 182,
+  "en": "Section titled “What works in --hub vs. desktop Antigravity App”"
+ },
+ {
+  "id": 183,
+  "en": "Section titled “What’s included”"
+ },
+ {
+  "id": 184,
+  "en": "Section titled “When to use Agent View”"
+ },
+ {
+  "id": 185,
+  "en": "Section titled “When to use agy --hub”"
+ },
+ {
+  "id": 186,
+  "en": "Sections and status"
+ },
+ {
+  "id": 187,
+  "en": "Security, feature, and model policies for all three plans live in the Gemini Admin Console below. All policies apply organization-wide within"
+ },
+ {
+  "id": 188,
+  "en": "See the Linux upgrade guide"
+ },
+ {
+  "id": 189,
+  "en": "Select Orchestrator on eligible Pro, Ultra, Workspace, and Enterprise plans to pair a planner model (Gemini Neon by default, Gemini Carbon, Claude Opus 5.5, or Gemini Argon on Enterprise) with a fast executor model (Gemini Helium by default, or Gemini Hydrogen where Gemini Helium is unavailable)."
+ },
+ {
+  "id": 190,
+  "en": "Select any region below to inspect how the interactive"
+ },
+ {
+  "id": 191,
+  "en": "Select as primary agent"
+ },
+ {
+  "id": 192,
+  "en": "Select or open a row:"
+ },
+ {
+  "id": 193,
+  "en": "Sentry"
+ },
+ {
+  "id": 194,
+  "en": "Separate"
+ },
+ {
+  "id": 195,
+  "en": "Separate sign-in profile"
+ },
+ {
+  "id": 196,
+  "en": "Serve Antigravity’s visual browser workspace directly from the CLI on a local HTTP port ("
+ },
+ {
+  "id": 197,
+  "en": "Serve the"
+ },
+ {
+  "id": 198,
+  "en": "Serve the Web UI on a local port instead of the terminal UI ("
+ },
+ {
+  "id": 199,
+  "en": "Serves the"
+ },
+ {
+  "id": 200,
+  "en": "Service list"
+ },
+ {
+  "id": 201,
+  "en": "Session isolation"
+ },
+ {
+  "id": 202,
+  "en": "Session stops when SSH disconnects"
+ },
+ {
+  "id": 203,
+  "en": "Set a monthly maximum on auto-reload to cap replenishment. Per-project and per-user spend caps aren’t available on Workspace prepaid credits."
+ },
+ {
+  "id": 204,
+  "en": "Set one-time timers or five-field cron schedules with /schedule to wake an agent inside your conversation without blocking your work."
+ },
+ {
+  "id": 205,
+  "en": "Set system, light, or dark mode, contrast level, font family, and UI font size."
+ },
+ {
+  "id": 206,
+  "en": "Sets the color palette used by both Agent View and the single-conversation view. See"
+ },
+ {
+  "id": 207,
+  "en": "Setting and key"
+ },
+ {
+  "id": 208,
+  "en": "Setting or exporting"
+ },
+ {
+  "id": 209,
+  "en": "Settings > Appearance in the Antigravity App showing Chat conversation steps, Language (System default), Theme, Contrast, Font, Font size, and Dark Theme preset controls"
+ },
+ {
+  "id": 210,
+  "en": "Settings > Browser in the Antigravity App showing Built-in Browser preferences (Open links in, Download location, Browsing data Manage and Clear) and Browser Subagent execution policy and actuation rules"
+ },
+ {
+  "id": 211,
+  "en": "Settings > Environments in the Antigravity App showing the Remote Control section with Enable Remote Control toggled on, Device name, and the pairing QR code"
+ },
+ {
+  "id": 212,
+  "en": "Settings > General in the Antigravity App showing Search settings and the Preferences, Agent, and System sidebar alongside Interface Layout (Knowledge Work and Software Engineering), Input Box, and Application controls"
+ },
+ {
+  "id": 213,
+  "en": "Settings > Permissions in the Antigravity App showing Global Permissions with Permission preset, Tool permissions, and Network access rules"
+ },
+ {
+  "id": 214,
+  "en": "Settings areas"
+ },
+ {
+  "id": 215,
+  "en": "Settings list and values"
+ },
+ {
+  "id": 216,
+  "en": "Settings on Android opens as a full-screen sheet with dedicated cards for Account, Manage plugins, Appearance, Data"
+ },
+ {
+  "id": 217,
+  "en": "Settings on iOS and iPadOS groups Usage, Plugins, Appearance, and Notifications in one card with Done in the top right and Sign out at the bottom."
+ },
+ {
+  "id": 218,
+  "en": "Shared Server"
+ },
+ {
+  "id": 219,
+  "en": "Shared Server ("
+ },
+ {
+  "id": 220,
+  "en": "Shared apps for friends and family"
+ },
+ {
+  "id": 221,
+  "en": "Shared data and customizations"
+ },
+ {
+  "id": 222,
+  "en": "Shared global customizations"
+ },
+ {
+  "id": 223,
+  "en": "Shared group trip planner"
+ },
+ {
+  "id": 224,
+  "en": "Shared local CLI server"
+ },
+ {
+  "id": 225,
+  "en": "Shared-server flags and subcommands"
+ },
+ {
+  "id": 226,
+  "en": "Shell expansions and redirects"
+ },
+ {
+  "id": 227,
+  "en": "Show less"
+ },
+ {
+  "id": 228,
+  "en": "Show live shortcut list"
+ },
+ {
+  "id": 229,
+  "en": "Show more"
+ },
+ {
+  "id": 230,
+  "en": "Show only conversations waiting on your approval, choice, or input."
+ },
+ {
+  "id": 231,
+  "en": "Show system notifications and play audio chimes when your action is needed or the agent finishes."
+ },
+ {
+  "id": 232,
+  "en": "Shows connection status (Direct, Relayed, or Offline), inline Retry actions, and the per-machine menu."
+ },
+ {
+  "id": 233,
+  "en": "Shows each option alongside its active value, including Agent Mode, Artifact Review, and Color Scheme."
+ },
+ {
+  "id": 234,
+  "en": "Shows up to 3 dismissible prompts on"
+ },
+ {
+  "id": 235,
+  "en": "Shut down Linux"
+ },
+ {
+  "id": 236,
+  "en": "Side-by-side Review diff and Commit"
+ },
+ {
+  "id": 237,
+  "en": "Sign in and choose your workspace setup:"
+ },
+ {
+  "id": 238,
+  "en": "Sign in and resume:"
+ },
+ {
+  "id": 239,
+  "en": "Sign in directly in that tab (or sign in ahead of time in any built-in browser tab)."
+ },
+ {
+  "id": 240,
+  "en": "Sign in with"
+ },
+ {
+  "id": 241,
+  "en": "Sign out"
+ },
+ {
+  "id": 242,
+  "en": "Single plan"
+ },
+ {
+  "id": 243,
+  "en": "Single supported region, scales to zero, 1 max instance per service, no startup CPU boost, direct upload of prebuilt files ("
+ },
+ {
+  "id": 244,
+  "en": "Single-plan accounts (such as"
+ },
+ {
+  "id": 245,
+  "en": "Single-use and exact-match:"
+ },
+ {
+  "id": 246,
+  "en": "Sinhala"
+ },
+ {
+  "id": 247,
+  "en": "Site navigation ("
+ },
+ {
+  "id": 248,
+  "en": "Sites, APIs, and interactive fun"
+ },
+ {
+  "id": 249,
+  "en": "Skills, plugins, and hooks"
+ },
+ {
+  "id": 250,
+  "en": "Small-business booking portal"
+ },
+ {
+  "id": 251,
+  "en": "Small-business tools"
+ },
+ {
+  "id": 252,
+  "en": "Spanish (Latin America)"
+ },
+ {
+  "id": 253,
+  "en": "Spanish (Spain)"
+ },
+ {
+  "id": 254,
+  "en": "Spawn concurrent subagents for builds, multi-file edits, or browser checks while keeping your main conversation focused."
+ },
+ {
+  "id": 255,
+  "en": "Standalone IDE"
+ },
+ {
+  "id": 256,
+  "en": "Standalone archive with manual updates."
+ },
+ {
+  "id": 257,
+  "en": "Standalone archives (manual updates):"
+ },
+ {
+  "id": 258,
+  "en": "Standard Google Cloud billing"
+ },
+ {
+  "id": 259,
+  "en": "Standard Google Cloud project quotas"
+ },
+ {
+  "id": 260,
+  "en": "Standard Google Maps Platform and Google Workspace APIs"
+ },
+ {
+  "id": 261,
+  "en": "Start a"
+ },
+ {
+  "id": 262,
+  "en": "Start a conversation"
+ },
+ {
+  "id": 263,
+  "en": "Start a new conversation in the pane"
+ },
+ {
+  "id": 264,
+  "en": "Start new runs against connected GitHub repositories and branches—or launch a standalone cloud run without a project—directly from your Android phone, foldable, or tablet, iPhone, iPhone Duo, or iPad, and continue existing cloud projects."
+ },
+ {
+  "id": 265,
+  "en": "Start the web UI server from your project directory:"
+ },
+ {
+  "id": 266,
+  "en": "Start typing immediately to filter all 20+ settings by name."
+ },
+ {
+  "id": 267,
+  "en": "Starter Tier\nproject (shared across supported Google tools, with no fixed expiration and no\ncredit card required), or you can deploy to any existing billed Google Cloud\nproject:"
+ },
+ {
+  "id": 268,
+  "en": "Starter Tier connected services"
+ },
+ {
+  "id": 269,
+  "en": "Starter Tier eligibility requires no active or prior paid Cloud Billing account, sufficient account activity, and a supported territory (see"
+ },
+ {
+  "id": 270,
+  "en": "Starter Tier fallback"
+ },
+ {
+  "id": 271,
+  "en": "Starter Tier services"
+ },
+ {
+  "id": 272,
+  "en": "Starter Tier uploads your prebuilt workspace directly ("
+ },
+ {
+  "id": 273,
+  "en": "Starting Remote Control after"
+ },
+ {
+  "id": 274,
+  "en": "Starts a standalone session."
+ },
+ {
+  "id": 275,
+  "en": "Starts the shared server in the background. If one is already running, leaves it untouched and warns if a newer CLI version is installed."
+ },
+ {
+  "id": 276,
+  "en": "Status bar: click"
+ },
+ {
+  "id": 277,
+  "en": "Status line"
+ },
+ {
+  "id": 278,
+  "en": "Status line:"
+ },
+ {
+  "id": 279,
+  "en": "Stay in full-screen mode for single chats:"
+ },
+ {
+  "id": 280,
+  "en": "Stay synced across devices"
+ },
+ {
+  "id": 281,
+  "en": "Steady hollow dot: open in another standalone terminal (read-only; shows"
+ },
+ {
+  "id": 282,
+  "en": "Steer the CLI from anywhere"
+ },
+ {
+  "id": 283,
+  "en": "Step left when no text cursor moves"
+ },
+ {
+  "id": 284,
+  "en": "Step one layout left (or open Agent View)"
+ },
+ {
+  "id": 285,
+  "en": "Step one layout left / open Agent View"
+ },
+ {
+  "id": 286,
+  "en": "Step one layout right"
+ },
+ {
+  "id": 287,
+  "en": "Step one layout right (toward single chat)"
+ },
+ {
+  "id": 288,
+  "en": "Step right when no text cursor moves"
+ },
+ {
+  "id": 289,
+  "en": "Steps one"
+ },
+ {
+  "id": 290,
+  "en": "Stop active work"
+ },
+ {
+  "id": 291,
+  "en": "Stop and take over:"
+ },
+ {
+  "id": 292,
+  "en": "Stop running or waiting conversation"
+ },
+ {
+  "id": 293,
+  "en": "Stops the running local shared server immediately without prompting, interrupting any active turns."
+ },
+ {
+  "id": 294,
+  "en": "Subcommand-executing flags"
+ },
+ {
+  "id": 295,
+  "en": "Submit code"
+ },
+ {
+  "id": 296,
+  "en": "Supported IDE extensions"
+ },
+ {
+  "id": 297,
+  "en": "Supported languages"
+ },
+ {
+  "id": 298,
+  "en": "Supported on web, desktop App, CLI, and"
+ },
+ {
+  "id": 299,
+  "en": "Supports Android phones, foldables, and tablets (including adaptive two-pane split view on 600dp+ unfolded foldable and tablet displays). Google Play also serves Googlebook desktop from the same listing."
+ },
+ {
+  "id": 300,
+  "en": "Supports personal Google Accounts plus eligible"
+ },
+ {
+  "id": 301,
+  "en": "Surface / capability"
+ },
+ {
+  "id": 302,
+  "en": "Surface or mode"
+ },
+ {
+  "id": 303,
+  "en": "Surface or plan"
+ },
+ {
+  "id": 304,
+  "en": "Swedish"
+ },
+ {
+  "id": 305,
+  "en": "Switch Google Accounts or sign out from the Google Account menu at the top of Settings."
+ },
+ {
+  "id": 306,
+  "en": "Switch apps freely—Antigravity keeps running in the cloud sandbox and sends private lock-screen alerts ("
+ },
+ {
+  "id": 307,
+  "en": "Switch between Default summaries and Verbose tool step detail."
+ },
+ {
+  "id": 308,
+  "en": "Switch between the simplified Knowledge Work layout and the full Software Engineering interface."
+ },
+ {
+  "id": 309,
+  "en": "Switch from an older"
+ },
+ {
+  "id": 310,
+  "en": "Switch plans, hide name and email, toggle telemetry, or send feedback."
+ },
+ {
+  "id": 311,
+  "en": "Switch to the auto-updating"
+ },
+ {
+  "id": 312,
+  "en": "Switching and relaunch"
+ },
+ {
+  "id": 313,
+  "en": "Switching custom agents and inspecting or stopping background subagents inside your active conversation"
+ },
+ {
+  "id": 314,
+  "en": "Switching plans or projects"
+ },
+ {
+  "id": 315,
+  "en": "Synced pins and archives:"
+ },
+ {
+  "id": 316,
+  "en": "System > Environments hosts Remote Control pairing, cloud network secrets, environment variables, and WSL setup on Windows."
+ },
+ {
+  "id": 317,
+  "en": "Tab and inline editing"
+ },
+ {
+  "id": 318,
+  "en": "Tab autocomplete and navigation"
+ },
+ {
+  "id": 319,
+  "en": "Tap"
+ },
+ {
+  "id": 320,
+  "en": "Tap + in the top-right corner to scan a Remote Control QR code from your desktop app."
+ },
+ {
+  "id": 321,
+  "en": "Tap the QR icon in the Connected machines header to pair a new desktop computer."
+ },
+ {
+  "id": 322,
+  "en": "Team and community hubs"
+ },
+ {
+  "id": 323,
+  "en": "Teams and groups"
+ },
+ {
+  "id": 324,
+  "en": "Terminal and web UI"
+ },
+ {
+  "id": 325,
+  "en": "Terminal running agy --hub in checkout-api and printing the Server version, CLI version, local server URL on localhost port 4400 with a session bootstrap token, and local-only ssh -L forwarding notice"
+ },
+ {
+  "id": 326,
+  "en": "Terminal split view"
+ },
+ {
+  "id": 327,
+  "en": "Terminal window title:"
+ },
+ {
+  "id": 328,
+  "en": "Terms of\nService"
+ },
+ {
+  "id": 329,
+  "en": "Terms of Service prompt during first deploy"
+ },
+ {
+  "id": 330,
+  "en": "Thai"
+ },
+ {
+  "id": 331,
+  "en": "That conversation is active in a separate standalone CLI process."
+ },
+ {
+  "id": 332,
+  "en": "The Antigravity App and Antigravity Web interface support 30 languages:"
+ },
+ {
+  "id": 333,
+  "en": "The Antigravity App can automatically match your operating system’s display\nlanguage or use a language you choose manually."
+ },
+ {
+  "id": 334,
+  "en": "The Apps sidecar inline editor for renaming an app display name and mapping a custom .cloud.run subdomain"
+ },
+ {
+  "id": 335,
+  "en": "The Apps sidecar onboarding card prompting you to connect Google Cloud for instant HTTPS URLs, Cloud Run hosting, database, Sign-In, and up to 10 no-cost apps with no card required"
+ },
+ {
+  "id": 336,
+  "en": "The Apps sidecar showing a No-cost Starter Tier project with three deployed Cloud Run apps, Cloud Run and mapped .cloud.run URLs, a 3 of 10 no-cost apps quota bar, and an Upgrade button"
+ },
+ {
+  "id": 337,
+  "en": "The CLI cannot start if"
+ },
+ {
+  "id": 338,
+  "en": "The CLI enables"
+ },
+ {
+  "id": 339,
+  "en": "The CLI refuses to attach and prompts you\nto run"
+ },
+ {
+  "id": 340,
+  "en": "The agent-first platform"
+ },
+ {
+  "id": 341,
+  "en": "The arrow shortcuts move the cursor by one word first inside text inputs (the\nprompt, search bar, and footer prompts), and step only when the input is empty\nor the cursor is already at that end of the text. Holding an arrow shortcut\nacross a prompt won’t accidentally switch layouts; Agent View waits for a brief\npause after a word move before stepping. In"
+ },
+ {
+  "id": 342,
+  "en": "The bracket shortcuts always step between layouts. From"
+ },
+ {
+  "id": 343,
+  "en": "The built-in browser keeps an isolated, persistent cookie profile per Antigravity account (separate from Chrome) so site sessions stay signed in across restarts. When a task hits Google Sign-In, third-party OAuth/SSO (Microsoft, Apple, Okta, Auth0), MFA, passkeys, or a CAPTCHA:"
+ },
+ {
+  "id": 344,
+  "en": "The command isn’t supported in"
+ },
+ {
+  "id": 345,
+  "en": "The mobile app delivers a focused one-handed layout for quick check-ins, with native system notifications that jump straight into a thread the moment input is needed. On larger screens, including open foldables, Android tablets, and iPad, the layout expands into a side-by-side workspace to review, steer, and track parallel runs without losing your place, keeping conversations alongside an active thread or opening a plan, file, or code diff right next to the chat."
+ },
+ {
+  "id": 346,
+  "en": "The native"
+ },
+ {
+  "id": 347,
+  "en": "The request is truncated, is a file edit or question, is still in its 400 ms arming delay, or was already answered."
+ },
+ {
+  "id": 348,
+  "en": "The search bar opens empty, so type a built-in slash\ncommand including its leading"
+ },
+ {
+  "id": 349,
+  "en": "The server keeps running until you run"
+ },
+ {
+  "id": 350,
+  "en": "The server stores its discovery file ("
+ }
+]

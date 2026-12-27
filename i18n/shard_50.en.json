@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "Fixed plugin suggestions in agent responses telling you"
+ },
+ {
+  "id": 2,
+  "en": "Fixed running"
+ },
+ {
+  "id": 3,
+  "en": "Fixed splitting a terminal tab in the side panel of the Remote Control browser view reloading the terminal and losing its scroll position and focus, kept the oldest pane as the group's lead pane and tab title when new split panes are added, and moved off an exited terminal tab when another terminal opened at the same time."
+ },
+ {
+  "id": 4,
+  "en": "Fixed the keyboard- and screen-reader-focusable"
+ },
+ {
+  "id": 5,
+  "en": "Fixed the message box in the Remote Control browser view on iPhone either sliding behind the on-screen keyboard or floating with a blank gap above it in conversations, on the home screen, and in side-panel drawers such as subagent tabs."
+ },
+ {
+  "id": 6,
+  "en": "Fixed the status line permanently showing a red"
+ },
+ {
+  "id": 7,
+  "en": "Fixed typing a custom write-in answer to an agent or subagent question hiding the terminal cursor at the bottom of the screen and misplacing IME composition text (such as Korean, Japanese, or Chinese); the hardware cursor now tracks your editing position."
+ },
+ {
+  "id": 8,
+  "en": "Fixed voice dictation failing or timing out when starting in long conversations with large file reads or command outputs, and stalling when stopping a recording in the Remote Control browser view after out-of-order audio chunks."
+ },
+ {
+  "id": 9,
+  "en": "Fixed voice dictation in the Remote Control browser view recording an audio file attachment instead of transcribing speech into the message box (and hiding the microphone button in comment boxes), or failing to start microphone capture under the browser's content security policy."
+ },
+ {
+  "id": 10,
+  "en": "Fixed wide Markdown tables in agent responses cutting off column headers with"
+ },
+ {
+  "id": 11,
+  "en": "Flutter Agentic Tools"
+ },
+ {
+  "id": 12,
+  "en": "Flutter and Dart skills, rules, custom accessibility agent, and the Dart MCP server to inspect and drive running Dart or Flutter applications."
+ },
+ {
+  "id": 13,
+  "en": "Focused bug fixes, single-module edits, and quick prototypes."
+ },
+ {
+  "id": 14,
+  "en": "Follow James on LinkedIn"
+ },
+ {
+  "id": 15,
+  "en": "Follow the parallel agents on the Swarm board."
+ },
+ {
+  "id": 16,
+  "en": "For entrypoint schemas, custom file viewer APIs, host limits, and upstream protocol references, see the"
+ },
+ {
+  "id": 17,
+  "en": "For exact token-counting behavior on Gemini models, see"
+ },
+ {
+  "id": 18,
+  "en": "For frontend, canvas, or 3D apps, passing\nunit tests do not prove the page renders cleanly. Run a live browser check and\ninspect the screenshot."
+ },
+ {
+  "id": 19,
+  "en": "For local desktop and CLI MCP OAuth configuration (including Client ID Metadata\nDocuments, Dynamic Client Registration, and"
+ },
+ {
+  "id": 20,
+  "en": "For model-level guidance beyond coding agents, see"
+ },
+ {
+  "id": 21,
+  "en": "Foundations"
+ },
+ {
+  "id": 22,
+  "en": "Four habits catch ambiguity before the agent writes the wrong diff:"
+ },
+ {
+  "id": 23,
+  "en": "Four parts of an effective prompt"
+ },
+ {
+  "id": 24,
+  "en": "Four reusable guardrails are baked into the starter prompt to avoid common 3D\nweb pitfalls:"
+ },
+ {
+  "id": 25,
+  "en": "Full page in the sidebar"
+ },
+ {
+  "id": 26,
+  "en": "Gemini API Documentation"
+ },
+ {
+  "id": 27,
+  "en": "Gemini API guide in Build with Google"
+ },
+ {
+  "id": 28,
+  "en": "Generate 3D models from text or images with Meshy, then texture them and download game-ready GLB, FBX, OBJ and USDZ files, using your Meshy credits."
+ },
+ {
+  "id": 29,
+  "en": "Generate production-ready code for interactive maps, place search, route optimization, heatmaps, and air quality, solar, or weather insights."
+ },
+ {
+  "id": 30,
+  "en": "Genomics guide in Build with Google"
+ },
+ {
+  "id": 31,
+  "en": "Give your AI agent 600,000+ real app screens, and the skills to use them."
+ },
+ {
+  "id": 32,
+  "en": "Give your agent a real browser: navigate, click, type, screenshot, and extract data from any site, locally or on Browserbase cloud browsers."
+ },
+ {
+  "id": 33,
+  "en": "Gives each worker a fresh context focused only on its own files."
+ },
+ {
+  "id": 34,
+  "en": "Glider-explorer with"
+ },
+ {
+  "id": 35,
+  "en": "Global and workspace configs"
+ },
+ {
+  "id": 36,
+  "en": "Global rules ("
+ },
+ {
+  "id": 37,
+  "en": "Go to video: Episode 1: Watch Henry Cavill build a video game on his Googlebook"
+ },
+ {
+  "id": 38,
+  "en": "Go to video: Episode 2: Watch Henry Cavill build a video game on his Googlebook"
+ },
+ {
+  "id": 39,
+  "en": "Go to video: Play 'Mustache Protocol', Henry Cavill's video game built on Googlebook"
+ },
+ {
+  "id": 40,
+  "en": "Golden Sunset"
+ },
+ {
+  "id": 41,
+  "en": "Good prompting is clear technical writing. State the goal, constraints, and\ndefinition of done up front. The model then spends its reasoning budget solving\nthe real problem instead of guessing what you meant."
+ },
+ {
+  "id": 42,
+  "en": "Google Antigravity SDK guide in Build with Google"
+ },
+ {
+  "id": 43,
+  "en": "Google Chrome"
+ },
+ {
+  "id": 44,
+  "en": "Google Cloud Agent Skills"
+ },
+ {
+  "id": 45,
+  "en": "Google Cloud Developer guide in Build with Google"
+ },
+ {
+  "id": 46,
+  "en": "Google Cloud guidance for coding agents: first-project onboarding, authentication and credential selection, and safety-critical validation for gcloud CLI commands."
+ },
+ {
+  "id": 47,
+  "en": "Google Cloud onboarding, IAM/ADC authentication, and gcloud CLI safety skills bundled with the Google Developer Knowledge MCP server."
+ },
+ {
+  "id": 48,
+  "en": "Google Developer Knowledge MCP server and retrieval skill grounded in official Google developer documentation."
+ },
+ {
+  "id": 49,
+  "en": "Google Developer Knowledge guide in Build with Google"
+ },
+ {
+  "id": 50,
+  "en": "Google Developer Knowledge plugin"
+ },
+ {
+  "id": 51,
+  "en": "Google Health Developer"
+ },
+ {
+  "id": 52,
+  "en": "Google Health Developer MCP"
+ },
+ {
+  "id": 53,
+  "en": "Google Health Developer MCP server for grounded lookup of endpoints, OAuth scopes, data types, and webhook subscriptions."
+ },
+ {
+  "id": 54,
+  "en": "Google Health Developer guide in Build with Google"
+ },
+ {
+  "id": 55,
+  "en": "Google Home Developer"
+ },
+ {
+  "id": 56,
+  "en": "Google Home Developer MCP"
+ },
+ {
+  "id": 57,
+  "en": "Google Home Developer MCP server covering Google Home APIs, Matter commissioning, Thread networking, and smart home traits."
+ },
+ {
+  "id": 58,
+  "en": "Google Home Developer guide in Build with Google"
+ },
+ {
+  "id": 59,
+  "en": "Google Maps Platform guide in Build with Google"
+ },
+ {
+  "id": 60,
+  "en": "Google Workspace plugins"
+ },
+ {
+  "id": 61,
+  "en": "Google plugin"
+ },
+ {
+  "id": 62,
+  "en": "Google plugin (short link)"
+ },
+ {
+  "id": 63,
+  "en": "Google plugin detail page"
+ },
+ {
+  "id": 64,
+  "en": "Google’s Three-Live project"
+ },
+ {
+  "id": 65,
+  "en": "Grafana Cloud external documentation"
+ },
+ {
+  "id": 66,
+  "en": "Granola external documentation"
+ },
+ {
+  "id": 67,
+  "en": "Ground prompts in package manifests or the"
+ },
+ {
+  "id": 68,
+  "en": "Ground the agent in primary sources."
+ },
+ {
+  "id": 69,
+  "en": "Guardrails by surface"
+ },
+ {
+  "id": 70,
+  "en": "Guardrails that protect your machine"
+ },
+ {
+  "id": 71,
+  "en": "Guided key setup:"
+ },
+ {
+  "id": 72,
+  "en": "Guides"
+ },
+ {
+  "id": 73,
+  "en": "Hard bugs, race conditions, and complex algorithms."
+ },
+ {
+  "id": 74,
+  "en": "Harness external documentation"
+ },
+ {
+  "id": 75,
+  "en": "Here is how a single billing-date bug moves through those five steps:"
+ },
+ {
+  "id": 76,
+  "en": "Higher latency and quota use"
+ },
+ {
+  "id": 77,
+  "en": "Hosting"
+ },
+ {
+  "id": 78,
+  "en": "How AI agents work"
+ },
+ {
+  "id": 79,
+  "en": "How AI agents work  Learn"
+ },
+ {
+  "id": 80,
+  "en": "How AI agents work | Google Antigravity Docs"
+ },
+ {
+  "id": 81,
+  "en": "How to manage it"
+ },
+ {
+  "id": 82,
+  "en": "How to prove the work is done."
+ },
+ {
+  "id": 83,
+  "en": "If a link names a plugin ID that isn’t found in the catalog, the Antigravity App\nopens the"
+ },
+ {
+  "id": 84,
+  "en": "If game development is new to you, or your big idea isn’t fully formed, a great way to get started is by having Antigravity interview you. Try a prompt using the"
+ },
+ {
+  "id": 85,
+  "en": "If you felt inspired by Mustache Protocol, give Antigravity game development a try, then share a link, video or screenshots of your game on social media and include the hashtag #AgyGameDev so we can find it. Have fun, we can’t wait to see what you build!"
+ },
+ {
+  "id": 86,
+  "en": "If your remote plugin uses OAuth, allowlist the following redirect\nURI in your OAuth provider so browser sign-in redirects succeed:"
+ },
+ {
+  "id": 87,
+  "en": "Implement Matter device commissioning, Cloud-to-cloud SYNC/EXECUTE intents, and OpenThread Border Router configurations with grounded references."
+ },
+ {
+  "id": 88,
+  "en": "Implement health and wellness integrations—including sleep stages, heart rate metrics, OAuth authorization, and webhook updates—against current API specs."
+ },
+ {
+  "id": 89,
+  "en": "Implement lifecycle hooks, multi-agent delegation, structured outputs, multimodal input, and token usage observability."
+ },
+ {
+  "id": 90,
+  "en": "Improved elapsed timers while the agent is working: the status line above the prompt now times thinking ("
+ },
+ {
+  "id": 91,
+  "en": "Improved expanded tool groups in"
+ },
+ {
+  "id": 92,
+  "en": "Improved model quota tracking during turns lasting a minute or longer by refreshing your quota periodically while the agent streams, so"
+ },
+ {
+  "id": 93,
+  "en": "Improved permission prompts for creating or editing a file outside the workspace in the Remote Control browser view: the \"always allow\" options now suggest the enclosing repository or project folder (or the parent folder when there is none) instead of only that single file, while sensitive files such as"
+ },
+ {
+  "id": 94,
+  "en": "Improved permission prompts in the Remote Control browser view by bolding the target folder path, command pattern, or domain in \"always allow\" option labels, updating live when you edit the target, so the scope a rule grants stands out at a glance."
+ },
+ {
+  "id": 95,
+  "en": "Improved text contrast in the"
+ },
+ {
+  "id": 96,
+  "en": "Improved the project picker on the home screen and new-conversation panes of the Remote Control browser view: it now shows a flat, scrollable list of projects sorted by recency instead of a three-item"
+ },
+ {
+  "id": 97,
+  "en": "Improved the queued-messages card in the Remote Control browser view when the agent's main turn has finished but background work is still holding the queue: instead of"
+ },
+ {
+  "id": 98,
+  "en": "Improved turns that launch several subagents in a row in the Remote Control browser view: consecutive subagent launches now collapse into a single"
+ },
+ {
+  "id": 99,
+  "en": "In 2017, Hollywood special effects made pop-culture history by digitally erasing Henry Cavill's mustache."
+ },
+ {
+  "id": 100,
+  "en": "In 2017, Hollywood special effects made pop-culture history by digitally erasing Henry Cavill’s mustache."
+ },
+ {
+  "id": 101,
+  "en": "In English prose, 1 token is roughly 4 characters or three-quarters of a word."
+ },
+ {
+  "id": 102,
+  "en": "In source code, indentation, brackets, and punctuation often count as separate\ntokens. A 100-line TypeScript file usually uses 400 to 800 tokens."
+ },
+ {
+  "id": 103,
+  "en": "In the Antigravity App built-in browser ("
+ },
+ {
+  "id": 104,
+  "en": "Include"
+ },
+ {
+  "id": 105,
+  "en": "Include a short JSON schema,\nlog line, or layout snippet instead of describing the format in prose."
+ },
+ {
+  "id": 106,
+  "en": "Independent review"
+ },
+ {
+  "id": 107,
+  "en": "Initialize services, manage Authentication users, deploy and audit Firebase Security Rules, and work directly with Cloud Firestore data."
+ },
+ {
+  "id": 108,
+  "en": "Inline SVG favicon ("
+ },
+ {
+  "id": 109,
+  "en": "Inspect Looker models and explores, query governed metrics, build dashboards, and audit instance health without leaving your workspace."
+ },
+ {
+  "id": 110,
+  "en": "Inspect token usage"
+ },
+ {
+  "id": 111,
+  "en": "Inspect visual output directly."
+ },
+ {
+  "id": 112,
+  "en": "Install from a Marketplace catalog or local directory"
+ },
+ {
+  "id": 113,
+  "en": "Install from the Marketplace"
+ },
+ {
+  "id": 114,
+  "en": "Install the Antigravity App, CLI, or IDE extensions and run your first task."
+ },
+ {
+  "id": 115,
+  "en": "Instead of searching for individual tools, you can open any plugin below directly in the Antigravity App or install it in one command from your terminal."
+ },
+ {
+  "id": 116,
+  "en": "Integration skill and tools for Google Maps Platform APIs"
+ },
+ {
+  "id": 117,
+  "en": "Interactive diff viewer"
+ },
+ {
+  "id": 118,
+  "en": "Intercom external documentation"
+ },
+ {
+  "id": 119,
+  "en": "Introduction to prompt design in Vertex AI"
+ },
+ {
+  "id": 120,
+  "en": "Investigate cloud risk from your IDE: query Orca alerts, assets, attack paths, CVEs and compliance posture, and triage findings with Orca"
+ },
+ {
+  "id": 121,
+  "en": "Investigate files, URLs, domains and IP addresses with VirusTotal threat intelligence, analysis and submission recovery."
+ },
+ {
+  "id": 122,
+  "en": "Investigate incidents, check who"
+ },
+ {
+  "id": 123,
+  "en": "Investigate production issues with real Dynatrace data: problems and root causes, logs, metrics, traces, and vulnerabilities, via skills and the MCP server."
+ },
+ {
+  "id": 124,
+  "en": "It checks compiler diagnostics, test\nassertions, console output, or screenshots from that tool call."
+ },
+ {
+  "id": 125,
+  "en": "It chooses which files to change or which\ndiagnostic command to run next."
+ },
+ {
+  "id": 126,
+  "en": "It edits a file, runs a test command, queries an\nMCP server, or opens a page in the browser."
+ },
+ {
+  "id": 127,
+  "en": "It fixes any failures and repeats until\nverification passes, then summarizes the diff for your review."
+ },
+ {
+  "id": 128,
+  "en": "It reads relevant files, searches symbols,\nand checks your workspace rules and prompt constraints."
+ },
+ {
+  "id": 129,
+  "en": "Iterate and finish"
+ },
+ {
+  "id": 130,
+  "en": "James O"
+ },
+ {
+  "id": 131,
+  "en": "James O'Reilly"
+ },
+ {
+  "id": 132,
+  "en": "Josh Souphanthong"
+ },
+ {
+  "id": 133,
+  "en": "Keenable SELECT external documentation"
+ },
+ {
+  "id": 134,
+  "en": "Keenable external documentation"
+ },
+ {
+  "id": 135,
+  "en": "Keep AI-generated code accurate and safe by combining fast unit tests, live browser checks, permission presets, terminal sandboxing, hooks, and diff review."
+ },
+ {
+  "id": 136,
+  "en": "Keep long sessions sharp in Antigravity"
+ },
+ {
+  "id": 137,
+  "en": "Keep pure logic separate from UI code so"
+ },
+ {
+  "id": 138,
+  "en": "Keep tests honest."
+ },
+ {
+  "id": 139,
+  "en": "Keep verification objective"
+ },
+ {
+  "id": 140,
+  "en": "Keep your coding agent up to date with the latest web platform features and Chrome best practices."
+ },
+ {
+  "id": 141,
+  "en": "Kling AI external documentation"
+ },
+ {
+  "id": 142,
+  "en": "Layer your instructions"
+ },
+ {
+  "id": 143,
+  "en": "Leapwork Play external documentation"
+ },
+ {
+  "id": 144,
+  "en": "Learn by building"
+ },
+ {
+  "id": 145,
+  "en": "Learn how coordinators, named workers, and verifiers coordinate on the shared board."
+ },
+ {
+  "id": 146,
+  "en": "Learn how to build durable agent habits, configure settings, and customize visual layouts:"
+ },
+ {
+  "id": 147,
+  "en": "Learn how to combine tests, live browser checks, hooks, and sandboxing to keep agent edits safe."
+ },
+ {
+  "id": 148,
+  "en": "Learn how tokens and context windows work, why focused context outperforms dumping entire repositories, and how to keep long agent sessions sharp."
+ },
+ {
+  "id": 149,
+  "en": "Learn overview"
+ },
+ {
+  "id": 150,
+  "en": "Learn overview  Learn"
+ },
+ {
+  "id": 151,
+  "en": "Learn overview | Google Antigravity Docs"
+ },
+ {
+  "id": 152,
+  "en": "Learn practical AI engineering fundamentals (prompting, context windows, agents, and verification) and apply them in hands-on build guides with runnable prompts."
+ },
+ {
+  "id": 153,
+  "en": "Learn with Antigravity"
+ },
+ {
+  "id": 154,
+  "en": "Let Antigravity open your running web app, inspect console logs, and capture screenshots."
+ },
+ {
+  "id": 155,
+  "en": "Let the agent search and read files on demand instead of pasting whole folders."
+ },
+ {
+  "id": 156,
+  "en": "Leveling up game development for a good cause"
+ },
+ {
+  "id": 157,
+  "en": "Leveling up game development for a good cause - Blog"
+ },
+ {
+  "id": 158,
+  "en": "Leveling up game development for a good cause | Google Antigravity Blog"
+ },
+ {
+  "id": 159,
+  "en": "Levels.fyi external documentation"
+ },
+ {
+  "id": 160,
+  "en": "Likely gap"
+ },
+ {
+  "id": 161,
+  "en": "Linear external documentation"
+ },
+ {
+  "id": 162,
+  "en": "Live API"
+ },
+ {
+  "id": 163,
+  "en": "Live browser checks"
+ },
+ {
+  "id": 164,
+  "en": "Live step checklist,"
+ },
+ {
+  "id": 165,
+  "en": "Live thinking stream, swarm board overview, remote plan mode, and Orchestrator model controls"
+ },
+ {
+  "id": 166,
+  "en": "Live tooling integration:"
+ },
+ {
+  "id": 167,
+  "en": "Local tools"
+ },
+ {
+  "id": 168,
+  "en": "Location-rich features:"
+ },
+ {
+  "id": 169,
+  "en": "Logic regressions and broken math or data transformations."
+ },
+ {
+  "id": 170,
+  "en": "Long thread after exploration or a milestone"
+ },
+ {
+  "id": 171,
+  "en": "LookML:"
+ },
+ {
+  "id": 172,
+  "en": "Looker Documentation"
+ },
+ {
+  "id": 173,
+  "en": "Looker guide in Build with Google"
+ },
+ {
+  "id": 174,
+  "en": "Looking to build a custom plugin? Antigravity includes a built-in"
+ },
+ {
+  "id": 175,
+  "en": "MCP Apps documentation"
+ },
+ {
+  "id": 176,
+  "en": "MCP Apps extension (SEP-1865)"
+ },
+ {
+  "id": 177,
+  "en": "MCP Apps provide a consistent surface for tool results from an MCP server to accurately represent what a plugin does for users. Standard MCP tool calls return JSON or Markdown summaries, forcing the agent to find a way to communicate that information. With an MCP App, users get a standard, repeatable UI representing information based on the data returned by the tool call. Whether a tool displays a file viewer, status updates, or other structured output, that information arrives in a consistent UI that users can better understand."
+ },
+ {
+  "id": 178,
+  "en": "MCP or plugins"
+ },
+ {
+  "id": 179,
+  "en": "ML, dbt transformations, Apache Spark, Dataflow, Spanner, AlloyDB, Cloud SQL, Bigtable, and workflow orchestration."
+ },
+ {
+  "id": 180,
+  "en": "Main agent delegates scoped tasks ("
+ },
+ {
+  "id": 181,
+  "en": "Make your coding agent a better engineer"
+ },
+ {
+  "id": 182,
+  "en": "Manage Any.do personal tasks, workspace boards and sections, subtasks, reminders, and connected calendar events from your agent."
+ },
+ {
+  "id": 183,
+  "en": "Manage your Bigin CRM from Antigravity: review pipelines, find contacts and deals, log calls, plan follow-ups, and email customers."
+ },
+ {
+  "id": 184,
+  "en": "Managed Looker MCP server configuration and Looker analytics and LookML authoring skills."
+ },
+ {
+  "id": 185,
+  "en": "Maps Agent Skills Repo"
+ },
+ {
+  "id": 186,
+  "en": "Marketplace browse tab"
+ },
+ {
+  "id": 187,
+  "en": "Marketplace catalog"
+ },
+ {
+  "id": 188,
+  "en": "Marketplace home"
+ },
+ {
+  "id": 189,
+  "en": "Marketplace links so you can open the\ncatalog or a specific plugin’s detail page in a single click when signed in:"
+ },
+ {
+  "id": 190,
+  "en": "Marketplace skill detail page"
+ },
+ {
+  "id": 191,
+  "en": "Mention and quote"
+ },
+ {
+  "id": 192,
+  "en": "Mention paths"
+ },
+ {
+  "id": 193,
+  "en": "Meshy external documentation"
+ },
+ {
+  "id": 194,
+  "en": "Midpage Legal Research external documentation"
+ },
+ {
+  "id": 195,
+  "en": "Missed edge cases, weakened assertions, and unrequested edits."
+ },
+ {
+  "id": 196,
+  "en": "Missing primary-source grounding"
+ },
+ {
+  "id": 197,
+  "en": "Missing scope or negative constraints"
+ },
+ {
+  "id": 198,
+  "en": "Missing verification step"
+ },
+ {
+  "id": 199,
+  "en": "Mobbin external documentation"
+ },
+ {
+  "id": 200,
+  "en": "Mocks hide real upstream signatures."
+ },
+ {
+  "id": 201,
+  "en": "Models split text and code into subword units before processing them:"
+ },
+ {
+  "id": 202,
+  "en": "Modern Web Guidance Docs"
+ },
+ {
+  "id": 203,
+  "en": "Modern Web Guidance guide in Build with Google"
+ },
+ {
+  "id": 204,
+  "en": "Most everyday tasks run best in a single conversation. Reach for specialized\norchestrators when work is unusually hard, divides cleanly across files, or\nneeds independent review:"
+ },
+ {
+  "id": 205,
+  "en": "Move from concepts to working software. Each guide builds a complete project\nfrom an empty folder using runnable prompts in Google Antigravity."
+ },
+ {
+  "id": 206,
+  "en": "Move it to"
+ },
+ {
+  "id": 207,
+  "en": "Movember"
+ },
+ {
+  "id": 208,
+  "en": "Multi-agent"
+ },
+ {
+  "id": 209,
+  "en": "Multi-agent pipeline where workers implement, challenge, fix, and re-verify solutions."
+ },
+ {
+  "id": 210,
+  "en": "Multi-milestone migrations, simulations, and multi-day projects."
+ },
+ {
+  "id": 211,
+  "en": "Multi-module task across separate files"
+ },
+ {
+  "id": 212,
+  "en": "Multiplatform"
+ },
+ {
+  "id": 213,
+  "en": "Mustache Protocol"
+ },
+ {
+  "id": 214,
+  "en": "Name exact target files and list what to leave untouched."
+ },
+ {
+  "id": 215,
+  "en": "Nehal Gajraj"
+ },
+ {
+  "id": 216,
+  "en": "Neighboring packages, utilities, and documentation."
+ },
+ {
+  "id": 217,
+  "en": "Neo4j external documentation"
+ },
+ {
+  "id": 218,
+  "en": "Netlify external documentation"
+ },
+ {
+  "id": 219,
+  "en": "New to coding agents"
+ },
+ {
+  "id": 220,
+  "en": "Next in Learn"
+ },
+ {
+  "id": 221,
+  "en": "Next video"
+ },
+ {
+  "id": 222,
+  "en": "Nine years later, Henry partnered with Googlebook and used Antigravity to deliver a tongue-in-cheek counterpunch powered by an arm reload (#iykyk). The game,"
+ },
+ {
+  "id": 223,
+  "en": "No Google plugins match your filter. Try clearing the search or selecting"
+ },
+ {
+  "id": 224,
+  "en": "No plugins match your current filter. Clear your search or switch back to all shelves."
+ },
+ {
+  "id": 225,
+  "en": "Node unit tests for elevation, islands, and crystals, plus local serving and"
+ },
+ {
+  "id": 226,
+  "en": "None. No Blender, Unity, or external texture packs required."
+ },
+ {
+  "id": 227,
+  "en": "Notebook, Streamlit dashboard, and semantic modeling guidance."
+ },
+ {
+  "id": 228,
+  "en": "Notion external documentation"
+ },
+ {
+  "id": 229,
+  "en": "Nov 24, 2026"
+ },
+ {
+  "id": 230,
+  "en": "November 21, 2026"
+ },
+ {
+  "id": 231,
+  "en": "November 24, 2026"
+ },
+ {
+  "id": 232,
+  "en": "November 25, 2026"
+ },
+ {
+  "id": 233,
+  "en": "OAuth in the MCP guide"
+ },
+ {
+  "id": 234,
+  "en": "Official Antigravity plugin for MongoDB Atlas (hosted MCP Server + Skills)."
+ },
+ {
+  "id": 235,
+  "en": "Official Dart and Flutter plugin for building natively compiled applications for mobile, web, desktop, and embedded devices from a single codebase."
+ },
+ {
+  "id": 236,
+  "en": "Official Gemini API agent skills covering current model IDs, Interactions API, Live API multimodal streaming, and structured tool calling."
+ },
+ {
+  "id": 237,
+  "en": "Official Supabase plugin for Antigravity with Supabase skills and MCP access for project management, database work, auth, storage, and Postgres best practices."
+ },
+ {
+  "id": 238,
+  "en": "Official Trello plugin with the Trello MCP server and a skill for boards, lists, cards, checklists, Inbox, and Planner."
+ },
+ {
+  "id": 239,
+  "en": "Official plugin for Dart and Flutter that installs Flutter/Dart Skills, Rules, Custom Agents, and Dart MCP server for building natively compiled, visually stunning applications for mobile, web, des…"
+ },
+ {
+  "id": 240,
+  "en": "Once your archipelago runs, copy and paste any prompt below into your open"
+ },
+ {
+  "id": 241,
+  "en": "Once your plugin is published in the Antigravity Marketplace, you can embed"
+ },
+ {
+  "id": 242,
+  "en": "One conversation reads, edits, and verifies sequentially."
+ },
+ {
+  "id": 243,
+  "en": "Open Adspirer Marketing Analytics in the Antigravity App"
+ },
+ {
+  "id": 244,
+  "en": "Open Adspirer Marketing Analytics plugin in Antigravity"
+ },
+ {
+  "id": 245,
+  "en": "Open Android CLI in Antigravity"
+ },
+ {
+  "id": 246,
+  "en": "Open Android CLI in the Antigravity App"
+ },
+ {
+  "id": 247,
+  "en": "Open Android CLI plugin in Antigravity"
+ },
+ {
+  "id": 248,
+  "en": "Open Any.do in the Antigravity App"
+ },
+ {
+  "id": 249,
+  "en": "Open Any.do plugin in Antigravity"
+ },
+ {
+  "id": 250,
+  "en": "Open Arize AX in the Antigravity App"
+ },
+ {
+  "id": 251,
+  "en": "Open Arize AX plugin in Antigravity"
+ },
+ {
+  "id": 252,
+  "en": "Open Atlassian Teamwork Graph CLI in the Antigravity App"
+ },
+ {
+  "id": 253,
+  "en": "Open Atlassian Teamwork Graph CLI plugin in Antigravity"
+ },
+ {
+  "id": 254,
+  "en": "Open Auth0 in the Antigravity App"
+ },
+ {
+  "id": 255,
+  "en": "Open Auth0 plugin in Antigravity"
+ },
+ {
+  "id": 256,
+  "en": "Open Base44 in the Antigravity App"
+ },
+ {
+  "id": 257,
+  "en": "Open Base44 plugin in Antigravity"
+ },
+ {
+  "id": 258,
+  "en": "Open Better Stack in the Antigravity App"
+ },
+ {
+  "id": 259,
+  "en": "Open Better Stack in the Antigravity Marketplace"
+ },
+ {
+  "id": 260,
+  "en": "Open Better Stack plugin in Antigravity"
+ },
+ {
+  "id": 261,
+  "en": "Open Bigin in the Antigravity App"
+ },
+ {
+  "id": 262,
+  "en": "Open Bigin plugin in Antigravity"
+ },
+ {
+  "id": 263,
+  "en": "Open Browserbase in the Antigravity App"
+ },
+ {
+  "id": 264,
+  "en": "Open Browserbase plugin in Antigravity"
+ },
+ {
+  "id": 265,
+  "en": "Open Canva in the Antigravity App"
+ },
+ {
+  "id": 266,
+  "en": "Open Canva plugin in Antigravity"
+ },
+ {
+  "id": 267,
+  "en": "Open Chemistry in the Antigravity App"
+ },
+ {
+  "id": 268,
+  "en": "Open Chemistry plugin in Antigravity"
+ },
+ {
+  "id": 269,
+  "en": "Open Chrome DevTools in the Antigravity App"
+ },
+ {
+  "id": 270,
+  "en": "Open Chrome DevTools plugin in Antigravity"
+ },
+ {
+  "id": 271,
+  "en": "Open Clerk in the Antigravity App"
+ },
+ {
+  "id": 272,
+  "en": "Open Clerk plugin in Antigravity"
+ },
+ {
+  "id": 273,
+  "en": "Open ClickUp in the Antigravity App"
+ },
+ {
+  "id": 274,
+  "en": "Open ClickUp plugin in Antigravity"
+ },
+ {
+  "id": 275,
+  "en": "Open Cloudflare in the Antigravity App"
+ },
+ {
+  "id": 276,
+  "en": "Open Cloudflare plugin in Antigravity"
+ },
+ {
+  "id": 277,
+  "en": "Open Cobrief in the Antigravity App"
+ },
+ {
+  "id": 278,
+  "en": "Open Cobrief plugin in Antigravity"
+ },
+ {
+  "id": 279,
+  "en": "Open CodeRabbit in the Antigravity App"
+ },
+ {
+  "id": 280,
+  "en": "Open CodeRabbit in the Antigravity Marketplace"
+ },
+ {
+  "id": 281,
+  "en": "Open CodeRabbit plugin in Antigravity"
+ },
+ {
+  "id": 282,
+  "en": "Open Context7 in the Antigravity App"
+ },
+ {
+  "id": 283,
+  "en": "Open Context7 plugin in Antigravity"
+ },
+ {
+  "id": 284,
+  "en": "Open CrowdStrike Falcon in the Antigravity App"
+ },
+ {
+  "id": 285,
+  "en": "Open CrowdStrike Falcon plugin in Antigravity"
+ },
+ {
+  "id": 286,
+  "en": "Open Customizations > Marketplace in the Antigravity App"
+ },
+ {
+  "id": 287,
+  "en": "Open Dart and Flutter in Antigravity"
+ },
+ {
+  "id": 288,
+  "en": "Open Dart and Flutter in the Antigravity App"
+ },
+ {
+  "id": 289,
+  "en": "Open Dart and Flutter plugin in Antigravity"
+ },
+ {
+  "id": 290,
+  "en": "Open Data Agent Kit Starter Pack in the Antigravity App"
+ },
+ {
+  "id": 291,
+  "en": "Open Data Agent Kit Starter Pack plugin in Antigravity"
+ },
+ {
+  "id": 292,
+  "en": "Open Data Agent Kit in the Antigravity App"
+ },
+ {
+  "id": 293,
+  "en": "Open Data Agent Kit plugin in Antigravity"
+ },
+ {
+  "id": 294,
+  "en": "Open Databricks in the Antigravity App"
+ },
+ {
+  "id": 295,
+  "en": "Open Databricks plugin in Antigravity"
+ },
+ {
+  "id": 296,
+  "en": "Open Datadog in the Antigravity App"
+ },
+ {
+  "id": 297,
+  "en": "Open Datadog in the Antigravity Marketplace"
+ },
+ {
+  "id": 298,
+  "en": "Open Datadog plugin in Antigravity"
+ },
+ {
+  "id": 299,
+  "en": "Open Descrybe Legal Engine in the Antigravity App"
+ },
+ {
+  "id": 300,
+  "en": "Open Descrybe Legal Engine plugin in Antigravity"
+ },
+ {
+  "id": 301,
+  "en": "Open Docusign in the Antigravity App"
+ },
+ {
+  "id": 302,
+  "en": "Open Docusign plugin in Antigravity"
+ },
+ {
+  "id": 303,
+  "en": "Open Dropbox in the Antigravity App"
+ },
+ {
+  "id": 304,
+  "en": "Open Dropbox plugin in Antigravity"
+ },
+ {
+  "id": 305,
+  "en": "Open Dynatrace in the Antigravity App"
+ },
+ {
+  "id": 306,
+  "en": "Open Dynatrace plugin in Antigravity"
+ },
+ {
+  "id": 307,
+  "en": "Open Elephant-Goldfish Model in the Antigravity App"
+ },
+ {
+  "id": 308,
+  "en": "Open Elephant-Goldfish Model plugin in Antigravity"
+ },
+ {
+  "id": 309,
+  "en": "Open Endor Labs Agent Kit in the Antigravity App"
+ },
+ {
+  "id": 310,
+  "en": "Open Endor Labs Agent Kit plugin in Antigravity"
+ },
+ {
+  "id": 311,
+  "en": "Open Exabeam Agentic SOC in the Antigravity App"
+ },
+ {
+  "id": 312,
+  "en": "Open Exabeam Agentic SOC plugin in Antigravity"
+ },
+ {
+  "id": 313,
+  "en": "Open Figma in the Antigravity App"
+ },
+ {
+  "id": 314,
+  "en": "Open Figma plugin in Antigravity"
+ },
+ {
+  "id": 315,
+  "en": "Open Firebase Bundle in the Antigravity App"
+ },
+ {
+  "id": 316,
+  "en": "Open Firebase Bundle plugin in Antigravity"
+ },
+ {
+  "id": 317,
+  "en": "Open Firebase in Antigravity"
+ },
+ {
+  "id": 318,
+  "en": "Open Firebase in the Antigravity App"
+ },
+ {
+  "id": 319,
+  "en": "Open Firebase plugin in Antigravity"
+ },
+ {
+  "id": 320,
+  "en": "Open Gemini API in the Antigravity App"
+ },
+ {
+  "id": 321,
+  "en": "Open Gemini API plugin in Antigravity"
+ },
+ {
+  "id": 322,
+  "en": "Open Genomics in the Antigravity App"
+ },
+ {
+  "id": 323,
+  "en": "Open Genomics plugin in Antigravity"
+ },
+ {
+  "id": 324,
+  "en": "Open Gmail in the Antigravity App"
+ },
+ {
+  "id": 325,
+  "en": "Open Gmail plugin in Antigravity"
+ },
+ {
+  "id": 326,
+  "en": "Open Google Antigravity SDK in the Antigravity App"
+ },
+ {
+  "id": 327,
+  "en": "Open Google Antigravity SDK plugin in Antigravity"
+ },
+ {
+  "id": 328,
+  "en": "Open Google Calendar in the Antigravity App"
+ },
+ {
+  "id": 329,
+  "en": "Open Google Calendar plugin in Antigravity"
+ },
+ {
+  "id": 330,
+  "en": "Open Google Cloud Developer in the Antigravity App"
+ },
+ {
+  "id": 331,
+  "en": "Open Google Cloud Developer plugin in Antigravity"
+ },
+ {
+  "id": 332,
+  "en": "Open Google Developer Knowledge in the Antigravity App"
+ },
+ {
+  "id": 333,
+  "en": "Open Google Developer Knowledge plugin in Antigravity"
+ },
+ {
+  "id": 334,
+  "en": "Open Google Docs in the Antigravity App"
+ },
+ {
+  "id": 335,
+  "en": "Open Google Docs plugin in Antigravity"
+ },
+ {
+  "id": 336,
+  "en": "Open Google Drive in the Antigravity App"
+ },
+ {
+  "id": 337,
+  "en": "Open Google Drive plugin in Antigravity"
+ },
+ {
+  "id": 338,
+  "en": "Open Google Health Developer in the Antigravity App"
+ },
+ {
+  "id": 339,
+  "en": "Open Google Health Developer plugin in Antigravity"
+ },
+ {
+  "id": 340,
+  "en": "Open Google Home Developer in the Antigravity App"
+ },
+ {
+  "id": 341,
+  "en": "Open Google Home Developer plugin in Antigravity"
+ },
+ {
+  "id": 342,
+  "en": "Open Google Maps Platform in the Antigravity App"
+ },
+ {
+  "id": 343,
+  "en": "Open Google Maps Platform plugin in Antigravity"
+ },
+ {
+  "id": 344,
+  "en": "Open Google Sheets in the Antigravity App"
+ },
+ {
+  "id": 345,
+  "en": "Open Google Sheets plugin in Antigravity"
+ },
+ {
+  "id": 346,
+  "en": "Open Google Slides in the Antigravity App"
+ },
+ {
+  "id": 347,
+  "en": "Open Google Slides plugin in Antigravity"
+ },
+ {
+  "id": 348,
+  "en": "Open Grafana Cloud in the Antigravity App"
+ },
+ {
+  "id": 349,
+  "en": "Open Grafana Cloud plugin in Antigravity"
+ },
+ {
+  "id": 350,
+  "en": "Open Granola in the Antigravity App"
+ }
+]

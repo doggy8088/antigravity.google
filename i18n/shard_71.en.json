@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "s per tool call),"
+ },
+ {
+  "id": 2,
+  "en": "safety policies"
+ },
+ {
+  "id": 3,
+  "en": "sales and GTM"
+ },
+ {
+  "id": 4,
+  "en": "sales and customer engineering"
+ },
+ {
+  "id": 5,
+  "en": "scheduler execution efficiency"
+ },
+ {
+  "id": 6,
+  "en": "scheduling quality"
+ },
+ {
+  "id": 7,
+  "en": "schemas must define a\ntop-level JSON object ("
+ },
+ {
+  "id": 8,
+  "en": "script files on disk."
+ },
+ {
+  "id": 9,
+  "en": "script paths) are scoped to"
+ },
+ {
+  "id": 10,
+  "en": "script paths)."
+ },
+ {
+  "id": 11,
+  "en": "scripts ("
+ },
+ {
+  "id": 12,
+  "en": "scripts, and"
+ },
+ {
+  "id": 13,
+  "en": "scripts, and does not grant an allow rule on its own)."
+ },
+ {
+  "id": 14,
+  "en": "seconds (10 minutes)."
+ },
+ {
+  "id": 15,
+  "en": "seconds on custom"
+ },
+ {
+  "id": 16,
+  "en": "seconds when"
+ },
+ {
+  "id": 17,
+  "en": "section"
+ },
+ {
+  "id": 18,
+  "en": "section while keeping the remaining built-in subagent runtime sections (unlike\nroot-level"
+ },
+ {
+  "id": 19,
+  "en": "section while retaining remaining built-in subagent runtime sections (see"
+ },
+ {
+  "id": 20,
+  "en": "seeded with any restored history."
+ },
+ {
+  "id": 21,
+  "en": "segments."
+ },
+ {
+  "id": 22,
+  "en": "select"
+ },
+ {
+  "id": 23,
+  "en": "selects an ephemeral port)."
+ },
+ {
+  "id": 24,
+  "en": "selects the inference processing queue for a model endpoint:"
+ },
+ {
+  "id": 25,
+  "en": "send shortcut in chat, groups consecutive subagent launches, and resolves scrolling, queued message, inline diff, and rendering issues."
+ },
+ {
+  "id": 26,
+  "en": "sending a report without opening the feedback form while reconnecting."
+ },
+ {
+  "id": 27,
+  "en": "sending a report without opening the feedback form while the extension reconnected."
+ },
+ {
+  "id": 28,
+  "en": "sends your prompt and immediately\nreturns a lazy, buffered"
+ },
+ {
+  "id": 29,
+  "en": "sequence of tool names ("
+ },
+ {
+  "id": 30,
+  "en": "sequentially completes the turn before\nreplaying any buffered text tokens (use"
+ },
+ {
+  "id": 31,
+  "en": "sequentially one item at a time and returns the collected list of results."
+ },
+ {
+  "id": 32,
+  "en": "served from context cache."
+ },
+ {
+  "id": 33,
+  "en": "server (repeatable)."
+ },
+ {
+  "id": 34,
+  "en": "server (repeatable; accepts"
+ },
+ {
+  "id": 35,
+  "en": "server executable."
+ },
+ {
+  "id": 36,
+  "en": "server with environment variables and flags, or a remote Streamable HTTP server with a bearer token:"
+ },
+ {
+  "id": 37,
+  "en": "servers ("
+ },
+ {
+  "id": 38,
+  "en": "servers to your Antigravity SDK agents alongside built-in tools and custom Python functions. Pass one or more"
+ },
+ {
+  "id": 39,
+  "en": "session (see the"
+ },
+ {
+  "id": 40,
+  "en": "session and is completely isolated from"
+ },
+ {
+  "id": 41,
+  "en": "session exits."
+ },
+ {
+  "id": 42,
+  "en": "session lifecycle."
+ },
+ {
+  "id": 43,
+  "en": "session to manage your remote allow,\ndeny, and ask rules."
+ },
+ {
+  "id": 44,
+  "en": "session,"
+ },
+ {
+  "id": 45,
+  "en": "session. By default, inference runs on"
+ },
+ {
+  "id": 46,
+  "en": "session. Each trigger receives its own"
+ },
+ {
+  "id": 47,
+  "en": "session. Wrap transient network or polling calls inside your own"
+ },
+ {
+  "id": 48,
+  "en": "session:"
+ },
+ {
+  "id": 49,
+  "en": "sessions yet. See"
+ },
+ {
+  "id": 50,
+  "en": "sessions yet:"
+ },
+ {
+  "id": 51,
+  "en": "sessions, register"
+ },
+ {
+  "id": 52,
+  "en": "sets"
+ },
+ {
+  "id": 53,
+  "en": "sets the"
+ },
+ {
+  "id": 54,
+  "en": "sets the session-wide recursion ceiling and"
+ },
+ {
+  "id": 55,
+  "en": "shared (cross-seed / combine)"
+ },
+ {
+  "id": 56,
+  "en": "ship with conservative defaults:"
+ },
+ {
+  "id": 57,
+  "en": "ships 38 self-contained, runnable Python scripts: 28 focused single-feature scripts in"
+ },
+ {
+  "id": 58,
+  "en": "short-circuits the chain, and returning"
+ },
+ {
+  "id": 59,
+  "en": "sign-in flow in your browser (or copy the authorization URL in remote terminals) and paste the authorization code directly in the CLI."
+ },
+ {
+  "id": 60,
+  "en": "skill (see"
+ },
+ {
+  "id": 61,
+  "en": "skill. Skills installed only on your local machine\naren’t available in remote sessions."
+ },
+ {
+  "id": 62,
+  "en": "skills into an agent using"
+ },
+ {
+  "id": 63,
+  "en": "skips Python’s preflight\nkey validator (unlike"
+ },
+ {
+  "id": 64,
+  "en": "slow outer loop"
+ },
+ {
+  "id": 65,
+  "en": "so headless agents do not pause waiting for user input. To enable structured clarifying questions:"
+ },
+ {
+  "id": 66,
+  "en": "so programmatic"
+ },
+ {
+  "id": 67,
+  "en": "so text tokens and tool calls render immediately without\nwaiting for another consumer to finish first:"
+ },
+ {
+  "id": 68,
+  "en": "so the\nruntime exposes"
+ },
+ {
+  "id": 69,
+  "en": "so the agent\ncollaborates rather than guessing silently."
+ },
+ {
+  "id": 70,
+  "en": "so the agent can ask structured\nquestions during the session:"
+ },
+ {
+  "id": 71,
+  "en": "so the agent can start background processes (such as dev servers or watchers) without blocking turn completion."
+ },
+ {
+  "id": 72,
+  "en": "so the agent can start background servers or watchers that outlive a single command call."
+ },
+ {
+  "id": 73,
+  "en": "so the agent receives the built-in"
+ },
+ {
+  "id": 74,
+  "en": "so the default"
+ },
+ {
+  "id": 75,
+  "en": "so they do not block the event loop."
+ },
+ {
+  "id": 76,
+  "en": "so verification loops terminate cleanly:"
+ },
+ {
+  "id": 77,
+  "en": "so you can distinguish an SDK turn abort\n(after which the agent session stays open for new turns) from native"
+ },
+ {
+  "id": 78,
+  "en": "socket."
+ },
+ {
+  "id": 79,
+  "en": "source code, runnable examples, agent skills,\nand issue tracker."
+ },
+ {
+  "id": 80,
+  "en": "span context."
+ },
+ {
+  "id": 81,
+  "en": "span durations include any interactive user confirmation wait time."
+ },
+ {
+  "id": 82,
+  "en": "span is not automatically closed when the subagent completes, and on local agent configs hook and tool dispatch run in separate async tasks so custom spans started inside a tool function do not automatically inherit the"
+ },
+ {
+  "id": 83,
+  "en": "specialists (models, tools, capabilities, and skills) referenced by"
+ },
+ {
+  "id": 84,
+  "en": "specialists are isolated from root MCP servers."
+ },
+ {
+  "id": 85,
+  "en": "specialists from typed Python workflow code with"
+ },
+ {
+  "id": 86,
+  "en": "specialized systems engineering"
+ },
+ {
+  "id": 87,
+  "en": "splits settings into two tabs (press"
+ },
+ {
+  "id": 88,
+  "en": "stages,"
+ },
+ {
+  "id": 89,
+  "en": "starts\na multi-turn terminal REPL that automatically attaches"
+ },
+ {
+  "id": 90,
+  "en": "starts (resolving the name from"
+ },
+ {
+  "id": 91,
+  "en": "starts all registered triggers concurrently when"
+ },
+ {
+  "id": 92,
+  "en": "startup guard rejects an explicitly empty"
+ },
+ {
+  "id": 93,
+  "en": "startup. Prefer"
+ },
+ {
+  "id": 94,
+  "en": "state in"
+ },
+ {
+  "id": 95,
+  "en": "state is not visible inside hooks (see"
+ },
+ {
+  "id": 96,
+  "en": "state lives in memory for the active"
+ },
+ {
+  "id": 97,
+  "en": "state patterns."
+ },
+ {
+  "id": 98,
+  "en": "state."
+ },
+ {
+  "id": 99,
+  "en": "stateful Layer 2 session API."
+ },
+ {
+  "id": 100,
+  "en": "statement"
+ },
+ {
+  "id": 101,
+  "en": "statements are allowed inside nested helper functions passed to"
+ },
+ {
+  "id": 102,
+  "en": "statistical fidelity test"
+ },
+ {
+  "id": 103,
+  "en": "steers"
+ },
+ {
+  "id": 104,
+  "en": "step\n("
+ },
+ {
+  "id": 105,
+  "en": "step\nstreams, session persistence, context compaction, and execution budgets."
+ },
+ {
+  "id": 106,
+  "en": "step ends in error (or is not invoked),"
+ },
+ {
+  "id": 107,
+  "en": "step populates"
+ },
+ {
+  "id": 108,
+  "en": "step, or"
+ },
+ {
+  "id": 109,
+  "en": "steps (see"
+ },
+ {
+  "id": 110,
+  "en": "steps bypass declarative"
+ },
+ {
+  "id": 111,
+  "en": "steps when"
+ },
+ {
+  "id": 112,
+  "en": "steps with"
+ },
+ {
+  "id": 113,
+  "en": "still appends\nand validates the default"
+ },
+ {
+  "id": 114,
+  "en": "still populated for inspection in the handler:"
+ },
+ {
+  "id": 115,
+  "en": "stopped the\nturn early)."
+ },
+ {
+  "id": 116,
+  "en": "storage for artifacts, scratch files, and media. Rejects relative and unexpanded"
+ },
+ {
+  "id": 117,
+  "en": "stores serialized session trajectories,"
+ },
+ {
+  "id": 118,
+  "en": "stream if it has not finished yet, re-raises any stream or\ncancellation error, and returns the parsed JSON object (typically a"
+ },
+ {
+  "id": 119,
+  "en": "stream. You can read the complete\nreply at once, stream text deltas, reasoning thoughts, and tool calls in real\ntime, pass multimodal attachments ("
+ },
+ {
+  "id": 120,
+  "en": "streaming API, concurrent cursor consumption,\nsupported MIME types across all four media classes, image generation, and turn\ncancellation, see"
+ },
+ {
+  "id": 121,
+  "en": "streams"
+ },
+ {
+  "id": 122,
+  "en": "streams, media loaders, supported MIME types, and cancellation."
+ },
+ {
+  "id": 123,
+  "en": "string enum ("
+ },
+ {
+  "id": 124,
+  "en": "strings\n(such as"
+ },
+ {
+  "id": 125,
+  "en": "strings raise a validation error."
+ },
+ {
+  "id": 126,
+  "en": "structural families"
+ },
+ {
+  "id": 127,
+  "en": "structure and enums"
+ },
+ {
+  "id": 128,
+  "en": "subagent delegation"
+ },
+ {
+  "id": 129,
+  "en": "subagent remains callable whenever"
+ },
+ {
+  "id": 130,
+  "en": "subagent that clones the parent’s instructions and tool access to offload noisy research or multi-file exploration."
+ },
+ {
+  "id": 131,
+  "en": "subagents) inherited MCP tool call inside child subagent trajectories. Session-level"
+ },
+ {
+  "id": 132,
+  "en": "subagents, while static"
+ },
+ {
+  "id": 133,
+  "en": "subclass"
+ },
+ {
+  "id": 134,
+  "en": "subclass also exported in"
+ },
+ {
+  "id": 135,
+  "en": "subclass exposes"
+ },
+ {
+  "id": 136,
+  "en": "subclass instances routed by type."
+ },
+ {
+  "id": 137,
+  "en": "subclass to validate and parse"
+ },
+ {
+  "id": 138,
+  "en": "subclass you can pass to"
+ },
+ {
+  "id": 139,
+  "en": "subclass) instead."
+ },
+ {
+  "id": 140,
+  "en": "subclass) when downstream code needs a validated, machine-readable JSON payload\ninstead of free-form prose. The agent can still reason across multiple steps and\ncall tools during the turn before returning its final structured result."
+ },
+ {
+  "id": 141,
+  "en": "subclass, JSON Schema"
+ },
+ {
+  "id": 142,
+  "en": "subclass, JSON Schema dict, or JSON string constraining the agent’s final output (read with"
+ },
+ {
+  "id": 143,
+  "en": "subclass:"
+ },
+ {
+  "id": 144,
+  "en": "subclasses"
+ },
+ {
+  "id": 145,
+  "en": "subclasses). The SDK supports local"
+ },
+ {
+  "id": 146,
+  "en": "subprocess\n(and any allowed"
+ },
+ {
+  "id": 147,
+  "en": "subprocess and"
+ },
+ {
+  "id": 148,
+  "en": "subscribers signed in with a personal Google Account (rolling out gradually)."
+ },
+ {
+  "id": 149,
+  "en": "subscribers who sign in with a personal Google Account, and is rolling out\ngradually. It isn’t available on the free plan, on Google AI Plus, or for\nbusiness accounts (Google Workspace or Google Cloud)."
+ },
+ {
+  "id": 150,
+  "en": "subsystem speedup) and lifting steady-state scheduling throughput by"
+ },
+ {
+  "id": 151,
+  "en": "such as"
+ },
+ {
+  "id": 152,
+  "en": "such as GitHub, Google Workspace apps, and partner integrations."
+ },
+ {
+  "id": 153,
+  "en": "suggests files from\nthe cloud environment."
+ },
+ {
+  "id": 154,
+  "en": "suggests sending a message first (CLI)"
+ },
+ {
+  "id": 155,
+  "en": "supports a fixed set of built-in tools filtered by the parent agent’s"
+ },
+ {
+  "id": 156,
+  "en": "supports addition ("
+ },
+ {
+  "id": 157,
+  "en": "supports two execution patterns, paired with required structured output schemas and optional specialist agent types and workspace isolation:"
+ },
+ {
+  "id": 158,
+  "en": "svg"
+ },
+ {
+  "id": 159,
+  "en": "synthesis with"
+ },
+ {
+  "id": 160,
+  "en": "system"
+ },
+ {
+  "id": 161,
+  "en": "system error steps (including on"
+ },
+ {
+  "id": 162,
+  "en": "tab and manage installed plugins in the"
+ },
+ {
+  "id": 163,
+  "en": "tab. Added plugins appear under"
+ },
+ {
+  "id": 164,
+  "en": "tag)"
+ },
+ {
+  "id": 165,
+  "en": "tags\n(replacing any spaces in"
+ },
+ {
+  "id": 166,
+  "en": "target (for example,"
+ },
+ {
+  "id": 167,
+  "en": "target accepts an exact built-in tool name (such as"
+ },
+ {
+  "id": 168,
+  "en": "target also uses a valid Express Mode endpoint):"
+ },
+ {
+  "id": 169,
+  "en": "target and yardstick co-discovery"
+ },
+ {
+  "id": 170,
+  "en": "target at session start, even when"
+ },
+ {
+  "id": 171,
+  "en": "target using"
+ },
+ {
+  "id": 172,
+  "en": "targets in"
+ },
+ {
+  "id": 173,
+  "en": "target’s"
+ },
+ {
+  "id": 174,
+  "en": "target’s endpoint\n(sharing its backend, credentials,"
+ },
+ {
+  "id": 175,
+  "en": "tasks for the duration of an"
+ },
+ {
+  "id": 176,
+  "en": "tasks that push background alerts with"
+ },
+ {
+  "id": 177,
+  "en": "teams in the background."
+ },
+ {
+  "id": 178,
+  "en": "teams."
+ },
+ {
+  "id": 179,
+  "en": "technical debt and backlog burndown"
+ },
+ {
+  "id": 180,
+  "en": "technical program management"
+ },
+ {
+  "id": 181,
+  "en": "technical program managers"
+ },
+ {
+  "id": 182,
+  "en": "terminates and reaps the local runtime subprocess and closes stdio pipes and WebSocket transports deterministically."
+ },
+ {
+  "id": 183,
+  "en": "than"
+ },
+ {
+  "id": 184,
+  "en": "that displays safety assessment reasoning before confirming flagged calls."
+ },
+ {
+  "id": 185,
+  "en": "that prints the tool name, optional safety"
+ },
+ {
+  "id": 186,
+  "en": "that returns the parsed structured\noutput from the most recent completed root"
+ },
+ {
+  "id": 187,
+  "en": "that runs pre-tool safety assessment on execution and network tools ("
+ },
+ {
+  "id": 188,
+  "en": "that sets"
+ },
+ {
+  "id": 189,
+  "en": "throttling does not\nabort long evaluation or load-test runs, while leaving"
+ },
+ {
+  "id": 190,
+  "en": "to\nany positive 32-bit signed integer ("
+ },
+ {
+  "id": 191,
+  "en": "to\nautomatically summarize older conversation turns once active context exceeds"
+ },
+ {
+  "id": 192,
+  "en": "to\nconfigure separate model IDs for text reasoning ("
+ },
+ {
+  "id": 193,
+  "en": "to\nconstruct a typed Pydantic model:"
+ },
+ {
+  "id": 194,
+  "en": "to\nminimize prompt token overhead."
+ },
+ {
+  "id": 195,
+  "en": "to\nresume it."
+ },
+ {
+  "id": 196,
+  "en": "to\nstream cursors concurrently; see"
+ },
+ {
+  "id": 197,
+  "en": "to a persistent directory\nand pass the same"
+ },
+ {
+  "id": 198,
+  "en": "to add\nresources later)."
+ },
+ {
+  "id": 199,
+  "en": "to add supported plugins from the"
+ },
+ {
+  "id": 200,
+  "en": "to analyze images locally with vision-capable"
+ },
+ {
+  "id": 201,
+  "en": "to attach"
+ },
+ {
+  "id": 202,
+  "en": "to attach GitHub repositories, Google\nDrive files, or uploaded files, then click"
+ },
+ {
+  "id": 203,
+  "en": "to block delegation). Cannot be set when"
+ },
+ {
+  "id": 204,
+  "en": "to block execution immediately and report"
+ },
+ {
+  "id": 205,
+  "en": "to bridge"
+ },
+ {
+  "id": 206,
+  "en": "to cap model\ncalls, tool executions, and token spend across the root conversation and any\nspawned subagents combined. All numeric limits default to"
+ },
+ {
+  "id": 207,
+  "en": "to check whether vision input is supported and select the\nfirst supported"
+ },
+ {
+  "id": 208,
+  "en": "to check your signed-in account. If\nyou signed in with an older version, sign out ("
+ },
+ {
+  "id": 209,
+  "en": "to clear)"
+ },
+ {
+  "id": 210,
+  "en": "to completion first drains the full turn stream\nand then replays the buffered answer tokens immediately in"
+ },
+ {
+  "id": 211,
+  "en": "to configure"
+ },
+ {
+  "id": 212,
+  "en": "to connect to Gemini\nEnterprise Agent Platform (formerly Vertex AI) or"
+ },
+ {
+  "id": 213,
+  "en": "to connect to a hosted or loopback MCP service over Streamable HTTP. Pass bearer tokens, API keys, or custom routing metadata in"
+ },
+ {
+  "id": 214,
+  "en": "to connect to local\nmachines, use the instance switcher on"
+ },
+ {
+  "id": 215,
+  "en": "to consumers."
+ },
+ {
+  "id": 216,
+  "en": "to control thinking depth, inference service tier,\nand per-step output token limits."
+ },
+ {
+  "id": 217,
+  "en": "to control which built-in tools are exposed to the model:"
+ },
+ {
+  "id": 218,
+  "en": "to create a remote project, or open"
+ },
+ {
+  "id": 219,
+  "en": "to create projects and attach resources."
+ },
+ {
+  "id": 220,
+  "en": "to diagnose the whole-fleet blindspot and return structured steering directives."
+ },
+ {
+  "id": 221,
+  "en": "to disable delegation). Configuring"
+ },
+ {
+  "id": 222,
+  "en": "to disable truncation explicitly."
+ },
+ {
+  "id": 223,
+  "en": "to distinguish MCP invocations from built-in and custom Python tools ("
+ },
+ {
+  "id": 224,
+  "en": "to download the updated weights."
+ },
+ {
+  "id": 225,
+  "en": "to emit hierarchical session, turn, subagent, step, and tool spans alongside"
+ },
+ {
+  "id": 226,
+  "en": "to emit output, while"
+ },
+ {
+  "id": 227,
+  "en": "to exclude subagent compactions)."
+ },
+ {
+  "id": 228,
+  "en": "to execute custom logic inside your host process (no"
+ },
+ {
+  "id": 229,
+  "en": "to execute either a decorated workflow or a standalone script file:"
+ },
+ {
+  "id": 230,
+  "en": "to fail fast without validation retries, or raise it for\ndeeply nested schemas:"
+ },
+ {
+  "id": 231,
+  "en": "to fail fast),"
+ },
+ {
+  "id": 232,
+  "en": "to fall through to the next hook and default error formatting (do not return"
+ },
+ {
+  "id": 233,
+  "en": "to generate a server-wide prefix rule ("
+ },
+ {
+  "id": 234,
+  "en": "to generate specific rules ("
+ },
+ {
+  "id": 235,
+  "en": "to grade both final outputs and intermediate actions:"
+ },
+ {
+  "id": 236,
+  "en": "to handle missing inputs or unavailable tools gracefully:"
+ },
+ {
+  "id": 237,
+  "en": "to identify subagent steps)."
+ },
+ {
+  "id": 238,
+  "en": "to initialize"
+ },
+ {
+  "id": 239,
+  "en": "to inspect model reasoning\ndeltas. Each cursor buffers independently, so you can consume them sequentially\nor concurrently with"
+ },
+ {
+  "id": 240,
+  "en": "to inspect step history, per-trajectory token usage,\ncompaction events, or low-level step streams."
+ },
+ {
+  "id": 241,
+  "en": "to isolate artifacts per tenant, test run, or sandboxed\njob (set"
+ },
+ {
+  "id": 242,
+  "en": "to keep file tools confined to that folder; see"
+ },
+ {
+  "id": 243,
+  "en": "to keep the backend default).\nSet"
+ },
+ {
+  "id": 244,
+  "en": "to launch the browser flow and paste the authorization code directly in your terminal."
+ },
+ {
+  "id": 245,
+  "en": "to leave logger levels unchanged; configure a standard Python logging handler such as"
+ },
+ {
+  "id": 246,
+  "en": "to list your projects."
+ },
+ {
+  "id": 247,
+  "en": "to lower the default"
+ },
+ {
+  "id": 248,
+  "en": "to measure progress cheaply. We ran these campaigns in Google Antigravity using"
+ },
+ {
+  "id": 249,
+  "en": "to one of the three mode configs below (either directly or wrapped in"
+ },
+ {
+  "id": 250,
+  "en": "to open a specific project, and run"
+ },
+ {
+  "id": 251,
+  "en": "to open local conversations). To give the agent code or files,\nattach them under"
+ },
+ {
+  "id": 252,
+  "en": "to optimize and"
+ },
+ {
+  "id": 253,
+  "en": "to override audio hardware\nrouting). Pass images alongside text in"
+ },
+ {
+  "id": 254,
+  "en": "to override the"
+ },
+ {
+  "id": 255,
+  "en": "to pin a custom"
+ },
+ {
+  "id": 256,
+  "en": "to prompt a human."
+ },
+ {
+  "id": 257,
+  "en": "to prompt on every tool call directly through the"
+ },
+ {
+  "id": 258,
+  "en": "to push event notifications into the active agent connection."
+ },
+ {
+  "id": 259,
+  "en": "to record per-turn costs and verify whether the turn\ncompleted normally or hit an execution limit. Both properties are snapshotted to\nthat"
+ },
+ {
+  "id": 260,
+  "en": "to replace the default"
+ },
+ {
+  "id": 261,
+  "en": "to replace the raw error message shown to the model (short-circuiting any later error hooks), or return"
+ },
+ {
+  "id": 262,
+  "en": "to restrict to root compactions)."
+ },
+ {
+  "id": 263,
+  "en": "to resume, or"
+ },
+ {
+  "id": 264,
+  "en": "to route a specialist to a different model than the parent agent (for example, pairing a primary orchestrator model with a lighter specialist model). Unlike"
+ },
+ {
+  "id": 265,
+  "en": "to run a conversation in a cloud environment:"
+ },
+ {
+  "id": 266,
+  "en": "to run supported built-in operations directly from Python without spending a model call, and catch"
+ },
+ {
+  "id": 267,
+  "en": "to sanitize stack traces and steer recovery (see"
+ },
+ {
+  "id": 268,
+  "en": "to set up streaming, multi-turn\nconversations, workspace permissions, and the interactive terminal loop, or go\nstraight to"
+ },
+ {
+  "id": 269,
+  "en": "to shallow-merge"
+ },
+ {
+  "id": 270,
+  "en": "to silence the hardware warning. See"
+ },
+ {
+  "id": 271,
+  "en": "to stop) that automatically attaches"
+ },
+ {
+  "id": 272,
+  "en": "to stream text tokens\nas they arrive, and iterate over"
+ },
+ {
+  "id": 273,
+  "en": "to suppress the startup warning when running"
+ },
+ {
+  "id": 274,
+  "en": "to suppress the warning."
+ },
+ {
+  "id": 275,
+  "en": "to switch):"
+ },
+ {
+  "id": 276,
+  "en": "to the model."
+ },
+ {
+  "id": 277,
+  "en": "to tighten or customize access:"
+ },
+ {
+  "id": 278,
+  "en": "to turn off both"
+ },
+ {
+  "id": 279,
+  "en": "to use the runtime default."
+ },
+ {
+  "id": 280,
+  "en": "to verify that a yardstick cannot be fooled. If the fleet plateaus, converges on one approach, or leaves disjoint wins unmerged, the Orchestrator summons an"
+ },
+ {
+  "id": 281,
+  "en": "to view conversations you’ve archived."
+ },
+ {
+  "id": 282,
+  "en": "to watch tool dispatches, or"
+ },
+ {
+  "id": 283,
+  "en": "together with a policy rule denying"
+ },
+ {
+  "id": 284,
+  "en": "tool ("
+ },
+ {
+  "id": 285,
+  "en": "tool calls) inherits"
+ },
+ {
+  "id": 286,
+  "en": "tool name) is retained as a deprecated alias that resolves to"
+ },
+ {
+  "id": 287,
+  "en": "tool rather than during"
+ },
+ {
+  "id": 288,
+  "en": "tool regardless of"
+ },
+ {
+  "id": 289,
+  "en": "tool so the agent can inspect, interact with, or cancel background commands and scheduled timers."
+ },
+ {
+  "id": 290,
+  "en": "tool. Enabling this flow requires three pieces:"
+ },
+ {
+  "id": 291,
+  "en": "total\nattempts) with a"
+ },
+ {
+  "id": 292,
+  "en": "track aggregated turn and session totals:"
+ },
+ {
+  "id": 293,
+  "en": "trajectories, token usage, compaction events, and independent streaming cursors."
+ },
+ {
+  "id": 294,
+  "en": "trajectories."
+ },
+ {
+  "id": 295,
+  "en": "trajectory ID to its own cumulative usage."
+ },
+ {
+  "id": 296,
+  "en": "trigger and marks"
+ },
+ {
+  "id": 297,
+  "en": "triggers and custom"
+ },
+ {
+  "id": 298,
+  "en": "triggers, and a custom"
+ },
+ {
+  "id": 299,
+  "en": "try"
+ },
+ {
+  "id": 300,
+  "en": "turn (omitting it when no default"
+ },
+ {
+  "id": 301,
+  "en": "turn or"
+ },
+ {
+  "id": 302,
+  "en": "two-loop search protected by continuous statistical fidelity testing"
+ },
+ {
+  "id": 303,
+  "en": "type (not a subclass such as"
+ },
+ {
+  "id": 304,
+  "en": "types.McpStdioServer"
+ },
+ {
+  "id": 305,
+  "en": "types.McpStreamableHttpServer"
+ },
+ {
+  "id": 306,
+  "en": "types.SubagentCapabilities parameters"
+ },
+ {
+  "id": 307,
+  "en": "types.SubagentConfig parameters"
+ },
+ {
+  "id": 308,
+  "en": "under the lock, stores the result, and returns it. Keep"
+ },
+ {
+  "id": 309,
+  "en": "union for custom chunk streams; to inspect every tool\nexecution result in standard"
+ },
+ {
+  "id": 310,
+  "en": "union; first or second parameter) to receive it automatically:"
+ },
+ {
+  "id": 311,
+  "en": "unless"
+ },
+ {
+  "id": 312,
+  "en": "unless you also register a"
+ },
+ {
+  "id": 313,
+  "en": "unless you manage a"
+ },
+ {
+  "id": 314,
+  "en": "unless you pass"
+ },
+ {
+  "id": 315,
+  "en": "unless you restrict"
+ },
+ {
+  "id": 316,
+  "en": "unless you supply an explicit"
+ },
+ {
+  "id": 317,
+  "en": "updates until the turn becomes idle."
+ },
+ {
+  "id": 318,
+  "en": "used by"
+ },
+ {
+  "id": 319,
+  "en": "user-scope"
+ },
+ {
+  "id": 320,
+  "en": "using non-blocking"
+ },
+ {
+  "id": 321,
+  "en": "using your preferred Python package manager:"
+ },
+ {
+  "id": 322,
+  "en": "vLLM TPU-Inference"
+ },
+ {
+  "id": 323,
+  "en": "validate workflow source against the"
+ },
+ {
+  "id": 324,
+  "en": "validates at construction time that every"
+ },
+ {
+  "id": 325,
+  "en": "validation failures."
+ },
+ {
+  "id": 326,
+  "en": "validation, the runtime automatically prompts the model to correct its output up\nto"
+ },
+ {
+  "id": 327,
+  "en": "validation; wrap top-level lists or scalar values inside a named object\nproperty."
+ },
+ {
+  "id": 328,
+  "en": "values are checked against each directory in"
+ },
+ {
+  "id": 329,
+  "en": "values must be at least 32 characters long and match"
+ },
+ {
+  "id": 330,
+  "en": "values, the merged tier defaults to"
+ },
+ {
+  "id": 331,
+  "en": "verified best snapshots"
+ },
+ {
+  "id": 332,
+  "en": "vision backend reported by the checkpoint\n(falling back to"
+ },
+ {
+  "id": 333,
+  "en": "vs. full prompt replacement with"
+ },
+ {
+  "id": 334,
+  "en": "wakeups, and custom tools without fixed rounds."
+ },
+ {
+  "id": 335,
+  "en": "warning (CLI)"
+ },
+ {
+  "id": 336,
+  "en": "warns automatically\nwhen a refresh is needed)."
+ },
+ {
+  "id": 337,
+  "en": "was set raises"
+ },
+ {
+  "id": 338,
+  "en": "watches a file or directory for OS filesystem events and calls"
+ },
+ {
+  "id": 339,
+  "en": "when\nyour UI needs a single ordered stream across all event types."
+ },
+ {
+  "id": 340,
+  "en": "when a key is missing locally, while"
+ },
+ {
+  "id": 341,
+  "en": "when a parameter is named"
+ },
+ {
+  "id": 342,
+  "en": "when a rule is violated:"
+ },
+ {
+  "id": 343,
+  "en": "when a server exposes a small, focused toolset you want bound on turn 1, or whenever"
+ },
+ {
+  "id": 344,
+  "en": "when correlating"
+ },
+ {
+  "id": 345,
+  "en": "when draining"
+ },
+ {
+  "id": 346,
+  "en": "when draining the response, with"
+ },
+ {
+  "id": 347,
+  "en": "when either is disabled raises"
+ },
+ {
+  "id": 348,
+  "en": "when extending"
+ },
+ {
+  "id": 349,
+  "en": "when fetching long web pages. The runtime caches large downloaded pages to disk so the agent can inspect sections with"
+ },
+ {
+  "id": 350,
+  "en": "when no approval handler is provided). For"
+ }
+]

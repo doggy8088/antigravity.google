@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "new_10_0000",
+  "en": "path for each\nworkspace folder, plus"
+ },
+ {
+  "id": "new_10_0001",
+  "en": "paths"
+ },
+ {
+  "id": "new_10_0002",
+  "en": "paths, automatically recovering sessions from closed local backend WebSocket connections, stripping stale thought signatures on session resume, removing the 60-second request timeout on long-running permission prompts, and sending"
+ },
+ {
+  "id": "new_10_0003",
+  "en": "pattern matches the item."
+ },
+ {
+  "id": "new_10_0004",
+  "en": "payloads to include tool arguments both flattened at the top level and nested under"
+ },
+ {
+  "id": "new_10_0005",
+  "en": "peak concurrent RAM by 8.7–13.9×"
+ },
+ {
+  "id": "new_10_0006",
+  "en": "per tool call,"
+ },
+ {
+  "id": "new_10_0007",
+  "en": "permission asks before the agent writes files, runs shell commands, or uses web tools, unless one of your allow rules matches."
+ },
+ {
+  "id": "new_10_0008",
+  "en": "permission preset, following your global permission settings, with read and write access to all of your project’s folders. Under the"
+ },
+ {
+  "id": "new_10_0009",
+  "en": "permission settings"
+ },
+ {
+  "id": "new_10_0010",
+  "en": "permissions"
+ },
+ {
+  "id": "new_10_0011",
+  "en": "permissions in Marketplace bundles."
+ },
+ {
+  "id": "new_10_0012",
+  "en": "permissions so approving a Google site such as"
+ },
+ {
+  "id": "new_10_0013",
+  "en": "picker lists conversations."
+ },
+ {
+  "id": "new_10_0014",
+  "en": "picker lists conversations:"
+ },
+ {
+  "id": "new_10_0015",
+  "en": "placeholder behind; the whole placeholder is now replaced."
+ },
+ {
+  "id": "new_10_0016",
+  "en": "plugin"
+ },
+ {
+  "id": "new_10_0017",
+  "en": "plugin manifest\nschema"
+ },
+ {
+  "id": "new_10_0018",
+  "en": "plugin-marketplace-square.png"
+ },
+ {
+  "id": "new_10_0019",
+  "en": "points to a bundled 1:1 square file inside the plugin (such as"
+ },
+ {
+  "id": "new_10_0020",
+  "en": "policy and fine-grained rules."
+ },
+ {
+  "id": "new_10_0021",
+  "en": "policy, custom MCP server enablement and"
+ },
+ {
+  "id": "new_10_0022",
+  "en": "policy:"
+ },
+ {
+  "id": "new_10_0023",
+  "en": "preflight checks) plus interactive Workspace Trust verification before loading repository-local skills, hooks, or auto-approve modes."
+ },
+ {
+  "id": "new_10_0024",
+  "en": "preset), the agent has read and write access over your full machine."
+ },
+ {
+  "id": "new_10_0025",
+  "en": "preset, commands run without prompting inside the sandbox and require approval to run outside it. Under"
+ },
+ {
+  "id": "new_10_0026",
+  "en": "presets, the agent runs terminal commands inside an isolated"
+ },
+ {
+  "id": "new_10_0027",
+  "en": "previews."
+ },
+ {
+  "id": "new_10_0028",
+  "en": "previous permission settings"
+ },
+ {
+  "id": "new_10_0029",
+  "en": "primary session agent"
+ },
+ {
+  "id": "new_10_0030",
+  "en": "prints a warning and continues in"
+ },
+ {
+  "id": "new_10_0031",
+  "en": "process billions of edges in seconds using lock-free atomic operations on dense arrays—until the graph outgrows a single server. When scaling past a single host, pipelines traditionally rely on distributed batch frameworks like"
+ },
+ {
+  "id": "new_10_0032",
+  "en": "progress state and automatically reconnecting the chat sidebar and open secondary panels ("
+ },
+ {
+  "id": "new_10_0033",
+  "en": "project:"
+ },
+ {
+  "id": "new_10_0034",
+  "en": "prompt again every time you reopened it; it now remembers your answers, along with your theme, layout, and dismissed tips."
+ },
+ {
+  "id": "new_10_0035",
+  "en": "prompt."
+ },
+ {
+  "id": "new_10_0036",
+  "en": "prompts you to configure the variables interactively\nvia"
+ },
+ {
+  "id": "new_10_0037",
+  "en": "property."
+ },
+ {
+  "id": "new_10_0038",
+  "en": "rather than replacement-based: Antigravity combines all the rules\nit finds into the prompt."
+ },
+ {
+  "id": "new_10_0039",
+  "en": "reasoning effort"
+ },
+ {
+  "id": "new_10_0040",
+  "en": "record pointing to the reserved internal regional PSC IP address."
+ },
+ {
+  "id": "new_10_0041",
+  "en": "recreating a deleted"
+ },
+ {
+  "id": "new_10_0042",
+  "en": "reference resolution, and lifecycle hooks ("
+ },
+ {
+  "id": "new_10_0043",
+  "en": "regions"
+ },
+ {
+  "id": "new_10_0044",
+  "en": "rejecting"
+ },
+ {
+  "id": "new_10_0045",
+  "en": "remaining editable for Business accounts (such as Google Cloud project and Application Default Credentials sign-in via"
+ },
+ {
+  "id": "new_10_0046",
+  "en": "remains the default)."
+ },
+ {
+  "id": "new_10_0047",
+  "en": "replace, in Normal and Visual mode, leaving part of a collapsed"
+ },
+ {
+  "id": "new_10_0048",
+  "en": "represent your product or service without leading with"
+ },
+ {
+  "id": "new_10_0049",
+  "en": "requests so MCP servers receive the top-level conversation ID even when a tool is called from a nested subagent."
+ },
+ {
+  "id": "new_10_0050",
+  "en": "require a paid plan."
+ },
+ {
+  "id": "new_10_0051",
+  "en": "response and never reaches the router or the database:"
+ },
+ {
+  "id": "new_10_0052",
+  "en": "response:"
+ },
+ {
+  "id": "new_10_0053",
+  "en": "responses."
+ },
+ {
+  "id": "new_10_0054",
+  "en": "returning a"
+ },
+ {
+  "id": "new_10_0055",
+  "en": "reverting while Settings loads, and dragged URLs losing query or"
+ },
+ {
+  "id": "new_10_0056",
+  "en": "routed through your global endpoint). See"
+ },
+ {
+  "id": "new_10_0057",
+  "en": "row for installed plugins in"
+ },
+ {
+  "id": "new_10_0058",
+  "en": "rule whenever the plugin is enabled (no YAML frontmatter\nrequired)."
+ },
+ {
+  "id": "new_10_0059",
+  "en": "rule without"
+ },
+ {
+  "id": "new_10_0060",
+  "en": "rule without a"
+ },
+ {
+  "id": "new_10_0061",
+  "en": "rules always take precedence ("
+ },
+ {
+  "id": "new_10_0062",
+  "en": "rules and show a warning; use"
+ },
+ {
+  "id": "new_10_0063",
+  "en": "rules explicitly override earlier built-in instructions instead of only instructions that follow them."
+ },
+ {
+  "id": "new_10_0064",
+  "en": "rules that you attach\nwith"
+ },
+ {
+  "id": "new_10_0065",
+  "en": "runs a built-in"
+ },
+ {
+  "id": "new_10_0066",
+  "en": "runs sandboxed commands without prompting and asks before commands outside the sandbox. Starting in"
+ },
+ {
+  "id": "new_10_0067",
+  "en": "runs to use much less CPU, especially for long answers and when you have many saved conversations: they no longer build the conversation search index or render the transcript for display, and no longer start your custom status line and window title commands, none of which print mode shows."
+ },
+ {
+  "id": "new_10_0068",
+  "en": "runs without prompting, even when it needs to run outside the sandbox, through"
+ },
+ {
+  "id": "new_10_0069",
+  "en": "sandboxProxy"
+ },
+ {
+  "id": "new_10_0070",
+  "en": "schedules are unchanged."
+ },
+ {
+  "id": "new_10_0071",
+  "en": "scope"
+ },
+ {
+  "id": "new_10_0072",
+  "en": "scope of"
+ },
+ {
+  "id": "new_10_0073",
+  "en": "scopes."
+ },
+ {
+  "id": "new_10_0074",
+  "en": "screen\nappears. Press"
+ },
+ {
+  "id": "new_10_0075",
+  "en": "screen appears:"
+ },
+ {
+  "id": "new_10_0076",
+  "en": "screen that names the file and the problem. The file isn’t changed\nuntil you choose what to do."
+ },
+ {
+  "id": "new_10_0077",
+  "en": "script spanning several lines, never taking effect, which made the CLI ask again every time and pile up unusable entries in your settings; existing multi-line rules now apply."
+ },
+ {
+  "id": "new_10_0078",
+  "en": "search in the"
+ },
+ {
+  "id": "new_10_0079",
+  "en": "search to the"
+ },
+ {
+  "id": "new_10_0080",
+  "en": "searches\nthe code in your workspace."
+ },
+ {
+  "id": "new_10_0081",
+  "en": "selection, OS keychain OAuth credential storage on macOS with"
+ },
+ {
+  "id": "new_10_0082",
+  "en": "selector before a valid Google Cloud project ID is entered."
+ },
+ {
+  "id": "new_10_0083",
+  "en": "selector, enables third-party models in Android Studio, and fixes model tier filtering and custom LLM gateway header merging."
+ },
+ {
+  "id": "new_10_0084",
+  "en": "selectors on"
+ },
+ {
+  "id": "new_10_0085",
+  "en": "sends model requests directly to the Gemini API with the key in"
+ },
+ {
+  "id": "new_10_0086",
+  "en": "server run for up to 10 minutes:"
+ },
+ {
+  "id": "new_10_0087",
+  "en": "server, or"
+ },
+ {
+  "id": "new_10_0088",
+  "en": "session config picker so each model family appears as a single entry in the model selector."
+ },
+ {
+  "id": "new_10_0089",
+  "en": "session config picker, dynamic enterprise LLM gateway model discovery, eager MCP tool loading, and custom system prompt instructions."
+ },
+ {
+  "id": "new_10_0090",
+  "en": "session, the Antigravity desktop app, or the Remote Control background service had it open; the installed plugin now stays intact until the new copy is in place, and the previous version is restored if the replacement fails."
+ },
+ {
+  "id": "new_10_0091",
+  "en": "set failing silently by surfacing actionable setup instructions in the editor authentication prompt."
+ },
+ {
+  "id": "new_10_0092",
+  "en": "setting still\napplies."
+ },
+ {
+  "id": "new_10_0093",
+  "en": "setting to open the conversation list with no grouping by default until a grouping mode is selected."
+ },
+ {
+  "id": "new_10_0094",
+  "en": "setting."
+ },
+ {
+  "id": "new_10_0095",
+  "en": "settings after a failed sign-in attempt instead of the"
+ },
+ {
+  "id": "new_10_0096",
+  "en": "shell variables parsed as LaTeX, broken media previews, blurry or blank diagrams in"
+ },
+ {
+  "id": "new_10_0097",
+  "en": "shortcuts tab by leaving out basic navigation keys such as the arrow keys, so the more useful shortcuts are easier to find."
+ },
+ {
+  "id": "new_10_0098",
+  "en": "shows hooks,"
+ },
+ {
+  "id": "new_10_0099",
+  "en": "shows the newest turns first and loads older ones in the background with a"
+ },
+ {
+  "id": "new_10_0100",
+  "en": "side panel displays step-by-step progress updates and edited files for each task, while the bottom toolbar above the prompt input lets you track generated"
+ },
+ {
+  "id": "new_10_0101",
+  "en": "side panel in the editor to work directly with the agent. From the panel header and prompt input, you can start new conversations, browse conversation history, reference context with"
+ },
+ {
+  "id": "new_10_0102",
+  "en": "side questions and forked subagents, inheriting that goal and being unable to stop; the inherited goal is now canceled at the fork point."
+ },
+ {
+  "id": "new_10_0103",
+  "en": "sign-in option:"
+ },
+ {
+  "id": "new_10_0104",
+  "en": "sign-in session), a\nGitHub repository URL, or a local directory:"
+ },
+ {
+  "id": "new_10_0105",
+  "en": "sign-in. Refer to"
+ },
+ {
+  "id": "new_10_0106",
+  "en": "skill that the one-level scan\nskips. A"
+ },
+ {
+  "id": "new_10_0107",
+  "en": "skills loading twice when discovered from both a standalone customization folder and an enabled plugin."
+ },
+ {
+  "id": "new_10_0108",
+  "en": "slash command to display cumulative session token usage (prompt, completion, thinking, and cached tokens) and remaining quota limits for Consumer OAuth and Gemini Enterprise accounts."
+ },
+ {
+  "id": "new_10_0109",
+  "en": "so secondary windows start immediately on the existing binary while an upgrade downloads in the background, and treating 15-second version-check timeouts on existing binaries as valid instead of triggering a blocking re-download."
+ },
+ {
+  "id": "new_10_0110",
+  "en": "so the agent analyzes the codebase and outlines a\nplan before making edits."
+ },
+ {
+  "id": "new_10_0111",
+  "en": "so the extension's"
+ },
+ {
+  "id": "new_10_0112",
+  "en": "so they retain"
+ },
+ {
+  "id": "new_10_0113",
+  "en": "source code repository URL (for example,"
+ },
+ {
+  "id": "new_10_0114",
+  "en": "stack:"
+ },
+ {
+  "id": "new_10_0115",
+  "en": "start at"
+ },
+ {
+  "id": "new_10_0116",
+  "en": "start with a YAML\nfrontmatter block, and each rule sets a valid"
+ },
+ {
+  "id": "new_10_0117",
+  "en": "start with the cursor on the first file instead of its turn header."
+ },
+ {
+  "id": "new_10_0118",
+  "en": "starts your prompt:"
+ },
+ {
+  "id": "new_10_0119",
+  "en": "statusLine and title"
+ },
+ {
+  "id": "new_10_0120",
+  "en": "step through matches one at a time across every file, with"
+ },
+ {
+  "id": "new_10_0121",
+  "en": "steps, and truncating characters near emoji."
+ },
+ {
+  "id": "new_10_0122",
+  "en": "still apply, so you\nmight be asked to approve commands that the agent runs while it explores."
+ },
+ {
+  "id": "new_10_0123",
+  "en": "still decide whether the agent can\nread files outside your workspace."
+ },
+ {
+  "id": "new_10_0124",
+  "en": "stops running"
+ },
+ {
+  "id": "new_10_0125",
+  "en": "string, such as"
+ },
+ {
+  "id": "new_10_0126",
+  "en": "subagent not receiving the current page's snapshot at the start of each turn with Chrome DevTools MCP 1.11 and later, because the snapshot request left out the now-required page ID and failed silently."
+ },
+ {
+  "id": "new_10_0127",
+  "en": "subagent not receiving the current page's snapshot when the selected page belongs to an isolated browser context, such as a page opened with"
+ },
+ {
+  "id": "new_10_0128",
+  "en": "subcommand pipeline to install, inspect, validate, and manage plugins from your\nshell:"
+ },
+ {
+  "id": "new_10_0129",
+  "en": "subdomains. If connecting to"
+ },
+ {
+  "id": "new_10_0130",
+  "en": "subdomains. If your\nnetwork routes Google APIs privately through PSC, Private Google Access, or VPC\nService Controls in the"
+ },
+ {
+  "id": "new_10_0131",
+  "en": "subfolder."
+ },
+ {
+  "id": "new_10_0132",
+  "en": "submits. Off by default."
+ },
+ {
+  "id": "new_10_0133",
+  "en": "suggested prompt chip"
+ },
+ {
+  "id": "new_10_0134",
+  "en": "summaries on Gemini Enterprise, while streamlining license selection and sign-in error recovery."
+ },
+ {
+  "id": "new_10_0135",
+  "en": "supports these fields:"
+ },
+ {
+  "id": "new_10_0136",
+  "en": "suspend in terminals that support grapheme-cluster widths."
+ },
+ {
+  "id": "new_10_0137",
+  "en": "tab in"
+ },
+ {
+  "id": "new_10_0138",
+  "en": "tab in the side panel, next to the conversation.\nTo expand it over the conversation, click"
+ },
+ {
+  "id": "new_10_0139",
+  "en": "tab lists the conversations that you started in the Antigravity App:"
+ },
+ {
+  "id": "new_10_0140",
+  "en": "tab on the plugin detail page:"
+ },
+ {
+  "id": "new_10_0141",
+  "en": "tab renders in the VS Code Extensions view and Marketplace, and added the"
+ },
+ {
+  "id": "new_10_0142",
+  "en": "tab to browse and install plugins. Plugins that you install in the App also appear in the CLI."
+ },
+ {
+  "id": "new_10_0143",
+  "en": "tab with the details of a\nselected plugin expanded:"
+ },
+ {
+  "id": "new_10_0144",
+  "en": "tab) opens a setup dialog prompting for\neach variable."
+ },
+ {
+  "id": "new_10_0145",
+  "en": "tab, click"
+ },
+ {
+  "id": "new_10_0146",
+  "en": "tab, located below"
+ },
+ {
+  "id": "new_10_0147",
+  "en": "tab, or install plugins directly from your terminal using"
+ },
+ {
+  "id": "new_10_0148",
+  "en": "tab. Select the conversation, press"
+ },
+ {
+  "id": "new_10_0149",
+  "en": "tabs before clicking"
+ },
+ {
+  "id": "new_10_0150",
+  "en": "tabs when signed out, and updated the status bar item to reflect live sign-in status (\"Antigravity: Sign in\" when signed out, or \"Antigravity — signed in as \\"
+ },
+ {
+  "id": "new_10_0151",
+  "en": "tabs."
+ },
+ {
+  "id": "new_10_0152",
+  "en": "take a flat array of hook handler\nobjects)."
+ },
+ {
+  "id": "new_10_0153",
+  "en": "take priority over all of these, and manifest"
+ },
+ {
+  "id": "new_10_0154",
+  "en": "takes\nprecedence over root"
+ },
+ {
+  "id": "new_10_0155",
+  "en": "takes effect immediately, without asking you to\nconfirm. It also deletes untracked files from disk. Staged changes are kept."
+ },
+ {
+  "id": "new_10_0156",
+  "en": "target"
+ },
+ {
+  "id": "new_10_0157",
+  "en": "terminal\nsandbox"
+ },
+ {
+  "id": "new_10_0158",
+  "en": "terminal window title"
+ },
+ {
+  "id": "new_10_0159",
+  "en": "terms and showing the"
+ },
+ {
+  "id": "new_10_0160",
+  "en": "than TCP key-value baselines ("
+ },
+ {
+  "id": "new_10_0161",
+  "en": "than TCP key-value baselines,"
+ },
+ {
+  "id": "new_10_0162",
+  "en": "than distributed shuffle pipelines, and"
+ },
+ {
+  "id": "new_10_0163",
+  "en": "than distributed shuffle pipelines: 28.5 GB vs. 4.0 TB), with"
+ },
+ {
+  "id": "new_10_0164",
+  "en": "that also captured a warning; such images are now rejected with an error that says where the real image header starts, so the agent can fix the command."
+ },
+ {
+  "id": "new_10_0165",
+  "en": "that does\nnot match multi-level"
+ },
+ {
+  "id": "new_10_0166",
+  "en": "that don't exist or contain no"
+ },
+ {
+  "id": "new_10_0167",
+  "en": "that exposes pinned DRAM across a cluster as a flat, hardware-addressable array."
+ },
+ {
+  "id": "new_10_0168",
+  "en": "the Marketplace"
+ },
+ {
+  "id": "new_10_0169",
+  "en": "the agent should trigger it ("
+ },
+ {
+  "id": "new_10_0170",
+  "en": "the plugin loader skips, including skills listed through"
+ },
+ {
+  "id": "new_10_0171",
+  "en": "the skill does and"
+ },
+ {
+  "id": "new_10_0172",
+  "en": "the terminal sandbox"
+ },
+ {
+  "id": "new_10_0173",
+  "en": "through\nyour"
+ },
+ {
+  "id": "new_10_0174",
+  "en": "timeout"
+ },
+ {
+  "id": "new_10_0175",
+  "en": "to\nchange them:"
+ },
+ {
+  "id": "new_10_0176",
+  "en": "to\nresume the selected conversation."
+ },
+ {
+  "id": "new_10_0177",
+  "en": "to 600 seconds (10 minutes) for long-running tools:"
+ },
+ {
+  "id": "new_10_0178",
+  "en": "to MCP"
+ },
+ {
+  "id": "new_10_0179",
+  "en": "to accept,"
+ },
+ {
+  "id": "new_10_0180",
+  "en": "to add it to the\nmessage box as a terminal chip, such as"
+ },
+ {
+  "id": "new_10_0181",
+  "en": "to add it to your next message."
+ },
+ {
+  "id": "new_10_0182",
+  "en": "to align on the\napproach, then hand the approved plan to goal mode for execution."
+ },
+ {
+  "id": "new_10_0183",
+  "en": "to also check a plugin's hooks, sidecars, and component lists: it reports an error when"
+ },
+ {
+  "id": "new_10_0184",
+  "en": "to also check a plugin's skills, subagents, and rules: for skills, it errors on a"
+ },
+ {
+  "id": "new_10_0185",
+  "en": "to also count what the summary carries into the next prompt, such as your earlier requests and artifact, subagent, and running-task snapshots, so it is closer to the real size; the"
+ },
+ {
+  "id": "new_10_0186",
+  "en": "to an object, not to"
+ },
+ {
+  "id": "new_10_0187",
+  "en": "to approve a pending request without leaving the main conversation."
+ },
+ {
+  "id": "new_10_0188",
+  "en": "to approve it."
+ },
+ {
+  "id": "new_10_0189",
+  "en": "to attach Google Application Default Credentials (ADC)."
+ },
+ {
+  "id": "new_10_0190",
+  "en": "to attach dynamic context before model generation."
+ },
+ {
+  "id": "new_10_0191",
+  "en": "to block,"
+ },
+ {
+  "id": "new_10_0192",
+  "en": "to branch the conversation at the current point while keeping the existing workspace"
+ },
+ {
+  "id": "new_10_0193",
+  "en": "to change it, or press"
+ },
+ {
+  "id": "new_10_0194",
+  "en": "to change the highlighted setting, or press"
+ },
+ {
+  "id": "new_10_0195",
+  "en": "to check the"
+ },
+ {
+  "id": "new_10_0196",
+  "en": "to check your country."
+ },
+ {
+  "id": "new_10_0197",
+  "en": "to choose which changes the pane shows:"
+ },
+ {
+  "id": "new_10_0198",
+  "en": "to clear the search. If the search is empty,"
+ },
+ {
+  "id": "new_10_0199",
+  "en": "to close\nthe palette."
+ },
+ {
+  "id": "new_10_0200",
+  "en": "to close the"
+ },
+ {
+  "id": "new_10_0201",
+  "en": "to close the list."
+ },
+ {
+  "id": "new_10_0202",
+  "en": "to close the panel."
+ },
+ {
+  "id": "new_10_0203",
+  "en": "to close the panel. If you’ve typed in"
+ },
+ {
+  "id": "new_10_0204",
+  "en": "to configure the session or run non-interactively:"
+ },
+ {
+  "id": "new_10_0205",
+  "en": "to connect"
+ },
+ {
+  "id": "new_10_0206",
+  "en": "to continue a copy of the current conversation in another project."
+ },
+ {
+  "id": "new_10_0207",
+  "en": "to control whether the CLI pauses to ask before it modifies files or runs commands."
+ },
+ {
+  "id": "new_10_0208",
+  "en": "to exit without sending them."
+ },
+ {
+  "id": "new_10_0209",
+  "en": "to exit without sending, discarding the comments."
+ },
+ {
+  "id": "new_10_0210",
+  "en": "to expand them again."
+ },
+ {
+  "id": "new_10_0211",
+  "en": "to go\nback to the list, and press it again to close the panel."
+ },
+ {
+  "id": "new_10_0212",
+  "en": "to go back."
+ },
+ {
+  "id": "new_10_0213",
+  "en": "to go to the next match and"
+ },
+ {
+  "id": "new_10_0214",
+  "en": "to go to the previous match. Press"
+ },
+ {
+  "id": "new_10_0215",
+  "en": "to have the agent walk you through setting up a new one."
+ },
+ {
+  "id": "new_10_0216",
+  "en": "to highlight a result, and then press"
+ },
+ {
+  "id": "new_10_0217",
+  "en": "to highlight a skill, and press"
+ },
+ {
+  "id": "new_10_0218",
+  "en": "to highlight an answer and"
+ },
+ {
+  "id": "new_10_0219",
+  "en": "to highlight the exact words that changed within each modified line, in every color scheme."
+ },
+ {
+  "id": "new_10_0220",
+  "en": "to identify the machine."
+ },
+ {
+  "id": "new_10_0221",
+  "en": "to import a copy into the CLI."
+ },
+ {
+  "id": "new_10_0222",
+  "en": "to inject startup context."
+ },
+ {
+  "id": "new_10_0223",
+  "en": "to inspect and switch\nagents."
+ },
+ {
+  "id": "new_10_0224",
+  "en": "to install a plugin, and use"
+ },
+ {
+  "id": "new_10_0225",
+  "en": "to jump to the first file of the previous or next turn, wrapping around at either end, in both the file list and the file view; the"
+ },
+ {
+  "id": "new_10_0226",
+  "en": "to jump to the next subagent that’s waiting for approval."
+ },
+ {
+  "id": "new_10_0227",
+  "en": "to jump to the next/previous change."
+ },
+ {
+  "id": "new_10_0228",
+  "en": "to keep a headless CLI instance available in the background."
+ },
+ {
+  "id": "new_10_0229",
+  "en": "to keep earlier terminal\noutput."
+ },
+ {
+  "id": "new_10_0230",
+  "en": "to list all available agents)."
+ },
+ {
+  "id": "new_10_0231",
+  "en": "to list the available skills, grouped by where they came from.\nSome built-in skills in the list, such as"
+ },
+ {
+  "id": "new_10_0232",
+  "en": "to list the files it changed in the"
+ },
+ {
+  "id": "new_10_0233",
+  "en": "to list the files that the selected commit changed in the"
+ },
+ {
+  "id": "new_10_0234",
+  "en": "to manage your plugins."
+ },
+ {
+  "id": "new_10_0235",
+  "en": "to mark the selected commit with the same"
+ },
+ {
+  "id": "new_10_0236",
+  "en": "to move the cursor from line to line."
+ },
+ {
+  "id": "new_10_0237",
+  "en": "to move through the results, press"
+ },
+ {
+  "id": "new_10_0238",
+  "en": "to navigate up and down the chain:"
+ },
+ {
+  "id": "new_10_0239",
+  "en": "to open a full-screen, scrollable diff review with three context lines and hunk separators."
+ },
+ {
+  "id": "new_10_0240",
+  "en": "to open its\ndiff, and press"
+ },
+ {
+  "id": "new_10_0241",
+  "en": "to open its options, highlight a value, and press"
+ },
+ {
+  "id": "new_10_0242",
+  "en": "to open the current page in your default browser. Right-click a link to open it in a new tab or in your external browser."
+ },
+ {
+  "id": "new_10_0243",
+  "en": "to open the full diff, or highlight"
+ },
+ {
+  "id": "new_10_0244",
+  "en": "to open the interactive diff viewer, where you can inspect workspace changes, commit history, and the changes from each agent turn, and add line-by-line comments to steer the agent’s next steps."
+ },
+ {
+  "id": "new_10_0245",
+  "en": "to open the list of modes, where the current mode is marked"
+ },
+ {
+  "id": "new_10_0246",
+  "en": "to open the plugin manager, and press"
+ },
+ {
+  "id": "new_10_0247",
+  "en": "to open the selected match in the file viewer at the matching\nline. To learn about the query syntax, path filters, and line comments, see"
+ },
+ {
+  "id": "new_10_0248",
+  "en": "to open the selected result, and press"
+ },
+ {
+  "id": "new_10_0249",
+  "en": "to point the agent at specific files, folders, rules, or past\nconversations, or quote text that you select, so the agent starts from the\nright context instead of searching for it. You can also send a message straight\nto a subagent."
+ },
+ {
+  "id": "new_10_0250",
+  "en": "to preserve strict O(N) HBM scaling during training."
+ },
+ {
+  "id": "new_10_0251",
+  "en": "to prevent completion until checks pass, or"
+ },
+ {
+  "id": "new_10_0252",
+  "en": "to prompt, or"
+ },
+ {
+  "id": "new_10_0253",
+  "en": "to queue it."
+ },
+ {
+  "id": "new_10_0254",
+  "en": "to quickly swap between files without returning to the list."
+ },
+ {
+  "id": "new_10_0255",
+  "en": "to redact or transform tool output ("
+ },
+ {
+  "id": "new_10_0256",
+  "en": "to reject) for the focused inline diff change ("
+ },
+ {
+  "id": "new_10_0257",
+  "en": "to reject) to accept or reject focused inline diff changes."
+ },
+ {
+  "id": "new_10_0258",
+  "en": "to reload skills from disk."
+ },
+ {
+  "id": "new_10_0259",
+  "en": "to remove the command."
+ },
+ {
+  "id": "new_10_0260",
+  "en": "to render custom prompt instructions under dedicated"
+ },
+ {
+  "id": "new_10_0261",
+  "en": "to resume a specific conversation."
+ },
+ {
+  "id": "new_10_0262",
+  "en": "to resume the most recent conversation in the current folder."
+ },
+ {
+  "id": "new_10_0263",
+  "en": "to return to one column."
+ },
+ {
+  "id": "new_10_0264",
+  "en": "to rewrite arguments."
+ },
+ {
+  "id": "new_10_0265",
+  "en": "to run the selected command. For example, typing"
+ },
+ {
+  "id": "new_10_0266",
+  "en": "to save. Changes are saved right away."
+ },
+ {
+  "id": "new_10_0267",
+  "en": "to search code across the workspace."
+ },
+ {
+  "id": "new_10_0268",
+  "en": "to select it, or click it. The mention\nappears in your prompt as a chip with its icon and name. To start a mention\nwithout typing"
+ },
+ {
+  "id": "new_10_0269",
+  "en": "to select it, or press the answer’s number."
+ },
+ {
+  "id": "new_10_0270",
+  "en": "to send model\nrequests directly to the Gemini API with the key in"
+ },
+ {
+  "id": "new_10_0271",
+  "en": "to send one message the other way."
+ },
+ {
+  "id": "new_10_0272",
+  "en": "to send the comments and exit. Your comments are formatted and sent to the agent as your next prompt, allowing you to steer its next turn."
+ },
+ {
+  "id": "new_10_0273",
+  "en": "to send the comments to the agent as your next\nprompt, or press"
+ },
+ {
+  "id": "new_10_0274",
+  "en": "to send. The CLI confirms with"
+ },
+ {
+  "id": "new_10_0275",
+  "en": "to serve as the unified control for both conversation trajectory uploads and extension usage metrics, added the"
+ },
+ {
+  "id": "new_10_0276",
+  "en": "to show them again."
+ },
+ {
+  "id": "new_10_0277",
+  "en": "to skip the question, or click the close button\n("
+ },
+ {
+  "id": "new_10_0278",
+  "en": "to skip the question."
+ },
+ {
+  "id": "new_10_0279",
+  "en": "to start a conversation that isn’t part of\nany project. To learn more, see"
+ },
+ {
+  "id": "new_10_0280",
+  "en": "to start a guided task immediately."
+ },
+ {
+  "id": "new_10_0281",
+  "en": "to start recording, and press it again to stop."
+ },
+ {
+  "id": "new_10_0282",
+  "en": "to stop running"
+ },
+ {
+  "id": "new_10_0283",
+  "en": "to stop updating the title. The command stays in"
+ },
+ {
+  "id": "new_10_0284",
+  "en": "to submit it."
+ },
+ {
+  "id": "new_10_0285",
+  "en": "to switch between these views:"
+ },
+ {
+  "id": "new_10_0286",
+  "en": "to switch to the"
+ },
+ {
+  "id": "new_10_0287",
+  "en": "to tell the agent what to do differently. Pressing"
+ },
+ {
+  "id": "new_10_0288",
+  "en": "to terminal command execution so routine development tasks proceed without manual confirmation prompts."
+ },
+ {
+  "id": "new_10_0289",
+  "en": "to the"
+ },
+ {
+  "id": "new_10_0290",
+  "en": "to the\nmodel as typed instead of running them as slash commands or skills. Same as\nthe"
+ },
+ {
+  "id": "new_10_0291",
+  "en": "to the JSON that hook commands receive on stdin, so a hook can inspect the latest message you sent, for example to screen prompts before the agent acts on them."
+ },
+ {
+  "id": "new_10_0292",
+  "en": "to the chat right-click context menu to insert selected commands or text directly at the active or newly opened integrated terminal prompt without auto-executing them, prompting for confirmation before inserting multi-line snippets."
+ },
+ {
+  "id": "new_10_0293",
+  "en": "to the integrated terminal's"
+ },
+ {
+  "id": "new_10_0294",
+  "en": "to try again, or"
+ },
+ {
+  "id": "new_10_0295",
+  "en": "to turn it off."
+ },
+ {
+  "id": "new_10_0296",
+  "en": "to turn on Remote Control for the active terminal session, and"
+ },
+ {
+  "id": "new_10_0297",
+  "en": "to type your own answer, then press"
+ },
+ {
+  "id": "new_10_0298",
+  "en": "to view its description, path, and instructions. Press"
+ },
+ {
+  "id": "new_10_0299",
+  "en": "to warn when a plugin's"
+ },
+ {
+  "id": "new_10_0300",
+  "en": "to work with the agent in an interactive terminal UI. Besides the shared slash commands, the CLI has commands for managing your session, such as"
+ },
+ {
+  "id": "new_10_0301",
+  "en": "toggle (which also enables the required"
+ },
+ {
+  "id": "new_10_0302",
+  "en": "toggle in"
+ },
+ {
+  "id": "new_10_0303",
+  "en": "token and quota command, a dedicated"
+ },
+ {
+  "id": "new_10_0304",
+  "en": "tokens and model context window"
+ },
+ {
+  "id": "new_10_0305",
+  "en": "too soon in"
+ },
+ {
+  "id": "new_10_0306",
+  "en": "tool being omitted from the model's tool declarations so the agent can present structured multiple-choice questions in the editor."
+ },
+ {
+  "id": "new_10_0307",
+  "en": "tool call completions and session replays to include the grounded search summary and numbered"
+ },
+ {
+  "id": "new_10_0308",
+  "en": "tool calls failing on Gemini Enterprise connections by routing searches through"
+ },
+ {
+  "id": "new_10_0309",
+  "en": "tool permissions, continue to take precedence across all execution\nmodes."
+ },
+ {
+  "id": "new_10_0310",
+  "en": "tool to fire at a consistent per-schedule offset instead of exactly on the cron boundary, to avoid traffic spikes: schedules that repeat within a day, such as every 30 minutes or hourly, now fire somewhere within their period, fixed-time schedules such as daily at 9:00 still fire within their scheduled minute, and the agent can request exact timing when a schedule needs it."
+ },
+ {
+  "id": "new_10_0311",
+  "en": "transport only)."
+ },
+ {
+  "id": "new_10_0312",
+  "en": "treats warnings as errors):"
+ },
+ {
+  "id": "new_10_0313",
+  "en": "trigger, which\nAntigravity never loads on its own, such as a release checklist that you only\nneed occasionally."
+ },
+ {
+  "id": "new_10_0314",
+  "en": "triggers,"
+ },
+ {
+  "id": "new_10_0315",
+  "en": "trillion-edge graphs"
+ },
+ {
+  "id": "new_10_0316",
+  "en": "true"
+ },
+ {
+  "id": "new_10_0317",
+  "en": "trust management, and synchronization with the Antigravity CLI trust store."
+ },
+ {
+  "id": "new_10_0318",
+  "en": "undo in the prompt mishandling pasted text, merging typing with recalled history entries, recording no-op"
+ },
+ {
+  "id": "new_10_0319",
+  "en": "unless you grant access explicitly. Previously"
+ },
+ {
+  "id": "new_10_0320",
+  "en": "unless you start the CLI with"
+ },
+ {
+  "id": "new_10_0321",
+  "en": "unset): Prompts for interactive diff\nreview before modifying or creating files."
+ },
+ {
+  "id": "new_10_0322",
+  "en": "unset): Prompts for interactive diff review before modifying or creating files."
+ },
+ {
+  "id": "new_10_0323",
+  "en": "unset, keeps the defaults."
+ },
+ {
+  "id": "new_10_0324",
+  "en": "until a model is selected."
+ },
+ {
+  "id": "new_10_0325",
+  "en": "user_global"
+ },
+ {
+  "id": "new_10_0326",
+  "en": "value"
+ },
+ {
+  "id": "new_10_0327",
+  "en": "value opens this screen:"
+ },
+ {
+  "id": "new_10_0328",
+  "en": "values in MCP server definitions, and automatically exported as"
+ },
+ {
+  "id": "new_10_0329",
+  "en": "values."
+ },
+ {
+  "id": "new_10_0330",
+  "en": "verbosity mode."
+ },
+ {
+  "id": "new_10_0331",
+  "en": "view"
+ },
+ {
+  "id": "new_10_0332",
+  "en": "view at any time, select"
+ },
+ {
+  "id": "new_10_0333",
+  "en": "view opens automatically on the right side of the editor\narea. Confirm that you trust the project folders to continue."
+ },
+ {
+  "id": "new_10_0334",
+  "en": "view, and then press"
+ },
+ {
+  "id": "new_10_0335",
+  "en": "view, hover over a file in the sidebar to show its\nactions:"
+ },
+ {
+  "id": "new_10_0336",
+  "en": "view, which lists modified and untracked files (or shows"
+ },
+ {
+  "id": "new_10_0337",
+  "en": "view."
+ },
+ {
+  "id": "new_10_0338",
+  "en": "view. Select a file and press"
+ },
+ {
+  "id": "new_10_0339",
+  "en": "view. This groups changes by the conversation turn in which they were introduced, allowing you to inspect what the agent did in previous steps:"
+ },
+ {
+  "id": "new_10_0340",
+  "en": "view. This renders the repository’s commit history as an interactive graph. Use"
+ },
+ {
+  "id": "new_10_0341",
+  "en": "views in"
+ },
+ {
+  "id": "new_10_0342",
+  "en": "waits until the turn completes)."
+ },
+ {
+  "id": "new_10_0343",
+  "en": "warning naming the wrong reject key when the prompt shows an extra choice, such as for edits outside the workspace in accept-edits mode."
+ },
+ {
+  "id": "new_10_0344",
+  "en": "webview origins against trusted top-level frames, populating"
+ },
+ {
+  "id": "new_10_0345",
+  "en": "were writable inside the sandbox, so sandboxed commands that use Docker registry or Kubernetes cluster credentials now need an explicit grant."
+ },
+ {
+  "id": "new_10_0346",
+  "en": "what plugins bundle"
+ },
+ {
+  "id": "new_10_0347",
+  "en": "when it overwrote an earlier copy."
+ },
+ {
+  "id": "new_10_0348",
+  "en": "when plugged directly into GNN layers, with strict floating-point numerical parity against native JAX."
+ },
+ {
+  "id": "new_10_0349",
+  "en": "when text contains characters like"
+ }
+]

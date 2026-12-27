@@ -1,0 +1,1174 @@
+[
+ {
+  "id": 1,
+  "en": ": If you manage certificates through\nenvironment variables instead of VS Code settings, point"
+ },
+ {
+  "id": 2,
+  "en": "at your PEM file before launching VS Code. Antigravity\nhonors it as a fallback during extension sign-in, binary downloads, and proxy\nconnections."
+ },
+ {
+  "id": 3,
+  "en": "Section titled “Automatic server recovery”"
+ },
+ {
+  "id": 4,
+  "en": "If the local background server crashes or misses 3 consecutive"
+ },
+ {
+  "id": 5,
+  "en": "liveness probes, Antigravity automatically restarts it (up to 3 restarts within\n10 minutes) and reconnects the chat sidebar along with open"
+ },
+ {
+  "id": 6,
+  "en": "tabs. To adjust the liveness probe interval or\nturn off heartbeat probing, configure"
+ },
+ {
+  "id": 7,
+  "en": "Section titled “Download logs for support”"
+ },
+ {
+  "id": 8,
+  "en": "To collect diagnostics for troubleshooting or a support request, run"
+ },
+ {
+  "id": 9,
+  "en": ") from the\nCommand Palette, the Antigravity panel"
+ },
+ {
+  "id": 10,
+  "en": "menu, or the status\nbar menu ("
+ },
+ {
+  "id": 11,
+  "en": "Review the privacy notice and click"
+ },
+ {
+  "id": 12,
+  "en": "Choose where to save the archive (default filename:"
+ },
+ {
+  "id": 13,
+  "en": "archive contains a diagnostics summary ("
+ },
+ {
+  "id": 14,
+  "en": "), extension and\ninstallation logs, the current window’s backend session log, and recent console\nlogs from open chat panels. Common secrets and personal data are redacted on a\nbest-effort basis; review the archive before sharing it. In remote workspaces,\nthe archive is saved on the remote host—right-click it in the Explorer view and\nselect"
+ },
+ {
+  "id": 15,
+  "en": "Download…"
+ },
+ {
+  "id": 16,
+  "en": "to copy it to your local machine."
+ },
+ {
+  "id": 17,
+  "en": "View release 2.41.0"
+ },
+ {
+  "id": 18,
+  "en": "December 15, 2026"
+ },
+ {
+  "id": 19,
+  "en": "Manual plan refresh, Overview browser launcher, and new partner plugins"
+ },
+ {
+  "id": 20,
+  "en": "This release adds manual plan and quota refresh across settings and menus, a built-in browser launcher in the Overview panel, and four new partner plugins in the Marketplace. It also enforces enterprise browser URL allowlists and adds Add to Chat quoting in inline widgets, and includes 13 improvements and 24 fixes."
+ },
+ {
+  "id": 21,
+  "en": "View release 2.40.1"
+ },
+ {
+  "id": 22,
+  "en": "December 14, 2026"
+ },
+ {
+  "id": 23,
+  "en": "Reduces excessive background disk writes."
+ },
+ {
+  "id": 24,
+  "en": "This releases reduces background disk I/O during active sessions and long-running background commands."
+ },
+ {
+  "id": 25,
+  "en": "This release lets scheduled automations continue in the same conversation, adds a Hide name and email toggle for screen-sharing, and enables the context and quota indicator setting on personal plans. It also adds built-in browser tab muting and per-site cookie controls, and includes 12 improvements and 22 fixes."
+ },
+ {
+  "id": 26,
+  "en": "View release 1.5.30"
+ },
+ {
+  "id": 27,
+  "en": "December 12, 2026"
+ },
+ {
+  "id": 28,
+  "en": "Bundled Python fallback for MCP plugins, percentage context indicator, and security hardening"
+ },
+ {
+  "id": 29,
+  "en": "Antigravity CLI 1.5.30 adds automatic fallback to the bundled Python runtime for local MCP servers in official first-party and organization-managed plugins, updates the opt-in"
+ },
+ {
+  "id": 30,
+  "en": "indicator to a rounded percentage aligned with the auto-compaction ceiling, enables live Google Cloud default-config fetching for"
+ },
+ {
+  "id": 31,
+  "en": "sessions, updates the default MCP"
+ },
+ {
+  "id": 32,
+  "en": ", and improves shell, browser MCP, and"
+ },
+ {
+  "id": 33,
+  "en": "security alongside hook, ACP, and Remote Control fixes."
+ },
+ {
+  "id": 34,
+  "en": "View release 1.5.29"
+ },
+ {
+  "id": 35,
+  "en": "file-path filters, transcript prompt copy, inline"
+ },
+ {
+  "id": 36,
+  "en": "rendering, and security hardening"
+ },
+ {
+  "id": 37,
+  "en": "Antigravity CLI 1.5.29 adds"
+ },
+ {
+  "id": 38,
+  "en": "file-path filters to"
+ },
+ {
+  "id": 39,
+  "en": "search, a"
+ },
+ {
+  "id": 40,
+  "en": "shortcut to copy the focused prompt in full-screen transcript mode, inline Markdown rendering for local HTML"
+ },
+ {
+  "id": 41,
+  "en": "widgets, and"
+ },
+ {
+  "id": 42,
+  "en": "for plugin"
+ },
+ {
+  "id": 43,
+  "en": ", tightens"
+ },
+ {
+  "id": 44,
+  "en": ", and Remote Control security, and fixes"
+ },
+ {
+  "id": 45,
+  "en": "Flash-Lite 404s,"
+ },
+ {
+  "id": 46,
+  "en": "display, and permission and path-validation edge cases."
+ },
+ {
+  "id": 47,
+  "en": "View release 1.5.28"
+ },
+ {
+  "id": 48,
+  "en": ", OSC 9;4 progress indicators, and opt-in"
+ },
+ {
+  "id": 49,
+  "en": "Antigravity CLI 1.5.28 adds"
+ },
+ {
+  "id": 50,
+  "en": "subcommands, OSC 9;4 terminal progress bar indicators, opt-in"
+ },
+ {
+  "id": 51,
+  "en": ", dynamic Orchestrator model selection for enterprise and Google Cloud sessions, live"
+ },
+ {
+  "id": 52,
+  "en": "support in"
+ },
+ {
+  "id": 53,
+  "en": "sessions, and per-turn session forking in"
+ },
+ {
+  "id": 54,
+  "en": ", alongside"
+ },
+ {
+  "id": 55,
+  "en": "bundle warnings, MCP OAuth security improvements, and proxy, startup, and session fixes."
+ },
+ {
+  "id": 56,
+  "en": "View release 1.5.27"
+ },
+ {
+  "id": 57,
+  "en": "December 9, 2026"
+ },
+ {
+  "id": 58,
+  "en": "Multimodal ACP prompts, faster"
+ },
+ {
+  "id": 59,
+  "en": ", and security fixes"
+ },
+ {
+  "id": 60,
+  "en": "Antigravity CLI 1.5.27 adds multimodal audio, video, and PDF prompt support in"
+ },
+ {
+  "id": 61,
+  "en": ", improves responsiveness in"
+ },
+ {
+  "id": 62,
+  "en": ", and the Remote Control browser view, hardens local server access against shell commands and plugin sidecars, and fixes"
+ },
+ {
+  "id": 63,
+  "en": "selection,"
+ },
+ {
+  "id": 64,
+  "en": "hook enforcement, OAuth credential storage races, and Windows"
+ },
+ {
+  "id": 65,
+  "en": "drive URIs."
+ },
+ {
+  "id": 66,
+  "en": "View release 1.5.26"
+ },
+ {
+  "id": 67,
+  "en": "Single-process ACP HTTP MCP, remote"
+ },
+ {
+  "id": 68,
+  "en": "command, and"
+ },
+ {
+  "id": 69,
+  "en": "conversation IDs"
+ },
+ {
+  "id": 70,
+  "en": "Antigravity CLI 1.5.26 adds HTTP MCP server support in single-process"
+ },
+ {
+  "id": 71,
+  "en": "command and remote conversation search in"
+ },
+ {
+  "id": 72,
+  "en": "sessions, and a read-only"
+ },
+ {
+  "id": 73,
+  "en": "property on"
+ },
+ {
+  "id": 74,
+  "en": "handles, switches client-configured ACP MCP servers to lazy loading by default, and fixes remote"
+ },
+ {
+  "id": 75,
+  "en": "routing, ACP credential isolation, model stream idle timeouts, and Remote Control daemon reconnection."
+ },
+ {
+  "id": 76,
+  "en": "View release 1.5.25"
+ },
+ {
+  "id": 77,
+  "en": "December 5, 2026"
+ },
+ {
+  "id": 78,
+  "en": "Kitty graphics passthrough, remote project setup scripts, and ACP"
+ },
+ {
+  "id": 79,
+  "en": "metadata"
+ },
+ {
+  "id": 80,
+  "en": "Antigravity CLI 1.5.25 adds opt-in Kitty graphics passthrough inside"
+ },
+ {
+  "id": 81,
+  "en": ", optional setup scripts for"
+ },
+ {
+  "id": 82,
+  "en": "cloud projects, and"
+ },
+ {
+  "id": 83,
+  "en": "metadata in"
+ },
+ {
+  "id": 84,
+  "en": ", renames"
+ },
+ {
+  "id": 85,
+  "en": ", updates"
+ },
+ {
+  "id": 86,
+  "en": "hook error handling, improves"
+ },
+ {
+  "id": 87,
+  "en": "live preview, SSH truecolor detection, and"
+ },
+ {
+  "id": 88,
+  "en": "MCP prefix checks, and fixes OS proxy fallback, token-file refreshes, and Remote Control keepalives."
+ },
+ {
+  "id": 89,
+  "en": "View release 1.5.24"
+ },
+ {
+  "id": 90,
+  "en": "command, remote-agent voice dictation, and SSH startup improvements"
+ },
+ {
+  "id": 91,
+  "en": "Antigravity CLI 1.5.24 adds the"
+ },
+ {
+  "id": 92,
+  "en": "slash command, voice dictation in"
+ },
+ {
+  "id": 93,
+  "en": "sessions, and Kitty graphics and truecolor support for the Rex terminal emulator, improves remote-agent command routing, SSH startup latency, customization budget truncation, and memory usage, and fixes sensitive-path protections and unexpected background conversation resumes."
+ },
+ {
+  "id": 94,
+  "en": "View release 1.5.23"
+ },
+ {
+  "id": 95,
+  "en": "Adaptive color scheme, ACP"
+ },
+ {
+  "id": 96,
+  "en": ", and remote-agent"
+ },
+ {
+  "id": 97,
+  "en": "bash mode"
+ },
+ {
+  "id": 98,
+  "en": "Antigravity CLI 1.5.23 adds the"
+ },
+ {
+  "id": 99,
+  "en": "color scheme option, ACP"
+ },
+ {
+  "id": 100,
+  "en": "support, and"
+ },
+ {
+  "id": 101,
+  "en": "bash mode in"
+ },
+ {
+  "id": 102,
+  "en": "sessions, improves"
+ },
+ {
+  "id": 103,
+  "en": "for Agent Plugins 1.1.0 manifests and workspace rule frontmatter handling, and fixes full-screen scrolling,"
+ },
+ {
+  "id": 104,
+  "en": "expansion, and"
+ },
+ {
+  "id": 105,
+  "en": "saving."
+ },
+ {
+  "id": 106,
+  "en": "View release 1.5.22"
+ },
+ {
+  "id": 107,
+  "en": "December 2, 2026"
+ },
+ {
+  "id": 108,
+  "en": "subcommand, atomic multi-edit"
+ },
+ {
+  "id": 109,
+  "en": ", and long-conversation responsiveness"
+ },
+ {
+  "id": 110,
+  "en": "Antigravity CLI 1.5.22 adds the"
+ },
+ {
+  "id": 111,
+  "en": "subcommand, improves"
+ },
+ {
+  "id": 112,
+  "en": "with atomic multi-edit support, improves Windows PowerShell 5.1 command execution and long-conversation responsiveness, and fixes SSH truecolor detection, full-screen scrolling, and"
+ },
+ {
+  "id": 113,
+  "en": "list rendering."
+ },
+ {
+  "id": 114,
+  "en": "View release 1.5.21"
+ },
+ {
+  "id": 115,
+  "en": "Mouse support in"
+ },
+ {
+  "id": 116,
+  "en": ", and faster startup and sign-in"
+ },
+ {
+  "id": 117,
+  "en": "Antigravity CLI 1.5.21 adds mouse support to"
+ },
+ {
+  "id": 118,
+  "en": "and full-screen file-edit diffs, adds"
+ },
+ {
+  "id": 119,
+  "en": "support for"
+ },
+ {
+  "id": 120,
+  "en": "hooks, improves startup and sign-in latency and reliability, updates versioned skill directory discovery, and fixes prompt character handling, symlink resolution, and terminal hyperlinks."
+ },
+ {
+  "id": 121,
+  "en": "View release 1.5.20"
+ },
+ {
+  "id": 122,
+  "en": "November 29, 2026"
+ },
+ {
+  "id": 123,
+  "en": "Conversation compaction command, collapsible"
+ },
+ {
+  "id": 124,
+  "en": "groups, and custom model reasoning efforts"
+ },
+ {
+  "id": 125,
+  "en": "Antigravity CLI 1.5.20 adds"
+ },
+ {
+  "id": 126,
+  "en": "to shrink idle saved conversations, collapses multi-setting groups in"
+ },
+ {
+  "id": 127,
+  "en": ", expands reasoning effort support for custom models, and fixes"
+ },
+ {
+  "id": 128,
+  "en": "session listing, headless unknown-conversation handling, and inline rendering redraws."
+ },
+ {
+  "id": 129,
+  "en": "View release 1.5.19"
+ },
+ {
+  "id": 130,
+  "en": "November 28, 2026"
+ },
+ {
+  "id": 131,
+  "en": "Conversation cleanup commands, full-screen transcript mode, and quick prompt rewind"
+ },
+ {
+  "id": 132,
+  "en": "Antigravity CLI 1.5.19 adds"
+ },
+ {
+  "id": 133,
+  "en": ", full-screen transcript mode with search, and quick"
+ },
+ {
+  "id": 134,
+  "en": "prompt rewind, improves"
+ },
+ {
+  "id": 135,
+  "en": ", Gemini API key conversation search and auto-compaction, and long-conversation responsiveness, and fixes admin-removed permission rules and"
+ },
+ {
+  "id": 136,
+  "en": "tool call output updates."
+ },
+ {
+  "id": 137,
+  "en": "View release 1.5.18"
+ },
+ {
+  "id": 138,
+  "en": "November 26, 2026"
+ },
+ {
+  "id": 139,
+  "en": "Fixes for corrupt image attachments, Windows cross-drive plugins,"
+ },
+ {
+  "id": 140,
+  "en": "permissions, and Remote Control rendering"
+ },
+ {
+  "id": 141,
+  "en": "Antigravity CLI 1.5.18 fixes corrupt or truncated image attachments, Windows plugin loading across drives, file permission checks on"
+ },
+ {
+  "id": 142,
+  "en": "URIs, and Remote Control browser view issues affecting code copying, LaTeX math rendering, shell variables, and model quota loading."
+ },
+ {
+  "id": 143,
+  "en": "View release 1.5.17"
+ },
+ {
+  "id": 144,
+  "en": "Full-screen prompt mouse selection,"
+ },
+ {
+  "id": 145,
+  "en": "timeout wakeups, and OAuth refresh fixes"
+ },
+ {
+  "id": 146,
+  "en": "Antigravity CLI 1.5.17 adds mouse cursor placement and text selection in the full-screen prompt box, improves background shell command tracking,"
+ },
+ {
+  "id": 147,
+  "en": "model selection,"
+ },
+ {
+  "id": 148,
+  "en": "countdown formatting, and MCP OAuth"
+ },
+ {
+  "id": 149,
+  "en": "requests, and fixes slash-command"
+ },
+ {
+  "id": 150,
+  "en": "completion, long-running turn OAuth refreshes, and Remote Control issues."
+ },
+ {
+  "id": 151,
+  "en": "Agent plugins specification (1.0.0 and 1.1.0)"
+ },
+ {
+  "id": 152,
+  "en": "Specification $schema URLs"
+ },
+ {
+  "id": 153,
+  "en": "Portable MCP servers (mcp.json) and Antigravity overlays"
+ },
+ {
+  "id": 154,
+  "en": "Portable hooks (hooks.json, 1.1.0)"
+ },
+ {
+  "id": 155,
+  "en": "Validating portable plugin packages"
+ },
+ {
+  "id": 156,
+  "en": "Plugin auth.json redirect allowlist"
+ },
+ {
+  "id": 157,
+  "en": ". For cross-client plugins that follow the open"
+ },
+ {
+  "id": 158,
+  "en": "Agent Plugins specification"
+ },
+ {
+  "id": 159,
+  "en": ",\ndeclare an"
+ },
+ {
+  "id": 160,
+  "en": ", define MCP servers\nin"
+ },
+ {
+  "id": 161,
+  "en": ", and place Antigravity-only overrides in"
+ },
+ {
+  "id": 162,
+  "en": "Receives the tool call and any error. In Antigravity App"
+ },
+ {
+  "id": 163,
+  "en": "and later and Antigravity CLI"
+ },
+ {
+  "id": 164,
+  "en": "and later, it also receives the tool output ("
+ },
+ {
+  "id": 165,
+  "en": "). Return"
+ },
+ {
+  "id": 166,
+  "en": ", or return"
+ },
+ {
+  "id": 167,
+  "en": "(App"
+ },
+ {
+  "id": 168,
+  "en": ", CLI"
+ },
+ {
+  "id": 169,
+  "en": ") to replace the output the agent sees."
+ },
+ {
+  "id": 170,
+  "en": "Section titled “Agent plugins specification (1.0.0 and 1.1.0)”"
+ },
+ {
+  "id": 171,
+  "en": "In addition to the native Antigravity plugin format, Antigravity supports\nportable plugins that follow the open"
+ },
+ {
+  "id": 172,
+  "en": "). Use this format when you want to distribute a single\nplugin package across multiple compatible AI coding tools while keeping\nAntigravity-specific settings isolated in the"
+ },
+ {
+  "id": 173,
+  "en": "namespace."
+ },
+ {
+  "id": 174,
+  "en": "Agent Plugins 1.0.0"
+ },
+ {
+  "id": 175,
+  "en": ": Supported in Antigravity App"
+ },
+ {
+  "id": 176,
+  "en": "and later and\nAntigravity CLI"
+ },
+ {
+  "id": 177,
+  "en": "and later."
+ },
+ {
+  "id": 178,
+  "en": "Agent Plugins 1.1.0"
+ },
+ {
+  "id": 179,
+  "en": "(adds portable"
+ },
+ {
+  "id": 180,
+  "en": "): Supported in Antigravity App"
+ },
+ {
+  "id": 181,
+  "en": "URLs"
+ },
+ {
+  "id": 182,
+  "en": "Section titled “Specification $schema URLs”"
+ },
+ {
+  "id": 183,
+  "en": "Antigravity detects an Agent Plugins package from the"
+ },
+ {
+  "id": 184,
+  "en": "URL in"
+ },
+ {
+  "id": 185,
+  "en": ". Any"
+ },
+ {
+  "id": 186,
+  "en": "in the plugin must declare the\nmatching release version. Plugins declaring an unsupported"
+ },
+ {
+  "id": 187,
+  "en": "schema version are rejected and do not load."
+ },
+ {
+  "id": 188,
+  "en": "(Not supported in 1.0.0)"
+ },
+ {
+  "id": 189,
+  "en": "When a plugin declares an Agent Plugins"
+ },
+ {
+  "id": 190,
+  "en": ", skills load only from"
+ },
+ {
+  "id": 191,
+  "en": "(the native"
+ },
+ {
+  "id": 192,
+  "en": "path list is\nignored)."
+ },
+ {
+  "id": 193,
+  "en": "Portable MCP servers ("
+ },
+ {
+  "id": 194,
+  "en": ") and Antigravity overlays"
+ },
+ {
+  "id": 195,
+  "en": "Section titled “Portable MCP servers (mcp.json) and Antigravity overlays”"
+ },
+ {
+  "id": 196,
+  "en": "Agent Plugins packages declare MCP servers in"
+ },
+ {
+  "id": 197,
+  "en": ". Each server must specify a"
+ },
+ {
+  "id": 198,
+  "en": "Transport ("
+ },
+ {
+  "id": 199,
+  "en": "To configure Antigravity-specific MCP fields that"
+ },
+ {
+  "id": 200,
+  "en": "cannot express,\nadd an overlay file at"
+ },
+ {
+  "id": 201,
+  "en": "using the same server names as"
+ },
+ {
+  "id": 202,
+  "en": ". Antigravity merges these overlay\nfields onto the matching"
+ },
+ {
+  "id": 203,
+  "en": "servers:"
+ },
+ {
+  "id": 204,
+  "en": "Overlay field"
+ },
+ {
+  "id": 205,
+  "en": "Selects a built-in authentication provider type for the server."
+ },
+ {
+  "id": 206,
+  "en": "Configures OAuth client metadata (such as"
+ },
+ {
+  "id": 207,
+  "en": "Controls which tools from the server are exposed to the agent."
+ },
+ {
+  "id": 208,
+  "en": "Sets the per-call request timeout in seconds."
+ },
+ {
+  "id": 209,
+  "en": "Disables the server by default when"
+ },
+ {
+  "id": 210,
+  "en": "remains authoritative for transport fields ("
+ },
+ {
+  "id": 211,
+  "en": "). Servers listed in"
+ },
+ {
+  "id": 212,
+  "en": "that\nare not declared in"
+ },
+ {
+  "id": 213,
+  "en": "are ignored."
+ },
+ {
+  "id": 214,
+  "en": "Portable hooks ("
+ },
+ {
+  "id": 215,
+  "en": "Section titled “Portable hooks (hooks.json, 1.1.0)”"
+ },
+ {
+  "id": 216,
+  "en": "In Agent Plugins 1.1.0,"
+ },
+ {
+  "id": 217,
+  "en": "uses the portable schema\n("
+ },
+ {
+  "id": 218,
+  "en": ") with a top-level"
+ },
+ {
+  "id": 219,
+  "en": "object mapping event names to handler arrays. Each handler specifies a"
+ },
+ {
+  "id": 220,
+  "en": "(a bare executable name on"
+ },
+ {
+  "id": 221,
+  "en": "path that resolves inside"
+ },
+ {
+  "id": 222,
+  "en": "array. Antigravity expands"
+ },
+ {
+  "id": 223,
+  "en": ", exports"
+ },
+ {
+  "id": 224,
+  "en": "in the environment, sets the working directory to"
+ },
+ {
+  "id": 225,
+  "en": ",\nand applies a"
+ },
+ {
+  "id": 226,
+  "en": "-second timeout."
+ },
+ {
+  "id": 227,
+  "en": "Portable hooks use a"
+ },
+ {
+  "id": 228,
+  "en": "JSON protocol on"
+ },
+ {
+  "id": 229,
+  "en": "and\napply to all tools for tool events (there is no"
+ },
+ {
+  "id": 230,
+  "en": "field). Return empty\noutput for no opinion, or a single JSON object. Execution errors, non-zero exit\ncodes, timeouts, or invalid JSON fail open (logged and ignored)."
+ },
+ {
+  "id": 231,
+  "en": "JSON (exit"
+ },
+ {
+  "id": 232,
+  "en": "Injects context before the first model call. Does not run for subagents or workflow workers."
+ },
+ {
+  "id": 233,
+  "en": "Runs before the user message reaches the agent. A denied prompt is never queued or added to the conversation."
+ },
+ {
+  "id": 234,
+  "en": "defers to remaining hooks and permission checks; any"
+ },
+ {
+  "id": 235,
+  "en": "blocks the tool call and returns every deny reason to the agent."
+ },
+ {
+  "id": 236,
+  "en": "Appends context to the tool result shown to the agent (skipped if the tool failed or returned no text)."
+ },
+ {
+  "id": 237,
+  "en": "Keeps the agent running with every returned reason. Runs only on normal completion for top-level conversations."
+ },
+ {
+  "id": 238,
+  "en": "Section titled “Validating portable plugin packages”"
+ },
+ {
+  "id": 239,
+  "en": "detects the 1.0.0 and 1.1.0"
+ },
+ {
+  "id": 240,
+  "en": "and\nvalidates the plugin against the matching specification rules, including:"
+ },
+ {
+  "id": 241,
+  "en": "Checking"
+ },
+ {
+  "id": 242,
+  "en": "against the declared specification version and validating\noverlay fields in"
+ },
+ {
+  "id": 243,
+  "en": "Validating 1.1.0 portable"
+ },
+ {
+  "id": 244,
+  "en": "files, including"
+ },
+ {
+  "id": 245,
+  "en": "handlers, command containment rules, invalid arguments, and warnings when a\nlocal"
+ },
+ {
+  "id": 246,
+  "en": "hook script path does not exist in the plugin."
+ },
+ {
+  "id": 247,
+  "en": "Plugin"
+ },
+ {
+  "id": 248,
+  "en": "redirect allowlist"
+ },
+ {
+  "id": 249,
+  "en": "Section titled “Plugin auth.json redirect allowlist”"
+ },
+ {
+  "id": 250,
+  "en": "Plugins that declare credential providers in"
+ },
+ {
+  "id": 251,
+  "en": "for\nsandboxed plugin CLIs can set"
+ },
+ {
+  "id": 252,
+  "en": "on a\nprovider entry when the API redirects downloads or asset requests to dynamic\nhosts (such as per-tenant storage or CDN subdomains) that cannot be listed in"
+ },
+ {
+  "id": 253,
+  "en": "Supported host formats"
+ },
+ {
+  "id": 254,
+  "en": "Bare ASCII hostnames (no scheme, port, path, whitespace, or userinfo) or a single leading"
+ },
+ {
+  "id": 255,
+  "en": "subdomain wildcard with at least two domain labels after"
+ },
+ {
+  "id": 256,
+  "en": "Public suffix restriction"
+ },
+ {
+  "id": 257,
+  "en": "Wildcards cannot span a public suffix (for example,"
+ },
+ {
+  "id": 258,
+  "en": "is rejected); specify a registered domain under the suffix instead."
+ },
+ {
+  "id": 259,
+  "en": "No credential forwarding"
+ },
+ {
+  "id": 260,
+  "en": "Credentials are never injected or forwarded to hosts in"
+ },
+ {
+  "id": 261,
+  "en": ". Only hosts in"
+ },
+ {
+  "id": 262,
+  "en": "receive injected credentials."
+ },
+ {
+  "id": 263,
+  "en": "Sandbox scoping"
+ },
+ {
+  "id": 264,
+  "en": "Widens network access only inside the sandbox of the plugin CLIs served by that provider. The main agent sandbox is unchanged, and hosts gated by other plugin CLIs remain denied."
+ },
+ {
+  "id": 265,
+  "en": "is ignored by Antigravity and excluded when packaging the Marketplace bundle."
+ },
+ {
+  "id": 266,
+  "en": "is ignored in native plugins (which load from"
+ },
+ {
+  "id": 267,
+  "en": "), and is loaded when"
+ },
+ {
+  "id": 268,
+  "en": "declares an"
+ },
+ {
+  "id": 269,
+  "en": "Configure global and project-level preferences, interface layouts, command permissions, and model settings across Antigravity surfaces."
+ },
+ {
+  "id": 270,
+  "en": "Common app settings"
+ },
+ {
+  "id": 271,
+  "en": "orchestrator"
+ },
+ {
+  "id": 272,
+  "en": "voice"
+ },
+ {
+  "id": 273,
+  "en": "on Windows and Linux on any active surface\ninside the application."
+ },
+ {
+  "id": 274,
+  "en": "Settings search"
+ },
+ {
+  "id": 275,
+  "en": ": Type in the"
+ },
+ {
+  "id": 276,
+  "en": "Search settings"
+ },
+ {
+  "id": 277,
+  "en": "box in the Settings\nsidebar, or press"
+ },
+ {
+  "id": 278,
+  "en": "on macOS\nor"
+ },
+ {
+  "id": 279,
+  "en": "on Windows and Linux to\njump directly to a setting. Matching settings also appear in the"
+ },
+ {
+  "id": 280,
+  "en": ". You can also choose a preset\nfrom the permissions picker in the message box composer, which overrides\nthe preset for the"
+ },
+ {
+  "id": 281,
+  "en": "active conversation"
+ },
+ {
+  "id": 282,
+  "en": "(or for the next conversation\nstarted from the home screen) without changing your global or project\ndefault. To return the conversation to your configured default, select the\npreset marked"
+ },
+ {
+  "id": 283,
+  "en": "From settings"
+ },
+ {
+  "id": 284,
+  "en": ": Access the feedback form to send reports directly to the team,\nor submit"
+ },
+ {
+  "id": 285,
+  "en": "in the message box composer."
+ },
+ {
+  "id": 286,
+  "en": "Section titled “Common app settings”"
+ },
+ {
+  "id": 287,
+  "en": "Use these settings to customize composer behavior, notifications, typography,\nand account privacy:"
+ },
+ {
+  "id": 288,
+  "en": "Choose whether"
+ },
+ {
+  "id": 289,
+  "en": "(Windows and Linux) sends a message in the composer."
+ },
+ {
+  "id": 290,
+  "en": "Queued messages"
+ },
+ {
+  "id": 291,
+  "en": "to hold mid-turn messages until the active turn finishes, or"
+ },
+ {
+  "id": 292,
+  "en": "to deliver them after the current tool call."
+ },
+ {
+  "id": 293,
+  "en": "Enable notifications for agent"
+ }
+]

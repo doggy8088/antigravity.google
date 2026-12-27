@@ -1,0 +1,1014 @@
+[
+ {
+  "id": 16691,
+  "en": "helpers and"
+ },
+ {
+  "id": 16692,
+  "en": "hints, thoughts, expanded tool groups, and the pinned prompt, now highlight when you hover over them."
+ },
+ {
+  "id": 16693,
+  "en": "holding back what the agent did after a turn ended: when a background task or subagent finishes and wakes the agent, its replies, tool calls, and permission requests now reach the editor right away instead of at your next prompt, so the agent no longer waits on a permission request the editor never showed."
+ },
+ {
+  "id": 16694,
+  "en": "hook"
+ },
+ {
+  "id": 16695,
+  "en": "host."
+ },
+ {
+  "id": 16696,
+  "en": "hosts."
+ },
+ {
+  "id": 16697,
+  "en": "hub"
+ },
+ {
+  "id": 16698,
+  "en": "iframes. Always return clear plain-text"
+ },
+ {
+  "id": 16699,
+  "en": "import asyncio"
+ },
+ {
+  "id": 16700,
+  "en": "import in the cancellation guide, updated prioritized inference documentation to pass"
+ },
+ {
+  "id": 16701,
+  "en": "in\nthe composer and press"
+ },
+ {
+  "id": 16702,
+  "en": "in\nthe prompt box and press"
+ },
+ {
+  "id": 16703,
+  "en": "in Google Antigravity now supports pairing"
+ },
+ {
+  "id": 16704,
+  "en": "in a terminal and check"
+ },
+ {
+  "id": 16705,
+  "en": "in its frontmatter: they were all named"
+ },
+ {
+  "id": 16706,
+  "en": "in managed admin settings: plugin MCP servers and other plugin processes no longer start before sign-in finishes, and they now stop as soon as an administrator turns plugins off during a session."
+ },
+ {
+  "id": 16707,
+  "en": "in the\nprompt box of the"
+ },
+ {
+  "id": 16708,
+  "en": "in the\nsidebar and select"
+ },
+ {
+  "id": 16709,
+  "en": "in the Antigravity App under"
+ },
+ {
+  "id": 16710,
+  "en": "in the Antigravity App. Running the command gives the agent the full Antigravity MCP Apps reference for the rest of the conversation, so it scaffolds and debugs against the exact host requirements:"
+ },
+ {
+  "id": 16711,
+  "en": "in the CLI) to get the quality of a larger planner model with faster turnaround and fewer tokens used. The planner explores the codebase, plans the work, and reviews progress, while a faster executor model (such as Gemini 4 Hydrogen) carries out the searches, edits, builds, and test runs, handing control back to the planner whenever the plan needs repair. On Google AI Ultra and Google AI Pro, you can customize your default"
+ },
+ {
+  "id": 16712,
+  "en": "in the CLI). In Gemini Enterprise, Orchestrator only runs"
+ },
+ {
+  "id": 16713,
+  "en": "in the CLI; in Gemini Enterprise, Orchestrator only runs Gemini 4 Carbon paired with Gemini 4 Hydrogen (custom role selection isn’t available). Orchestrator is available on Google AI Ultra, Google AI Pro (paid plans, or trials with eligible premium devices), and"
+ },
+ {
+  "id": 16714,
+  "en": "in the Remote Control browser view sending your message while the send button was disabled, such as before an attachment finished uploading or while the conversation was still loading;"
+ },
+ {
+  "id": 16715,
+  "en": "in the left sidebar with"
+ },
+ {
+  "id": 16716,
+  "en": "in the left sidebar. Manual launch passes"
+ },
+ {
+  "id": 16717,
+  "en": "in the message box and pick a host under"
+ },
+ {
+  "id": 16718,
+  "en": "in the model\nselector to override the planner for a single conversation:"
+ },
+ {
+  "id": 16719,
+  "en": "in the tab's header."
+ },
+ {
+  "id": 16720,
+  "en": "in the title bar\nand"
+ },
+ {
+  "id": 16721,
+  "en": "in this example) includes both the new\ncheckpoint summary and the non-shrinkable system overhead—system instructions,\ntool definitions, and loaded customizations—so it matches what"
+ },
+ {
+  "id": 16722,
+  "en": "in usernames), or a"
+ },
+ {
+  "id": 16723,
+  "en": "includes"
+ },
+ {
+  "id": 16724,
+  "en": "inside Google Antigravity. Bringing frontier-level intelligence with fast end-to-end task completion, Neon hits the sweet spot between Gemini 4 Carbon for your deepest long-horizon projects and Gemini 4 Hydrogen for rapid everyday execution."
+ },
+ {
+  "id": 16725,
+  "en": "inspects"
+ },
+ {
+  "id": 16726,
+  "en": "inspects your checkpoint with"
+ },
+ {
+  "id": 16727,
+  "en": "instead of doing nothing. Sessions still start in the default mode, where the remote agent now asks before each file edit in its workspace, so you may see edit approval prompts you didn't get before; switch to"
+ },
+ {
+  "id": 16728,
+  "en": "is a model selector option available on"
+ },
+ {
+  "id": 16729,
+  "en": "is absent, and keep"
+ },
+ {
+  "id": 16730,
+  "en": "is available in the Antigravity App. The Antigravity CLI and Antigravity IDE do not render interactive"
+ },
+ {
+  "id": 16731,
+  "en": "is now blocked, and you can still allow other paths explicitly in your sandbox rules."
+ },
+ {
+  "id": 16732,
+  "en": "is running the server. Connect to that host, click"
+ },
+ {
+  "id": 16733,
+  "en": "is set, and guard"
+ },
+ {
+  "id": 16734,
+  "en": "is turned on in"
+ },
+ {
+  "id": 16735,
+  "en": "isn’t"
+ },
+ {
+  "id": 16736,
+  "en": "isn’t set,"
+ },
+ {
+  "id": 16737,
+  "en": "isolation"
+ },
+ {
+  "id": 16738,
+  "en": "jump to the previous or next prompt."
+ },
+ {
+  "id": 16739,
+  "en": "layout): Click"
+ },
+ {
+  "id": 16740,
+  "en": "lazy"
+ },
+ {
+  "id": 16741,
+  "en": "lazy-loaded"
+ },
+ {
+  "id": 16742,
+  "en": "leaving a session's subagents and background tasks, such as dev servers, running after the editor canceled a prompt or closed the session, where they could keep working and wake the conversation again; canceling or closing now stops them, and closing does so even when no prompt is running."
+ },
+ {
+  "id": 16743,
+  "en": "let a"
+ },
+ {
+  "id": 16744,
+  "en": "lets you trigger that same checkpointing step on demand—for example,\nright after finishing codebase exploration or completing a milestone:"
+ },
+ {
+  "id": 16745,
+  "en": "lets you try again instead of the view retrying silently every time you scroll up."
+ },
+ {
+  "id": 16746,
+  "en": "link to one, or a GitHub repository URL, using"
+ },
+ {
+  "id": 16747,
+  "en": "links open in your local default browser."
+ },
+ {
+  "id": 16748,
+  "en": "lists where you can use it: the Antigravity App (App),\nthe Antigravity CLI (CLI), or IDE extensions. IDE extensions means VS Code,\nVisual Studio, and Eclipse unless noted. The standalone Antigravity IDE has the\nsame commands as the VS Code extension."
+ },
+ {
+  "id": 16749,
+  "en": "live"
+ },
+ {
+  "id": 16750,
+  "en": "load from"
+ },
+ {
+  "id": 16751,
+  "en": "loading forever or showing an empty quota when you connect with a"
+ },
+ {
+  "id": 16752,
+  "en": "markers that looked like Markdown that failed to render."
+ },
+ {
+  "id": 16753,
+  "en": "markers when the bold part starts or ends with punctuation, such as"
+ },
+ {
+  "id": 16754,
+  "en": "max"
+ },
+ {
+  "id": 16755,
+  "en": "mcp-app-development"
+ },
+ {
+  "id": 16756,
+  "en": "mention"
+ },
+ {
+  "id": 16757,
+  "en": "mention of that subagent's conversation to your message."
+ },
+ {
+  "id": 16758,
+  "en": "mentions pasted back from a Markdown export, such as Google Docs' Copy as Markdown; such mentions now paste as plain text, and affected conversations open normally again."
+ },
+ {
+  "id": 16759,
+  "en": "menu on Windows and Linux)"
+ },
+ {
+  "id": 16760,
+  "en": "menu, or"
+ },
+ {
+  "id": 16761,
+  "en": "menus."
+ },
+ {
+  "id": 16762,
+  "en": "mode is available for your account and platform, and in"
+ },
+ {
+  "id": 16763,
+  "en": "mode is available): Automatically approves\nworkspace file edits, runs terminal commands inside the"
+ },
+ {
+  "id": 16764,
+  "en": "mode is available): Automatically approves workspace file edits, runs terminal commands inside the"
+ },
+ {
+  "id": 16765,
+  "en": "mode is available, and in"
+ },
+ {
+  "id": 16766,
+  "en": "mode otherwise; pass"
+ },
+ {
+  "id": 16767,
+  "en": "mode to"
+ },
+ {
+  "id": 16768,
+  "en": "mode where"
+ },
+ {
+  "id": 16769,
+  "en": "model checkpoint file."
+ },
+ {
+  "id": 16770,
+  "en": "models"
+ },
+ {
+  "id": 16771,
+  "en": "no longer appear."
+ },
+ {
+  "id": 16772,
+  "en": "no longer load the conversation's whole history first, so they no longer pause for a second or more, and"
+ },
+ {
+  "id": 16773,
+  "en": "notification. Server logs live in"
+ },
+ {
+  "id": 16774,
+  "en": "now exit with code 2 at launch, and"
+ },
+ {
+  "id": 16775,
+  "en": "now records only root-level ("
+ },
+ {
+  "id": 16776,
+  "en": "now shows while earlier messages load, and if they fail to load,"
+ },
+ {
+  "id": 16777,
+  "en": "now switches between the default mode and"
+ },
+ {
+  "id": 16778,
+  "en": "now undoes one command at a time instead of grouping edits made close together, a change that enters Insert mode, such as"
+ },
+ {
+  "id": 16779,
+  "en": "now waits until you can send, and your draft stays in the message box."
+ },
+ {
+  "id": 16780,
+  "en": "offers a single"
+ },
+ {
+  "id": 16781,
+  "en": "on Google\nAI Ultra and Google AI Pro,"
+ },
+ {
+  "id": 16782,
+  "en": "on Google AI Ultra, or"
+ },
+ {
+  "id": 16783,
+  "en": "on Windows and Linux) or a middle-click, while a plain click still places the cursor."
+ },
+ {
+  "id": 16784,
+  "en": "on Windows and Linux) run on the host."
+ },
+ {
+  "id": 16785,
+  "en": "on Windows and Linux), lists the conversation's artifacts, modified files, subagents, and background tasks."
+ },
+ {
+  "id": 16786,
+  "en": "on a tool that also declares a valid"
+ },
+ {
+  "id": 16787,
+  "en": "on an earlier prompt (App)"
+ },
+ {
+  "id": 16788,
+  "en": "on close; persist edits eagerly."
+ },
+ {
+  "id": 16789,
+  "en": "on hosts without this extension."
+ },
+ {
+  "id": 16790,
+  "en": "on its\nown to compact and pause, or pass instructions after"
+ },
+ {
+  "id": 16791,
+  "en": "on longer conversations)."
+ },
+ {
+  "id": 16792,
+  "en": "on macOS and Linux; on\nWindows, use a local path without spaces when using"
+ },
+ {
+  "id": 16793,
+  "en": "on macOS, Windows, or Linux)\nand OpenSSH ("
+ },
+ {
+  "id": 16794,
+  "en": "on supported models) to balance response speed for quick edits against deeper multi-step reasoning for complex architecture and debugging tasks. To pair a top-tier planner model with a faster executor model in the same conversation, select"
+ },
+ {
+  "id": 16795,
+  "en": "on the host (plus"
+ },
+ {
+  "id": 16796,
+  "en": "on the host and any"
+ },
+ {
+  "id": 16797,
+  "en": "on the host and any jump host."
+ },
+ {
+  "id": 16798,
+  "en": "on the host. See"
+ },
+ {
+  "id": 16799,
+  "en": "on the host. To uninstall, run"
+ },
+ {
+  "id": 16800,
+  "en": "on the on-screen keyboard could stop deleting characters and later text could land in the middle of a word, and after typing with an input method or a phone keyboard's suggestions,"
+ },
+ {
+  "id": 16801,
+  "en": "on the remote host"
+ },
+ {
+  "id": 16802,
+  "en": "on turn completion, scoping"
+ },
+ {
+  "id": 16803,
+  "en": "once in a terminal to record"
+ },
+ {
+  "id": 16804,
+  "en": "or MCP server that you install or build. Each tool controls where its view renders through"
+ },
+ {
+  "id": 16805,
+  "en": "or TCP port"
+ },
+ {
+  "id": 16806,
+  "en": "or child file descriptors. Non-zero runtime exits during teardown now surface"
+ },
+ {
+  "id": 16807,
+  "en": "or pick a planner for a single conversation from the"
+ },
+ {
+  "id": 16808,
+  "en": "or set"
+ },
+ {
+  "id": 16809,
+  "en": "orchestrator\n(planner) model"
+ },
+ {
+  "id": 16810,
+  "en": "origin"
+ },
+ {
+  "id": 16811,
+  "en": "override) and OpenAI-to-LiteRT multimodal image translation ("
+ },
+ {
+  "id": 16812,
+  "en": "override. Pass images alongside text prompts in"
+ },
+ {
+  "id": 16813,
+  "en": "overrides in"
+ },
+ {
+  "id": 16814,
+  "en": "pane."
+ },
+ {
+  "id": 16815,
+  "en": "panes."
+ },
+ {
+  "id": 16816,
+  "en": "payloads stored on trajectory steps; load larger datasets through an app-only tool."
+ },
+ {
+  "id": 16817,
+  "en": "per host."
+ },
+ {
+  "id": 16818,
+  "en": "per view"
+ },
+ {
+  "id": 16819,
+  "en": "permission."
+ },
+ {
+  "id": 16820,
+  "en": "plans and reviews the work, while a faster"
+ },
+ {
+  "id": 16821,
+  "en": "plugin."
+ },
+ {
+  "id": 16822,
+  "en": "pre"
+ },
+ {
+  "id": 16823,
+  "en": "preset."
+ },
+ {
+  "id": 16824,
+  "en": "printing"
+ },
+ {
+  "id": 16825,
+  "en": "prompt"
+ },
+ {
+  "id": 16826,
+  "en": "protocol specification."
+ },
+ {
+  "id": 16827,
+  "en": "protos while summarizing inline binary media cleanly in JSON step content."
+ },
+ {
+  "id": 16828,
+  "en": "puts the cursor at the start of the changed text."
+ },
+ {
+  "id": 16829,
+  "en": "rather than"
+ },
+ {
+  "id": 16830,
+  "en": "reads and writes."
+ },
+ {
+  "id": 16831,
+  "en": "refreshed its session list."
+ },
+ {
+  "id": 16832,
+  "en": "rejected the config file (invalid option, unsafe permissions, UTF-8 BOM/UTF-16 encoding, or a non-config file like"
+ },
+ {
+  "id": 16833,
+  "en": "rejecting them."
+ },
+ {
+  "id": 16834,
+  "en": "remain active as usual."
+ },
+ {
+  "id": 16835,
+  "en": "rendering mode putting a line break wherever the prompt wrapped on screen; a prompt you sent, or the text in the prompt box, now copies as you typed it."
+ },
+ {
+  "id": 16836,
+  "en": "rendering mode: items you can click, such as"
+ },
+ {
+  "id": 16837,
+  "en": "rendering mode: while you're scrolled up, the line above the prompt shows how much of the conversation is below what you're reading, such as"
+ },
+ {
+  "id": 16838,
+  "en": "reported success, and"
+ },
+ {
+  "id": 16839,
+  "en": "reports that name."
+ },
+ {
+  "id": 16840,
+  "en": "reports."
+ },
+ {
+  "id": 16841,
+  "en": "required"
+ },
+ {
+  "id": 16842,
+  "en": "requires the directory to already\nexist:"
+ },
+ {
+  "id": 16843,
+  "en": "resources fetch fresh on every mount, HTML edits apply when you close and reopen a view. After editing local"
+ },
+ {
+  "id": 16844,
+  "en": "results."
+ },
+ {
+  "id": 16845,
+  "en": "role options—are available only on Google AI Ultra and Google AI Pro."
+ },
+ {
+  "id": 16846,
+  "en": "row with a"
+ },
+ {
+  "id": 16847,
+  "en": "rows are now a single"
+ },
+ {
+  "id": 16848,
+  "en": "run-workflow"
+ },
+ {
+  "id": 16849,
+  "en": "running,"
+ },
+ {
+  "id": 16850,
+  "en": "runs in"
+ },
+ {
+  "id": 16851,
+  "en": "runs they exit with code 2."
+ },
+ {
+  "id": 16852,
+  "en": "runs, Antigravity replaces older raw steps in the active model\ncontext with a checkpoint that combines a structured summary and deterministic\nsession state:"
+ },
+ {
+  "id": 16853,
+  "en": "sandboxed"
+ },
+ {
+  "id": 16854,
+  "en": "saves what the\nagent learns."
+ },
+ {
+  "id": 16855,
+  "en": "schemes and a native shortcuts link."
+ },
+ {
+  "id": 16856,
+  "en": "score, Neon at its default High thinking level shows a 32% lower cost per task than Carbon. Tune reasoning depth from quick interactive edits on Low to deep multi-step problem solving on Extra High, keeping agent loops responsive all day."
+ },
+ {
+  "id": 16857,
+  "en": "security"
+ },
+ {
+  "id": 16858,
+  "en": "segments for"
+ },
+ {
+  "id": 16859,
+  "en": "selector ("
+ },
+ {
+  "id": 16860,
+  "en": "selects an available port automatically)."
+ },
+ {
+  "id": 16861,
+  "en": "server code, restart the server from"
+ },
+ {
+  "id": 16862,
+  "en": "servers, or"
+ },
+ {
+  "id": 16863,
+  "en": "session, install the"
+ },
+ {
+  "id": 16864,
+  "en": "sessions."
+ },
+ {
+  "id": 16865,
+  "en": "sessions:"
+ },
+ {
+  "id": 16866,
+  "en": "settings automatically. On macOS and Linux,\nhost-key checks, passphrases, passwords, 2FA codes, and security-key touches\nappear in the app; on Windows, if interactive prompts aren’t shown, load your\nkey into"
+ },
+ {
+  "id": 16867,
+  "en": "settings page with"
+ },
+ {
+  "id": 16868,
+  "en": "settings with standardized commands and shortcuts, adds microphone voice dictation and Explorer file attachment actions, and resolves image download, inline diff, authentication, and layout issues."
+ },
+ {
+  "id": 16869,
+  "en": "setup"
+ },
+ {
+  "id": 16870,
+  "en": "shortcuts in the Find widget and terminal being intercepted during active chats."
+ },
+ {
+  "id": 16871,
+  "en": "shows a countdown such as"
+ },
+ {
+  "id": 16872,
+  "en": "side questions start faster too."
+ },
+ {
+  "id": 16873,
+  "en": "sidecar"
+ },
+ {
+  "id": 16874,
+  "en": "sidecar panels"
+ },
+ {
+  "id": 16875,
+  "en": "sidecars."
+ },
+ {
+  "id": 16876,
+  "en": "sign-in"
+ },
+ {
+  "id": 16877,
+  "en": "silent on non-interactive shells."
+ },
+ {
+  "id": 16878,
+  "en": "slider."
+ },
+ {
+  "id": 16879,
+  "en": "so non-UI clients work cleanly."
+ },
+ {
+  "id": 16880,
+  "en": "so you can check a plugin before you install it: besides a local folder, it now accepts a plugin"
+ },
+ {
+  "id": 16881,
+  "en": "speed for large conversations, and resolves several network retry, rendering, and Remote Control bugs."
+ },
+ {
+  "id": 16882,
+  "en": "starts with a UTF-8 byte order mark (BOM), as some Windows editors save it, not loading even though"
+ },
+ {
+  "id": 16883,
+  "en": "steps once they reach"
+ },
+ {
+  "id": 16884,
+  "en": "still apply when connecting."
+ },
+ {
+  "id": 16885,
+  "en": "submenu of a conversation's menu in the sidebar or of the ⋮ menu in its title bar (not available on phones)."
+ },
+ {
+  "id": 16886,
+  "en": "submenu, and step the"
+ },
+ {
+  "id": 16887,
+  "en": "subscribers in the Antigravity desktop app, Antigravity CLI, and"
+ },
+ {
+  "id": 16888,
+  "en": "suggestion menus clipping off-screen in top-docked new-conversation panels."
+ },
+ {
+  "id": 16889,
+  "en": "swarm"
+ },
+ {
+  "id": 16890,
+  "en": "tab"
+ },
+ {
+  "id": 16891,
+  "en": "takeover."
+ },
+ {
+  "id": 16892,
+  "en": "teamwork-square.png"
+ },
+ {
+  "id": 16893,
+  "en": "that pairs two models in a single conversation: a larger"
+ },
+ {
+  "id": 16894,
+  "en": "tier."
+ },
+ {
+  "id": 16895,
+  "en": "to\nchoose a"
+ },
+ {
+  "id": 16896,
+  "en": "to Explorer menus, editor tabs, and"
+ },
+ {
+  "id": 16897,
+  "en": "to add it to your next message as a quote."
+ },
+ {
+  "id": 16898,
+  "en": "to analyze images on-device with vision-capable"
+ },
+ {
+  "id": 16899,
+  "en": "to browse the remote filesystem and run agents in"
+ },
+ {
+  "id": 16900,
+  "en": "to bundle a single-file"
+ },
+ {
+  "id": 16901,
+  "en": "to cancel; the CLI prints"
+ },
+ {
+  "id": 16902,
+  "en": "to compact\nfirst and immediately continue working."
+ },
+ {
+  "id": 16903,
+  "en": "to delete saved conversations and settings)."
+ },
+ {
+  "id": 16904,
+  "en": "to detect vision support and select the default hardware\nbackend ("
+ },
+ {
+  "id": 16905,
+  "en": "to free up context, and optionally continue with"
+ },
+ {
+  "id": 16906,
+  "en": "to have the agent write a short Python script that orchestrates many agents, such as one reviewer per changed file or a test-then-fix pipeline. You approve the script, follow its phases and agents live, and can save the script to run it again later."
+ },
+ {
+  "id": 16907,
+  "en": "to let edits go ahead without asking."
+ },
+ {
+  "id": 16908,
+  "en": "to list every model identifier available to your account.\nBecause Orchestrator in the CLI uses a fixed reasoning budget,"
+ },
+ {
+  "id": 16909,
+  "en": "to open the\ncommand menu, and keep typing to filter it."
+ },
+ {
+  "id": 16910,
+  "en": "to open views outside the inline conversation stream. Keep"
+ },
+ {
+  "id": 16911,
+  "en": "to pick a planner model and thinking level for the current\nconversation only."
+ },
+ {
+  "id": 16912,
+  "en": "to pin a mode in CI pipelines. In"
+ },
+ {
+  "id": 16913,
+  "en": "to plan with Gemini 4 Neon and hand\nimplementation steps to a faster executor (in Gemini Enterprise, Orchestrator\nonly pairs Gemini 4 Carbon with Gemini 4 Hydrogen)."
+ },
+ {
+  "id": 16914,
+  "en": "to root ("
+ },
+ {
+  "id": 16915,
+  "en": "to select it. On Google AI Ultra and Google AI Pro,\nclicking"
+ },
+ {
+  "id": 16916,
+  "en": "to summarize the conversation so far into a checkpoint without starting over:"
+ },
+ {
+  "id": 16917,
+  "en": "to support"
+ },
+ {
+  "id": 16918,
+  "en": "to the agent normally."
+ },
+ {
+  "id": 16919,
+  "en": "to use an alternate config file ("
+ },
+ {
+  "id": 16920,
+  "en": "to use your microphone?"
+ },
+ {
+  "id": 16921,
+  "en": "tool ship an interactive HTML interface alongside plain-text model output. Antigravity implements the open"
+ },
+ {
+  "id": 16922,
+  "en": "translating-fortran-to-rust-square.png"
+ },
+ {
+  "id": 16923,
+  "en": "triggers compaction. If"
+ },
+ {
+  "id": 16924,
+  "en": "updates and subagent compactions ("
+ },
+ {
+  "id": 16925,
+  "en": "used across\nnew Orchestrator conversations, open"
+ },
+ {
+  "id": 16926,
+  "en": "uses your active"
+ },
+ {
+  "id": 16927,
+  "en": "via"
+ },
+ {
+  "id": 16928,
+  "en": "voice-mode-in-antigravity-square.png"
+ },
+ {
+  "id": 16929,
+  "en": "warning"
+ },
+ {
+  "id": 16930,
+  "en": "when prompted to move the server here (stopping agents there), or separate"
+ },
+ {
+  "id": 16931,
+  "en": "when your plan offers more than one Orchestrator planner: the separate"
+ },
+ {
+  "id": 16932,
+  "en": "while Orchestrator is selected\nreports that effort isn’t adjustable for it, for example"
+ },
+ {
+  "id": 16933,
+  "en": "while compaction is running to cancel it. Cancelled\ncompactions don’t write a checkpoint, leaving your existing conversation\ncontext unchanged."
+ },
+ {
+  "id": 16934,
+  "en": "whose"
+ },
+ {
+  "id": 16935,
+  "en": "window opens. Your local browser\ncompletes the OAuth flow and saves credentials on"
+ },
+ {
+  "id": 16936,
+  "en": "window over OpenSSH ("
+ },
+ {
+  "id": 16937,
+  "en": "with method"
+ },
+ {
+  "id": 16938,
+  "en": "with no iframe rendering. Ignores"
+ },
+ {
+  "id": 16939,
+  "en": "with remote debugging enabled\n("
+ },
+ {
+  "id": 16940,
+  "en": "within 60 seconds so the subagent can attach to the\nbrowser. In an"
+ },
+ {
+  "id": 16941,
+  "en": "without a selection."
+ },
+ {
+  "id": 16942,
+  "en": "without making a model request. Running"
+ },
+ {
+  "id": 16943,
+  "en": "work directly:"
+ }
+]

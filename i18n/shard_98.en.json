@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "en": "(+ optional"
+ },
+ {
+  "id": 1,
+  "en": "(App),"
+ },
+ {
+  "id": 2,
+  "en": "(BYOID/WIF)"
+ },
+ {
+  "id": 3,
+  "en": "(Building an OAuth-protected MCP server for Antigravity? See"
+ },
+ {
+  "id": 4,
+  "en": "(Solarized, Tokyo Night, Catppuccin, Gruvbox, Nord, Dracula, Rosé Pine)"
+ },
+ {
+  "id": 5,
+  "en": "(Starter, Standard, Plus) subscriptions (or the"
+ },
+ {
+  "id": 6,
+  "en": "(also\navailable on the plugin’s detail page)."
+ },
+ {
+  "id": 7,
+  "en": "(array of objects): Optional. Values the user enters before\nthe sidecar runs. Each entry supports:"
+ },
+ {
+  "id": 8,
+  "en": "(array of strings): Folder URIs the agents can access."
+ },
+ {
+  "id": 9,
+  "en": "(array of strings): Optional. Arguments passed to the command or\nbuilt-in function."
+ },
+ {
+  "id": 10,
+  "en": "(array of strings): Scoped"
+ },
+ {
+  "id": 11,
+  "en": "(boolean): Whether the global sidecar is enabled."
+ },
+ {
+  "id": 12,
+  "en": "(both off by default), plus"
+ },
+ {
+  "id": 13,
+  "en": "(configured tools still run in the background). Switch"
+ },
+ {
+  "id": 14,
+  "en": "(cookies, site storage, and\ncache—this signs you out of all sites in the built-in browser and reloads\nopen tabs), or both, and click"
+ },
+ {
+  "id": 15,
+  "en": "(described in"
+ },
+ {
+  "id": 16,
+  "en": "(editor side panel), or with"
+ },
+ {
+  "id": 17,
+  "en": "(excluding standalone free trials without another active paid Google Workspace subscription) and"
+ },
+ {
+  "id": 18,
+  "en": "(including symlinked theme directories, and the parent directory if"
+ },
+ {
+  "id": 19,
+  "en": "(inherits native shell colors),"
+ },
+ {
+  "id": 20,
+  "en": "(local desktop app; not yet supported in Antigravity Web)."
+ },
+ {
+  "id": 21,
+  "en": "(not included on Free, Google AI Plus, or standalone Gemini Team free trials;\nif you downgrade, you can still view, pause, and delete existing automations). Manage schedules from"
+ },
+ {
+  "id": 22,
+  "en": "(object): Optional. Map of environment variables to set for the\nsidecar process."
+ },
+ {
+  "id": 23,
+  "en": "(object): Optional. Pre-approved access for agents\nthat the sidecar creates with"
+ },
+ {
+  "id": 24,
+  "en": "(object): Optional. Shows a folder picker whose value is\nthe selected folder’s URI."
+ },
+ {
+  "id": 25,
+  "en": "(object): Optional. Shows a text field. Supports"
+ },
+ {
+  "id": 26,
+  "en": "(off by default)"
+ },
+ {
+  "id": 27,
+  "en": "(off by default) in the"
+ },
+ {
+  "id": 28,
+  "en": "(off by default). Standalone Gemini Team free trials and"
+ },
+ {
+  "id": 29,
+  "en": "(or create it with"
+ },
+ {
+  "id": 30,
+  "en": "(or its ID if"
+ },
+ {
+  "id": 31,
+  "en": "(or the plugin’s folder name if"
+ },
+ {
+  "id": 32,
+  "en": "(prefills the field) and"
+ },
+ {
+  "id": 33,
+  "en": "(register"
+ },
+ {
+  "id": 34,
+  "en": "(saved as the server ID in"
+ },
+ {
+  "id": 35,
+  "en": "(string): Name of the value, shown as the field’s label. Reference\nit as"
+ },
+ {
+  "id": 36,
+  "en": "(string): Optional. Help text shown under the label."
+ },
+ {
+  "id": 37,
+  "en": "(string): Optional. Human-readable description of what the\nsidecar does."
+ },
+ {
+  "id": 38,
+  "en": "(string): The ID of the sidecar’s dedicated project where"
+ },
+ {
+  "id": 39,
+  "en": "(visited URLs and address-bar autocomplete\nsuggestions),"
+ },
+ {
+  "id": 40,
+  "en": "(which defaults to"
+ },
+ {
+  "id": 41,
+  "en": "(with pay-as-you-go turned on) when enabled by an administrator. Local clients require Antigravity App"
+ },
+ {
+  "id": 42,
+  "en": "(your installed plugins, plus skills, rules,\ncustom agents, and MCP servers in the"
+ },
+ {
+  "id": 43,
+  "en": ")\nwhen an administrator enables"
+ },
+ {
+  "id": 44,
+  "en": ") and a dark scheme\n("
+ },
+ {
+  "id": 45,
+  "en": ") and enabled by your administrator (off by default; see"
+ },
+ {
+  "id": 46,
+  "en": ") are also available once pay-as-you-go is turned on (or on an eligible"
+ },
+ {
+  "id": 47,
+  "en": ") can bundle\nbackground sidecars in"
+ },
+ {
+  "id": 48,
+  "en": ") fails to start."
+ },
+ {
+  "id": 49,
+  "en": ") for remote MCP servers."
+ },
+ {
+  "id": 50,
+  "en": ") is not supported. Use HTTPS for remote endpoints."
+ },
+ {
+  "id": 51,
+  "en": ") loads custom UI themes from enabled global"
+ },
+ {
+  "id": 52,
+  "en": ") never run. In the Antigravity App, if a workspace plugin\nbundles a sidecar that requires review, the workspace plugin stays disabled,\nand the"
+ },
+ {
+  "id": 53,
+  "en": ") next to any server to"
+ },
+ {
+  "id": 54,
+  "en": ") on the plugin and select"
+ },
+ {
+  "id": 55,
+  "en": ") or declares"
+ },
+ {
+  "id": 56,
+  "en": ") to prompt for\ninputs and pre-approve unattended agent actions."
+ },
+ {
+  "id": 57,
+  "en": ") used for fenced Markdown code blocks and whole-file highlighting. Inline diff lines continue to use"
+ },
+ {
+  "id": 58,
+  "en": ") when enabled by your administrator (off by default; see"
+ },
+ {
+  "id": 59,
+  "en": ") when your terminal’s background changes.\nUntil your terminal reports its background,"
+ },
+ {
+  "id": 60,
+  "en": ") with built-in schemes, adaptive light and dark mode, or your own theme files. You can import community themes directly from GitHub or a local file, or author a native JSON theme with fine-grained UI and syntax color overrides."
+ },
+ {
+  "id": 61,
+  "en": "), add an"
+ },
+ {
+  "id": 62,
+  "en": "), missing diff tints ("
+ },
+ {
+  "id": 63,
+  "en": "), or any custom theme stored in"
+ },
+ {
+  "id": 64,
+  "en": "), or local"
+ },
+ {
+  "id": 65,
+  "en": "), so it appears in the matching"
+ },
+ {
+  "id": 66,
+  "en": "), then click"
+ },
+ {
+  "id": 67,
+  "en": "), then optionally adjust:"
+ },
+ {
+  "id": 68,
+  "en": "), which appear on the plugin’s"
+ },
+ {
+  "id": 69,
+  "en": ").\nAntigravity Web isn’t supported for"
+ },
+ {
+  "id": 70,
+  "en": "). Cloud automations\nrequire"
+ },
+ {
+  "id": 71,
+  "en": "). Cloud scheduled Automations require Google AI Pro, Google AI Ultra, or an eligible work plan. See"
+ },
+ {
+  "id": 72,
+  "en": "). Each cloud automation starts a fresh conversation on its cron schedule and begins"
+ },
+ {
+  "id": 73,
+  "en": "). If you enable a\nplugin or global sidecar by editing"
+ },
+ {
+  "id": 74,
+  "en": "). Key matching is case-insensitive and ignores underscores, hyphens, and spaces; set a key to"
+ },
+ {
+  "id": 75,
+  "en": "). Sidecars bundled in\na plugin follow the plugin’s enabled state instead, and Antigravity ignores\ntheir"
+ },
+ {
+  "id": 76,
+  "en": "). The standalone Antigravity IDE is for personal Google Accounts only."
+ },
+ {
+  "id": 77,
+  "en": "). To unlock full quota right away, ask your administrator to end the free trial early and start paid service in the"
+ },
+ {
+  "id": 78,
+  "en": "). You can also create a"
+ },
+ {
+  "id": 79,
+  "en": ")—interactive sessions watch the directory and reload changes automatically."
+ },
+ {
+  "id": 80,
+  "en": "+ Add extra header"
+ },
+ {
+  "id": 81,
+  "en": "+ Custom"
+ },
+ {
+  "id": 82,
+  "en": "+ New custom theme…"
+ },
+ {
+  "id": 83,
+  "en": ",\nand they appear in the"
+ },
+ {
+  "id": 84,
+  "en": ",\nsuch as"
+ },
+ {
+  "id": 85,
+  "en": ",\nwhich are reserved for plugin directories."
+ },
+ {
+  "id": 86,
+  "en": ", Orchestrator only runs Gemini Carbon (High) as the planner paired with Gemini Hydrogen (High) as the executor; custom planner and executor selection is available on Google AI Pro and Google AI Ultra only."
+ },
+ {
+  "id": 87,
+  "en": ", an eligible"
+ },
+ {
+  "id": 88,
+  "en": ", and paste a file path or GitHub link:"
+ },
+ {
+  "id": 89,
+  "en": ", and to infer light or dark polarity when"
+ },
+ {
+  "id": 90,
+  "en": ", appears on the plugin’s"
+ },
+ {
+  "id": 91,
+  "en": ", cloud"
+ },
+ {
+  "id": 92,
+  "en": ", grouped by action\nunder headings such as"
+ },
+ {
+  "id": 93,
+  "en": ", it\nalso stays disabled in the CLI until you enable it."
+ },
+ {
+  "id": 94,
+  "en": ", keyed by the plugin’s folder name (for example,"
+ },
+ {
+  "id": 95,
+  "en": ", never"
+ },
+ {
+  "id": 96,
+  "en": ", not to the sidecar process itself."
+ },
+ {
+  "id": 97,
+  "en": ", not under"
+ },
+ {
+  "id": 98,
+  "en": ", or a custom dark theme ("
+ },
+ {
+  "id": 99,
+  "en": ", or a custom light theme ("
+ },
+ {
+  "id": 100,
+  "en": ", or an eligible work plan with"
+ },
+ {
+  "id": 101,
+  "en": ", or directly in"
+ },
+ {
+  "id": 102,
+  "en": ", or inferred from"
+ },
+ {
+  "id": 103,
+  "en": ", panel layouts, and opt-in UI\ncontrols such as the"
+ },
+ {
+  "id": 104,
+  "en": ", scroll to"
+ },
+ {
+  "id": 105,
+  "en": ", search by domain, and delete\ncookies for individual sites. Deleting a site’s cookies usually signs you\nout of that site. (Other site data such as local storage, IndexedDB, and\ncache is cleared through"
+ },
+ {
+  "id": 106,
+  "en": ", sets your terminal’s default background, foreground, and cursor colors using OSC 10, 11, and 12 while the scheme is active."
+ },
+ {
+  "id": 107,
+  "en": ", switch"
+ },
+ {
+  "id": 108,
+  "en": ", the\nnewly added plugin starts"
+ },
+ {
+  "id": 109,
+  "en": ", the Antigravity App\nshows a review dialog before the sidecar runs—either when you turn on a global\nsidecar on the"
+ },
+ {
+  "id": 110,
+  "en": ", the Antigravity App holds newly\ninstalled plugins as"
+ },
+ {
+  "id": 111,
+  "en": ", the CLI switches between\na light scheme ("
+ },
+ {
+  "id": 112,
+  "en": ", the plugin starts"
+ },
+ {
+  "id": 113,
+  "en": ", which connects with your Google credentials and lets the agent search and read official documentation for Android, Firebase, Google Cloud, Google Maps Platform, Antigravity, and other Google developer products."
+ },
+ {
+  "id": 114,
+  "en": ", with JSONC theme definitions in"
+ },
+ {
+  "id": 115,
+  "en": ".\nChoosing"
+ },
+ {
+  "id": 116,
+  "en": ".\nFor details, see"
+ },
+ {
+  "id": 117,
+  "en": ".\nGemini Neon isn’t available on Free and Plus plans."
+ },
+ {
+  "id": 118,
+  "en": ".\nLocal clients require Antigravity App"
+ },
+ {
+  "id": 119,
+  "en": ". (If you use the"
+ },
+ {
+  "id": 120,
+  "en": ". A theme plugin can bundle light and dark color palettes, Prism syntax highlighting overrides, and optional wallpapers for the Home and Chat views."
+ },
+ {
+  "id": 121,
+  "en": ". Because interactive sessions watch the themes directory, the new theme appears in"
+ },
+ {
+  "id": 122,
+  "en": ". Cannot be"
+ },
+ {
+  "id": 123,
+  "en": ". Defaults to the filename if omitted."
+ },
+ {
+  "id": 124,
+  "en": ". Eligible Gemini Team plans and Workspace pay-as-you-go also support"
+ },
+ {
+  "id": 125,
+  "en": ". For the complete"
+ },
+ {
+  "id": 126,
+  "en": ". For the dialog steps and"
+ },
+ {
+  "id": 127,
+  "en": ". For work accounts, confirm your\nadministrator turned on"
+ },
+ {
+  "id": 128,
+  "en": ". If the server requires OAuth, it appears as unauthenticated in"
+ },
+ {
+  "id": 129,
+  "en": ". On Free or Google AI Plus, run"
+ },
+ {
+  "id": 130,
+  "en": ". Organizations with an existing active paid Google Workspace subscription receive full quota (and remain eligible for remote features when enabled by an administrator) during a Team Standard trial. Full quota starts after you upgrade to a paid subscription (typically updating within"
+ },
+ {
+  "id": 131,
+  "en": ". Sidecars in workspace plugins\n("
+ },
+ {
+  "id": 132,
+  "en": ". Supports:"
+ },
+ {
+  "id": 133,
+  "en": ". The Antigravity CLI doesn’t run sidecars."
+ },
+ {
+  "id": 134,
+  "en": ". The Antigravity IDE doesn’t include a built-in browser."
+ },
+ {
+  "id": 135,
+  "en": ". To clear cookies and storage\nfor a specific open site directly, click the connection security icon in the\naddress bar and select"
+ },
+ {
+  "id": 136,
+  "en": ". To create, preview, and apply theme plugins interactively with"
+ },
+ {
+  "id": 137,
+  "en": ". Turning a\nsidecar on by editing"
+ },
+ {
+  "id": 138,
+  "en": "/blog/accelerating-simulation-engines-with-gemini/"
+ },
+ {
+  "id": 139,
+  "en": "/blog/agent-view-in-antigravity-cli/"
+ },
+ {
+  "id": 140,
+  "en": "/blog/exploring-enzyme-sequence-structure-space-with-gemini/"
+ },
+ {
+  "id": 141,
+  "en": "/blog/gemini-extends-protein-structure-prediction/"
+ },
+ {
+  "id": 142,
+  "en": "/blog/gemini-helium-in-google-antigravity/"
+ },
+ {
+  "id": 143,
+  "en": "/month"
+ },
+ {
+  "id": 144,
+  "en": "/theme"
+ },
+ {
+  "id": 145,
+  "en": "18 Dec 2026"
+ },
+ {
+  "id": 146,
+  "en": "6-digit or 3-digit hex:"
+ },
+ {
+  "id": 147,
+  "en": ": A bundled sidecar runs while its plugin is\nenabled and stops when you disable the plugin. Its ID is"
+ },
+ {
+  "id": 148,
+  "en": ": All plans, including Free, Google AI Plus, Google AI Pro\n(trials and paid plans), Google AI Ultra,"
+ },
+ {
+  "id": 149,
+  "en": ": Antigravity runs bundled sidecars only for plugins in"
+ },
+ {
+  "id": 150,
+  "en": ": Available on all individual plans (Free, Google\nAI Plus, Google AI Pro, and Google AI Ultra)."
+ },
+ {
+  "id": 151,
+  "en": ": Available on all personal Google Account plans (Free, Google AI Plus, Google AI Pro, and Google AI Ultra), and on eligible"
+ },
+ {
+  "id": 152,
+  "en": ": Available on eligible"
+ },
+ {
+  "id": 153,
+  "en": ": Build local"
+ },
+ {
+  "id": 154,
+  "en": ": Business and enterprise sign-in works in the Antigravity App,\nAntigravity CLI, and Antigravity IDE extensions. Eligible"
+ },
+ {
+  "id": 155,
+  "en": ": Configure appearance presets in Antigravity App and"
+ },
+ {
+  "id": 156,
+  "en": ": Connect, authenticate, and configure MCP servers across Antigravity surfaces."
+ },
+ {
+  "id": 157,
+  "en": ": Creates a new conversation in the\nsidecar’s dedicated project."
+ },
+ {
+  "id": 158,
+  "en": ": Customize the CLI status bar."
+ },
+ {
+  "id": 159,
+  "en": ": Customize visual themes,"
+ },
+ {
+  "id": 160,
+  "en": ": Edits to"
+ },
+ {
+  "id": 161,
+  "en": ": Full quota and remote-feature eligibility unlock automatically when your trial converts to a paid subscription (remote features are off by default; see"
+ },
+ {
+  "id": 162,
+  "en": ": Full reference for slash commands, keybindings, flags, and"
+ },
+ {
+  "id": 163,
+  "en": ": If a plugin uses OAuth 2.0 without required configuration\nvariables, it installs in an enabled state and prompts you in the browser to\ncomplete sign-in when its tools connect. Plugins waiting for authentication\nshow a"
+ },
+ {
+  "id": 164,
+  "en": ": If a plugin uses OAuth 2.0, Antigravity opens your browser to complete sign-in when the plugin’s tools connect. Plugins waiting for authentication show a"
+ },
+ {
+  "id": 165,
+  "en": ": If an active or previewed theme file becomes invalid (for example, incomplete JSON while saving), the CLI falls back cleanly to"
+ },
+ {
+  "id": 166,
+  "en": ": If any bundled"
+ },
+ {
+  "id": 167,
+  "en": ": Leave on"
+ },
+ {
+  "id": 168,
+  "en": ": Live edits apply immediately to whole-file highlighting and inline diffs. Restart the CLI to apply updated"
+ },
+ {
+  "id": 169,
+  "en": ": Manage cookies and clear built-in browser data for your\nsigned-in account:"
+ },
+ {
+  "id": 170,
+  "en": ": Most day-to-day development, such as\nfeature work, bug fixes, refactoring, and multi-file debugging, where you\nwant a top-tier planner model (such as Gemini Neon, Gemini Carbon, or\nClaude Opus 5.5) to plan and review the work while an executor model (Gemini\nHelium, Gemini Hydrogen, Gemini Neon, or Claude Sonnet 5.5) carries out\nimplementation steps."
+ },
+ {
+  "id": 171,
+  "en": ": Package theme definitions, skills, MCP servers, and hooks into distributable plugins."
+ },
+ {
+  "id": 172,
+  "en": ": Package your MCP server into a shareable or Marketplace plugin."
+ },
+ {
+  "id": 173,
+  "en": ": Require"
+ },
+ {
+  "id": 174,
+  "en": ": Run recurring prompts on a schedule in a remote\nenvironment—even when your local machine is asleep or offline. Creating,\nediting, and running cloud automations requires"
+ },
+ {
+  "id": 175,
+  "en": ": Sends a message to an\nexisting conversation."
+ },
+ {
+  "id": 176,
+  "en": ": Subfolder for any persistent data. This path is available through\nthe"
+ },
+ {
+  "id": 177,
+  "en": ": The folders listed in"
+ },
+ {
+  "id": 178,
+  "en": ": The rules listed in"
+ },
+ {
+  "id": 179,
+  "en": ": Verify your\naccount, plan, and client version meet the"
+ },
+ {
+  "id": 180,
+  "en": "A lower quota entitlement and a more limited set of models (including Gemini Helium and Gemini Hydrogen) than paid Google AI Pro subscriptions, subject to available capacity"
+ },
+ {
+  "id": 181,
+  "en": "A single plugin can bundle any combination of customization components:"
+ },
+ {
+  "id": 182,
+  "en": "AI design agent"
+ },
+ {
+  "id": 183,
+  "en": "ANSI 256-color index:"
+ },
+ {
+  "id": 184,
+  "en": "Abyssal biolume"
+ },
+ {
+  "id": 185,
+  "en": "Access grants"
+ },
+ {
+  "id": 186,
+  "en": "Access to Gemini Helium and Gemini Hydrogen"
+ },
+ {
+  "id": 187,
+  "en": "Access to frontier Gemini models—including Gemini Neon, Gemini Carbon, Gemini Helium, and Gemini Hydrogen—within your shared Gemini quota, plus paid-tier third-party models (refer to"
+ },
+ {
+  "id": 188,
+  "en": "Adaptive mode"
+ },
+ {
+  "id": 189,
+  "en": "Add a custom remote server"
+ },
+ {
+  "id": 190,
+  "en": "Add custom MCP server"
+ },
+ {
+  "id": 191,
+  "en": "Added lines foreground and"
+ },
+ {
+  "id": 192,
+  "en": "After the agent writes or updates the plugin files, Antigravity refreshes the plugin automatically without switching your active theme:"
+ },
+ {
+  "id": 193,
+  "en": "After you enable a local plugin, it stays enabled when you edit its files, and\nchanges to"
+ },
+ {
+  "id": 194,
+  "en": "Agent and success indicators (completed tool or subagent status, approval buttons)."
+ },
+ {
+  "id": 195,
+  "en": "Aliases"
+ },
+ {
+  "id": 196,
+  "en": "Alizé external documentation"
+ },
+ {
+  "id": 197,
+  "en": "All 13 syntax token keys supported under"
+ },
+ {
+  "id": 198,
+  "en": "All 23 UI color keys supported under"
+ },
+ {
+  "id": 199,
+  "en": "All personal Google Account plans (including Free and Google AI Plus), plus eligible"
+ },
+ {
+  "id": 200,
+  "en": "All regions"
+ },
+ {
+  "id": 201,
+  "en": "An active coding conversation in Antigravity App styled with the Kyoto Midnight Rain custom theme plugin, showing glowing amber lanterns and sakura blossoms framing the chat column, custom syntax highlighting in the TypeScript code block, warm amber accents, and Gemini 4 Neon in the composer"
+ },
+ {
+  "id": 202,
+  "en": "An interactive Antigravity CLI session styled with the Gruvbox Light theme, showing the warm cream background, teal user prompt, ochre tool indicator, and light-mode Go syntax highlighting"
+ },
+ {
+  "id": 203,
+  "en": "An interactive Antigravity CLI session styled with the Rosé Pine dark theme, showing the deep plum background, rose user prompt, gold tool indicator, foam file link, and syntax-highlighted Go code"
+ },
+ {
+  "id": 204,
+  "en": "An interactive Antigravity CLI session styled with the custom Catppuccin Mocha theme, showing the painted background, blue user prompt, peach tool call indicator, syntax-highlighted Go code block, and framed prompt box"
+ },
+ {
+  "id": 205,
+  "en": "And other AI Pro benefits"
+ },
+ {
+  "id": 206,
+  "en": "And other AI Ultra benefits"
+ },
+ {
+  "id": 207,
+  "en": "Antigravity App ("
+ },
+ {
+  "id": 208,
+  "en": "Antigravity App Home view styled with the Abyssal Biolume theme plugin, featuring a deep-sea dark palette and a CSS-animated SVG wallpaper with bioluminescent swimming jellyfish and caustic light rays."
+ },
+ {
+  "id": 209,
+  "en": "Antigravity App Home view styled with the Floating Greenhouse Light theme generated from the example prompt, showing a 16-bit pixel-art greenhouse and drifting clouds fading into a soft sage background behind the frosted greeting pill"
+ },
+ {
+  "id": 210,
+  "en": "Antigravity App Home view styled with the Kyoto Midnight Rain theme plugin, pairing a dark shrine palette and amber accents with a CSS-animated SVG wallpaper of midnight rain, glowing lanterns, and drifting sakura petals."
+ },
+ {
+  "id": 211,
+  "en": "Antigravity App Home view styled with the Sunken Dragon theme plugin, combining a dark Monokai palette with a CSS-animated fire-breathing dragon and sunken castle SVG wallpaper."
+ },
+ {
+  "id": 212,
+  "en": "Antigravity App Plugins view on the Marketplace tab showing Notion and Google Workspace plugins"
+ },
+ {
+  "id": 213,
+  "en": "Antigravity CLI auto-detects standard terminal theme formats, so you can import upstream community themes without converting them by hand."
+ },
+ {
+  "id": 214,
+  "en": "Antigravity Marketplace plugins"
+ },
+ {
+  "id": 215,
+  "en": "Antigravity automatically handles OAuth 2.0 with PKCE ("
+ },
+ {
+  "id": 216,
+  "en": "Antigravity automatically handles OAuth 2.0 with PKCE for supported remote MCP servers—no extra OAuth client configuration is needed in"
+ },
+ {
+  "id": 217,
+  "en": "Antigravity caches each tool’s schema to disk and sends only tool names in the system prompt until the agent needs a tool. Give every tool a clear, descriptive name so the agent picks the right tool on the first try (see"
+ },
+ {
+  "id": 218,
+  "en": "Antigravity config key"
+ },
+ {
+  "id": 219,
+  "en": "Antigravity doesn’t run sidecars from workspace plugins in"
+ },
+ {
+  "id": 220,
+  "en": "Antigravity enables the plugin only after you confirm the last dialog. Clicking"
+ },
+ {
+  "id": 221,
+  "en": "Antigravity opens a dialog for each sidecar that needs review, one at a time,\nusing the sidecar’s"
+ },
+ {
+  "id": 222,
+  "en": "Antigravity publishes its"
+ },
+ {
+  "id": 223,
+  "en": "Antigravity supports two MCP transports:"
+ },
+ {
+  "id": 224,
+  "en": "Any modern desktop or mobile browser (personal Google Account on any plan, or an eligible Gemini Team plan or Google Workspace pay-as-you-go account when enabled by an administrator, for cloud Remote Agents)"
+ },
+ {
+  "id": 225,
+  "en": "Auto-detected from browser locale"
+ },
+ {
+  "id": 226,
+  "en": "Auto-detected from your region"
+ },
+ {
+  "id": 227,
+  "en": "Auto-detected from your timezone"
+ },
+ {
+  "id": 228,
+  "en": "Automatic"
+ },
+ {
+  "id": 229,
+  "en": "Automations are scheduled sidecars that run an agent prompt on a schedule,\neither continuing the automation’s latest unarchived conversation or starting a\nnew conversation on each run. The"
+ },
+ {
+  "id": 230,
+  "en": "Available on eligible"
+ },
+ {
+  "id": 231,
+  "en": "Background"
+ },
+ {
+  "id": 232,
+  "en": "Background highlight for search matches."
+ },
+ {
+  "id": 233,
+  "en": "Background highlight for the focused search match."
+ },
+ {
+  "id": 234,
+  "en": "Background highlight for the row under the mouse cursor."
+ },
+ {
+  "id": 235,
+  "en": "Background processes and scheduled automations (Antigravity App only; global plugins only) that run alongside Antigravity and can start agent conversations using"
+ },
+ {
+  "id": 236,
+  "en": "Background tint for added lines in diffs."
+ },
+ {
+  "id": 237,
+  "en": "Background tint for removed lines in diffs."
+ },
+ {
+  "id": 238,
+  "en": "Base16 and Base24 YAML"
+ },
+ {
+  "id": 239,
+  "en": "Best for local toolchains, Git worktrees, and uncommitted local checkouts. Remote Control lets you check in from a phone while your computer stays on"
+ },
+ {
+  "id": 240,
+  "en": "Browser actions"
+ },
+ {
+  "id": 241,
+  "en": "Browsing data"
+ },
+ {
+  "id": 242,
+  "en": "Browsing history"
+ },
+ {
+  "id": 243,
+  "en": "Build MCP servers"
+ },
+ {
+  "id": 244,
+  "en": "Build MCP servers Antigravity App Features"
+ },
+ {
+  "id": 245,
+  "en": "Build MCP servers | Google Antigravity Docs"
+ },
+ {
+  "id": 246,
+  "en": "Build a custom"
+ },
+ {
+  "id": 247,
+  "en": "Build an MCP server on modelcontextprotocol.io"
+ },
+ {
+  "id": 248,
+  "en": "Build local stdio and remote Streamable HTTP Model Context Protocol (MCP) servers for Google Antigravity, including OAuth (DCR and CIMD), dynamic tool updates, and packaging."
+ },
+ {
+  "id": 249,
+  "en": "Built for speed and focused execution"
+ },
+ {
+  "id": 250,
+  "en": "Built-in and declared types."
+ },
+ {
+  "id": 251,
+  "en": "Built-in functions ("
+ },
+ {
+  "id": 252,
+  "en": "Bundle"
+ },
+ {
+  "id": 253,
+  "en": "By default, Antigravity waits up to 5 minutes to connect and 3 minutes per tool call. For longer-running operations, return progress or document a higher"
+ },
+ {
+  "id": 254,
+  "en": "CLI to programmatically interact with\nAntigravity. The executable is automatically added to the sidecar’s path and\navailable as"
+ },
+ {
+  "id": 255,
+  "en": "CLI wrappers, local databases, or workspace tools running on the user’s machine."
+ },
+ {
+  "id": 256,
+  "en": "Capabilities are tailored to each surface's execution target. Remote Agents on Antigravity Web is available on all personal Google Account plans, plus eligible Gemini Team plans and Google Workspace pay-as-you-go when enabled by an administrator (off by default; not Gemini Enterprise). It supports /swarm, curated Marketplace plugins, and cloud Automations (/automation; requires Google AI Pro, Google AI Ultra, or an eligible work plan). Local MCP client configs, local cron sidecars, and /teamwork apply to local surfaces. Enterprise features under IDE Ext. apply to Antigravity IDE extensions (GA in VS Code, Visual Studio, JetBrains, Zed, Xcode, and Eclipse; Preview in Android Studio)."
+ },
+ {
+  "id": 257,
+  "en": "Choose country or region for pricing"
+ },
+ {
+  "id": 258,
+  "en": "Clear Browsing Data?"
+ },
+ {
+  "id": 259,
+  "en": "Clear cookies and site\ndata"
+ },
+ {
+  "id": 260,
+  "en": "Click the plugin link the agent returns in chat (or open the plugin under"
+ },
+ {
+  "id": 261,
+  "en": "Client ID"
+ },
+ {
+  "id": 262,
+  "en": "Client secret"
+ },
+ {
+  "id": 263,
+  "en": "Code comments (rendered italic)."
+ },
+ {
+  "id": 264,
+  "en": "Color values"
+ },
+ {
+  "id": 265,
+  "en": "Common GitHub sources"
+ },
+ {
+  "id": 266,
+  "en": "Configure Gemini Neon, Gemini Carbon, Gemini Helium, Gemini Hydrogen, Claude, and reasoning effort."
+ },
+ {
+  "id": 267,
+  "en": "Configure background sidecars, scheduled automations, plugin-bundled sidecars, and declared agent permission reviews in Antigravity."
+ },
+ {
+  "id": 268,
+  "en": "Confirm or edit the"
+ },
+ {
+  "id": 269,
+  "en": "Connected MCP servers can authenticate against external services using OAuth, Google credentials, or custom HTTP headers."
+ },
+ {
+  "id": 270,
+  "en": "Consumption-only"
+ },
+ {
+  "id": 271,
+  "en": "Controls"
+ },
+ {
+  "id": 272,
+  "en": "Cookies and other site data"
+ },
+ {
+  "id": 273,
+  "en": "Cookies and site\ndata"
+ },
+ {
+  "id": 274,
+  "en": "Cookies by Site"
+ },
+ {
+  "id": 275,
+  "en": "Copy CLI install command: agy plugin install alize@antigravity-plugins-partners"
+ },
+ {
+  "id": 276,
+  "en": "Copy CLI install command: agy plugin install deep-review"
+ },
+ {
+  "id": 277,
+  "en": "Copy CLI install command: agy plugin install stitch"
+ },
+ {
+  "id": 278,
+  "en": "Copy: agy plugin install alize@antigravity-plugins-partners"
+ },
+ {
+  "id": 279,
+  "en": "Copy: agy plugin install deep-review"
+ },
+ {
+  "id": 280,
+  "en": "Copy: agy plugin install stitch"
+ },
+ {
+  "id": 281,
+  "en": "Countries and currencies"
+ },
+ {
+  "id": 282,
+  "en": "Create Linear issues, or search Notion and GitHub for patterns."
+ },
+ {
+  "id": 283,
+  "en": "Create a theme file"
+ },
+ {
+  "id": 284,
+  "en": "Create or switch themes"
+ },
+ {
+  "id": 285,
+  "en": "Create with"
+ },
+ {
+  "id": 286,
+  "en": "Create with /theme"
+ },
+ {
+  "id": 287,
+  "en": "Created with"
+ },
+ {
+  "id": 288,
+  "en": "Creates or customizes theme plugins in Antigravity App, or switches and manages color schemes in Antigravity CLI."
+ },
+ {
+  "id": 289,
+  "en": "Custom\nthemes"
+ },
+ {
+  "id": 290,
+  "en": "Custom actions:"
+ },
+ {
+  "id": 291,
+  "en": "Custom color schemes and"
+ },
+ {
+  "id": 292,
+  "en": "Custom theme plugins require"
+ },
+ {
+  "id": 293,
+  "en": "Custom themes"
+ },
+ {
+  "id": 294,
+  "en": "Custom themes Antigravity App Commands"
+ },
+ {
+  "id": 295,
+  "en": "Custom themes work directly with"
+ },
+ {
+  "id": 296,
+  "en": "Custom themes | Google Antigravity Docs"
+ },
+ {
+  "id": 297,
+  "en": "Customize colors, syntax highlighting, and wallpapers in Antigravity App using theme plugins, and import or author custom color schemes in Antigravity CLI."
+ },
+ {
+  "id": 298,
+  "en": "Customize the colors in Antigravity CLI ("
+ },
+ {
+  "id": 299,
+  "en": "Customize the colors, syntax highlighting, and visual style of Google Antigravity. Use theme plugins in Antigravity App to package color palettes and optional wallpapers, or import community terminal themes and author native JSON color schemes in Antigravity CLI."
+ },
+ {
+  "id": 300,
+  "en": "Dark Monokai-inspired palette with an animated fire-breathing dragon and sunken castle:"
+ },
+ {
+  "id": 301,
+  "en": "Dec 18, 2026"
+ },
+ {
+  "id": 302,
+  "en": "December 18, 2026"
+ },
+ {
+  "id": 303,
+  "en": "Declarations hold the plugin for review"
+ },
+ {
+  "id": 304,
+  "en": "Decorators and annotations."
+ },
+ {
+  "id": 305,
+  "en": "Deep Review external documentation"
+ },
+ {
+  "id": 306,
+  "en": "Deep-sea dark palette with bioluminescent swimming jellyfish, caustic light rays, and marine snow:"
+ },
+ {
+  "id": 307,
+  "en": "Delete a custom color scheme file and fall back to defaults if it was active."
+ },
+ {
+  "id": 308,
+  "en": "Display name shown in"
+ },
+ {
+  "id": 309,
+  "en": "Dynamic tool updates:"
+ },
+ {
+  "id": 310,
+  "en": "Each color value accepts any of the following formats:"
+ },
+ {
+  "id": 311,
+  "en": "Each entry under"
+ },
+ {
+  "id": 312,
+  "en": "Each sidecar has its own folder, and the folder name is used as the sidecar’s\nID. Sidecars loaded from plugins have the ID"
+ },
+ {
+  "id": 313,
+  "en": "Edit or share theme plugins"
+ },
+ {
+  "id": 314,
+  "en": "Ensure the matching redirect URI is registered on your OAuth client (register both if the server is also used with"
+ },
+ {
+  "id": 315,
+  "en": "Enter the server’s"
+ },
+ {
+  "id": 316,
+  "en": "Error messages, failed status, and reject buttons."
+ },
+ {
+  "id": 317,
+  "en": "Example themes"
+ },
+ {
+  "id": 318,
+  "en": "Example: connect Firebase"
+ },
+ {
+  "id": 319,
+  "en": "Execute faster with Gemini Helium in Orchestrator"
+ },
+ {
+  "id": 320,
+  "en": "Extensionless,"
+ },
+ {
+  "id": 321,
+  "en": "FORTRAN"
+ },
+ {
+  "id": 322,
+  "en": "File extensions"
+ },
+ {
+  "id": 323,
+  "en": "Filter countries or currencies"
+ },
+ {
+  "id": 324,
+  "en": "First-party Gemini models plus"
+ },
+ {
+  "id": 325,
+  "en": "Floating greenhouse"
+ },
+ {
+  "id": 326,
+  "en": "For local"
+ },
+ {
+  "id": 327,
+  "en": "For the full protocol specification and official TypeScript and Python SDKs, see"
+ },
+ {
+  "id": 328,
+  "en": "Four Gemini Helium workers run in parallel via /swarm in Google Antigravity to quickly map all workflows in a repo and draft a cited handoff brief."
+ },
+ {
+  "id": 329,
+  "en": "From"
+ },
+ {
+  "id": 330,
+  "en": "From the picker, you can:"
+ },
+ {
+  "id": 331,
+  "en": "Function declarations and calls."
+ },
+ {
+  "id": 332,
+  "en": "GEOM-Drugs"
+ },
+ {
+  "id": 333,
+  "en": "GROMACS"
+ },
+ {
+  "id": 334,
+  "en": "Gemini"
+ },
+ {
+  "id": 335,
+  "en": "Gemini\nEnterprise"
+ },
+ {
+  "id": 336,
+  "en": "Gemini Argon"
+ },
+ {
+  "id": 337,
+  "en": "Gemini Carbon ("
+ },
+ {
+  "id": 338,
+  "en": "Gemini Helium"
+ },
+ {
+  "id": 339,
+  "en": "Gemini Helium in Google Antigravity"
+ },
+ {
+  "id": 340,
+  "en": "Gemini Helium in Google Antigravity - Blog"
+ },
+ {
+  "id": 341,
+  "en": "Gemini Helium in Google Antigravity | Google Antigravity Blog"
+ },
+ {
+  "id": 342,
+  "en": "Gemini Helium is now available across all plans, including Gemini for business accounts, with four thinking levels (Low, Medium, High default, and Extra), faster focused execution, upgraded parallel subagent performance, and Orchestrator executor support."
+ },
+ {
+  "id": 343,
+  "en": "Gemini Helium is rolling out now to all users, including Gemini for business\naccounts, across the Antigravity app, Antigravity CLI, and IDE extensions."
+ },
+ {
+  "id": 344,
+  "en": "Gemini Helium or Gemini Hydrogen"
+ },
+ {
+  "id": 345,
+  "en": "Gemini Helium:"
+ },
+ {
+  "id": 346,
+  "en": "Gemini Hydrogen ("
+ },
+ {
+  "id": 347,
+  "en": "Gemini Neon"
+ },
+ {
+  "id": 348,
+  "en": "Gemini Neon or Gemini Carbon"
+ },
+ {
+  "id": 349,
+  "en": "Generate a theme with the agent"
+ }
+]

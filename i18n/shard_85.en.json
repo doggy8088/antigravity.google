@@ -1,0 +1,1174 @@
+[
+ {
+  "id": 1,
+  "en": "Notifications"
+ },
+ {
+  "id": 2,
+  "en": "Show system notifications when your action is needed or the agent finishes."
+ },
+ {
+  "id": 3,
+  "en": "Enable sounds for agent"
+ },
+ {
+  "id": 4,
+  "en": "Play audio chimes when your action is needed or the agent finishes, and adjust the volume slider."
+ },
+ {
+  "id": 5,
+  "en": "Font"
+ },
+ {
+  "id": 6,
+  "en": "Font size"
+ },
+ {
+  "id": 7,
+  "en": "Choose your interface font family and UI font size ("
+ },
+ {
+  "id": 8,
+  "en": "Conversation width"
+ },
+ {
+  "id": 9,
+  "en": "Markdown artifact width"
+ },
+ {
+  "id": 10,
+  "en": "Configure the maximum panel width, including"
+ },
+ {
+  "id": 11,
+  "en": "Fill"
+ },
+ {
+  "id": 12,
+  "en": "for full-width layout."
+ },
+ {
+  "id": 13,
+  "en": "Screen reader mode"
+ },
+ {
+  "id": 14,
+  "en": "Optimize the interface and terminal output for screen readers."
+ },
+ {
+  "id": 15,
+  "en": "Hide name and email"
+ },
+ {
+  "id": 16,
+  "en": "Hide your name, email address, and profile photo from the greeting, settings, and feedback screens."
+ },
+ {
+  "id": 17,
+  "en": "For a guided Day-1 walkthrough of the Knowledge Work workspace, see"
+ },
+ {
+  "id": 18,
+  "en": ": Shows remaining quota across your model groups (for example,\n5-hour and weekly limits). You can also view full model quota cards and turn\nAI credit overages on or off at any time under"
+ },
+ {
+  "id": 19,
+  "en": ", or choose to always allow or deny an action at a permission\nprompt, the CLI saves only the keys whose values differ from the defaults.\nSetting an option back to its default removes its key. The CLI replaces the\nfile in one step and makes it readable only by your user ("
+ },
+ {
+  "id": 20,
+  "en": "To override arbitrary"
+ },
+ {
+  "id": 21,
+  "en": "keys for a single session without editing\nthe file on disk, pass"
+ },
+ {
+  "id": 22,
+  "en": "with an inline JSON object (starting with"
+ },
+ {
+  "id": 23,
+  "en": ") or a path to a JSON file:"
+ },
+ {
+  "id": 24,
+  "en": "Values supplied with"
+ },
+ {
+  "id": 25,
+  "en": "are validated against the"
+ },
+ {
+  "id": 26,
+  "en": "schema, apply for the current session only, and are never saved back to disk."
+ },
+ {
+  "id": 27,
+  "en": ", automatically approves safe edits in other VCS\nrepositories and non-replacing additions on safe non-hidden, non-system\npaths (other outside-workspace writes still ask for approval), runs terminal\ncommands inside the"
+ },
+ {
+  "id": 28,
+  "en": "by default, and\nautomatically evaluates commands that need to run outside the sandbox so\nsafe, reversible commands run without prompting while risky or irreversible\ncommands pause for approval (shown as"
+ },
+ {
+  "id": 29,
+  "en": "in the bottom-right status bar\nand"
+ },
+ {
+  "id": 30,
+  "en": "in\nthe prompt input box)."
+ },
+ {
+  "id": 31,
+  "en": ", reading outside-workspace files is already allowed by default,\nand safe edits in other VCS repositories as well as non-replacing additions on\nsafe non-hidden, non-system paths are automatically approved; other\noutside-workspace writes still ask unless this setting is enabled or a"
+ },
+ {
+  "id": 32,
+  "en": ",\ntoggle checkboxes with"
+ },
+ {
+  "id": 33,
+  "en": "to preview them live around the\nprompt, and press"
+ },
+ {
+  "id": 34,
+  "en": "to save (press"
+ },
+ {
+  "id": 35,
+  "en": "to cancel and\nclear the preview, or uncheck all items / set"
+ },
+ {
+  "id": 36,
+  "en": "to turn\nthem off):"
+ },
+ {
+  "id": 37,
+  "en": "): Shows active conversation context window\nusage as a rounded percentage aligned with the model’s auto-compaction\nceiling (for example,"
+ },
+ {
+  "id": 38,
+  "en": "Terminal graphics ("
+ },
+ {
+  "id": 39,
+  "en": ": Overrides auto-detection for\ninline terminal graphics (replaces the older"
+ },
+ {
+  "id": 40,
+  "en": "variable). Set"
+ },
+ {
+  "id": 41,
+  "en": "to force a graphics\nprotocol, or set"
+ },
+ {
+  "id": 42,
+  "en": "to disable inline graphics.\nInside"
+ },
+ {
+  "id": 43,
+  "en": "3.3+, auto-detection leaves inline graphics off; to enable\nopt-in Kitty graphics passthrough, add"
+ },
+ {
+  "id": 44,
+  "en": "configuration and launch with"
+ },
+ {
+  "id": 45,
+  "en": "): Streams the model’s full\nthinking in the transcript while it thinks and keeps it expanded when done.\nToggled with"
+ },
+ {
+  "id": 46,
+  "en": "Section titled “orchestrator”"
+ },
+ {
+  "id": 47,
+  "en": "Configures the models that Orchestrator mode uses for planning and execution.\nLeave a field empty ("
+ },
+ {
+  "id": 48,
+  "en": ") to use that role’s default model:"
+ },
+ {
+  "id": 49,
+  "en": "): Model label or ID for the Orchestrator\nplanner role."
+ },
+ {
+  "id": 50,
+  "en": "): Model label or ID for the Orchestrator\nexecutor role."
+ },
+ {
+  "id": 51,
+  "en": "Section titled “voice”"
+ },
+ {
+  "id": 52,
+  "en": "Stores preferences for"
+ },
+ {
+  "id": 53,
+  "en": "across sessions. If\nan older configuration uses the legacy"
+ },
+ {
+  "id": 54,
+  "en": "key instead of"
+ },
+ {
+  "id": 55,
+  "en": ", the CLI\nreads it when"
+ },
+ {
+  "id": 56,
+  "en": "is absent and replaces it with"
+ },
+ {
+  "id": 57,
+  "en": "the next time it\nsaves"
+ },
+ {
+  "id": 58,
+  "en": "): What a bare"
+ },
+ {
+  "id": 59,
+  "en": "command\nstarts:"
+ },
+ {
+  "id": 60,
+  "en": "(starts live voice mode when available, otherwise\ndictation),"
+ },
+ {
+  "id": 61,
+  "en": "(starts live voice mode), or"
+ },
+ {
+  "id": 62,
+  "en": "(starts\ndictation)."
+ },
+ {
+  "id": 63,
+  "en": "): Spoken voice name ("
+ },
+ {
+  "id": 64,
+  "en": "). When unset, uses"
+ },
+ {
+  "id": 65,
+  "en": "or the voice shared with Antigravity App."
+ },
+ {
+  "id": 66,
+  "en": "): Leaves the microphone open while\nthe agent speaks."
+ },
+ {
+  "id": 67,
+  "en": "(integer,"
+ },
+ {
+  "id": 68,
+  "en": "): Voice output volume percentage ("
+ },
+ {
+  "id": 69,
+  "en": "for\nsilent). Omit to use the volume shared with Antigravity App."
+ },
+ {
+  "id": 70,
+  "en": "(number, default"
+ },
+ {
+  "id": 71,
+  "en": "): Voice playback speed multiplier.\nOmit or set to"
+ },
+ {
+  "id": 72,
+  "en": "A walkthrough is a Markdown artifact (walkthrough.md) that the agent writes after completing and verifying a task."
+ },
+ {
+  "id": 73,
+  "en": "What a walkthrough includes"
+ },
+ {
+  "id": 74,
+  "en": "When a walkthrough is created or updated"
+ },
+ {
+  "id": 75,
+  "en": "Screenshots and recordings"
+ },
+ {
+  "id": 76,
+  "en": "Ask for more or different evidence"
+ },
+ {
+  "id": 77,
+  "en": "Comment on a walkthrough"
+ },
+ {
+  "id": 78,
+  "en": "Require specific evidence with a workspace rule"
+ },
+ {
+  "id": 79,
+  "en": "Reading a walkthrough"
+ },
+ {
+  "id": 80,
+  "en": "A walkthrough is a Markdown"
+ },
+ {
+  "id": 81,
+  "en": ") that the agent writes after completing and verifying a task. It summarizes what changed, what was checked, and what the validation produced, so you can review the outcome without following every step of the conversation in real time."
+ },
+ {
+  "id": 82,
+  "en": "Section titled “What a walkthrough includes”"
+ },
+ {
+  "id": 83,
+  "en": "A walkthrough typically covers four areas:"
+ },
+ {
+  "id": 84,
+  "en": "Summary"
+ },
+ {
+  "id": 85,
+  "en": ": A concise overview of what the task accomplished and the resulting state of your workspace."
+ },
+ {
+  "id": 86,
+  "en": "Changes made"
+ },
+ {
+  "id": 87,
+  "en": ": Key edits grouped by file or feature area, with clickable links to the created or modified files and line ranges."
+ },
+ {
+  "id": 88,
+  "en": "What was tested"
+ },
+ {
+  "id": 89,
+  "en": ": The tests, edge cases, manual checks, or browser flows the agent exercised."
+ },
+ {
+  "id": 90,
+  "en": "Validation results"
+ },
+ {
+  "id": 91,
+  "en": ": The exact verification commands the agent ran and their observed output, such as test pass/fail summaries, build output, or embedded screenshots and recordings for UI changes."
+ },
+ {
+  "id": 92,
+  "en": "The layout and headings aren’t fixed. The agent adapts the structure to fit the task—for example, combining testing notes into the list of modified files on a focused code change, omitting sections that don’t apply, or organizing a visual or research walkthrough around screens, diagrams, and callout notes instead."
+ },
+ {
+  "id": 93,
+  "en": "Section titled “When a walkthrough is created or updated”"
+ },
+ {
+  "id": 94,
+  "en": "After task completion"
+ },
+ {
+  "id": 95,
+  "en": ": The agent creates"
+ },
+ {
+  "id": 96,
+  "en": "once it finishes implementing and verifying a task. When you plan with"
+ },
+ {
+  "id": 97,
+  "en": ", generating a walkthrough after verification is part of the workflow; you can also ask the agent to write one after any multi-step task."
+ },
+ {
+  "id": 98,
+  "en": "During follow-up work"
+ },
+ {
+  "id": 99,
+  "en": ": When you request related follow-up edits or extra checks in the same conversation, the agent updates the existing"
+ },
+ {
+  "id": 100,
+  "en": "instead of creating a second walkthrough file."
+ },
+ {
+  "id": 101,
+  "en": "Where to open it"
+ },
+ {
+  "id": 102,
+  "en": ": Click the"
+ },
+ {
+  "id": 103,
+  "en": "card in your conversation or select"
+ },
+ {
+  "id": 104,
+  "en": "Overview panel"
+ },
+ {
+  "id": 105,
+  "en": "to open it in a side panel tab. In the Antigravity CLI, run"
+ },
+ {
+  "id": 106,
+  "en": "in the terminal artifact viewer."
+ },
+ {
+  "id": 107,
+  "en": "Section titled “Screenshots and recordings”"
+ },
+ {
+  "id": 108,
+  "en": "For browser and UI tasks, the agent can embed screenshots—and recordings when available—directly in the walkthrough so you can verify visual changes alongside code and test output:"
+ },
+ {
+  "id": 109,
+  "en": ": When you plan with"
+ },
+ {
+  "id": 110,
+  "en": ", the agent is instructed to embed screenshots, and recordings when available, in the walkthrough to demonstrate UI changes and user flows."
+ },
+ {
+  "id": 111,
+  "en": "On request"
+ },
+ {
+  "id": 112,
+  "en": ": In any conversation, ask the agent to verify a page in the browser and embed screenshots of what it built or checked in the walkthrough."
+ },
+ {
+  "id": 113,
+  "en": "How media is embedded"
+ },
+ {
+  "id": 114,
+  "en": ": The agent saves or copies each image or video recording into the conversation’s artifact directory and links it in"
+ },
+ {
+  "id": 115,
+  "en": "with Markdown media syntax, which renders inline in the Antigravity App side panel. Recording availability depends on your browser backend and whether the browser subagent interacted with the page; see"
+ },
+ {
+  "id": 116,
+  "en": "Section titled “Ask for more or different evidence”"
+ },
+ {
+  "id": 117,
+  "en": "Unlike an"
+ },
+ {
+  "id": 118,
+  "en": ", a walkthrough is an informational summary rather than a blocking review gate—its card doesn’t pause execution with a"
+ },
+ {
+  "id": 119,
+  "en": "button (and in the Antigravity CLI"
+ },
+ {
+  "id": 120,
+  "en": "picker,"
+ },
+ {
+  "id": 121,
+  "en": "doesn’t require an approve or reject decision). When you want stronger proof, missed edge cases, or different evidence, leave inline comments on the walkthrough or set standing expectations with a workspace rule."
+ },
+ {
+  "id": 122,
+  "en": "Section titled “Comment on a walkthrough”"
+ },
+ {
+  "id": 123,
+  "en": "Use inline artifact comments to ask for specific follow-up checks anchored to a passage in the walkthrough:"
+ },
+ {
+  "id": 124,
+  "en": "in the side panel."
+ },
+ {
+  "id": 125,
+  "en": "Highlight the line or section you want expanded (for example, the"
+ },
+ {
+  "id": 126,
+  "en": "Validation Results"
+ },
+ {
+  "id": 127,
+  "en": "block) and click"
+ },
+ {
+  "id": 128,
+  "en": "Type the additional evidence you want and click"
+ },
+ {
+  "id": 129,
+  "en": "Your pending comments appear as a chip (such as"
+ },
+ {
+  "id": 130,
+  "en": ") above the message box. Send a follow-up message—for example,"
+ },
+ {
+  "id": 131,
+  "en": "—and the agent runs the extra checks and refreshes"
+ },
+ {
+  "id": 132,
+  "en": "For screenshots showing how inline artifact comments attach to your next message, see"
+ },
+ {
+  "id": 133,
+  "en": "Section titled “Require specific evidence with a workspace rule”"
+ },
+ {
+  "id": 134,
+  "en": "If your team expects the same verification proof on every task, create a"
+ },
+ {
+  "id": 135,
+  "en": "workspace rule"
+ },
+ {
+  "id": 136,
+  "en": "so the agent follows your checklist automatically without needing reminders."
+ },
+ {
+  "id": 137,
+  "en": "For example, save"
+ },
+ {
+  "id": 138,
+  "en": "with YAML frontmatter:"
+ },
+ {
+  "id": 139,
+  "en": "loads the rule on demand when the agent creates or updates a walkthrough. To inject the instructions into every turn instead, set"
+ },
+ {
+  "id": 140,
+  "en": "or add the checklist directly to"
+ },
+ {
+  "id": 141,
+  "en": "Section titled “Reading a walkthrough”"
+ },
+ {
+  "id": 142,
+  "en": "Walkthroughs are designed to be readable even if you don’t write code—for example, if you’re a product designer, product manager, or finance manager reviewing a finished task:"
+ },
+ {
+  "id": 143,
+  "en": "Start with the summary"
+ },
+ {
+  "id": 144,
+  "en": ": Check that the top section describes the outcome you asked for before looking at details."
+ },
+ {
+  "id": 145,
+  "en": "Inspect embedded visuals"
+ },
+ {
+  "id": 146,
+  "en": ": Review screenshots, diagrams, and recordings inline to confirm layout, copy, or figures without running the app locally."
+ },
+ {
+  "id": 147,
+  "en": "Scan validation results for pass or fail"
+ },
+ {
+  "id": 148,
+  "en": ": Look at the verification output (such as"
+ },
+ {
+  "id": 149,
+  "en": ") to see what was actually checked. You don’t need to read code diffs in the"
+ },
+ {
+  "id": 150,
+  "en": "tab—if a scenario or number looks unverified, highlight that section and leave an inline comment in plain language asking the agent to confirm it."
+ },
+ {
+  "id": 151,
+  "en": ": Overview of plans, walkthroughs, diffs, and media artifacts across surfaces."
+ },
+ {
+  "id": 152,
+  "en": ": Review and comment on plans before the agent edits files."
+ },
+ {
+  "id": 153,
+  "en": "Plan ("
+ },
+ {
+  "id": 154,
+  "en": ": Use structured planning to generate a plan before implementation and a walkthrough afterward."
+ },
+ {
+  "id": 155,
+  "en": ": Author persistent workspace and global instructions with"
+ },
+ {
+  "id": 156,
+  "en": ": Save browser screenshots as artifacts and leave region comments."
+ },
+ {
+  "id": 157,
+  "en": "Search or resume a remote conversation"
+ },
+ {
+  "id": 158,
+  "en": "in session to search and switch (warming up the remote environment automatically), or pass"
+ },
+ {
+  "id": 159,
+  "en": "Reference another remote conversation in a prompt"
+ },
+ {
+  "id": 160,
+  "en": "in the prompt box to search and attach past remote conversations"
+ },
+ {
+  "id": 161,
+  "en": ". Inline files and images attached\ndirectly to a remote conversation prompt are also limited to 8 MiB per file\n(checked before upload; voice recordings are exempt)."
+ },
+ {
+  "id": 162,
+  "en": "To reorganize existing remote conversations in the Antigravity App, open a\nconversation’s menu and select"
+ },
+ {
+  "id": 163,
+  "en": "Move to Project"
+ },
+ {
+  "id": 164,
+  "en": "—or drag and drop the\nconversation in the sidebar—to move it to another remote project, create a\nproject ("
+ },
+ {
+  "id": 165,
+  "en": "New Project…"
+ },
+ {
+  "id": 166,
+  "en": "), or return it to standalone ("
+ },
+ {
+  "id": 167,
+  "en": "Remove from\nProject"
+ },
+ {
+  "id": 168,
+  "en": "To create a project with resources and an optional setup script from the CLI:"
+ },
+ {
+  "id": 169,
+  "en": "again to open the"
+ },
+ {
+  "id": 170,
+  "en": "Setup Script"
+ },
+ {
+  "id": 171,
+  "en": "step,\nwhere you can preview the script, open"
+ },
+ {
+  "id": 172,
+  "en": "in your configured editor,\nor clear it."
+ },
+ {
+  "id": 173,
+  "en": "To update resources or the setup script on an existing project, run"
+ },
+ {
+  "id": 174,
+  "en": ",\nselect the project, press"
+ },
+ {
+  "id": 175,
+  "en": "(or under the"
+ },
+ {
+  "id": 176,
+  "en": "step when creating or editing a project with"
+ },
+ {
+  "id": 177,
+  "en": "in\nthe Antigravity CLI). It runs at"
+ },
+ {
+  "id": 178,
+  "en": "after any\nrepository"
+ },
+ {
+  "id": 179,
+  "en": "Store credentials globally (applied across all remote projects) or per project\n(inheriting global entries while letting you override them for a specific\nproject):"
+ },
+ {
+  "id": 180,
+  "en": ": Never exposed inside your remote environment. The proxy\ninjects the secret only on outbound HTTP requests to the allowed hosts you\nspecify (using a Bearer token, custom header, Basic auth, cookie, or query\nparameter). Use network secrets for API keys and tokens whenever possible."
+ },
+ {
+  "id": 181,
+  "en": ": Available directly inside your remote environment\nas shell environment variables ("
+ },
+ {
+  "id": 182,
+  "en": "). Code and commands running in the\nenvironment can read these values."
+ },
+ {
+  "id": 183,
+  "en": "Configure global credentials under"
+ },
+ {
+  "id": 184,
+  "en": "or per-project\ncredentials under"
+ },
+ {
+  "id": 185,
+  "en": "in the Antigravity App\nor on"
+ },
+ {
+  "id": 186,
+  "en": "+ Add\nsecret"
+ },
+ {
+  "id": 187,
+  "en": "to add a network secret or"
+ },
+ {
+  "id": 188,
+  "en": "to add environment\nvariables (with"
+ },
+ {
+  "id": 189,
+  "en": "paste support)."
+ },
+ {
+  "id": 190,
+  "en": ") to open the\nmasked interactive credentials panel—secrets entered in the panel aren’t saved\nto prompt history or conversation transcripts:"
+ },
+ {
+  "id": 191,
+  "en": "Select the top row and press"
+ },
+ {
+  "id": 192,
+  "en": "to add a host-scoped network\nsecret or an environment variable (global or scoped to the active project)."
+ },
+ {
+  "id": 193,
+  "en": "Select an existing credential and press"
+ },
+ {
+  "id": 194,
+  "en": "to inspect details,"
+ },
+ {
+  "id": 195,
+  "en": "to rotate its secret value, or"
+ },
+ {
+  "id": 196,
+  "en": "to delete it."
+ },
+ {
+  "id": 197,
+  "en": "to print saved credentials or"
+ },
+ {
+  "id": 198,
+  "en": "to remove one directly."
+ },
+ {
+  "id": 199,
+  "en": "When a remote agent prompts for a credential mid-conversation, the CLI renders\nthe credential prompt inline in chat."
+ },
+ {
+  "id": 200,
+  "en": "once the side\npanel is open) in the Antigravity App or on"
+ },
+ {
+  "id": 201,
+  "en": "to launch an\ninteractive shell inside the cloud environment. You can run commands, inspect\nfiles, or interact with background dev servers started by"
+ },
+ {
+  "id": 202,
+  "en": "sessions, press"
+ },
+ {
+  "id": 203,
+  "en": "on an empty\nprompt to enter bash mode and run shell commands in a fresh remote terminal with\nstreamed output and cancellation (send one message first so the remote\nenvironment has started)."
+ },
+ {
+  "id": 204,
+  "en": "Remote Agents include a built-in browser agent that runs inside the cloud\nenvironment so the agent can open web pages, interact with running apps, inspect\nconsole and network activity, and verify visual changes as part of a task. In\nthe Antigravity App and on desktop browsers at"
+ },
+ {
+  "id": 205,
+  "en": ", you can watch the\nremote browser live as the agent navigates and tests pages. See"
+ },
+ {
+  "id": 206,
+  "en": "(Source control UI, interactive terminal tabs, previews, and live browser view\naren’t displayed in the Antigravity CLI; use"
+ },
+ {
+  "id": 207,
+  "en": "bash mode to run shell\ncommands in the remote environment from the CLI.)"
+ },
+ {
+  "id": 208,
+  "en": "to open the cloud plugins panel:"
+ },
+ {
+  "id": 209,
+  "en": ": Browse supported remote plugins and connect OAuth plugins in\nyour browser or configure credential-backed plugins with an inline masked\nform."
+ },
+ {
+  "id": 210,
+  "en": ": View connected OAuth plugins, keyless plugins, and configured\ncredential-backed plugins, inspect details, or disconnect an account."
+ },
+ {
+  "id": 211,
+  "en": "Subcommands"
+ },
+ {
+  "id": 212,
+  "en": "to list cloud plugins and their status, or"
+ },
+ {
+  "id": 213,
+  "en": "to disconnect one. Local-disk subcommands\n("
+ },
+ {
+  "id": 214,
+  "en": ") aren’t used in remote\nsessions."
+ },
+ {
+  "id": 215,
+  "en": "in chat to have the agent configure a schedule and prompt for you. In the\nAntigravity App, you can authorize cloud automations directly from the app\nusing a Google sign-in prompt that opens in your system browser."
+ },
+ {
+  "id": 216,
+  "en": "in a remote conversation to\nsplit a task across a coordinated team of parallel agents on a shared message\nboard inside your cloud environment. In the Antigravity App and on the web,\nmonitor the swarm in the"
+ },
+ {
+  "id": 217,
+  "en": "panel (or click"
+ },
+ {
+  "id": 218,
+  "en": "below\na swarm reply). In Antigravity CLI"
+ },
+ {
+  "id": 219,
+  "en": "sessions, open the live\nboard with"
+ },
+ {
+  "id": 220,
+  "en": "or track progress in the active-items swarm tray\n(background polling reads updates incrementally without waking stopped cloud\nenvironments)."
+ },
+ {
+  "id": 221,
+  "en": "Live voice mode ("
+ },
+ {
+  "id": 222,
+  "en": "); voice dictation with"
+ },
+ {
+  "id": 223,
+  "en": "is supported"
+ },
+ {
+  "id": 224,
+  "en": "and past remote conversations with"
+ },
+ {
+  "id": 225,
+  "en": "is\nsupported)"
+ },
+ {
+  "id": 226,
+  "en": "Download or print a one-page CLI command card for macOS or for Windows and\nLinux. It follows the site’s dark or light theme:"
+ },
+ {
+  "id": 227,
+  "en": "Antigravity CLI command cheat sheet"
+ },
+ {
+  "id": 228,
+  "en": "Launch flags, subcommands, slash commands, and default keybindings in the terminal"
+ },
+ {
+  "id": 229,
+  "en": "Launch flags and CLI"
+ },
+ {
+  "id": 230,
+  "en": "Shell"
+ },
+ {
+  "id": 231,
+  "en": "Set plan, accept-edits, or auto"
+ },
+ {
+  "id": 232,
+  "en": "Select model for this session"
+ },
+ {
+  "id": 233,
+  "en": "Set reasoning effort level"
+ },
+ {
+  "id": 234,
+  "en": "Continue latest conversation"
+ },
+ {
+  "id": 235,
+  "en": "Run one prompt headlessly"
+ },
+ {
+  "id": 236,
+  "en": "Run commands in OS sandbox"
+ },
+ {
+  "id": 237,
+  "en": "Open session in a project"
+ },
+ {
+  "id": 238,
+  "en": "Manage MCP servers"
+ },
+ {
+  "id": 239,
+  "en": "Install or toggle plugins"
+ },
+ {
+  "id": 240,
+  "en": "Check model quota from shell"
+ },
+ {
+  "id": 241,
+  "en": "Update CLI to latest build"
+ },
+ {
+  "id": 242,
+  "en": "Branch into a new thread"
+ },
+ {
+  "id": 243,
+  "en": "Summarize to free context"
+ },
+ {
+  "id": 244,
+  "en": "Roll back to a prior turn"
+ },
+ {
+  "id": 245,
+  "en": "Manage tool permission rules"
+ },
+ {
+  "id": 246,
+  "en": "Switch default or turn model"
+ },
+ {
+  "id": 247,
+  "en": "Open interactive Settings"
+ },
+ {
+  "id": 248,
+  "en": "Halt turn / close panel"
+ },
+ {
+  "id": 249,
+  "en": "Open transcript / rewind"
+ },
+ {
+  "id": 250,
+  "en": "Open live swarm board"
+ },
+ {
+  "id": 251,
+  "en": "Approve / reject tool"
+ },
+ {
+  "id": 252,
+  "en": "Removed from Antigravity CLI. Typing"
+ },
+ {
+  "id": 253,
+  "en": "prints a removal notice and no longer opens a search panel."
+ },
+ {
+  "id": 254,
+  "en": "Manage cloud credentials and secrets in"
+ },
+ {
+  "id": 255,
+  "en": "sessions. Run without arguments to add or rotate secrets with masked input."
+ },
+ {
+  "id": 256,
+  "en": "Discover and migrate MCP servers, skills, slash commands, subagents, and instruction files from Claude Code, Codex, Cursor, and Gemini CLI into one Antigravity plugin."
+ },
+ {
+  "id": 257,
+  "en": "Create and edit local projects, or cloud projects during"
+ },
+ {
+  "id": 258,
+  "en": "Toggle streaming the model’s full thinking in the transcript while it thinks and keeping it expanded when done (saved as"
+ },
+ {
+  "id": 259,
+  "en": "The following tables list the keyboard shortcut commands mapping global, prompt, navigation, and approval operations. On macOS,"
+ },
+ {
+  "id": 260,
+  "en": "shortcuts stay"
+ },
+ {
+  "id": 261,
+  "en": "shortcuts use the"
+ },
+ {
+  "id": 262,
+  "en": "key out of the box without changing terminal Option-as-Meta settings (set"
+ },
+ {
+  "id": 263,
+  "en": "to disable)."
+ },
+ {
+  "id": 264,
+  "en": "keys for this session only (never saved to disk). Pass an inline JSON object starting with"
+ },
+ {
+  "id": 265,
+  "en": "or a path to a JSON file."
+ },
+ {
+  "id": 266,
+  "en": "Sign in to your account without starting the TUI. Supports"
+ },
+ {
+  "id": 267,
+  "en": "(print the sign-in URL and paste the authorization code) and"
+ },
+ {
+  "id": 268,
+  "en": "(check authentication status and exit"
+ },
+ {
+  "id": 269,
+  "en": "if signed in or"
+ },
+ {
+  "id": 270,
+  "en": "otherwise)."
+ },
+ {
+  "id": 271,
+  "en": "Sign out and clear saved credentials from the keyring."
+ },
+ {
+  "id": 272,
+  "en": ", automatically approves safe edits in other VCS repositories and non-replacing additions on safe non-hidden, non-system paths while other outside-workspace writes still prompt, runs commands in the terminal sandbox by default, and automatically checks any command that needs to run outside the sandbox so safe, reversible commands run without prompting while irreversible actions still prompt; not available for business or enterprise accounts; if it isn’t available, the CLI runs in"
+ },
+ {
+  "id": 273,
+  "en": ", reading outside-workspace files is already allowed by default, and safe edits in other VCS repositories as well as non-replacing additions on safe non-hidden, non-system paths are automatically approved; other outside-workspace writes still ask unless this setting is"
+ },
+ {
+  "id": 274,
+  "en": "; toggle with"
+ },
+ {
+  "id": 275,
+  "en": "for a live preview):"
+ },
+ {
+  "id": 276,
+  "en": "(context window usage as a rounded percentage aligned with the auto-compaction ceiling, for example"
+ },
+ {
+  "id": 277,
+  "en": ", on the bottom prompt divider),"
+ },
+ {
+  "id": 278,
+  "en": "Streams the model’s full thinking in the transcript while it thinks and keeps it expanded when done. Toggled with"
+ },
+ {
+  "id": 279,
+  "en": "Model overrides ("
+ },
+ {
+  "id": 280,
+  "en": ") for Orchestrator mode. Refer to"
+ },
+ {
+  "id": 281,
+  "en": "Persistent"
+ },
+ {
+  "id": 282,
+  "en": "preferences ("
+ },
+ {
+  "id": 283,
+  "en": "). Also reads the legacy"
+ },
+ {
+  "id": 284,
+  "en": "key when"
+ },
+ {
+  "id": 285,
+  "en": "is absent. Refer to"
+ },
+ {
+  "id": 286,
+  "en": "The following environment variables override terminal rendering behavior for Antigravity CLI:"
+ },
+ {
+  "id": 287,
+  "en": "Force an inline terminal graphics protocol or disable inline graphics (replaces"
+ },
+ {
+  "id": 288,
+  "en": "). Inside"
+ },
+ {
+  "id": 289,
+  "en": "3.3+, set"
+ },
+ {
+  "id": 290,
+  "en": "to enable opt-in Kitty graphics passthrough."
+ },
+ {
+  "id": 291,
+  "en": "Override auto-detection for"
+ },
+ {
+  "id": 292,
+  "en": "OSC 9;4 terminal progress bars"
+ },
+ {
+  "id": 293,
+  "en": "Custom and plugin skill commands"
+ }
+]

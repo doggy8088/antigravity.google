@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "External OpenAI-compatible servers (LocalOpenAIAgentConfig)"
+ },
+ {
+  "id": 2,
+  "en": "Extra attributes"
+ },
+ {
+  "id": 3,
+  "en": "Extract typed data from images and documents"
+ },
+ {
+  "id": 4,
+  "en": "FAQ Antigravity App Get started"
+ },
+ {
+  "id": 5,
+  "en": "FAST INNER LOOP (WORKER AGENT) · SECONDS PER EDIT"
+ },
+ {
+  "id": 6,
+  "en": "Fail-closed predicate evaluation"
+ },
+ {
+  "id": 7,
+  "en": "Failed Response Cleanup: Fixed failed partial responses lingering after automatic retries and canceled responses continuing to animate."
+ },
+ {
+  "id": 8,
+  "en": "Fallback base URL for"
+ },
+ {
+  "id": 9,
+  "en": "Fast inner loop"
+ },
+ {
+  "id": 10,
+  "en": "Fast prototyping, personal projects, and Google AI Studio keys."
+ },
+ {
+  "id": 11,
+  "en": "Fast rank-preserving proxy"
+ },
+ {
+  "id": 12,
+  "en": "Faster code review turnaround"
+ },
+ {
+  "id": 13,
+  "en": "Faster onboarding ramp-up"
+ },
+ {
+  "id": 14,
+  "en": "Features in the app and CLI"
+ },
+ {
+  "id": 15,
+  "en": "Fetch and read content from an HTTP or HTTPS URL."
+ },
+ {
+  "id": 16,
+  "en": "Fields are"
+ },
+ {
+  "id": 17,
+  "en": "Figure 1: DeepSeek-V4 TPU kernel speedups over the Pallas reference baseline (1.00× dashed line). Both Gemini Carbon and Gemini Hydrogen discover substantial speedups across all five kernels, reaching 1.97× and 2.10× geometric mean respectively."
+ },
+ {
+  "id": 18,
+  "en": "Figure 2: Inside each worker. In the fast inner loop, the worker agent co-discovers a target and yardstick and hill-climbs candidate edits in seconds. Promising milestones exit to the slow outer loop, where an isolated Evaluator runs the full test suite and true benchmark, updates the append-only ledger, and runs a statistical fidelity test that either validates the yardstick or triggers an in-place rebuild when proxy drift occurs."
+ },
+ {
+  "id": 19,
+  "en": "Figure 3: End-to-end agent orchestration overview. The Sentinel scopes the campaign contract and baseline; the Orchestrator coordinates parallel branched Workers and Combiners without assigning rigid subtasks; on-demand Critics and an Analyst pressure-test yardsticks and diagnose fleet-wide plateaus; and the Evaluator and independent Victory Auditor enforce a strict trust boundary before publishing verified code."
+ },
+ {
+  "id": 20,
+  "en": "File Change Actions Layout: Fixed"
+ },
+ {
+  "id": 21,
+  "en": "File access controls and safe execution"
+ },
+ {
+  "id": 22,
+  "en": "File path to"
+ },
+ {
+  "id": 23,
+  "en": "File read, create, and edit operations (the marker set emitted by"
+ },
+ {
+  "id": 24,
+  "en": "File-change triggers ("
+ },
+ {
+  "id": 25,
+  "en": "File-change triggers (triggers.on_file_change)"
+ },
+ {
+  "id": 26,
+  "en": "Filesystem change triggers ("
+ },
+ {
+  "id": 27,
+  "en": "Filesystem paths containing"
+ },
+ {
+  "id": 28,
+  "en": "Filter chart series by model"
+ },
+ {
+  "id": 29,
+  "en": "Filter orchestration roles"
+ },
+ {
+  "id": 30,
+  "en": "Filter tools and control loading"
+ },
+ {
+  "id": 31,
+  "en": "Filter tools with"
+ },
+ {
+  "id": 32,
+  "en": "Filter tools with CapabilitiesConfig"
+ },
+ {
+  "id": 33,
+  "en": "Filtering tools in"
+ },
+ {
+  "id": 34,
+  "en": "Filters out pairs within noise floor"
+ },
+ {
+  "id": 35,
+  "en": "Final assistant response text summarizing the completed workflow turn."
+ },
+ {
+  "id": 36,
+  "en": "Finance and business operations"
+ },
+ {
+  "id": 37,
+  "en": "Financial document extraction pipeline"
+ },
+ {
+  "id": 38,
+  "en": "Find files by name within a directory. Legacy tool; off by default."
+ },
+ {
+  "id": 39,
+  "en": "Finding archived conversations"
+ },
+ {
+  "id": 40,
+  "en": "Finding speedups across large projects such as scientific Python libraries, C/C++ engines, parsers, compilers, or data processing pipelines while passing extensive test suites."
+ },
+ {
+  "id": 41,
+  "en": "Firebase Studio migration Antigravity App Get started"
+ },
+ {
+  "id": 42,
+  "en": "Firebase, Chrome DevTools, Android CLI, Dart and Flutter, Science, and Data Agent Kit skills."
+ },
+ {
+  "id": 43,
+  "en": "Firmware and hardware-in-the-loop"
+ },
+ {
+  "id": 44,
+  "en": "First-launch setup"
+ },
+ {
+  "id": 45,
+  "en": "Fixed an issue where Agent Plugins 1.1.0 plugins silently dropped their MCP servers or allowed pre-tool hooks to bypass confirmation prompts."
+ },
+ {
+  "id": 46,
+  "en": "Fixed an issue where Edit and View menu commands such as Reload, Copy, Paste, and Select All could target an embedded MCP App instead of the main Antigravity window."
+ },
+ {
+  "id": 47,
+  "en": "Fixed an issue where WSL setup failed behind corporate proxy scripts by routing metadata and server downloads through the app's network stack and loading the WSL distribution's login-shell environment."
+ },
+ {
+  "id": 48,
+  "en": "Fixed an issue where accounts blocked during a model request did not see the full-screen appeal page while cached sign-in status was still active."
+ },
+ {
+  "id": 49,
+  "en": "Fixed an issue where browser agents repeatedly reopened a collapsed side panel or stole tab focus between parallel browser tasks on every step."
+ },
+ {
+  "id": 50,
+  "en": "Fixed an issue where browser permission notifications showed a generic title and selecting them opened a subagent view where you could not approve or deny the request instead of focusing the parent conversation."
+ },
+ {
+  "id": 51,
+  "en": "Fixed an issue where deleting a conversation during an active Live Voice call could recreate local voice debug files and keep returning deleted call history, and restricted local voice recording and debug folders to user-only permissions."
+ },
+ {
+  "id": 52,
+  "en": "Fixed an issue where finished streamed responses remained split into per-word elements, causing VoiceOver to navigate word by word and ignoring the Reduce Motion accessibility setting."
+ },
+ {
+  "id": 53,
+  "en": "Fixed an issue where focusing the file viewer drew a focus ring around the entire scrollable viewport."
+ },
+ {
+  "id": 54,
+  "en": "Fixed an issue where following a Markdown heading or footnote link could jump to a matching target in an earlier message or fail on percent-encoded anchors."
+ },
+ {
+  "id": 55,
+  "en": "Fixed an issue where mobile push notifications could still fire when a run was canceled or when a background subagent finished before the main conversation."
+ },
+ {
+  "id": 56,
+  "en": "Fixed an issue where mobile push notifications were still sent while you were actively viewing the conversation in Antigravity on your computer."
+ },
+ {
+  "id": 57,
+  "en": "Fixed an issue where only the Windows installer was signed while installed app files remained unsigned, which could cause security software to block Antigravity on Windows."
+ },
+ {
+  "id": 58,
+  "en": "Fixed an issue where opening the Review pane in a repository with thousands of changed or untracked files could freeze the interface. The file list now displays 200 rows at a time with a Show more button."
+ },
+ {
+  "id": 59,
+  "en": "Fixed an issue where rules excluded in a subdirectory's rules configuration could still be re-injected mid-conversation when the agent read files in that folder."
+ },
+ {
+  "id": 60,
+  "en": "Fixed an issue where sandboxed commands failed to start when a file permission rule used a relative path such as .env or .git/."
+ },
+ {
+  "id": 61,
+  "en": "Fixed an issue where saving settings on a scheduled automation that runs a custom command could overwrite its command arguments."
+ },
+ {
+  "id": 62,
+  "en": "Fixed an issue where stopping or failing a new conversation from the home screen and retrying within 30 seconds could leave the conversation stuck on Working."
+ },
+ {
+  "id": 63,
+  "en": "Fixed an issue where the Reconnect and Disconnect buttons on expired plugin accounts looked identical, making the primary recovery action hard to distinguish."
+ },
+ {
+  "id": 64,
+  "en": "Fixed an issue where the Send Immediately option under Queued Messages incorrectly stated that it interrupts the agent instead of clarifying that it sends after the current tool call."
+ },
+ {
+  "id": 65,
+  "en": "Fixed an issue where the desktop background service retained the full output of every finished command in memory for the lifetime of the session."
+ },
+ {
+  "id": 66,
+  "en": "Fixed an issue where the remove button on attached images in the message box blended into thumbnails and appeared only on hover."
+ },
+ {
+  "id": 67,
+  "en": "Fixed an issue where voice dictation could stay active after closing an artifact comment popup, switching conversations, or maximizing the side panel, drop spoken words when submitting comments, or fail without showing an error banner."
+ },
+ {
+  "id": 68,
+  "en": "Fixes keyboard navigation and multiline pasting in the chat input, and improves reliability when rejecting suggested edits in the editor."
+ },
+ {
+  "id": 69,
+  "en": "Flakiness and race detection"
+ },
+ {
+  "id": 70,
+  "en": "Flight tracker app"
+ },
+ {
+  "id": 71,
+  "en": "Fluent configuration presets"
+ },
+ {
+  "id": 72,
+  "en": "Focus on customizing"
+ },
+ {
+  "id": 73,
+  "en": "For Google Cloud deployments that route through regional"
+ },
+ {
+  "id": 74,
+  "en": "For argument predicates, interactive shell confirmation,"
+ },
+ {
+  "id": 75,
+  "en": "For builders"
+ },
+ {
+  "id": 76,
+  "en": "For callable class instances, the registered tool name defaults to"
+ },
+ {
+  "id": 77,
+  "en": "For cumulative session usage ("
+ },
+ {
+  "id": 78,
+  "en": "For decorated functions, the SDK writes the extracted source to a temporary"
+ },
+ {
+  "id": 79,
+  "en": "For example, connect an agent to a local Ollama server running Gemma 4:"
+ },
+ {
+  "id": 80,
+  "en": "For example, to register a local"
+ },
+ {
+  "id": 81,
+  "en": "For full"
+ },
+ {
+  "id": 82,
+  "en": "For full custom tool features, including"
+ },
+ {
+  "id": 83,
+  "en": "For full tool group configuration, see"
+ },
+ {
+  "id": 84,
+  "en": "For individuals"
+ },
+ {
+  "id": 85,
+  "en": "For local development, sign in with the Google Cloud CLI:"
+ },
+ {
+  "id": 86,
+  "en": "For local prototyping,"
+ },
+ {
+  "id": 87,
+  "en": "For low-level hook wiring and type aliases ("
+ },
+ {
+  "id": 88,
+  "en": "For multi-model routing, endpoints, and authentication options, see"
+ },
+ {
+  "id": 89,
+  "en": "For production services, swap"
+ },
+ {
+  "id": 90,
+  "en": "For standard terminal prompts during local development, pass"
+ },
+ {
+  "id": 91,
+  "en": "For static allow, deny, confirmation, workspace confinement, and automated safety assessment rules on tools, prefer declarative"
+ },
+ {
+  "id": 92,
+  "en": "For supported MIME types across"
+ },
+ {
+  "id": 93,
+  "en": "For the Gemini Developer API, export"
+ },
+ {
+  "id": 94,
+  "en": "For the full"
+ },
+ {
+  "id": 95,
+  "en": "For the full 9-tier policy precedence rules, argument predicates, and"
+ },
+ {
+  "id": 96,
+  "en": "For token accounting,"
+ },
+ {
+  "id": 97,
+  "en": "For webhooks, message brokers, sockets, or custom schedules, decorate an"
+ },
+ {
+  "id": 98,
+  "en": "Formatted phase, log, and execution output produced by the workflow script."
+ },
+ {
+  "id": 99,
+  "en": "Frontend and UI"
+ },
+ {
+  "id": 100,
+  "en": "Frontend development"
+ },
+ {
+  "id": 101,
+  "en": "Frontend scaffolding and data binding"
+ },
+ {
+  "id": 102,
+  "en": "Frozen change record emitted by"
+ },
+ {
+  "id": 103,
+  "en": "Full"
+ },
+ {
+  "id": 104,
+  "en": "Full Pydantic V2 boundary type library (all 73 config, response, step, tool, MCP, subagent, budget, interaction, stop, multimodal, and error types)."
+ },
+ {
+  "id": 105,
+  "en": "Full reasoning text or incremental reasoning delta for the step."
+ },
+ {
+  "id": 106,
+  "en": "Full text content or incremental text delta for the step."
+ },
+ {
+  "id": 107,
+  "en": "Full tool surface when interactive prompts and legacy directory tools are both wanted."
+ },
+ {
+  "id": 108,
+  "en": "Full-repository config grounding"
+ },
+ {
+  "id": 109,
+  "en": "Full-stack MVP development"
+ },
+ {
+  "id": 110,
+  "en": "Full-stack development"
+ },
+ {
+  "id": 111,
+  "en": "Full-stack multi-file refactoring"
+ },
+ {
+  "id": 112,
+  "en": "Full-stack prototyping"
+ },
+ {
+  "id": 113,
+  "en": "Full-stack prototyping and"
+ },
+ {
+  "id": 114,
+  "en": "Full-stack prototyping and greenfield development"
+ },
+ {
+  "id": 115,
+  "en": "Function decorators ("
+ },
+ {
+  "id": 116,
+  "en": "GPU benchmark contention diagnosis"
+ },
+ {
+  "id": 117,
+  "en": "GPU kernel and profiler analysis"
+ },
+ {
+  "id": 118,
+  "en": "Gate and rewrite tool calls ("
+ },
+ {
+  "id": 119,
+  "en": "Gate and rewrite tool calls (@hooks.pre_tool_call_decide)"
+ },
+ {
+  "id": 120,
+  "en": "Gate turns and audit sessions"
+ },
+ {
+  "id": 121,
+  "en": "Gemini API Antigravity Agent"
+ },
+ {
+  "id": 122,
+  "en": "Gemini Carbon"
+ },
+ {
+  "id": 123,
+  "en": "Gemini Developer API"
+ },
+ {
+  "id": 124,
+  "en": "Gemini Developer API endpoint (requires"
+ },
+ {
+  "id": 125,
+  "en": "Gemini Developer API key"
+ },
+ {
+  "id": 126,
+  "en": "Gemini Enterprise ("
+ },
+ {
+  "id": 127,
+  "en": "Gemini Enterprise (Vertex AI) endpoint. Supports Express Mode ("
+ },
+ {
+  "id": 128,
+  "en": "Gemini Enterprise (formerly Vertex AI) authentication in Express Mode ("
+ },
+ {
+  "id": 129,
+  "en": "Gemini Enterprise / Vertex AI API key"
+ },
+ {
+  "id": 130,
+  "en": "Gemini Enterprise Agent Platform (Express Mode)"
+ },
+ {
+  "id": 131,
+  "en": "Gemini Enterprise Agent Platform (Standard Mode with ADC)"
+ },
+ {
+  "id": 132,
+  "en": "Gemini Enterprise Agent Platform (formerly Vertex AI) supports API key\nauthentication through Express Mode, so you can call the backend without\nconfiguring a Google Cloud project, regional location, or Application Default\nCredentials."
+ },
+ {
+  "id": 133,
+  "en": "Gemini Enterprise Agent Platform (formerly Vertex AI) using an API key or\nApplication Default Credentials. See"
+ },
+ {
+  "id": 134,
+  "en": "Gemini Enterprise Agent Platform and local models"
+ },
+ {
+  "id": 135,
+  "en": "Gemini Enterprise Express Mode"
+ },
+ {
+  "id": 136,
+  "en": "Gemini Enterprise Standard Mode"
+ },
+ {
+  "id": 137,
+  "en": "Gemini Enterprise and Google Cloud account"
+ },
+ {
+  "id": 138,
+  "en": "Gemini Enterprise announcement"
+ },
+ {
+  "id": 139,
+  "en": "Gemini Enterprise express mode"
+ },
+ {
+  "id": 140,
+  "en": "Gemini Enterprise standard mode (ADC)"
+ },
+ {
+  "id": 141,
+  "en": "Gemini Hydrogen"
+ },
+ {
+  "id": 142,
+  "en": "Gemini Priority Inference"
+ },
+ {
+  "id": 143,
+  "en": "Gemini and Vertex targets"
+ },
+ {
+  "id": 144,
+  "en": "Gemini developer API"
+ },
+ {
+  "id": 145,
+  "en": "Gemini generation options ("
+ },
+ {
+  "id": 146,
+  "en": "Gemini model family"
+ },
+ {
+  "id": 147,
+  "en": "Gemini model options"
+ },
+ {
+  "id": 148,
+  "en": "Gemini thinking levels guide"
+ },
+ {
+  "id": 149,
+  "en": "Generally available"
+ },
+ {
+  "id": 150,
+  "en": "Generate images with"
+ },
+ {
+  "id": 151,
+  "en": "Generate images with BuiltinTools.GENERATE_IMAGE"
+ },
+ {
+  "id": 152,
+  "en": "Generate or edit images with the configured"
+ },
+ {
+  "id": 153,
+  "en": "Generated output tokens, excluding thinking tokens."
+ },
+ {
+  "id": 154,
+  "en": "Geometric Mean"
+ },
+ {
+  "id": 155,
+  "en": "Geometric Mean: Gemini Carbon 1.97×, Gemini Hydrogen 2.10×"
+ },
+ {
+  "id": 156,
+  "en": "Geometric-mean speedup"
+ },
+ {
+  "id": 157,
+  "en": "Geospatial and web platforms"
+ },
+ {
+  "id": 158,
+  "en": "Get started Antigravity App Get started"
+ },
+ {
+  "id": 159,
+  "en": "Getting started examples ("
+ },
+ {
+  "id": 160,
+  "en": "Getting started examples (examples/getting_started/)"
+ },
+ {
+  "id": 161,
+  "en": "Git source control"
+ },
+ {
+  "id": 162,
+  "en": "Git source control (status, diffs, staging, discarding, committing, and\npushing) also works in projects connected to GitHub repositories in Remote\nAgents from the Antigravity App and"
+ },
+ {
+  "id": 163,
+  "en": "GitHub repository"
+ },
+ {
+  "id": 164,
+  "en": "Global business operations"
+ },
+ {
+  "id": 165,
+  "en": "Global remote permissions"
+ },
+ {
+  "id": 166,
+  "en": "Global territory operations"
+ },
+ {
+  "id": 167,
+  "en": "Global wildcard ("
+ },
+ {
+  "id": 168,
+  "en": "Goodhart’s law"
+ },
+ {
+  "id": 169,
+  "en": "Google\nWorkspace"
+ },
+ {
+  "id": 170,
+  "en": "Google Antigravity - Interest form"
+ },
+ {
+  "id": 171,
+  "en": "Google Antigravity - Press assets"
+ },
+ {
+  "id": 172,
+  "en": "Google Antigravity - Privacy Policies"
+ },
+ {
+  "id": 173,
+  "en": "Google Antigravity - Use case: Automated testing, mocking, and QA verification"
+ },
+ {
+  "id": 174,
+  "en": "Google Antigravity - Use case: Daily operations, code reviews, and productivity briefings"
+ },
+ {
+  "id": 175,
+  "en": "Google Antigravity - Use case: Data pipelines, analytics, and SQL engineering"
+ },
+ {
+  "id": 176,
+  "en": "Google Antigravity - Use case: Developer onboarding, architecture, and knowledge transfer"
+ },
+ {
+  "id": 177,
+  "en": "Google Antigravity - Use case: Enterprise architecture and competitive strategy"
+ },
+ {
+  "id": 178,
+  "en": "Google Antigravity - Use case: Full-stack prototyping and greenfield development"
+ },
+ {
+  "id": 179,
+  "en": "Google Antigravity - Use case: Google Antigravity for business and operations"
+ },
+ {
+  "id": 180,
+  "en": "Google Antigravity - Use case: Google Antigravity for design and UX"
+ },
+ {
+  "id": 181,
+  "en": "Google Antigravity - Use case: Google Antigravity for finance"
+ },
+ {
+  "id": 182,
+  "en": "Google Antigravity - Use case: Google Antigravity for product management"
+ },
+ {
+  "id": 183,
+  "en": "Google Antigravity - Use case: Google Antigravity for sales and GTM"
+ },
+ {
+  "id": 184,
+  "en": "Google Antigravity - Use case: Google Antigravity for technical program management"
+ },
+ {
+  "id": 185,
+  "en": "Google Antigravity - Use case: Incident triage, debugging, and root cause analysis"
+ },
+ {
+  "id": 186,
+  "en": "Google Antigravity - Use case: Legacy and codebase migrations"
+ },
+ {
+  "id": 187,
+  "en": "Google Antigravity - Use case: Specialized engineering and complex infrastructure"
+ },
+ {
+  "id": 188,
+  "en": "Google Antigravity - Use case: Technical debt and backlog burndown"
+ },
+ {
+  "id": 189,
+  "en": "Google Antigravity - Use case: Why choose Google Antigravity for science"
+ },
+ {
+  "id": 190,
+  "en": "Google Antigravity - Use case: Why frontend developers choose Google Antigravity"
+ },
+ {
+  "id": 191,
+  "en": "Google Antigravity - Use case: Why fullstack developers choose Google Antigravity"
+ },
+ {
+  "id": 192,
+  "en": "Google Antigravity - Use case: Why marketers choose Google Antigravity"
+ },
+ {
+  "id": 193,
+  "en": "Google Antigravity - Use cases"
+ },
+ {
+  "id": 194,
+  "en": "Google Antigravity Free Tier:"
+ },
+ {
+  "id": 195,
+  "en": "Google Antigravity for business:"
+ },
+ {
+  "id": 196,
+  "en": "Google Antigravity for organizations"
+ },
+ {
+  "id": 197,
+  "en": "Google Antigravity with a Google AI Pro or Ultra subscription:"
+ },
+ {
+  "id": 198,
+  "en": "Google Antigravity's Editor view offers tab autocompletion, natural language code commands, and a context-aware, configurable agent."
+ },
+ {
+  "id": 199,
+  "en": "Google Cloud Privacy Notice"
+ },
+ {
+  "id": 200,
+  "en": "Google Cloud project ID"
+ },
+ {
+  "id": 201,
+  "en": "Google Cloud project ID for Gemini Enterprise Standard Mode (ADC). Falls back to"
+ },
+ {
+  "id": 202,
+  "en": "Google Cloud project ID for Gemini Enterprise Standard Mode (falls back to"
+ },
+ {
+  "id": 203,
+  "en": "Google Cloud region for Gemini Enterprise Standard Mode (falls back to"
+ },
+ {
+  "id": 204,
+  "en": "Google Cloud region for Gemini Enterprise Standard Mode (for example,"
+ },
+ {
+  "id": 205,
+  "en": "Google Workspace accounts Antigravity App Get started"
+ },
+ {
+  "id": 206,
+  "en": "Google products"
+ },
+ {
+  "id": 207,
+  "en": "Graph scale"
+ },
+ {
+  "id": 208,
+  "en": "Ground-truth data reconciliation"
+ },
+ {
+  "id": 209,
+  "en": "Growth and digital marketing"
+ },
+ {
+  "id": 210,
+  "en": "Growth and product marketing"
+ },
+ {
+  "id": 211,
+  "en": "Growth equity and investment analysis"
+ },
+ {
+  "id": 212,
+  "en": "Guidance describing when the model should load and apply this skill."
+ },
+ {
+  "id": 213,
+  "en": "HTTP request timeout in seconds (not forwarded by local agent configs; set"
+ },
+ {
+  "id": 214,
+  "en": "Handle MCP errors and inspect calls"
+ },
+ {
+  "id": 215,
+  "en": "Handle interactive questions ("
+ },
+ {
+  "id": 216,
+  "en": "Handle interactive questions (@hooks.on_interaction)"
+ },
+ {
+  "id": 217,
+  "en": "Handle questions programmatically"
+ },
+ {
+  "id": 218,
+  "en": "Handle tool errors"
+ },
+ {
+  "id": 219,
+  "en": "Handling interactive agent questions in the terminal with"
+ },
+ {
+  "id": 220,
+  "en": "Hardware architecture"
+ },
+ {
+  "id": 221,
+  "en": "Hardware backend override for image/vision processing (auto-detected from"
+ },
+ {
+  "id": 222,
+  "en": "Hardware backend used for primary model inference (case-insensitive when passed as a string)."
+ },
+ {
+  "id": 223,
+  "en": "Hardware backend:"
+ },
+ {
+  "id": 224,
+  "en": "Hardware fault-injection and firmware QA"
+ },
+ {
+  "id": 225,
+  "en": "Hardware manufacturing operations"
+ },
+ {
+  "id": 226,
+  "en": "Hardware-aligned 3D VREG tiling and forwarding"
+ },
+ {
+  "id": 227,
+  "en": "Hardware-software boundary reasoning"
+ },
+ {
+  "id": 228,
+  "en": "Hardware-software bringup debugging"
+ },
+ {
+  "id": 229,
+  "en": "Headless Chrome verification"
+ },
+ {
+  "id": 230,
+  "en": "Headless mode ("
+ },
+ {
+  "id": 231,
+  "en": "Helper method"
+ },
+ {
+  "id": 232,
+  "en": "High-fidelity live prototypes"
+ },
+ {
+  "id": 233,
+  "en": "High-level entry point that validates safety policies, wires custom tools, hooks, and triggers, and owns the async session lifecycle."
+ },
+ {
+  "id": 234,
+  "en": "Highlight execution loop"
+ },
+ {
+  "id": 235,
+  "en": "Hill-Climbing"
+ },
+ {
+  "id": 236,
+  "en": "Hold a multi-turn conversation"
+ },
+ {
+  "id": 237,
+  "en": "Hook model"
+ },
+ {
+  "id": 238,
+  "en": "Hook payloads:"
+ },
+ {
+  "id": 239,
+  "en": "Hooks ("
+ },
+ {
+  "id": 240,
+  "en": "Hooks (google.antigravity.hooks)"
+ },
+ {
+  "id": 241,
+  "en": "How Gemini 4 Argon upleveled Teamwork for low-level systems co-design"
+ },
+ {
+  "id": 242,
+  "en": "How Gemini 4 Argon upleveled agents on Antigravity: Trillion-edge graphs and custom TPU kernels"
+ },
+ {
+  "id": 243,
+  "en": "How Gemini 4 Argon upleveled agents on Antigravity: Trillion-edge graphs and custom TPU kernels - Blog"
+ },
+ {
+  "id": 244,
+  "en": "How Gemini 4 Argon upleveled agents on Antigravity: Trillion-edge graphs and custom TPU kernels | Google Antigravity Blog"
+ },
+ {
+  "id": 245,
+  "en": "How control flows"
+ },
+ {
+  "id": 246,
+  "en": "How it is serialized"
+ },
+ {
+  "id": 247,
+  "en": "How response_schema binds to the finish tool"
+ },
+ {
+  "id": 248,
+  "en": "Human in control: A new cadence for systems and ML research"
+ },
+ {
+  "id": 249,
+  "en": "Hydrogen"
+ },
+ {
+  "id": 250,
+  "en": "Hydrogen / Carbon"
+ },
+ {
+  "id": 251,
+  "en": "IDE extensions IDE extensions Get started"
+ },
+ {
+  "id": 252,
+  "en": "IDE extensions announcement"
+ },
+ {
+  "id": 253,
+  "en": "Icon - full color"
+ },
+ {
+  "id": 254,
+  "en": "Icon - one color"
+ },
+ {
+  "id": 255,
+  "en": "Icon - white"
+ },
+ {
+  "id": 256,
+  "en": "Identifier of the trajectory that emitted the step (matches"
+ },
+ {
+  "id": 257,
+  "en": "Identity override"
+ },
+ {
+  "id": 258,
+  "en": "If a text"
+ },
+ {
+  "id": 259,
+  "en": "If neither"
+ },
+ {
+  "id": 260,
+  "en": "If proxy optimization causes rank inversion, puts the wrong candidate in first place, or passes a candidate that fails the real test suite, the fidelity test invalidates the yardstick. Rather than discarding the worker’s engineering effort and killing the slot, the orchestrator instructs the worker to rebuild its yardstick (or pick a sharper target) while preserving its branch and accumulated lessons."
+ },
+ {
+  "id": 261,
+  "en": "If the"
+ },
+ {
+  "id": 262,
+  "en": "If the model emits a malformed tool call or a payload that fails"
+ },
+ {
+  "id": 263,
+  "en": "If you are accessing the Service through Gemini for business, Gemini Team Standard, Google Cloud Platform, or Google Workspace, then you are subject to the terms of use accepted or signed by your administrator applicable to such service. Your use of Antigravity Marketplace remains subject to the terms below."
+ },
+ {
+  "id": 264,
+  "en": "If you run an unsupported slash command, the CLI reports that it isn’t available\nin remote agent sessions."
+ },
+ {
+  "id": 265,
+  "en": "If you start"
+ },
+ {
+  "id": 266,
+  "en": "Image generation"
+ },
+ {
+  "id": 267,
+  "en": "Image generation when"
+ },
+ {
+  "id": 268,
+  "en": "Implementation plans and artifacts"
+ },
+ {
+  "id": 269,
+  "en": "Import"
+ },
+ {
+  "id": 270,
+  "en": "Import policy builders and presets from the top-level"
+ },
+ {
+  "id": 271,
+  "en": "Import the Gemma 4 26B A4B checkpoint with the"
+ },
+ {
+  "id": 272,
+  "en": "Importantly, the baseline (1.00×) for every kernel is the"
+ },
+ {
+  "id": 273,
+  "en": "Imported from"
+ },
+ {
+  "id": 274,
+  "en": "Imports"
+ },
+ {
+  "id": 275,
+  "en": "Improving latency, throughput, memory footprint, or power efficiency across complex serving stacks."
+ },
+ {
+  "id": 276,
+  "en": "In 12-hour multi-cluster replays, the agents proposed a redesigned placement scoring order across 15 C++ files to prioritize protecting active workloads over aggressive bin-packing and minimize disruption when preemption is unavoidable, cutting overall interruptions per chip-hour by"
+ },
+ {
+  "id": 277,
+  "en": "In Google Cloud runtimes (Cloud Run, GKE Workload Identity, Compute Engine) or\nCI workflows with Workload Identity Federation, ADC automatically discovers the\nattached service account credentials without running"
+ },
+ {
+  "id": 278,
+  "en": "In Python applications built with the"
+ },
+ {
+  "id": 279,
+  "en": "In Remote Agents, projects attach external"
+ },
+ {
+  "id": 280,
+  "en": "In a"
+ },
+ {
+  "id": 281,
+  "en": "In addition to module-level functions,"
+ },
+ {
+  "id": 282,
+  "en": "In all cloud modes, explicit Python keyword arguments take precedence over\nenvironment variables."
+ },
+ {
+  "id": 283,
+  "en": "In decorated functions, name a parameter"
+ },
+ {
+  "id": 284,
+  "en": "In non-terminal applications, register an"
+ },
+ {
+  "id": 285,
+  "en": "In our empirical studies, over 40% of initially valid yardsticks eventually drifted as code evolved, underscoring why continuous re-testing is essential. Because every reported improvement must pass a clean-room true evaluation, a false gain on a yardstick can never be injected into the final result."
+ },
+ {
+  "id": 286,
+  "en": "In projects connected to GitHub repositories, inspect Git status and diffs,\nstage or unstage files, discard changes, commit, and push directly from the"
+ },
+ {
+  "id": 287,
+  "en": "In the Antigravity App and on desktop browsers at"
+ },
+ {
+  "id": 288,
+  "en": "In the Antigravity App and on the web, open the sidebar display menu and select"
+ },
+ {
+  "id": 289,
+  "en": "In the Antigravity App or on"
+ },
+ {
+  "id": 290,
+  "en": "In the built-in"
+ },
+ {
+  "id": 291,
+  "en": "In the left sidebar, click the new-project button next to"
+ },
+ {
+  "id": 292,
+  "en": "In-memory"
+ },
+ {
+  "id": 293,
+  "en": "In-memory skill definitions. Mutually exclusive with"
+ },
+ {
+  "id": 294,
+  "en": "Incident postmortem drafting"
+ },
+ {
+  "id": 295,
+  "en": "Incident triage and root cause analysis"
+ },
+ {
+  "id": 296,
+  "en": "Incident triage, debugging, and"
+ },
+ {
+  "id": 297,
+  "en": "Incident triage, debugging, and root cause analysis"
+ },
+ {
+  "id": 298,
+  "en": "Included tools"
+ },
+ {
+  "id": 299,
+  "en": "Independent Gate"
+ },
+ {
+  "id": 300,
+  "en": "Indices in"
+ },
+ {
+  "id": 301,
+  "en": "Inference and serving stack optimization:"
+ },
+ {
+  "id": 302,
+  "en": "Inference compute tier enum."
+ },
+ {
+  "id": 303,
+  "en": "Inherited policies and lifecycle hooks"
+ },
+ {
+  "id": 304,
+  "en": "Inline Diff Syntax Highlighting: Fixed inline diff reviews breaking syntax highlighting when agent edits touched multi-line comment or docstring boundaries."
+ },
+ {
+  "id": 305,
+  "en": "Inline diff and artifact review"
+ },
+ {
+  "id": 306,
+  "en": "Inline workflow script source (populated when the model invokes"
+ },
+ {
+  "id": 307,
+  "en": "Input Method Typing: Fixed keys being ignored in the chat input after typing with an input method editor."
+ },
+ {
+  "id": 308,
+  "en": "Input tokens in the prompt (including any cached tokens)."
+ },
+ {
+  "id": 309,
+  "en": "Inside Each Worker: Fast Inner Loop vs. Slow Outer Loop"
+ },
+ {
+  "id": 310,
+  "en": "Inspect Conversation trajectories, persist and resume sessions, tune CompactionConfig thresholds, and enforce BudgetConfig limits."
+ },
+ {
+  "id": 311,
+  "en": "Inspect subagent steps and token usage"
+ },
+ {
+  "id": 312,
+  "en": "Inspect tool calls and the unified chunk stream"
+ },
+ {
+  "id": 313,
+  "en": "Inspect trajectories with the Conversation API, persist and resume sessions, isolate app data storage, compact long contexts, and enforce execution budgets."
+ },
+ {
+  "id": 314,
+  "en": "Inspection-only agents and default subagent capabilities when"
+ },
+ {
+  "id": 315,
+  "en": "Install and launch your first agent"
+ },
+ {
+  "id": 316,
+  "en": "Install command"
+ },
+ {
+  "id": 317,
+  "en": "Install extra packages only when you use the corresponding features:"
+ },
+ {
+  "id": 318,
+  "en": "Install from"
+ },
+ {
+  "id": 319,
+  "en": "Install from PyPI before running cloned examples"
+ },
+ {
+  "id": 320,
+  "en": "Install from PyPI to get the bundled runtime binary"
+ },
+ {
+  "id": 321,
+  "en": "Install google-antigravity and run your first single-turn, streaming, or interactive agent."
+ },
+ {
+  "id": 322,
+  "en": "Install google-antigravity, run multi-turn and streaming chats, configure workspaces, and launch an interactive REPL."
+ },
+ {
+  "id": 323,
+  "en": "Install it with the"
+ },
+ {
+  "id": 324,
+  "en": "Install the"
+ },
+ {
+  "id": 325,
+  "en": "Install the Google Antigravity Python SDK, configure credentials, and run your first multi-turn, streaming, workspace-scoped, and interactive agents."
+ },
+ {
+  "id": 326,
+  "en": "Install the SDK"
+ },
+ {
+  "id": 327,
+  "en": "Install the SDK skill for AI coding agents"
+ },
+ {
+  "id": 328,
+  "en": "Install the SDK skill for coding agents"
+ },
+ {
+  "id": 329,
+  "en": "Install the SDK, authenticate against cloud or on-device backends, and configure\nmodels, reasoning effort, and presets."
+ },
+ {
+  "id": 330,
+  "en": "Install the optional"
+ },
+ {
+  "id": 331,
+  "en": "Install the wheel from PyPI (which bundles the compiled"
+ },
+ {
+  "id": 332,
+  "en": "Installation"
+ },
+ {
+  "id": 333,
+  "en": "Installed app"
+ },
+ {
+  "id": 334,
+  "en": "Instantiates the Layer 3"
+ },
+ {
+  "id": 335,
+  "en": "Instructions, behavior, and slash commands"
+ },
+ {
+  "id": 336,
+  "en": "IntelliJ-based IDEs - IDE extensions"
+ },
+ {
+  "id": 337,
+  "en": "IntelliJ-based IDEs - IDE extensions IDE extensions Get started"
+ },
+ {
+  "id": 338,
+  "en": "IntelliJ-based IDEs - IDE extensions | Google Antigravity Docs"
+ },
+ {
+  "id": 339,
+  "en": "Interaction log analysis and evaluation viewer"
+ },
+ {
+  "id": 340,
+  "en": "Interaction log filtering and clustering"
+ },
+ {
+  "id": 341,
+  "en": "Interactive CUJ and wireframe studios"
+ },
+ {
+  "id": 342,
+  "en": "Interactive HTML previews"
+ },
+ {
+  "id": 343,
+  "en": "Interactive and scripted CLI powered by"
+ },
+ {
+  "id": 344,
+  "en": "Interactive approval and low-level enforcement"
+ },
+ {
+  "id": 345,
+  "en": "Interactive concept prototypes"
+ },
+ {
+  "id": 346,
+  "en": "Interactive demo apps"
+ },
+ {
+  "id": 347,
+  "en": "Interactive implementation plans"
+ },
+ {
+  "id": 348,
+  "en": "Interactive or custom review ("
+ },
+ {
+  "id": 349,
+  "en": "Interactive reporting dashboards"
+ },
+ {
+  "id": 350,
+  "en": "Interactive terminal"
+ }
+]

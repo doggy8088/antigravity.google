@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 15641,
+  "en": "(10s timeout). Run"
+ },
+ {
+  "id": 15642,
+  "en": "(58.6) and"
+ },
+ {
+  "id": 15643,
+  "en": "(App)"
+ },
+ {
+  "id": 15644,
+  "en": "(CLI) or"
+ },
+ {
+  "id": 15645,
+  "en": "(LRU)"
+ },
+ {
+  "id": 15646,
+  "en": "(Pro / Ultra)"
+ },
+ {
+  "id": 15647,
+  "en": "(UTF-8) or"
+ },
+ {
+  "id": 15648,
+  "en": "(Windows and Linux) and run"
+ },
+ {
+  "id": 15649,
+  "en": "(and with"
+ },
+ {
+  "id": 15650,
+  "en": "(auto-detected)"
+ },
+ {
+  "id": 15651,
+  "en": "(base64), capped at"
+ },
+ {
+  "id": 15652,
+  "en": "(consistent with Gemini local connections) rather than generic execution errors, marking transient 429 and 5xx errors as retryable."
+ },
+ {
+  "id": 15653,
+  "en": "(default), and"
+ },
+ {
+  "id": 15654,
+  "en": "(exposing all listed tools to the model, including"
+ },
+ {
+  "id": 15655,
+  "en": "(from"
+ },
+ {
+  "id": 15656,
+  "en": "(on Google AI\nUltra and Google AI Pro, use"
+ },
+ {
+  "id": 15657,
+  "en": "(optional"
+ },
+ {
+  "id": 15658,
+  "en": "(or File\nExplorer), and local external-editor links are hidden."
+ },
+ {
+  "id": 15659,
+  "en": "(or your"
+ },
+ {
+  "id": 15660,
+  "en": "(paid plans, or trials with eligible premium devices), and"
+ },
+ {
+  "id": 15661,
+  "en": "(planner)"
+ },
+ {
+  "id": 15662,
+  "en": "(see"
+ },
+ {
+  "id": 15663,
+  "en": "(select"
+ },
+ {
+  "id": 15664,
+  "en": "(shown next to"
+ },
+ {
+  "id": 15665,
+  "en": "(sidebar, command palette, or"
+ },
+ {
+  "id": 15666,
+  "en": "(such\nas implementation plans and walkthroughs) alongside the prose summary."
+ },
+ {
+  "id": 15667,
+  "en": "(such as Alpine)."
+ },
+ {
+  "id": 15668,
+  "en": "(supporting\npersonal Google Accounts,"
+ },
+ {
+  "id": 15669,
+  "en": "(surpassing Argon’s 50, and reaching 54 at its highest setting) and 57% on Terminal-Bench 4.1 (more than tripiling 3.8 Flash’s 18.2%). When selecting Hydrogen directly, you can dial reasoning depth across four thinking levels, low, medium (default), high, and a new"
+ },
+ {
+  "id": 15670,
+  "en": "(use"
+ },
+ {
+  "id": 15671,
+  "en": "(with an elapsed timer such as"
+ },
+ {
+  "id": 15672,
+  "en": "(with optional"
+ },
+ {
+  "id": 15673,
+  "en": ") alongside"
+ },
+ {
+  "id": 15674,
+  "en": ") and Pydantic models directly from custom tools, serializing them as"
+ },
+ {
+  "id": 15675,
+  "en": ") and adds Antigravity-specific entrypoints ("
+ },
+ {
+  "id": 15676,
+  "en": ") and latency metadata on streaming SSE chunks for OpenAI Chat Completions and Responses APIs, and parses HTTP"
+ },
+ {
+  "id": 15677,
+  "en": ") and link it from"
+ },
+ {
+  "id": 15678,
+  "en": ") and, on Windows,"
+ },
+ {
+  "id": 15679,
+  "en": ") appear under"
+ },
+ {
+  "id": 15680,
+  "en": ") are omitted."
+ },
+ {
+  "id": 15681,
+  "en": ") as the executor, and appears whenever both models are available to your account. The planner slide-out submenu,"
+ },
+ {
+  "id": 15682,
+  "en": ") as the planner paired with"
+ },
+ {
+  "id": 15683,
+  "en": ") automatically, and"
+ },
+ {
+  "id": 15684,
+  "en": ") entrypoints under"
+ },
+ {
+  "id": 15685,
+  "en": ") for implementation—custom planner and executor selection (such as Gemini 4 Neon, Gemini 4 Argon, or Claude models),"
+ },
+ {
+  "id": 15686,
+  "en": ") for planning and review paired with"
+ },
+ {
+  "id": 15687,
+  "en": ") for side panel, full-page, and custom file viewer surfaces."
+ },
+ {
+  "id": 15688,
+  "en": ") for vision-capable"
+ },
+ {
+  "id": 15689,
+  "en": ") from"
+ },
+ {
+  "id": 15690,
+  "en": ") is not expanded automatically, and the directory must already exist on disk (use"
+ },
+ {
+  "id": 15691,
+  "en": ") is set."
+ },
+ {
+  "id": 15692,
+  "en": ") next to"
+ },
+ {
+  "id": 15693,
+  "en": ") only runs"
+ },
+ {
+  "id": 15694,
+  "en": ") paired\nwith"
+ },
+ {
+  "id": 15695,
+  "en": ") plans and reviews while routing routine tool execution to a faster executor model (such as"
+ },
+ {
+  "id": 15696,
+  "en": ") right after finishing research or completing a\nmilestone to summarize earlier turns into a checkpoint on your schedule."
+ },
+ {
+  "id": 15697,
+  "en": ") skip the system"
+ },
+ {
+  "id": 15698,
+  "en": ") steps of the current turn, re-raising stream errors on repeat"
+ },
+ {
+  "id": 15699,
+  "en": ") takes over to search, apply file edits, write\ncode, run builds and tests, and verify the results against the plan."
+ },
+ {
+  "id": 15700,
+  "en": ") to compact first and immediately continue working on the compacted context. Run"
+ },
+ {
+  "id": 15701,
+  "en": ") to fetch the vision-capable weights."
+ },
+ {
+  "id": 15702,
+  "en": ") to jump between conversation prompts."
+ },
+ {
+  "id": 15703,
+  "en": ") to start a new conversation in the same project instead of posting to the current thread."
+ },
+ {
+  "id": 15704,
+  "en": ") to summarize earlier turns into a checkpoint so subsequent turns run with a leaner context window."
+ },
+ {
+  "id": 15705,
+  "en": ") via"
+ },
+ {
+  "id": 15706,
+  "en": ") when the client advertises"
+ },
+ {
+  "id": 15707,
+  "en": ") when wrapping"
+ },
+ {
+  "id": 15708,
+  "en": ") with"
+ },
+ {
+  "id": 15709,
+  "en": ") without exposing the raw filesystem path:"
+ },
+ {
+  "id": 15710,
+  "en": "),\nAntigravity treats it as normal prompt text and doesn’t compact the\nconversation."
+ },
+ {
+  "id": 15711,
+  "en": "), and\npress"
+ },
+ {
+  "id": 15712,
+  "en": "), and a\nvision-capable"
+ },
+ {
+  "id": 15713,
+  "en": "), and full-page ("
+ },
+ {
+  "id": 15714,
+  "en": "), default-deny CSP allowlisting, and"
+ },
+ {
+  "id": 15715,
+  "en": "), not on your local computer."
+ },
+ {
+  "id": 15716,
+  "en": "), or\nenter a"
+ },
+ {
+  "id": 15717,
+  "en": "), or click"
+ },
+ {
+  "id": 15718,
+  "en": "), or hover a\nrow to"
+ },
+ {
+  "id": 15719,
+  "en": "), or you can hover"
+ },
+ {
+  "id": 15720,
+  "en": "), unless"
+ },
+ {
+  "id": 15721,
+  "en": "), verify"
+ },
+ {
+  "id": 15722,
+  "en": "). Fix the reported line or choose another file."
+ },
+ {
+  "id": 15723,
+  "en": "). In the"
+ },
+ {
+  "id": 15724,
+  "en": "). Override the default anytime via"
+ },
+ {
+  "id": 15725,
+  "en": "). Tilde ("
+ },
+ {
+  "id": 15726,
+  "en": "). You can also pass an explicit"
+ },
+ {
+  "id": 15727,
+  "en": "): it plans with Gemini 4 Carbon (High) and hands the plan's execution to Gemini 4 Hydrogen (High), and it appears when you can select both of those models."
+ },
+ {
+  "id": 15728,
+  "en": ", Carbon + Hydrogen only)"
+ },
+ {
+  "id": 15729,
+  "en": ", LiteRT-LM persists compiled artifacts next to"
+ },
+ {
+  "id": 15730,
+  "en": ", Orchestrator only runs Gemini 4 Carbon (High) as the planner paired with Gemini 4 Hydrogen (High) as the executor; custom planner and executor selection is available on Google AI Pro and Google AI Ultra only."
+ },
+ {
+  "id": 15731,
+  "en": ", Orchestrator only runs Gemini 4 Carbon (planner) paired with Gemini 4 Hydrogen (executor); custom planner and executor selection is available on Google AI Pro and Google AI Ultra only."
+ },
+ {
+  "id": 15732,
+  "en": ", agents, Git worktrees, terminals, and customizations\nrun directly on the host, and running agents keep working even if you close the\nwindow or put your laptop to sleep."
+ },
+ {
+  "id": 15733,
+  "en": ", alongside Orchestrator support pairing Neon and Hydrogen. Enterprises can access Gemini 4 Neon in Google Antigravity through"
+ },
+ {
+  "id": 15734,
+  "en": ", an MCP tool can point to a"
+ },
+ {
+  "id": 15735,
+  "en": ", and\nside-panel terminals ("
+ },
+ {
+  "id": 15736,
+  "en": ", and disconnection now reliably terminate and reap local runtime subprocesses and close stdio pipes and WebSocket or loopback transports without blocking on non-UTF-8"
+ },
+ {
+  "id": 15737,
+  "en": ", and other non-UI MCP clients, the same plugin connects to the MCP server and runs its tools as standard plain-text MCP tools without mounting"
+ },
+ {
+  "id": 15738,
+  "en": ", and prefer"
+ },
+ {
+  "id": 15739,
+  "en": ", and receives"
+ },
+ {
+  "id": 15740,
+  "en": ", and session"
+ },
+ {
+  "id": 15741,
+  "en": ", and skills, and publish to the Marketplace."
+ },
+ {
+  "id": 15742,
+  "en": ", and troubleshooting blank frames or CSP blocks."
+ },
+ {
+  "id": 15743,
+  "en": ", and undoing or redoing an operator such as"
+ },
+ {
+  "id": 15744,
+  "en": ", and updated Gemini documentation URLs to"
+ },
+ {
+  "id": 15745,
+  "en": ", and voice dictation being offered when you connect with a"
+ },
+ {
+  "id": 15746,
+  "en": ", and when a timer is all that's running, the status line reads, for example,"
+ },
+ {
+  "id": 15747,
+  "en": ", clarified default tool permissions ("
+ },
+ {
+  "id": 15748,
+  "en": ", highlight"
+ },
+ {
+  "id": 15749,
+  "en": ", ignoring in-progress"
+ },
+ {
+  "id": 15750,
+  "en": ", improves"
+ },
+ {
+  "id": 15751,
+  "en": ", install"
+ },
+ {
+  "id": 15752,
+  "en": ", keys, and"
+ },
+ {
+  "id": 15753,
+  "en": ", max"
+ },
+ {
+  "id": 15754,
+  "en": ", or hover"
+ },
+ {
+  "id": 15755,
+  "en": ", or the conversation compacting far earlier than needed, after the agent read very large files, such as multi-megabyte PDFs, before the conversation's first compaction."
+ },
+ {
+  "id": 15756,
+  "en": ", running one explains why and points you to the key's usage in AI Studio, and in"
+ },
+ {
+  "id": 15757,
+  "en": ", see"
+ },
+ {
+  "id": 15758,
+  "en": ", skip slow prompts when"
+ },
+ {
+  "id": 15759,
+  "en": ", so only the first one loaded and the rest were silently dropped; each is now named after its folder, and"
+ },
+ {
+  "id": 15760,
+  "en": ", the Antigravity App advertises"
+ },
+ {
+  "id": 15761,
+  "en": ", the side panel"
+ },
+ {
+  "id": 15762,
+  "en": ", these are"
+ },
+ {
+  "id": 15763,
+  "en": ", tools, and"
+ },
+ {
+  "id": 15764,
+  "en": ", undoes together with everything you typed before"
+ },
+ {
+  "id": 15765,
+  "en": ", where pasting the code from its sign-in page could fail with \"The sign-in link changed. Open the new one above, then paste its code.\""
+ },
+ {
+  "id": 15766,
+  "en": ", where they could only fail, for example with a Remote Control link that never connected:"
+ },
+ {
+  "id": 15767,
+  "en": ", which has no account quota to show; they are now left out of autocomplete and"
+ },
+ {
+  "id": 15768,
+  "en": ", which made a successful install look like it had failed."
+ },
+ {
+  "id": 15769,
+  "en": ", while"
+ },
+ {
+  "id": 15770,
+  "en": ", you can\nchoose the model and thinking level for each role under"
+ },
+ {
+  "id": 15771,
+  "en": ".\nClick"
+ },
+ {
+  "id": 15772,
+  "en": ".\nGemini 4 Neon isn’t available on Free and Plus plans."
+ },
+ {
+  "id": 15773,
+  "en": ". Because"
+ },
+ {
+  "id": 15774,
+  "en": ". Confirm the host change before running"
+ },
+ {
+  "id": 15775,
+  "en": ". Conversation-only capabilities ("
+ },
+ {
+  "id": 15776,
+  "en": ". Does not render inline."
+ },
+ {
+  "id": 15777,
+  "en": ". Does not render inline. One tab per"
+ },
+ {
+  "id": 15778,
+  "en": ". Extensions are normalized to lowercase with a leading dot. First enabled server claiming an extension wins."
+ },
+ {
+  "id": 15779,
+  "en": ". Handle JSON-RPC"
+ },
+ {
+  "id": 15780,
+  "en": ". In the"
+ },
+ {
+  "id": 15781,
+  "en": ". LiteRT-LM does not expand tilde\n("
+ },
+ {
+  "id": 15782,
+  "en": ". Manual launches pass"
+ },
+ {
+  "id": 15783,
+  "en": ". One tab per"
+ },
+ {
+  "id": 15784,
+  "en": ". Your choice persists across sessions."
+ },
+ {
+  "id": 15785,
+  "en": "/agy-customizations"
+ },
+ {
+  "id": 15786,
+  "en": "/antigravity-guide"
+ },
+ {
+  "id": 15787,
+  "en": "/automation"
+ },
+ {
+  "id": 15788,
+  "en": "/blog/antigravity-for-knowledge-work"
+ },
+ {
+  "id": 15789,
+  "en": "/blog/gemini-4-carbon-in-google-antigravity"
+ },
+ {
+  "id": 15790,
+  "en": "/blog/gemini-4-hydrogen-in-google-antigravity"
+ },
+ {
+  "id": 15791,
+  "en": "/blog/gemini-4-neon-in-google-antigravity"
+ },
+ {
+  "id": 15792,
+  "en": "/compact"
+ },
+ {
+  "id": 15793,
+  "en": "/mcp-app-development"
+ },
+ {
+  "id": 15794,
+  "en": "/run-workflow"
+ },
+ {
+  "id": 15795,
+  "en": "/swarm"
+ },
+ {
+  "id": 15796,
+  "en": "10 MiB"
+ },
+ {
+  "id": 15797,
+  "en": "18 Nov 2026"
+ },
+ {
+  "id": 15798,
+  "en": "2.26+ (such as\nUbuntu 18.04+, Debian 10+, or RHEL 8+). macOS, Windows, and"
+ },
+ {
+  "id": 15799,
+  "en": "2.26+, or uses"
+ },
+ {
+  "id": 15800,
+  "en": "3.7-Flash---Square.png"
+ },
+ {
+  "id": 15801,
+  "en": "4-Carbon---Square.png"
+ },
+ {
+  "id": 15802,
+  "en": "4-Hydrogen---Square.png"
+ },
+ {
+  "id": 15803,
+  "en": "4-Neon---Square.png"
+ },
+ {
+  "id": 15804,
+  "en": ":\nAttaching images, documents, and audio with"
+ },
+ {
+  "id": 15805,
+  "en": ":\nConfigure approvals and Linux command isolation."
+ },
+ {
+  "id": 15806,
+  "en": ": 64-bit Linux ("
+ },
+ {
+  "id": 15807,
+  "en": ": Add interactive HTML views, side panel tabs, and\ncustom file viewers from MCP servers."
+ },
+ {
+  "id": 15808,
+  "en": ": Added automatic vision capability and hardware backend detection ("
+ },
+ {
+  "id": 15809,
+  "en": ": Added support for returning SDK media primitives ("
+ },
+ {
+  "id": 15810,
+  "en": ": Agent tools, shell commands, the Linux"
+ },
+ {
+  "id": 15811,
+  "en": ": Antigravity App ("
+ },
+ {
+  "id": 15812,
+  "en": ": Attach reusable interactive HTML views to MCP\ntools inside a plugin or MCP server."
+ },
+ {
+  "id": 15813,
+  "en": ": Browse every available slash command."
+ },
+ {
+  "id": 15814,
+  "en": ": Build one-off interactive HTML artifacts without an MCP server."
+ },
+ {
+  "id": 15815,
+  "en": ": Call"
+ },
+ {
+  "id": 15816,
+  "en": ": Check"
+ },
+ {
+  "id": 15817,
+  "en": ": Client and server SDK documentation."
+ },
+ {
+  "id": 15818,
+  "en": ": Closing the window disconnects SSH while keeping running agents active until you reconnect or run"
+ },
+ {
+  "id": 15819,
+  "en": ": Concepts and architecture on"
+ },
+ {
+  "id": 15820,
+  "en": ": Concepts, architecture, and host guides on"
+ },
+ {
+  "id": 15821,
+  "en": ": Connect and configure local"
+ },
+ {
+  "id": 15822,
+  "en": ": Control Antigravity App and CLI\nsessions from any web browser."
+ },
+ {
+  "id": 15823,
+  "en": ": Every CLI slash command, keyboard\nshortcut, and command-line flag."
+ },
+ {
+  "id": 15824,
+  "en": ": Extend MCP tools with interactive HTML views in the Antigravity App while running the same tools as plain-text MCP tools in the Antigravity CLI."
+ },
+ {
+  "id": 15825,
+  "en": ": Fast, everyday coding and maintenance tasks where you\ndon’t need a separate planning phase, such as package\nupgrades, code deduplication, scaffolding boilerplate, writing unit tests for\nwell-defined functions, updating documentation, or generating quick scripts."
+ },
+ {
+  "id": 15826,
+  "en": ": Find and\ninstall extensions with"
+ },
+ {
+  "id": 15827,
+  "en": ": Fixed the"
+ },
+ {
+  "id": 15828,
+  "en": ": Full"
+ },
+ {
+  "id": 15829,
+  "en": ": Google AI Ultra, Google AI Pro (paid plans, or trials with\neligible premium devices), and"
+ },
+ {
+  "id": 15830,
+  "en": ": Host CSS variables,"
+ },
+ {
+  "id": 15831,
+  "en": ": Inline chat cards, side panel ("
+ },
+ {
+  "id": 15832,
+  "en": ": Isolated per-turn response state by snapshotting"
+ },
+ {
+  "id": 15833,
+  "en": ": Launch the App with"
+ },
+ {
+  "id": 15834,
+  "en": ": Load the general customization reference for rules, skills, plugins, hooks, and MCP servers."
+ },
+ {
+  "id": 15835,
+  "en": ": Most day-to-day development, such as\nfeature work, bug fixes, refactoring, and multi-file debugging, where you\nwant a top-tier planner model (such as Gemini 4 Neon, Gemini 4 Carbon, Gemini\n4 Argon, or Claude Opus 5.5) to plan and review the work while a faster\nexecutor (such as Gemini 4 Hydrogen) carries out implementation steps."
+ },
+ {
+  "id": 15836,
+  "en": ": Non-200 HTTP responses now surface as"
+ },
+ {
+  "id": 15837,
+  "en": ": On Google AI Ultra and Google AI Pro, select"
+ },
+ {
+  "id": 15838,
+  "en": ": On startup, the server loads your environment from"
+ },
+ {
+  "id": 15839,
+  "en": ": Open a remote Linux machine directly in an\nAntigravity App window over OpenSSH."
+ },
+ {
+  "id": 15840,
+  "en": ": Open a remote Linux machine directly in an Antigravity App window over OpenSSH."
+ },
+ {
+  "id": 15841,
+  "en": ": Organize remote folders, Git worktrees, and\nscoped settings."
+ },
+ {
+  "id": 15842,
+  "en": ": Outbound HTTPS access and a writable, executable"
+ },
+ {
+  "id": 15843,
+  "en": ": Overview of MCP App surfaces, Antigravity extensions, and host limits."
+ },
+ {
+  "id": 15844,
+  "en": ": Package"
+ },
+ {
+  "id": 15845,
+  "en": ": Pass"
+ },
+ {
+  "id": 15846,
+  "en": ": Pass the model’s name or identifier when you launch the CLI or\nrun it in"
+ },
+ {
+  "id": 15847,
+  "en": ": Populates token usage ("
+ },
+ {
+  "id": 15848,
+  "en": ": Preserved underlying function names, docstrings, and deferred stringified type hints ("
+ },
+ {
+  "id": 15849,
+  "en": ": Projects, Git worktrees, agents, terminals, the"
+ },
+ {
+  "id": 15850,
+  "en": ": Resolved an issue where model thought tokens were omitted from LiteRT responses by emitting the thought channel as"
+ },
+ {
+  "id": 15851,
+  "en": ": Reuses the active"
+ },
+ {
+  "id": 15852,
+  "en": ": Review and approve the\nplans that"
+ },
+ {
+  "id": 15853,
+  "en": ": Run tasks in a Google-managed remote\nenvironment."
+ },
+ {
+  "id": 15854,
+  "en": ": Send"
+ },
+ {
+  "id": 15855,
+  "en": ": Session startup, cancellation via"
+ },
+ {
+  "id": 15856,
+  "en": ": Single-file"
+ },
+ {
+  "id": 15857,
+  "en": ": The side-panel browser isn’t shown;"
+ },
+ {
+  "id": 15858,
+  "en": ": Up to 512K tokens."
+ },
+ {
+  "id": 15859,
+  "en": ": Updated the SDK default model ("
+ },
+ {
+  "id": 15860,
+  "en": ": View model quota, toggle AI credit overages, and (on Google AI Pro\nand Ultra) configure default"
+ },
+ {
+  "id": 15861,
+  "en": ": When both"
+ },
+ {
+  "id": 15862,
+  "en": ": Where"
+ },
+ {
+  "id": 15863,
+  "en": ": Wire path normalization now resolves"
+ },
+ {
+  "id": 15864,
+  "en": ": Work where every\nintermediate step needs maximum reasoning depth on a single model, such as\ndesigning complex distributed systems from scratch, untangling subtle\nconcurrency race conditions, or running multi-repository migrations."
+ },
+ {
+  "id": 15865,
+  "en": ": Work with side panel tabs and"
+ },
+ {
+  "id": 15866,
+  "en": ": ask quick questions\nwithout adding turns to your active conversation."
+ },
+ {
+  "id": 15867,
+  "en": ": captures your task overview and success\ncriteria, completed progress (file paths, commands run, and verification\noutcomes), key technical findings and decisions, errors encountered and how\nthey were fixed (including approaches that were tried and abandoned), active\ncontext, remaining next steps, and standing rules or constraints."
+ },
+ {
+  "id": 15868,
+  "en": ": compaction calls no tools and modifies no\nfiles on disk."
+ },
+ {
+  "id": 15869,
+  "en": ": if you run bare"
+ },
+ {
+  "id": 15870,
+  "en": ": preserves recent user requests and\nattached images, PDFs, and files, active background tasks, live"
+ },
+ {
+  "id": 15871,
+  "en": ": replaces earlier conversation turns\nwith a concise continuation checkpoint before stale logs or exploratory\nsearches crowd out your next task."
+ },
+ {
+  "id": 15872,
+  "en": ": resume, fork, and\norganize CLI sessions."
+ },
+ {
+  "id": 15873,
+  "en": ": retains key decisions, file paths, errors and\nfixes, attached media and files, active background tasks, live subagents, and\nsession"
+ },
+ {
+  "id": 15874,
+  "en": ": summarize earlier\nturns into a checkpoint to free up space in the context window."
+ },
+ {
+  "id": 15875,
+  "en": ": the fork now leaves those files with the original conversation and points the forked agent to them instead of copying every file, so forking takes seconds instead of up to an hour, and deleting the original conversation also deletes those files."
+ },
+ {
+  "id": 15876,
+  "en": ": view all CLI slash commands,\nkeyboard shortcuts, and flags."
+ },
+ {
+  "id": 15877,
+  "en": ": visualize how\nyour conversation consumes the model’s context window in the Antigravity CLI."
+ },
+ {
+  "id": 15878,
+  "en": ": when compaction finishes, the\ntranscript renders a"
+ },
+ {
+  "id": 15879,
+  "en": ": while compaction runs, the pending line displays"
+ },
+ {
+  "id": 15880,
+  "en": ": while the checkpoint summary is being generated, the status\nline beneath your message shows"
+ },
+ {
+  "id": 15881,
+  "en": ": your files on disk and your loaded"
+ },
+ {
+  "id": 15882,
+  "en": "; Auto mode now honors that setting."
+ },
+ {
+  "id": 15883,
+  "en": "; WebM in earlier CLI versions and other surfaces). Chrome must already be\nrunning on the same machine with remote debugging enabled; refer to"
+ },
+ {
+  "id": 15884,
+  "en": "; appended text now uses the file's own line endings."
+ },
+ {
+  "id": 15885,
+  "en": "; reconnect anytime."
+ },
+ {
+  "id": 15886,
+  "en": "; repeat agent calls update the open tab in place."
+ },
+ {
+  "id": 15887,
+  "en": "; taller views scroll internally."
+ },
+ {
+  "id": 15888,
+  "en": "; wildcard rules like"
+ },
+ {
+  "id": 15889,
+  "en": "> select plugin >"
+ },
+ {
+  "id": 15890,
+  "en": "A custom prod-cluster.acmetopo file viewer MCP App tab open beside a conversation in the Antigravity App, showing an interactive service topology graph, Read and Write badge, selected node details, and Save Changes button"
+ },
+ {
+  "id": 15891,
+  "en": "A few local desktop features differ in an SSH window:"
+ },
+ {
+  "id": 15892,
+  "en": "A single conversation where a top-tier planner model (such as"
+ },
+ {
+  "id": 15893,
+  "en": "AGY2-Square.png"
+ },
+ {
+  "id": 15894,
+  "en": "AI credits command (/credits) - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 15895,
+  "en": "API reference"
+ },
+ {
+  "id": 15896,
+  "en": "Account and updates"
+ },
+ {
+  "id": 15897,
+  "en": "Add interactive UIs (MCP Apps)"
+ },
+ {
+  "id": 15898,
+  "en": "Added Clerk, Docusign, and TestMu AI partner plugins to the Marketplace."
+ },
+ {
+  "id": 15899,
+  "en": "Added Gemini 4 Neon (Low, Medium, High, and XHigh) to"
+ },
+ {
+  "id": 15900,
+  "en": "Added a conversation navigator to the Remote Control browser view: a rail with a mark for each of your prompts previews the prompt when you hover over it and jumps to it when you click, and"
+ },
+ {
+  "id": 15901,
+  "en": "Added a scroll position indicator to the"
+ },
+ {
+  "id": 15902,
+  "en": "Added automatic port forwarding and authorization code fallback for sign-in across remote development environments."
+ },
+ {
+  "id": 15903,
+  "en": "Added clickable links to the message box and your sent messages in the Remote Control browser view: a web address you type or paste opens with"
+ },
+ {
+  "id": 15904,
+  "en": "Added dragging a subagent's tab from the side panel into the message box in the Remote Control browser view, which adds an"
+ },
+ {
+  "id": 15905,
+  "en": "Added keyboard shortcuts to search within conversations when the Agent panel is focused."
+ },
+ {
+  "id": 15906,
+  "en": "Added recurring background release checks and a notification prompt to restart when an update is ready."
+ },
+ {
+  "id": 15907,
+  "en": "Added split view to the Remote Control browser view, so you can keep several conversations open side by side: choose"
+ },
+ {
+  "id": 15908,
+  "en": "Added support for custom root certificate authorities and proxy configurations during sign-in."
+ },
+ {
+  "id": 15909,
+  "en": "Added the Orchestrator model to"
+ },
+ {
+  "id": 15910,
+  "en": "Added the time left to timers the agent sets, in the Remote Control browser view: each running timer in"
+ },
+ {
+  "id": 15911,
+  "en": "Added visually hidden semantic headings to conversation messages to improve turn-by-turn navigation for screen readers."
+ },
+ {
+  "id": 15912,
+  "en": "Adding interactive HTML views to MCP tools with MCP Apps"
+ },
+ {
+  "id": 15913,
+  "en": "Additional host actions"
+ },
+ {
+  "id": 15914,
+  "en": "Adjust how the Antigravity CLI reasons, asks for permission, and looks."
+ },
+ {
+  "id": 15915,
+  "en": "After finishing an exploration phase or completing a subtask in a long session, run"
+ },
+ {
+  "id": 15916,
+  "en": "Agent Capabilities Overview - IDE Extensions"
+ },
+ {
+  "id": 15917,
+  "en": "Agent Capabilities Overview - IDE Extensions IDE Extensions Features"
+ },
+ {
+  "id": 15918,
+  "en": "Agent teams"
+ },
+ {
+  "id": 15919,
+  "en": "Agent-Teams-Square.png"
+ },
+ {
+  "id": 15920,
+  "en": "Agentic workflows, multi-step task execution, and diff reviews in Eclipse on macOS, Linux, and Windows."
+ },
+ {
+  "id": 15921,
+  "en": "Agentic workflows, multi-step task execution, and diff reviews inside Eclipse on macOS, Linux, and Windows."
+ },
+ {
+  "id": 15922,
+  "en": "Agents command (/agents) - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 15923,
+  "en": "Agree on the approach before the agent changes any code."
+ },
+ {
+  "id": 15924,
+  "en": "Allowed values"
+ },
+ {
+  "id": 15925,
+  "en": "Allowlist and denylist Antigravity App Features"
+ },
+ {
+  "id": 15926,
+  "en": "Alongside a high"
+ },
+ {
+  "id": 15927,
+  "en": "Always hidden from the model regardless of"
+ },
+ {
+  "id": 15928,
+  "en": "An Acme Deployments MCP App open in the Antigravity App side panel beside the conversation, showing a release checklist, regional traffic rollout bars, action buttons, and an attached context chip above the composer"
+ },
+ {
+  "id": 15929,
+  "en": "An interactive Acme Cloud Deployments MCP App card rendered inline in an Antigravity App conversation, showing service status rows, Promote and Rollback buttons, and Attach to prompt"
+ },
+ {
+  "id": 15930,
+  "en": "Another host sharing the same networked"
+ },
+ {
+  "id": 15931,
+  "en": "Answers a side question in a read-only fork of the conversation, without interrupting the agent or adding to its history."
+ },
+ {
+  "id": 15932,
+  "en": "Answers in a read-only fork so neither the question nor its tool calls enter the main conversation."
+ },
+ {
+  "id": 15933,
+  "en": "Answers questions about using and configuring Antigravity from the official documentation."
+ },
+ {
+  "id": 15934,
+  "en": "Antigravity\nCLI"
+ },
+ {
+  "id": 15935,
+  "en": "Antigravity (AGY) Style"
+ },
+ {
+  "id": 15936,
+  "en": "Antigravity CLI 1.5.12 introduces split view in the Remote Control browser view, adds Gemini 4 Neon support when connecting with a"
+ },
+ {
+  "id": 15937,
+  "en": "Antigravity SDK v0.1.24 updates the default model to gemini-4-hydrogen and maps ThinkingLevel.EXTRA_HIGH to xhigh, expands LiteRTAgentConfig with on-device vision support, multi-turn KV prefix caching, and thought-channel streaming, and strengthens runtime reliability with deterministic subprocess and transport cleanup on cancellation, structured LocalOpenAIConnection error and usage reporting, and multi-turn state isolation."
+ },
+ {
+  "id": 15938,
+  "en": "Antigravity does not send"
+ },
+ {
+  "id": 15939,
+  "en": "Antigravity entrypoints"
+ },
+ {
+  "id": 15940,
+  "en": "Antigravity extensions"
+ },
+ {
+  "id": 15941,
+  "en": "Antigravity guide command (/antigravity-guide) Antigravity App Commands"
+ },
+ {
+  "id": 15942,
+  "en": "Antigravity host limits and notes"
+ },
+ {
+  "id": 15943,
+  "en": "Antigravity namespaces plugin servers as"
+ },
+ {
+  "id": 15944,
+  "en": "Antigravity overrides"
+ },
+ {
+  "id": 15945,
+  "en": "Antigravity provides multiple ways to work with agents remotely depending on\nwhere your code and tools live. Use the following table to compare"
+ },
+ {
+  "id": 15946,
+  "en": "Antigravity writes the checkpoint summary and stops without calling the agent\nagain, so your next message is the first to run on the compacted context."
+ },
+ {
+  "id": 15947,
+  "en": "Antigravity: Add to Antigravity Chat"
+ },
+ {
+  "id": 15948,
+  "en": "App and CLI"
+ },
+ {
+  "id": 15949,
+  "en": "App only"
+ },
+ {
+  "id": 15950,
+  "en": "App, CLI"
+ },
+ {
+  "id": 15951,
+  "en": "App, CLI, IDE extensions"
+ },
+ {
+  "id": 15952,
+  "en": "App, CLI, IDE extensions (all editors)"
+ },
+ {
+  "id": 15953,
+  "en": "App, CLI, or web browser"
+ },
+ {
+  "id": 15954,
+  "en": "Applies to"
+ },
+ {
+  "id": 15955,
+  "en": "Artificial Analysis Coding Agent Index"
+ },
+ {
+  "id": 15956,
+  "en": "As a conversation grows, every file read, command output, and intermediate turn\naccumulates in the model’s context window. Antigravity automatically compacts\nolder turns when a conversation approaches the model’s context limit, and"
+ },
+ {
+  "id": 15957,
+  "en": "Ask a quick tangential question without adding to history"
+ },
+ {
+  "id": 15958,
+  "en": "Ask a side question, search your code, talk to the agent or dictate, get a\nvisual explanation, or ask how to use Antigravity."
+ },
+ {
+  "id": 15959,
+  "en": "At startup,"
+ },
+ {
+  "id": 15960,
+  "en": "Auto-Open Edited Files: Fixed newly edited files not opening automatically when the auto-open files setting is enabled."
+ },
+ {
+  "id": 15961,
+  "en": "Auto-opens beside the active conversation when called by the agent; manual menu launches pass"
+ },
+ {
+  "id": 15962,
+  "en": "Automatic setup"
+ },
+ {
+  "id": 15963,
+  "en": "Automation command (/automation) Antigravity App Commands"
+ },
+ {
+  "id": 15964,
+  "en": "Available models and thinking levels match your plan (refer to the"
+ },
+ {
+  "id": 15965,
+  "en": "Background Inline Diffs: Fixed files with deletions opening as unsaved tabs when auto-opening edited files is disabled."
+ },
+ {
+  "id": 15966,
+  "en": "Boost deep reasoning (/boost) Antigravity App Commands"
+ },
+ {
+  "id": 15967,
+  "en": "Browser Overview - IDE Extensions"
+ },
+ {
+  "id": 15968,
+  "en": "Browser Overview - IDE Extensions IDE Extensions Features"
+ },
+ {
+  "id": 15969,
+  "en": "Browser command (/browser) Antigravity App Commands"
+ },
+ {
+  "id": 15970,
+  "en": "Browser recordings - IDE Extensions"
+ },
+ {
+  "id": 15971,
+  "en": "Browser recordings - IDE Extensions IDE Extensions Features"
+ },
+ {
+  "id": 15972,
+  "en": "Builds an interactive widget, such as a diagram, chart, or explainer, in the side panel or inline in the conversation."
+ },
+ {
+  "id": 15973,
+  "en": "Built for demanding daily workflows"
+ },
+ {
+  "id": 15974,
+  "en": "By default, the CLI respects the execution and permission modes in your settings. Since"
+ },
+ {
+  "id": 15975,
+  "en": "CLI and editors"
+ },
+ {
+  "id": 15976,
+  "en": "CLI best practices - Antigravity CLI Antigravity CLI Features"
+ },
+ {
+  "id": 15977,
+  "en": "CLI commands - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 15978,
+  "en": "CLI only"
+ },
+ {
+  "id": 15979,
+  "en": "CLI, IDE extensions (JetBrains, Android Studio, Zed, Xcode)"
+ },
+ {
+  "id": 15980,
+  "en": "Callable Tool Wrapping ("
+ },
+ {
+  "id": 15981,
+  "en": "Capabilities are tailored to each surface's execution target. Enterprise features under IDE Ext. apply to Antigravity IDE extensions (GA in VS Code, Visual Studio, JetBrains, Zed, Xcode, and Eclipse)."
+ },
+ {
+  "id": 15982,
+  "en": "Cause and fix"
+ },
+ {
+  "id": 15983,
+  "en": "Changed file and artifact tabs in the side panel of the Remote Control browser view to open with their sidebar closed, so the file or artifact gets the panel's full width; previously the file tree or artifact list opened on its own whenever the panel was wide enough, and you can still open it with"
+ },
+ {
+  "id": 15984,
+  "en": "Changed the terminal sandbox to block sandboxed commands from reading"
+ },
+ {
+  "id": 15985,
+  "en": "Changelog command (/changelog) - Antigravity CLI Antigravity CLI Commands"
+ },
+ {
+  "id": 15986,
+  "en": "Chat File Drag-and-Drop: Fixed dragging and dropping local files, folders, and remote workspace items into chat."
+ },
+ {
+  "id": 15987,
+  "en": "Check changes, compact or inspect context use, reopen past conversations, and\nmonitor running agents."
+ },
+ {
+  "id": 15988,
+  "en": "Check that both machines meet these requirements:"
+ },
+ {
+  "id": 15989,
+  "en": "Check your quota and credits, and see what’s new in the CLI."
+ },
+ {
+  "id": 15990,
+  "en": "Choose File…"
+ }
+]

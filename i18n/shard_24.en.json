@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "new_09_0000",
+  "en": "from your terminal (run"
+ },
+ {
+  "id": "new_09_0001",
+  "en": "frontmatter"
+ },
+ {
+  "id": "new_09_0002",
+  "en": "gate—forbidding mocks or simplified stubs. Within hours, the agent team delivered reviewable change lists passing"
+ },
+ {
+  "id": "new_09_0003",
+  "en": "generative_ui"
+ },
+ {
+  "id": "new_09_0004",
+  "en": "gives"
+ },
+ {
+  "id": "new_09_0005",
+  "en": "global PSC endpoint"
+ },
+ {
+  "id": "new_09_0006",
+  "en": "groups\nconversations by workspace. Press"
+ },
+ {
+  "id": "new_09_0007",
+  "en": "has no"
+ },
+ {
+  "id": "new_09_0008",
+  "en": "has none and warning when the logo path is blank, uses backslashes, is absolute or points outside the plugin, sits in a folder the marketplace bundle leaves out such as"
+ },
+ {
+  "id": "new_09_0009",
+  "en": "have no effect."
+ },
+ {
+  "id": "new_09_0010",
+  "en": "header instead of repeating a snippet of the thinking; expand it to see the full thinking."
+ },
+ {
+  "id": "new_09_0011",
+  "en": "header, the file path (for example,"
+ },
+ {
+  "id": "new_09_0012",
+  "en": "headers truncating prompts at 50 characters."
+ },
+ {
+  "id": "new_09_0013",
+  "en": "headless\nmode"
+ },
+ {
+  "id": "new_09_0014",
+  "en": "headless mode"
+ },
+ {
+  "id": "new_09_0015",
+  "en": "hides"
+ },
+ {
+  "id": "new_09_0016",
+  "en": "hides it along with"
+ },
+ {
+  "id": "new_09_0017",
+  "en": "hint now reads"
+ },
+ {
+  "id": "new_09_0018",
+  "en": "hook that fails to run, for example because its command is missing, exits with an error, times out, or prints invalid JSON, marking the tool call it follows as failed even though the tool succeeded; the failure is now logged and the tool keeps its result."
+ },
+ {
+  "id": "new_09_0019",
+  "en": "hooks only)."
+ },
+ {
+  "id": "new_09_0020",
+  "en": "hooks run automatically in the background while the plugin is enabled."
+ },
+ {
+  "id": "new_09_0021",
+  "en": "how to manage plugins by surface"
+ },
+ {
+  "id": "new_09_0022",
+  "en": "how to use installed plugins"
+ },
+ {
+  "id": "new_09_0023",
+  "en": "https://discuss.ai.google.dev/c/antigravity/64"
+ },
+ {
+  "id": "new_09_0024",
+  "en": "https://www.anthropic.com/legal/commercial-terms"
+ },
+ {
+  "id": "new_09_0025",
+  "en": "human researchers stayed in control of the architecture and acceptance criteria throughout"
+ },
+ {
+  "id": "new_09_0026",
+  "en": "identifier ("
+ },
+ {
+  "id": "new_09_0027",
+  "en": "identifier of the plugin ("
+ },
+ {
+  "id": "new_09_0028",
+  "en": "if it doesn’t have an upstream yet. If you can’t push, the\nmenu shows why, such as"
+ },
+ {
+  "id": "new_09_0029",
+  "en": "if the MCP server isn’t available."
+ },
+ {
+  "id": "new_09_0030",
+  "en": "if the sandbox isn’t available),"
+ },
+ {
+  "id": "new_09_0031",
+  "en": "if there aren’t any):"
+ },
+ {
+  "id": "new_09_0032",
+  "en": "if unknown),"
+ },
+ {
+  "id": "new_09_0033",
+  "en": "if you believe this to be in error."
+ },
+ {
+  "id": "new_09_0034",
+  "en": "if you left the message empty."
+ },
+ {
+  "id": "new_09_0035",
+  "en": "if your proxy needs them.\nIf either pair is incomplete, the CLI ignores"
+ },
+ {
+  "id": "new_09_0036",
+  "en": "implementation plan"
+ },
+ {
+  "id": "new_09_0037",
+  "en": "in\nthe popup that appears."
+ },
+ {
+  "id": "new_09_0038",
+  "en": "in Eclipse, or select Antigravity in JetBrains AI, Zed External Agents, or Xcode Intelligence)."
+ },
+ {
+  "id": "new_09_0039",
+  "en": "in Google Antigravity today."
+ },
+ {
+  "id": "new_09_0040",
+  "en": "in Visual Studio, select"
+ },
+ {
+  "id": "new_09_0041",
+  "en": "in a\nproject folder or any parent folder up to the repository root."
+ },
+ {
+  "id": "new_09_0042",
+  "en": "in a single deterministic pass."
+ },
+ {
+  "id": "new_09_0043",
+  "en": "in chat (for example,"
+ },
+ {
+  "id": "new_09_0044",
+  "en": "in chat, or click the\nstarter prompt chip on the plugin’s detail page under"
+ },
+ {
+  "id": "new_09_0045",
+  "en": "in chat."
+ },
+ {
+  "id": "new_09_0046",
+  "en": "in checkouts with large untracked files: binary files and untracked files over 1 MB are listed with a note such as"
+ },
+ {
+  "id": "new_09_0047",
+  "en": "in each parent folder up to the\nrepository root. The Antigravity CLI also loads skills from"
+ },
+ {
+  "id": "new_09_0048",
+  "en": "in each parent folder up to the repository root."
+ },
+ {
+  "id": "new_09_0049",
+  "en": "in every plugin MCP server environment."
+ },
+ {
+  "id": "new_09_0050",
+  "en": "in folders that aren't repositories and times out less often."
+ },
+ {
+  "id": "new_09_0051",
+  "en": "in local worker RAM before touching the network—the team scaled shared-memory graph algorithms to planet-scale datasets:"
+ },
+ {
+  "id": "new_09_0052",
+  "en": "in session"
+ },
+ {
+  "id": "new_09_0053",
+  "en": "in terminals and multiplexers that split link sequences on semicolons."
+ },
+ {
+  "id": "new_09_0054",
+  "en": "in that server’s entry:"
+ },
+ {
+  "id": "new_09_0055",
+  "en": "in the\npopup, or press"
+ },
+ {
+  "id": "new_09_0056",
+  "en": "in the\nprompt input box)."
+ },
+ {
+  "id": "new_09_0057",
+  "en": "in the\ntop menu bar."
+ },
+ {
+  "id": "new_09_0058",
+  "en": "in the App’s message box or the CLI’s prompt box to run commands such as"
+ },
+ {
+  "id": "new_09_0059",
+  "en": "in the CLI or the"
+ },
+ {
+  "id": "new_09_0060",
+  "en": "in the CLI, or"
+ },
+ {
+  "id": "new_09_0061",
+  "en": "in the CLI, or via"
+ },
+ {
+  "id": "new_09_0062",
+  "en": "in the Developer Knowledge documentation."
+ },
+ {
+  "id": "new_09_0063",
+  "en": "in the Google Cloud Console, select the target region, and turn on the"
+ },
+ {
+  "id": "new_09_0064",
+  "en": "in the MCP guide."
+ },
+ {
+  "id": "new_09_0065",
+  "en": "in the Review pane doesn’t force push."
+ },
+ {
+  "id": "new_09_0066",
+  "en": "in the artifact viewer now also step through matches one at a time, including several on the same line, instead of jumping from line to line."
+ },
+ {
+  "id": "new_09_0067",
+  "en": "in the bottom-right status bar and"
+ },
+ {
+  "id": "new_09_0068",
+  "en": "in the empty search box to switch to"
+ },
+ {
+  "id": "new_09_0069",
+  "en": "in the file view header."
+ },
+ {
+  "id": "new_09_0070",
+  "en": "in the folder where you start"
+ },
+ {
+  "id": "new_09_0071",
+  "en": "in the form"
+ },
+ {
+  "id": "new_09_0072",
+  "en": "in the left\nsidebar."
+ },
+ {
+  "id": "new_09_0073",
+  "en": "in the left sidebar."
+ },
+ {
+  "id": "new_09_0074",
+  "en": "in the left sidebar:"
+ },
+ {
+  "id": "new_09_0075",
+  "en": "in the message\nbox and choose"
+ },
+ {
+  "id": "new_09_0076",
+  "en": "in the message box to\nexplicitly invoke a skill."
+ },
+ {
+  "id": "new_09_0077",
+  "en": "in the message box to mention files, folders, rules, and past conversations, or select text in a response, file, diff, or artifact and click"
+ },
+ {
+  "id": "new_09_0078",
+  "en": "in the message box, followed by part of a file or folder name. A bare"
+ },
+ {
+  "id": "new_09_0079",
+  "en": "in the message box, followed by what you want to see. You\ncan also type"
+ },
+ {
+  "id": "new_09_0080",
+  "en": "in the picker\nto switch views for that session only."
+ },
+ {
+  "id": "new_09_0081",
+  "en": "in the popup, or press"
+ },
+ {
+  "id": "new_09_0082",
+  "en": "in the prompt and other text boxes moving over or deleting only part of an emoji such as 👩‍💻 or 👍🏽, a flag, or a letter with a combining accent, and fixed text boxes cutting off a wide character, such as a CJK character or emoji, at the end of a wrapped line instead of moving it to the next line."
+ },
+ {
+  "id": "new_09_0083",
+  "en": "in the prompt box to add a file or directory to your prompt, or start your prompt with"
+ },
+ {
+  "id": "new_09_0084",
+  "en": "in the prompt box to mention files and directories, or start your prompt with"
+ },
+ {
+  "id": "new_09_0085",
+  "en": "in the prompt box to open path suggestions, and keep typing to filter\nthem. Matching is fuzzy, so"
+ },
+ {
+  "id": "new_09_0086",
+  "en": "in the prompt box to open path suggestions, and then select a file or directory to add it to your prompt. The agent receives the full path, so it knows exactly which file or directory you mean. For details, see"
+ },
+ {
+  "id": "new_09_0087",
+  "en": "in the same prompt:"
+ },
+ {
+  "id": "new_09_0088",
+  "en": "in the side panel, and then choose"
+ },
+ {
+  "id": "new_09_0089",
+  "en": "in the side panel, choose"
+ },
+ {
+  "id": "new_09_0090",
+  "en": "in the status line. Multi-line output and ANSI color codes are supported, and a leading"
+ },
+ {
+  "id": "new_09_0091",
+  "en": "in the toolbar, or click"
+ },
+ {
+  "id": "new_09_0092",
+  "en": "in the top menu bar (or press"
+ },
+ {
+  "id": "new_09_0093",
+  "en": "in the top menu bar, then select"
+ },
+ {
+  "id": "new_09_0094",
+  "en": "in the workspace folder or"
+ },
+ {
+  "id": "new_09_0095",
+  "en": "in your\nproject folder or any parent folder up to the repository root."
+ },
+ {
+  "id": "new_09_0096",
+  "en": "in your VPC for each multi-regional API you use in your selected region\n("
+ },
+ {
+  "id": "new_09_0097",
+  "en": "in your project’s"
+ },
+ {
+  "id": "new_09_0098",
+  "en": "indefinitely."
+ },
+ {
+  "id": "new_09_0099",
+  "en": "indicator or below the input box), when a slash command's completion hint didn't fit on the last line of the prompt (the hint is now shortened or left out), when the prompt was taller than the terminal, after pressing"
+ },
+ {
+  "id": "new_09_0100",
+  "en": "indicator, caching finished turns so reopening"
+ },
+ {
+  "id": "new_09_0101",
+  "en": "inside"
+ },
+ {
+  "id": "new_09_0102",
+  "en": "inside a server entry ("
+ },
+ {
+  "id": "new_09_0103",
+  "en": "inside the\nobject. For script examples and the JSON that scripts receive, refer to"
+ },
+ {
+  "id": "new_09_0104",
+  "en": "instead (see"
+ },
+ {
+  "id": "new_09_0105",
+  "en": "instead of a highlighted bar, and made"
+ },
+ {
+  "id": "new_09_0106",
+  "en": "instead of being read into memory, untracked files containing lines that start with"
+ },
+ {
+  "id": "new_09_0107",
+  "en": "instead of retrying automatically and reporting a network error if retries fail."
+ },
+ {
+  "id": "new_09_0108",
+  "en": "instead of the"
+ },
+ {
+  "id": "new_09_0109",
+  "en": "instead of the user's project directory, expanding"
+ },
+ {
+  "id": "new_09_0110",
+  "en": "instead, or combine the two."
+ },
+ {
+  "id": "new_09_0111",
+  "en": "instead. Matches command prefixes word-by-word literally by default (or with"
+ },
+ {
+  "id": "new_09_0112",
+  "en": "instruction prefix to your prompts. The agent investigates relevant files using read-only search and file-viewing tools and presents a structured execution outline for your approval before writing code."
+ },
+ {
+  "id": "new_09_0113",
+  "en": "instructions on demand\nwhen your prompt matches."
+ },
+ {
+  "id": "new_09_0114",
+  "en": "interactive Code Search panel"
+ },
+ {
+  "id": "new_09_0115",
+  "en": "interview you"
+ },
+ {
+  "id": "new_09_0116",
+  "en": "into a single\nversioned plugin directory. Once validated locally with"
+ },
+ {
+  "id": "new_09_0117",
+  "en": "into a single\nversioned unit. You can install curated plugins from the"
+ },
+ {
+  "id": "new_09_0118",
+  "en": "is a button at the bottom of the card."
+ },
+ {
+  "id": "new_09_0119",
+  "en": "is a comma-separated string ("
+ },
+ {
+  "id": "new_09_0120",
+  "en": "is a named hook\ngroup mapping to lifecycle event arrays ("
+ },
+ {
+  "id": "new_09_0121",
+  "en": "is always included). Omit file-edit and shell tools to create a read-only reviewer."
+ },
+ {
+  "id": "new_09_0122",
+  "en": "is an OS containment permission setting, not an execution mode ("
+ },
+ {
+  "id": "new_09_0123",
+  "en": "is available in"
+ },
+ {
+  "id": "new_09_0124",
+  "en": "is configured by detecting when the port is already bound on"
+ },
+ {
+  "id": "new_09_0125",
+  "en": "is declared inside"
+ },
+ {
+  "id": "new_09_0126",
+  "en": "is explicitly selected."
+ },
+ {
+  "id": "new_09_0127",
+  "en": "is loading no longer makes the whole file list fail."
+ },
+ {
+  "id": "new_09_0128",
+  "en": "is lowercase"
+ },
+ {
+  "id": "new_09_0129",
+  "en": "is missing in virtual machines) and incompatible backend CLI flags, skipping futile auto-recovery retries on non-retriable errors, and displaying actionable remediation steps ("
+ },
+ {
+  "id": "new_09_0130",
+  "en": "is missing, when"
+ },
+ {
+  "id": "new_09_0131",
+  "en": "is most useful when a task has open decisions that the code can’t\nsettle on its own:"
+ },
+ {
+  "id": "new_09_0132",
+  "en": "is namespaced with the plugin name as"
+ },
+ {
+  "id": "new_09_0133",
+  "en": "is neither a name string nor a"
+ },
+ {
+  "id": "new_09_0134",
+  "en": "is off by default. Turn it on with"
+ },
+ {
+  "id": "new_09_0135",
+  "en": "is on, and your proxy then has to enforce any"
+ },
+ {
+  "id": "new_09_0136",
+  "en": "is set\nto"
+ },
+ {
+  "id": "new_09_0137",
+  "en": "is set in the environment without"
+ },
+ {
+  "id": "new_09_0138",
+  "en": "is set, and ignores it when\nyou sign in with a Google Account. Each entry under"
+ },
+ {
+  "id": "new_09_0139",
+  "en": "is skipped because an earlier skill has the same name; for subagents, it errors on an"
+ },
+ {
+  "id": "new_09_0140",
+  "en": "is the only\nsupported type."
+ },
+ {
+  "id": "new_09_0141",
+  "en": "is the only supported type."
+ },
+ {
+  "id": "new_09_0142",
+  "en": "is the project ID, and"
+ },
+ {
+  "id": "new_09_0143",
+  "en": "is written as an object instead of leaving it blank."
+ },
+ {
+  "id": "new_09_0144",
+  "en": "isn't lowercase kebab-case, such as"
+ },
+ {
+  "id": "new_09_0145",
+  "en": "isn’t available, the CLI starts in"
+ },
+ {
+  "id": "new_09_0146",
+  "en": "jumps to the first match, and"
+ },
+ {
+  "id": "new_09_0147",
+  "en": "keep their frontmatter, so their"
+ },
+ {
+  "id": "new_09_0148",
+  "en": "keeps every entry,\nand"
+ },
+ {
+  "id": "new_09_0149",
+  "en": "keeps every entry, and"
+ },
+ {
+  "id": "new_09_0150",
+  "en": "keeps those views\ninline too. If your terminal doesn’t support the alternate screen, the CLI\nalways renders inline."
+ },
+ {
+  "id": "new_09_0151",
+  "en": "key at the top of the file:"
+ },
+ {
+  "id": "new_09_0152",
+  "en": "key in parentheses. For one table of every key with its type and\ndefault, refer to the"
+ },
+ {
+  "id": "new_09_0153",
+  "en": "key there but never loads it.\nRefer to"
+ },
+ {
+  "id": "new_09_0154",
+  "en": "key, which loads as a single hook named"
+ },
+ {
+  "id": "new_09_0155",
+  "en": "key-hint footers now wrap onto a second row on narrow terminals instead of being cut off."
+ },
+ {
+  "id": "new_09_0156",
+  "en": "key: the CLI saves that choice with your account."
+ },
+ {
+  "id": "new_09_0157",
+  "en": "keys in your MCP server\nconfiguration:"
+ },
+ {
+  "id": "new_09_0158",
+  "en": "label still shows the summary alone."
+ },
+ {
+  "id": "new_09_0159",
+  "en": "landing on the wrong row, in the prompt and in the settings, permission amend, plugin setup, feedback, hooks, and artifact search boxes."
+ },
+ {
+  "id": "new_09_0160",
+  "en": "leaves the plugin in a disabled state ("
+ },
+ {
+  "id": "new_09_0161",
+  "en": "lets Antigravity search and read official, up-to-date Google developer documentation, including Android, Firebase, Google Cloud, Google Maps Platform, and the Antigravity docs on this site, so the agent can check the current API before it writes code rather than relying only on its training data. It exposes three tools:"
+ },
+ {
+  "id": "new_09_0162",
+  "en": "lets each tool call run for up to 10 minutes."
+ },
+ {
+  "id": "new_09_0163",
+  "en": "lifecycle hooks"
+ },
+ {
+  "id": "new_09_0164",
+  "en": "link, and a"
+ },
+ {
+  "id": "new_09_0165",
+  "en": "link, and plugin listings now show the author's name when"
+ },
+ {
+  "id": "new_09_0166",
+  "en": "list and the slash commands after you add, edit, or\nremove skills, start a new conversation or run the following command:"
+ },
+ {
+  "id": "new_09_0167",
+  "en": "list in both"
+ },
+ {
+  "id": "new_09_0168",
+  "en": "list, hover over the item’s"
+ },
+ {
+  "id": "new_09_0169",
+  "en": "lists custom agents,"
+ },
+ {
+  "id": "new_09_0170",
+  "en": "lists don’t hide them."
+ },
+ {
+  "id": "new_09_0171",
+  "en": "lists for the"
+ },
+ {
+  "id": "new_09_0172",
+  "en": "lists match items by name or by relative path:"
+ },
+ {
+  "id": "new_09_0173",
+  "en": "lists only the"
+ },
+ {
+  "id": "new_09_0174",
+  "en": "lists the"
+ },
+ {
+  "id": "new_09_0175",
+  "en": "lists the commands whose names contain that word:"
+ },
+ {
+  "id": "new_09_0176",
+  "en": "lists to say what it counts, such as"
+ },
+ {
+  "id": "new_09_0177",
+  "en": "lists, and"
+ },
+ {
+  "id": "new_09_0178",
+  "en": "liveness heartbeat probing ("
+ },
+ {
+  "id": "new_09_0179",
+  "en": "loads the nested rule. Rules that you\nlist in"
+ },
+ {
+  "id": "new_09_0180",
+  "en": "location, Antigravity connects to\nmulti-regional endpoints ("
+ },
+ {
+  "id": "new_09_0181",
+  "en": "locations, complete the following steps:"
+ },
+ {
+  "id": "new_09_0182",
+  "en": "makes"
+ },
+ {
+  "id": "new_09_0183",
+  "en": "manifest"
+ },
+ {
+  "id": "new_09_0184",
+  "en": "manifest (or"
+ },
+ {
+  "id": "new_09_0185",
+  "en": "manifest and MCP server configurations and test it locally from your terminal:"
+ },
+ {
+  "id": "new_09_0186",
+  "en": "manifest at"
+ },
+ {
+  "id": "new_09_0187",
+  "en": "manifest reference and full JSON schema"
+ },
+ {
+  "id": "new_09_0188",
+  "en": "manifest schema, component authoring guides,"
+ },
+ {
+  "id": "new_09_0189",
+  "en": "manifest, described by the"
+ },
+ {
+  "id": "new_09_0190",
+  "en": "manifest. Rather than configuring tools and instructions piece by piece across individual repositories, a plugin packages up to five extensibility primitives that install, update, and toggle on or off together as a single unit."
+ },
+ {
+  "id": "new_09_0191",
+  "en": "manifests,\nbundle skills, MCP servers, custom agents, rules, and hooks, and validate your\nplugin locally with"
+ },
+ {
+  "id": "new_09_0192",
+  "en": "map where each key is a unique server identifier:"
+ },
+ {
+  "id": "new_09_0193",
+  "en": "matches its parent directory name ("
+ },
+ {
+  "id": "new_09_0194",
+  "en": "matches the current task."
+ },
+ {
+  "id": "new_09_0195",
+  "en": "media loaders and normalized MIME type strings via case-insensitive, whitespace-trimmed validation."
+ },
+ {
+  "id": "new_09_0196",
+  "en": "menu (or on the plugin detail page) to remove a plugin."
+ },
+ {
+  "id": "new_09_0197",
+  "en": "menu at the top."
+ },
+ {
+  "id": "new_09_0198",
+  "en": "menu beside any installed plugin (or open the plugin card) to enable, disable, or configure it."
+ },
+ {
+  "id": "new_09_0199",
+  "en": "menu beside any plugin (or open the\nplugin card) to enable, disable, or uninstall it."
+ },
+ {
+  "id": "new_09_0200",
+  "en": "menu command to open the Antigravity for Visual Studio release notes."
+ },
+ {
+  "id": "new_09_0201",
+  "en": "menu, and you can’t message a subagent\nthat was killed. For more about subagent states, see"
+ },
+ {
+  "id": "new_09_0202",
+  "en": "menu, or type"
+ },
+ {
+  "id": "new_09_0203",
+  "en": "menu, reading terminal selections directly without overwriting the system clipboard."
+ },
+ {
+  "id": "new_09_0204",
+  "en": "merging case-insensitively across configuration tiers, dropping reserved transport headers, and preserving the server"
+ },
+ {
+  "id": "new_09_0205",
+  "en": "microseconds"
+ },
+ {
+  "id": "new_09_0206",
+  "en": "migration notice."
+ },
+ {
+  "id": "new_09_0207",
+  "en": "milestone gated pipeline"
+ },
+ {
+  "id": "new_09_0208",
+  "en": "mode"
+ },
+ {
+  "id": "new_09_0209",
+  "en": "mode and automatically approve pending workspace file\nmodifications, including queued subagent file writes."
+ },
+ {
+  "id": "new_09_0210",
+  "en": "mode enables the terminal sandbox automatically)"
+ },
+ {
+  "id": "new_09_0211",
+  "en": "mode extends"
+ },
+ {
+  "id": "new_09_0212",
+  "en": "mode is active, the bottom-right status bar shows"
+ },
+ {
+  "id": "new_09_0213",
+  "en": "mode is active:"
+ },
+ {
+  "id": "new_09_0214",
+  "en": "mode is available in"
+ },
+ {
+  "id": "new_09_0215",
+  "en": "mode is in Preview and available in Antigravity CLI"
+ },
+ {
+  "id": "new_09_0216",
+  "en": "mode isn’t available for your account or platform, the CLI starts in"
+ },
+ {
+  "id": "new_09_0217",
+  "en": "mode isn’t available,"
+ },
+ {
+  "id": "new_09_0218",
+  "en": "mode isn’t available, cycling skips directly from"
+ },
+ {
+  "id": "new_09_0219",
+  "en": "mode isn’t offered."
+ },
+ {
+  "id": "new_09_0220",
+  "en": "mode requires the"
+ },
+ {
+  "id": "new_09_0221",
+  "en": "mode turns it on automatically."
+ },
+ {
+  "id": "new_09_0222",
+  "en": "mode),"
+ },
+ {
+  "id": "new_09_0223",
+  "en": "mode)."
+ },
+ {
+  "id": "new_09_0224",
+  "en": "mode): Setting"
+ },
+ {
+  "id": "new_09_0225",
+  "en": "mode,"
+ },
+ {
+  "id": "new_09_0226",
+  "en": "mode, and"
+ },
+ {
+  "id": "new_09_0227",
+  "en": "mode.\nStarting in"
+ },
+ {
+  "id": "new_09_0228",
+  "en": "mode. Outside"
+ },
+ {
+  "id": "new_09_0229",
+  "en": "mode; also activated by"
+ },
+ {
+  "id": "new_09_0230",
+  "en": "module import."
+ },
+ {
+  "id": "new_09_0231",
+  "en": "monday.com"
+ },
+ {
+  "id": "new_09_0232",
+  "en": "monday.com (Productivity &amp; Project Management)"
+ },
+ {
+  "id": "new_09_0233",
+  "en": "monday.com logo"
+ },
+ {
+  "id": "new_09_0234",
+  "en": "multi-region location, the client connects to the global endpoints\n("
+ },
+ {
+  "id": "new_09_0235",
+  "en": "must be a"
+ },
+ {
+  "id": "new_09_0236",
+  "en": "must match the parent directory name"
+ },
+ {
+  "id": "new_09_0237",
+  "en": "must specify"
+ },
+ {
+  "id": "new_09_0238",
+  "en": "must use"
+ },
+ {
+  "id": "new_09_0239",
+  "en": "name, followed by its status, such as"
+ },
+ {
+  "id": "new_09_0240",
+  "en": "names the flag after that setting’s\nvalue. For example, with"
+ },
+ {
+  "id": "new_09_0241",
+  "en": "native terminal\n(inline)"
+ },
+ {
+  "id": "new_09_0242",
+  "en": "native terminal (inline)"
+ },
+ {
+  "id": "new_09_0243",
+  "en": "needs a"
+ },
+ {
+  "id": "new_09_0244",
+  "en": "newline insertion on macOS and Linux, and two-step"
+ },
+ {
+  "id": "new_09_0245",
+  "en": "no flickering (altscreen)"
+ },
+ {
+  "id": "new_09_0246",
+  "en": "no longer also allows sensitive Google apps such as"
+ },
+ {
+  "id": "new_09_0247",
+  "en": "notifications reporting"
+ },
+ {
+  "id": "new_09_0248",
+  "en": "now shows the Google Cloud Platform Terms of Service without the consumer telemetry opt-in checkbox."
+ },
+ {
+  "id": "new_09_0249",
+  "en": "now work, commands on an empty last line acting on the line above, and a half-typed operator such as"
+ },
+ {
+  "id": "new_09_0250",
+  "en": "object or when a URL isn't a valid"
+ },
+ {
+  "id": "new_09_0251",
+  "en": "object structure in"
+ },
+ {
+  "id": "new_09_0252",
+  "en": "of each\nenabled plugin skill and reads the full"
+ },
+ {
+  "id": "new_09_0253",
+  "en": "of the active agent (omitted for the default agent)."
+ },
+ {
+  "id": "new_09_0254",
+  "en": "of the conversation."
+ },
+ {
+  "id": "new_09_0255",
+  "en": "on\nWindows). It receives the session state as JSON on"
+ },
+ {
+  "id": "new_09_0256",
+  "en": "on\nmacOS and Linux or to"
+ },
+ {
+  "id": "new_09_0257",
+  "en": "on 20.97-million-edge batches (111.5 MiB constant HLO temporary memory vs. 20.2 GiB in native JAX)—turning workloads that previously hit single-chip HBM limits into fast, constant-O(N)-memory operations."
+ },
+ {
+  "id": "new_09_0258",
+  "en": "on Gemini Enterprise."
+ },
+ {
+  "id": "new_09_0259",
+  "en": "on TPU v6e with exact numerical parity."
+ },
+ {
+  "id": "new_09_0260",
+  "en": "on Wayland, when one is missing."
+ },
+ {
+  "id": "new_09_0261",
+  "en": "on Windows and Linux or"
+ },
+ {
+  "id": "new_09_0262",
+  "en": "on Windows and Linux) to add the text to your message. The agent receives the page URL and the selected text with your next message."
+ },
+ {
+  "id": "new_09_0263",
+  "en": "on Windows and Linux), the same as on a web page."
+ },
+ {
+  "id": "new_09_0264",
+  "en": "on Windows and Linux)."
+ },
+ {
+  "id": "new_09_0265",
+  "en": "on Windows and Linux."
+ },
+ {
+  "id": "new_09_0266",
+  "en": "on Windows and Linux. A line-range reference, such\nas"
+ },
+ {
+  "id": "new_09_0267",
+  "en": "on Windows and Linux. To list the\nchanged files, click"
+ },
+ {
+  "id": "new_09_0268",
+  "en": "on Windows and Linux. What the chip shows depends\non where you selected the text:"
+ },
+ {
+  "id": "new_09_0269",
+  "en": "on Windows),"
+ },
+ {
+  "id": "new_09_0270",
+  "en": "on Windows), or with your operating system account name if\nthat variable isn’t set. It resolves the path from the repository root and reads\nthe"
+ },
+ {
+  "id": "new_09_0271",
+  "en": "on Windows), pipes the session state as JSON to its"
+ },
+ {
+  "id": "new_09_0272",
+  "en": "on Windows): Antigravity CLI automatically evaluates commands that need to run outside the sandbox so safe, reversible commands run without prompting while irreversible commands still prompt for confirmation."
+ },
+ {
+  "id": "new_09_0273",
+  "en": "on Windows. It isn’t currently available for business or enterprise accounts, including"
+ },
+ {
+  "id": "new_09_0274",
+  "en": "on Windows. You can also\nchoose"
+ },
+ {
+  "id": "new_09_0275",
+  "en": "on Windows; requires the terminal sandbox."
+ },
+ {
+  "id": "new_09_0276",
+  "en": "on Windows; requires the terminal sandbox; auto-approves edits, runs commands in the terminal sandbox by default, and automatically checks any command that needs to run outside the sandbox so safe, reversible commands run without prompting while irreversible actions still prompt; not available for business or enterprise accounts), or"
+ },
+ {
+  "id": "new_09_0277",
+  "en": "on Windows; requires the terminal sandbox; not available for business or enterprise accounts), or"
+ },
+ {
+  "id": "new_09_0278",
+  "en": "on a commit to list the files that it changed."
+ },
+ {
+  "id": "new_09_0279",
+  "en": "on a file to review its diff:"
+ },
+ {
+  "id": "new_09_0280",
+  "en": "on a plugin card to install it, or\nclick the card to inspect its starter prompts,"
+ },
+ {
+  "id": "new_09_0281",
+  "en": "on an installed plugin to toggle\nit between enabled and disabled. If the plugin declares required MCP\ncredentials ("
+ },
+ {
+  "id": "new_09_0282",
+  "en": "on macOS and Linux and"
+ },
+ {
+  "id": "new_09_0283",
+  "en": "on macOS and Linux) so your tools keep working. Sensitive files such as"
+ },
+ {
+  "id": "new_09_0284",
+  "en": "on macOS and Linux,"
+ },
+ {
+  "id": "new_09_0285",
+  "en": "on macOS to accept, and"
+ },
+ {
+  "id": "new_09_0286",
+  "en": "on macOS) and"
+ },
+ {
+  "id": "new_09_0287",
+  "en": "on macOS), focus the prompt input, send selections to chat, return focus to the active editor ("
+ },
+ {
+  "id": "new_09_0288",
+  "en": "on macOS, kernel namespaces on Linux, process security environments on Windows) by default."
+ },
+ {
+  "id": "new_09_0289",
+  "en": "on macOS, or"
+ },
+ {
+  "id": "new_09_0290",
+  "en": "on prompt execution."
+ },
+ {
+  "id": "new_09_0291",
+  "en": "on that turn’s"
+ },
+ {
+  "id": "new_09_0292",
+  "en": "on the card that\nsummarizes the changes, such as"
+ },
+ {
+  "id": "new_09_0293",
+  "en": "on the oldest conversation shows this prompt:"
+ },
+ {
+  "id": "new_09_0294",
+  "en": "on the plugin\nin the CLI’s"
+ },
+ {
+  "id": "new_09_0295",
+  "en": "on your local machine to stream your microphone to it."
+ },
+ {
+  "id": "new_09_0296",
+  "en": "one question at a time, with a recommended answer for each, before it starts work."
+ },
+ {
+  "id": "new_09_0297",
+  "en": "one transport property"
+ },
+ {
+  "id": "new_09_0298",
+  "en": "one-year distributed systems roadmap into a 5-hour gated engineering sprint"
+ },
+ {
+  "id": "new_09_0299",
+  "en": "only recomputes the latest one."
+ },
+ {
+  "id": "new_09_0300",
+  "en": "only where available)."
+ },
+ {
+  "id": "new_09_0301",
+  "en": "only): Never uses the alternate screen, even for\nfull-screen views."
+ },
+ {
+  "id": "new_09_0302",
+  "en": "only. Blank lines above the\nstatus line."
+ },
+ {
+  "id": "new_09_0303",
+  "en": "only. When"
+ },
+ {
+  "id": "new_09_0304",
+  "en": "onto a line with CJK characters or emoji, and after entering Vim visual mode, which also rewrapped the text."
+ },
+ {
+  "id": "new_09_0305",
+  "en": "open in the alternate\nscreen. Setting"
+ },
+ {
+  "id": "new_09_0306",
+  "en": "opening a URL cut off at the first"
+ },
+ {
+  "id": "new_09_0307",
+  "en": "opens a setup dialog prompting for each variable (with a direct link to generate or look up your token)."
+ },
+ {
+  "id": "new_09_0308",
+  "en": "opens an interactive\nprompt to fill in those values before enabling the plugin."
+ },
+ {
+  "id": "new_09_0309",
+  "en": "opens in large repositories and long conversations:"
+ },
+ {
+  "id": "new_09_0310",
+  "en": "opens the"
+ },
+ {
+  "id": "new_09_0311",
+  "en": "opens the file in your editor. Refer to"
+ },
+ {
+  "id": "new_09_0312",
+  "en": "opt-outs in"
+ },
+ {
+  "id": "new_09_0313",
+  "en": "option. Add them to"
+ },
+ {
+  "id": "new_09_0314",
+  "en": "options are hidden while you search. Filters apply to\nboth the list and search results."
+ },
+ {
+  "id": "new_09_0315",
+  "en": "or API key headers)."
+ },
+ {
+  "id": "new_09_0316",
+  "en": "or Gemini Enterprise license setup, and quota exhaustion."
+ },
+ {
+  "id": "new_09_0317",
+  "en": "or Private Google Access configuration so initial license discovery and\nmodel catalog requests succeed."
+ },
+ {
+  "id": "new_09_0318",
+  "en": "or a Google Workspace subscription on the Google Cloud Pre-GA Offering Terms, or with an API Key in Gemini for business, then you are subject to the terms of use accepted or signed by your administrator applicable to such service (including its applicable terms for downloadable software)."
+ },
+ {
+  "id": "new_09_0319",
+  "en": "or a setting from a newer version, and keeps them when it saves the\nfile."
+ },
+ {
+  "id": "new_09_0320",
+  "en": "or any parent folder\nup to the repository root."
+ },
+ {
+  "id": "new_09_0321",
+  "en": "or attached from an Incognito window."
+ },
+ {
+  "id": "new_09_0322",
+  "en": "or browse curated plugins in the"
+ },
+ {
+  "id": "new_09_0323",
+  "en": "or cycled with"
+ },
+ {
+  "id": "new_09_0324",
+  "en": "or start a new\nconversation to update the slash commands."
+ },
+ {
+  "id": "new_09_0325",
+  "en": "or the variables it still needs, and saving restarts an enabled plugin's servers so the new values take effect."
+ },
+ {
+  "id": "new_09_0326",
+  "en": "other…"
+ },
+ {
+  "id": "new_09_0327",
+  "en": "output from corrupting workflow JSON-RPC streams, rejected"
+ },
+ {
+  "id": "new_09_0328",
+  "en": "output to name each installed skill, agent, rule, command, MCP server, and hook, to stop listing component types the plugin doesn't contain as skipped, and to print the folder the plugin was installed to, adding"
+ },
+ {
+  "id": "new_09_0329",
+  "en": "over 100× lower cluster DRAM"
+ },
+ {
+  "id": "new_09_0330",
+  "en": "overrides"
+ },
+ {
+  "id": "new_09_0331",
+  "en": "package domain-specific instructions, scripts, and\nreference files at"
+ },
+ {
+  "id": "new_09_0332",
+  "en": "page for configuring startup timeouts, automatic file opening, and account telemetry preferences, along with"
+ },
+ {
+  "id": "new_09_0333",
+  "en": "page when you open them."
+ },
+ {
+  "id": "new_09_0334",
+  "en": "pane for the changes in\nyour project. Open it from any conversation by clicking"
+ },
+ {
+  "id": "new_09_0335",
+  "en": "pane shows the changes in your project’s\nGit repository, including the agent’s edits."
+ },
+ {
+  "id": "new_09_0336",
+  "en": "panel at the top right of the conversation. To save a copy of the\nHTML file, click"
+ },
+ {
+  "id": "new_09_0337",
+  "en": "panel for a new file,"
+ },
+ {
+  "id": "new_09_0338",
+  "en": "panel in the Antigravity App and browse the"
+ },
+ {
+  "id": "new_09_0339",
+  "en": "panel in the Antigravity App.\nPlugins that declare only"
+ },
+ {
+  "id": "new_09_0340",
+  "en": "panel lists the matches grouped by file. Press"
+ },
+ {
+  "id": "new_09_0341",
+  "en": "panel opens below the prompt and lists each\nsetting with its current value:"
+ },
+ {
+  "id": "new_09_0342",
+  "en": "panel to monitor subagents and approve their requests."
+ },
+ {
+  "id": "new_09_0343",
+  "en": "panel, and"
+ },
+ {
+  "id": "new_09_0344",
+  "en": "panel, and then perform the following actions:"
+ },
+ {
+  "id": "new_09_0345",
+  "en": "panel, choose a rendering mode, and see how the CLI reads and saves"
+ },
+ {
+  "id": "new_09_0346",
+  "en": "panel, click"
+ },
+ {
+  "id": "new_09_0347",
+  "en": "parameters from public callable annotations in"
+ },
+ {
+  "id": "new_09_0348",
+  "en": "parameters."
+ },
+ {
+  "id": "new_09_0349",
+  "en": "partner interest form"
+ }
+]

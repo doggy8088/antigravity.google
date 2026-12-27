@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "), subtraction ("
+ },
+ {
+  "id": 2,
+  "en": "), supplying"
+ },
+ {
+  "id": 3,
+  "en": "), the\nruntime applies its built-in default threshold."
+ },
+ {
+  "id": 4,
+  "en": "), the local runtime:"
+ },
+ {
+  "id": 5,
+  "en": "), the runtime lists active MCP tool names in the prompt, writes each tool’s JSON Schema under"
+ },
+ {
+  "id": 6,
+  "en": "), upgrades unconditional"
+ },
+ {
+  "id": 7,
+  "en": "), useful for detecting priority-tier fallback to"
+ },
+ {
+  "id": 8,
+  "en": "), validates safety policies, starts the connection strategy and triggers, and wires"
+ },
+ {
+  "id": 9,
+  "en": "), which take precedence over server-wide and global wildcard rules."
+ },
+ {
+  "id": 10,
+  "en": "), which the backend enforces at\nruntime when declaring the"
+ },
+ {
+  "id": 11,
+  "en": "), while keeping built-in workspace path containment active and (when used as the sole policy) allowing unassessed workspace and custom tools without prompting:"
+ },
+ {
+  "id": 12,
+  "en": ").\nAll instruction classes are exported from"
+ },
+ {
+  "id": 13,
+  "en": ").\nPrecedence is: explicit"
+ },
+ {
+  "id": 14,
+  "en": ").\nUnderscores and spaces raise"
+ },
+ {
+  "id": 15,
+  "en": "). A non-empty JSON Schema"
+ },
+ {
+  "id": 16,
+  "en": "). Adds these keyword parameters:"
+ },
+ {
+  "id": 17,
+  "en": "). Always executes against the parent agent’s configured endpoint."
+ },
+ {
+  "id": 18,
+  "en": "). At decoration time, the SDK extracts the function body’s AST, strips its leading docstring, rewrites"
+ },
+ {
+  "id": 19,
+  "en": "). Auto-set to"
+ },
+ {
+  "id": 20,
+  "en": "). Automatically applies"
+ },
+ {
+  "id": 21,
+  "en": "). Beta APIs may change between minor releases prior to stabilization. Use"
+ },
+ {
+  "id": 22,
+  "en": "). By default,"
+ },
+ {
+  "id": 23,
+  "en": "). Can allow, deny, or merge"
+ },
+ {
+  "id": 24,
+  "en": "). Combine logging with"
+ },
+ {
+  "id": 25,
+  "en": "). Duplicate names with distinct callables across root and subagents raise"
+ },
+ {
+  "id": 26,
+  "en": "). During the turn, the model can\nstill invoke read, write, search, or custom tools; when it completes the task,\nit submits the schema-conforming JSON through the"
+ },
+ {
+  "id": 27,
+  "en": "). Each"
+ },
+ {
+  "id": 28,
+  "en": "). Every server requires a unique"
+ },
+ {
+  "id": 29,
+  "en": "). Falls back to"
+ },
+ {
+  "id": 30,
+  "en": "). File tools ("
+ },
+ {
+  "id": 31,
+  "en": "). In standalone script files, the runtime injects"
+ },
+ {
+  "id": 32,
+  "en": "). It does not provide a separate SSE server configuration class and does not automatically load"
+ },
+ {
+  "id": 33,
+  "en": "). Keep this folder alongside the example scripts when running them locally."
+ },
+ {
+  "id": 34,
+  "en": "). Most applications send turns with"
+ },
+ {
+  "id": 35,
+  "en": "). Must be an expanded path to an existing writable directory."
+ },
+ {
+  "id": 36,
+  "en": "). Newly added\nplugins take effect in new conversations. Local-only plugins (such as local\nstdio servers or interactive-browser-login plugins) aren’t carried over to\nremote sessions."
+ },
+ {
+  "id": 37,
+  "en": "). On local sessions, the\nruntime builds its API client from the first"
+ },
+ {
+  "id": 38,
+  "en": "). Plain"
+ },
+ {
+  "id": 39,
+  "en": "). Raises"
+ },
+ {
+  "id": 40,
+  "en": "). Relative paths and raw"
+ },
+ {
+  "id": 41,
+  "en": "). Relative paths and unexpanded"
+ },
+ {
+  "id": 42,
+  "en": "). Requires"
+ },
+ {
+  "id": 43,
+  "en": "). Returns"
+ },
+ {
+  "id": 44,
+  "en": "). Runner:"
+ },
+ {
+  "id": 45,
+  "en": "). See"
+ },
+ {
+  "id": 46,
+  "en": "). Set"
+ },
+ {
+  "id": 47,
+  "en": "). Store per-call state on"
+ },
+ {
+  "id": 48,
+  "en": "). The runtime also auto-enables"
+ },
+ {
+  "id": 49,
+  "en": "). The trigger sleeps for one full interval before the first invocation:"
+ },
+ {
+  "id": 50,
+  "en": "). This gives you full IDE autocomplete, static type checking, and fail-fast validation at import time."
+ },
+ {
+  "id": 51,
+  "en": "). To customize the image model while keeping the\ndefault text model, pass a"
+ },
+ {
+  "id": 52,
+  "en": "). To disable only"
+ },
+ {
+  "id": 53,
+  "en": "). Use"
+ },
+ {
+  "id": 54,
+  "en": "). Use lifecycle hooks when you need argument rewriting, custom error shaping, interactive UI bridging, continuation loops, or cross-step state and auditing."
+ },
+ {
+  "id": 55,
+  "en": "). When"
+ },
+ {
+  "id": 56,
+  "en": "). When a"
+ },
+ {
+  "id": 57,
+  "en": "). When a tool output exceeds"
+ },
+ {
+  "id": 58,
+  "en": "). When a tool returns a media object on its own or nested inside a list or dict alongside text, the runtime separates the media attachment and delivers it to the model as supplemental multimodal content rather than base64-encoded JSON text."
+ },
+ {
+  "id": 59,
+  "en": "). When adding two records with different non-"
+ },
+ {
+  "id": 60,
+  "en": "). When launched through"
+ },
+ {
+  "id": 61,
+  "en": "). Whereas ArchAgent v2 spent over 40 days and graded more than 12,000 candidates, we obtained these results in just"
+ },
+ {
+  "id": 62,
+  "en": "): Added first, exactly as\nconfigured."
+ },
+ {
+  "id": 63,
+  "en": "): Appended after"
+ },
+ {
+  "id": 64,
+  "en": "): Available directly inside your\nremote environment as shell environment variables ("
+ },
+ {
+  "id": 65,
+  "en": "): Created once per"
+ },
+ {
+  "id": 66,
+  "en": "): Created per hook operation dispatch (shared across the"
+ },
+ {
+  "id": 67,
+  "en": "): Created when a registered"
+ },
+ {
+  "id": 68,
+  "en": "): Flexible processing tier for\nlatency-tolerant batch or background workloads."
+ },
+ {
+  "id": 69,
+  "en": "): High-priority compute queue for\nlow, predictable latency (billed at Priority tier rates; see"
+ },
+ {
+  "id": 70,
+  "en": "): Instructs the agent to\ninspect the task, produce a structured Markdown implementation plan artifact\nunder"
+ },
+ {
+  "id": 71,
+  "en": "): Layer 2 registry with"
+ },
+ {
+  "id": 72,
+  "en": "): Measures only the\ndelta consumed after the current session starts or resumes, allowing you to\ngrant a fresh per-run allowance on top of an existing trajectory."
+ },
+ {
+  "id": 73,
+  "en": "): Never exposed inside your remote\nenvironment. The proxy injects the secret only on outbound HTTP requests to\nthe allowed hosts you specify (via Bearer token, custom header, Basic auth,\ncookie, or query parameter). Use network secrets for API keys and tokens\nwhenever possible."
+ },
+ {
+  "id": 74,
+  "en": "): Standard on-demand processing."
+ },
+ {
+  "id": 75,
+  "en": "): auto-injected into any custom tool parameter typed as"
+ },
+ {
+  "id": 76,
+  "en": "): wraps a callable with an explicit JSON Schema while preserving metadata and"
+ },
+ {
+  "id": 77,
+  "en": "); also check"
+ },
+ {
+  "id": 78,
+  "en": ")—and an optional"
+ },
+ {
+  "id": 79,
+  "en": "+ ADC"
+ },
+ {
+  "id": 80,
+  "en": "+ Add Resource"
+ },
+ {
+  "id": 81,
+  "en": "+ Add secret"
+ },
+ {
+  "id": 82,
+  "en": "+ Add variable"
+ },
+ {
+  "id": 83,
+  "en": "+6.6% Hydrogen vs. Carbon"
+ },
+ {
+  "id": 84,
+  "en": ",\ndisable subagents, and set a"
+ },
+ {
+  "id": 85,
+  "en": ",\ninclude"
+ },
+ {
+  "id": 86,
+  "en": ",\nregisters"
+ },
+ {
+  "id": 87,
+  "en": ",\nwhere"
+ },
+ {
+  "id": 88,
+  "en": ",\nyou can watch the remote browser live as the agent navigates and tests pages.\nSee"
+ },
+ {
+  "id": 89,
+  "en": ", 11 members):"
+ },
+ {
+  "id": 90,
+  "en": ", ADC)."
+ },
+ {
+  "id": 91,
+  "en": ", Antigravity automatically re-fetches"
+ },
+ {
+  "id": 92,
+  "en": ", Google’s large-scale cluster management system. Borg’s C++ scheduler has been continuously tuned for years, and evaluating a single candidate requires replaying hours of production cluster traces, while enforcing strict placement invariants, availability guardrails, and unit tests."
+ },
+ {
+  "id": 93,
+  "en": ", Linux"
+ },
+ {
+  "id": 94,
+  "en": ", Network secrets, and Environment variables."
+ },
+ {
+  "id": 95,
+  "en": ", Python 3.10+, Apache-2.0)."
+ },
+ {
+  "id": 96,
+  "en": ", a Pydantic model, or"
+ },
+ {
+  "id": 97,
+  "en": ", a handler-less"
+ },
+ {
+  "id": 98,
+  "en": ", a missing"
+ },
+ {
+  "id": 99,
+  "en": ", agent configs, model types, system instructions, media helpers,"
+ },
+ {
+  "id": 100,
+  "en": ", allocated an\n8,192-token default thinking budget) alongside response text tokens:"
+ },
+ {
+  "id": 101,
+  "en": ", allowing the agent to synthesize images and save them\nto disk (under"
+ },
+ {
+  "id": 102,
+  "en": ", also exported from"
+ },
+ {
+  "id": 103,
+  "en": ", always catch"
+ },
+ {
+  "id": 104,
+  "en": ", and Windows"
+ },
+ {
+  "id": 105,
+  "en": ", and an explicit"
+ },
+ {
+  "id": 106,
+  "en": ", and any custom"
+ },
+ {
+  "id": 107,
+  "en": ", and arguments, then prompts"
+ },
+ {
+  "id": 108,
+  "en": ", and automatically upgrades unconditional"
+ },
+ {
+  "id": 109,
+  "en": ", and bound server connection and tool-listing waits with"
+ },
+ {
+  "id": 110,
+  "en": ", and built-in skill lookup tools) bypass"
+ },
+ {
+  "id": 111,
+  "en": ", and callable classes"
+ },
+ {
+  "id": 112,
+  "en": ", and catching"
+ },
+ {
+  "id": 113,
+  "en": ", and checking"
+ },
+ {
+  "id": 114,
+  "en": ", and classmethod"
+ },
+ {
+  "id": 115,
+  "en": ", and core agent configuration fields."
+ },
+ {
+  "id": 116,
+  "en": ", and custom tools available to spawned workflow agents."
+ },
+ {
+  "id": 117,
+  "en": ", and custom tools returning media."
+ },
+ {
+  "id": 118,
+  "en": ", and deduplicated"
+ },
+ {
+  "id": 119,
+  "en": ", and deferred string annotations) and stripped from the model-facing schema. Exposes"
+ },
+ {
+  "id": 120,
+  "en": ", and denies"
+ },
+ {
+  "id": 121,
+  "en": ", and dispatches lazy invocations through"
+ },
+ {
+  "id": 122,
+  "en": ", and disrupted chips by"
+ },
+ {
+  "id": 123,
+  "en": ", and don’t support the"
+ },
+ {
+  "id": 124,
+  "en": ", and every"
+ },
+ {
+  "id": 125,
+  "en": ", and exits once the turn is idle (concurrent calls raise"
+ },
+ {
+  "id": 126,
+  "en": ", and handle"
+ },
+ {
+  "id": 127,
+  "en": ", and handle SDK exceptions cleanly in production applications."
+ },
+ {
+  "id": 128,
+  "en": ", and handling interactive clarification questions. The\nsame"
+ },
+ {
+  "id": 129,
+  "en": ", and include"
+ },
+ {
+  "id": 130,
+  "en": ", and inspecting"
+ },
+ {
+  "id": 131,
+  "en": ", and media return values, see"
+ },
+ {
+  "id": 132,
+  "en": ", and multi-turn"
+ },
+ {
+  "id": 133,
+  "en": ", and observe events in real time with"
+ },
+ {
+  "id": 134,
+  "en": ", and optional model override."
+ },
+ {
+  "id": 135,
+  "en": ", and pair them with"
+ },
+ {
+  "id": 136,
+  "en": ", and pause for review before implementation."
+ },
+ {
+  "id": 137,
+  "en": ", and reasoning effort."
+ },
+ {
+  "id": 138,
+  "en": ", and resuming context in a new"
+ },
+ {
+  "id": 139,
+  "en": ", and resuming with"
+ },
+ {
+  "id": 140,
+  "en": ", and returning"
+ },
+ {
+  "id": 141,
+  "en": ", and review every"
+ },
+ {
+  "id": 142,
+  "en": ", and run concurrent background timers, file watchers, or custom event listeners with"
+ },
+ {
+  "id": 143,
+  "en": ", and scoping per-tool MCP safety policies."
+ },
+ {
+  "id": 144,
+  "en": ", and standalone"
+ },
+ {
+  "id": 145,
+  "en": ", and static"
+ },
+ {
+  "id": 146,
+  "en": ", and structured built-in tool result models ("
+ },
+ {
+  "id": 147,
+  "en": ", and support three parameter styles:"
+ },
+ {
+  "id": 148,
+  "en": ", and the OS temporary directory) with"
+ },
+ {
+  "id": 149,
+  "en": ", and the OS temporary directory), and applies"
+ },
+ {
+  "id": 150,
+  "en": ", and their union"
+ },
+ {
+  "id": 151,
+  "en": ", and unmatched tool calls fail closed (denied) when explicit rules are present without a catch-all wildcard."
+ },
+ {
+  "id": 152,
+  "en": ", and upgrades handler-less"
+ },
+ {
+  "id": 153,
+  "en": ", and upgrades the default"
+ },
+ {
+  "id": 154,
+  "en": ", and uploaded personal\nskills are supported)"
+ },
+ {
+  "id": 155,
+  "en": ", and uploaded personal skills."
+ },
+ {
+  "id": 156,
+  "en": ", and use"
+ },
+ {
+  "id": 157,
+  "en": ", and use repository rules ("
+ },
+ {
+  "id": 158,
+  "en": ", any"
+ },
+ {
+  "id": 159,
+  "en": ", apply"
+ },
+ {
+  "id": 160,
+  "en": ", as shown in"
+ },
+ {
+  "id": 161,
+  "en": ", audit results with"
+ },
+ {
+  "id": 162,
+  "en": ", because shorthand\nendpoints are not auto-populated onto"
+ },
+ {
+  "id": 163,
+  "en": ", both enabled by default on"
+ },
+ {
+  "id": 164,
+  "en": ", built-in capabilities used by"
+ },
+ {
+  "id": 165,
+  "en": ", but"
+ },
+ {
+  "id": 166,
+  "en": ", callable class/dataclass, or"
+ },
+ {
+  "id": 167,
+  "en": ", can rewrite tool arguments using"
+ },
+ {
+  "id": 168,
+  "en": ", carrying"
+ },
+ {
+  "id": 169,
+  "en": ", case-insensitive) enables\nthe Gemini Enterprise backend:"
+ },
+ {
+  "id": 170,
+  "en": ", checking"
+ },
+ {
+  "id": 171,
+  "en": ", choosing an"
+ },
+ {
+  "id": 172,
+  "en": ", combining"
+ },
+ {
+  "id": 173,
+  "en": ", configure MCP servers programmatically using"
+ },
+ {
+  "id": 174,
+  "en": ", configured"
+ },
+ {
+  "id": 175,
+  "en": ", configured skill paths, and the OS temp directory across file/directory tools,"
+ },
+ {
+  "id": 176,
+  "en": ", connects, and yields a"
+ },
+ {
+  "id": 177,
+  "en": ", constructed directly or with"
+ },
+ {
+  "id": 178,
+  "en": ", containing"
+ },
+ {
+  "id": 179,
+  "en": ", convert a policy list into a"
+ },
+ {
+  "id": 180,
+  "en": ", custom Python\ntools, and Agent Skills."
+ },
+ {
+  "id": 181,
+  "en": ", default"
+ },
+ {
+  "id": 182,
+  "en": ", default): Counts all calls and\ntokens from the beginning of the conversation (step 0), including prior\nsessions restored from"
+ },
+ {
+  "id": 183,
+  "en": ", defaults to"
+ },
+ {
+  "id": 184,
+  "en": ", defaults to read-only tools."
+ },
+ {
+  "id": 185,
+  "en": ", disabled subagents,\nand a compact compaction threshold."
+ },
+ {
+  "id": 186,
+  "en": ", empty/whitespace strings, or empty sequences."
+ },
+ {
+  "id": 187,
+  "en": ", enable Gemini Enterprise with"
+ },
+ {
+  "id": 188,
+  "en": ", enable it explicitly in"
+ },
+ {
+  "id": 189,
+  "en": ", enables the\nstandard built-in tools, restricts workspace path operations (file and directory\ntools,"
+ },
+ {
+  "id": 190,
+  "en": ", endpoints, options,"
+ },
+ {
+  "id": 191,
+  "en": ", entering"
+ },
+ {
+  "id": 192,
+  "en": ", executes your turn against the default model\n("
+ },
+ {
+  "id": 193,
+  "en": ", extracts a JSON Schema from its name, docstring, and type annotations (including deferred annotations from"
+ },
+ {
+  "id": 194,
+  "en": ", from your terminal with"
+ },
+ {
+  "id": 195,
+  "en": ", giving you both workflow-specific attributes and all standard turn response accessors:"
+ },
+ {
+  "id": 196,
+  "en": ", headers, and options across image\ngeneration requests while using the first"
+ },
+ {
+  "id": 197,
+  "en": ", if you explicitly set"
+ },
+ {
+  "id": 198,
+  "en": ", in-process Python tools, and"
+ },
+ {
+  "id": 199,
+  "en": ", infers the MIME type, and returns the matching"
+ },
+ {
+  "id": 200,
+  "en": ", inherits all parent skills."
+ },
+ {
+  "id": 201,
+  "en": ", inspect"
+ },
+ {
+  "id": 202,
+  "en": ", inspect completed root compaction steps using"
+ },
+ {
+  "id": 203,
+  "en": ", inspectable with"
+ },
+ {
+  "id": 204,
+  "en": ", inspects"
+ },
+ {
+  "id": 205,
+  "en": ", interactive terminal"
+ },
+ {
+  "id": 206,
+  "en": ", interactive terminal (uses"
+ },
+ {
+  "id": 207,
+  "en": ", is required whenever"
+ },
+ {
+  "id": 208,
+  "en": ", isolate custom tools and skills per subagent, and build multi-level hierarchies with bounded recursion depth."
+ },
+ {
+  "id": 209,
+  "en": ", it inherits the shorthand endpoint built from"
+ },
+ {
+  "id": 210,
+  "en": ", level name"
+ },
+ {
+  "id": 211,
+  "en": ", loads all active tool declarations from this server eagerly into the model prompt instead of writing per-tool schemas for on-demand loading."
+ },
+ {
+  "id": 212,
+  "en": ", low-level"
+ },
+ {
+  "id": 213,
+  "en": ", multi-turn"
+ },
+ {
+  "id": 214,
+  "en": ", nested"
+ },
+ {
+  "id": 215,
+  "en": ", normalizes"
+ },
+ {
+  "id": 216,
+  "en": ", not"
+ },
+ {
+  "id": 217,
+  "en": ", not a bare"
+ },
+ {
+  "id": 218,
+  "en": ", not a single string):"
+ },
+ {
+  "id": 219,
+  "en": ", only"
+ },
+ {
+  "id": 220,
+  "en": ", or JSON"
+ },
+ {
+  "id": 221,
+  "en": ", or a local"
+ },
+ {
+  "id": 222,
+  "en": ", or a nonexistent"
+ },
+ {
+  "id": 223,
+  "en": ", or a startup exception,"
+ },
+ {
+  "id": 224,
+  "en": ", or an"
+ },
+ {
+  "id": 225,
+  "en": ", or by editing your global or workspace"
+ },
+ {
+  "id": 226,
+  "en": ", or configure Standard Mode with Application Default Credentials:"
+ },
+ {
+  "id": 227,
+  "en": ", or creates a new session if it does not."
+ },
+ {
+  "id": 228,
+  "en": ", or explicit"
+ },
+ {
+  "id": 229,
+  "en": ", or full-replacement"
+ },
+ {
+  "id": 230,
+  "en": ", or if you call"
+ },
+ {
+  "id": 231,
+  "en": ", or inside the workflow script). Custom Python tools, MCP tools, and"
+ },
+ {
+  "id": 232,
+  "en": ", or multimodal\nattachments, see"
+ },
+ {
+  "id": 233,
+  "en": ", or other primitives directly in your host Python process raises"
+ },
+ {
+  "id": 234,
+  "en": ", or replaced by your"
+ },
+ {
+  "id": 235,
+  "en": ", or use"
+ },
+ {
+  "id": 236,
+  "en": ", other terminal HTTP errors such as"
+ },
+ {
+  "id": 237,
+  "en": ", output truncation, and MCP byte limit. (Base abstract"
+ },
+ {
+  "id": 238,
+  "en": ", overwriting only the specified keys while preserving remaining arguments."
+ },
+ {
+  "id": 239,
+  "en": ", periodic"
+ },
+ {
+  "id": 240,
+  "en": ", persist sessions, and configure budgets."
+ },
+ {
+  "id": 241,
+  "en": ", plus individual hook classes"
+ },
+ {
+  "id": 242,
+  "en": ", plus legacy"
+ },
+ {
+  "id": 243,
+  "en": ", plus symmetric built-in, custom, and subagent tool hook auditing in"
+ },
+ {
+  "id": 244,
+  "en": ", preserving prior prompts, tool outputs, and\nmodel responses across turns:"
+ },
+ {
+  "id": 245,
+  "en": ", preview apps, and watch the remote\nbrowser."
+ },
+ {
+  "id": 246,
+  "en": ", raising"
+ },
+ {
+  "id": 247,
+  "en": ", reading"
+ },
+ {
+  "id": 248,
+  "en": ", reads bytes from a"
+ },
+ {
+  "id": 249,
+  "en": ", repo or uploaded skills, and Marketplace integrations."
+ },
+ {
+  "id": 250,
+  "en": ", required at session start):\nModel identifier registered on your local server, such as"
+ },
+ {
+  "id": 251,
+  "en": ", required at session start): Base URL of your\nlocal server’s OpenAI-compatible endpoint, such as"
+ },
+ {
+  "id": 252,
+  "en": ", restrict subagents with"
+ },
+ {
+  "id": 253,
+  "en": ", retries, presets, and"
+ },
+ {
+  "id": 254,
+  "en": ", rounding counts), and"
+ },
+ {
+  "id": 255,
+  "en": ", run it inside an\nisolated container, sandbox, or ephemeral evaluation workspace. See"
+ },
+ {
+  "id": 256,
+  "en": ", runtime default"
+ },
+ {
+  "id": 257,
+  "en": ", scalar"
+ },
+ {
+  "id": 258,
+  "en": ", select the project,\npress"
+ },
+ {
+  "id": 259,
+  "en": ", select the server marked"
+ },
+ {
+  "id": 260,
+  "en": ", session resumption, and programmatic cancellation."
+ },
+ {
+  "id": 261,
+  "en": ", sets"
+ },
+ {
+  "id": 262,
+  "en": ", so check"
+ },
+ {
+  "id": 263,
+  "en": ", so import checkpoints ahead of time with"
+ },
+ {
+  "id": 264,
+  "en": ", so only projects that use file-watching triggers need it installed:"
+ },
+ {
+  "id": 265,
+  "en": ", so signing in on one local surface shares your credentials across your local environment. The"
+ },
+ {
+  "id": 266,
+  "en": ", so subsequent turns on the same agent do not overwrite\nthem:"
+ },
+ {
+  "id": 267,
+  "en": ", so the CLI falls back to this machine’s default CLI\nproject. Run"
+ },
+ {
+  "id": 268,
+  "en": ", streaming output, and token usage reporting."
+ },
+ {
+  "id": 269,
+  "en": ", subagent depth/allowlist,"
+ },
+ {
+  "id": 270,
+  "en": ", such as Ollama, LM Studio, or vLLM), use"
+ },
+ {
+  "id": 271,
+  "en": ", the SDK automatically normalizes it into"
+ },
+ {
+  "id": 272,
+  "en": ", the SDK creates a new per-session\ntemporary directory ("
+ },
+ {
+  "id": 273,
+  "en": ", the SDK creates a temporary"
+ },
+ {
+  "id": 274,
+  "en": ", the SDK serializes\nthe schema into"
+ },
+ {
+  "id": 275,
+  "en": ", the SDK skips auto-populating"
+ },
+ {
+  "id": 276,
+  "en": ", the first matching entry wins."
+ },
+ {
+  "id": 277,
+  "en": ", the local runtime enforces built-in workspace path containment first (unless disabled by standalone"
+ },
+ {
+  "id": 278,
+  "en": ", the local runtime uses the model’s\nregistered output limit when known and otherwise defaults to"
+ },
+ {
+  "id": 279,
+  "en": ", the parent"
+ },
+ {
+  "id": 280,
+  "en": ", the root agent can spawn a"
+ },
+ {
+  "id": 281,
+  "en": ", the runtime applies a 600-second (10-minute) default timeout."
+ },
+ {
+  "id": 282,
+  "en": ", the runtime preserves the leading prefix up to the limit, drops the trailing content, and appends a truncation notice for the model. Set"
+ },
+ {
+  "id": 283,
+  "en": ", the subagent receives only"
+ },
+ {
+  "id": 284,
+  "en": ", the worker edits code inside its isolated branch, scores each candidate with its yardstick, keeps improvements that clear local measurement noise, and reverts regressions. Because each yardstick check takes seconds instead of tens of minutes, workers can go beyond tweaking parameters to test different algorithms and data layouts against the yardstick, keeping the fastest approach and screening out more than 80% of unpromising edits before ever spending an expensive true evaluation."
+ },
+ {
+  "id": 285,
+  "en": ", then\nuse"
+ },
+ {
+  "id": 286,
+  "en": ", these variables are\nvalidated from"
+ },
+ {
+  "id": 287,
+  "en": ", those tools are removed from"
+ },
+ {
+  "id": 288,
+  "en": ", top-level"
+ },
+ {
+  "id": 289,
+  "en": ", training interruptions by"
+ },
+ {
+  "id": 290,
+  "en": ", tune"
+ },
+ {
+  "id": 291,
+  "en": ", typed Pydantic"
+ },
+ {
+  "id": 292,
+  "en": ", until the first live step of a turn is received)."
+ },
+ {
+  "id": 293,
+  "en": ", uses the runtime default of"
+ },
+ {
+  "id": 294,
+  "en": ", validates the updated schemas, and refreshes the tools available to the agent without requiring you to restart the server."
+ },
+ {
+  "id": 295,
+  "en": ", verify that its fast proxies remain faithful as the code evolves, and reserve expensive true evaluations for confirmations."
+ },
+ {
+  "id": 296,
+  "en": ", we ran three autonomous optimization campaigns spanning both"
+ },
+ {
+  "id": 297,
+  "en": ", where"
+ },
+ {
+  "id": 298,
+  "en": ", where each item is a"
+ },
+ {
+  "id": 299,
+  "en": ", where this codebase optimization capability is rolling out in the next update."
+ },
+ {
+  "id": 300,
+  "en": ", whereas passing an empty"
+ },
+ {
+  "id": 301,
+  "en": ", which accepts at most one field):"
+ },
+ {
+  "id": 302,
+  "en": ", which allows built-in tools except"
+ },
+ {
+  "id": 303,
+  "en": ", which are managed by your remote settings)."
+ },
+ {
+  "id": 304,
+  "en": ", which blocks"
+ },
+ {
+  "id": 305,
+  "en": ", which enforces a single delegation level (depth"
+ },
+ {
+  "id": 306,
+  "en": ", which gates"
+ },
+ {
+  "id": 307,
+  "en": ", which is either a single primitive or a\nsequence of primitives combining"
+ },
+ {
+  "id": 308,
+  "en": ", which is reserved for the built-in dynamic clone subagent)."
+ },
+ {
+  "id": 309,
+  "en": ", which rejects shell commands until you explicitly allow or confirm them. Customize how"
+ },
+ {
+  "id": 310,
+  "en": ", which replaces the entire system\nprompt)."
+ },
+ {
+  "id": 311,
+  "en": ", which runs commands inside the isolated cloud\nenvironment without asking for approval."
+ },
+ {
+  "id": 312,
+  "en": ", which starts from a fresh temporary directory and raises"
+ },
+ {
+  "id": 313,
+  "en": ", which stops later error hooks even though whitespace-only strings fall back to the default error text):"
+ },
+ {
+  "id": 314,
+  "en": ", which subclasses Python’s built-in"
+ },
+ {
+  "id": 315,
+  "en": ", which we ran in Antigravity via"
+ },
+ {
+  "id": 316,
+  "en": ", while passing all availability and disruption guardrails."
+ },
+ {
+  "id": 317,
+  "en": ", with the union alias"
+ },
+ {
+  "id": 318,
+  "en": ", workflows express control flow directly in Python code while delegating individual reasoning steps to schema-constrained agents."
+ },
+ {
+  "id": 319,
+  "en": "-based system,"
+ },
+ {
+  "id": 320,
+  "en": "-compatible tools) can scaffold and debug SDK code accurately."
+ },
+ {
+  "id": 321,
+  "en": "-protected"
+ },
+ {
+  "id": 322,
+  "en": "-second startup and tool-listing timeout). See"
+ },
+ {
+  "id": 323,
+  "en": "-token compaction threshold for\nsmaller-context local models."
+ },
+ {
+  "id": 324,
+  "en": "-token safety buffer (preventing KV-cache overflow during multi-turn\nsessions)."
+ },
+ {
+  "id": 325,
+  "en": ".\nTo display live thought and text deltas as they arrive, iterate"
+ },
+ {
+  "id": 326,
+  "en": ".\nWhile an explicit"
+ },
+ {
+  "id": 327,
+  "en": ". (By contrast,"
+ },
+ {
+  "id": 328,
+  "en": ". A single class can inherit from multiple concrete"
+ },
+ {
+  "id": 329,
+  "en": ". Add"
+ },
+ {
+  "id": 330,
+  "en": ". Add an explicit"
+ },
+ {
+  "id": 331,
+  "en": ". Add it explicitly with"
+ },
+ {
+  "id": 332,
+  "en": ". All four media classes and both loader functions are\nexported directly from"
+ },
+ {
+  "id": 333,
+  "en": ". Always catch"
+ },
+ {
+  "id": 334,
+  "en": ". Always check"
+ },
+ {
+  "id": 335,
+  "en": ". Always include"
+ },
+ {
+  "id": 336,
+  "en": ". Always run them through"
+ },
+ {
+  "id": 337,
+  "en": ". Approves every tool call without confirmation, including"
+ },
+ {
+  "id": 338,
+  "en": ". Auto-set to"
+ },
+ {
+  "id": 339,
+  "en": ". Base classes:"
+ },
+ {
+  "id": 340,
+  "en": ". Because the compiled script runs in an isolated subprocess, host module globals and closures are not in scope (referencing them raises"
+ },
+ {
+  "id": 341,
+  "en": ". Blocks up to"
+ },
+ {
+  "id": 342,
+  "en": ". Both\nmethods return a modified copy of the configuration and preserve any fields you\nexplicitly passed on the original instance."
+ },
+ {
+  "id": 343,
+  "en": ". By contrast,"
+ },
+ {
+  "id": 344,
+  "en": ". Compacted steps remain in"
+ },
+ {
+  "id": 345,
+  "en": ". Context hierarchy (inherits"
+ },
+ {
+  "id": 346,
+  "en": ". Custom IDs are validated at config construction time and\nmust:"
+ },
+ {
+  "id": 347,
+  "en": ". Decorators accept sync or async callables and inject"
+ },
+ {
+  "id": 348,
+  "en": ". Each entry can point either to an individual skill directory containing"
+ },
+ {
+  "id": 349,
+  "en": ". Each entry has"
+ },
+ {
+  "id": 350,
+  "en": ". Each frozen"
+ }
+]

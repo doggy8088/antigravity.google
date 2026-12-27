@@ -1,0 +1,1110 @@
+[
+ {
+  "id": 0,
+  "en": "Paired computer shows Offline"
+ },
+ {
+  "id": 1,
+  "en": "Paused runs can be unblocked in seconds. Native push notifications trigger only when an agent is blocked or finished, even while the device is locked. Open any run to follow step-by-step updates, answer clarifying questions, send mid-task follow-ups, and approve key actions with one hand."
+ },
+ {
+  "id": 2,
+  "en": "Per-action approvals, permission presets, and private lock-screen alerts"
+ },
+ {
+  "id": 3,
+  "en": "Personal Google Accounts (Android, iOS, and iPadOS); eligible Google Workspace accounts (Android; coming soon on iOS and iPadOS)"
+ },
+ {
+  "id": 4,
+  "en": "Personal Google Accounts work on Android, iOS, and iPadOS, and eligible admin-enabled Google Workspace accounts work on Android (coming soon on iOS and iPadOS; Gemini Enterprise is not supported on mobile). See"
+ },
+ {
+  "id": 5,
+  "en": "Phone view"
+ },
+ {
+  "id": 6,
+  "en": "Pick a local repository and branch—or select"
+ },
+ {
+  "id": 7,
+  "en": "Platform capability"
+ },
+ {
+  "id": 8,
+  "en": "Platform highlights: Android vs. iOS"
+ },
+ {
+  "id": 9,
+  "en": "Platform quick-launch tips"
+ },
+ {
+  "id": 10,
+  "en": "Plugin shows Needs reconnect"
+ },
+ {
+  "id": 11,
+  "en": "Previews and diffs"
+ },
+ {
+  "id": 12,
+  "en": "Private lock-screen notifications"
+ },
+ {
+  "id": 13,
+  "en": "Private push alerts"
+ },
+ {
+  "id": 14,
+  "en": "Product tour"
+ },
+ {
+  "id": 15,
+  "en": "QR code to download Google Antigravity on Google Play"
+ },
+ {
+  "id": 16,
+  "en": "QR code to download Google Antigravity on the App Store"
+ },
+ {
+  "id": 17,
+  "en": "Quick Settings tile for starting dictated runs from anywhere."
+ },
+ {
+  "id": 18,
+  "en": "Quick Settings tile for starting dictated runs from anywhere. See"
+ },
+ {
+  "id": 19,
+  "en": "Quick Settings tile on Android to start a dictated run from anywhere."
+ },
+ {
+  "id": 20,
+  "en": "Quick Settings tile, or long-press the Antigravity app icon to jump straight into a new run or your recent conversations."
+ },
+ {
+  "id": 21,
+  "en": "Quick Settings tiles and launcher shortcuts"
+ },
+ {
+  "id": 22,
+  "en": "Quick Settings tiles, and launcher shortcuts"
+ },
+ {
+  "id": 23,
+  "en": "Quick Settings tiles, and the"
+ },
+ {
+  "id": 24,
+  "en": "Quick Settings tiles, launcher shortcuts, OS Share sheet and"
+ },
+ {
+  "id": 25,
+  "en": "Quick launch and handoff links"
+ },
+ {
+  "id": 26,
+  "en": "Read-only subagent transcript and"
+ },
+ {
+  "id": 27,
+  "en": "Reconnecting…"
+ },
+ {
+  "id": 28,
+  "en": "Reference files, folders, past runs, and rules with"
+ },
+ {
+  "id": 29,
+  "en": "Regional availability"
+ },
+ {
+  "id": 30,
+  "en": "Remote\nplugins"
+ },
+ {
+  "id": 31,
+  "en": "Remote Agents\navailability"
+ },
+ {
+  "id": 32,
+  "en": "Remote Agents (Cloud)"
+ },
+ {
+  "id": 33,
+  "en": "Remote Agents include a built-in browser agent that runs inside the cloud\nenvironment so the agent can open web pages, interact with running apps, inspect\nconsole and network activity, and verify visual changes as part of a task. In\nthe Antigravity App, on desktop browsers at"
+ },
+ {
+  "id": 34,
+  "en": "Remote Control hosts"
+ },
+ {
+  "id": 35,
+  "en": "Remote Control is available on personal Google Accounts, and on eligible"
+ },
+ {
+  "id": 36,
+  "en": "Remote Control link ("
+ },
+ {
+  "id": 37,
+  "en": "Remote Control repositories, folders, and worktrees"
+ },
+ {
+  "id": 38,
+  "en": "Remote Plugins"
+ },
+ {
+  "id": 39,
+  "en": "Remote plugins"
+ },
+ {
+  "id": 40,
+  "en": "Remote projects and standalone runs"
+ },
+ {
+  "id": 41,
+  "en": "Remote repositories and Remote Control worktrees"
+ },
+ {
+  "id": 42,
+  "en": "Remote run unavailable or asks to verify"
+ },
+ {
+  "id": 43,
+  "en": "Remote runs"
+ },
+ {
+  "id": 44,
+  "en": "Repository / Branch"
+ },
+ {
+  "id": 45,
+  "en": "Request follow-up edits"
+ },
+ {
+  "id": 46,
+  "en": "Require authentication"
+ },
+ {
+  "id": 47,
+  "en": "Resources and standalone runs"
+ },
+ {
+  "id": 48,
+  "en": "Review Changes diffs, HTML, SVG, PDF, and video previews, inline Markdown comments"
+ },
+ {
+  "id": 49,
+  "en": "Review Changes unified diff viewer"
+ },
+ {
+  "id": 50,
+  "en": "Review Changes unified diffs"
+ },
+ {
+  "id": 51,
+  "en": "Review the agent's code changes across the Antigravity App, Antigravity Mobile, and Antigravity CLI: inspect diffs file by file, quote passages or add inline comments, and stage, commit, and push from desktop."
+ },
+ {
+  "id": 52,
+  "en": "Rich artifacts and native viewers"
+ },
+ {
+  "id": 53,
+  "en": "Rich viewers"
+ },
+ {
+  "id": 54,
+  "en": "Run Google Antigravity agent sessions in an isolated, Google-managed cloud environment from the Antigravity App, Antigravity Mobile (Android and iOS), the Antigravity CLI, or any web browser."
+ },
+ {
+  "id": 55,
+  "en": "Run autonomous tasks in an isolated, Google-managed cloud sandbox without keeping your laptop awake."
+ },
+ {
+  "id": 56,
+  "en": "Run autonomous tasks remotely"
+ },
+ {
+  "id": 57,
+  "en": "Runs inside the cloud environment (live view on desktop web and mobile)."
+ },
+ {
+  "id": 58,
+  "en": "SDK)"
+ },
+ {
+  "id": 59,
+  "en": "SDK”"
+ },
+ {
+  "id": 60,
+  "en": "Scale multi-workspace agent workflows across the app, mobile, CLI, and IDE extensions with higher 5-hour refreshed quotas."
+ },
+ {
+  "id": 61,
+  "en": "Scan the pairing QR code using the built-in in-app QR scanner, open an"
+ },
+ {
+  "id": 62,
+  "en": "Scan with your iPhone or iPad to open the App Store"
+ },
+ {
+  "id": 63,
+  "en": "Scan with your phone to get it on Google Play"
+ },
+ {
+  "id": 64,
+  "en": "Section titled “Adaptive foldable, iPhone Duo, and iPad split view”"
+ },
+ {
+  "id": 65,
+  "en": "Section titled “Adaptive layouts across Android, iOS, and iPadOS”"
+ },
+ {
+  "id": 66,
+  "en": "Section titled “Android”"
+ },
+ {
+  "id": 67,
+  "en": "Section titled “Antigravity Mobile features”"
+ },
+ {
+  "id": 68,
+  "en": "Section titled “Antigravity Mobile overview”"
+ },
+ {
+  "id": 69,
+  "en": "Section titled “Antigravity Mobile”"
+ },
+ {
+  "id": 70,
+  "en": "Section titled “Approvals”"
+ },
+ {
+  "id": 71,
+  "en": "Section titled “Browse and authorize plugins on Android and iOS”"
+ },
+ {
+  "id": 72,
+  "en": "Section titled “Browse and authorize plugins on the go”"
+ },
+ {
+  "id": 73,
+  "en": "Section titled “Browse and connect plugins on Android and iOS”"
+ },
+ {
+  "id": 74,
+  "en": "Section titled “Configure notifications and privacy”"
+ },
+ {
+  "id": 75,
+  "en": "Section titled “Control local hosts from Antigravity Mobile”"
+ },
+ {
+  "id": 76,
+  "en": "Section titled “Core mobile workflows”"
+ },
+ {
+  "id": 77,
+  "en": "Section titled “Diffs and files”"
+ },
+ {
+  "id": 78,
+  "en": "Section titled “Get started with Antigravity Mobile”"
+ },
+ {
+  "id": 79,
+  "en": "Section titled “Google Account sign-in (Android and iOS)”"
+ },
+ {
+  "id": 80,
+  "en": "Section titled “Input, slash commands, mentions, and dictation”"
+ },
+ {
+  "id": 81,
+  "en": "Section titled “Inspect diffs on phones, foldables, iPhone Duo, and iPad”"
+ },
+ {
+  "id": 82,
+  "en": "Section titled “Inspect diffs, artifacts, and subagents”"
+ },
+ {
+  "id": 83,
+  "en": "Section titled “Install the app”"
+ },
+ {
+  "id": 84,
+  "en": "Section titled “Interactive approvals on Android and iOS”"
+ },
+ {
+  "id": 85,
+  "en": "Section titled “Live agent dashboard and push triage”"
+ },
+ {
+  "id": 86,
+  "en": "Section titled “Live browser streaming and localhost previews”"
+ },
+ {
+  "id": 87,
+  "en": "Section titled “Mention files, folders, rules, and conversations (@)”"
+ },
+ {
+  "id": 88,
+  "en": "Section titled “Mobile controls and quick actions”"
+ },
+ {
+  "id": 89,
+  "en": "Section titled “Mobile workflows and UI”"
+ },
+ {
+  "id": 90,
+  "en": "Section titled “Monitor and stop subagents on mobile”"
+ },
+ {
+  "id": 91,
+  "en": "Section titled “Native Android and iOS integrations”"
+ },
+ {
+  "id": 92,
+  "en": "Section titled “Platform highlights: Android vs. iOS”"
+ },
+ {
+  "id": 93,
+  "en": "Section titled “Platform quick-launch tips”"
+ },
+ {
+  "id": 94,
+  "en": "Section titled “Remote repositories and Remote Control worktrees”"
+ },
+ {
+  "id": 95,
+  "en": "Section titled “Request follow-up edits”"
+ },
+ {
+  "id": 96,
+  "en": "Section titled “Run autonomous tasks remotely”"
+ },
+ {
+  "id": 97,
+  "en": "Section titled “Shared features across surfaces”"
+ },
+ {
+  "id": 98,
+  "en": "Section titled “Start and monitor remote agents on mobile”"
+ },
+ {
+  "id": 99,
+  "en": "Section titled “Start in the app, mobile app, or CLI”"
+ },
+ {
+  "id": 100,
+  "en": "Section titled “Start your first mobile run”"
+ },
+ {
+  "id": 101,
+  "en": "Section titled “Steer your local workstation from mobile”"
+ },
+ {
+  "id": 102,
+  "en": "Section titled “Supported devices, OS versions, and plans”"
+ },
+ {
+  "id": 103,
+  "en": "Section titled “Two ways to run agents from mobile”"
+ },
+ {
+  "id": 104,
+  "en": "Section titled “Unblock agents safely from anywhere”"
+ },
+ {
+  "id": 105,
+  "en": "Section titled “What is on mobile vs. desktop and CLI”"
+ },
+ {
+  "id": 106,
+  "en": "Section titled “Which devices and accounts work with Antigravity Mobile?”"
+ },
+ {
+  "id": 107,
+  "en": "Section titled “iOS and iPadOS”"
+ },
+ {
+  "id": 108,
+  "en": "Security and capture"
+ },
+ {
+  "id": 109,
+  "en": "See how each screen and workflow operates across Android and iOS in"
+ },
+ {
+  "id": 110,
+  "en": "See less"
+ },
+ {
+  "id": 111,
+  "en": "See more"
+ },
+ {
+  "id": 112,
+  "en": "See which Google Antigravity features work across the Antigravity App, Antigravity Mobile (Android &amp; iOS), and Antigravity CLI, and which features are tailored to each surface."
+ },
+ {
+  "id": 113,
+  "en": "Select Android"
+ },
+ {
+  "id": 114,
+  "en": "Select any message passage and tap"
+ },
+ {
+  "id": 115,
+  "en": "Select any passage in an agent response and tap"
+ },
+ {
+  "id": 116,
+  "en": "Select iOS"
+ },
+ {
+  "id": 117,
+  "en": "Select response text, then tap"
+ },
+ {
+  "id": 118,
+  "en": "Select your mobile operating system below:"
+ },
+ {
+  "id": 119,
+  "en": "Select your model and"
+ },
+ {
+  "id": 120,
+  "en": "Send right away"
+ },
+ {
+  "id": 121,
+  "en": "Send to desktop"
+ },
+ {
+  "id": 122,
+  "en": "Settings > Connected Machines"
+ },
+ {
+  "id": 123,
+  "en": "Settings > Connected machines"
+ },
+ {
+  "id": 124,
+  "en": "Settings > Manage plugins"
+ },
+ {
+  "id": 125,
+  "en": "Settings > Permissions"
+ },
+ {
+  "id": 126,
+  "en": "Settings > Plugins"
+ },
+ {
+  "id": 127,
+  "en": "Share and Ask Antigravity"
+ },
+ {
+  "id": 128,
+  "en": "Shared features across surfaces"
+ },
+ {
+  "id": 129,
+  "en": "Side-by-side view of Pixel 11 Pro and an open Pixel 11 Pro Fold expanding from a one-handed view into a two-pane workspace with a syntax-highlighted Review Changes code diff next to an active thread"
+ },
+ {
+  "id": 130,
+  "en": "Sign in with a personal Google Account ("
+ },
+ {
+  "id": 131,
+  "en": "Sign in with the same"
+ },
+ {
+  "id": 132,
+  "en": "Slash commands, skills, workflows, and MCP prompts"
+ },
+ {
+  "id": 133,
+  "en": "Start a new cloud run or steer a repository on a connected computer directly from the"
+ },
+ {
+  "id": 134,
+  "en": "Start and monitor remote agents on mobile"
+ },
+ {
+  "id": 135,
+  "en": "Start in the app, mobile app, or CLI"
+ },
+ {
+  "id": 136,
+  "en": "Start new runs against connected GitHub repositories and branches—or launch a standalone cloud run without a project—directly from your Android phone, foldable, iPhone, iPhone Duo, or iPad, and continue existing cloud projects."
+ },
+ {
+  "id": 137,
+  "en": "Start on iPhone (or the outer display of"
+ },
+ {
+  "id": 138,
+  "en": "Start runs, reply to approvals from notifications or floating Bubbles, and scroll Review Changes diffs one-handed on Android 14+."
+ },
+ {
+  "id": 139,
+  "en": "Start your first mobile run"
+ },
+ {
+  "id": 140,
+  "en": "Start, monitor, review, and approve runs away from your desk"
+ },
+ {
+  "id": 141,
+  "en": "Start, steer, and review agents from anywhere on Android, iOS, and iPadOS. Open to a live dashboard across cloud Remote Agents and paired Remote Control computers, explore interactive previews, inspect diffs, and approve actions on the go."
+ },
+ {
+  "id": 142,
+  "en": "Steer your local workstation from mobile"
+ },
+ {
+  "id": 143,
+  "en": "Step checklists, live previews, scheduled-task consent, and control"
+ },
+ {
+  "id": 144,
+  "en": "Step into syntax-highlighted Review Changes code diffs, highlight passages on a plan to leave inline comments, and approve pre-push checks across Android and iOS."
+ },
+ {
+  "id": 145,
+  "en": "Stream active browser subagent steps live on Cloud and Remote Control, and take interactive control (for sign-ins or manual steps) on paired Remote Control hosts before handing control back."
+ },
+ {
+  "id": 146,
+  "en": "Subagents and Swarm"
+ },
+ {
+  "id": 147,
+  "en": "Subagents, Swarm, and live browser frames"
+ },
+ {
+  "id": 148,
+  "en": "Supported (App)"
+ },
+ {
+  "id": 149,
+  "en": "Supported devices, OS versions, and plans"
+ },
+ {
+  "id": 150,
+  "en": "Supports Android phones and foldables (including two-pane split view on 600dp+ unfolded displays such as Pixel Fold). Google Play also serves Googlebook from the same listing; Android Wi-Fi tablets are not supported."
+ },
+ {
+  "id": 151,
+  "en": "Switch apps freely—Antigravity keeps running in the cloud sandbox and sends private lock-screen push notifications ("
+ },
+ {
+  "id": 152,
+  "en": "Switch away freely—Antigravity runs in the managed cloud sandbox, notifies you when it finishes or needs approval, and lets you open interactive previews ("
+ },
+ {
+  "id": 153,
+  "en": "Switch between desktop and mobile installers anytime on the"
+ },
+ {
+  "id": 154,
+  "en": "Switch in one tap between a unified All devices view, Remote Agents, and paired Remote Control machines on iOS and Android."
+ },
+ {
+  "id": 155,
+  "en": "Switching between All devices, Remote agents, and a paired MacBook Pro Remote Control session on iPhone 18 Pro and Pixel 11 Pro"
+ },
+ {
+  "id": 156,
+  "en": "Take Control"
+ },
+ {
+  "id": 157,
+  "en": "Take control"
+ },
+ {
+  "id": 158,
+  "en": "Tap a plugin and tap"
+ },
+ {
+  "id": 159,
+  "en": "Tap any plugin to view its status ("
+ },
+ {
+  "id": 160,
+  "en": "Tap the bottom composer ("
+ },
+ {
+  "id": 161,
+  "en": "Tap the computer and authenticate with biometrics, Face ID, Touch ID, passcode, or device screen lock (controlled by"
+ },
+ {
+  "id": 162,
+  "en": "Tap the message bar ("
+ },
+ {
+  "id": 163,
+  "en": "Tap the project selector to connect GitHub via in-app OAuth on a personal Google Account and pick a repository and branch—or start a standalone remote run without a project ("
+ },
+ {
+  "id": 164,
+  "en": "The Antigravity App composer showing the runtime switcher open with This Computer, Remote, and SSH Host options"
+ },
+ {
+  "id": 165,
+  "en": "The Antigravity App, Antigravity Mobile, and Antigravity CLI run on the same agent harness, so core capabilities carry across surfaces. This page starts with shared features across surfaces, then covers features specific to the"
+ },
+ {
+  "id": 166,
+  "en": "The mobile app delivers a focused one-handed layout for quick check-ins, with native system notifications that jump straight into a thread the moment input is needed. On larger screens, including open foldables and iPad, the layout expands into a side-by-side workspace to review, steer, and track parallel runs without losing your place, keeping conversations alongside an active thread or opening a plan, file, or code diff right next to the chat."
+ },
+ {
+  "id": 167,
+  "en": "The mobile app opens directly to a unified dashboard with pinned threads at the top and clear statuses showing what needs input, what is running, and what finished in the background. Background tasks take a backseat while work waiting on a decision stays upfront."
+ },
+ {
+  "id": 168,
+  "en": "These features are tailored to native"
+ },
+ {
+  "id": 169,
+  "en": "This table compares the Antigravity App, Antigravity Mobile, and Antigravity CLI:"
+ },
+ {
+  "id": 170,
+  "en": "Track active child agents from the status pill above the composer, open"
+ },
+ {
+  "id": 171,
+  "en": "Triage approvals, review diffs and live previews, connect plugins, and steer browser runs."
+ },
+ {
+  "id": 172,
+  "en": "Triage pending approvals across cloud Remote Agents and paired Remote Control machines from the Needs you filter, private push channels, and Android Bubbles."
+ },
+ {
+  "id": 173,
+  "en": "Turn on notifications"
+ },
+ {
+  "id": 174,
+  "en": "Two ways to run agents from mobile"
+ },
+ {
+  "id": 175,
+  "en": "Two-pane sidebar and conversation or diff inspector on iPad and unfolded iPhone Duo"
+ },
+ {
+  "id": 176,
+  "en": "Two-way Voice mode"
+ },
+ {
+  "id": 177,
+  "en": "Two-way real-time"
+ },
+ {
+  "id": 178,
+  "en": "Unblock agents safely from anywhere"
+ },
+ {
+  "id": 179,
+  "en": "Unfold Pixel 11 Pro Fold and 600dp+ Android foldables into a draggable two-pane layout with the live thread beside interactive HTML previews and diffs."
+ },
+ {
+  "id": 180,
+  "en": "Universal Links, deep links, and in-app QR scanner"
+ },
+ {
+  "id": 181,
+  "en": "Unlike chat-only mobile assistants that drop you onto a blank thread, Antigravity Mobile opens directly to your live dashboard grouped by"
+ },
+ {
+  "id": 182,
+  "en": "Unlock the host with biometrics or your device screen lock if prompted ("
+ },
+ {
+  "id": 183,
+  "en": "Unlock the host with biometrics or your device screen lock if prompted, then choose an online computer ("
+ },
+ {
+  "id": 184,
+  "en": "Use the tabs below to see how each core workflow behaves on mobile."
+ },
+ {
+  "id": 185,
+  "en": "Uses your computer’s browser setup (including live view and takeover on mobile)."
+ },
+ {
+  "id": 186,
+  "en": "View File"
+ },
+ {
+  "id": 187,
+  "en": "View options"
+ },
+ {
+  "id": 188,
+  "en": "Visit the"
+ },
+ {
+  "id": 189,
+  "en": "Voice on Antigravity Mobile"
+ },
+ {
+  "id": 190,
+  "en": "Voice run"
+ },
+ {
+  "id": 191,
+  "en": "Walk through cloud agents, Remote Control, approvals, Review Changes diffs, live browser streaming, adaptive foldable, iPhone Duo, and iPad split views, and plugins across Android and iOS."
+ },
+ {
+  "id": 192,
+  "en": "Watch live"
+ },
+ {
+  "id": 193,
+  "en": "Watch the narrated walkthrough and compare supported devices and plans in the"
+ },
+ {
+  "id": 194,
+  "en": "What is on mobile vs. desktop and CLI"
+ },
+ {
+  "id": 195,
+  "en": "What to do"
+ },
+ {
+  "id": 196,
+  "en": "When more than two paired computers are online, standby hosts appear as"
+ },
+ {
+  "id": 197,
+  "en": "When you enable"
+ },
+ {
+  "id": 198,
+  "en": "When your Cloud Agent or Remote Control session delegates work to background\nsubagents, each subagent appears as an inline card in the mobile conversation\ntimeline:"
+ },
+ {
+  "id": 199,
+  "en": "Where a feature works differently across the App, Mobile, and CLI, select your surface in the tabs. Your choice applies to every tab on this page and is remembered across the docs."
+ },
+ {
+  "id": 200,
+  "en": "Which devices and accounts work with Antigravity Mobile?"
+ },
+ {
+  "id": 201,
+  "en": "Work from anywhere"
+ },
+ {
+  "id": 202,
+  "en": "Workflows and UI"
+ },
+ {
+  "id": 203,
+  "en": "Yes, you can use Git worktrees in the Antigravity App and create or pick worktrees on paired Remote Control hosts from Antigravity Mobile."
+ },
+ {
+  "id": 204,
+  "en": "account ("
+ },
+ {
+  "id": 205,
+  "en": "account (for example, tap"
+ },
+ {
+  "id": 206,
+  "en": "account on Android (for example,"
+ },
+ {
+  "id": 207,
+  "en": "account on Android; iOS and iPadOS support coming soon), and turn on notifications so the separate"
+ },
+ {
+  "id": 208,
+  "en": "accounts (eligible"
+ },
+ {
+  "id": 209,
+  "en": "accounts are not supported on mobile (use the desktop"
+ },
+ {
+  "id": 210,
+  "en": "accounts can use Web and Mobile on Android when remote features are enabled; iOS and iPadOS coming soon), and the standalone Antigravity IDE is for personal Google Accounts only."
+ },
+ {
+  "id": 211,
+  "en": "accounts on Android (coming soon on iOS and iPadOS;"
+ },
+ {
+  "id": 212,
+  "en": "accounts when enabled by your administrator (off by default) in the"
+ },
+ {
+  "id": 213,
+  "en": "accounts with remote features enabled in the"
+ },
+ {
+  "id": 214,
+  "en": "accounts, and the standalone consumer Antigravity IDE is for\npersonal Google Accounts only."
+ },
+ {
+  "id": 215,
+  "en": "alerts reach your device right away."
+ },
+ {
+  "id": 216,
+  "en": "all work directly on mobile; uploading persistent project files and using the Google Drive file picker are configured on the desktop App or web."
+ },
+ {
+  "id": 217,
+  "en": "also lets agents work across apps like Gmail, Google Docs, Sheets, Slides, and more."
+ },
+ {
+  "id": 218,
+  "en": "and OAuth Marketplace"
+ },
+ {
+  "id": 219,
+  "en": "and any paired computer ("
+ },
+ {
+  "id": 220,
+  "en": "and apply automatically when you\nconnect over"
+ },
+ {
+  "id": 221,
+  "en": "and are accessible across the Antigravity App, Antigravity Mobile, and Antigravity CLI."
+ },
+ {
+  "id": 222,
+  "en": "and artifact previews"
+ },
+ {
+  "id": 223,
+  "en": "and authorize OAuth plugins in-app (on personal Google Accounts)."
+ },
+ {
+  "id": 224,
+  "en": "and choose your personal Google Account or eligible"
+ },
+ {
+  "id": 225,
+  "en": "and environment picker."
+ },
+ {
+  "id": 226,
+  "en": "and paired computers"
+ },
+ {
+  "id": 227,
+  "en": "and paired computers, see which plugins are"
+ },
+ {
+  "id": 228,
+  "en": "and sign in with the same"
+ },
+ {
+  "id": 229,
+  "en": "and tap"
+ },
+ {
+  "id": 230,
+  "en": "and toggle"
+ },
+ {
+  "id": 231,
+  "en": "and upgrade options where available) and on eligible Google Workspace accounts on Android with"
+ },
+ {
+  "id": 232,
+  "en": "anytime to connect Google Workspace, Build with Google, GitHub, and partner developer plugins."
+ },
+ {
+  "id": 233,
+  "en": "anytime to redirect the run."
+ },
+ {
+  "id": 234,
+  "en": "apps (Android, iOS, and iPadOS) or from\nany web browser."
+ },
+ {
+  "id": 235,
+  "en": "apps (see"
+ },
+ {
+  "id": 236,
+  "en": "apps so you can start, monitor, steer, and approve agentic work from anywhere."
+ },
+ {
+  "id": 237,
+  "en": "are authored on your desktop workstation or CLI and\nrun automatically when invoked on paired hosts."
+ },
+ {
+  "id": 238,
+  "en": "are not supported for"
+ },
+ {
+  "id": 239,
+  "en": "aren’t available (use a personal Google Account for GitHub-backed Remote Agents projects, or clone repositories locally in the Antigravity App, CLI, or IDE extensions). See"
+ },
+ {
+  "id": 240,
+  "en": "automatically finishes capturing active speech)."
+ },
+ {
+  "id": 241,
+  "en": "brings the Antigravity agent dashboard to native"
+ },
+ {
+  "id": 242,
+  "en": "browser cards as the agent works, then open interactive HTML previews ("
+ },
+ {
+  "id": 243,
+  "en": "button that approves and submits queued artifact comments."
+ },
+ {
+  "id": 244,
+  "en": "by default or"
+ },
+ {
+  "id": 245,
+  "en": "channels can alert you (with sensitive details redacted on locked screens by default) while runs continue in the background:"
+ },
+ {
+  "id": 246,
+  "en": "channels redact sensitive details on locked screens. On Android, notifications bundle into a single group, and you can answer clarifying questions directly from the notification shade or pop active threads into floating"
+ },
+ {
+  "id": 247,
+  "en": "checked off live), open interactive HTML pages and SVG previews directly in the app ("
+ },
+ {
+  "id": 248,
+  "en": "commands and skills, attachments, quoting, and voice dictation"
+ },
+ {
+  "id": 249,
+  "en": "commands and skills, or microphone dictation in any run."
+ },
+ {
+  "id": 250,
+  "en": "computer load\nautomatically, and you can invoke them manually by typing"
+ },
+ {
+  "id": 251,
+  "en": "computer. On"
+ },
+ {
+  "id": 252,
+  "en": "computers to interact or\nsign in directly."
+ },
+ {
+  "id": 253,
+  "en": "control"
+ },
+ {
+  "id": 254,
+  "en": "conversations ("
+ },
+ {
+  "id": 255,
+  "en": "conversations default to"
+ },
+ {
+  "id": 256,
+  "en": "countries and territories as Google Antigravity"
+ },
+ {
+  "id": 257,
+  "en": "dashboard:"
+ },
+ {
+  "id": 258,
+  "en": "deep links, built-in composer voice dictation, and inline PDFKit and video viewers."
+ },
+ {
+  "id": 259,
+  "en": "desktop App, CLI, or Googlebook hosts (or tap"
+ },
+ {
+  "id": 260,
+  "en": "details, see"
+ },
+ {
+  "id": 261,
+  "en": "devices."
+ },
+ {
+  "id": 262,
+  "en": "diffs on the right."
+ },
+ {
+  "id": 263,
+  "en": "diffs or interactive previews on the right\n(with a draggable hinge-aware divider on foldables such as Pixel Fold):"
+ },
+ {
+  "id": 264,
+  "en": "diffs or interactive previews with a draggable divider, and use"
+ },
+ {
+  "id": 265,
+  "en": "diffs right in the thread."
+ },
+ {
+  "id": 266,
+  "en": "diffs, and approve actions without opening a laptop."
+ },
+ {
+  "id": 267,
+  "en": "diffs, and approve local commands right from your device."
+ },
+ {
+  "id": 268,
+  "en": "diffs, and plugins."
+ },
+ {
+  "id": 269,
+  "en": "diffs, interactive artifact previews, inline PDFs, or HTML embeds on the right."
+ },
+ {
+  "id": 270,
+  "en": "diffs—automatically arranged side by side on unfolded foldables, iPhone Duo, and iPad:"
+ },
+ {
+  "id": 271,
+  "en": "directly in the Android and iOS apps)"
+ },
+ {
+  "id": 272,
+  "en": "during onboarding (or enable notifications later in"
+ },
+ {
+  "id": 273,
+  "en": "eligible Google Account"
+ },
+ {
+  "id": 274,
+  "en": "eligible account"
+ },
+ {
+  "id": 275,
+  "en": "enabled (coming soon on iOS and iPadOS; GitHub repository connections and OAuth Marketplace plugins on Remote Agents require a personal Google Account—see"
+ },
+ {
+  "id": 276,
+  "en": "enabled (see"
+ }
+]

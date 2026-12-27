@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "(Allowed in sandbox under Request Review and Auto when the sandbox is available)"
+ },
+ {
+  "id": 2,
+  "en": "(App) or"
+ },
+ {
+  "id": 3,
+  "en": "(Meta), for example with"
+ },
+ {
+  "id": 4,
+  "en": "(adding inline comments if needed), and press"
+ },
+ {
+  "id": 5,
+  "en": "(always ask if no sandbox)"
+ },
+ {
+  "id": 6,
+  "en": "(consolidated\nwith the former"
+ },
+ {
+  "id": 7,
+  "en": "(every command asks if no sandbox)"
+ },
+ {
+  "id": 8,
+  "en": "(for built-in"
+ },
+ {
+  "id": 9,
+  "en": "(inherits native shell colors), or"
+ },
+ {
+  "id": 10,
+  "en": "(not the App),\ngenerated from the shared command registry."
+ },
+ {
+  "id": 11,
+  "en": "(not the CLI),\ngenerated from the shared command registry. For commands shared with the\nAntigravity CLI, refer to"
+ },
+ {
+  "id": 12,
+  "en": "(or click outside the field), and click"
+ },
+ {
+  "id": 13,
+  "en": "(or make an initial commit first)."
+ },
+ {
+  "id": 14,
+  "en": "(or pass any unique ID\nprefix, such as"
+ },
+ {
+  "id": 15,
+  "en": "(owner read/write) file at"
+ },
+ {
+  "id": 16,
+  "en": "(path"
+ },
+ {
+  "id": 17,
+  "en": "(personal defaults). Run"
+ },
+ {
+  "id": 18,
+  "en": "(runs all commands without restrictions) in CLI"
+ },
+ {
+  "id": 19,
+  "en": "(runs commands in the remote\nsandbox and asks before sensitive operations) or"
+ },
+ {
+  "id": 20,
+  "en": "(skills, rules,\nsubagents, plugins, hooks, and MCP) in the"
+ },
+ {
+  "id": 21,
+  "en": "(such as plans and walkthroughs), scratch files, and bookmarks from the source conversation’s current state into the new conversation’s artifact folder (up to 256 MiB / 2,000 files, skipping"
+ },
+ {
+  "id": 22,
+  "en": "(the branch icon next to"
+ },
+ {
+  "id": 23,
+  "en": "(the red square) in an empty message box to stop\nthe agent while it is working, or run"
+ },
+ {
+  "id": 24,
+  "en": "(trash) icon in the"
+ },
+ {
+  "id": 25,
+  "en": "(uses the isolated terminal sandbox when available; labeled"
+ },
+ {
+  "id": 26,
+  "en": "(within your user configuration directory)."
+ },
+ {
+  "id": 27,
+  "en": "(without modifying the original folder; falls back to the current commit with a warning if copying fails)."
+ },
+ {
+  "id": 28,
+  "en": "(workspace only if no sandbox)"
+ },
+ {
+  "id": 29,
+  "en": "(workspace) or"
+ },
+ {
+  "id": 30,
+  "en": ") and a\ndark scheme ("
+ },
+ {
+  "id": 31,
+  "en": ") and click"
+ },
+ {
+  "id": 32,
+  "en": ") and point to"
+ },
+ {
+  "id": 33,
+  "en": ") are supported in"
+ },
+ {
+  "id": 34,
+  "en": ") at the prompt to branch from the current point."
+ },
+ {
+  "id": 35,
+  "en": ") closes the focused split pane instead, or\nleaves the conversation if the view isn’t split."
+ },
+ {
+  "id": 36,
+  "en": ") for scripts."
+ },
+ {
+  "id": 37,
+  "en": ") in the CLI are available in local sessions only and\naren’t supported in remote conversations yet."
+ },
+ {
+  "id": 38,
+  "en": ") in the prompt box and press"
+ },
+ {
+  "id": 39,
+  "en": ") only"
+ },
+ {
+  "id": 40,
+  "en": ") only. They aren’t available for Google Workspace,"
+ },
+ {
+  "id": 41,
+  "en": ") or right-click the row, and point to"
+ },
+ {
+  "id": 42,
+  "en": ") quotes that\nselection instead of only focusing the input. On some plans, voice input records\nonly while you hold"
+ },
+ {
+  "id": 43,
+  "en": ") to branch\nthe active conversation into a new conversation ID:"
+ },
+ {
+  "id": 44,
+  "en": ") to open the"
+ },
+ {
+  "id": 45,
+  "en": ") to open the conversation picker and switch between the\noriginal thread and any forks."
+ },
+ {
+  "id": 46,
+  "en": ") when your terminal’s\nbackground changes. Until your terminal reports its background,"
+ },
+ {
+  "id": 47,
+  "en": ") with your personal Google Account."
+ },
+ {
+  "id": 48,
+  "en": "),\nand (on Google AI Pro and Ultra) configure default"
+ },
+ {
+  "id": 49,
+  "en": "), and hard-refresh the browser tab so the EventSource stream\nreconnects to the local server."
+ },
+ {
+  "id": 50,
+  "en": "), back/forward, and zoom are handled by your\nbrowser."
+ },
+ {
+  "id": 51,
+  "en": "), commands run without prompting inside the sandbox, running outside the sandbox requires approval, and the agent can read and write the workspace and temp directories (asking before anything else). When the terminal sandbox isn’t available ("
+ },
+ {
+  "id": 52,
+  "en": "), maximize side panel\n("
+ },
+ {
+  "id": 53,
+  "en": "), noting that"
+ },
+ {
+  "id": 54,
+  "en": "), terminal commands run inside the isolated sandbox with access restricted to your workspace and temp directories and"
+ },
+ {
+  "id": 55,
+  "en": "), terminal commands run without prompting inside the"
+ },
+ {
+  "id": 56,
+  "en": "), the sandbox is off and every terminal command requires approval."
+ },
+ {
+  "id": 57,
+  "en": "), the sandbox is off, every terminal command requires approval, and file access is limited to the workspace without asking."
+ },
+ {
+  "id": 58,
+  "en": "), the sandboxed preset still appears as"
+ },
+ {
+  "id": 59,
+  "en": "), workspace directories, and project."
+ },
+ {
+  "id": 60,
+  "en": "), you can add your own Gemini API key from"
+ },
+ {
+  "id": 61,
+  "en": "), you can optionally add a personal Gemini API key under"
+ },
+ {
+  "id": 62,
+  "en": "). Add"
+ },
+ {
+  "id": 63,
+  "en": "). Ignored by other color schemes."
+ },
+ {
+  "id": 64,
+  "en": "). With"
+ },
+ {
+  "id": 65,
+  "en": "). Zero external npm packages or API keys required."
+ },
+ {
+  "id": 66,
+  "en": "): Runs all commands without asking."
+ },
+ {
+  "id": 67,
+  "en": "): Runs commands in the cloud sandbox and asks for confirmation before sensitive operations."
+ },
+ {
+  "id": 68,
+  "en": ",\nAntigravity agents invoke it through the built-in image generation subagent as\nyou build."
+ },
+ {
+  "id": 69,
+  "en": ",\npersonal Google Accounts only; refer to"
+ },
+ {
+  "id": 70,
+  "en": ",\nterminal, and zoom level:"
+ },
+ {
+  "id": 71,
+  "en": ", a live bouncing-ball prediction market game, from an empty\nfolder using"
+ },
+ {
+  "id": 72,
+  "en": ", a message sent while the agent is working is\nqueued if your"
+ },
+ {
+  "id": 73,
+  "en": ", and Server-Sent Events, plus"
+ },
+ {
+  "id": 74,
+  "en": ", and rewind"
+ },
+ {
+  "id": 75,
+  "en": ", and the CLI\nupdates and installs from"
+ },
+ {
+  "id": 76,
+  "en": ", and type"
+ },
+ {
+  "id": 77,
+  "en": ", ask Antigravity to restart\nBounceOdds; in the"
+ },
+ {
+  "id": 78,
+  "en": ", associates the\nforked conversation with that project, adds the project’s local folders to the\nactive session, and prints the"
+ },
+ {
+  "id": 79,
+  "en": ", before"
+ },
+ {
+  "id": 80,
+  "en": ", before the separate"
+ },
+ {
+  "id": 81,
+  "en": ", check the terminal running"
+ },
+ {
+  "id": 82,
+  "en": ", for\nlocal conversations) or in"
+ },
+ {
+  "id": 83,
+  "en": ", manage"
+ },
+ {
+  "id": 84,
+  "en": ", one"
+ },
+ {
+  "id": 85,
+  "en": ", or enterprise-managed accounts. Organizations should use Gemini Enterprise or Pay As You Go on Google Cloud instead."
+ },
+ {
+  "id": 86,
+  "en": ", or managed enterprise accounts."
+ },
+ {
+  "id": 87,
+  "en": ", or managed enterprise accounts. To use a Gemini API key in the terminal instead, refer to"
+ },
+ {
+  "id": 88,
+  "en": ", or update the CLI."
+ },
+ {
+  "id": 89,
+  "en": ", pressing"
+ },
+ {
+  "id": 90,
+  "en": ", pulled\ndirectly from the shared command registry. For surface-specific commands, switch\ntabs above."
+ },
+ {
+  "id": 91,
+  "en": ", such as a\nfile or a"
+ },
+ {
+  "id": 92,
+  "en": ", the CLI\nswitches between a light scheme ("
+ },
+ {
+  "id": 93,
+  "en": ", the separate"
+ },
+ {
+  "id": 94,
+  "en": ", which is selected by default (in"
+ },
+ {
+  "id": 95,
+  "en": ", you stay signed in to your Google Account, and"
+ },
+ {
+  "id": 96,
+  "en": ".\nFor the full list of default bindings and flags, refer to"
+ },
+ {
+  "id": 97,
+  "en": ".\nThis build guide draws clean-room inspiration from"
+ },
+ {
+  "id": 98,
+  "en": ".\nTurn on"
+ },
+ {
+  "id": 99,
+  "en": ". All commands\nbelow work in both the"
+ },
+ {
+  "id": 100,
+  "en": ". Antigravity creates a new top-level conversation from the side\nquestion’s history, carries over any unsent draft or attachments, and closes the\nside question tab."
+ },
+ {
+  "id": 101,
+  "en": ". Antigravity drafts a reviewable"
+ },
+ {
+  "id": 102,
+  "en": ". Both download\nrelease files from"
+ },
+ {
+  "id": 103,
+  "en": ". Choosing"
+ },
+ {
+  "id": 104,
+  "en": ". Earlier CLI\nversions listed"
+ },
+ {
+  "id": 105,
+  "en": ". For details on switching between branches and forking in the Antigravity App, see"
+ },
+ {
+  "id": 106,
+  "en": ". For every CLI command,\nincluding utilities such as"
+ },
+ {
+  "id": 107,
+  "en": ". If these are\nblocked,"
+ },
+ {
+  "id": 108,
+  "en": ". One"
+ },
+ {
+  "id": 109,
+  "en": ". Open"
+ },
+ {
+  "id": 110,
+  "en": ". Select a tab to see shortcuts for each surface."
+ },
+ {
+  "id": 111,
+  "en": ". Select any command to\nrecord a new key combination, add or remove bindings, or reset shortcuts back to\ntheir defaults. If a combination conflicts with another command, the recorder\nhighlights the conflict before saving."
+ },
+ {
+  "id": 112,
+  "en": ". The list groups shortcuts into"
+ },
+ {
+  "id": 113,
+  "en": ". This branches from the\nlatest step, including while a turn is running (any in-progress steps are\ncanceled in the new branch)."
+ },
+ {
+  "id": 114,
+  "en": ". To use your API key again later, paste and save it again and relaunch."
+ },
+ {
+  "id": 115,
+  "en": ". You can also pull a subject out of an\nexisting image and drop the resulting PNGs straight into your project folder\nand components."
+ },
+ {
+  "id": 116,
+  "en": "/btw command guide"
+ },
+ {
+  "id": 117,
+  "en": "/generative_ui command guide"
+ },
+ {
+  "id": 118,
+  "en": "/grill-me command guide"
+ },
+ {
+  "id": 119,
+  "en": "/plan + /browser"
+ },
+ {
+  "id": 120,
+  "en": "/plan command guide"
+ },
+ {
+  "id": 121,
+  "en": "/swarm runs named workers that divide a task across packages, coordinate on a shared board, and report to a verifier."
+ },
+ {
+  "id": 122,
+  "en": "1. Server physics"
+ },
+ {
+  "id": 123,
+  "en": "2. Live odds"
+ },
+ {
+  "id": 124,
+  "en": "3. Canvas UI"
+ },
+ {
+  "id": 125,
+  "en": "5-Slot Arcade"
+ },
+ {
+  "id": 126,
+  "en": "8 Dec 2026"
+ },
+ {
+  "id": 127,
+  "en": ":\nAvoids package downloads, build pipelines, and version drift so the server and\nclient start immediately with"
+ },
+ {
+  "id": 128,
+  "en": ":\nFollow a step-by-step build guide that uses"
+ },
+ {
+  "id": 129,
+  "en": ":\nRunning deterministic"
+ },
+ {
+  "id": 130,
+  "en": ":\nclick the"
+ },
+ {
+  "id": 131,
+  "en": ": A saved key is stored per OS user login rather than per Google Account, though it is only activated when you are signed in with an eligible personal Google Account."
+ },
+ {
+  "id": 132,
+  "en": ": Add your key in"
+ },
+ {
+  "id": 133,
+  "en": ": Antigravity App sends requests directly to the public Gemini Developer API. Custom Gemini-compatible base URLs ("
+ },
+ {
+  "id": 134,
+  "en": ": Catches real UI,\nSSE, and console issues once the core logic is already proven green."
+ },
+ {
+  "id": 135,
+  "en": ": Configure preferences, including"
+ },
+ {
+  "id": 136,
+  "en": ": Confirm the local server is\nstill listening (in the"
+ },
+ {
+  "id": 137,
+  "en": ": Create reusable workflows and\npersistent instructions for your team."
+ },
+ {
+  "id": 138,
+  "en": ": Defining exact\nruntime constraints (zero npm dependencies,"
+ },
+ {
+  "id": 139,
+  "en": ": Explore all slash commands by\ntask and surface availability."
+ },
+ {
+  "id": 140,
+  "en": ": Installing as a standalone desktop PWA uses the\nsame shortcuts above. In a regular browser tab, browser-reserved keys switch to\nthese alternates:"
+ },
+ {
+  "id": 141,
+  "en": ": Keeping\nserver physics, pricing math, bot logic, and Canvas rendering tightly scoped\nin one focused plan."
+ },
+ {
+  "id": 142,
+  "en": ": Keeps the local game server\nrestricted to your machine while staying directly reachable for"
+ },
+ {
+  "id": 143,
+  "en": ": Keys aren’t tested when saved. If a key is invalid, revoked, or lacks access to a model, requests fail when you send a message. Check the key in"
+ },
+ {
+  "id": 144,
+  "en": ": Look up every CLI command, default\nkeybinding, and command-line flag."
+ },
+ {
+  "id": 145,
+  "en": ": New/reopen/close tab ("
+ },
+ {
+  "id": 146,
+  "en": ": Not supported for Google Workspace,"
+ },
+ {
+  "id": 147,
+  "en": ": One-page quick reference for keyboard\nshortcuts, CLI launch flags, slash commands, and customization file paths."
+ },
+ {
+  "id": 148,
+  "en": ": Opens the chat-only rewind picker. It works like"
+ },
+ {
+  "id": 149,
+  "en": ": Opens transcript mode, where you can\nscroll, search, and rewind the conversation."
+ },
+ {
+  "id": 150,
+  "en": ": Paste the new key into"
+ },
+ {
+  "id": 151,
+  "en": ": Running the pegboard simulation on the server\nprevents client desync and lets"
+ },
+ {
+  "id": 152,
+  "en": ": Runs in a single thread (no parallel workers) on\nany model, including"
+ },
+ {
+  "id": 153,
+  "en": ": Saving a key enables it at the next launch—there is no toggle to pause a saved key without deleting it, no per-conversation switch, and no automatic fallback to your Antigravity plan quota if the key hits a quota or rate limit or fails authentication. To switch back to your plan, delete the key and relaunch; to use the key again, re-enter it and relaunch."
+ },
+ {
+  "id": 154,
+  "en": ": Saving, replacing, or deleting a key takes effect only after you relaunch Antigravity App (routing is locked in at startup)."
+ },
+ {
+  "id": 155,
+  "en": ": Set up the Antigravity App or\nAntigravity CLI and run your first task."
+ },
+ {
+  "id": 156,
+  "en": ": Stored in a"
+ },
+ {
+  "id": 157,
+  "en": ": Stored in your operating system’s credential manager or keychain under the"
+ },
+ {
+  "id": 158,
+  "en": ": The Antigravity App checks for updates at"
+ },
+ {
+  "id": 159,
+  "en": ": The verification server from the build\nstep may still be running, or another local app is bound to"
+ },
+ {
+  "id": 160,
+  "en": ": There is no enable/disable toggle or per-conversation switch. Click the"
+ },
+ {
+  "id": 161,
+  "en": ": Unlike Antigravity CLI, Antigravity App requires you to remain signed in to your personal Google Account so account settings, cloud conversations, and non-model features continue to work."
+ },
+ {
+  "id": 162,
+  "en": ": Using"
+ },
+ {
+  "id": 163,
+  "en": ": View model quota, toggle AI credit overages, configure a personal\nGemini API key under"
+ },
+ {
+  "id": 164,
+  "en": ": Viewing API key status and saving or deleting keys are blocked over"
+ },
+ {
+  "id": 165,
+  "en": ": When the"
+ },
+ {
+  "id": 166,
+  "en": ": When your key is active, local conversations can only use Gemini models available on the Gemini Developer API. Third-party partner models (such as Claude and OpenAI models) are unavailable in local conversations until you delete the key and relaunch."
+ },
+ {
+  "id": 167,
+  "en": ": ask read-only side\nquestions while the agent works, and continue them as full conversations in\nthe App."
+ },
+ {
+  "id": 168,
+  "en": ": at the bottom of the agent response you want to\nbranch from, click"
+ },
+ {
+  "id": 169,
+  "en": ": at the top right of the conversation, click"
+ },
+ {
+  "id": 170,
+  "en": ": available for Git repositories. Creates a new\nGit worktree in the same project from the current commit and copies your\nuncommitted (staged, unstaged, and untracked) changes into it without\nmodifying the original folder."
+ },
+ {
+  "id": 171,
+  "en": ": branch a conversation from the latest\nresponse or an earlier turn to explore an alternative approach."
+ },
+ {
+  "id": 172,
+  "en": ": branch a conversation into a full\nparallel session in the current folder, a new Git worktree, or the CLI."
+ },
+ {
+  "id": 173,
+  "en": ": click the"
+ },
+ {
+  "id": 174,
+  "en": ": click the parent conversation title\ninside the"
+ },
+ {
+  "id": 175,
+  "en": ": conversation forking in the App and"
+ },
+ {
+  "id": 176,
+  "en": ": expand"
+ },
+ {
+  "id": 177,
+  "en": ": hover over a conversation in the sidebar, click"
+ },
+ {
+  "id": 178,
+  "en": ": if you open a conversation that’s already active\nin another CLI window on the same machine, the CLI displays a banner\nsuggesting"
+ },
+ {
+  "id": 179,
+  "en": ": in the Antigravity\nApp, fork from any completed agent turn, the conversation header menu, or any\nconversation in the left sidebar. In the Antigravity CLI, run"
+ },
+ {
+  "id": 180,
+  "en": ": in the Antigravity App,\ncontinue any finished"
+ },
+ {
+  "id": 181,
+  "en": ": in the Antigravity App, click the"
+ },
+ {
+  "id": 182,
+  "en": ": in the App, conversations driven directly by an\nexecutable custom agent can’t be forked. In the CLI,"
+ },
+ {
+  "id": 183,
+  "en": ": in the CLI,"
+ },
+ {
+  "id": 184,
+  "en": ": keeps working in the same project folder\nwithout copying or rewinding files."
+ },
+ {
+  "id": 185,
+  "en": ": organize folders, Git worktrees, and CLI\nproject configurations for"
+ },
+ {
+  "id": 186,
+  "en": ": rewind, list, clean,\nand compact saved CLI conversations."
+ },
+ {
+  "id": 187,
+  "en": ": run the"
+ },
+ {
+  "id": 188,
+  "en": ": search, group,\nand switch between original and forked conversations in the CLI."
+ },
+ {
+  "id": 189,
+  "en": ": summarize long\nconversations into a checkpoint to reclaim context window space."
+ },
+ {
+  "id": 190,
+  "en": ": the per-turn"
+ },
+ {
+  "id": 191,
+  "en": ": when your project folder in the\nAntigravity App is a Git repository, you can fork in the current folder or\ncreate a new Git worktree so both branches edit files independently."
+ },
+ {
+  "id": 192,
+  "en": "; consolidated\nwith the former"
+ },
+ {
+  "id": 193,
+  "en": "; earlier versions had a separate"
+ },
+ {
+  "id": 194,
+  "en": "; new Git worktree at the current commit with your uncommitted (staged, unstaged, and untracked) changes copied in for"
+ },
+ {
+  "id": 195,
+  "en": "; previously"
+ },
+ {
+  "id": 196,
+  "en": "; switches between"
+ },
+ {
+  "id": 197,
+  "en": "; workspace files stay untouched)."
+ },
+ {
+  "id": 198,
+  "en": "A /grill-me question card above the Antigravity App message box asking which plan limits from docs/bookmarks-api-guide.pdf to enforce, with the recommended answer listed first, an Other write-in option, and Skip and Submit buttons"
+ },
+ {
+  "id": 199,
+  "en": "A browser screenshot of the Gemini 4 Argon blog post open as an image artifact in the Antigravity App, with the hero image region selected and a comment box reading Make this image wider so the wordmark stands out, with Cancel and Add Comment buttons"
+ },
+ {
+  "id": 200,
+  "en": "A for due diligence."
+ },
+ {
+  "id": 201,
+  "en": "A fork copies your conversation state up to the branch point while keeping live\nbackground processes isolated:"
+ },
+ {
+  "id": 202,
+  "en": "A walkthrough for the GET /v1/bookmarks/:id endpoint open in the side panel of the Antigravity App, showing Changes Made and Validation Results with npm test output of 5 passing tests"
+ },
+ {
+  "id": 203,
+  "en": "A walkthrough titled Google Antigravity Homepage Walkthrough open in the Antigravity App, with an embedded browser screenshot of the homepage hero section, a caption, and a note summarizing what the agent checked"
+ },
+ {
+  "id": 204,
+  "en": "API Keys"
+ },
+ {
+  "id": 205,
+  "en": "API Keys section under Settings > Models in Antigravity App showing an active masked Gemini API key above model quota cards."
+ },
+ {
+  "id": 206,
+  "en": "Accept IDE edits"
+ },
+ {
+  "id": 207,
+  "en": "Accept waiting agent step"
+ },
+ {
+  "id": 208,
+  "en": "Across every workflow, you’ll see richer visual quality, faster generation,\ncrisper text rendering, and stronger multi-turn and subject consistency, so you\ncan refine a mockup step by step without the rest of the layout drifting. Here\nis what Nano Banana 3 unlocks in Google Antigravity:"
+ },
+ {
+  "id": 209,
+  "en": "Add\nFolder"
+ },
+ {
+  "id": 210,
+  "en": "Added Save Image to the built-in browser context menu so you can right-click an image and select Save Image to save it directly to your configured download folder."
+ },
+ {
+  "id": 211,
+  "en": "Added a Learn more link to prepaid credit exhaustion and disabled overage billing banners, and added a Get more access button for Google Workspace users."
+ },
+ {
+  "id": 212,
+  "en": "Added support for exporting OpenTelemetry traces and logs to your own collector when enabled using environment variables, giving organizations visibility into token usage, latency, and errors."
+ },
+ {
+  "id": 213,
+  "en": "Added the /feedback slash command to the message box slash menu so you can open the feedback dialog directly without sending a message to the agent."
+ },
+ {
+  "id": 214,
+  "en": "Added the PolicyMate partner plugin to the Marketplace, and updated the InVideo plugin to run as a hosted MCP server with no local installation required."
+ },
+ {
+  "id": 215,
+  "en": "After signing in with a personal Google Account in the desktop"
+ },
+ {
+  "id": 216,
+  "en": "Agent and session control"
+ },
+ {
+  "id": 217,
+  "en": "All 21 use cases"
+ },
+ {
+  "id": 218,
+  "en": "All folders (Git repositories and plain folders). Shown as"
+ },
+ {
+  "id": 219,
+  "en": "Always on, file-scoped, or"
+ },
+ {
+  "id": 220,
+  "en": "An Antigravity App response listing HTTP status codes returned by bookmarks.js, with the 400 status code bullet selected and a floating Quote button next to the selection"
+ },
+ {
+  "id": 221,
+  "en": "An Implementation Plan open in the side panel of the Antigravity App with a passage highlighted, an inline comment box reading Use the same 404 body as DELETE so clients only handle one shape with Cancel and Add Comment buttons, and a 1 Comment chip above the message box"
+ },
+ {
+  "id": 222,
+  "en": "An artifact is a structured deliverable created by the agent to accomplish its task and communicate its progress and thinking to you."
+ },
+ {
+  "id": 223,
+  "en": "Annotate browser screenshots"
+ },
+ {
+  "id": 224,
+  "en": "Annotate page screenshots"
+ },
+ {
+  "id": 225,
+  "en": "Answers in a separate read-only fork and leaves your main conversation untouched."
+ },
+ {
+  "id": 226,
+  "en": "Antigravity\nApp"
+ },
+ {
+  "id": 227,
+  "en": "Antigravity App (desktop,"
+ },
+ {
+  "id": 228,
+  "en": "Antigravity App model selector menu when a personal Gemini API key is active, listing Gemini models with the Using your Gemini API key note and Manage API Key shortcut."
+ },
+ {
+  "id": 229,
+  "en": "Antigravity App slash commands"
+ },
+ {
+  "id": 230,
+  "en": "Antigravity CLI - Hero image"
+ },
+ {
+  "id": 231,
+  "en": "Antigravity CLI slash commands"
+ },
+ {
+  "id": 232,
+  "en": "Antigravity IDE extensions bring Google's agentic development platform directly into your favorite editor."
+ },
+ {
+  "id": 233,
+  "en": "Antigravity already runs the unit tests during the build and can start or\nrestart the local server for you directly from the conversation. If the\nserver isn’t running yet, ask Antigravity to start or restart BounceOdds on\nport"
+ },
+ {
+  "id": 234,
+  "en": "Antigravity asks before the browser subagent opens a site or downloads a file from a domain that you haven't allowed."
+ },
+ {
+  "id": 235,
+  "en": "Antigravity gives you access to leading frontier reasoning models from Google DeepMind and partner providers."
+ },
+ {
+  "id": 236,
+  "en": "Antigravity is Google's next-generation, agent-first platform. It's designed to be the primary home for high-velocity, autonomous development workflows."
+ },
+ {
+  "id": 237,
+  "en": "Antigravity pauses\nafter writing"
+ },
+ {
+  "id": 238,
+  "en": "Antigravity uses a unified fine-grained permission engine to evaluate sensitive tool operations across Deny, Ask, and Allow access lists."
+ },
+ {
+  "id": 239,
+  "en": "Antigravity’s Teamwork multi-agent framework is powering breakthroughs in mathematics, hardware simulation, open source optimization, and beyond."
+ },
+ {
+  "id": 240,
+  "en": "Any completed turn"
+ },
+ {
+  "id": 241,
+  "en": "App and CLI updates and installers"
+ },
+ {
+  "id": 242,
+  "en": "Approve all generated artifacts in the Review panel."
+ },
+ {
+  "id": 243,
+  "en": "Approve or reject a tool, command, or artifact confirmation prompt."
+ },
+ {
+  "id": 244,
+  "en": "Approve the waiting subagent’s request."
+ },
+ {
+  "id": 245,
+  "en": "Architect with /plan"
+ },
+ {
+  "id": 246,
+  "en": "Archive conversation"
+ },
+ {
+  "id": 247,
+  "en": "As developers, we often work in terminal user interfaces (TUIs) and text-first environments."
+ },
+ {
+  "id": 248,
+  "en": "As the adoption of Google Antigravity has scaled, we've seen people bring Antigravity far more than code."
+ },
+ {
+  "id": 249,
+  "en": "Ask a quick question without interrupting the agent"
+ },
+ {
+  "id": 250,
+  "en": "Ask a read-only side question without interrupting the active turn or adding to history."
+ },
+ {
+  "id": 251,
+  "en": "Ask a side question about selection"
+ },
+ {
+  "id": 252,
+  "en": "Ask the agent to verify a local page, and the browser subagent opens your app in the side-panel browser, clicks through the flow, and checks console errors."
+ },
+ {
+  "id": 253,
+  "en": "Ask with /btw"
+ },
+ {
+  "id": 254,
+  "en": "Attach files, directories, rules, and other context directly to a prompt."
+ },
+ {
+  "id": 255,
+  "en": "Audit data in notebooks with explicit permission controls"
+ },
+ {
+  "id": 256,
+  "en": "Audit modules in parallel and enforce repo conventions"
+ },
+ {
+  "id": 257,
+  "en": "Audit parallel tabs"
+ },
+ {
+  "id": 258,
+  "en": "Automated testing and sandboxing"
+ },
+ {
+  "id": 259,
+  "en": "Automation guide"
+ },
+ {
+  "id": 260,
+  "en": "Available\non"
+ },
+ {
+  "id": 261,
+  "en": "Billing and routing when API key is active"
+ },
+ {
+  "id": 262,
+  "en": "Bounce chimes and mute toggle (quick tweak)"
+ },
+ {
+  "id": 263,
+  "en": "BounceOdds dark-glass pegboard game showing a glowing bouncing ball, live Left vs. Right odds sparkline, 50-share trading controls, and automated bot tape feed."
+ },
+ {
+  "id": 264,
+  "en": "BounceOdds walkthrough: type /plan in a clean folder, review the implementation plan covering server physics, live odds streaming, and rival bots, click Proceed to build and test the app, and run one /browser smoke check placing a 50-share play-money trade. The video has sound. Parts of the video are sped up."
+ },
+ {
+  "id": 265,
+  "en": "Branch a conversation at the latest response or an earlier turn in the Google Antigravity App and the Antigravity CLI to explore alternative approaches without losing your original thread."
+ },
+ {
+  "id": 266,
+  "en": "Branch an existing conversation into a new, independent conversation so you can\ntest an alternative approach, compare two implementations side by side, or\nrewind to an earlier turn without modifying your original thread."
+ },
+ {
+  "id": 267,
+  "en": "Branch from an earlier message"
+ },
+ {
+  "id": 268,
+  "en": "Branch from the latest response or an earlier turn"
+ },
+ {
+  "id": 269,
+  "en": "Branch the current conversation"
+ },
+ {
+  "id": 270,
+  "en": "Branch with /fork"
+ },
+ {
+  "id": 271,
+  "en": "Branches the conversation in the same folder and project. No files are copied or changed."
+ },
+ {
+  "id": 272,
+  "en": "Bring your own Gemini API key"
+ },
+ {
+  "id": 273,
+  "en": "Bring-your-own-endpoint in the Antigravity App (custom Gemini-compatible endpoints are supported in"
+ },
+ {
+  "id": 274,
+  "en": "Bring-your-own-key (BYOK) for enterprise or Google Workspace accounts, third-party model providers, or cloud conversations"
+ },
+ {
+  "id": 275,
+  "en": "Browse all branches interactively"
+ },
+ {
+  "id": 276,
+  "en": "Browse the Marketplace tab in Customizations to install Google Workspace plugins for Docs, Sheets, Slides, Drive, and Calendar."
+ },
+ {
+  "id": 277,
+  "en": "Browse workspace skills"
+ },
+ {
+  "id": 278,
+  "en": "Browse your prompt history."
+ },
+ {
+  "id": 279,
+  "en": "Browser access"
+ },
+ {
+  "id": 280,
+  "en": "Browser use guide"
+ },
+ {
+  "id": 281,
+  "en": "Browser-owned in a tab"
+ },
+ {
+  "id": 282,
+  "en": "Browsing and rewinding with transcript mode"
+ },
+ {
+  "id": 283,
+  "en": "Build BounceOdds, a live bouncing-ball prediction market game in Node.js and HTML5 Canvas with zero npm dependencies, using /plan to lock down architecture and /browser for a targeted smoke check."
+ },
+ {
+  "id": 284,
+  "en": "Build BounceOdds, a zero-dependency Node.js and HTML5 Canvas prediction market game with live SSE odds and three rival bots, using /plan to lock down architecture and /browser for a targeted smoke check."
+ },
+ {
+  "id": 285,
+  "en": "Build a live bouncing-ball odds game"
+ },
+ {
+  "id": 286,
+  "en": "Build a live bouncing-ball odds game Antigravity App Learn"
+ },
+ {
+  "id": 287,
+  "en": "Build a live bouncing-ball odds game | Google Antigravity Docs"
+ },
+ {
+  "id": 288,
+  "en": "Build and manage Whenever workflow automations from Antigravity: write and save workflows, turn them on, and read the results of past runs."
+ },
+ {
+  "id": 289,
+  "en": "Build and verify UI in the built-in browser"
+ },
+ {
+  "id": 290,
+  "en": "Build interactive diagrams"
+ },
+ {
+  "id": 291,
+  "en": "Build responsive UIs, then have the browser subagent click through flows, capture screenshots, and report console errors."
+ },
+ {
+  "id": 292,
+  "en": "Build with Google guide"
+ },
+ {
+  "id": 293,
+  "en": "Build, verify, and run Gemini-powered AI agents with Google Antigravity. Available free on macOS, Windows, and Linux as a Desktop App, IDE, CLI, and Python SDK."
+ },
+ {
+  "id": 294,
+  "en": "Built for every builder"
+ },
+ {
+  "id": 295,
+  "en": "Buy\nLeft"
+ },
+ {
+  "id": 296,
+  "en": "Buy Right"
+ },
+ {
+  "id": 297,
+  "en": "CLI shortcuts are the same on macOS, Windows, and Linux. On macOS, shortcuts\nthat use"
+ },
+ {
+  "id": 298,
+  "en": "CLI workflow phases guide"
+ },
+ {
+  "id": 299,
+  "en": "Cancel active response"
+ },
+ {
+  "id": 300,
+  "en": "Check your project Customizations section to verify every global and workspace skill and rule loaded from .agents/ and AGENTS.md."
+ },
+ {
+  "id": 301,
+  "en": "Checking usage from your shell"
+ },
+ {
+  "id": 302,
+  "en": "Choose a folder or worktree destination"
+ },
+ {
+  "id": 303,
+  "en": "Choose a model guide"
+ },
+ {
+  "id": 304,
+  "en": "Choose a share size (for example"
+ },
+ {
+  "id": 305,
+  "en": "Choose between Gemini 4, Orchestrator, and partner models in the Antigravity CLI to match reasoning depth to complex systems tasks."
+ },
+ {
+  "id": 306,
+  "en": "Choose between fork,"
+ },
+ {
+  "id": 307,
+  "en": "Choose between fork, /btw, /compact, and rewind"
+ },
+ {
+  "id": 308,
+  "en": "Choose the Request Review, Auto, or Turbo permission preset in Antigravity App settings, layered with Deny, Ask, and Allow rules."
+ },
+ {
+  "id": 309,
+  "en": "Choose where the forked conversation should work:"
+ },
+ {
+  "id": 310,
+  "en": "Clarify task requirements"
+ },
+ {
+  "id": 311,
+  "en": "Clear a non-empty prompt. On an empty idle prompt, open transcript mode (full-screen) or the chat-only rewind picker (inline mode,"
+ },
+ {
+  "id": 312,
+  "en": "Clear and refresh the screen."
+ },
+ {
+  "id": 313,
+  "en": "Clear prompt or open transcript"
+ },
+ {
+  "id": 314,
+  "en": "Clear the search. If there’s no search, close transcript mode."
+ },
+ {
+  "id": 315,
+  "en": "Close current side panel tab"
+ },
+ {
+  "id": 316,
+  "en": "Close transcript mode."
+ },
+ {
+  "id": 317,
+  "en": "Cloud (remote) conversations"
+ },
+ {
+  "id": 318,
+  "en": "Color Scheme"
+ },
+ {
+  "id": 319,
+  "en": "Command cheat sheet"
+ },
+ {
+  "id": 320,
+  "en": "Commands and keyboard shortcuts cheat sheet"
+ },
+ {
+  "id": 321,
+  "en": "Commands and keyboard shortcuts cheat sheet Antigravity App Get started"
+ },
+ {
+  "id": 322,
+  "en": "Commands and keyboard shortcuts cheat sheet | Google Antigravity Docs"
+ },
+ {
+  "id": 323,
+  "en": "Comment on plans"
+ },
+ {
+  "id": 324,
+  "en": "Comment on screenshots"
+ },
+ {
+  "id": 325,
+  "en": "Comment on selected text"
+ },
+ {
+  "id": 326,
+  "en": "Commit message generation"
+ },
+ {
+  "id": 327,
+  "en": "Commit reusable skills and rules under .agents/ and AGENTS.md so every project session loads your team operational workflows."
+ },
+ {
+  "id": 328,
+  "en": "Common slash commands"
+ },
+ {
+  "id": 329,
+  "en": "Compare or switch between threads"
+ },
+ {
+  "id": 330,
+  "en": "Compare parallel tabs"
+ },
+ {
+  "id": 331,
+  "en": "Complete the highlighted suggestion, or switch to the next tab."
+ },
+ {
+  "id": 332,
+  "en": "Completed turns in the App"
+ },
+ {
+  "id": 333,
+  "en": "Concurrent CLI sessions"
+ },
+ {
+  "id": 334,
+  "en": "Configure a Gemini API key in Antigravity App"
+ },
+ {
+  "id": 335,
+  "en": "Connect Workspace plugins, attach context, and launch tasks"
+ },
+ {
+  "id": 336,
+  "en": "Connect Workspace tools and steer campaign artifacts"
+ },
+ {
+  "id": 337,
+  "en": "Connect with MCP configuration"
+ },
+ {
+  "id": 338,
+  "en": "Consolidated the Default and Request Review permission presets into a single default Request Review preset alongside Auto and Turbo, running commands inside the terminal sandbox when available and asking before sensitive operations (or before every command when the sandbox is unavailable)."
+ },
+ {
+  "id": 339,
+  "en": "Continue a"
+ },
+ {
+  "id": 340,
+  "en": "Continue a /btw side question as a conversation"
+ },
+ {
+  "id": 341,
+  "en": "Continue as a New Conversation"
+ },
+ {
+  "id": 342,
+  "en": "Continue in Current Workspace"
+ },
+ {
+  "id": 343,
+  "en": "Continue in Shared\nWorkspace"
+ },
+ {
+  "id": 344,
+  "en": "Continue the most recent conversation ("
+ },
+ {
+  "id": 345,
+  "en": "Control tool permissions"
+ },
+ {
+  "id": 346,
+  "en": "Conversation Forked"
+ },
+ {
+  "id": 347,
+  "en": "Conversation forking in the App and"
+ },
+ {
+  "id": 348,
+  "en": "Conversation forking is available in the Antigravity App version 2.36.0 and\nlater."
+ },
+ {
+  "id": 349,
+  "en": "Conversation forking, personal Gemini API keys, redesigned sidebar, and consolidated permissions"
+ },
+ {
+  "id": 350,
+  "en": "Conversation header"
+ }
+]

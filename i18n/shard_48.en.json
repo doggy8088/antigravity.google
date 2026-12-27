@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "en": "(App)\nor"
+ },
+ {
+  "id": 2,
+  "en": "(CLI). Reserve"
+ },
+ {
+  "id": 3,
+  "en": "(Meta). You can also\nrun"
+ },
+ {
+  "id": 4,
+  "en": "(built-in"
+ },
+ {
+  "id": 5,
+  "en": "(every turn),"
+ },
+ {
+  "id": 6,
+  "en": "(for"
+ },
+ {
+  "id": 7,
+  "en": "(loaded from its"
+ },
+ {
+  "id": 8,
+  "en": "(matching file patterns),"
+ },
+ {
+  "id": 9,
+  "en": "(only"
+ },
+ {
+  "id": 10,
+  "en": "(or pass a bare"
+ },
+ {
+  "id": 11,
+  "en": "(plus any skipped or failed count) and an open checklist of up to seven steps ("
+ },
+ {
+  "id": 12,
+  "en": "(saved under"
+ },
+ {
+  "id": 13,
+  "en": "(such as reading"
+ },
+ {
+  "id": 14,
+  "en": "(when admin settings allow it on business and\nenterprise accounts). Parallel workers use quota faster than a single thread."
+ },
+ {
+  "id": 15,
+  "en": ")\nto checkpoint earlier turns. Pass"
+ },
+ {
+  "id": 16,
+  "en": ") and Python 3 (to serve static files). Internet access is required for the Three.js CDN module."
+ },
+ {
+  "id": 17,
+  "en": ") and each running tool ("
+ },
+ {
+  "id": 18,
+  "en": ") and go to"
+ },
+ {
+  "id": 19,
+  "en": ") and partner\n("
+ },
+ {
+  "id": 20,
+  "en": ") and partner plugins from"
+ },
+ {
+  "id": 21,
+  "en": ") between unrelated\ntasks."
+ },
+ {
+  "id": 22,
+  "en": ") for\nimplementation plans. Invoking"
+ },
+ {
+  "id": 23,
+  "en": ") for a\nread-only lookup above the prompt box that never enters main history."
+ },
+ {
+  "id": 24,
+  "en": ") for the Antigravity App and Antigravity CLI:"
+ },
+ {
+  "id": 25,
+  "en": ") into the setting description in dim text, saying"
+ },
+ {
+  "id": 26,
+  "en": ") let tools open in the"
+ },
+ {
+  "id": 27,
+  "en": ") or docs via MCP."
+ },
+ {
+  "id": 28,
+  "en": ") plugins by publisher, shelf, or keyword. Click"
+ },
+ {
+  "id": 29,
+  "en": ") prompt per domain unless\nallowed by"
+ },
+ {
+  "id": 30,
+  "en": ") separately, resetting between phases and tools, and"
+ },
+ {
+  "id": 31,
+  "en": ") so passing logs do not flood your\ncontext. Disable unused MCP servers in"
+ },
+ {
+  "id": 32,
+  "en": ") to allow creating or editing files outside the workspace without asking when the file is inside a version-controlled repository (such as Git, Jujutsu, or Mercurial) or when the change only adds new content (creating a new file, appending, or inserting text without replacing existing lines); previously Auto mode asked before every outside-workspace file write or edit. Overwriting or replacing lines outside a repository, hidden paths, VCS and hook metadata such as"
+ },
+ {
+  "id": 33,
+  "en": ") to allow reading files outside the workspace without asking for approval; previously Auto mode prompted before reading outside the workspace unless"
+ },
+ {
+  "id": 34,
+  "en": ") to isolated child sessions."
+ },
+ {
+  "id": 35,
+  "en": ") to roll back a wrong turn.\nRun"
+ },
+ {
+  "id": 36,
+  "en": ") transcript views, while keeping canceled commands gray."
+ },
+ {
+  "id": 37,
+  "en": ") up to the model's context window to set when conversations compact, and see the active override in"
+ },
+ {
+  "id": 38,
+  "en": ") when the editor attached files, selections, images, or links ahead of the prompt text, dropping empty ("
+ },
+ {
+  "id": 39,
+  "en": ") with remote debugging enabled."
+ },
+ {
+  "id": 40,
+  "en": "), MCP Apps let any MCP tool render an interactive HTML interface directly inside the workspace alongside its plain-text output, so graph data, time series charts, and other non-standard responses appear in a readable UI tailored to the task. Standard MCP Apps work out of the box without code changes, and optional Antigravity extensions ("
+ },
+ {
+  "id": 41,
+  "en": "), a GitHub repository URL, or a local\ndirectory (Marketplace installs require an active"
+ },
+ {
+  "id": 42,
+  "en": "), and MCP tools ("
+ },
+ {
+  "id": 43,
+  "en": "), and fixed the"
+ },
+ {
+  "id": 44,
+  "en": "), or a percentage ("
+ },
+ {
+  "id": 45,
+  "en": "), or the"
+ },
+ {
+  "id": 46,
+  "en": "), sandboxing, hooks, and review gates."
+ },
+ {
+  "id": 47,
+  "en": "), shell commands ("
+ },
+ {
+  "id": 48,
+  "en": "), the\nbuilt-in browser isolates"
+ },
+ {
+  "id": 49,
+  "en": "), the partner Marketplace\n("
+ },
+ {
+  "id": 50,
+  "en": "), web URLs ("
+ },
+ {
+  "id": 51,
+  "en": "). Conflicting rules\nalways evaluate in priority order:"
+ },
+ {
+  "id": 52,
+  "en": "). For\nMarketplace installs, specify"
+ },
+ {
+  "id": 53,
+  "en": "). Inspect"
+ },
+ {
+  "id": 54,
+  "en": "). Local Google Chrome"
+ },
+ {
+  "id": 55,
+  "en": "). Unlike prompt\ninstructions, hooks run every time and can block unsafe commands or run\nlinters automatically. See"
+ },
+ {
+  "id": 56,
+  "en": "): press"
+ },
+ {
+  "id": 57,
+  "en": ",\nand read the"
+ },
+ {
+  "id": 58,
+  "en": ",\nautomatically demoting the largest files to on-demand pointers if exceeded."
+ },
+ {
+  "id": 59,
+  "en": ",\nwhich defaults to"
+ },
+ {
+  "id": 60,
+  "en": ", Director of R"
+ },
+ {
+  "id": 61,
+  "en": ", Google is donating $11 for every game played (up to $500,000 from November 11–30, 2026) to support men’s health, suicide prevention, and prostate and testicular cancer initiatives."
+ },
+ {
+  "id": 62,
+  "en": ", Henry Cavill"
+ },
+ {
+  "id": 63,
+  "en": ", Partnerships Engineering Lead, Qodo"
+ },
+ {
+  "id": 64,
+  "en": ", Product Engineer, Better Stack"
+ },
+ {
+  "id": 65,
+  "en": ", Research Engineer, CodeRabbit"
+ },
+ {
+  "id": 66,
+  "en": ", Senior Software Engineer, Datadog"
+ },
+ {
+  "id": 67,
+  "en": ", Software Engineer, Vercel"
+ },
+ {
+  "id": 68,
+  "en": ", a playable low-poly 3D world, from an empty\nfolder using"
+ },
+ {
+  "id": 69,
+  "en": ", a tool opens as a persistent tab beside the active conversation. It opens automatically when the agent calls the tool, when users click"
+ },
+ {
+  "id": 70,
+  "en": ", and Windows process security environments on\nWindows 11 24H2+). Outbound network access is"
+ },
+ {
+  "id": 71,
+  "en": ", and custom agents could trigger a lookup that sent Windows credentials to a remote host; those paths are now rejected without being accessed."
+ },
+ {
+  "id": 72,
+  "en": ", and expanded ("
+ },
+ {
+  "id": 73,
+  "en": ", and omitting error messages on failed tool calls that produced no command or diff output."
+ },
+ {
+  "id": 74,
+  "en": ", and refined Auto mode permissions, alongside several fixes for macOS SSH keychain sign-in,"
+ },
+ {
+  "id": 75,
+  "en": ", and system and startup folders still ask for approval, and your"
+ },
+ {
+  "id": 76,
+  "en": ", and the upstream"
+ },
+ {
+  "id": 77,
+  "en": ", and their"
+ },
+ {
+  "id": 78,
+  "en": ", and updated"
+ },
+ {
+  "id": 79,
+  "en": ", as full-page views in the left sidebar, or as custom file viewers and editors."
+ },
+ {
+  "id": 80,
+  "en": ", browse all Google and\npartner plugins in the"
+ },
+ {
+  "id": 81,
+  "en": ", even while normal model quota is still available; the status line now shows AI credits only when you have a positive balance."
+ },
+ {
+  "id": 82,
+  "en": ", install Google\nplugins from"
+ },
+ {
+  "id": 83,
+  "en": ", is a web-based side-scroller with a 16-bit retro feel. Players take up arms against rogue CGI artists bent on ridding the Earth of all facial hair."
+ },
+ {
+  "id": 84,
+  "en": ", its view renders directly beneath the completed tool step in chat, replacing the raw JSON wrapper and auto-resizing vertically. Inline views work best for focused previews, metric graphs, checklists, and diagrams that users inspect right in the flow of a conversation."
+ },
+ {
+  "id": 85,
+  "en": ", not an afterthought."
+ },
+ {
+  "id": 86,
+  "en": ", not its raw\ncontents, so the agent reads only what it needs. In the Antigravity App, use"
+ },
+ {
+  "id": 87,
+  "en": ", or choose"
+ },
+ {
+  "id": 88,
+  "en": ", or run a cross-model"
+ },
+ {
+  "id": 89,
+  "en": ", or run its CLI install command below. It connects with your Google credentials, so no API key is needed. For a shared workspace config, follow the"
+ },
+ {
+  "id": 90,
+  "en": ", other projects' conversations, and organization policies requiring outside-workspace file review still apply."
+ },
+ {
+  "id": 91,
+  "en": ", per project, or\nfrom the message box."
+ },
+ {
+  "id": 92,
+  "en": ", plus"
+ },
+ {
+  "id": 93,
+  "en": ", saved as"
+ },
+ {
+  "id": 94,
+  "en": ", so cross-tool Agent Skills appear in"
+ },
+ {
+  "id": 95,
+  "en": ", start in it with"
+ },
+ {
+  "id": 96,
+  "en": ", the header now shows"
+ },
+ {
+  "id": 97,
+  "en": ", the status line shows"
+ },
+ {
+  "id": 98,
+  "en": ", which connects with your Google credentials and lets the agent search and read official documentation for Android, Firebase, Google Cloud, Google Maps Platform, Antigravity, and other Google developer products. For details and an example prompt, refer to"
+ },
+ {
+  "id": 99,
+  "en": ", which could cancel member-scoped timers early and crowd out coordinator instructions when a worker's conversation compacted."
+ },
+ {
+  "id": 100,
+  "en": ", which works in every terminal."
+ },
+ {
+  "id": 101,
+  "en": "-byte) attached files, and treating web URLs or line-range resource links as local file paths."
+ },
+ {
+  "id": 102,
+  "en": "-cleared conversations instead of starting near the top and sliding down as messages arrive."
+ },
+ {
+  "id": 103,
+  "en": "-key Orbit camera."
+ },
+ {
+  "id": 104,
+  "en": "-mentioned\nin the Antigravity App)."
+ },
+ {
+  "id": 105,
+  "en": "-mentions and"
+ },
+ {
+  "id": 106,
+  "en": ".\nChoose"
+ },
+ {
+  "id": 107,
+  "en": ".\nThis build guide draws inspiration from"
+ },
+ {
+  "id": 108,
+  "en": ". Antigravity\ndrafts a reviewable proposal to save the lesson as a rule or skill."
+ },
+ {
+  "id": 109,
+  "en": ". Business and enterprise\naccounts use"
+ },
+ {
+  "id": 110,
+  "en": ". Each\nmodel has a maximum"
+ },
+ {
+  "id": 111,
+  "en": ". For\nhigh-stakes changes, run"
+ },
+ {
+  "id": 112,
+  "en": ". In the\nAntigravity App, click"
+ },
+ {
+  "id": 113,
+  "en": ". Jump straight\nto the"
+ },
+ {
+  "id": 114,
+  "en": ". Repeat calls from the agent update the open tab live in place instead of cluttering the thread with duplicate cards, and Antigravity keeps up to 5 hidden tabs mounted in memory as users switch tabs or conversations."
+ },
+ {
+  "id": 115,
+  "en": ". Run this prompt to start:"
+ },
+ {
+  "id": 116,
+  "en": ". Turn on"
+ },
+ {
+  "id": 117,
+  "en": ". Use them to auto-format files or block risky\ncommands."
+ },
+ {
+  "id": 118,
+  "en": ". When an agent calls a"
+ },
+ {
+  "id": 119,
+  "en": ". Writing or editing files outside the workspace still asks for approval, and your"
+ },
+ {
+  "id": 120,
+  "en": ". You might be asked questions such as “What core sub-genre and primary gameplay loop are we building for this 2D side-scroller?” or “Which movement and control kit should the player character have?” Future questions adapt to your previous answers providing a personalized experience."
+ },
+ {
+  "id": 121,
+  "en": ". Your saved"
+ },
+ {
+  "id": 122,
+  "en": "/swarm + /browser"
+ },
+ {
+  "id": 123,
+  "en": "1 prompt"
+ },
+ {
+  "id": 124,
+  "en": "20,000-token budget"
+ },
+ {
+  "id": 125,
+  "en": "24 Nov 2026"
+ },
+ {
+  "id": 126,
+  "en": "3D meshes, schematics, or custom visual formats) and replaces the built-in viewer when users open matching files in a side panel tab or artifact view. Antigravity passes an opaque per-view"
+ },
+ {
+  "id": 127,
+  "en": "404\nnoise during automated"
+ },
+ {
+  "id": 128,
+  "en": "60-second ring race (Intermediate)"
+ },
+ {
+  "id": 129,
+  "en": ":\nPairing fast"
+ },
+ {
+  "id": 130,
+  "en": ":\nPersonal preferences that follow you across every project."
+ },
+ {
+  "id": 131,
+  "en": ": After\ncorrecting the agent or solving a tricky setup, run"
+ },
+ {
+  "id": 132,
+  "en": ": Attach interactive HTML views to MCP tools in the Antigravity App."
+ },
+ {
+  "id": 133,
+  "en": ": Avoids bundler setup and avoids"
+ },
+ {
+  "id": 134,
+  "en": ": Built-in browser checks require"
+ },
+ {
+  "id": 135,
+  "en": ": Combine\ndiff review with automated tests, live browser checks, and sandboxing."
+ },
+ {
+  "id": 136,
+  "en": ": Combine permission rules, sandboxing, unit tests, and live browser checks."
+ },
+ {
+  "id": 137,
+  "en": ": Combine unit tests, browser checks, permissions, and sandboxing."
+ },
+ {
+  "id": 138,
+  "en": ": Compare single agents,\nsubagents, swarms, and Teamwork in the Learn guide."
+ },
+ {
+  "id": 139,
+  "en": ": Compare single agents, custom subagents, parallel swarms, and Teamwork."
+ },
+ {
+  "id": 140,
+  "en": ": Configure"
+ },
+ {
+  "id": 141,
+  "en": ": Configure global MCP servers in"
+ },
+ {
+  "id": 142,
+  "en": ": Control file access ("
+ },
+ {
+  "id": 143,
+  "en": ": Controls"
+ },
+ {
+  "id": 144,
+  "en": ": Coordinating parallel\nnamed workers and an independent"
+ },
+ {
+  "id": 145,
+  "en": ": Deterministic shell scripts in"
+ },
+ {
+  "id": 146,
+  "en": ": Enable curated Google ecosystem bundles that combine skills and MCP servers."
+ },
+ {
+  "id": 147,
+  "en": ": Follow\na hands-on walkthrough that pairs four parallel"
+ },
+ {
+  "id": 148,
+  "en": ": Inspect Git diffs\nfile by file, leave inline line comments for the agent, stage or discard\nfiles, and commit when satisfied."
+ },
+ {
+  "id": 149,
+  "en": ": Install from the official Google Marketplace\n("
+ },
+ {
+  "id": 150,
+  "en": ": Install pre-built bundles of skills, MCP servers,\nrules, agents, and hooks from the"
+ },
+ {
+  "id": 151,
+  "en": ": Irrelevant logs, old stack traces, and unrelated files\ncompete with the lines that matter for your edit."
+ },
+ {
+  "id": 152,
+  "en": ": Isolates shell commands at the OS level (Linux\nnamespaces, macOS"
+ },
+ {
+  "id": 153,
+  "en": ": It clamps month-end dates, re-runs the tests until\nthey pass, and hands back the diff."
+ },
+ {
+  "id": 154,
+  "en": ": It spots a local-midnight"
+ },
+ {
+  "id": 155,
+  "en": ": It updates the calculation to UTC and runs"
+ },
+ {
+  "id": 156,
+  "en": ": Keep active context focused and compact long sessions cleanly."
+ },
+ {
+  "id": 157,
+  "en": ": Keep active context lean with"
+ },
+ {
+  "id": 158,
+  "en": ": Keeping each\nsubsystem in its own clean worker context instead of one oversized thread."
+ },
+ {
+  "id": 159,
+  "en": ": Keeps Follow and Orbit cameras\nabove hillsides and trees, verified through"
+ },
+ {
+  "id": 160,
+  "en": ": Larger prompts take longer to process on\nevery turn and consume more model quota."
+ },
+ {
+  "id": 161,
+  "en": ": Learn\nhow live browser checks fit into a layered agent verification loop."
+ },
+ {
+  "id": 162,
+  "en": ": Learn how workspace rules,\nreusable skills, and turn prompts layer together."
+ },
+ {
+  "id": 163,
+  "en": ": Learn why\npointing to an active working set beats pasting entire folders."
+ },
+ {
+  "id": 164,
+  "en": ": Lets"
+ },
+ {
+  "id": 165,
+  "en": ": Long threads accumulate outdated file snapshots and\nabandoned ideas that can confuse later turns."
+ },
+ {
+  "id": 166,
+  "en": ": MCP lets agents discover and call external\ntools without custom glue code for each service."
+ },
+ {
+  "id": 167,
+  "en": ": On personal Google Accounts ("
+ },
+ {
+  "id": 168,
+  "en": ": One edge-case test fails on February 29 leap-year rollover."
+ },
+ {
+  "id": 169,
+  "en": ": Open local Google Chrome\n("
+ },
+ {
+  "id": 170,
+  "en": ": Package multi-step procedures that load on demand."
+ },
+ {
+  "id": 171,
+  "en": ": Pair\nunit tests, live browser checks, and permission rules to ship reliable code."
+ },
+ {
+  "id": 172,
+  "en": ": Pair OS-level sandboxing with permissions, tests, and diff review."
+ },
+ {
+  "id": 173,
+  "en": ": Pair fast tests, browser checks, and sandbox rules before accepting diffs."
+ },
+ {
+  "id": 174,
+  "en": ": Prevents"
+ },
+ {
+  "id": 175,
+  "en": ": Scoping goals, file\nboundaries, constraints, and acceptance checks inside one starter prompt."
+ },
+ {
+  "id": 176,
+  "en": ": See"
+ },
+ {
+  "id": 177,
+  "en": ": See how MCP tool calls fit into the agent loop alongside built-in tools and swarms."
+ },
+ {
+  "id": 178,
+  "en": ": See how to layer rules,\nreusable skills, and focused turn prompts."
+ },
+ {
+  "id": 179,
+  "en": ": Set\nyour terminal to send"
+ },
+ {
+  "id": 180,
+  "en": ": Set persistent workspace constraints and coding standards."
+ },
+ {
+  "id": 181,
+  "en": ": Standalone"
+ },
+ {
+  "id": 182,
+  "en": ": Step-by-step procedures that load on demand\nwhen a task matches, or run explicitly via"
+ },
+ {
+  "id": 183,
+  "en": ": Structure goals, constraints, rules, and skills across any Antigravity surface."
+ },
+ {
+  "id": 184,
+  "en": ": Team\nconventions, test commands, banned dependencies, and architecture notes.\nAntigravity loads these from your workspace folder and parent folders up to\nthe repository root. See"
+ },
+ {
+  "id": 185,
+  "en": ": The agent reads"
+ },
+ {
+  "id": 186,
+  "en": ": The specific goal, target files, and acceptance criteria for\nthe task in front of you."
+ },
+ {
+  "id": 187,
+  "en": ": Try a\nstep-by-step build guide that verifies a live WebGL scene with"
+ },
+ {
+  "id": 188,
+  "en": ": Turn broad requests into clear specifications with goals, constraints, and checks."
+ },
+ {
+  "id": 189,
+  "en": ": Turn hard-won fixes from a\nsession into reusable skills and rules."
+ },
+ {
+  "id": 190,
+  "en": ": Turn session corrections into\npersistent rules and skills."
+ },
+ {
+  "id": 191,
+  "en": ": Understand how turn\nprompts, rules, and skills work together in the Learn guide."
+ },
+ {
+  "id": 192,
+  "en": ": Understand the agent loop,\ntool calling, and when to choose Teamwork, Swarm, or subagents."
+ },
+ {
+  "id": 193,
+  "en": ": learn how\ntokens work, why focused context outperforms dumping full repos, and when to\ncompact."
+ },
+ {
+  "id": 194,
+  "en": ": understand\ntoken budgets, active working sets, and context hygiene across surfaces."
+ },
+ {
+  "id": 195,
+  "en": "; the"
+ },
+ {
+  "id": 196,
+  "en": "A Three.js game built from an empty folder in one"
+ },
+ {
+  "id": 197,
+  "en": "A concrete specification narrows the blast radius and adds a check the agent can\nrun itself:"
+ },
+ {
+  "id": 198,
+  "en": "A coordinator splits work across named workers and a"
+ },
+ {
+  "id": 199,
+  "en": "A plain chat model can only suggest code in a reply. An"
+ },
+ {
+  "id": 200,
+  "en": "AI agent"
+ },
+ {
+  "id": 201,
+  "en": "AI engineering fundamentals and hands-on build guides with runnable prompts."
+ },
+ {
+  "id": 202,
+  "en": "AI foundations"
+ },
+ {
+  "id": 203,
+  "en": "AI models can write plausible code that breaks at runtime, misses an edge case,\nor calls an unrecognized API. Reliable agent workflows treat"
+ },
+ {
+  "id": 204,
+  "en": "Accept payments and grow your business."
+ },
+ {
+  "id": 205,
+  "en": "Active working set"
+ },
+ {
+  "id": 206,
+  "en": "Active working set vs. on-demand search"
+ },
+ {
+  "id": 207,
+  "en": "Add Auth0 authentication to any app: login, MFA, SSO, Organizations, RBAC, custom domains, and branding. Debug auth errors and migrate from other providers."
+ },
+ {
+  "id": 208,
+  "en": "Add authentication and user management with Clerk. Skills for setup, frameworks, organizations, billing, webhooks, and testing, plus the Clerk MCP server."
+ },
+ {
+  "id": 209,
+  "en": "Add rate limiting to the"
+ },
+ {
+  "id": 210,
+  "en": "Add standing"
+ },
+ {
+  "id": 211,
+  "en": "Add unit tests for burst and window reset behavior, then run"
+ },
+ {
+  "id": 212,
+  "en": "Added a live"
+ },
+ {
+  "id": 213,
+  "en": "Added a live step checklist under the status line above the prompt during multi-step interactive turns: when the agent tracks its steps with"
+ },
+ {
+  "id": 214,
+  "en": "Added an auto-compaction threshold row under the capacity header in"
+ },
+ {
+  "id": 215,
+  "en": "Added automatic resumption on startup for active conversations interrupted by an app restart or update."
+ },
+ {
+  "id": 216,
+  "en": "Added discovery of user-global skills in"
+ },
+ {
+  "id": 217,
+  "en": "Adspirer Marketing Analytics external documentation"
+ },
+ {
+  "id": 218,
+  "en": "Advanced orchestration:"
+ },
+ {
+  "id": 219,
+  "en": "After mastering interaction patterns, explore prompting fundamentals and verification workflows:"
+ },
+ {
+  "id": 220,
+  "en": "Agent edits unrelated files"
+ },
+ {
+  "id": 221,
+  "en": "Agent guesses library APIs or flags"
+ },
+ {
+  "id": 222,
+  "en": "Agent plugin for PingOne multi-tenant. Includes skills and a remote MCP server that lets AI agents configure and monitor your PingOne environments."
+ },
+ {
+  "id": 223,
+  "en": "Agent reports done while broken"
+ },
+ {
+  "id": 224,
+  "en": "Agent skill with architecture references, quickstart examples, and configuration guides for the Antigravity Python SDK (google-antigravity)."
+ },
+ {
+  "id": 225,
+  "en": "Agent skills covering Maps (2D/3D, Street View, Styling, Clustering), Places, Address Validation, Geocoding, Routes"
+ },
+ {
+  "id": 226,
+  "en": "Agent skills for Neo4j graph database — write Cypher queries, design graph models, use drivers, run imports, build GraphRAG pipelines, run GDS algorithms, and manage Aura instances."
+ },
+ {
+  "id": 227,
+  "en": "Agent skills, custom security rules agent, and MCP integration for Firestore, Authentication, App Hosting, and Firebase AI Logic."
+ },
+ {
+  "id": 228,
+  "en": "Agent writes and runs a Python script coordinating"
+ },
+ {
+  "id": 229,
+  "en": "Agents do the heavy lifting, while you own the architecture and release bar:"
+ },
+ {
+  "id": 230,
+  "en": "All four surfaces walkthrough"
+ },
+ {
+  "id": 231,
+  "en": "All shelves"
+ },
+ {
+  "id": 232,
+  "en": "All surfaces"
+ },
+ {
+  "id": 233,
+  "en": "Allow\nremote debugging for this browser instance"
+ },
+ {
+  "id": 234,
+  "en": "AlphaFold, 3D visualization tools, and protein databases to explore protein structures, sequences, pathways, and drug interactions."
+ },
+ {
+  "id": 235,
+  "en": "AlphaGenome and major genetics databases to analyze DNA variants, gene regulation, and links between genes and disease."
+ },
+ {
+  "id": 236,
+  "en": "Alternatively, you may assemble a collaborative multi-agent team to build games using the"
+ },
+ {
+  "id": 237,
+  "en": "Analyze DNA variants with AlphaGenome, inspect 3D protein structures with AlphaFold, run RDKit cheminformatics, and search PubMed, clinical trials, and preprints."
+ },
+ {
+  "id": 238,
+  "en": "Analyze R8 rules and migrate to current AndroidX libraries and Gradle plugins."
+ },
+ {
+  "id": 239,
+  "en": "Android Agent Tools"
+ },
+ {
+  "id": 240,
+  "en": "Android CLI guide in Build with Google"
+ },
+ {
+  "id": 241,
+  "en": "Android CLI integration and curated Android skills for edge-to-edge adaptive UI, testing frameworks, Play compliance checks, and R8 optimization."
+ },
+ {
+  "id": 242,
+  "en": "Answers in a read-only fork without adding to main history."
+ },
+ {
+  "id": 243,
+  "en": "Antigravity App highlighting Plugins in the left sidebar and the full-width workspace canvas opened by a global MCP App entrypoint"
+ },
+ {
+  "id": 244,
+  "en": "Antigravity App highlighting a custom file viewer MCP App rendering prod-cluster.acmetopo inside a side panel tab with an opaque antigravity-file URI"
+ },
+ {
+  "id": 245,
+  "en": "Antigravity App highlighting an MCP App release board docked as a persistent tab in the right side panel beside the active conversation"
+ },
+ {
+  "id": 246,
+  "en": "Antigravity App highlighting an inline MCP App card rendered directly inside a conversation thread"
+ },
+ {
+  "id": 247,
+  "en": "Antigravity CLI 1.5.14 adds"
+ },
+ {
+  "id": 248,
+  "en": "Antigravity CLI 1.5.15 adds customizable auto-compaction thresholds across eligible models, updates default Orchestrator thinking effort and conversation retention policies, refines the Remote Control browser view and Tokyo Night color scheme, and resolves multiple issues with ACP session handling,"
+ },
+ {
+  "id": 249,
+  "en": "Antigravity SDK Docs"
+ },
+ {
+  "id": 250,
+  "en": "Antigravity compacts older turns automatically as a thread nears the context\nlimit. You can also manage context directly on both surfaces:"
+ },
+ {
+  "id": 251,
+  "en": "Antigravity context commands ("
+ },
+ {
+  "id": 252,
+  "en": "Antigravity for game development"
+ },
+ {
+  "id": 253,
+  "en": "Antigravity for science highlights, and an overview of the main science plugins."
+ },
+ {
+  "id": 254,
+  "en": "Antigravity guardrail"
+ },
+ {
+  "id": 255,
+  "en": "Antigravity reduces background overhead automatically. Connected"
+ },
+ {
+  "id": 256,
+  "en": "Antigravity surface"
+ },
+ {
+  "id": 257,
+  "en": "Antigravity tool"
+ },
+ {
+  "id": 258,
+  "en": "Antigravity will ask several targeted multiple choice or multiple select questions to help you draft an actionable"
+ },
+ {
+  "id": 259,
+  "en": "Antigravity will evaluate the plan, identify the specialists needed, spawn the agents and then orchestrate their execution towards the goal."
+ },
+ {
+  "id": 260,
+  "en": "Any.do external documentation"
+ },
+ {
+  "id": 261,
+  "en": "App, CLI, IDE"
+ },
+ {
+  "id": 262,
+  "en": "Architect ingestion and transformation pipelines across Cloud Storage, dbt, Spark, Dataflow, and BigQuery in natural language."
+ },
+ {
+  "id": 263,
+  "en": "Arize AX external documentation"
+ },
+ {
+  "id": 264,
+  "en": "Ask Antigravity to interview you"
+ },
+ {
+  "id": 265,
+  "en": "Ask a question of the live web and get a table back. Keenable SELECT runs many searches, reads the pages and extracts the fields you need in one call. Sign in with a Keenable account."
+ },
+ {
+  "id": 266,
+  "en": "Ask side questions"
+ },
+ {
+  "id": 267,
+  "en": "Ask the agent to run"
+ },
+ {
+  "id": 268,
+  "en": "Atlassian Teamwork Graph CLI external documentation"
+ },
+ {
+  "id": 269,
+  "en": "Auth0 external documentation"
+ },
+ {
+  "id": 270,
+  "en": "Author service architectures, container definitions, Terraform configs, and client integrations across Cloud Run, GKE, Cloud SQL, Firestore, Spanner, AlloyDB, and BigQuery."
+ },
+ {
+  "id": 271,
+  "en": "Auto-compaction threshold controls, Remote Control UI refinements, and ACP session fixes."
+ },
+ {
+  "id": 272,
+  "en": "Automate workflows across 10,000+ apps. Run one-off actions or build automations for YouTube, Instagram, Gmail, Facebook Pages, LinkedIn, Slack, Pinterest."
+ },
+ {
+  "id": 273,
+  "en": "Availability and prerequisites"
+ },
+ {
+  "id": 274,
+  "en": "Base44 external documentation"
+ },
+ {
+  "id": 275,
+  "en": "Before giving an agent broad autonomy, set clear execution and review\nboundaries:"
+ },
+ {
+  "id": 276,
+  "en": "Before you start"
+ },
+ {
+  "id": 277,
+  "en": "Below is a walkthrough of an Acme Cloud Deployments MCP App running across all four surfaces in the Google Antigravity platform: inspecting an inline deployment card in chat, opening the release board in the side panel to promote a canary rollout and attach context to the composer, switching to the full-page dashboard from"
+ },
+ {
+  "id": 278,
+  "en": "Better Stack external documentation"
+ },
+ {
+  "id": 279,
+  "en": "Bigin external documentation"
+ },
+ {
+  "id": 280,
+  "en": "Blank canvas, bad layout, or 404 assets"
+ },
+ {
+  "id": 281,
+  "en": "Blank renders, broken layouts, 404 assets, and console errors."
+ },
+ {
+  "id": 282,
+  "en": "Boundaries, libraries to avoid, or style rules."
+ },
+ {
+  "id": 283,
+  "en": "Breaks down token share across messages, tools, rules, and MCP servers."
+ },
+ {
+  "id": 284,
+  "en": "Bring Claude, GPT, Muse, Kimi"
+ },
+ {
+  "id": 285,
+  "en": "Bringing MCP Apps to Antigravity"
+ },
+ {
+  "id": 286,
+  "en": "Bringing MCP Apps to Antigravity - Blog"
+ },
+ {
+  "id": 287,
+  "en": "Bringing MCP Apps to Antigravity | Google Antigravity Blog"
+ },
+ {
+  "id": 288,
+  "en": "Broad tasks that divide cleanly across separate files or packages."
+ },
+ {
+  "id": 289,
+  "en": "Browse Marketplace plugins"
+ },
+ {
+  "id": 290,
+  "en": "Browse all Google plugins"
+ },
+ {
+  "id": 291,
+  "en": "Browse all Marketplace plugins"
+ },
+ {
+  "id": 292,
+  "en": "Browse all plugins"
+ },
+ {
+  "id": 293,
+  "en": "Browse and install pre-configured MCP integrations across databases, developer tools, CI/CD, design, security, cloud, and productivity services in the"
+ },
+ {
+  "id": 294,
+  "en": "Browse plugin catalog"
+ },
+ {
+  "id": 295,
+  "en": "Browser backend"
+ },
+ {
+  "id": 296,
+  "en": "Browser checks"
+ },
+ {
+  "id": 297,
+  "en": "Browserbase external documentation"
+ },
+ {
+  "id": 298,
+  "en": "Build"
+ },
+ {
+  "id": 299,
+  "en": "Build AI engineering fundamentals (prompting, context, and agents), then follow step-by-step build guides."
+ },
+ {
+  "id": 300,
+  "en": "Build Wix apps and headless sites, and manage Wix stores, bookings, CMS and more, with Wix CLI skills and the official Wix MCP server."
+ },
+ {
+  "id": 301,
+  "en": "Build a layered verification loop"
+ },
+ {
+  "id": 302,
+  "en": "Build a playable 3D browser world"
+ },
+ {
+  "id": 303,
+  "en": "Build a playable 3D browser world Antigravity App Learn"
+ },
+ {
+  "id": 304,
+  "en": "Build a playable 3D browser world | Google Antigravity Docs"
+ },
+ {
+  "id": 305,
+  "en": "Build a playable Three.js archipelago with glider physics and three sky presets from an empty folder in one /swarm prompt, then verify it live with /browser."
+ },
+ {
+  "id": 306,
+  "en": "Build a playable low-poly 3D browser world (&quot;Skycrest Archipelago&quot;) from an empty folder in one /swarm prompt, then verify lighting and camera framing live with /browser."
+ },
+ {
+  "id": 307,
+  "en": "Build accessible, performant, and secure web experiences using native dialogs, popovers, View Transitions, and modern layout primitives."
+ },
+ {
+  "id": 308,
+  "en": "Build adaptive layouts across mobile, web, and desktop and run automated Flutter accessibility audits."
+ },
+ {
+  "id": 309,
+  "en": "Build and debug pipelines, manage deployments, investigate security findings, and operate Harness with connected tools and reusable workflow skills."
+ },
+ {
+  "id": 310,
+  "en": "Build and deploy Base44 full-stack apps: CLI project management, JavaScript/TypeScript SDK development, and production troubleshooting skills."
+ },
+ {
+  "id": 311,
+  "en": "Build and deploy on Netlify: functions, edge functions, blobs, database, identity, forms, image CDN, caching, and AI Gateway, plus the Netlify MCP server."
+ },
+ {
+  "id": 312,
+  "en": "Build and deploy web apps and AI agents on Vercel with skills for Next.js, AI SDK, and cloud services, plus the official Vercel MCP server."
+ },
+ {
+  "id": 313,
+  "en": "Build applications and shell workflows with the Gemini Interactions API, Decisions API, Live API, Genie 4 interactive worlds, and Gemini API CLI, including text, image, video, speech, and music gen…"
+ },
+ {
+  "id": 314,
+  "en": "Build applications and shell workflows with the Gemini Interactions API, Live API, and official Google GenAI SDKs across text, image, video, and real-time audio."
+ },
+ {
+  "id": 315,
+  "en": "Build guide"
+ },
+ {
+  "id": 316,
+  "en": "Build guides"
+ },
+ {
+  "id": 317,
+  "en": "Build it step by step"
+ },
+ {
+  "id": 318,
+  "en": "Build low-latency voice and video agents using the Gemini Live API and non-blocking tool execution."
+ },
+ {
+  "id": 319,
+  "en": "Build on Zoho CRM v8: REST API, Deluge functions, ClientScript, widgets, COQL and connections, with live CRM data through your Zoho MCP server."
+ },
+ {
+  "id": 320,
+  "en": "Build plugins guide"
+ },
+ {
+  "id": 321,
+  "en": "Build the game with Antigravity agents"
+ },
+ {
+  "id": 322,
+  "en": "Build, deploy and manage apps on Cloudflare Workers, storage and AI, with platform skills and the Cloudflare API through one MCP server."
+ },
+ {
+  "id": 323,
+  "en": "Build, publish, and manage WordPress.com and Jetpack-connected sites. Draft posts, edit blocks, check traffic stats, moderate comments, and manage plugins."
+ },
+ {
+  "id": 324,
+  "en": "Build, test, and debug Docusign integrations with developer skills for authentication, template-based signing, envelope status, and troubleshooting."
+ },
+ {
+  "id": 325,
+  "en": "Build, test, and manage n8n workflows and Agents through your instance MCP server. Use official skills for node setup, credentials, and debugging."
+ },
+ {
+  "id": 326,
+  "en": "Built-in browser guardrails"
+ },
+ {
+  "id": 327,
+  "en": "Built-in browser on personal App accounts ("
+ },
+ {
+  "id": 328,
+  "en": "Built-in tools cover local files, code search, terminal commands, and browser\nchecks. For external context like issue trackers, databases, or cloud docs, the\nagent connects through the"
+ },
+ {
+  "id": 329,
+  "en": "CLI flags, discovery of user-global skills in"
+ },
+ {
+  "id": 330,
+  "en": "CLI or enterprise"
+ },
+ {
+  "id": 331,
+  "en": "CLI verification:"
+ },
+ {
+  "id": 332,
+  "en": "Call tools"
+ },
+ {
+  "id": 333,
+  "en": "Canva external documentation"
+ },
+ {
+  "id": 334,
+  "en": "Capture session fixes with"
+ },
+ {
+  "id": 335,
+  "en": "Catch hallucinations before they ship"
+ },
+ {
+  "id": 336,
+  "en": "Changed Auto mode (the default"
+ },
+ {
+  "id": 337,
+  "en": "Changed local conversation storage to keep all saved conversations in"
+ },
+ {
+  "id": 338,
+  "en": "Changed the default thinking"
+ },
+ {
+  "id": 339,
+  "en": "Check availability, schedule events, and RSVP."
+ },
+ {
+  "id": 340,
+  "en": "Check current SDK signatures, IAM roles, gcloud flags, and architecture guides before generating code."
+ },
+ {
+  "id": 341,
+  "en": "Check test files first when reviewing a diff in"
+ },
+ {
+  "id": 342,
+  "en": "Chemistry guide in Build with Google"
+ },
+ {
+  "id": 343,
+  "en": "Choose an agent pattern"
+ },
+ {
+  "id": 344,
+  "en": "Choose the right context tool"
+ },
+ {
+  "id": 345,
+  "en": "Choose your path"
+ },
+ {
+  "id": 346,
+  "en": "Chrome DevTools MCP Repo"
+ },
+ {
+  "id": 347,
+  "en": "Chrome DevTools MCP server and agent skills for live browser inspection, network tracing, and Puppeteer automation."
+ },
+ {
+  "id": 348,
+  "en": "Chrome DevTools guide in Build with Google"
+ },
+ {
+  "id": 349,
+  "en": "Clear file boundaries prevent collisions."
+ },
+ {
+  "id": 350,
+  "en": "Clerk external documentation"
+ }
+]

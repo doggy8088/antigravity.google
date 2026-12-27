@@ -1,0 +1,3846 @@
+[
+ {
+  "id": 0,
+  "en": "! Just select “New Worktree” when starting a conversation, and Antigravity handles first provisioning a worktree in the background before starting the conversation in that new worktree path, keeping your active directory clean. Fun fact: if the main agent delegates to multiple subagents that need to work in isolation, it autonomously creates the worktrees for those conversations and handles cleanup automatically."
+ },
+ {
+  "id": 1,
+  "en": "\"Antigravity represents an important advancement in how we help enterprises modernize at speed, pairing Google"
+ },
+ {
+  "id": 2,
+  "en": "\"At AirAsia and across the Group, we’re all about empowering our people. Bringing highly capable Gemini models directly into our daily workflows with Antigravity 2.0 does exactly that. We are putting the most advanced AI capabilities into the hands of our entire workforce, from software engineering to finance, marketing, legal, HR and much more.\""
+ },
+ {
+  "id": 3,
+  "en": "\"Deploying Antigravity in Gemini Enterprise allows Accenture to arm our engineers with Google DeepMind’s premier technology on the secure, trusted foundation of Google Cloud. Abstracting away operational complexity ensures our teams don"
+ },
+ {
+  "id": 4,
+  "en": "\"Embedding Google Antigravity"
+ },
+ {
+  "id": 5,
+  "en": "\"With Gemini Enterprise and next-generation developer tools like Antigravity 2.0 and Antigravity CLI, we see significant opportunities to further embed agentic AI... What stands out is how these capabilities are helping our teams evolve from writing code to orchestrating outcomes.\""
+ },
+ {
+  "id": 6,
+  "en": "$0/month"
+ },
+ {
+  "id": 7,
+  "en": "(ADC) across the"
+ },
+ {
+  "id": 8,
+  "en": "(ADC):"
+ },
+ {
+  "id": 9,
+  "en": "(Alias:"
+ },
+ {
+  "id": 10,
+  "en": "(Allowed in sandbox under the Default preset)"
+ },
+ {
+  "id": 11,
+  "en": "(Allowed in workspace)"
+ },
+ {
+  "id": 12,
+  "en": "(Alternative:"
+ },
+ {
+  "id": 13,
+  "en": "(Antigravity App / IDE)"
+ },
+ {
+  "id": 14,
+  "en": "(Auto-allowed in workspace)"
+ },
+ {
+  "id": 15,
+  "en": "(CLI only)"
+ },
+ {
+  "id": 16,
+  "en": "(CLI)"
+ },
+ {
+  "id": 17,
+  "en": "(CLI) / Optional (Antigravity App and IDE)"
+ },
+ {
+  "id": 18,
+  "en": "(Common fields)"
+ },
+ {
+  "id": 19,
+  "en": "(Desktop and Web) and the"
+ },
+ {
+  "id": 20,
+  "en": "(Filled cell)"
+ },
+ {
+  "id": 21,
+  "en": "(Free cell)"
+ },
+ {
+  "id": 22,
+  "en": "(Gemini 3 Pro Image) is rolling out now to Google Antigravity. This higher-fidelity model built on Gemini 3 Pro, is an advancement across multiple axes over the original Nano Banana, particularly in text rendering and collateral generation, while maintaining strengths in edit-to-edit consistency."
+ },
+ {
+  "id": 23,
+  "en": "(Gemma 4 26B) and OpenAI-compatible local endpoints using"
+ },
+ {
+  "id": 24,
+  "en": "(Inside Review panel) Approves all generated artifacts in one action (built-in shortcut)."
+ },
+ {
+  "id": 25,
+  "en": "(Left/Right arrows also supported)."
+ },
+ {
+  "id": 26,
+  "en": "(Marketplace and installed)"
+ },
+ {
+  "id": 27,
+  "en": "(Multi-region)"
+ },
+ {
+  "id": 28,
+  "en": "(Mutual TLS)"
+ },
+ {
+  "id": 29,
+  "en": "(Note:"
+ },
+ {
+  "id": 30,
+  "en": "(Note: Scope editing isn’t supported for terminal commands)."
+ },
+ {
+  "id": 31,
+  "en": "(Optional)"
+ },
+ {
+  "id": 32,
+  "en": "(Optional) Extract scripts and resources"
+ },
+ {
+  "id": 33,
+  "en": "(Pro and Ultra\ntiers) and"
+ },
+ {
+  "id": 34,
+  "en": "(Required)"
+ },
+ {
+  "id": 35,
+  "en": "(Standard HTTPS)"
+ },
+ {
+  "id": 36,
+  "en": "(Windows and Linux)."
+ },
+ {
+  "id": 37,
+  "en": "(Windows)."
+ },
+ {
+  "id": 38,
+  "en": "(Windows): Control how the agent runs shell\ncommands."
+ },
+ {
+  "id": 39,
+  "en": "(Windows): Define how the agent\naccesses files outside the project boundary (Always Allow, Always Ask, or\nAlways Deny)."
+ },
+ {
+  "id": 40,
+  "en": "(Windows): Toggle the terminal sandbox container on or off\nwithin the custom security preset (refer to"
+ },
+ {
+  "id": 41,
+  "en": "(Xcode 27 beta 6 or later)."
+ },
+ {
+  "id": 42,
+  "en": "(YAML frontmatter required):"
+ },
+ {
+  "id": 43,
+  "en": "(a\nguardrail, constraint, or formatting invariant) or a"
+ },
+ {
+  "id": 44,
+  "en": "(a reusable\nmulti-step procedure, flag combination, or cheat sheet)."
+ },
+ {
+  "id": 45,
+  "en": "(adaptive inline/altscreen),"
+ },
+ {
+  "id": 46,
+  "en": "(after)"
+ },
+ {
+  "id": 47,
+  "en": "(alias"
+ },
+ {
+  "id": 48,
+  "en": "(aliases"
+ },
+ {
+  "id": 49,
+  "en": "(allowlist) and"
+ },
+ {
+  "id": 50,
+  "en": "(always active in scope)"
+ },
+ {
+  "id": 51,
+  "en": "(always prompts before writing code),"
+ },
+ {
+  "id": 52,
+  "en": "(and legacy"
+ },
+ {
+  "id": 53,
+  "en": "(and optionally"
+ },
+ {
+  "id": 54,
+  "en": "(any incoming message), or the ID of a specific subagent or background task."
+ },
+ {
+  "id": 55,
+  "en": "(around) and a delimiter."
+ },
+ {
+  "id": 56,
+  "en": "(array of chunks),"
+ },
+ {
+  "id": 57,
+  "en": "(array of questions with"
+ },
+ {
+  "id": 58,
+  "en": "(array of specs with"
+ },
+ {
+  "id": 59,
+  "en": "(array of strings): Command-line arguments for"
+ },
+ {
+  "id": 60,
+  "en": "(array of strings): Optional. Arguments passed to the command or built-in function."
+ },
+ {
+  "id": 61,
+  "en": "(array of strings): Tool names to withhold from the model."
+ },
+ {
+  "id": 62,
+  "en": "(arrow keys) to scroll the diff."
+ },
+ {
+  "id": 63,
+  "en": "(auto-proceed inside sandbox),"
+ },
+ {
+  "id": 64,
+  "en": "(automatically selected)."
+ },
+ {
+  "id": 65,
+  "en": "(best for detailed domain guides)"
+ },
+ {
+  "id": 66,
+  "en": "(boolean): Temporarily disable a server without removing its configuration."
+ },
+ {
+  "id": 67,
+  "en": "(boolean): Whether the sidecar is enabled."
+ },
+ {
+  "id": 68,
+  "en": "(boolean, default:"
+ },
+ {
+  "id": 69,
+  "en": "(boolean, optional): Enables multi-token\nprediction for faster generation. Defaults to"
+ },
+ {
+  "id": 70,
+  "en": "(configurable in"
+ },
+ {
+  "id": 71,
+  "en": "(consults system"
+ },
+ {
+  "id": 72,
+  "en": "(default) mode as the default execution behavior: automatically pauses before file write operations to display an interactive, line-level diff preview ("
+ },
+ {
+  "id": 73,
+  "en": "(default),"
+ },
+ {
+  "id": 74,
+  "en": "(default): Always prompts you to review changes."
+ },
+ {
+  "id": 75,
+  "en": "(default): Prompts for your approval before running write,\nbash, or web tools."
+ },
+ {
+  "id": 76,
+  "en": "(default): Prompts you before executing any write operations, Bash commands, or remote network calls."
+ },
+ {
+  "id": 77,
+  "en": "(default): Renders diagrams as clean, high-performance text art compatible with all shells."
+ },
+ {
+  "id": 78,
+  "en": "(denylist) in server configurations, and overloaded safety policy helpers ("
+ },
+ {
+  "id": 79,
+  "en": "(discard + close)"
+ },
+ {
+  "id": 80,
+  "en": "(displays only minimal visual progress indicators)."
+ },
+ {
+  "id": 81,
+  "en": "(enabling OSC 52 write channels)."
+ },
+ {
+  "id": 82,
+  "en": "(enterprise support is in Preview)."
+ },
+ {
+  "id": 83,
+  "en": "(explicit"
+ },
+ {
+  "id": 84,
+  "en": "(file-pattern scoped)"
+ },
+ {
+  "id": 85,
+  "en": "(flat or grouped by workspace)."
+ },
+ {
+  "id": 86,
+  "en": "(flat text editing) or"
+ },
+ {
+  "id": 87,
+  "en": "(flat text editing); set it to"
+ },
+ {
+  "id": 88,
+  "en": "(for\nexample, “Always use"
+ },
+ {
+  "id": 89,
+  "en": "(for\nexample, “How to run database migrations”)."
+ },
+ {
+  "id": 90,
+  "en": "(for example,"
+ },
+ {
+  "id": 91,
+  "en": "(force alternate screen buffer), or"
+ },
+ {
+  "id": 92,
+  "en": "(force inline sequential output)."
+ },
+ {
+  "id": 93,
+  "en": "(full diff) shortcut to the create-file tool review screen so new-file confirmations can open a full-screen diff view, matching the existing file-edit experience."
+ },
+ {
+  "id": 94,
+  "en": "(git/jj/hg),"
+ },
+ {
+  "id": 95,
+  "en": "(including IntelliJ IDEA, PyCharm, WebStorm, GoLand, CLion, Rider, and more) starting with version 2026.2.1, with one-click installation directly inside the IDE (Enterprise support is currently in Preview)."
+ },
+ {
+  "id": 96,
+  "en": "(including iTerm2"
+ },
+ {
+  "id": 97,
+  "en": "(inherits native shell colors)."
+ },
+ {
+  "id": 98,
+  "en": "(inherits shell colors),"
+ },
+ {
+  "id": 99,
+  "en": "(inside) or"
+ },
+ {
+  "id": 100,
+  "en": "(isolated terminal sandbox) or"
+ },
+ {
+  "id": 101,
+  "en": "(join output) when concatenating"
+ },
+ {
+  "id": 102,
+  "en": "(layers of subagents beneath the primary agent) is strictly enforced to prevent runaway recursion or resource exhaustion."
+ },
+ {
+  "id": 103,
+  "en": "(macOS and Linux) or before running any terminal command (Windows)."
+ },
+ {
+  "id": 104,
+  "en": "(macOS and Linux): Choose the project’s permission\npreset—"
+ },
+ {
+  "id": 105,
+  "en": "(macOS) or"
+ },
+ {
+  "id": 106,
+  "en": "(modal editing). Distinct from"
+ },
+ {
+  "id": 107,
+  "en": "(never prompts), or"
+ },
+ {
+  "id": 108,
+  "en": "(never prompts)."
+ },
+ {
+  "id": 109,
+  "en": "(new projects default to"
+ },
+ {
+  "id": 110,
+  "en": "(no frontmatter needed, always active):"
+ },
+ {
+  "id": 111,
+  "en": "(object): A tool call to execute."
+ },
+ {
+  "id": 112,
+  "en": "(object): An out-of-band system instruction for the agent (for example,"
+ },
+ {
+  "id": 113,
+  "en": "(object): Custom HTTP headers for remote servers."
+ },
+ {
+  "id": 114,
+  "en": "(object): Environment variables for the"
+ },
+ {
+  "id": 115,
+  "en": "(object): OAuth client credentials ("
+ },
+ {
+  "id": 116,
+  "en": "(object): Optional. Map of environment variables to set for the sidecar process."
+ },
+ {
+  "id": 117,
+  "en": "(optional)"
+ },
+ {
+  "id": 118,
+  "en": "(optional))"
+ },
+ {
+  "id": 119,
+  "en": "(optional),"
+ },
+ {
+  "id": 120,
+  "en": "(optional)."
+ },
+ {
+  "id": 121,
+  "en": "(or"
+ },
+ {
+  "id": 122,
+  "en": "(or across the full raw line for"
+ },
+ {
+  "id": 123,
+  "en": "(or add"
+ },
+ {
+  "id": 124,
+  "en": "(or aliases"
+ },
+ {
+  "id": 125,
+  "en": "(or any one-time promotional credits) for additional overage usage above the baseline quota. AI credits are consumed at standard Gemini Enterprise consumption pricing."
+ },
+ {
+  "id": 126,
+  "en": "(or choose"
+ },
+ {
+  "id": 127,
+  "en": "(or click a server to view details and then click"
+ },
+ {
+  "id": 128,
+  "en": "(or its alias"
+ },
+ {
+  "id": 129,
+  "en": "(or its aliases"
+ },
+ {
+  "id": 130,
+  "en": "(or locally in your workspace under"
+ },
+ {
+  "id": 131,
+  "en": "(or native terminal paste) inside the prompt panel to attach screenshot mockups or video recordings."
+ },
+ {
+  "id": 132,
+  "en": "(or omitted): Default behavior."
+ },
+ {
+  "id": 133,
+  "en": "(or press"
+ },
+ {
+  "id": 134,
+  "en": "(or select"
+ },
+ {
+  "id": 135,
+  "en": "(or standard arrow keys)."
+ },
+ {
+  "id": 136,
+  "en": "(or type"
+ },
+ {
+  "id": 137,
+  "en": "(previously in Agent Manager, agents were strictly mapped to a single workspace folder):"
+ },
+ {
+  "id": 138,
+  "en": "(prompts dynamically), or"
+ },
+ {
+  "id": 139,
+  "en": "(prompts for all non-read tools)."
+ },
+ {
+  "id": 140,
+  "en": "(prompts for write/bash/web tools),"
+ },
+ {
+  "id": 141,
+  "en": "(published by"
+ },
+ {
+  "id": 142,
+  "en": "(refer to"
+ },
+ {
+  "id": 143,
+  "en": "(renders full thoughts and tool outputs) or"
+ },
+ {
+  "id": 144,
+  "en": "(respects"
+ },
+ {
+  "id": 145,
+  "en": "(run"
+ },
+ {
+  "id": 146,
+  "en": "(send + close)"
+ },
+ {
+  "id": 147,
+  "en": "(standalone) is not supported for enterprise deployments, and legacy"
+ },
+ {
+  "id": 148,
+  "en": "(string or"
+ },
+ {
+  "id": 149,
+  "en": "(string): A message from you."
+ },
+ {
+  "id": 150,
+  "en": "(string): A transient system message."
+ },
+ {
+  "id": 151,
+  "en": "(string): Authentication provider. Supports"
+ },
+ {
+  "id": 152,
+  "en": "(string): Built-in command to execute. Currently supports"
+ },
+ {
+  "id": 153,
+  "en": "(string): Command or executable (for example,"
+ },
+ {
+  "id": 154,
+  "en": "(string): Optional. Display name used in the UI."
+ },
+ {
+  "id": 155,
+  "en": "(string): Optional. Human-readable description of what the sidecar does."
+ },
+ {
+  "id": 156,
+  "en": "(string): Optional. Restart behavior. One of"
+ },
+ {
+  "id": 157,
+  "en": "(string): Optional. The ID of the project where"
+ },
+ {
+  "id": 158,
+  "en": "(string): Path to the executable for"
+ },
+ {
+  "id": 159,
+  "en": "(string): URL for remote"
+ },
+ {
+  "id": 160,
+  "en": "(string): Working directory for"
+ },
+ {
+  "id": 161,
+  "en": "(string, default:"
+ },
+ {
+  "id": 162,
+  "en": "(string, optional): Directory path for caching compiled model\ngraphs across launches."
+ },
+ {
+  "id": 163,
+  "en": "(string, optional): URL of the local server’s OpenAI-compatible\nendpoint (such as"
+ },
+ {
+  "id": 164,
+  "en": "(string, required): Absolute path to a"
+ },
+ {
+  "id": 165,
+  "en": "(subclass of"
+ },
+ {
+  "id": 166,
+  "en": "(subject to the Google Cloud Terms of Service)"
+ },
+ {
+  "id": 167,
+  "en": "(such as"
+ },
+ {
+  "id": 168,
+  "en": "(switch threads),"
+ },
+ {
+  "id": 169,
+  "en": "(the parent's model)."
+ },
+ {
+  "id": 170,
+  "en": "(the “Privacy Policy”)."
+ },
+ {
+  "id": 171,
+  "en": "(the “Universal Terms”);\nb. these Google Antigravity Additional Terms of Service (the “Google Antigravity Terms”); and\nc. the"
+ },
+ {
+  "id": 172,
+  "en": "(to interrupt an active agent stream) caused the newly typed input to be swallowed or rejected."
+ },
+ {
+  "id": 173,
+  "en": "(trajectory)."
+ },
+ {
+  "id": 174,
+  "en": "(version 15.10.0 or later)"
+ },
+ {
+  "id": 175,
+  "en": "(version 20 or later)"
+ },
+ {
+  "id": 176,
+  "en": "(which contains\nartifacts, knowledge items, and configuration files)."
+ },
+ {
+  "id": 177,
+  "en": "(which contains artifacts, knowledge items, and more)."
+ },
+ {
+  "id": 178,
+  "en": "(with"
+ },
+ {
+  "id": 179,
+  "en": ")\nand optional subdirectories for different customization types:"
+ },
+ {
+  "id": 180,
+  "en": ")\nconfigures the SDK to route requests through the Gemini Enterprise API\n("
+ },
+ {
+  "id": 181,
+  "en": ")\ndirectly on-device using Google AI Edge’s"
+ },
+ {
+  "id": 182,
+  "en": ")\nhistory controls, shown as"
+ },
+ {
+  "id": 183,
+  "en": ") across all execution modes."
+ },
+ {
+  "id": 184,
+  "en": ") across several modules."
+ },
+ {
+  "id": 185,
+  "en": ") against the parent agent's directory."
+ },
+ {
+  "id": 186,
+  "en": ") agent steps, and interrupt the agent ("
+ },
+ {
+  "id": 187,
+  "en": ") and"
+ },
+ {
+  "id": 188,
+  "en": ") and\nconverting all backslashes ("
+ },
+ {
+  "id": 189,
+  "en": ") and URL fetching ("
+ },
+ {
+  "id": 190,
+  "en": ") and an"
+ },
+ {
+  "id": 191,
+  "en": ") and an advisory lock ("
+ },
+ {
+  "id": 192,
+  "en": ") and clipboard shortcuts ("
+ },
+ {
+  "id": 193,
+  "en": ") and converting all backslashes ("
+ },
+ {
+  "id": 194,
+  "en": ") and for carousel blocks in markdown artifacts, which previously showed as raw markup."
+ },
+ {
+  "id": 195,
+  "en": ") and installation paths:"
+ },
+ {
+  "id": 196,
+  "en": ") and jump navigation ("
+ },
+ {
+  "id": 197,
+  "en": ") and keyword arguments ("
+ },
+ {
+  "id": 198,
+  "en": ") and missed problems that kept a plugin from loading. It lists each error and warning with its file and line, accepts a plugin directory or its"
+ },
+ {
+  "id": 199,
+  "en": ") and next ("
+ },
+ {
+  "id": 200,
+  "en": ") and non-printable control characters ("
+ },
+ {
+  "id": 201,
+  "en": ") and paused when an interactive input prompt opens, keeping confirmation lines readable and resuming the spinner smoothly after input is submitted."
+ },
+ {
+  "id": 202,
+  "en": ") and presents a structured execution outline for your approval before writing code."
+ },
+ {
+  "id": 203,
+  "en": ") and preserve Emacs-style forward-delete in search input fields."
+ },
+ {
+  "id": 204,
+  "en": ") and press"
+ },
+ {
+  "id": 205,
+  "en": ") and prevented accidental mutation of uppercase sample values."
+ },
+ {
+  "id": 206,
+  "en": ") and redundant escape hints ("
+ },
+ {
+  "id": 207,
+  "en": ") and restart your terminal session."
+ },
+ {
+  "id": 208,
+  "en": ") and session-level ("
+ },
+ {
+  "id": 209,
+  "en": ") and submits feedback even when the backend CLI is offline."
+ },
+ {
+  "id": 210,
+  "en": ") and successfully simulates 100+ RISC-V standard benchmarks. Teamwork achieves this goal through two separate phases: (1) Microarchitectural Functional Correctness and (2) Cycle-Level Timing Validation. In the first phase, the agents develop the core execution logic, including"
+ },
+ {
+  "id": 211,
+  "en": ") and tab close ("
+ },
+ {
+  "id": 212,
+  "en": ") and the footer zoom hint appearing in the artifact viewer when a Mermaid diagram is rendered in ASCII mode instead of as a Kitty image."
+ },
+ {
+  "id": 213,
+  "en": ") and workspace-level ("
+ },
+ {
+  "id": 214,
+  "en": ") anywhere in the query to disable regular expressions and match the text literally. This is useful when your query contains regex metacharacters such as"
+ },
+ {
+  "id": 215,
+  "en": ") appears beside the plugin name in the"
+ },
+ {
+  "id": 216,
+  "en": ") appears beside the plugin name indicating\nits installed status."
+ },
+ {
+  "id": 217,
+  "en": ") applies preset optimizations for smaller, local-running models by configuring minimal tool sets, minimal prompting, and disabling background subagents:"
+ },
+ {
+  "id": 218,
+  "en": ") are connected programmatically under a unified execution\npipeline alongside built-in tools and custom Python functions."
+ },
+ {
+  "id": 219,
+  "en": ") are detected automatically at startup."
+ },
+ {
+  "id": 220,
+  "en": ") are protected by the system and cannot be disabled."
+ },
+ {
+  "id": 221,
+  "en": ") before approving edits. Configure policies with"
+ },
+ {
+  "id": 222,
+  "en": ") behavior in files with active inline diffs to prevent saving raw diff markers or leaving unintended edits on disk."
+ },
+ {
+  "id": 223,
+  "en": ") being dropped when opening the first artifact view on some non-Kitty terminals."
+ },
+ {
+  "id": 224,
+  "en": ") between questions in multi-question dialogs."
+ },
+ {
+  "id": 225,
+  "en": ") binary using the automated installer for your operating system:"
+ },
+ {
+  "id": 226,
+  "en": ") by correctly tracking overlay panel states."
+ },
+ {
+  "id": 227,
+  "en": ") by executing architectural microbenchmarks and reasoning about its own generated architectural traces and comparing the gap between final cycle counts of an air-gapped"
+ },
+ {
+  "id": 228,
+  "en": ") by replacing hardcoded hint strings with centralized layout helpers that dynamically respect customized global and local keybinding configurations ("
+ },
+ {
+  "id": 229,
+  "en": ") by safely ignoring unknown tier values while preserving token counts."
+ },
+ {
+  "id": 230,
+  "en": ") by scoping approvals to specific script names."
+ },
+ {
+  "id": 231,
+  "en": ") can be saved as an allow-always rule and no longer re-prompts on the next identical run."
+ },
+ {
+  "id": 232,
+  "en": ") caused global and workspace skills to be misclassified."
+ },
+ {
+  "id": 233,
+  "en": ") command for quick access to extension settings."
+ },
+ {
+  "id": 234,
+  "en": ") command guide"
+ },
+ {
+  "id": 235,
+  "en": ") commands run by the agent, such as"
+ },
+ {
+  "id": 236,
+  "en": ") comments, multi-line ("
+ },
+ {
+  "id": 237,
+  "en": ") comments, or trailing commas."
+ },
+ {
+  "id": 238,
+  "en": ") continuously clobbered user confirmation prompts ("
+ },
+ {
+  "id": 239,
+  "en": ") could display encoding warnings or corrupted characters."
+ },
+ {
+  "id": 240,
+  "en": ") diffs to display the saved"
+ },
+ {
+  "id": 241,
+  "en": ") directly instead of typing namespaced string paths. Policy evaluation follows a 9-level precedence model (Specific > Prefix Wildcard > Global Wildcard) with longest-match prefix validation to protect against collisions."
+ },
+ {
+  "id": 242,
+  "en": ") directly under the"
+ },
+ {
+  "id": 243,
+  "en": ") directly using a single tool response without needing separate follow-up turns ("
+ },
+ {
+  "id": 244,
+  "en": ") directories."
+ },
+ {
+  "id": 245,
+  "en": ") editor buffers using"
+ },
+ {
+  "id": 246,
+  "en": ") erroneously appearing inside full-screen overlay panels (such as"
+ },
+ {
+  "id": 247,
+  "en": ") error reporting when a turn terminates on an agent or model API failure: the CLI now prints a structured"
+ },
+ {
+  "id": 248,
+  "en": ") exiting before the session finished shutting down, which could drop the run's trailing conversation history before it reached disk."
+ },
+ {
+  "id": 249,
+  "en": ") exiting successfully with an empty response when the agent state stream dropped mid-run; it now surfaces the stream error and exits non-zero."
+ },
+ {
+  "id": 250,
+  "en": ") expansions against the current working directory ("
+ },
+ {
+  "id": 251,
+  "en": ") failing with"
+ },
+ {
+  "id": 252,
+  "en": ") followed by a glob. Prefix the filter with"
+ },
+ {
+  "id": 253,
+  "en": ") for"
+ },
+ {
+  "id": 254,
+  "en": ") for Visual Studio Marketplace uniqueness."
+ },
+ {
+  "id": 255,
+  "en": ") for a new line, and press"
+ },
+ {
+  "id": 256,
+  "en": ") for core coding evaluations, enables custom subagent model overrides, turns on the"
+ },
+ {
+  "id": 257,
+  "en": ") for execution overrides"
+ },
+ {
+  "id": 258,
+  "en": ") for file path tools to prevent layout shifting on narrow screens."
+ },
+ {
+  "id": 259,
+  "en": ") for individual and file-level"
+ },
+ {
+  "id": 260,
+  "en": ") for its directory scope."
+ },
+ {
+  "id": 261,
+  "en": ") for managing MCP servers in your user-level"
+ },
+ {
+  "id": 262,
+  "en": ") for print mode, support for custom JSON schema validation, enriched tool and subagent payloads,"
+ },
+ {
+  "id": 263,
+  "en": ") for reviewing agent code changes, along with"
+ },
+ {
+  "id": 264,
+  "en": ") for the background server."
+ },
+ {
+  "id": 265,
+  "en": ") for the most recent conversation, or"
+ },
+ {
+  "id": 266,
+  "en": ") for visual parity with hg/jj."
+ },
+ {
+  "id": 267,
+  "en": ") from UTC to the local timezone."
+ },
+ {
+  "id": 268,
+  "en": ") from incoming user prompts at the wire boundary to prevent HTTP 400 errors and terminal corruption."
+ },
+ {
+  "id": 269,
+  "en": ") had their deletion lines incorrectly merged into the previous file's diff."
+ },
+ {
+  "id": 270,
+  "en": ") hanging on inherited standard input pipes."
+ },
+ {
+  "id": 271,
+  "en": ") in browser-based VS Code environments such as GitHub Codespaces and"
+ },
+ {
+  "id": 272,
+  "en": ") in chat and the file viewer."
+ },
+ {
+  "id": 273,
+  "en": ") in response block headers to clearly distinguish user-typed commands from agent outputs."
+ },
+ {
+  "id": 274,
+  "en": ") in saved rules, preventing infinite prompt loops."
+ },
+ {
+  "id": 275,
+  "en": ") in the"
+ },
+ {
+  "id": 276,
+  "en": ") in the prompt box."
+ },
+ {
+  "id": 277,
+  "en": ") in the prompt editor to stop at punctuation boundaries instead of only whitespace, making it easy to step through or delete individual segments of file paths, URLs, and flags."
+ },
+ {
+  "id": 278,
+  "en": ") indicates the active or prepared agent."
+ },
+ {
+  "id": 279,
+  "en": ") inside"
+ },
+ {
+  "id": 280,
+  "en": ") inside code blocks was mistakenly parsed and mangled by LaTeX math expansion, by introducing a state machine that restricts expansion to prose segments."
+ },
+ {
+  "id": 281,
+  "en": ") inside the prompt panel and press"
+ },
+ {
+  "id": 282,
+  "en": ") instead of internal representation names."
+ },
+ {
+  "id": 283,
+  "en": ") instead of rejecting undeclared arguments on schemas that allow them."
+ },
+ {
+  "id": 284,
+  "en": ") is enabled in your project. See the"
+ },
+ {
+  "id": 285,
+  "en": ") is intended for direct scripting and CI workflows. Wrapping"
+ },
+ {
+  "id": 286,
+  "en": ") is not enabled first. Enable the API in the Google Cloud Console and wait approximately five minutes for propagation before completing license purchases."
+ },
+ {
+  "id": 287,
+  "en": ") isn’t expanded automatically."
+ },
+ {
+  "id": 288,
+  "en": ") key."
+ },
+ {
+  "id": 289,
+  "en": ") latency by eliminating up to 200 ms of idle delay per turn and skipping unused conversation title generation model calls."
+ },
+ {
+  "id": 290,
+  "en": ") matches all targets within that entire action namespace."
+ },
+ {
+  "id": 291,
+  "en": ") normalization."
+ },
+ {
+  "id": 292,
+  "en": ") now also write Markdown format so they resolve correctly on external builds."
+ },
+ {
+  "id": 293,
+  "en": ") now supports structured, machine-readable output using the"
+ },
+ {
+  "id": 294,
+  "en": ") on its first start."
+ },
+ {
+  "id": 295,
+  "en": ") on the top line to prevent horizontal scrolling or layout shifts during active renaming."
+ },
+ {
+  "id": 296,
+  "en": ") only in isolated development containers or disposable branches."
+ },
+ {
+  "id": 297,
+  "en": ") opening duplicate editor tabs instead of focusing the existing workspace file and selecting the target lines."
+ },
+ {
+  "id": 298,
+  "en": ") opens\nthe interactive Plugins Manager panel with"
+ },
+ {
+  "id": 299,
+  "en": ") operations on"
+ },
+ {
+  "id": 300,
+  "en": ") or"
+ },
+ {
+  "id": 301,
+  "en": ") or above ("
+ },
+ {
+  "id": 302,
+  "en": ") or asks an interactive clarifying question, you can respond from either your local terminal or the remote UI."
+ },
+ {
+  "id": 303,
+  "en": ") or by\nusing the"
+ },
+ {
+  "id": 304,
+  "en": ") or close the terminal window, the Remote Control tunnel automatically terminates and the instance disappears from the dashboard."
+ },
+ {
+  "id": 305,
+  "en": ") or local OpenAI-compatible endpoints ("
+ },
+ {
+  "id": 306,
+  "en": ") or plugin dependencies."
+ },
+ {
+  "id": 307,
+  "en": ") or reject ("
+ },
+ {
+  "id": 308,
+  "en": ") or reusable agent skills\n("
+ },
+ {
+  "id": 309,
+  "en": ") or visit the"
+ },
+ {
+  "id": 310,
+  "en": ") panel by making it a bounded, scrollable list so it renders correctly in short terminals instead of overflowing, and stopped it from flickering when opening and closing dropdowns."
+ },
+ {
+  "id": 311,
+  "en": ") produce a text report rather than a standard event stream. A streaming session can’t use these types of slash commands. For example:"
+ },
+ {
+  "id": 312,
+  "en": ") programmatically under a unified execution pipeline alongside built-in tools and custom Python functions. The SDK automatically discovers servers configured in your workspace’s"
+ },
+ {
+  "id": 313,
+  "en": ") prompts for your approval\nby default. All other browser tools are allowed automatically for the\nsubagent. You can adjust this in your"
+ },
+ {
+  "id": 314,
+  "en": ") provided by your organization’s administrator."
+ },
+ {
+  "id": 315,
+  "en": ") rather than the private application data folder, making them instantly discoverable."
+ },
+ {
+  "id": 316,
+  "en": ") records audio from your microphone and\nstreams real-time transcripts directly into the prompt box as you speak. You can\nalso start dictation at any time using the"
+ },
+ {
+  "id": 317,
+  "en": ") remaining visible and triggering save-conflict dialogs after accepting or rejecting inline diffs."
+ },
+ {
+  "id": 318,
+  "en": ") reporting."
+ },
+ {
+  "id": 319,
+  "en": ") require explicit permission or policy rules."
+ },
+ {
+  "id": 320,
+  "en": ") require manual approval unless configured to run without prompting in your settings."
+ },
+ {
+  "id": 321,
+  "en": ") run automatically. Subagents spawned during the session also inherit the"
+ },
+ {
+  "id": 322,
+  "en": ") runs by printing fatal errors to stderr with stable"
+ },
+ {
+  "id": 323,
+  "en": ") runs cancelling still-running background tasks about 5 seconds after the agent went idle; runs now wait for background tasks until the"
+ },
+ {
+  "id": 324,
+  "en": ") runs from 5 minutes to unlimited so long-running agent turns run until the response completes unless"
+ },
+ {
+  "id": 325,
+  "en": ") runs hanging indefinitely on interactive implementation-plan approval prompts by proceeding through plan review automatically in non-interactive mode."
+ },
+ {
+  "id": 326,
+  "en": ") runs hanging or silently auto-approving tools that require a permission confirmation, so the CLI now soft-denies such tools and prints a stderr notice naming the allow-rule needed to permit them."
+ },
+ {
+  "id": 327,
+  "en": ") runs leaving daemon background processes running after exit, which could hang scripts reading the CLI's output until end-of-file; daemon processes now terminate when the run ends."
+ },
+ {
+  "id": 328,
+  "en": ") runs occasionally skipping the background-task waiting notice, logged background SDK tool progress to task log files, and reduced memory usage by cloning truncated command output previews."
+ },
+ {
+  "id": 329,
+  "en": ") runs so they now honor persisted"
+ },
+ {
+  "id": 330,
+  "en": ") runs that streamed part of a response and then ended on a model or agent error exiting with code 0; they now exit with code"
+ },
+ {
+  "id": 331,
+  "en": ") runs to exit promptly upon delivering final answers, waiting for non-daemon background tasks and scheduled timers within"
+ },
+ {
+  "id": 332,
+  "en": ") runs, and in the"
+ },
+ {
+  "id": 333,
+  "en": ") sending a prompt before the account-eligibility check finished."
+ },
+ {
+  "id": 334,
+  "en": ") sessions dropping model thinking blocks from prior turns on subsequent user messages and failing to propagate thought signatures on text and thought parts."
+ },
+ {
+  "id": 335,
+  "en": ") sign-in. Claude models now appear in"
+ },
+ {
+  "id": 336,
+  "en": ") silently exiting with a success code and empty output when a request failed server-side, now writing the error to stderr and returning a non-zero exit code."
+ },
+ {
+  "id": 337,
+  "en": ") so consumers can correlate child trajectories."
+ },
+ {
+  "id": 338,
+  "en": ") so the agent has an unambiguous file\nreference."
+ },
+ {
+  "id": 339,
+  "en": ") so you don’t lose context. If you start from a fresh session, the switch applies directly ("
+ },
+ {
+  "id": 340,
+  "en": ") subagent processes"
+ },
+ {
+  "id": 341,
+  "en": ") supports the following authentication methods for Python 3.10+ applications (see"
+ },
+ {
+  "id": 342,
+  "en": ") surfacing the real conversation-creation failure instead of a misleading \"no active conversation\" error."
+ },
+ {
+  "id": 343,
+  "en": ") take precedence over global settings in"
+ },
+ {
+  "id": 344,
+  "en": ") that controls whether releasing a mouse text-selection auto-copies it to the system clipboard in the TUI's altscreen rendering mode; disable it to stop the automatic copy on release — useful when the auto-copy is unwanted or corrupts certain payloads."
+ },
+ {
+  "id": 345,
+  "en": ") that group."
+ },
+ {
+  "id": 346,
+  "en": ") the highlighted running subagent."
+ },
+ {
+  "id": 347,
+  "en": ") to"
+ },
+ {
+  "id": 348,
+  "en": ") to 30 seconds and improved startup diagnostics to distinguish early process exits and signal kills from timeouts."
+ },
+ {
+  "id": 349,
+  "en": ") to accept the MCP server configuration object directly."
+ },
+ {
+  "id": 350,
+  "en": ") to allow Antigravity clients to connect to your project’s model endpoints."
+ },
+ {
+  "id": 351,
+  "en": ") to balance response speed for quick edits against deeper multi-step reasoning for complex architecture and debugging tasks."
+ },
+ {
+  "id": 352,
+  "en": ") to cancel."
+ },
+ {
+  "id": 353,
+  "en": ") to cleanly signal cancellation in the async flow ("
+ },
+ {
+  "id": 354,
+  "en": ") to close the TUI session."
+ },
+ {
+  "id": 355,
+  "en": ") to confirm deletion, or"
+ },
+ {
+  "id": 356,
+  "en": ") to confirm. The CLI clones the history, context, and tool trajectories into your terminal session."
+ },
+ {
+  "id": 357,
+  "en": ") to consistently configure"
+ },
+ {
+  "id": 358,
+  "en": ") to control whether files are automatically opened in the editor when the agent proposes edits."
+ },
+ {
+  "id": 359,
+  "en": ") to correlate execution timing and telemetry traces."
+ },
+ {
+  "id": 360,
+  "en": ") to delete the highlighted rule."
+ },
+ {
+  "id": 361,
+  "en": ") to easily identify this machine in your instance list."
+ },
+ {
+  "id": 362,
+  "en": ") to edit the highlighted rule."
+ },
+ {
+  "id": 363,
+  "en": ") to expand or collapse ("
+ },
+ {
+  "id": 364,
+  "en": ") to forward slashes ("
+ },
+ {
+  "id": 365,
+  "en": ") to help you monitor your resource consumption. When run, the command refreshes your model configuration and quota status from the backend and opens an interactive TUI panel."
+ },
+ {
+  "id": 366,
+  "en": ") to interactively search code across your workspace, interpreting queries as regex by default with"
+ },
+ {
+  "id": 367,
+  "en": ") to match without requiring strict full-command approval."
+ },
+ {
+  "id": 368,
+  "en": ") to navigate,"
+ },
+ {
+  "id": 369,
+  "en": ") to open\nthe"
+ },
+ {
+  "id": 370,
+  "en": ") to open a full-screen, scrollable diff review with three context lines and hunk separators."
+ },
+ {
+  "id": 371,
+  "en": ") to output\nthe release notes directly to"
+ },
+ {
+  "id": 372,
+  "en": ") to override default tool permissions."
+ },
+ {
+  "id": 373,
+  "en": ") to perform the following actions:"
+ },
+ {
+  "id": 374,
+  "en": ") to prevent name collisions when connecting multiple MCP servers. The"
+ },
+ {
+  "id": 375,
+  "en": ") to print whether the active model’s effort is\nadjustable along with the current and available effort tiers:"
+ },
+ {
+  "id": 376,
+  "en": ") to quickly swap between files without returning to the list."
+ },
+ {
+  "id": 377,
+  "en": ") to resume threads instantly based on your active workspace."
+ },
+ {
+  "id": 378,
+  "en": ") to roll back your conversation thread to a previous stable checkout."
+ },
+ {
+  "id": 379,
+  "en": ") to run once and exit:"
+ },
+ {
+  "id": 380,
+  "en": ") to stop recording and retain the\ntranscript in the prompt box."
+ },
+ {
+  "id": 381,
+  "en": ") to streamline scripting, background, and headless interaction modes. Override by setting"
+ },
+ {
+  "id": 382,
+  "en": ") to switch between inline and side-by-side diff views."
+ },
+ {
+  "id": 383,
+  "en": ") to the artifact detail viewer, allowing users to find and cycle through matches without disrupting terminal escape sequences or image grids."
+ },
+ {
+  "id": 384,
+  "en": ") to the line you want to annotate."
+ },
+ {
+  "id": 385,
+  "en": ") to use a different effort for that session only."
+ },
+ {
+  "id": 386,
+  "en": ") to your VPC-SC perimeter."
+ },
+ {
+  "id": 387,
+  "en": ") tools are\nenabled by default."
+ },
+ {
+  "id": 388,
+  "en": ") treating benign tool execution errors and permission denials as fatal run failures with non-zero exit codes."
+ },
+ {
+  "id": 389,
+  "en": ") unless you explicitly register them in"
+ },
+ {
+  "id": 390,
+  "en": ") uses secure credentials and token profiles to communicate with the shared agent harness."
+ },
+ {
+  "id": 391,
+  "en": ") using"
+ },
+ {
+  "id": 392,
+  "en": ") using Google Cloud credentials."
+ },
+ {
+  "id": 393,
+  "en": ") using atomic updates and thread locking:"
+ },
+ {
+  "id": 394,
+  "en": ") was requested."
+ },
+ {
+  "id": 395,
+  "en": ") were incorrectly matched as tool context injections."
+ },
+ {
+  "id": 396,
+  "en": ") were incorrectly split, causing editor launch failures."
+ },
+ {
+  "id": 397,
+  "en": ") were treated as duplicate IDs and dropped; they are now treated as absent IDs and yielded correctly."
+ },
+ {
+  "id": 398,
+  "en": ") when VS Code's certificate list cannot verify the release host."
+ },
+ {
+  "id": 399,
+  "en": ") when a skill's frontmatter name already includes the plugin prefix, or being shadowed when multiple plugins define skills with the same short name."
+ },
+ {
+  "id": 400,
+  "en": ") when configuring custom subagents. Enhanced schema validation\nand a fix for this behavior are planned for an upcoming update."
+ },
+ {
+  "id": 401,
+  "en": ") when encountering spaces at the very beginning of the input no longer causes an infinite hang."
+ },
+ {
+  "id": 402,
+  "en": ") when injecting"
+ },
+ {
+  "id": 403,
+  "en": ") when invoked as a subagent, defaulting to"
+ },
+ {
+  "id": 404,
+  "en": ") when switching\nto a new task that doesn’t require prior conversation context."
+ },
+ {
+  "id": 405,
+  "en": ") where the CLI would dump the entire historical conversation transcript instead of only printing the newly generated response."
+ },
+ {
+  "id": 406,
+  "en": ") while answering pending questions or tool permission confirmations, preserving your current progress when toggling back."
+ },
+ {
+  "id": 407,
+  "en": ") while keeping commands and responses visible; the Verbosity setting and each option now describe what they show."
+ },
+ {
+  "id": 408,
+  "en": ") with YAML frontmatter and H1-delimited system prompts. Markdown agents support"
+ },
+ {
+  "id": 409,
+  "en": ") with YAML frontmatter, or create transient subagents during a session using the"
+ },
+ {
+  "id": 410,
+  "en": ") with YAML frontmatter:"
+ },
+ {
+  "id": 411,
+  "en": ") with the VS Code desktop entry and Antigravity icon when the VS Code window is unfocused."
+ },
+ {
+  "id": 412,
+  "en": ") without manually editing"
+ },
+ {
+  "id": 413,
+  "en": ") would aggressively auto-complete and hide the suggestions menu."
+ },
+ {
+  "id": 414,
+  "en": ") would silently fail to match at runtime due to flawed whitespace tokenization."
+ },
+ {
+  "id": 415,
+  "en": "),\nAntigravity supports two distinct"
+ },
+ {
+  "id": 416,
+  "en": "),\nkeeping your main repository clean and avoiding unintended side effects."
+ },
+ {
+  "id": 417,
+  "en": "), Antigravity CLI pauses before applying any file writes to disk and renders an inline, syntax-highlighted diff preview."
+ },
+ {
+  "id": 418,
+  "en": "), Antigravity silently discards the\nrule."
+ },
+ {
+  "id": 419,
+  "en": "), Apple’s kernel-level sandboxing mechanism. On Linux, it uses"
+ },
+ {
+  "id": 420,
+  "en": "), a GitHub repository URL, or a local\ndirectory:"
+ },
+ {
+  "id": 421,
+  "en": "), accept ("
+ },
+ {
+  "id": 422,
+  "en": "), allowing for cross-functional instrumentation without duplicate invocations."
+ },
+ {
+  "id": 423,
+  "en": "), allowing the agent to read\nthem on demand."
+ },
+ {
+  "id": 424,
+  "en": "), allowing users to view and edit the full command and associated permissions in a dedicated full-screen view, replacing the inline edit ("
+ },
+ {
+  "id": 425,
+  "en": "), allows the CLI to use your personal AI credits for model calls if\nyour plan’s standard quota is exhausted."
+ },
+ {
+  "id": 426,
+  "en": "), and"
+ },
+ {
+  "id": 427,
+  "en": "), and Antigravity IDE extensions. No separate per-user Antigravity license is required."
+ },
+ {
+  "id": 428,
+  "en": "), and Antigravity for IDEs:"
+ },
+ {
+  "id": 429,
+  "en": "), and generalizing scrolling (PageUp/PageDown/GoToTop/GoToBottom) for both Commands and Shortcuts tabs."
+ },
+ {
+  "id": 430,
+  "en": "), and interrupting the agent ("
+ },
+ {
+  "id": 431,
+  "en": "), and otherwise falls back to"
+ },
+ {
+  "id": 432,
+  "en": "), and press"
+ },
+ {
+  "id": 433,
+  "en": "), and unparseable strings to prevent sandbox escapes."
+ },
+ {
+  "id": 434,
+  "en": "), approving or rejecting agent steps ("
+ },
+ {
+  "id": 435,
+  "en": "), arithmetic contexts ("
+ },
+ {
+  "id": 436,
+  "en": "), because a one-shot\nrun has no in-progress turn to ask alongside."
+ },
+ {
+  "id": 437,
+  "en": "), brace expansion ("
+ },
+ {
+  "id": 438,
+  "en": "), but can be set to"
+ },
+ {
+  "id": 439,
+  "en": "), but your shell’s active"
+ },
+ {
+  "id": 440,
+  "en": "), clicking"
+ },
+ {
+  "id": 441,
+  "en": "), configure your authentication method using the following settings:"
+ },
+ {
+  "id": 442,
+  "en": "), connect MCP Servers, and define Lifecycle Hooks."
+ },
+ {
+  "id": 443,
+  "en": "), connect stdio/SSE MCP servers, and define behavior rule sets."
+ },
+ {
+  "id": 444,
+  "en": "), create an isolated Git worktree ("
+ },
+ {
+  "id": 445,
+  "en": "), deprecating"
+ },
+ {
+  "id": 446,
+  "en": "), detecting unsupported terminals and rendering plain text instead."
+ },
+ {
+  "id": 447,
+  "en": "), ensuring sandbox isolation is correctly enforced during non-interactive execution."
+ },
+ {
+  "id": 448,
+  "en": "), ensuring users create global subagents in the location actively scanned during startup discovery."
+ },
+ {
+  "id": 449,
+  "en": "), including automatic downloads, checksum verification, multi-instance lock detection, ephemeral port allocation, and offline fallback."
+ },
+ {
+  "id": 450,
+  "en": "), keeping earlier per-change"
+ },
+ {
+  "id": 451,
+  "en": "), matching standard Python function calling conventions."
+ },
+ {
+  "id": 452,
+  "en": "), non-literal command names, network or file descriptor redirections, and developer-tool flags that execute subcommands (such as"
+ },
+ {
+  "id": 453,
+  "en": "), optional index argument for"
+ },
+ {
+  "id": 454,
+  "en": "), or pass a\nbare"
+ },
+ {
+  "id": 455,
+  "en": "), or pass a bare"
+ },
+ {
+  "id": 456,
+  "en": "), or share directory storage ("
+ },
+ {
+  "id": 457,
+  "en": "), or when"
+ },
+ {
+  "id": 458,
+  "en": "), passing the global wildcard"
+ },
+ {
+  "id": 459,
+  "en": "), permitting commands like"
+ },
+ {
+  "id": 460,
+  "en": "), refer to the"
+ },
+ {
+  "id": 461,
+  "en": "), restricting command editing to commands and including a"
+ },
+ {
+  "id": 462,
+  "en": "), restricts\nall agent-initiated terminal commands to a secure OS container."
+ },
+ {
+  "id": 463,
+  "en": "), run"
+ },
+ {
+  "id": 464,
+  "en": "), run the following command:"
+ },
+ {
+  "id": 465,
+  "en": "), select the"
+ },
+ {
+  "id": 466,
+  "en": "), so headless runs in CI, eval harnesses, and scripts can consume the CLI's output programmatically; these flags are now discoverable in"
+ },
+ {
+  "id": 467,
+  "en": "), start a new conversation ("
+ },
+ {
+  "id": 468,
+  "en": "), starting a new conversation ("
+ },
+ {
+  "id": 469,
+  "en": "), the"
+ },
+ {
+  "id": 470,
+  "en": "), the Antigravity CLI, and Antigravity App."
+ },
+ {
+  "id": 471,
+  "en": "), the CLI automatically uses the conversation’s associated project."
+ },
+ {
+  "id": 472,
+  "en": "), toggle chat focus ("
+ },
+ {
+  "id": 473,
+  "en": "), triggers a system\ndesktop notification and a terminal bell chime when a long-running task\ncompletes or requires your attention."
+ },
+ {
+  "id": 474,
+  "en": "), turning both that and stray trailing arguments into explicit errors."
+ },
+ {
+  "id": 475,
+  "en": "), we add a dedicated execution filter:"
+ },
+ {
+  "id": 476,
+  "en": "), which are listed by path only. Each section header shows a\nrelated hint ("
+ },
+ {
+  "id": 477,
+  "en": "), which caused spurious permission prompts."
+ },
+ {
+  "id": 478,
+  "en": "), you can append the following customization flags:"
+ },
+ {
+  "id": 479,
+  "en": "), you can inspect the active model’s\nreasoning effort configuration or override the effort level for a single run:"
+ },
+ {
+  "id": 480,
+  "en": "). Antigravity\nignores files nested in subdirectories (such as"
+ },
+ {
+  "id": 481,
+  "en": "). Antigravity validates that your edited target safely covers the operation and applies the expanded grant for the remainder of the turn, preventing repeated prompts for related operations."
+ },
+ {
+  "id": 482,
+  "en": "). Anything else pastes inline."
+ },
+ {
+  "id": 483,
+  "en": "). Commands matching this grant execute outside container isolation when terminal sandboxing is enabled."
+ },
+ {
+  "id": 484,
+  "en": "). Covers execution both inside and outside the sandbox."
+ },
+ {
+  "id": 485,
+  "en": "). Create a directory matching your agent name and add an"
+ },
+ {
+  "id": 486,
+  "en": "). Defaults to"
+ },
+ {
+  "id": 487,
+  "en": "). Experience better intelligence and reasoning with Gemini 3.7 Flash today."
+ },
+ {
+  "id": 488,
+  "en": "). For\nmarketplace installs,"
+ },
+ {
+  "id": 489,
+  "en": "). Gemini Enterprise authentication for JetBrains IDEs, Zed, and Xcode is currently in"
+ },
+ {
+  "id": 490,
+  "en": "). Higher levels give the model more room to reason on complex tasks, but use more tokens."
+ },
+ {
+  "id": 491,
+  "en": "). If the file is malformed, the CLI uses the valid parts and falls back to defaults for the broken actions."
+ },
+ {
+  "id": 492,
+  "en": "). Ignores URL path segments."
+ },
+ {
+  "id": 493,
+  "en": "). Ignores URL path segments. Using"
+ },
+ {
+  "id": 494,
+  "en": "). Mutually exclusive with"
+ },
+ {
+  "id": 495,
+  "en": "). On Windows shells like PowerShell or Command Prompt, commands whose syntax cannot be cleanly split into separate words also fall into this category. When Antigravity detects any of these, it disables prefix matching for the entire command line: the command runs without prompting only if a rule matches the full line"
+ },
+ {
+  "id": 496,
+  "en": "). On Windows, Antigravity automatically normalizes paths\nprior to rule evaluation by stripping drive letters (for example,"
+ },
+ {
+  "id": 497,
+  "en": "). On Windows, Antigravity automatically normalizes paths prior to rule evaluation by stripping drive letters (for example,"
+ },
+ {
+  "id": 498,
+  "en": "). Press"
+ },
+ {
+  "id": 499,
+  "en": "). Read the parsed value from"
+ },
+ {
+  "id": 500,
+  "en": "). Required when managing plugins using Antigravity CLI commands; defaults to the folder name if omitted in the Antigravity App or Antigravity IDE."
+ },
+ {
+  "id": 501,
+  "en": "). The CLI validates that your edited target safely covers the operation and applies the expanded grant for the remainder of the turn, preventing repeated prompts for related operations."
+ },
+ {
+  "id": 502,
+  "en": "). The agent proposes changes in a"
+ },
+ {
+  "id": 503,
+  "en": "). The input panel opens, prefilled with"
+ },
+ {
+  "id": 504,
+  "en": "). The specific core instructions are directly compiled into the system prompt and you adopt all of the agent execution parameters in the frontmatter, allowing you to talk directly to your custom agent."
+ },
+ {
+  "id": 505,
+  "en": "). These aren’t benchmark-only results — they are real contributions accepted by external maintainers through standard open-source code review."
+ },
+ {
+  "id": 506,
+  "en": "). Users interact with powerful agents both synchronously and asynchronously, and there is no IDE. While it retains many of the core principles of the Antigravity IDE’s Agent Manager surface, it is a completely separate desktop application. It is"
+ },
+ {
+  "id": 507,
+  "en": "). When Antigravity detects any of these (or cannot cleanly parse the command), it disables prefix matching for the entire command line: the command runs without prompting only if a rule matches the full line"
+ },
+ {
+  "id": 508,
+  "en": "). Wrap patterns starting with"
+ },
+ {
+  "id": 509,
+  "en": "). You can\nalso use the"
+ },
+ {
+  "id": 510,
+  "en": "). You can also package and distribute custom agents inside"
+ },
+ {
+  "id": 511,
+  "en": "): Enables general execution containment barriers on all local agent processes."
+ },
+ {
+  "id": 512,
+  "en": "): Forces inline mode, rendering\noutput sequentially and preserving history in your emulator’s scrollback."
+ },
+ {
+  "id": 513,
+  "en": "): Runs agent commands inside the sandbox."
+ },
+ {
+  "id": 514,
+  "en": "): Setting this to"
+ },
+ {
+  "id": 515,
+  "en": "): low, medium (default), high, and max (for example, claude-opus-5-5-high or claude-sonnet-5-5-max)."
+ },
+ {
+  "id": 516,
+  "en": "); Remote Control doesn't support ADC yet, so the flag now exits with a clear error and the"
+ },
+ {
+  "id": 517,
+  "en": "); the corresponding runnable\ncommands are"
+ },
+ {
+  "id": 518,
+  "en": "*Rolling out to select customers."
+ },
+ {
+  "id": 519,
+  "en": "+ Global"
+ },
+ {
+  "id": 520,
+  "en": "+ Workspace"
+ },
+ {
+  "id": 521,
+  "en": "+ assets)"
+ },
+ {
+  "id": 522,
+  "en": "+Arrow keys) and word deletion ("
+ },
+ {
+  "id": 523,
+  "en": "+drag for native terminal selection."
+ },
+ {
+  "id": 524,
+  "en": ",\nand"
+ },
+ {
+  "id": 525,
+  "en": ",\nwhich coordinates the team autonomously without needing step-by-step prompts."
+ },
+ {
+  "id": 526,
+  "en": ", Antigravity\nconnects directly to your Git working tree. You get a single, unified view of\nall changes across your branch and workspace."
+ },
+ {
+  "id": 527,
+  "en": ", Antigravity continues to use the previous behavior—refer to the"
+ },
+ {
+  "id": 528,
+  "en": ", Antigravity continues to use the previous permission\nsystem. Refer to the"
+ },
+ {
+  "id": 529,
+  "en": ", Antigravity continues to use the previous settings. Refer to the"
+ },
+ {
+  "id": 530,
+  "en": ", Antigravity initiates a three-phase multi-agent\nreasoning pipeline that decouples strategy formulation from isolated execution\nand verification:"
+ },
+ {
+  "id": 531,
+  "en": ", Antigravity operates on browser tabs as needed, capturing screenshots and saving action videos as interactive artifacts."
+ },
+ {
+  "id": 532,
+  "en": ", Antigravity runs a four-step workflow:"
+ },
+ {
+  "id": 533,
+  "en": ", Antigravity runs a multi-phase planning and discovery\nworkflow designed to produce an actionable implementation plan:"
+ },
+ {
+  "id": 534,
+  "en": ", Developer Relations Engineer"
+ },
+ {
+  "id": 535,
+  "en": ", Gemini 4 Argon is available via the API in Gemini platform and within Antigravity on eligible Gemini Enterprise subscriptions."
+ },
+ {
+  "id": 536,
+  "en": ", Gemini API key reasoning effort adjustment for Gemini Flash models, and comprehensive fixes for binary MCP resource offloading, Workforce Identity Federation token refresh,"
+ },
+ {
+  "id": 537,
+  "en": ", Gemini analyzes your prompt and automatically selects the appropriate pattern. The examples below showcase results from several of these patterns, with a deeper look at the Long Proof pattern."
+ },
+ {
+  "id": 538,
+  "en": ", Google Cloud customers can use their GCP project in Antigravity to make inference through the Gemini Enterprise Agent Platform. This gives all of the benefits of the Google Cloud Terms of Service, including data governance protections. Concretely, enterprise prompts, responses, code, or other such telemetry is not stored outside of your private environments. Billing is done by consumption at Agent Platform pricing as opposed to through a Google AI subscription."
+ },
+ {
+  "id": 539,
+  "en": ", SSE, or Streamable HTTP) and expose its tools to the agent."
+ },
+ {
+  "id": 540,
+  "en": ", Teamwork built a highly-accurate cycle-level out-of-order (OoO) RISC-V CPU simulator from scratch that successfully boots an operating system to shell ("
+ },
+ {
+  "id": 541,
+  "en": ", a comment-only entry, or an empty compound such as"
+ },
+ {
+  "id": 542,
+  "en": ", a full-screen panel that allows you to inspect changes in your workspace and conversation history. It supports three distinct modes (VCS, Turn, and Commit) and provides an interactive review workflow where you can add line-by-line comments to steer the agent’s next steps."
+ },
+ {
+  "id": 543,
+  "en": ", a multi-agent orchestration framework in Antigravity that we"
+ },
+ {
+  "id": 544,
+  "en": ", a standalone desktop application that delivers the first major step towards our vision of an independent agent-focused surface."
+ },
+ {
+  "id": 545,
+  "en": ", adding SHA-256 integrity verification, and using atomic renaming to prevent concurrent execution races."
+ },
+ {
+  "id": 546,
+  "en": ", adjusts unconfigured plugin loading behavior, restores ASCII fallbacks for Mermaid diagrams and LaTeX in WezTerm and VS Code terminals, improves artifact viewer copy interactions, and fixes project custom agent discovery across workspaces and headless runs."
+ },
+ {
+  "id": 547,
+  "en": ", alert callout and carousel rendering in markdown artifacts, terminal hyperlink improvements, and fixes for headless"
+ },
+ {
+  "id": 548,
+  "en": ", allowing developers to explicitly configure subagent skill inheritance, override skills, or isolate subagents from parent skills."
+ },
+ {
+  "id": 549,
+  "en": ", allowing models to generate responses up to target token lengths."
+ },
+ {
+  "id": 550,
+  "en": ", allowing the CLI to run directly against the Gemini API without signing in. Set"
+ },
+ {
+  "id": 551,
+  "en": ", allows invocation using the"
+ },
+ {
+  "id": 552,
+  "en": ", allows selection as the primary agent in chat interfaces."
+ },
+ {
+  "id": 553,
+  "en": ", alongside brand new"
+ },
+ {
+  "id": 554,
+  "en": ", an"
+ },
+ {
+  "id": 555,
+  "en": ", an evaluation suite of open and challenging problems in theoretical computer science independently developed within Google. Using"
+ },
+ {
+  "id": 556,
+  "en": ", an interactive manager for the official Antigravity plugin marketplace: browse and install plugins that bundle skills, MCP servers, subagents, rules, and hooks, or install them from your shell without opening the CLI with"
+ },
+ {
+  "id": 557,
+  "en": ", an open standard that lets AI agents and editors securely connect to local developer tools, databases, file parsers, and external remote APIs. This integration provides the AI model with real-time context and execution capabilities beyond your immediate workspace."
+ },
+ {
+  "id": 558,
+  "en": ", and"
+ },
+ {
+  "id": 559,
+  "en": ", and\npackages reusable skills, rules, subagents, MCP servers, and hooks into a single\ndeployable plugin bundle."
+ },
+ {
+  "id": 560,
+  "en": ", and a manifest named"
+ },
+ {
+  "id": 561,
+  "en": ", and a token refresh that was already in flight no longer restores the expired credentials."
+ },
+ {
+  "id": 562,
+  "en": ", and can no longer be selected."
+ },
+ {
+  "id": 563,
+  "en": ", and click"
+ },
+ {
+  "id": 564,
+  "en": ", and colorblind-friendly variants."
+ },
+ {
+  "id": 565,
+  "en": ", and counted text objects such as"
+ },
+ {
+  "id": 566,
+  "en": ", and covering the"
+ },
+ {
+  "id": 567,
+  "en": ", and enable and disable."
+ },
+ {
+  "id": 568,
+  "en": ", and ensure"
+ },
+ {
+  "id": 569,
+  "en": ", and fixed prompt wrapping splitting such characters across two lines."
+ },
+ {
+  "id": 570,
+  "en": ", and fixes Markdown table alignment with emoji and"
+ },
+ {
+  "id": 571,
+  "en": ", and fixes special-character and Windows drive path handling."
+ },
+ {
+  "id": 572,
+  "en": ", and in the"
+ },
+ {
+  "id": 573,
+  "en": ", and keeps going."
+ },
+ {
+  "id": 574,
+  "en": ", and low-bandwidth remote sessions."
+ },
+ {
+  "id": 575,
+  "en": ", and made the caching process synchronous to resolve a race condition where immediate process exit terminated the cache write."
+ },
+ {
+  "id": 576,
+  "en": ", and missing schema files instead of silently treating them as a string schema; these inputs, and any schema whose root is not"
+ },
+ {
+  "id": 577,
+  "en": ", and more)"
+ },
+ {
+  "id": 578,
+  "en": ", and more. We have built integrations with other Google products and tech stacks. And we have the momentum of the model and agent harness being co-optimized."
+ },
+ {
+  "id": 579,
+  "en": ", and moved their error messages and progress spinner off stdout so captured output contains only the list."
+ },
+ {
+  "id": 580,
+  "en": ", and named functions) into native backend function-calling configurations."
+ },
+ {
+  "id": 581,
+  "en": ", and navigate to"
+ },
+ {
+  "id": 582,
+  "en": ", and non-workspace files) default to"
+ },
+ {
+  "id": 583,
+  "en": ", and optionally configure"
+ },
+ {
+  "id": 584,
+  "en": ", and orchestrates agents"
+ },
+ {
+  "id": 585,
+  "en": ", and other customization manifests in a parent"
+ },
+ {
+  "id": 586,
+  "en": ", and other lifecycle hooks by verifying awaitability before awaiting hook responses."
+ },
+ {
+  "id": 587,
+  "en": ", and other motions now move over whole characters, and"
+ },
+ {
+  "id": 588,
+  "en": ", and override it per project under"
+ },
+ {
+  "id": 589,
+  "en": ", and presenting overlapping line edits as an explicit"
+ },
+ {
+  "id": 590,
+  "en": ", and prints a notice to"
+ },
+ {
+  "id": 591,
+  "en": ", and removed"
+ },
+ {
+  "id": 592,
+  "en": ", and renders the result in the prompt’s status line. Full ANSI color codes are supported."
+ },
+ {
+  "id": 593,
+  "en": ", and restart Visual Studio to complete the VSIX installation. See the"
+ },
+ {
+  "id": 594,
+  "en": ", and select between"
+ },
+ {
+  "id": 595,
+  "en": ", and ship command-line tools in a"
+ },
+ {
+  "id": 596,
+  "en": ", and speak into your microphone. The local"
+ },
+ {
+  "id": 597,
+  "en": ", and terminal"
+ },
+ {
+  "id": 598,
+  "en": ", and the"
+ },
+ {
+  "id": 599,
+  "en": ", and the full set of"
+ },
+ {
+  "id": 600,
+  "en": ", and thoroughly researches the codebase for optimal quality."
+ },
+ {
+  "id": 601,
+  "en": ", and updates your terminal window title. Non-printable characters and ANSI escape sequences are automatically stripped before rendering."
+ },
+ {
+  "id": 602,
+  "en": ", and we are now sharing a pattern inspired by this harness to mathematicians and scientists through"
+ },
+ {
+  "id": 603,
+  "en": ", and we plan to explore adding model selection in the future."
+ },
+ {
+  "id": 604,
+  "en": ", and when it finishes it shows how many steps were summarized and how much smaller the context became."
+ },
+ {
+  "id": 605,
+  "en": ", and will\nbe shortly followed with instructions on how to transition to the new workflows\nsystem. Existing workflows can also be migrated to"
+ },
+ {
+  "id": 606,
+  "en": ", and will\nbe shortly followed with instructions on how to transition to the new workflows\nsystem. In the meantime, you can also migrate existing workflows to"
+ },
+ {
+  "id": 607,
+  "en": ", and you can edit it at any time."
+ },
+ {
+  "id": 608,
+  "en": ", and—when the tool fails—an"
+ },
+ {
+  "id": 609,
+  "en": ", any pending comments are collected and the CLI asks whether to send them:"
+ },
+ {
+  "id": 610,
+  "en": ", as enterprise authentication and BYOID support are included natively in all recent releases."
+ },
+ {
+  "id": 611,
+  "en": ", as it runs."
+ },
+ {
+  "id": 612,
+  "en": ", as well as for practical problems such as quantization and vector embeddings. Below, we present seven notable results, which have been reviewed and confirmed correct by human experts with the exception of the Knuth’s Cycles result — where the 40-page proof was formally verified in Lean. Five of the resulting papers are available on arXiv. While these results are obtained using"
+ },
+ {
+  "id": 613,
+  "en": ", avoiding mutation of global"
+ },
+ {
+  "id": 614,
+  "en": ", avoiding pollution of the global parent environment:"
+ },
+ {
+  "id": 615,
+  "en": ", backticks,"
+ },
+ {
+  "id": 616,
+  "en": ", between"
+ },
+ {
+  "id": 617,
+  "en": ", bringing modal editing to the prompt with Normal, Insert, Visual and Visual Line modes, a mode badge in the status line and a Vim tab in"
+ },
+ {
+  "id": 618,
+  "en": ", built-in web tools,\nbuilt-in system tools, and agent skills."
+ },
+ {
+  "id": 619,
+  "en": ", but still maintains backward\ncompatibility for"
+ },
+ {
+  "id": 620,
+  "en": ", category token breakdowns, and checkpoints."
+ },
+ {
+  "id": 621,
+  "en": ", choose"
+ },
+ {
+  "id": 622,
+  "en": ", choose the"
+ },
+ {
+  "id": 623,
+  "en": ", choose your organization’s authentication method to connect to Gemini Enterprise:"
+ },
+ {
+  "id": 624,
+  "en": ", click"
+ },
+ {
+  "id": 625,
+  "en": ", closing tabs with or without saving, or starting the next chat turn."
+ },
+ {
+  "id": 626,
+  "en": ", configure the following options:"
+ },
+ {
+  "id": 627,
+  "en": ", configured using"
+ },
+ {
+  "id": 628,
+  "en": ", confirm the Google Cloud project linked to your license and select it. Alternatively, select"
+ },
+ {
+  "id": 629,
+  "en": ", current tool call hints on the spinner, and fixes for allocator preloading on Cloud TPU VMs, keyring credential restoration, terminal scrolling and unicode display in the model picker, and artifact subdirectories."
+ },
+ {
+  "id": 630,
+  "en": ", customizable keybindings for conversation management, typo-tolerant"
+ },
+ {
+  "id": 631,
+  "en": ", debounced"
+ },
+ {
+  "id": 632,
+  "en": ", dedicated 20,000-token rule budgets to prevent customization eviction, and caps model retry backoff at 30 seconds, alongside plugin lifecycle hardening, Bubble Tea v2.0.9 upgrades, and headless background task logging."
+ },
+ {
+  "id": 633,
+  "en": ", default read access to system temporary directory, and resolved various TUI jitter, artifact viewer, and sandbox fixes."
+ },
+ {
+  "id": 634,
+  "en": ", defaulting to"
+ },
+ {
+  "id": 635,
+  "en": ", delivering higher reasoning quality and stronger task performance. Developers can override this default by specifying"
+ },
+ {
+  "id": 636,
+  "en": ", delta and forward-looking budget scopes for session resumption, tool output token truncation limits, and expanded arithmetic operations on"
+ },
+ {
+  "id": 637,
+  "en": ", depending on the model)."
+ },
+ {
+  "id": 638,
+  "en": ", deprecating"
+ },
+ {
+  "id": 639,
+  "en": ", eligible"
+ },
+ {
+  "id": 640,
+  "en": ", eliminating the requirement for disk-based skill files."
+ },
+ {
+  "id": 641,
+  "en": ", enabling end-to-end tracking and correlation of tool invocations across trajectory steps."
+ },
+ {
+  "id": 642,
+  "en": ", enabling multi-tier or multi-provider agent swarms."
+ },
+ {
+  "id": 643,
+  "en": ", enabling scalar multiplications, scaling, and accumulating token counts using built-in"
+ },
+ {
+  "id": 644,
+  "en": ", ensure your active configuration maps standard paste clips:"
+ },
+ {
+  "id": 645,
+  "en": ", ensures headless CLI streams close cleanly on exit, and delivers fixes for duplicate agent listings, deleted working directory startup, and"
+ },
+ {
+  "id": 646,
+  "en": ", ensuring built-in capabilities remain available while personal customizations are excluded."
+ },
+ {
+  "id": 647,
+  "en": ", ensuring hooks remain synchronized between the TUI and the backend."
+ },
+ {
+  "id": 648,
+  "en": ", environment controls to suppress logo art for narrow terminals and screen readers, and renderer bypass options."
+ },
+ {
+  "id": 649,
+  "en": ", etc.) that optionally accept"
+ },
+ {
+  "id": 650,
+  "en": ", etc.) to inspect turn termination causes."
+ },
+ {
+  "id": 651,
+  "en": ", export"
+ },
+ {
+  "id": 652,
+  "en": ", file access, sandbox mode, auto-execution, and artifact review."
+ },
+ {
+  "id": 653,
+  "en": ", file writes)."
+ },
+ {
+  "id": 654,
+  "en": ", for example"
+ },
+ {
+  "id": 655,
+  "en": ", for example,"
+ },
+ {
+  "id": 656,
+  "en": ", from"
+ },
+ {
+  "id": 657,
+  "en": ", grouped by their triggering prompt."
+ },
+ {
+  "id": 658,
+  "en": ", hanging in an interactive pager; agent commands now set"
+ },
+ {
+  "id": 659,
+  "en": ", highlight the rule you want to delete (for example,"
+ },
+ {
+  "id": 660,
+  "en": ", improves OAuth scope error guidance, and resolves mid-conversation model switching errors with Gemini thinking models,"
+ },
+ {
+  "id": 661,
+  "en": ", improves altscreen resize performance and mouse text selection across the conversation and artifact viewers, delegates image creation to a built-in"
+ },
+ {
+  "id": 662,
+  "en": ", in headless ("
+ },
+ {
+  "id": 663,
+  "en": ", including"
+ },
+ {
+  "id": 664,
+  "en": ", including the"
+ },
+ {
+  "id": 665,
+  "en": ", instead of"
+ },
+ {
+  "id": 666,
+  "en": ", instead of allowing every"
+ },
+ {
+  "id": 667,
+  "en": ", instruct the agent to run or inspect those files when needed rather than duplicating them in the prompt."
+ },
+ {
+  "id": 668,
+  "en": ", introduces session-level budget enforcement and turn termination stop reasons, Vertex AI Express Mode authentication, and an autonomous agent behavior setting. It also expands tool hook metadata, resolves string annotation coercion for postponed evaluation, and improves MCP server and subagent stability."
+ },
+ {
+  "id": 669,
+  "en": ", introducing configurable timeouts that default to 10 minutes (600 seconds) alongside daemon execution controls."
+ },
+ {
+  "id": 670,
+  "en": ", is now the default Gemini Flash model on Google Antigravity. It’s our strongest agentic and coding model yet, outperforming Gemini 3.1 Pro on challenging coding and agentic benchmarks like Terminal-Bench 2.1 (76.2%), GDPval-AA (1656 Elo) and MCP Atlas (83.6%), and leading in multimodal understanding (84.2% on CharXiv Reasoning). Normally, 3.5 Flash is 4x faster than other frontier models, but for a limited time, it is 12x faster on Antigravity thanks to some further optimizations."
+ },
+ {
+  "id": 671,
+  "en": ", it opens in"
+ },
+ {
+  "id": 672,
+  "en": ", it replaces this badge unless you stack it with the default."
+ },
+ {
+  "id": 673,
+  "en": ", it runs in\nits own conversation with a clean context window, so long page snapshots and\nconsole logs don’t crowd out your main conversation."
+ },
+ {
+  "id": 674,
+  "en": ", keeping the standalone conversation picker focused purely on direct user initiated conversations."
+ },
+ {
+  "id": 675,
+  "en": ", keeping word-wrapped URLs clickable past their first line, linking URLs that the markdown renderer had left as plain text including ones inside code blocks, no longer highlighting unrelated links together on hover, and fixing horizontal scrolling and text selection on lines that contain a link."
+ },
+ {
+  "id": 676,
+  "en": ", lifts the default 5-minute timeout on headless runs, adds structured"
+ },
+ {
+  "id": 677,
+  "en": ", making it\neffortless to review what is staged and primed for your next commit. Perform\nrelevant Git actions directly from the UI based on your repository state:"
+ },
+ {
+  "id": 678,
+  "en": ", making it possible for enterprises to use Antigravity with their GCP projects and immediately start using the Gemini 3.5 family of models for inference through Gemini Enterprise Agent Platform. This ensures that every session runs under Google Cloud’s enterprise infrastructure, data privacy, compliance, and is covered by the GCP Terms of Service."
+ },
+ {
+  "id": 679,
+  "en": ", momentum has been incredible. Engineering teams are putting agents to work on critical production systems—like AirAsia, where teams now generate over 50% of their production QA code using Antigravity."
+ },
+ {
+  "id": 680,
+  "en": ", never appearing in the artifact list."
+ },
+ {
+  "id": 681,
+  "en": ", not your local Git checkout. To fully isolate files during parallel forks, use Git branches or stash local changes before testing contrasting approaches."
+ },
+ {
+  "id": 682,
+  "en": ", now fail at startup with an error and exit code"
+ },
+ {
+  "id": 683,
+  "en": ", optimistic chat prompt rendering, and fuzzy slash command matching."
+ },
+ {
+  "id": 684,
+  "en": ", optional): Model identifier registered on\nyour local server (such as"
+ },
+ {
+  "id": 685,
+  "en": ", optional): Overrides the default\ncontext compaction threshold."
+ },
+ {
+  "id": 686,
+  "en": ", or"
+ },
+ {
+  "id": 687,
+  "en": ", or (3) the metadata server project ID (for service accounts)."
+ },
+ {
+  "id": 688,
+  "en": ", or Visual"
+ },
+ {
+  "id": 689,
+  "en": ", or a supported"
+ },
+ {
+  "id": 690,
+  "en": ", or by pressing"
+ },
+ {
+  "id": 691,
+  "en": ", or custom text labels."
+ },
+ {
+  "id": 692,
+  "en": ", or from"
+ },
+ {
+  "id": 693,
+  "en": ", or inspect milestone progress in the project plan\nand progress artifacts in real time."
+ },
+ {
+  "id": 694,
+  "en": ", or interactively using"
+ },
+ {
+  "id": 695,
+  "en": ", or modular\nrules in"
+ },
+ {
+  "id": 696,
+  "en": ", or open your"
+ },
+ {
+  "id": 697,
+  "en": ", or other special characters, or that sit on a Windows drive, being mishandled across the CLI:"
+ },
+ {
+  "id": 698,
+  "en": ", or others."
+ },
+ {
+  "id": 699,
+  "en": ", or override it per project under"
+ },
+ {
+  "id": 700,
+  "en": ", or press"
+ },
+ {
+  "id": 701,
+  "en": ", or remove"
+ },
+ {
+  "id": 702,
+  "en": ", or set"
+ },
+ {
+  "id": 703,
+  "en": ", or the"
+ },
+ {
+  "id": 704,
+  "en": ", or their"
+ },
+ {
+  "id": 705,
+  "en": ", or type"
+ },
+ {
+  "id": 706,
+  "en": ", or your"
+ },
+ {
+  "id": 707,
+  "en": ", our most intelligent model yet."
+ },
+ {
+  "id": 708,
+  "en": ", our most intelligent workhorse model yet for coding and agents in Google Antigravity. Gemini 3.7 Flash delivers improved performance across coding, knowledge work, and web development. 3.7 Flash is available through the end of the year at an introductory price"
+ },
+ {
+  "id": 709,
+  "en": ", per-minute"
+ },
+ {
+  "id": 710,
+  "en": ", press"
+ },
+ {
+  "id": 711,
+  "en": ", prevented conversation forks and snapshot reverts from copying internal"
+ },
+ {
+  "id": 712,
+  "en": ", produces structured implementation plans called"
+ },
+ {
+  "id": 713,
+  "en": ", progressive streaming in"
+ },
+ {
+  "id": 714,
+  "en": ", reads your formatted string from"
+ },
+ {
+  "id": 715,
+  "en": ", run"
+ },
+ {
+  "id": 716,
+  "en": ", running"
+ },
+ {
+  "id": 717,
+  "en": ", save, and run"
+ },
+ {
+  "id": 718,
+  "en": ", search for"
+ },
+ {
+  "id": 719,
+  "en": ", sending the literal placeholder and failing to authenticate; headers now get the value you configured, like the server's command, arguments, and environment already did."
+ },
+ {
+  "id": 720,
+  "en": ", sign in again to refresh permissions, and retry. Note that voice dictation isn’t available for business or enterprise accounts."
+ },
+ {
+  "id": 721,
+  "en": ", sign in again, and retry. This is a one-time setup step."
+ },
+ {
+  "id": 722,
+  "en": ", sign in, and then run"
+ },
+ {
+  "id": 723,
+  "en": ", simplifying authentication without needing full GCP project/location ADC setup:"
+ },
+ {
+  "id": 724,
+  "en": ", simplifying headless and non-GCP deployments."
+ },
+ {
+  "id": 725,
+  "en": ", so a long markdown document's structure is visible at a glance and you can jump straight to a section instead of scrolling."
+ },
+ {
+  "id": 726,
+  "en": ", so a plugin can declare the rule files it ships the same way it already declares its skills."
+ },
+ {
+  "id": 727,
+  "en": ", so a remapped Enter inserts a newline instead of submitting."
+ },
+ {
+  "id": 728,
+  "en": ", so any approvals you’d\nnormally be asked for still apply."
+ },
+ {
+  "id": 729,
+  "en": ", so non-interactive consumers can attribute prompt-cache hits."
+ },
+ {
+  "id": 730,
+  "en": ", so pre-approved file writes no longer prompt for review."
+ },
+ {
+  "id": 731,
+  "en": ", so the conversation view now groups related tool calls and thoughts into concise summaries while keeping commands and responses visible. This applies to everyone who never picked a verbosity, including anyone who selected"
+ },
+ {
+  "id": 732,
+  "en": ", so you can keep chatting or let it work on\nother steps."
+ },
+ {
+  "id": 733,
+  "en": ", so you can pin a specific model reliably across sessions."
+ },
+ {
+  "id": 734,
+  "en": ", so you can send right away while in"
+ },
+ {
+  "id": 735,
+  "en": ", startup diagnostics, subagent messaging, and quota reporting."
+ },
+ {
+  "id": 736,
+  "en": ", store data in a per-plugin folder available as"
+ },
+ {
+  "id": 737,
+  "en": ", such as Cloud TPU VM images, where it died before the interface appeared."
+ },
+ {
+  "id": 738,
+  "en": ", such as Ollama or LM Studio) can now directly configure subagents and register Model Context Protocol (MCP) servers, enabling full local multi-agent and MCP tool workflows."
+ },
+ {
+  "id": 739,
+  "en": ", supports running"
+ },
+ {
+  "id": 740,
+  "en": ", terminal commands run inside the isolated"
+ },
+ {
+  "id": 741,
+  "en": ", the"
+ },
+ {
+  "id": 742,
+  "en": ", the CLI automatically discovers"
+ },
+ {
+  "id": 743,
+  "en": ", the CLI fetches the latest published release notes\nand caches them locally at"
+ },
+ {
+  "id": 744,
+  "en": ", the CLI now alerts you for pending questions just as it does for tool permission prompts."
+ },
+ {
+  "id": 745,
+  "en": ", the CLI now picks the model's default thinking level (the server's default for that model, otherwise medium, otherwise the lowest available)."
+ },
+ {
+  "id": 746,
+  "en": ", the Firebase Skills give Antigravity’s agents additional context to build faster and better."
+ },
+ {
+  "id": 747,
+  "en": ", the JSON payload piped to your script carries a"
+ },
+ {
+  "id": 748,
+  "en": ", the Long Proof pattern achieves"
+ },
+ {
+  "id": 749,
+  "en": ", the Long Proof pattern was originally developed as a standalone research harness and subsequently ported to the Teamwork framework."
+ },
+ {
+  "id": 750,
+  "en": ", the active task list, and the status line's task count showing only background shell commands; timers and recurring jobs the agent schedules, and other tools running in the background, now appear there too and are shown as"
+ },
+ {
+  "id": 751,
+  "en": ", the agent typically requests your review on the implementation plan before making the changes needed to complete your task. You can click"
+ },
+ {
+  "id": 752,
+  "en": ", the artifact review policy controls how you interact with and approve these plans before changes are made to your codebase."
+ },
+ {
+  "id": 753,
+  "en": ", the most lightweight way to invoke, monitor, and interact with Antigravity agents, directly from your terminal."
+ },
+ {
+  "id": 754,
+  "en": ", the schedule keeps firing after the agent’s current task is done."
+ },
+ {
+  "id": 755,
+  "en": ", the schema applies to the terminal"
+ },
+ {
+  "id": 756,
+  "en": ", the structure is simpler (a list of handlers directly under the event key) and the matcher is ignored."
+ },
+ {
+  "id": 757,
+  "en": ", the summary"
+ },
+ {
+  "id": 758,
+  "en": ", the timer is cancelled early when a matching message\narrives, such as a subagent finishing, and that message itself wakes the\nagent, so it doesn’t wait the full duration unnecessarily."
+ },
+ {
+  "id": 759,
+  "en": ", then navigate to the"
+ },
+ {
+  "id": 760,
+  "en": ", then press"
+ },
+ {
+  "id": 761,
+  "en": ", this message is injected as a system message into the conversation."
+ },
+ {
+  "id": 762,
+  "en": ", three of them (Problems 1, 3, 4) are reproduced with"
+ },
+ {
+  "id": 763,
+  "en": ", to leave."
+ },
+ {
+  "id": 764,
+  "en": ", to persist it across sessions."
+ },
+ {
+  "id": 765,
+  "en": ", tool argument coercion failed on stringified types; resolved by resolving type annotations using"
+ },
+ {
+  "id": 766,
+  "en": ", turn-level hooks ("
+ },
+ {
+  "id": 767,
+  "en": ", under"
+ },
+ {
+  "id": 768,
+  "en": ", unlike the built-in badge, which\nrenders nothing in that mode. A script that prints every mode shows a"
+ },
+ {
+  "id": 769,
+  "en": ", use"
+ },
+ {
+  "id": 770,
+  "en": ", use the"
+ },
+ {
+  "id": 771,
+  "en": ", warns about common"
+ },
+ {
+  "id": 772,
+  "en": ", we established our flagship standalone application optimized for end-to-end multi-agent coordination and have since expanded it to support multi-root workspaces and scoped permissions."
+ },
+ {
+  "id": 773,
+  "en": ", we have seen\nteams across Google adopt them in their plugins for custom instructions,\ndedicated context windows, and specialized tooling. Now, these teams are\npackaging these custom agents directly into official plugins available through"
+ },
+ {
+  "id": 774,
+  "en": ", we have seen Antigravity’s agents build complex systems from scratch, such as a fully operational OS, using only Gemini 3.5 Flash. The Antigravity agent harness and Gemini 3.5 Flash have been co-optimized, making Google Antigravity one of the most powerful ways to leverage Gemini 3.5 Flash."
+ },
+ {
+  "id": 775,
+  "en": ", when the old server process took too long to exit; the server now always starts again."
+ },
+ {
+  "id": 776,
+  "en": ", where the sandbox is enabled by default. On"
+ },
+ {
+  "id": 777,
+  "en": ", where you can browse the marketplace in the"
+ },
+ {
+  "id": 778,
+  "en": ", where you set each option yourself—a common combination is the sandbox with"
+ },
+ {
+  "id": 779,
+  "en": ", which brings over not just your code, but also the context of\nyour full agent conversation."
+ },
+ {
+  "id": 780,
+  "en": ", which by default has access only to your workspace and system temp directories, and no network access. Commands can run without manual approval in the sandbox, and your permission grants can further shape what the sandbox can reach:"
+ },
+ {
+  "id": 781,
+  "en": ", which defaults to"
+ },
+ {
+  "id": 782,
+  "en": ", which define the directories and\nrepositories the agent is allowed to access:"
+ },
+ {
+  "id": 783,
+  "en": ", which define the repository boundaries, file scopes, and security permissions for your workspaces."
+ },
+ {
+  "id": 784,
+  "en": ", which defines actions that are permanently blocked:"
+ },
+ {
+  "id": 785,
+  "en": ", which defines actions that pause for manual confirmation:"
+ },
+ {
+  "id": 786,
+  "en": ", which defines actions that run without prompting:"
+ },
+ {
+  "id": 787,
+  "en": ", which delivered state-of-the-art performance across complex reasoning and multimodal understanding, Gemini 3 Flash offers frontier intelligence built for speed at a fraction of the cost."
+ },
+ {
+  "id": 788,
+  "en": ", which drives Google\nChrome to navigate pages, interact with your running app, inspect the console\nand network, and capture screenshots and recordings."
+ },
+ {
+  "id": 789,
+  "en": ", which follows your global preset). Refer to"
+ },
+ {
+  "id": 790,
+  "en": ", which follows your global preset."
+ },
+ {
+  "id": 791,
+  "en": ", which groups related tool calls and thoughts into concise summaries (such as"
+ },
+ {
+  "id": 792,
+  "en": ", which matches the standard headless mode behavior."
+ },
+ {
+  "id": 793,
+  "en": ", which previously accepted only a project ID and failed on anything else."
+ },
+ {
+  "id": 794,
+  "en": ", which previously failed silently and left the conversation stuck on the custom agent's persona."
+ },
+ {
+  "id": 795,
+  "en": ", which previously failed with"
+ },
+ {
+  "id": 796,
+  "en": ", which runs a single prompt on another model and then returns the session to the model it was using, so you can consult a different model mid-conversation without disturbing your saved default."
+ },
+ {
+  "id": 797,
+  "en": ", which selects an external program. Refer to"
+ },
+ {
+  "id": 798,
+  "en": ", which shows the unified diff:"
+ },
+ {
+  "id": 799,
+  "en": ", which the model rejected because they were sent as the generic"
+ },
+ {
+  "id": 800,
+  "en": ", which was a hardcoded guess rather than the real failure; the card now shows the side question's own error when there is one."
+ },
+ {
+  "id": 801,
+  "en": ", which was previously ignored."
+ },
+ {
+  "id": 802,
+  "en": ", whose inner command is evaluated on its own). For example, with"
+ },
+ {
+  "id": 803,
+  "en": ", without intermediate pauses."
+ },
+ {
+  "id": 804,
+  "en": ", you can also invoke"
+ },
+ {
+  "id": 805,
+  "en": ", you can connect MCP servers ("
+ },
+ {
+  "id": 806,
+  "en": ", you can now leverage AI to\nauthor, validate, and harden your Firestore security rules right\ninside your workflow. This agent automatically translates your data schema and\napp requirements into a secure rule set. The agent also checks and catches\noverly permissive reads and writes before they hit production. Add the agent to\nAntigravity today using the Build with Google plugins integration! The\nagent is part of the official Firebase plugin, which you can easily enable right\nfrom your settings."
+ },
+ {
+  "id": 807,
+  "en": ", you can review the code and write feedback directly onto specific lines:"
+ },
+ {
+  "id": 808,
+  "en": ", you can use a regular expression in the"
+ },
+ {
+  "id": 809,
+  "en": ", you first open the"
+ },
+ {
+  "id": 810,
+  "en": ", you must manually rename or relocate the folder to"
+ },
+ {
+  "id": 811,
+  "en": "-> isolated workers). It\nexplores multiple hypotheses, runs test suites, and independently verifies\nsolutions before returning results."
+ },
+ {
+  "id": 812,
+  "en": "-mention it in chat (ideal for release checklists or audit rubrics)."
+ },
+ {
+  "id": 813,
+  "en": ".\nIf your JSON schema is malformed or invalid, the CLI falls back to system\ndefaults for those specific actions and loads the remaining valid mappings."
+ },
+ {
+  "id": 814,
+  "en": ".\nIn a streaming session, the CLI emits one"
+ },
+ {
+  "id": 815,
+  "en": ".\nThe plugin activates across all workspaces on your workstation."
+ },
+ {
+  "id": 816,
+  "en": ".\nUse"
+ },
+ {
+  "id": 817,
+  "en": ". (Tip: On mobile devices, you can optionally install the web app to your home screen to receive push notifications when agents complete tasks or request input.)"
+ },
+ {
+  "id": 818,
+  "en": ". A confirmation prompt"
+ },
+ {
+  "id": 819,
+  "en": ". A confirmation prompt appears."
+ },
+ {
+  "id": 820,
+  "en": ". A pattern is a specification rather than an executable program. It contains no orchestration code of its own; instead, the framework reads the pattern and spins up the right agents automatically based on the task. As a result, specialized mechanisms—such as an adversarial critique loop—can be ported across entirely different domains without modification."
+ },
+ {
+  "id": 821,
+  "en": ". A run that fails to produce a response exits non-zero and writes the reason to"
+ },
+ {
+  "id": 822,
+  "en": ". Aletheia demonstrated research-level mathematical abilities in the"
+ },
+ {
+  "id": 823,
+  "en": ". An input field opens at the bottom of the panel, prefilled with the current title."
+ },
+ {
+  "id": 824,
+  "en": ". Any prompt passed through a command-line flag is dropped."
+ },
+ {
+  "id": 825,
+  "en": ". As a user, you interact with the main, default agent, and it decides when to spawn your worker behind the scenes using the frontmatter descriptions. You cannot launch a primary session directly"
+ },
+ {
+  "id": 826,
+  "en": ". Before the agent navigates to or actuates on any web page, it pauses and prompts for your approval unless an allow rule is configured."
+ },
+ {
+  "id": 827,
+  "en": ". Before the agent navigates to or actuates on any web page, it pauses and prompts for your explicit approval unless an allow rule is configured."
+ },
+ {
+  "id": 828,
+  "en": ". By default the SDK now has an"
+ },
+ {
+  "id": 829,
+  "en": ". By default, unconfigured MCP tools run in"
+ },
+ {
+  "id": 830,
+  "en": ". Call"
+ },
+ {
+  "id": 831,
+  "en": ". Changed the shortcut from"
+ },
+ {
+  "id": 832,
+  "en": ". Check out our updated"
+ },
+ {
+  "id": 833,
+  "en": ". Click it to open a pane in your editor where you can scroll through all of the changes that you and your agent made during the conversation."
+ },
+ {
+  "id": 834,
+  "en": ". Cloning this repository alone is not sufficient to run the SDK. Always install from PyPI with pip install google-antigravity to obtain the binary."
+ },
+ {
+  "id": 835,
+  "en": ". Default configurations run autonomously; agents in headless workflows will no longer attempt interactive user prompts. To re-enable interactive questions, explicitly pass"
+ },
+ {
+  "id": 836,
+  "en": ". Defaults to"
+ },
+ {
+  "id": 837,
+  "en": ". Diagnostics—errors, authentication prompts, progress, and permission notices—go to"
+ },
+ {
+  "id": 838,
+  "en": ". Enabled unconditional typeahead suggestions whenever"
+ },
+ {
+  "id": 839,
+  "en": ". Engineers log in using their existing enterprise identity, giving agents secure, authenticated access without manual API key setup."
+ },
+ {
+  "id": 840,
+  "en": ". Ensure you check"
+ },
+ {
+  "id": 841,
+  "en": ". Every sensitive operation the agent performs is represented as a"
+ },
+ {
+  "id": 842,
+  "en": ". Expired tokens are refreshed automatically, and invalid tokens are removed."
+ },
+ {
+  "id": 843,
+  "en": ". For example, if you configure"
+ },
+ {
+  "id": 844,
+  "en": ". For example, running"
+ },
+ {
+  "id": 845,
+  "en": ". For example:"
+ },
+ {
+  "id": 846,
+  "en": ". For memberships through third-party partners, Pixel Pass, or Google Fi,"
+ },
+ {
+  "id": 847,
+  "en": ". For the Antigravity App,"
+ },
+ {
+  "id": 848,
+  "en": ". Here is a preview of three plugins\nthat recently added custom agent support."
+ },
+ {
+  "id": 849,
+  "en": ". If\nyou’re working offline or behind a restricted network, the CLI automatically\nfalls back to your cached copy or the release notes embedded in your installed"
+ },
+ {
+  "id": 850,
+  "en": ". If it reports sign-in problems, run"
+ },
+ {
+  "id": 851,
+  "en": ". If you are using Antigravity with Gemini Enterprise, see"
+ },
+ {
+  "id": 852,
+  "en": ". If you have unsaved comments, a confirmation screen appears:"
+ },
+ {
+  "id": 853,
+  "en": ". If you need an agent scoped strictly to a single project repository, place it inside that workspace’s"
+ },
+ {
+  "id": 854,
+  "en": ". If you run"
+ },
+ {
+  "id": 855,
+  "en": ". Implicitly grants"
+ },
+ {
+  "id": 856,
+  "en": ". In"
+ },
+ {
+  "id": 857,
+  "en": ". In Teamwork, agents propose, critique, and refine each other’s work autonomously over hours or days. These capabilities build on the launch of"
+ },
+ {
+  "id": 858,
+  "en": ". It accepts three values:"
+ },
+ {
+  "id": 859,
+  "en": ". It also delivers OS-level terminal sandboxing examples and automated tool wrapper reflection preservation."
+ },
+ {
+  "id": 860,
+  "en": ". It delivers multi-agent deep reasoning directly\nwithin your day-to-day coding sessions without requiring complex setup or\nprolonged scoping interviews."
+ },
+ {
+  "id": 861,
+  "en": ". It has no effect in default mode."
+ },
+ {
+  "id": 862,
+  "en": ". It runs a full\nend-to-end verification pass and must confirm everything works before"
+ },
+ {
+  "id": 863,
+  "en": ". It’s more token efficient across tasks. For example, on the Artificial Analysis Index, we see 3.6 Flash consuming 17% fewer output tokens than 3.5 Flash. It also takes fewer reasoning steps and tool calls to accomplish multi-step workflows."
+ },
+ {
+  "id": 864,
+  "en": ". Migrating to skills provides significant architectural and operational improvements:"
+ },
+ {
+  "id": 865,
+  "en": ". Multiple workers never\nedit the same file at the same time."
+ },
+ {
+  "id": 866,
+  "en": ". Mutually exclusive with"
+ },
+ {
+  "id": 867,
+  "en": ". New features drop frequently, so keep up-to-date with this blog and socials at"
+ },
+ {
+  "id": 868,
+  "en": ". No configuration is needed. Leave"
+ },
+ {
+  "id": 869,
+  "en": ". Note that such Interactions will be used in accordance with the terms of this Agreement unless and until you request deletion in accordance with the previous sentence."
+ },
+ {
+  "id": 870,
+  "en": ". On"
+ },
+ {
+  "id": 871,
+  "en": ". Once finished, press"
+ },
+ {
+  "id": 872,
+  "en": ". Once you’re done, press"
+ },
+ {
+  "id": 873,
+  "en": ". Passing both"
+ },
+ {
+  "id": 874,
+  "en": ". Present only when"
+ },
+ {
+  "id": 875,
+  "en": ". Previous default image models often took too long to run on average during standard agent execution loops; this lightweight model ensures dependable, high-speed image generation by default while remaining fully replaceable using explicit model configuration if higher fidelity is required."
+ },
+ {
+  "id": 876,
+  "en": ". Projects default to"
+ },
+ {
+  "id": 877,
+  "en": ". Restart your terminal using"
+ },
+ {
+  "id": 878,
+  "en": ". See"
+ },
+ {
+  "id": 879,
+  "en": ". See the"
+ },
+ {
+  "id": 880,
+  "en": ". Select"
+ },
+ {
+  "id": 881,
+  "en": ". Signing in on one local surface shares your credentials across your local environment."
+ },
+ {
+  "id": 882,
+  "en": ". Steps that spawn subagents carry"
+ },
+ {
+  "id": 883,
+  "en": ". The"
+ },
+ {
+  "id": 884,
+  "en": ". The Antigravity agent automatically discovers and loads these staged customizations."
+ },
+ {
+  "id": 885,
+  "en": ". The CLI automatically removes the backslash and inserts a newline."
+ },
+ {
+  "id": 886,
+  "en": ". The agent immediately analyzes your current directory workspace, reads required configurations, and begins formulating an execution plan."
+ },
+ {
+  "id": 887,
+  "en": ". The agent publishes to your existing URL if you’ve previously published to App Hosting. If this is your first time publishing to App Hosting, the agent walks you through the process."
+ },
+ {
+  "id": 888,
+  "en": ". The field is absent entirely when Vim editor mode is off, so a script can use its presence as the enablement check:"
+ },
+ {
+  "id": 889,
+  "en": ". The framework dynamically decides how many agents to spawn based on task requirements, not a preset number. Agent count and team structure can shift mid-run as the problem reveals itself — making each campaign a living process, not a fixed pipeline."
+ },
+ {
+  "id": 890,
+  "en": ". The older"
+ },
+ {
+  "id": 891,
+  "en": ". The process exits after the input pipe is closed and the current turn completes. If an application writes a final prompt and immediately closes the pipe, it still receives the final"
+ },
+ {
+  "id": 892,
+  "en": ". The rule is validated and saved, returning you to the"
+ },
+ {
+  "id": 893,
+  "en": ". These are the defaults:"
+ },
+ {
+  "id": 894,
+  "en": ". This connects you to the MCP Store, a searchable list of available MCP servers."
+ },
+ {
+  "id": 895,
+  "en": ". This groups changes by the conversation turn in which they were introduced, allowing you to inspect what the agent did in previous steps:"
+ },
+ {
+  "id": 896,
+  "en": ". This is\nindependent of the"
+ },
+ {
+  "id": 897,
+  "en": ". This opens a 12-line truncated and indented code block preview directly under the selected row."
+ },
+ {
+  "id": 898,
+  "en": ". This panel lets you perform the following actions:"
+ },
+ {
+  "id": 899,
+  "en": ". This phase focused on ensuring the simulator could boot an OS and maintain correct architectural state when validated against a functional oracle. In the second phase, Teamwork aligns performance characteristics with strict timing oracles."
+ },
+ {
+  "id": 900,
+  "en": ". This programmatically aborts active generation turns directly from the client and raises"
+ },
+ {
+  "id": 901,
+  "en": ". This renders the repository’s commit history as an interactive graph. You can navigate up and down the chain, or hop between branches using"
+ },
+ {
+  "id": 902,
+  "en": ". This script extracts the active workspace folder basename and renders a structured terminal title containing live agent states and conversation session prefixes."
+ },
+ {
+  "id": 903,
+  "en": ". This script renders state badges, handles active branches, and formats context window progress bars dynamically."
+ },
+ {
+  "id": 904,
+  "en": ". This split keeps the captured response clean:"
+ },
+ {
+  "id": 905,
+  "en": ". This view displays the subagent’s complete internal thoughts, tool calls, and execution stdout. Press"
+ },
+ {
+  "id": 906,
+  "en": ". Unsubscribe anytime."
+ },
+ {
+  "id": 907,
+  "en": ". We are accelerating bringing a more powerful, dynamic way to define and use workflows, and will follow up shortly with instructions on how to transition to the new workflows system. After October 19, 2026, legacy workflow directories are no longer indexed or executable using slash commands."
+ },
+ {
+  "id": 908,
+  "en": ". We are providing access to this exact same agent team orchestration through a new slash command,"
+ },
+ {
+  "id": 909,
+  "en": ". We simplified that by adding in a VCS diff\ntracker into Antigravity 2.0 and additionally offering a terminal tab as well.\nGiving you more flexibility to track your changes to your repository and to\nlaunch command-line tools as needed."
+ },
+ {
+  "id": 910,
+  "en": ". When a command needs network connectivity or host resources, the agent requests to run it outside the sandbox—prompting for your approval unless covered by a"
+ },
+ {
+  "id": 911,
+  "en": ". When a new version is available, Antigravity IDE downloads it in the background and prompts you to click"
+ },
+ {
+  "id": 912,
+  "en": ". When you’re ready for more control, the policy system lets you lock things down declaratively:"
+ },
+ {
+  "id": 913,
+  "en": ". You can also manually edit your global server setup or workspace-level"
+ },
+ {
+  "id": 914,
+  "en": ". You can also select custom agents directly as your primary agent in the"
+ },
+ {
+  "id": 915,
+  "en": ". You can interact with this instance remotely as long as the machine running it is on."
+ },
+ {
+  "id": 916,
+  "en": ". You can manually convert your legacy Gemini extensions to native Antigravity plugins by executing the following command:"
+ },
+ {
+  "id": 917,
+  "en": ". You can opt out of data collection at any point from the"
+ },
+ {
+  "id": 918,
+  "en": ". You can review the prompt, adjust details, and approve execution\nwith a single confirmation."
+ },
+ {
+  "id": 919,
+  "en": ". Your agent inherits a capable execution environment — a rich built-in toolset, a declarative safety-policy engine, lifecycle hooks for observing and steering every tool call, and stateful multi-turn sessions that persist across interactions. With the Antigravity SDK, you extend the same harness used for Google’s internal research with your own logic. As the Antigravity runtime improves — faster tool execution, smarter planning, better context management — those same improvements flow to your SDK agents automatically."
+ },
+ {
+  "id": 920,
+  "en": "/ BYOID), then select your target"
+ },
+ {
+  "id": 921,
+  "en": "/boost"
+ },
+ {
+  "id": 922,
+  "en": "/browser"
+ },
+ {
+  "id": 923,
+  "en": "/btw"
+ },
+ {
+  "id": 924,
+  "en": "/codesearch` results; they are now cut cleanly with an ellipsis."
+ },
+ {
+  "id": 925,
+  "en": "/goal"
+ },
+ {
+  "id": 926,
+  "en": "/grill-me"
+ },
+ {
+  "id": 927,
+  "en": "/learn"
+ },
+ {
+  "id": 928,
+  "en": "/plan"
+ },
+ {
+  "id": 929,
+  "en": "/plugin"
+ },
+ {
+  "id": 930,
+  "en": "/schedule"
+ },
+ {
+  "id": 931,
+  "en": "/schedule compared with Automations"
+ },
+ {
+  "id": 932,
+  "en": "/teamwork-preview"
+ },
+ {
+  "id": 933,
+  "en": "1 Sept 2026"
+ },
+ {
+  "id": 934,
+  "en": "1 min read"
+ },
+ {
+  "id": 935,
+  "en": "1. Add repository to /etc/yum.repos.d"
+ },
+ {
+  "id": 936,
+  "en": "1. Add repository to sources.list.d"
+ },
+ {
+  "id": 937,
+  "en": "1. Coresets for Lp Subspace Approximation"
+ },
+ {
+  "id": 938,
+  "en": "1. Download VS Code"
+ },
+ {
+  "id": 939,
+  "en": "1. Download Visual Studio 2026"
+ },
+ {
+  "id": 940,
+  "en": "1.5× throughput"
+ },
+ {
+  "id": 941,
+  "en": "10 levels"
+ },
+ {
+  "id": 942,
+  "en": "10 min read"
+ },
+ {
+  "id": 943,
+  "en": "101 Blueprint"
+ },
+ {
+  "id": 944,
+  "en": "11 min read"
+ },
+ {
+  "id": 945,
+  "en": "12,000 characters"
+ },
+ {
+  "id": 946,
+  "en": "2 min read"
+ },
+ {
+  "id": 947,
+  "en": "2. Install Antigravity extension"
+ },
+ {
+  "id": 948,
+  "en": "2. Sparse Convex Optimization"
+ },
+ {
+  "id": 949,
+  "en": "2. Update package cache"
+ },
+ {
+  "id": 950,
+  "en": "20,000-token aggregate rules budget"
+ },
+ {
+  "id": 951,
+  "en": "25% less memory"
+ },
+ {
+  "id": 952,
+  "en": "28 Sept 2026"
+ },
+ {
+  "id": 953,
+  "en": "2× throughput"
+ },
+ {
+  "id": 954,
+  "en": "3 min read"
+ },
+ {
+  "id": 955,
+  "en": "3. Install package"
+ },
+ {
+  "id": 956,
+  "en": "3. Maximal Inner Product Embeddings"
+ },
+ {
+  "id": 957,
+  "en": "3.1 Pro"
+ },
+ {
+  "id": 958,
+  "en": "3.5 Flash"
+ },
+ {
+  "id": 959,
+  "en": "3.5-Flash---Square.png"
+ },
+ {
+  "id": 960,
+  "en": "3.6 Flash executes code migrations with lower latency and higher quality than 3.5 Flash."
+ }
+]

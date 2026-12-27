@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "new_05_0000",
+  "en": "Installed plugins are unpacked into a read-only plugin directory\n("
+ },
+ {
+  "id": "new_05_0001",
+  "en": "Installed plugins tab in Customizations"
+ },
+ {
+  "id": "new_05_0002",
+  "en": "InstantEmbedding"
+ },
+ {
+  "id": "new_05_0003",
+  "en": "InstantEmbedding Peak Concurrent RAM and Cumulative Memory"
+ },
+ {
+  "id": "new_05_0004",
+  "en": "InstantEmbedding Per-Hop Latency and 8-Hop Iteration Wall Time"
+ },
+ {
+  "id": "new_05_0005",
+  "en": "Intel macOS binary support, Gemini 3.8 Flash models, client gateway authentication, and per-session tool filtering"
+ },
+ {
+  "id": "new_05_0006",
+  "en": "Interactions are collected and used in accordance with this Agreement and the Privacy Policy. Google employees and contractors may access, view, review and use Interactions. Please don’t submit confidential information or any data you wouldn’t want a reviewer to see or Google to use to improve our products, services and machine-learning technologies. If you don’t want your Interactions used in this way, navigate to settings to change your preference on how such data is used. Even when your Telemetry is toggled off, Google still uses your data to provide the service, process any feedback and help keep Antigravity safe."
+ },
+ {
+  "id": "new_05_0007",
+  "en": "Interactive /diff search, hook and sidecar plugin validation, and CJK/emoji cursor handling fixes"
+ },
+ {
+  "id": "new_05_0008",
+  "en": "Interactive /usage command, dedicated thinking-level picker, eager MCP tool loading, and custom system instructions"
+ },
+ {
+  "id": "new_05_0009",
+  "en": "Interactive Gemini Enterprise license picker and self-assignment during OAuth sign-in, plus Agent Client Protocol 0.12.1 support"
+ },
+ {
+  "id": "new_05_0010",
+  "en": "Interactive HTML"
+ },
+ {
+  "id": "new_05_0011",
+  "en": "Interactive HTML widgets in the side panel or inline in the conversation (Antigravity App only)."
+ },
+ {
+  "id": "new_05_0012",
+  "en": "Interactive conversation picker"
+ },
+ {
+  "id": "new_05_0013",
+  "en": "Interactive explainers"
+ },
+ {
+  "id": "new_05_0014",
+  "en": "Interviews you one question at a time, with a recommended answer for each, to align on design details and edge cases."
+ },
+ {
+  "id": "new_05_0015",
+  "en": "Introduces Antigravity for Eclipse with an embedded agentic chat view, side-by-side compare editor diffs, interactive artifact previews, smart project import suggestions, workspace trust controls, and automatic Eclipse theme synchronization."
+ },
+ {
+  "id": "new_05_0016",
+  "en": "Introduces Intel macOS ("
+ },
+ {
+  "id": "new_05_0017",
+  "en": "Introduces an interactive browser-based Gemini Enterprise license picker with self-assignment support during OAuth sign-in and updates the server to Agent Client Protocol ("
+ },
+ {
+  "id": "new_05_0018",
+  "en": "Introduces automatic session model fallback when enterprise-allowed models change and resolves MCP tool argument and Gemini API key authentication issues in Xcode."
+ },
+ {
+  "id": "new_05_0019",
+  "en": "Introduces enterprise custom LLM gateway routing with proxy and custom CA support, real-time context window usage streaming, and third-party model availability across Xcode, JetBrains IDEs, and Zed."
+ },
+ {
+  "id": "new_05_0020",
+  "en": "Introduces enterprise terminal command sandboxing and refines the Gemini Enterprise license picker and regional endpoint routing."
+ },
+ {
+  "id": "new_05_0021",
+  "en": "Introduces inline editor and diff commenting to queue feedback for the agent, adds a live status bar sign-in indicator and Command Palette sign-out action, enables automatic background server recovery and webview reconnection by default, and improves startup performance with sidecar version caching and cross-window install locking alongside port fallback, CPU diagnostic, and VS Code Web origin fixes."
+ },
+ {
+  "id": "new_05_0022",
+  "en": "Introduces keyboard shortcuts for accepting or rejecting focused inline diff hunks, unifies telemetry controls in Account settings, adds seamless ambient authentication in Google Cloud Workstations and Google Cloud Shell, and enables opt-in automatic language server crash recovery and liveness probing alongside inline diff and chat reconnection fixes."
+ },
+ {
+  "id": "new_05_0023",
+  "en": "Introduces source citation blocks and grounded"
+ },
+ {
+  "id": "new_05_0024",
+  "en": "Introduces the"
+ },
+ {
+  "id": "new_05_0025",
+  "en": "Introduces the Google Antigravity Agent Client Protocol (ACP) server ("
+ },
+ {
+  "id": "new_05_0026",
+  "en": "Introducing the Plugin Marketplace in Google Antigravity"
+ },
+ {
+  "id": "new_05_0027",
+  "en": "It asks one question at a time."
+ },
+ {
+  "id": "new_05_0028",
+  "en": "It doesn’t search subfolders below the workspace folder. For example, if you\nopen the repository root, Antigravity doesn’t load"
+ },
+ {
+  "id": "new_05_0029",
+  "en": "It stops at the repository root. If the workspace folder isn’t in a\nrepository, it checks only the workspace folder."
+ },
+ {
+  "id": "new_05_0030",
+  "en": "Its full path. The agent reads it when it needs to."
+ },
+ {
+  "id": "new_05_0031",
+  "en": "JSON Schema"
+ },
+ {
+  "id": "new_05_0032",
+  "en": "JSON response (exit"
+ },
+ {
+  "id": "new_05_0033",
+  "en": "JSON schema string or path to a schema file to enforce structured output in print mode."
+ },
+ {
+  "id": "new_05_0034",
+  "en": "Jul 21, 2026"
+ },
+ {
+  "id": "new_05_0035",
+  "en": "Jump cursor focus directly into the message box"
+ },
+ {
+  "id": "new_05_0036",
+  "en": "Jump to approvals"
+ },
+ {
+  "id": "new_05_0037",
+  "en": "Jump to next / previous change, or to the next / previous match while a search is active"
+ },
+ {
+  "id": "new_05_0038",
+  "en": "Keenable AI (Developer Tools)"
+ },
+ {
+  "id": "new_05_0039",
+  "en": "Keenable AI logo"
+ },
+ {
+  "id": "new_05_0040",
+  "en": "Keep global endpoints routed through your global endpoint"
+ },
+ {
+  "id": "new_05_0041",
+  "en": "Keep sign-ins separate"
+ },
+ {
+  "id": "new_05_0042",
+  "en": "Keep the following in mind when you search:"
+ },
+ {
+  "id": "new_05_0043",
+  "en": "Keep your local setup"
+ },
+ {
+  "id": "new_05_0044",
+  "en": "Kepler's Laws &amp; Physics"
+ },
+ {
+  "id": "new_05_0045",
+  "en": "Key Result with FarArray"
+ },
+ {
+  "id": "new_05_0046",
+  "en": "Key-value map of environment variables injected into the local"
+ },
+ {
+  "id": "new_05_0047",
+  "en": "Keybindings\nconfiguration"
+ },
+ {
+  "id": "new_05_0048",
+  "en": "Keyboard shortcuts, hooks, MCP servers, and plugins are configured in their own\nfiles:"
+ },
+ {
+  "id": "new_05_0049",
+  "en": "Last Prompt"
+ },
+ {
+  "id": "new_05_0050",
+  "en": "Last Updated"
+ },
+ {
+  "id": "new_05_0051",
+  "en": "Leapwork (Developer Tools)"
+ },
+ {
+  "id": "new_05_0052",
+  "en": "Leapwork logo"
+ },
+ {
+  "id": "new_05_0053",
+  "en": "Learn more about CLI settings"
+ },
+ {
+  "id": "new_05_0054",
+  "en": "Learn more about Remote Control"
+ },
+ {
+  "id": "new_05_0055",
+  "en": "Learn more about headless mode"
+ },
+ {
+  "id": "new_05_0056",
+  "en": "Learn more about hooks"
+ },
+ {
+  "id": "new_05_0057",
+  "en": "Learn more about mentions and quoting"
+ },
+ {
+  "id": "new_05_0058",
+  "en": "Learn more about permissions"
+ },
+ {
+  "id": "new_05_0059",
+  "en": "Learn more about plugins"
+ },
+ {
+  "id": "new_05_0060",
+  "en": "Learn more about projects"
+ },
+ {
+  "id": "new_05_0061",
+  "en": "Learn more about reviewing changes"
+ },
+ {
+  "id": "new_05_0062",
+  "en": "Learn more about search and the command palette"
+ },
+ {
+  "id": "new_05_0063",
+  "en": "Learn more about subagents"
+ },
+ {
+  "id": "new_05_0064",
+  "en": "Learn more about the diff viewer"
+ },
+ {
+  "id": "new_05_0065",
+  "en": "Learn more about voice dictation in the CLI"
+ },
+ {
+  "id": "new_05_0066",
+  "en": "Learn where Antigravity looks for rules, skills, custom agents, plugins, hooks, and MCP servers, and how to load customizations from other folders."
+ },
+ {
+  "id": "new_05_0067",
+  "en": "Lets the agent read and edit files outside your workspace folders, subject to"
+ },
+ {
+  "id": "new_05_0068",
+  "en": "Letter"
+ },
+ {
+  "id": "new_05_0069",
+  "en": "Lifecycle hooks ("
+ },
+ {
+  "id": "new_05_0070",
+  "en": "Linear (Productivity &amp; Project Management)"
+ },
+ {
+  "id": "new_05_0071",
+  "en": "Linear logo"
+ },
+ {
+  "id": "new_05_0072",
+  "en": "Links you open from a conversation open in the built-in browser by default. To use your external browser instead, change Open Links In under Settings > General, or right-click a link to pick either browser or copy the link."
+ },
+ {
+  "id": "new_05_0073",
+  "en": "List the files that the selected commit changed in the"
+ },
+ {
+  "id": "new_05_0074",
+  "en": "Lists conversations by their most recent activity. This is the default."
+ },
+ {
+  "id": "new_05_0075",
+  "en": "Lists conversations by when you last sent a prompt."
+ },
+ {
+  "id": "new_05_0076",
+  "en": "Load only the matching items. Can name nested items, such as"
+ },
+ {
+  "id": "new_05_0077",
+  "en": "Loaded dynamically when the agent determines the rule’s"
+ },
+ {
+  "id": "new_05_0078",
+  "en": "Long commands in the background command view are now syntax highlighted and collapsed to three lines, with a toggle to expand them when they overflow and a Copy button."
+ },
+ {
+  "id": "new_05_0079",
+  "en": "Looking to install, configure, or use existing plugins? Refer to the"
+ },
+ {
+  "id": "new_05_0080",
+  "en": "Low-bandwidth terminal scrollback streaming, post-startup memory reclamation, accurate compaction size metrics, and automatic image resizing"
+ },
+ {
+  "id": "new_05_0081",
+  "en": "Lowercase"
+ },
+ {
+  "id": "new_05_0082",
+  "en": "Lowercase search keywords used for Marketplace search and filtering."
+ },
+ {
+  "id": "new_05_0083",
+  "en": "Lowest Common Ancestor (LCA) early-exit pruning"
+ },
+ {
+  "id": "new_05_0084",
+  "en": "MCP server"
+ },
+ {
+  "id": "new_05_0085",
+  "en": "MCP server configuration structure"
+ },
+ {
+  "id": "new_05_0086",
+  "en": "MCP server process."
+ },
+ {
+  "id": "new_05_0087",
+  "en": "MCP server timeouts"
+ },
+ {
+  "id": "new_05_0088",
+  "en": "MCP tools and credential setup"
+ },
+ {
+  "id": "new_05_0089",
+  "en": "MIME Validation"
+ },
+ {
+  "id": "new_05_0090",
+  "en": "Manifest"
+ },
+ {
+  "id": "new_05_0091",
+  "en": "Manifest fields"
+ },
+ {
+  "id": "new_05_0092",
+  "en": "Manifest location ("
+ },
+ {
+  "id": "new_05_0093",
+  "en": "Manual OAuth 2.0 client credentials ("
+ },
+ {
+  "id": "new_05_0094",
+  "en": "MapReduce"
+ },
+ {
+  "id": "new_05_0095",
+  "en": "Maps quota bucket IDs to their status:"
+ },
+ {
+  "id": "new_05_0096",
+  "en": "Markdown code blocks in responses now show a rendered preview by default, with a Raw toggle to switch back to the source."
+ },
+ {
+  "id": "new_05_0097",
+  "en": "Markdown file with invalid frontmatter or a missing"
+ },
+ {
+  "id": "new_05_0098",
+  "en": "Markdown files (which plugins don't load), and a Claude Code-style top-level"
+ },
+ {
+  "id": "new_05_0099",
+  "en": "Markdown previews and overview sections in new side panel tabs"
+ },
+ {
+  "id": "new_05_0100",
+  "en": "Match Case (Aa)"
+ },
+ {
+  "id": "new_05_0101",
+  "en": "Match Whole Word (ab)"
+ },
+ {
+  "id": "new_05_0102",
+  "en": "Matches only text with the same uppercase and lowercase letters."
+ },
+ {
+  "id": "new_05_0103",
+  "en": "Matches only whole words."
+ },
+ {
+  "id": "new_05_0104",
+  "en": "Matches your theme"
+ },
+ {
+  "id": "new_05_0105",
+  "en": "Maximize Pane"
+ },
+ {
+  "id": "new_05_0106",
+  "en": "May 19, 2026"
+ },
+ {
+  "id": "new_05_0107",
+  "en": "May 21, 2026"
+ },
+ {
+  "id": "new_05_0108",
+  "en": "May 22, 2026"
+ },
+ {
+  "id": "new_05_0109",
+  "en": "May 28, 2026"
+ },
+ {
+  "id": "new_05_0110",
+  "en": "May 29, 2026"
+ },
+ {
+  "id": "new_05_0111",
+  "en": "Media Loaders"
+ },
+ {
+  "id": "new_05_0112",
+  "en": "Mention files and directories"
+ },
+ {
+  "id": "new_05_0113",
+  "en": "Mention files and folders"
+ },
+ {
+  "id": "new_05_0114",
+  "en": "Mentioning a file or folder doesn’t paste its contents into your prompt. This\ntable shows what the agent gets for each kind of context. In the Antigravity\nCLI, you can add only files and directories."
+ },
+ {
+  "id": "new_05_0115",
+  "en": "Mentioning a rule is how you apply rules that use the"
+ },
+ {
+  "id": "new_05_0116",
+  "en": "Mentioning files and subagents"
+ },
+ {
+  "id": "new_05_0117",
+  "en": "Mentions"
+ },
+ {
+  "id": "new_05_0118",
+  "en": "Mentions and quoting"
+ },
+ {
+  "id": "new_05_0119",
+  "en": "Mentions and quoting Antigravity App Features"
+ },
+ {
+  "id": "new_05_0120",
+  "en": "Mentions and quoting | Google Antigravity Docs"
+ },
+ {
+  "id": "new_05_0121",
+  "en": "Message a subagent"
+ },
+ {
+  "id": "new_05_0122",
+  "en": "Mobbin (Design, Creative &amp; Media)"
+ },
+ {
+  "id": "new_05_0123",
+  "en": "Mobbin logo"
+ },
+ {
+  "id": "new_05_0124",
+  "en": "Mode selected with"
+ },
+ {
+  "id": "new_05_0125",
+  "en": "Model Context Protocol (MCP)\nservers"
+ },
+ {
+  "id": "new_05_0126",
+  "en": "Model Context Protocol (MCP) server configurations ("
+ },
+ {
+  "id": "new_05_0127",
+  "en": "Model Context Protocol tool servers ("
+ },
+ {
+  "id": "new_05_0128",
+  "en": "Model Context Protocol tool servers, including OAuth and user-prompted credential variables."
+ },
+ {
+  "id": "new_05_0129",
+  "en": "Model launch"
+ },
+ {
+  "id": "new_05_0130",
+  "en": "Model tier"
+ },
+ {
+  "id": "new_05_0131",
+  "en": "Model tier when invoked as a subagent ("
+ },
+ {
+  "id": "new_05_0132",
+  "en": "Modern Web Guidance (Web Standards)"
+ },
+ {
+  "id": "new_05_0133",
+  "en": "Modern Web Guidance logo"
+ },
+ {
+  "id": "new_05_0134",
+  "en": "Modern graph workloads sit at an intersection of distributed systems and hardware acceleration. Scaling a graph algorithm past a single machine’s RAM requires not only careful algorithmic design but also deep distributed systems engineering. Accelerating a Graph Neural Network (GNN) on a TPU requires hand-writing Pallas kernels that manage on-chip scratchpad memory (VMEM/SMEM), vector register alignment, and asynchronous DMA transfers. Because both tasks demand rare, cross-stack expertise, promising research ideas routinely wait months or years to reach production scale."
+ },
+ {
+  "id": "new_05_0135",
+  "en": "Modes other than"
+ },
+ {
+  "id": "new_05_0136",
+  "en": "Modified"
+ },
+ {
+  "id": "new_05_0137",
+  "en": "MongoDB (Developer Tools)"
+ },
+ {
+  "id": "new_05_0138",
+  "en": "MongoDB logo"
+ },
+ {
+  "id": "new_05_0139",
+  "en": "Monitor and approve"
+ },
+ {
+  "id": "new_05_0140",
+  "en": "Move the cursor up or down one line"
+ },
+ {
+  "id": "new_05_0141",
+  "en": "Move to the next suggestion."
+ },
+ {
+  "id": "new_05_0142",
+  "en": "Move to the previous or next conversation in the sidebar"
+ },
+ {
+  "id": "new_05_0143",
+  "en": "Move to the previous suggestion."
+ },
+ {
+  "id": "new_05_0144",
+  "en": "Multi-Turn Conversation Caching ("
+ },
+ {
+  "id": "new_05_0145",
+  "en": "Multi-agent swarms (/teamwork)"
+ },
+ {
+  "id": "new_05_0146",
+  "en": "Multi-agent teamwork (/teamwork)"
+ },
+ {
+  "id": "new_05_0147",
+  "en": "Multi-agent workspace &amp; desktop updates"
+ },
+ {
+  "id": "new_05_0148",
+  "en": "N files changed"
+ },
+ {
+  "id": "new_05_0149",
+  "en": "Name conflicts"
+ },
+ {
+  "id": "new_05_0150",
+  "en": "Named rule files ("
+ },
+ {
+  "id": "new_05_0151",
+  "en": "Nano Banana 2:"
+ },
+ {
+  "id": "new_05_0152",
+  "en": "Native terminal image paste and drag-and-drop, categorized marketplace shelves in /plugin, and per-origin Google app URL permissions"
+ },
+ {
+  "id": "new_05_0153",
+  "en": "Navigating the commit tree (Commit Tree view)"
+ },
+ {
+  "id": "new_05_0154",
+  "en": "Netlify (Cloud Hosting &amp; Deployment)"
+ },
+ {
+  "id": "new_05_0155",
+  "en": "Netlify logo"
+ },
+ {
+  "id": "new_05_0156",
+  "en": "New session"
+ },
+ {
+  "id": "new_05_0157",
+  "en": "New status icons show when the agent is working, running a background command, or waiting on your answer, and a conversation keeps showing as working while its subagents run. The conversation hover card also shows states such as Action required, Working, and Unread."
+ },
+ {
+  "id": "new_05_0158",
+  "en": "News or blog"
+ },
+ {
+  "id": "new_05_0159",
+  "en": "No commits to push"
+ },
+ {
+  "id": "new_05_0160",
+  "en": "No external scripts"
+ },
+ {
+  "id": "new_05_0161",
+  "en": "No remote configured"
+ },
+ {
+  "id": "new_05_0162",
+  "en": "No uncommitted changes"
+ },
+ {
+  "id": "new_05_0163",
+  "en": "No, deny creation"
+ },
+ {
+  "id": "new_05_0164",
+  "en": "No, reject this change"
+ },
+ {
+  "id": "new_05_0165",
+  "en": "Notifications settings, docked question prompts, and conversation palette filters"
+ },
+ {
+  "id": "new_05_0166",
+  "en": "Notion (Productivity &amp; Project Management)"
+ },
+ {
+  "id": "new_05_0167",
+  "en": "Notion logo"
+ },
+ {
+  "id": "new_05_0168",
+  "en": "Nov 18, 2025"
+ },
+ {
+  "id": "new_05_0169",
+  "en": "Nov 20, 2025"
+ },
+ {
+  "id": "new_05_0170",
+  "en": "Number of artifacts produced in the conversation (omitted when 0)."
+ },
+ {
+  "id": "new_05_0171",
+  "en": "Number of queued user messages (omitted when 0)."
+ },
+ {
+  "id": "new_05_0172",
+  "en": "Number of running background tasks (omitted when 0)."
+ },
+ {
+  "id": "new_05_0173",
+  "en": "OAuth sign-in"
+ },
+ {
+  "id": "new_05_0174",
+  "en": "Object\nsettings"
+ },
+ {
+  "id": "new_05_0175",
+  "en": "Object settings"
+ },
+ {
+  "id": "new_05_0176",
+  "en": "Observe the mode indicator in the bottom-right status bar ("
+ },
+ {
+  "id": "new_05_0177",
+  "en": "Oct 13, 2026"
+ },
+ {
+  "id": "new_05_0178",
+  "en": "Oct 26, 2026"
+ },
+ {
+  "id": "new_05_0179",
+  "en": "Oct 29, 2026"
+ },
+ {
+  "id": "new_05_0180",
+  "en": "October 17, 2026"
+ },
+ {
+  "id": "new_05_0181",
+  "en": "October 18, 2026"
+ },
+ {
+  "id": "new_05_0182",
+  "en": "October 20, 2026"
+ },
+ {
+  "id": "new_05_0183",
+  "en": "October 21, 2026"
+ },
+ {
+  "id": "new_05_0184",
+  "en": "October 22, 2026"
+ },
+ {
+  "id": "new_05_0185",
+  "en": "October 23, 2026"
+ },
+ {
+  "id": "new_05_0186",
+  "en": "October 24, 2026"
+ },
+ {
+  "id": "new_05_0187",
+  "en": "October 26, 2026"
+ },
+ {
+  "id": "new_05_0188",
+  "en": "October 27, 2026"
+ },
+ {
+  "id": "new_05_0189",
+  "en": "October 28, 2026"
+ },
+ {
+  "id": "new_05_0190",
+  "en": "October 29, 2026"
+ },
+ {
+  "id": "new_05_0191",
+  "en": "On Windows, the sandbox requires Windows 11 24H2 or later with the August 2026 update or later."
+ },
+ {
+  "id": "new_05_0192",
+  "en": "On every turn, the agent sees a list of available skills with their names and\ndescriptions. If a skill looks relevant to your task, the agent reads the full\ninstructions and follows them."
+ },
+ {
+  "id": "new_05_0193",
+  "en": "On first launch, follow the sign-in prompt in the Antigravity panel to\nauthenticate in your browser:"
+ },
+ {
+  "id": "new_05_0194",
+  "en": "Onboarding now displays the Google Cloud project auto-assignment panel directly when no pre-assigned licenses are found."
+ },
+ {
+  "id": "new_05_0195",
+  "en": "Once a plugin is installed and enabled, its bundled capabilities are available in your workspace automatically:"
+ },
+ {
+  "id": "new_05_0196",
+  "en": "Once a plugin is installed and enabled, its bundled components are available\nacross your workspace sessions automatically:"
+ },
+ {
+  "id": "new_05_0197",
+  "en": "Once a plugin is installed, you can list its bundled agents from your terminal\nwith"
+ },
+ {
+  "id": "new_05_0198",
+  "en": "Once connected, you can ask the agent to ground its work in the docs. For example:"
+ },
+ {
+  "id": "new_05_0199",
+  "en": "Once installed, open Antigravity and invoke"
+ },
+ {
+  "id": "new_05_0200",
+  "en": "Once your plugin passes"
+ },
+ {
+  "id": "new_05_0201",
+  "en": "Only Archived"
+ },
+ {
+  "id": "new_05_0202",
+  "en": "Only Automations"
+ },
+ {
+  "id": "new_05_0203",
+  "en": "Only Unread"
+ },
+ {
+  "id": "new_05_0204",
+  "en": "Only non-default values are saved."
+ },
+ {
+  "id": "new_05_0205",
+  "en": "Only the word that you’re still typing matches the beginning of longer\nwords, so"
+ },
+ {
+  "id": "new_05_0206",
+  "en": "Open Account settings"
+ },
+ {
+  "id": "new_05_0207",
+  "en": "Open Antigravity panel"
+ },
+ {
+  "id": "new_05_0208",
+  "en": "Open Eclipse."
+ },
+ {
+  "id": "new_05_0209",
+  "en": "Open File"
+ },
+ {
+  "id": "new_05_0210",
+  "en": "Open Settings"
+ },
+ {
+  "id": "new_05_0211",
+  "en": "Open a page"
+ },
+ {
+  "id": "new_05_0212",
+  "en": "Open a terminal in the side panel: click"
+ },
+ {
+  "id": "new_05_0213",
+  "en": "Open a widget in the side panel"
+ },
+ {
+  "id": "new_05_0214",
+  "en": "Open in external browser"
+ },
+ {
+  "id": "new_05_0215",
+  "en": "Open the Review pane"
+ },
+ {
+  "id": "new_05_0216",
+  "en": "Open the command palette"
+ },
+ {
+  "id": "new_05_0217",
+  "en": "Open the diff viewer"
+ },
+ {
+  "id": "new_05_0218",
+  "en": "Open the interactive settings panel:"
+ },
+ {
+  "id": "new_05_0219",
+  "en": "Open the subagent and use its message box"
+ },
+ {
+  "id": "new_05_0220",
+  "en": "Opening a new tab in the side panel now shows the conversation's overview sections, with documents and artifacts first, and the search bar stays pinned at the top while you scroll."
+ },
+ {
+  "id": "new_05_0221",
+  "en": "Option"
+ },
+ {
+  "id": "new_05_0222",
+  "en": "Optional license identifier or environment prerequisites (such as required CLI tools or network access)."
+ },
+ {
+  "id": "new_05_0223",
+  "en": "Optional list of skill paths (such as"
+ },
+ {
+  "id": "new_05_0224",
+  "en": "Optional time limit for print mode ("
+ },
+ {
+  "id": "new_05_0225",
+  "en": "Other (write your answer)"
+ },
+ {
+  "id": "new_05_0226",
+  "en": "Other License"
+ },
+ {
+  "id": "new_05_0227",
+  "en": "Other configuration files"
+ },
+ {
+  "id": "new_05_0228",
+  "en": "Other customizations have their own commands:"
+ },
+ {
+  "id": "new_05_0229",
+  "en": "Other manifests of the same type to include."
+ },
+ {
+  "id": "new_05_0230",
+  "en": "Output"
+ },
+ {
+  "id": "new_05_0231",
+  "en": "Output format for print mode ("
+ },
+ {
+  "id": "new_05_0232",
+  "en": "Outside of Project"
+ },
+ {
+  "id": "new_05_0233",
+  "en": "Override the CLI log file path."
+ },
+ {
+  "id": "new_05_0234",
+  "en": "Overwrite the file with defaults"
+ },
+ {
+  "id": "new_05_0235",
+  "en": "PDF files now open in a built-in PDF viewer, both in the file viewer and when an artifact is a PDF, so you can read them without leaving Antigravity."
+ },
+ {
+  "id": "new_05_0236",
+  "en": "PDF files open in the side panel, so you can read a spec or paper next to your conversation and point the agent to specific passages. To open a PDF from your project, click it in an agent response, or click"
+ },
+ {
+  "id": "new_05_0237",
+  "en": "PDF viewer"
+ },
+ {
+  "id": "new_05_0238",
+  "en": "Pair the server with the"
+ },
+ {
+  "id": "new_05_0239",
+  "en": "Pallas"
+ },
+ {
+  "id": "new_05_0240",
+  "en": "Pallas SpMM vs. JAX Forward and Forward + Backward Speedups Across GIN and GCN Layers"
+ },
+ {
+  "id": "new_05_0241",
+  "en": "Pallas TPU Kernel HLO Temporary Memory vs. Edge Count"
+ },
+ {
+  "id": "new_05_0242",
+  "en": "PandaDoc (Productivity &amp; Project Management)"
+ },
+ {
+  "id": "new_05_0243",
+  "en": "PandaDoc logo"
+ },
+ {
+  "id": "new_05_0244",
+  "en": "Parallel (Developer Tools)"
+ },
+ {
+  "id": "new_05_0245",
+  "en": "Parallel logo"
+ },
+ {
+  "id": "new_05_0246",
+  "en": "Partner plugins in the Marketplace and plugin sign-in"
+ },
+ {
+  "id": "new_05_0247",
+  "en": "Pass startup flags when launching"
+ },
+ {
+  "id": "new_05_0248",
+  "en": "Passes lastUserInput to hook stdin payloads, adds an opt-in seasonal Halloween theme in /config, increases on-demand MCP tool inline output limits to 10 KB, and reduces headless -p CPU overhead, alongside fixes for ADC customization loading and per-user MCP OAuth token isolation."
+ },
+ {
+  "id": "new_05_0249",
+  "en": "Past conversations"
+ },
+ {
+  "id": "new_05_0250",
+  "en": "Path inside"
+ },
+ {
+  "id": "new_05_0251",
+  "en": "Path where the conversation transcript is written (the file may not exist yet)."
+ },
+ {
+  "id": "new_05_0252",
+  "en": "Paths and patterns"
+ },
+ {
+  "id": "new_05_0253",
+  "en": "Pauses for interactive diff review before modifying or creating files, and asks before running terminal commands."
+ },
+ {
+  "id": "new_05_0254",
+  "en": "Per Turn"
+ },
+ {
+  "id": "new_05_0255",
+  "en": "Permission Preset"
+ },
+ {
+  "id": "new_05_0256",
+  "en": "Permission Preset selector in Global Permissions settings"
+ },
+ {
+  "id": "new_05_0257",
+  "en": "Permissions preset picker in the message box composer"
+ },
+ {
+  "id": "new_05_0258",
+  "en": "Persistent behavioral constraints, domain guardrails, or glob-scoped coding standards."
+ },
+ {
+  "id": "new_05_0259",
+  "en": "Persistent coding conventions, architectural constraints, or file-glob-scoped instructions."
+ },
+ {
+  "id": "new_05_0260",
+  "en": "Personal"
+ },
+ {
+  "id": "new_05_0261",
+  "en": "Personal Google Accounts (such as"
+ },
+ {
+  "id": "new_05_0262",
+  "en": "Personal Google Accounts (such as @gmail.com addresses) can use Google Antigravity on any plan, including the free tier. If sign-in fails, check the…"
+ },
+ {
+  "id": "new_05_0263",
+  "en": "Personal folders in a shared repository"
+ },
+ {
+  "id": "new_05_0264",
+  "en": "Pick one. It helps us reach more people like you."
+ },
+ {
+  "id": "new_05_0265",
+  "en": "Pin This\nConversation"
+ },
+ {
+  "id": "new_05_0266",
+  "en": "Ping Identity"
+ },
+ {
+  "id": "new_05_0267",
+  "en": "Ping Identity (Developer Tools)"
+ },
+ {
+  "id": "new_05_0268",
+  "en": "Ping Identity logo"
+ },
+ {
+  "id": "new_05_0269",
+  "en": "Placement"
+ },
+ {
+  "id": "new_05_0270",
+  "en": "Planet-Scale Connected Components"
+ },
+ {
+  "id": "new_05_0271",
+  "en": "Planet-Scale Distributed Graph Mining (FarArray)"
+ },
+ {
+  "id": "new_05_0272",
+  "en": "Planet-Scale Results: Connected Components and InstantEmbedding"
+ },
+ {
+  "id": "new_05_0273",
+  "en": "Play video: Accelerating antimicrobial peptide discovery"
+ },
+ {
+  "id": "new_05_0274",
+  "en": "Plugin MCP server configuration UI, stronger sandbox credential protections, word-level /diff highlights, and subagent permission inheritance"
+ },
+ {
+  "id": "new_05_0275",
+  "en": "Plugin Marketplace in Antigravity"
+ },
+ {
+  "id": "new_05_0276",
+  "en": "Plugin Marketplace in Antigravity - Blog"
+ },
+ {
+  "id": "new_05_0277",
+  "en": "Plugin Marketplace in Antigravity providers"
+ },
+ {
+  "id": "new_05_0278",
+  "en": "Plugin Marketplace in Antigravity | Google Antigravity Blog"
+ },
+ {
+  "id": "new_05_0279",
+  "en": "Plugin detail view showing starter prompt chips, component tabs, and README documentation"
+ },
+ {
+  "id": "new_05_0280",
+  "en": "Plugin detail view showing the Agents tab for a bundled custom agent"
+ },
+ {
+  "id": "new_05_0281",
+  "en": "Plugin detail view showing the MCP tab for a bundled MCP server"
+ },
+ {
+  "id": "new_05_0282",
+  "en": "Plugin detail view showing the Rules tab for a bundled rule"
+ },
+ {
+  "id": "new_05_0283",
+  "en": "Plugin details view showing suggestedPrompts chips, component tabs, and rendered README.md"
+ },
+ {
+  "id": "new_05_0284",
+  "en": "Plugin manager"
+ },
+ {
+  "id": "new_05_0285",
+  "en": "Plugin naming"
+ },
+ {
+  "id": "new_05_0286",
+  "en": "Plugin path variables"
+ },
+ {
+  "id": "new_05_0287",
+  "en": "Plugin sidebar badges, window shortcuts, and reliability fixes"
+ },
+ {
+  "id": "new_05_0288",
+  "en": "Plugin validation for skills, subagents, and rules, syntax-highlighted inline diff previews, and prompt rendering optimizations"
+ },
+ {
+  "id": "new_05_0289",
+  "en": "Plugin version string ("
+ },
+ {
+  "id": "new_05_0290",
+  "en": "Plugin-provided skills ("
+ },
+ {
+  "id": "new_05_0291",
+  "en": "Plugins are namespaced bundles that can contain skills, agents, rules, MCP servers, and hooks as a single deployable unit."
+ },
+ {
+  "id": "new_05_0292",
+  "en": "Plugins can also bundle their own skills, rules, custom agents, hooks, and MCP\nservers, which load while the plugin is enabled. The Antigravity CLI also loads\nskills from"
+ },
+ {
+  "id": "new_05_0293",
+  "en": "Plugins can bundle"
+ },
+ {
+  "id": "new_05_0294",
+  "en": "Plugins package reusable"
+ },
+ {
+  "id": "new_05_0295",
+  "en": "Plugins that connect to an account now have an Accounts tab on their page, where you can add, reconnect, or disconnect accounts. Adding one of these plugins from a shelf, the Featured spotlight, or its page takes you straight to its sign-in. This isn't available yet for business and enterprise accounts."
+ },
+ {
+  "id": "new_05_0296",
+  "en": "Plugins to explore"
+ },
+ {
+  "id": "new_05_0297",
+  "en": "Point in time"
+ },
+ {
+  "id": "new_05_0298",
+  "en": "Point the agent at the right context so it doesn’t have to search for it."
+ },
+ {
+  "id": "new_05_0299",
+  "en": "Postman (Developer Tools)"
+ },
+ {
+  "id": "new_05_0300",
+  "en": "Postman logo"
+ },
+ {
+  "id": "new_05_0301",
+  "en": "Pre-install documentation ("
+ },
+ {
+  "id": "new_05_0302",
+  "en": "Pre-publish checklist and common pitfalls"
+ },
+ {
+  "id": "new_05_0303",
+  "en": "Previous or next conversation"
+ },
+ {
+  "id": "new_05_0304",
+  "en": "Previous permission settings"
+ },
+ {
+  "id": "new_05_0305",
+  "en": "Private Service Connect (PSC) for regional endpoints"
+ },
+ {
+  "id": "new_05_0306",
+  "en": "Private Service Connect regional endpoint"
+ },
+ {
+  "id": "new_05_0307",
+  "en": "Problems are reported before your session starts."
+ },
+ {
+  "id": "new_05_0308",
+  "en": "Process security environments"
+ },
+ {
+  "id": "new_05_0309",
+  "en": "Product &amp; Design"
+ },
+ {
+  "id": "new_05_0310",
+  "en": "Productivity"
+ },
+ {
+  "id": "new_05_0311",
+  "en": "Programmatic Tool Execution, Multi-Turn Agents"
+ },
+ {
+  "id": "new_05_0312",
+  "en": "Programmatic workflow tool calls, multi-turn workflow agents, LiteRT conversation caching, and custom system instruction titles"
+ },
+ {
+  "id": "new_05_0313",
+  "en": "Project ID or project name for the current CLI session."
+ },
+ {
+  "id": "new_05_0314",
+  "en": "Project Management"
+ },
+ {
+  "id": "new_05_0315",
+  "en": "Project Management, and Cloud Hosting"
+ },
+ {
+  "id": "new_05_0316",
+  "en": "Project folders managed by UI plugins now display a dedicated plugin badge in the sidebar."
+ },
+ {
+  "id": "new_05_0317",
+  "en": "Prompt history entries kept on disk, trimmed when the CLI exits:"
+ },
+ {
+  "id": "new_05_0318",
+  "en": "Public"
+ },
+ {
+  "id": "new_05_0319",
+  "en": "Public Preview"
+ },
+ {
+  "id": "new_05_0320",
+  "en": "Publish to the Antigravity Marketplace"
+ },
+ {
+  "id": "new_05_0321",
+  "en": "Publisher attribution as a string or"
+ },
+ {
+  "id": "new_05_0322",
+  "en": "Put a manifest in a"
+ },
+ {
+  "id": "new_05_0323",
+  "en": "Qodo (Developer Tools)"
+ },
+ {
+  "id": "new_05_0324",
+  "en": "Qodo logo"
+ },
+ {
+  "id": "new_05_0325",
+  "en": "Query your SentinelOne Singularity Console through the read-only Purple AI MCP server to investigate alerts, run PowerQueries on event data, track vulnerabilities and misconfigurations, and ask Purple AI security questions without leaving Antigravity."
+ },
+ {
+  "id": "new_05_0326",
+  "en": "Question prompts and permission requests now dock above the message box instead of replacing it, so you can keep typing or queue a follow-up message while a prompt is open."
+ },
+ {
+  "id": "new_05_0327",
+  "en": "Queue"
+ },
+ {
+  "id": "new_05_0328",
+  "en": "Queued Messages ("
+ },
+ {
+  "id": "new_05_0329",
+  "en": "Quickstart: create your first plugin"
+ },
+ {
+  "id": "new_05_0330",
+  "en": "Quota &#x26; Credits TUI"
+ },
+ {
+  "id": "new_05_0331",
+  "en": "Quote"
+ },
+ {
+  "id": "new_05_0332",
+  "en": "Quote a selection"
+ },
+ {
+  "id": "new_05_0333",
+  "en": "Quote from files, diffs, and artifacts"
+ },
+ {
+  "id": "new_05_0334",
+  "en": "Quote part of an agent response to ask a follow-up about exactly that text.\nWhen you select text in a response, a popup shows"
+ },
+ {
+  "id": "new_05_0335",
+  "en": "Quote terminal output"
+ },
+ {
+  "id": "new_05_0336",
+  "en": "Quoted text"
+ },
+ {
+  "id": "new_05_0337",
+  "en": "Railway (Cloud Hosting &amp; Deployment)"
+ },
+ {
+  "id": "new_05_0338",
+  "en": "Railway logo"
+ },
+ {
+  "id": "new_05_0339",
+  "en": "Rapid prototyping, iterating on trusted code, and reducing file-edit interruptions."
+ },
+ {
+  "id": "new_05_0340",
+  "en": "Reach out to your cloud administrator for your GCP Project ID and Region (Enterprise support for JetBrains, Zed, Xcode, and Eclipse is currently in Preview):"
+ },
+ {
+  "id": "new_05_0341",
+  "en": "Read on the Antigravity blog"
+ },
+ {
+  "id": "new_05_0342",
+  "en": "Read on the Google blog"
+ },
+ {
+  "id": "new_05_0343",
+  "en": "Read post"
+ },
+ {
+  "id": "new_05_0344",
+  "en": "Ready to create a custom plugin for your team or publish a partner integration\nto the Antigravity Marketplace? Continue to"
+ },
+ {
+  "id": "new_05_0345",
+  "en": "Recent Files"
+ },
+ {
+  "id": "new_05_0346",
+  "en": "Recently, we introduced"
+ },
+ {
+  "id": "new_05_0347",
+  "en": "Recently, we introduced Gemini 4 Argon in Google Antigravity, showing how Argon’s 1-million-token context window, tunable reasoning, and native sub-agent…"
+ },
+ {
+  "id": "new_05_0348",
+  "en": "Recommended"
+ },
+ {
+  "id": "new_05_0349",
+  "en": "Reddit"
+ }
+]

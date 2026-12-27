@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "new_01_0000",
+  "en": ", no effect if the sandbox isn’t available on your machine)."
+ },
+ {
+  "id": "new_01_0001",
+  "en": ", noting when"
+ },
+ {
+  "id": "new_01_0002",
+  "en": ", often paired with low-latency Remote Key-Value (RKV) systems like"
+ },
+ {
+  "id": "new_01_0003",
+  "en": ", only for models with several effort levels)."
+ },
+ {
+  "id": "new_01_0004",
+  "en": ", open"
+ },
+ {
+  "id": "new_01_0005",
+  "en": ", optionally narrowed with"
+ },
+ {
+  "id": "new_01_0006",
+  "en": ", or\nchoose to always allow or deny an action at a permission prompt, the CLI saves\nonly the keys whose values differ from the defaults. Setting an option back to\nits default removes its key. The CLI replaces the file in one step and makes\nit readable only by your user ("
+ },
+ {
+  "id": "new_01_0007",
+  "en": ", or Remote Control Settings ("
+ },
+ {
+  "id": "new_01_0008",
+  "en": ", or TCP key-value stores to accelerate lookups."
+ },
+ {
+  "id": "new_01_0009",
+  "en": ", or a name reserved for a built-in agent, and warns on duplicate agent names, Markdown files in"
+ },
+ {
+  "id": "new_01_0010",
+  "en": ", or any other editor command."
+ },
+ {
+  "id": "new_01_0011",
+  "en": ", or check"
+ },
+ {
+  "id": "new_01_0012",
+  "en": ", or command-line flags:"
+ },
+ {
+  "id": "new_01_0013",
+  "en": ", or edit prompts with modal Vim keybindings in"
+ },
+ {
+  "id": "new_01_0014",
+  "en": ", or enable"
+ },
+ {
+  "id": "new_01_0015",
+  "en": ", or enter another command with"
+ },
+ {
+  "id": "new_01_0016",
+  "en": ", or highlight"
+ },
+ {
+  "id": "new_01_0017",
+  "en": ", or is a URL that won't be shown, with the same checks for context provider"
+ },
+ {
+  "id": "new_01_0018",
+  "en": ", or leaving"
+ },
+ {
+  "id": "new_01_0019",
+  "en": ", or modular rules\nin"
+ },
+ {
+  "id": "new_01_0020",
+  "en": ", or omit/"
+ },
+ {
+  "id": "new_01_0021",
+  "en": ", or start\ntyping to filter the list in"
+ },
+ {
+  "id": "new_01_0022",
+  "en": ", pass"
+ },
+ {
+  "id": "new_01_0023",
+  "en": ", place the"
+ },
+ {
+  "id": "new_01_0024",
+  "en": ", plus a\nfield for writing your own answer."
+ },
+ {
+  "id": "new_01_0025",
+  "en": ", plus any folder that\nyou add with"
+ },
+ {
+  "id": "new_01_0026",
+  "en": ", preceded by"
+ },
+ {
+  "id": "new_01_0027",
+  "en": ", preserved across model switches."
+ },
+ {
+  "id": "new_01_0028",
+  "en": ", prevents automatic model invocation so the skill runs only when invoked explicitly via"
+ },
+ {
+  "id": "new_01_0029",
+  "en": ", refer to"
+ },
+ {
+  "id": "new_01_0030",
+  "en": ", requires an active"
+ },
+ {
+  "id": "new_01_0031",
+  "en": ", rules and custom agents end in"
+ },
+ {
+  "id": "new_01_0032",
+  "en": ", run stateful multi-turn workflow agents with"
+ },
+ {
+  "id": "new_01_0033",
+  "en": ", run workflows with"
+ },
+ {
+  "id": "new_01_0034",
+  "en": ", running terminal processes, and open file changes via"
+ },
+ {
+  "id": "new_01_0035",
+  "en": ", safe commands outside the sandbox run without prompting, while sensitive or irreversible commands pause for approval."
+ },
+ {
+  "id": "new_01_0036",
+  "en": ", saved\nby its label. If that model is no longer available, the CLI uses the default\nmodel and shows a warning."
+ },
+ {
+  "id": "new_01_0037",
+  "en": ", saved by its label."
+ },
+ {
+  "id": "new_01_0038",
+  "en": ", select the project. If it isn’t listed, click"
+ },
+ {
+  "id": "new_01_0039",
+  "en": ", showing how Argon’s 1-million-token context window, tunable reasoning, and native sub-agent orchestration upleveled"
+ },
+ {
+  "id": "new_01_0040",
+  "en": ", shows your status line below the built-in one instead of replacing it."
+ },
+ {
+  "id": "new_01_0041",
+  "en": ", so no script\nruns. To turn a script off and keep it, set"
+ },
+ {
+  "id": "new_01_0042",
+  "en": ", so no script runs."
+ },
+ {
+  "id": "new_01_0043",
+  "en": ", so the agent can also\nuse generative UI without the command when a visual would help, for example\nwhen you ask for “an interactive diagram I can click through.”"
+ },
+ {
+  "id": "new_01_0044",
+  "en": ", so they don’t conflict with your\nother skills."
+ },
+ {
+  "id": "new_01_0045",
+  "en": ", so write\nfolders in your home directory as absolute paths."
+ },
+ {
+  "id": "new_01_0046",
+  "en": ", so you can set or change a plugin's MCP server variables at any time without disabling and re-enabling it; plugins with missing values show"
+ },
+ {
+  "id": "new_01_0047",
+  "en": ", specify"
+ },
+ {
+  "id": "new_01_0048",
+  "en": ", subject to your active execution mode and"
+ },
+ {
+  "id": "new_01_0049",
+  "en": ", such as"
+ },
+ {
+  "id": "new_01_0050",
+  "en": ", suppressed internal policy-denial text and MCP schema cache reads from streaming into assistant responses, and surfaced actionable error messages for MCP server initialization failures, missing"
+ },
+ {
+  "id": "new_01_0051",
+  "en": ", suspends the server connection without removing its configuration from"
+ },
+ {
+  "id": "new_01_0052",
+  "en": ", the\nfirst"
+ },
+ {
+  "id": "new_01_0053",
+  "en": ", the CLI uses that conversation’s project."
+ },
+ {
+  "id": "new_01_0054",
+  "en": ", the agent asks for permission to run terminal commands. These settings can be modified and apply to all agents within this project."
+ },
+ {
+  "id": "new_01_0055",
+  "en": ", the agent asks one question at a time and recommends an answer for\neach. It explores your codebase instead of asking you anything the code can\nanswer, and keeps going until you both share the same understanding of the\ntask."
+ },
+ {
+  "id": "new_01_0056",
+  "en": ", the agent builds an interactive widget, such as a diagram,\nchart, or step-by-step explainer, as an HTML artifact that you open in the side\npanel. Compact widgets can also appear inline in the conversation."
+ },
+ {
+  "id": "new_01_0057",
+  "en": ", the agent then waits for\nyou to review and approve the plan before it changes any code. In the\nAntigravity App, click"
+ },
+ {
+  "id": "new_01_0058",
+  "en": ", the agent:"
+ },
+ {
+  "id": "new_01_0059",
+  "en": ", the artifact viewer uses your terminal’s own text selection."
+ },
+ {
+  "id": "new_01_0060",
+  "en": ", the built-in status line shows\ninstead."
+ },
+ {
+  "id": "new_01_0061",
+  "en": ", the following applies if the sandbox isn’t available on your machine (for example, on Windows 10, earlier Windows 11 builds, or Linux hosts and some containers that block unprivileged user namespaces):"
+ },
+ {
+  "id": "new_01_0062",
+  "en": ", the panel lists a"
+ },
+ {
+  "id": "new_01_0063",
+  "en": ", the path to another manifest."
+ },
+ {
+  "id": "new_01_0064",
+  "en": ", the popup shows"
+ },
+ {
+  "id": "new_01_0065",
+  "en": ", the primary agent can spawn this agent in the background via"
+ },
+ {
+  "id": "new_01_0066",
+  "en": ", the team built"
+ },
+ {
+  "id": "new_01_0067",
+  "en": ", the terminal sandbox is enabled automatically and\nonly commands that need to run outside the sandbox are evaluated for automatic\napproval."
+ },
+ {
+  "id": "new_01_0068",
+  "en": ", then choose"
+ },
+ {
+  "id": "new_01_0069",
+  "en": ", then falls back to"
+ },
+ {
+  "id": "new_01_0070",
+  "en": ", they now use color only in a terminal and follow"
+ },
+ {
+  "id": "new_01_0071",
+  "en": ", to keep images, PDFs, and other files you attached in the conversation summary, so the agent can still see them after older history is summarized."
+ },
+ {
+  "id": "new_01_0072",
+  "en": ", to keep the existing file unchanged."
+ },
+ {
+  "id": "new_01_0073",
+  "en": ", to list all your workspace\nand global"
+ },
+ {
+  "id": "new_01_0074",
+  "en": ", to list your\nrecent conversations. Keep typing to search past conversations by title and by\nwhat you and the agent wrote, for example"
+ },
+ {
+  "id": "new_01_0075",
+  "en": ", to save the change to disk."
+ },
+ {
+  "id": "new_01_0076",
+  "en": ", turns both off. See"
+ },
+ {
+  "id": "new_01_0077",
+  "en": ", turns off both limits."
+ },
+ {
+  "id": "new_01_0078",
+  "en": ", type your comment, and press"
+ },
+ {
+  "id": "new_01_0079",
+  "en": ", type your instructions, and press"
+ },
+ {
+  "id": "new_01_0080",
+  "en": ", up to 3 restarts within 10 minutes with jittered backoff and cached binary reuse) and periodic"
+ },
+ {
+  "id": "new_01_0081",
+  "en": ", up to 8 KB), with click-to-focus support from context pills."
+ },
+ {
+  "id": "new_01_0082",
+  "en": ", users can select this agent as their primary session agent in the App, via"
+ },
+ {
+  "id": "new_01_0083",
+  "en": ", warning when"
+ },
+ {
+  "id": "new_01_0084",
+  "en": ", whatever their trigger. Each row shows the\nrule’s name and the start of its text. Keep typing to filter by name. Select a\nrule to add its full text to your message."
+ },
+ {
+  "id": "new_01_0085",
+  "en": ", where turn headers count as rows, so it no longer appears to disagree with the file count."
+ },
+ {
+  "id": "new_01_0086",
+  "en": ", whereas"
+ },
+ {
+  "id": "new_01_0087",
+  "en": ", wherever the terminal sandbox is available."
+ },
+ {
+  "id": "new_01_0088",
+  "en": ", which\nthe Antigravity App doesn’t read."
+ },
+ {
+  "id": "new_01_0089",
+  "en": ", which applies only to that workspace."
+ },
+ {
+  "id": "new_01_0090",
+  "en": ", which applies to all your projects."
+ },
+ {
+  "id": "new_01_0091",
+  "en": ", which define the folders an agent can access and the settings and permissions it uses."
+ },
+ {
+  "id": "new_01_0092",
+  "en": ", which is"
+ },
+ {
+  "id": "new_01_0093",
+  "en": ", which parts of the CLI counted as two columns wide while the rest drew them as one."
+ },
+ {
+  "id": "new_01_0094",
+  "en": ", which runs the browser subagent in Google Chrome."
+ },
+ {
+  "id": "new_01_0095",
+  "en": ", which shows the unified diff. To move around the diff:"
+ },
+ {
+  "id": "new_01_0096",
+  "en": ", which the\nAntigravity App doesn’t read. For details, see"
+ },
+ {
+  "id": "new_01_0097",
+  "en": ", which the marketplace can't publish, and to suggest a valid name, failing under"
+ },
+ {
+  "id": "new_01_0098",
+  "en": ", which uses"
+ },
+ {
+  "id": "new_01_0099",
+  "en": ", with its type and default. A key you leave out uses its default. For how the CLI reads and saves the file, and for the keys that take an object, refer to"
+ },
+ {
+  "id": "new_01_0100",
+  "en": ", with no space before the opening parenthesis. A deny\nrule takes precedence over an ask rule, and an ask rule takes precedence over an\nallow rule. The CLI ignores rules it can’t parse. For the supported actions and\nhow targets match, refer to"
+ },
+ {
+  "id": "new_01_0101",
+  "en": ", workspace skill ("
+ },
+ {
+  "id": "new_01_0102",
+  "en": ", you can also choose a preset from the permissions picker in the message box:"
+ },
+ {
+  "id": "new_01_0103",
+  "en": ", you can share your plugin across workspaces,\ndistribute it from a GitHub repository, or submit it to the"
+ },
+ {
+  "id": "new_01_0104",
+  "en": ", you can take any of the following actions:"
+ },
+ {
+  "id": "new_01_0105",
+  "en": "-mention it"
+ },
+ {
+  "id": "new_01_0106",
+  "en": ".\nCustomizations in that folder take priority over the project’s own"
+ },
+ {
+  "id": "new_01_0107",
+  "en": ".\nIf a relative path doesn’t exist there, Antigravity tries it from the\nrepository root."
+ },
+ {
+  "id": "new_01_0108",
+  "en": ".\nThe second entry adds the nested"
+ },
+ {
+  "id": "new_01_0109",
+  "en": ". A comment input opens below the line:"
+ },
+ {
+  "id": "new_01_0110",
+  "en": ". A leading"
+ },
+ {
+  "id": "new_01_0111",
+  "en": ". At\nruntime, each server key"
+ },
+ {
+  "id": "new_01_0112",
+  "en": ". At each level, it\nreads"
+ },
+ {
+  "id": "new_01_0113",
+  "en": ". At session startup, only each\nskill’s"
+ },
+ {
+  "id": "new_01_0114",
+  "en": ". Because hooks run outside the model’s reasoning loop and exchange structured JSON over standard input and output, teams can use them to gate or block sensitive tool calls, redact secrets from tool outputs, inject workspace context at startup, or require linters and test suites to pass before the agent finishes a turn."
+ },
+ {
+  "id": "new_01_0115",
+  "en": ". Before publishing or sharing a plugin, you can validate its"
+ },
+ {
+  "id": "new_01_0116",
+  "en": ". Built-in skills, the\nskills and custom agents in your personal folder, and your personal"
+ },
+ {
+  "id": "new_01_0117",
+  "en": ". Click"
+ },
+ {
+  "id": "new_01_0118",
+  "en": ". Each\nsuggestion shows its path relative to the workspace, whether it’s a"
+ },
+ {
+  "id": "new_01_0119",
+  "en": ". Each top-level key in"
+ },
+ {
+  "id": "new_01_0120",
+  "en": ". Editors that support JSON Schema, such as VS Code and JetBrains\nIDEs, use it for autocomplete, hover descriptions, and validation. To turn it\non, add a"
+ },
+ {
+  "id": "new_01_0121",
+  "en": ". Either way, the change is written to"
+ },
+ {
+  "id": "new_01_0122",
+  "en": ". Ensure both global\nendpoints remain reachable for all regions."
+ },
+ {
+  "id": "new_01_0123",
+  "en": ". For"
+ },
+ {
+  "id": "new_01_0124",
+  "en": ". For an overview of supported developer capabilities, see the"
+ },
+ {
+  "id": "new_01_0125",
+  "en": ". For details, see"
+ },
+ {
+  "id": "new_01_0126",
+  "en": ". For example, in addition to your permission mode, you can define specific commands that the agent is allowed or denied to run:"
+ },
+ {
+  "id": "new_01_0127",
+  "en": ". For example, quote an\nerror message to ask the agent about it."
+ },
+ {
+  "id": "new_01_0128",
+  "en": ". For example, the following entry connects to a remote server and raises its"
+ },
+ {
+  "id": "new_01_0129",
+  "en": ". For example, typing"
+ },
+ {
+  "id": "new_01_0130",
+  "en": ". Hooks in"
+ },
+ {
+  "id": "new_01_0131",
+  "en": ". If nothing is\nstaged, this option is already selected."
+ },
+ {
+  "id": "new_01_0132",
+  "en": ". If the command prints several lines, the CLI joins them with spaces. The CLI removes control characters, including tabs and the escape character, but doesn’t interpret ANSI color codes, so print a single line of plain text."
+ },
+ {
+  "id": "new_01_0133",
+  "en": ". If the panel is hidden, click"
+ },
+ {
+  "id": "new_01_0134",
+  "en": ". If you have unsent comments, the"
+ },
+ {
+  "id": "new_01_0135",
+  "en": ". In the\nfollowing example project, the scan skips"
+ },
+ {
+  "id": "new_01_0136",
+  "en": ". It connects with your Google credentials, so no API key is needed. For other setups, such as Antigravity CLI or a shared workspace config, follow the"
+ },
+ {
+  "id": "new_01_0137",
+  "en": ". It isn’t currently available for business or enterprise accounts, including"
+ },
+ {
+  "id": "new_01_0138",
+  "en": ". Mentioning a path doesn’t grant access to it: your"
+ },
+ {
+  "id": "new_01_0139",
+  "en": ". Namespaces bundled MCP servers ("
+ },
+ {
+  "id": "new_01_0140",
+  "en": ". New projects default to"
+ },
+ {
+  "id": "new_01_0141",
+  "en": ". Press"
+ },
+ {
+  "id": "new_01_0142",
+  "en": ". Refer to"
+ },
+ {
+  "id": "new_01_0143",
+  "en": ". Some commands are available on only one surface, and"
+ },
+ {
+  "id": "new_01_0144",
+  "en": ". Starting in"
+ },
+ {
+  "id": "new_01_0145",
+  "en": ". The\nCLI uses them to fill in the next sign-in, so you don’t need to edit them."
+ },
+ {
+  "id": "new_01_0146",
+  "en": ". The CLI combines them with the\nrules in the"
+ },
+ {
+  "id": "new_01_0147",
+  "en": ". The CLI reads a boolean as"
+ },
+ {
+  "id": "new_01_0148",
+  "en": ". The CLI reads a boolean as an object without a"
+ },
+ {
+  "id": "new_01_0149",
+  "en": ". The CLI reads it only when"
+ },
+ {
+  "id": "new_01_0150",
+  "en": ". The agent receives the file path and the line\nnumbers."
+ },
+ {
+  "id": "new_01_0151",
+  "en": ". The exported file doesn’t include\nthe Antigravity App’s theme colors, so it can look different when you open it in\na browser."
+ },
+ {
+  "id": "new_01_0152",
+  "en": ". The list of conversations uses the same\nfull-text search as the command palette."
+ },
+ {
+  "id": "new_01_0153",
+  "en": ". The main agent decides which tools and permissions each subagent gets, including whether it can use MCP tools and whether it can write files."
+ },
+ {
+  "id": "new_01_0154",
+  "en": ". The pane opens filtered\nto that turn, as described in"
+ },
+ {
+  "id": "new_01_0155",
+  "en": ". The screenshots on this page use this\nsetup:"
+ },
+ {
+  "id": "new_01_0156",
+  "en": ". The title becomes an editable field, prefilled with the current title."
+ },
+ {
+  "id": "new_01_0157",
+  "en": ". The viewer opens in\nthe"
+ },
+ {
+  "id": "new_01_0158",
+  "en": ". These are estimates based on list prices, not billed amounts (omitted until a cost is reported)."
+ },
+ {
+  "id": "new_01_0159",
+  "en": ". These customizations apply to\nevery project, in both the Antigravity App and the Antigravity CLI."
+ },
+ {
+  "id": "new_01_0160",
+  "en": ". This is the default."
+ },
+ {
+  "id": "new_01_0161",
+  "en": ". This script sets the title to the agent state, with a matching emoji, followed by the name of your workspace folder."
+ },
+ {
+  "id": "new_01_0162",
+  "en": ". This script shows the agent state, the model, a context window usage bar, and counts of artifacts, subagents, and background tasks."
+ },
+ {
+  "id": "new_01_0163",
+  "en": ". This view displays the subagent’s complete internal thoughts, tool calls, and execution stdout, and lists any pending approvals so you can approve or deny each request. Press"
+ },
+ {
+  "id": "new_01_0164",
+  "en": ". To\nsee the main keyboard shortcuts, go to"
+ },
+ {
+  "id": "new_01_0165",
+  "en": ". To add the selection to the message box as a chip,\nclick"
+ },
+ {
+  "id": "new_01_0166",
+  "en": ". To open a link in your default browser instead, hold"
+ },
+ {
+  "id": "new_01_0167",
+  "en": ". To show or hide the terminal at any time, press"
+ },
+ {
+  "id": "new_01_0168",
+  "en": ". To start a new line in the\nmessage, press"
+ },
+ {
+  "id": "new_01_0169",
+  "en": ". Use absolute paths in"
+ },
+ {
+  "id": "new_01_0170",
+  "en": ". When 10 or more lines are hidden,"
+ },
+ {
+  "id": "new_01_0171",
+  "en": ". When bundling MCP servers inside a"
+ },
+ {
+  "id": "new_01_0172",
+  "en": ". When enabled, the prompt starts in Insert mode and a bare"
+ },
+ {
+  "id": "new_01_0173",
+  "en": ". Where"
+ },
+ {
+  "id": "new_01_0174",
+  "en": ". With the"
+ },
+ {
+  "id": "new_01_0175",
+  "en": ". You can also choose a preset\nfrom the permissions picker in the message box composer ("
+ },
+ {
+  "id": "new_01_0176",
+  "en": ". You can then enter a"
+ },
+ {
+  "id": "new_01_0177",
+  "en": ". Your words appear in the prompt box, where you can edit them before you send."
+ },
+ {
+  "id": "new_01_0178",
+  "en": "/agents"
+ },
+ {
+  "id": "new_01_0179",
+  "en": "/blog"
+ },
+ {
+  "id": "new_01_0180",
+  "en": "/blog/antigravity-enterprise"
+ },
+ {
+  "id": "new_01_0181",
+  "en": "/blog/antigravity-ide-extensions"
+ },
+ {
+  "id": "new_01_0182",
+  "en": "/blog/changes-to-antigravity-plans"
+ },
+ {
+  "id": "new_01_0183",
+  "en": "/blog/custom-agents-in-google-plugins"
+ },
+ {
+  "id": "new_01_0184",
+  "en": "/blog/gemini-3-1-pro-in-google-antigravity"
+ },
+ {
+  "id": "new_01_0185",
+  "en": "/blog/gemini-3-5-flash-in-google-antigravity"
+ },
+ {
+  "id": "new_01_0186",
+  "en": "/blog/gemini-3-6-flash-in-google-antigravity"
+ },
+ {
+  "id": "new_01_0187",
+  "en": "/blog/gemini-3-7-flash-in-google-antigravity"
+ },
+ {
+  "id": "new_01_0188",
+  "en": "/blog/gemini-3-8-flash-in-google-antigravity"
+ },
+ {
+  "id": "new_01_0189",
+  "en": "/blog/gemini-3-flash-in-google-antigravity"
+ },
+ {
+  "id": "new_01_0190",
+  "en": "/blog/gemini-4-argon-in-google-antigravity"
+ },
+ {
+  "id": "new_01_0191",
+  "en": "/blog/gemini-4-argon-trillion-edge-graphs-and-tpu-kernels"
+ },
+ {
+  "id": "new_01_0192",
+  "en": "/blog/google-antigravity-built-an-os"
+ },
+ {
+  "id": "new_01_0193",
+  "en": "/blog/google-antigravity-for-enterprises"
+ },
+ {
+  "id": "new_01_0194",
+  "en": "/blog/google-io-2026"
+ },
+ {
+  "id": "new_01_0195",
+  "en": "/blog/google-io-2026-feature-deep-dive"
+ },
+ {
+  "id": "new_01_0196",
+  "en": "/blog/introducing-custom-agents"
+ },
+ {
+  "id": "new_01_0197",
+  "en": "/blog/introducing-google-antigravity"
+ },
+ {
+  "id": "new_01_0198",
+  "en": "/blog/introducing-google-antigravity-2"
+ },
+ {
+  "id": "new_01_0199",
+  "en": "/blog/introducing-google-antigravity-cli"
+ },
+ {
+  "id": "new_01_0200",
+  "en": "/blog/introducing-google-antigravity-sdk"
+ },
+ {
+  "id": "new_01_0201",
+  "en": "/blog/nano-banana-pro"
+ },
+ {
+  "id": "new_01_0202",
+  "en": "/blog/plugin-marketplace-in-antigravity"
+ },
+ {
+  "id": "new_01_0203",
+  "en": "/blog/remote-control-for-antigravity"
+ },
+ {
+  "id": "new_01_0204",
+  "en": "/blog/teamwork-when-ai-becomes-a-research-partner"
+ },
+ {
+  "id": "new_01_0205",
+  "en": "/blog/vcs-and-terminal"
+ },
+ {
+  "id": "new_01_0206",
+  "en": "/blog/visualizing-with-the-help-of-antigravity"
+ },
+ {
+  "id": "new_01_0207",
+  "en": "/changelog"
+ },
+ {
+  "id": "new_01_0208",
+  "en": "/codesearch"
+ },
+ {
+  "id": "new_01_0209",
+  "en": "/context"
+ },
+ {
+  "id": "new_01_0210",
+  "en": "/credits"
+ },
+ {
+  "id": "new_01_0211",
+  "en": "/diff"
+ },
+ {
+  "id": "new_01_0212",
+  "en": "/effort"
+ },
+ {
+  "id": "new_01_0213",
+  "en": "/generative_ui"
+ },
+ {
+  "id": "new_01_0214",
+  "en": "/newsletter"
+ },
+ {
+  "id": "new_01_0215",
+  "en": "/permissions"
+ },
+ {
+  "id": "new_01_0216",
+  "en": "/resume"
+ },
+ {
+  "id": "new_01_0217",
+  "en": "/statusline"
+ },
+ {
+  "id": "new_01_0218",
+  "en": "/teamwork"
+ },
+ {
+  "id": "new_01_0219",
+  "en": "/title"
+ },
+ {
+  "id": "new_01_0220",
+  "en": "/usage"
+ },
+ {
+  "id": "new_01_0221",
+  "en": "/voice"
+ },
+ {
+  "id": "new_01_0222",
+  "en": "0 OOMs"
+ },
+ {
+  "id": "new_01_0223",
+  "en": "1 Comment"
+ },
+ {
+  "id": "new_01_0224",
+  "en": "1. Scale: From Single-Machine Graph Mining to 1.14 Trillion Edges with FarArray"
+ },
+ {
+  "id": "new_01_0225",
+  "en": "1.14T unique (2.27T symmetric) edges"
+ },
+ {
+  "id": "new_01_0226",
+  "en": "100% exact partition parity"
+ },
+ {
+  "id": "new_01_0227",
+  "en": "11–27× faster Personalized PageRank embeddings ("
+ },
+ {
+  "id": "new_01_0228",
+  "en": "12 Aug 2026"
+ },
+ {
+  "id": "new_01_0229",
+  "en": "13 Aug 2026"
+ },
+ {
+  "id": "new_01_0230",
+  "en": "13 Oct 2026"
+ },
+ {
+  "id": "new_01_0231",
+  "en": "148 GB of total pinned DRAM"
+ },
+ {
+  "id": "new_01_0232",
+  "en": "17 Dec 2025"
+ },
+ {
+  "id": "new_01_0233",
+  "en": "18 Nov 2025"
+ },
+ {
+  "id": "new_01_0234",
+  "en": "18.0B vertices,"
+ },
+ {
+  "id": "new_01_0235",
+  "en": "19 Feb 2026"
+ },
+ {
+  "id": "new_01_0236",
+  "en": "19 May 2026"
+ },
+ {
+  "id": "new_01_0237",
+  "en": "2 files changed"
+ },
+ {
+  "id": "new_01_0238",
+  "en": "2. Speed: Breaking the TPU Memory Wall for Sparse GNNs"
+ },
+ {
+  "id": "new_01_0239",
+  "en": "20 Aug 2026"
+ },
+ {
+  "id": "new_01_0240",
+  "en": "20 Nov 2025"
+ },
+ {
+  "id": "new_01_0241",
+  "en": "2026-06 or later\non macOS, Linux, or Windows."
+ },
+ {
+  "id": "new_01_0242",
+  "en": "21 Aug 2026"
+ },
+ {
+  "id": "new_01_0243",
+  "en": "21 Jul 2026"
+ },
+ {
+  "id": "new_01_0244",
+  "en": "24 Aug 2026"
+ },
+ {
+  "id": "new_01_0245",
+  "en": "26 Aug 2026"
+ },
+ {
+  "id": "new_01_0246",
+  "en": "26 Oct 2026"
+ },
+ {
+  "id": "new_01_0247",
+  "en": "27 Aug 2026"
+ },
+ {
+  "id": "new_01_0248",
+  "en": "29 Oct 2026"
+ },
+ {
+  "id": "new_01_0249",
+  "en": "4-Argon---Square.jpg"
+ },
+ {
+  "id": "new_01_0250",
+  "en": "40× (ClueWeb12) and 180× (HyperLink 2012) faster wall-clock time"
+ },
+ {
+  "id": "new_01_0251",
+  "en": "40–180× faster runtimes"
+ },
+ {
+  "id": "new_01_0252",
+  "en": "6 IDEs"
+ },
+ {
+  "id": "new_01_0253",
+  "en": "60× and 90× higher throughput"
+ },
+ {
+  "id": "new_01_0254",
+  "en": "60–90× higher throughput"
+ },
+ {
+  "id": "new_01_0255",
+  "en": "6×–22× less RAM"
+ },
+ {
+  "id": "new_01_0256",
+  "en": "8-hop iteration wall time by 11.3–26.5×"
+ },
+ {
+  "id": "new_01_0257",
+  "en": "8–15× speedups"
+ },
+ {
+  "id": "new_01_0258",
+  "en": "955M–3.56B vertices, up to 98.0B directed edges"
+ },
+ {
+  "id": "new_01_0259",
+  "en": "97%–99.9% of redundant graph edges"
+ },
+ {
+  "id": "new_01_0260",
+  "en": ":\nFill out this interest form to submit your validated plugin to the Antigravity\nMarketplace."
+ },
+ {
+  "id": "new_01_0261",
+  "en": ":\nPlace"
+ },
+ {
+  "id": "new_01_0262",
+  "en": ":\nPrefer remote HTTPS MCP endpoints or cross-platform Node.js scripts\n("
+ },
+ {
+  "id": "new_01_0263",
+  "en": ": AI developer tools may be turned off by default in\nGemini Enterprise. Your administrator must turn them on for the region where\nyour subscription is provisioned."
+ },
+ {
+  "id": "new_01_0264",
+  "en": ": Add changes to the latest commit."
+ },
+ {
+  "id": "new_01_0265",
+  "en": ": Adds models to"
+ },
+ {
+  "id": "new_01_0266",
+  "en": ": After you confirm, saves a copy of the\nfile next to it as"
+ },
+ {
+  "id": "new_01_0267",
+  "en": ": Agents keep full access to your workstation’s files, toolchains, credentials, and Git worktrees, without a separate environment."
+ },
+ {
+  "id": "new_01_0268",
+  "en": ": Always-on plugin rules and glob- or model-triggered rules apply\nautomatically whenever the plugin is enabled."
+ },
+ {
+  "id": "new_01_0269",
+  "en": ": An independent auditor agent enforced a strict"
+ },
+ {
+  "id": "new_01_0270",
+  "en": ": Analyzes the codebase and outlines a plan before making edits."
+ },
+ {
+  "id": "new_01_0271",
+  "en": ": Antigravity automatically activates rules packaged inside\ninstalled"
+ },
+ {
+  "id": "new_01_0272",
+  "en": ": Antigravity gives the speech recognizer your recent conversation and the text around your cursor, so project-specific terms are more likely to come through correctly."
+ },
+ {
+  "id": "new_01_0273",
+  "en": ": Antigravity is unavailable to users under 18. Refer to"
+ },
+ {
+  "id": "new_01_0274",
+  "en": ": Antigravity never loads these\nrules automatically. Antigravity adds the rule to your message only when you"
+ },
+ {
+  "id": "new_01_0275",
+  "en": ": Any command that needs to run outside the terminal sandbox is automatically evaluated before execution. Safe, reversible commands (such as workspace build, test, lint, and format commands) run automatically without asking for approval, while irreversible or high-risk actions still pause and prompt for your confirmation."
+ },
+ {
+  "id": "new_01_0276",
+  "en": ": Appears when Editor Mode is"
+ },
+ {
+  "id": "new_01_0277",
+  "en": ": As you speak, your words are transcribed in real time directly into the message box."
+ },
+ {
+  "id": "new_01_0278",
+  "en": ": Ask the agent to query or act on the connected service\n(such as Firebase, Dart and Flutter, Stripe, Datadog, Figma, or Jira). Bundled\nMCP tools are namespaced as"
+ },
+ {
+  "id": "new_01_0279",
+  "en": ": Attach permission grants to projects to control what the agents are allowed to access. Permissions manually granted during a conversation can persist, allowing the agent to learn trusted actions over time."
+ },
+ {
+  "id": "new_01_0280",
+  "en": ": Author"
+ },
+ {
+  "id": "new_01_0281",
+  "en": ": Automatically approves workspace file edits and creations while continuing to evaluate shell commands against your"
+ },
+ {
+  "id": "new_01_0282",
+  "en": ": Automatically approves workspace file edits and creations."
+ },
+ {
+  "id": "new_01_0283",
+  "en": ": Automatically approves workspace file edits and runs terminal commands inside the"
+ },
+ {
+  "id": "new_01_0284",
+  "en": ": Automatically runs sandboxed terminal commands and prompts when commands need to run outside the sandbox."
+ },
+ {
+  "id": "new_01_0285",
+  "en": ": Bridging the gap between dense-matrix TPUs and sparse graph message passing, Teamwork authored and verified custom Pallas Sparse Matrix Multiplication (SpMM) TPU kernels that reduce High-Bandwidth Memory (HBM) usage by"
+ },
+ {
+  "id": "new_01_0286",
+  "en": ": Browse and install curated Google and\npartner plugins from the Antigravity Marketplace."
+ },
+ {
+  "id": "new_01_0287",
+  "en": ": Browse every available slash\ncommand."
+ },
+ {
+  "id": "new_01_0288",
+  "en": ": Browse the commands that you\ncan run with"
+ },
+ {
+  "id": "new_01_0289",
+  "en": ": Browse, rename,\ndelete, and import conversations in the Antigravity CLI."
+ },
+ {
+  "id": "new_01_0290",
+  "en": ": Bundle and install customizations as one unit."
+ },
+ {
+  "id": "new_01_0291",
+  "en": ": Bundled"
+ },
+ {
+  "id": "new_01_0292",
+  "en": ": Business and enterprise accounts only. Other accounts ignore"
+ },
+ {
+  "id": "new_01_0293",
+  "en": ": By default, your agent can only read and write within the provided folders of a project. If you broaden your permission settings (for example, by choosing the"
+ },
+ {
+  "id": "new_01_0294",
+  "en": ": Centralized default tool boundaries that apply to all\nconversations:"
+ },
+ {
+  "id": "new_01_0295",
+  "en": ": Choose the agent from the agent selector in the\nconversation view or under"
+ },
+ {
+  "id": "new_01_0296",
+  "en": ": Choose whether the agent works in your local\ncheckout or in a new Git worktree."
+ },
+ {
+  "id": "new_01_0297",
+  "en": ": Click a web link in an agent response. To open a new browser tab, press"
+ },
+ {
+  "id": "new_01_0298",
+  "en": ": Click the microphone button next to the message box to start recording, and click it again to stop. You can also press"
+ },
+ {
+  "id": "new_01_0299",
+  "en": ": Comment on lines in a diff to send feedback to the agent."
+ },
+ {
+  "id": "new_01_0300",
+  "en": ": Compare"
+ },
+ {
+  "id": "new_01_0301",
+  "en": ": Compose multiline prompts\nand attach media in the Antigravity CLI."
+ },
+ {
+  "id": "new_01_0302",
+  "en": ": Compressing an estimated"
+ },
+ {
+  "id": "new_01_0303",
+  "en": ": Configure a"
+ },
+ {
+  "id": "new_01_0304",
+  "en": ": Configure an optional"
+ },
+ {
+  "id": "new_01_0305",
+  "en": ": Configure the Antigravity App and the Antigravity\nCLI."
+ },
+ {
+  "id": "new_01_0306",
+  "en": ": Connect Antigravity to external tools and data."
+ },
+ {
+  "id": "new_01_0307",
+  "en": ": Connect the agent to local developer tools, databases, and remote APIs through the Model Context Protocol."
+ },
+ {
+  "id": "new_01_0308",
+  "en": ": Controls how much of the agent’s work the\nconversation shows:"
+ },
+ {
+  "id": "new_01_0309",
+  "en": ": Controls how the"
+ },
+ {
+  "id": "new_01_0310",
+  "en": ": Controls how the TUI uses your terminal:"
+ },
+ {
+  "id": "new_01_0311",
+  "en": ": Controls the baseline authorization policy for tools:"
+ },
+ {
+  "id": "new_01_0312",
+  "en": ": Controls the session execution mode (cycle during a session with"
+ },
+ {
+  "id": "new_01_0313",
+  "en": ": Controls the session execution mode for file\nedits, command evaluation, and planning (can also be set per session with"
+ },
+ {
+  "id": "new_01_0314",
+  "en": ": Controls what happens to a message you\nsend while the agent is working."
+ },
+ {
+  "id": "new_01_0315",
+  "en": ": Controls when the agent asks for your\napproval before it uses a tool, such as running a terminal command. Deny rules\nin your"
+ },
+ {
+  "id": "new_01_0316",
+  "en": ": Controls whether the agent can read or write files outside your active workspace directories ("
+ },
+ {
+  "id": "new_01_0317",
+  "en": ": Controls whether the agent stops\nfor your review when it asks for feedback on an artifact, such as an\nimplementation plan, before it continues. It doesn’t affect file edits, which\nAgent Mode controls:"
+ },
+ {
+  "id": "new_01_0318",
+  "en": ": Conversations run in the"
+ },
+ {
+  "id": "new_01_0319",
+  "en": ": Covers actuating on web elements (clicking, typing) or driving interactive browser workflows on a domain."
+ },
+ {
+  "id": "new_01_0320",
+  "en": ": Create a private Cloud DNS zone for\neach regional hostname (for example,"
+ },
+ {
+  "id": "new_01_0321",
+  "en": ": Create local commits, with a generated commit message if you leave the message empty."
+ },
+ {
+  "id": "new_01_0322",
+  "en": ": Customize keyboard hotkeys and buffers, and see every"
+ },
+ {
+  "id": "new_01_0323",
+  "en": ": Customize shortcuts with"
+ },
+ {
+  "id": "new_01_0324",
+  "en": ": Declare"
+ },
+ {
+  "id": "new_01_0325",
+  "en": ": Define custom agents in Markdown."
+ },
+ {
+  "id": "new_01_0326",
+  "en": ": Describe your task in natural language. At\nsession startup, Antigravity loads only the"
+ },
+ {
+  "id": "new_01_0327",
+  "en": ": Dive deeper into each individual customization component."
+ },
+ {
+  "id": "new_01_0328",
+  "en": ": Each automation runs on the model tier you choose: Flash Lite, Flash (the default), or Pro."
+ },
+ {
+  "id": "new_01_0329",
+  "en": ": Enable multi-turn conversation caching and KV cache reuse in"
+ },
+ {
+  "id": "new_01_0330",
+  "en": ": Enables periodic brief\nsurveys after task completions to help improve the experience. On by default."
+ },
+ {
+  "id": "new_01_0331",
+  "en": ": Enterprise sign-in works in the Antigravity App, Antigravity CLI,\nand Antigravity IDE extensions, but not in the standalone Antigravity IDE."
+ },
+ {
+  "id": "new_01_0332",
+  "en": ": Even when using the"
+ },
+ {
+  "id": "new_01_0333",
+  "en": ": Execute built-in and custom tools programmatically via"
+ },
+ {
+  "id": "new_01_0334",
+  "en": ": Expanded user home directory ("
+ },
+ {
+  "id": "new_01_0335",
+  "en": ": Explore other Antigravity App features."
+ },
+ {
+  "id": "new_01_0336",
+  "en": ": File creations and modifications inside your active workspace are approved automatically, including pending writes from background subagents."
+ },
+ {
+  "id": "new_01_0337",
+  "en": ": For backpropagation ("
+ },
+ {
+  "id": "new_01_0338",
+  "en": ": Get a reviewable implementation plan\nbefore the agent modifies code."
+ },
+ {
+  "id": "new_01_0339",
+  "en": ": Give the agent folders of instructions, each with a"
+ },
+ {
+  "id": "new_01_0340",
+  "en": ": Global Private Google Access VIPs ("
+ },
+ {
+  "id": "new_01_0341",
+  "en": ": Have\nthe agent show answers as interactive widgets in the Antigravity App."
+ },
+ {
+  "id": "new_01_0342",
+  "en": ": Hook commands automatically execute with"
+ },
+ {
+  "id": "new_01_0343",
+  "en": ": If a plugin declares required\nconfiguration variables (such as an API token or project URL), installing the\nplugin via the CLI leaves it disabled until configured. Toggling the plugin on\nin"
+ },
+ {
+  "id": "new_01_0344",
+  "en": ": If a plugin requires an API key, token, or workspace URL, toggling the plugin on in"
+ },
+ {
+  "id": "new_01_0345",
+  "en": ": If a plugin uses OAuth 2.0 without required configuration\nvariables, it installs in an enabled state and prompts you in the browser to\ncomplete sign-in when its MCP server connects."
+ },
+ {
+  "id": "new_01_0346",
+  "en": ": If a plugin uses OAuth 2.0, Antigravity opens your browser to complete sign-in when the plugin’s MCP server connects."
+ },
+ {
+  "id": "new_01_0347",
+  "en": ": If your email address exists with more than one identity\nprovider, sign in with the identity that matches your Gemini Enterprise\nlicense."
+ },
+ {
+  "id": "new_01_0348",
+  "en": ": In alt-screen mode, copies text to the\nclipboard when you release a mouse selection. On by default. When it’s off,\nthe artifact viewer uses your terminal’s own text selection."
+ },
+ {
+  "id": "new_01_0349",
+  "en": ": In the Antigravity App ("
+ }
+]
