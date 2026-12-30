@@ -1,0 +1,606 @@
+[
+ {
+  "id": 0,
+  "en": "launch post"
+ },
+ {
+  "id": 1,
+  "en": "layout right toward the single-conversation view."
+ },
+ {
+  "id": 2,
+  "en": "links in isolated previews."
+ },
+ {
+  "id": 3,
+  "en": "list can cause the\nsubagent process to stop responding during execution. Double-check exact tool\nnames (such as"
+ },
+ {
+  "id": 4,
+  "en": "list handler\nobjects directly under the event key:"
+ },
+ {
+  "id": 5,
+  "en": "list in the Overview panel to open its conversation in the side\npanel or full view."
+ },
+ {
+  "id": 6,
+  "en": "list stays hidden."
+ },
+ {
+  "id": 7,
+  "en": "lists conversations:"
+ },
+ {
+  "id": 8,
+  "en": "loads and saves."
+ },
+ {
+  "id": 9,
+  "en": "locally to stream audio over SSH. CLI dictation is not available on business or enterprise accounts."
+ },
+ {
+  "id": 10,
+  "en": "map keyed by unique server identifiers:"
+ },
+ {
+  "id": 11,
+  "en": "map to a server entry in"
+ },
+ {
+  "id": 12,
+  "en": "marketplace"
+ },
+ {
+  "id": 13,
+  "en": "menu in the agent side panel."
+ },
+ {
+  "id": 14,
+  "en": "mobile overview"
+ },
+ {
+  "id": 15,
+  "en": "mode and hides"
+ },
+ {
+  "id": 16,
+  "en": "mode and prompt for approval before running. Match tools in your permission rules with these patterns:"
+ },
+ {
+  "id": 17,
+  "en": "mode), Restricted Mode for untrusted repos, and redacted mobile push alerts."
+ },
+ {
+  "id": 18,
+  "en": "mode, outside-workspace reads, safe edits in other VCS repositories, and non-replacing additions on safe non-hidden, non-system paths are already auto-approved; other outside-workspace writes prompt unless this setting is"
+ },
+ {
+  "id": 19,
+  "en": "mode;\ndoesn’t stop execution unless paired with"
+ },
+ {
+  "id": 20,
+  "en": "must specify one transport property—"
+ },
+ {
+  "id": 21,
+  "en": "omits frontmatter or uses an unrecognized"
+ },
+ {
+  "id": 22,
+  "en": "on Antigravity Mobile, or"
+ },
+ {
+  "id": 23,
+  "en": "on Remote Control) and open"
+ },
+ {
+  "id": 24,
+  "en": "on Windows) expand to your home directory."
+ },
+ {
+  "id": 25,
+  "en": "on a dark terminal background:"
+ },
+ {
+  "id": 26,
+  "en": "on a light terminal background:"
+ },
+ {
+  "id": 27,
+  "en": "on a local HTTP port instead of launching the terminal UI."
+ },
+ {
+  "id": 28,
+  "en": "on an enabled tool registers its full description and parameter schema upfront as"
+ },
+ {
+  "id": 29,
+  "en": "on every turn, reads the full"
+ },
+ {
+  "id": 30,
+  "en": "on the next launch. Local sessions attach to or start the shared local CLI server unless"
+ },
+ {
+  "id": 31,
+  "en": "on your desktop workstation or CLI; they run\nautomatically when invoked on paired hosts."
+ },
+ {
+  "id": 32,
+  "en": "one level deep, so place each skill folder directly\ninside"
+ },
+ {
+  "id": 33,
+  "en": "only to enter a custom"
+ },
+ {
+  "id": 34,
+  "en": "only)."
+ },
+ {
+  "id": 35,
+  "en": "or\nrun"
+ },
+ {
+  "id": 36,
+  "en": "or API keys)."
+ },
+ {
+  "id": 37,
+  "en": "or absent from a non-empty"
+ },
+ {
+  "id": 38,
+  "en": "or directly in"
+ },
+ {
+  "id": 39,
+  "en": "or fork\nconversations from"
+ },
+ {
+  "id": 40,
+  "en": "or include nested subdirectories\nwhile preserving YAML frontmatter and triggers, create"
+ },
+ {
+  "id": 41,
+  "en": "or individual models under"
+ },
+ {
+  "id": 42,
+  "en": "or nested deeper in subdirectories, add\na"
+ },
+ {
+  "id": 43,
+  "en": "or start cloud"
+ },
+ {
+  "id": 44,
+  "en": "or steps one layout left toward the list-only view. See"
+ },
+ {
+  "id": 45,
+  "en": "or unset:"
+ },
+ {
+  "id": 46,
+  "en": "panel, choose a rendering mode, and see how"
+ },
+ {
+  "id": 47,
+  "en": "pass directly to the"
+ },
+ {
+  "id": 48,
+  "en": "paths resolve relative to the directory containing"
+ },
+ {
+  "id": 49,
+  "en": "placeholder) to\nload per-user skills from a repository folder. See"
+ },
+ {
+  "id": 50,
+  "en": "placeholder. See"
+ },
+ {
+  "id": 51,
+  "en": "plans managed in the Gemini Admin Console, the"
+ },
+ {
+  "id": 52,
+  "en": "plans, or pay-as-you-go plus Google Cloud third-party model terms for Anthropic on"
+ },
+ {
+  "id": 53,
+  "en": "plugin bundles the Firebase MCP server and companion skills so Antigravity can inspect Firebase projects, Firestore data, security rules, Authentication users, and Crashlytics issues alongside your local code."
+ },
+ {
+  "id": 54,
+  "en": "plugin from the Marketplace in the Antigravity App or copy its CLI command below:"
+ },
+ {
+  "id": 55,
+  "en": "plus\nthese event-specific fields:"
+ },
+ {
+  "id": 56,
+  "en": "preset; CLI"
+ },
+ {
+  "id": 57,
+  "en": "processes or remote Streamable HTTP servers from your terminal with"
+ },
+ {
+  "id": 58,
+  "en": "prompting"
+ },
+ {
+  "id": 59,
+  "en": "push alerts."
+ },
+ {
+  "id": 60,
+  "en": "quickstart"
+ },
+ {
+  "id": 61,
+  "en": "registered as the redirect URI."
+ },
+ {
+  "id": 62,
+  "en": "repositories) and keeps backward compatibility for"
+ },
+ {
+  "id": 63,
+  "en": "requests (such as"
+ },
+ {
+  "id": 64,
+  "en": "resolve from the repository root (or the workspace folder if it isn’t in a repository); paths starting with"
+ },
+ {
+  "id": 65,
+  "en": "resolves in hook payloads:"
+ },
+ {
+  "id": 66,
+  "en": "rules and uses it as fallback context if an"
+ },
+ {
+  "id": 67,
+  "en": "rules share a 20,000-token budget separate from the customization budget (plugins such as skills and MCP). When exceeded, Antigravity demotes the largest rule files from inline text to lightweight pointers ("
+ },
+ {
+  "id": 68,
+  "en": "screenshots"
+ },
+ {
+  "id": 69,
+  "en": "scrolls down one page;"
+ },
+ {
+  "id": 70,
+  "en": "scrolls up one page;"
+ },
+ {
+  "id": 71,
+  "en": "seconds) per tool call. Longer tool calls fail with an error naming the server and limit:"
+ },
+ {
+  "id": 72,
+  "en": "seconds) to connect and list tools, and up to 3 minutes ("
+ },
+ {
+  "id": 73,
+  "en": "seconds).\nAntigravity treats policy decisions and execution failures differently:"
+ },
+ {
+  "id": 74,
+  "en": "server or"
+ },
+ {
+  "id": 75,
+  "en": "server or remote Streamable HTTP server in"
+ },
+ {
+  "id": 76,
+  "en": "servers or"
+ },
+ {
+  "id": 77,
+  "en": "servers or edit JSON directly, click"
+ },
+ {
+  "id": 78,
+  "en": "setting: after the active step instead of waiting for turn end, or queued instead of mid-turn."
+ },
+ {
+  "id": 79,
+  "en": "shortcuts map to"
+ },
+ {
+  "id": 80,
+  "en": "shortcuts."
+ },
+ {
+  "id": 81,
+  "en": "sign-in. See"
+ },
+ {
+  "id": 82,
+  "en": "slash command inside the interactive TUI (for example,"
+ },
+ {
+  "id": 83,
+  "en": "status lines"
+ },
+ {
+  "id": 84,
+  "en": "stdin and stdout payloads"
+ },
+ {
+  "id": 85,
+  "en": "stdout payload"
+ },
+ {
+  "id": 86,
+  "en": "steps remain in the conversation\nhistory for later turns. If your hook runs on every"
+ },
+ {
+  "id": 87,
+  "en": "subagents automatically in the\nbuilt-in browser, or you can invoke"
+ },
+ {
+  "id": 88,
+  "en": "subagents live (with"
+ },
+ {
+  "id": 89,
+  "en": "subclasses) using"
+ },
+ {
+  "id": 90,
+  "en": "support these YAML frontmatter fields:"
+ },
+ {
+  "id": 91,
+  "en": "syntaxes:"
+ },
+ {
+  "id": 92,
+  "en": "targets, or select text in App and Mobile to"
+ },
+ {
+  "id": 93,
+  "en": "that\ndeclares a valid"
+ },
+ {
+  "id": 94,
+  "en": "that is in"
+ },
+ {
+  "id": 95,
+  "en": "to 600 seconds (10 minutes):"
+ },
+ {
+  "id": 96,
+  "en": "to a regular expression\nmatching the tool names that should trigger the hook:"
+ },
+ {
+  "id": 97,
+  "en": "to attach custom HTTP headers such as an API key or bearer token."
+ },
+ {
+  "id": 98,
+  "en": "to attach files, folders, rules, past threads, or CLI"
+ },
+ {
+  "id": 99,
+  "en": "to commit and share with your team, or\nput personal skills in"
+ },
+ {
+  "id": 100,
+  "en": "to compare"
+ },
+ {
+  "id": 101,
+  "en": "to configure the session, run non-interactively, or connect to local and remote servers."
+ },
+ {
+  "id": 102,
+  "en": "to connect to Google Chrome. See"
+ },
+ {
+  "id": 103,
+  "en": "to control when Antigravity loads a rule into context:"
+ },
+ {
+  "id": 104,
+  "en": "to define a\nread-only security auditor subagent:"
+ },
+ {
+  "id": 105,
+  "en": "to free context, and optionally continue with"
+ },
+ {
+  "id": 106,
+  "en": "to have the agent write a short Python script that orchestrates many agents, such as one reviewer per changed file or a test-then-fix pipeline. Approve the script, follow its phases and agents live, and save it to reuse later. See"
+ },
+ {
+  "id": 107,
+  "en": "to inspect changes, turns, and commits."
+ },
+ {
+  "id": 108,
+  "en": "to keep it unchanged):"
+ },
+ {
+  "id": 109,
+  "en": "to leave tool output unchanged, or set"
+ },
+ {
+  "id": 110,
+  "en": "to local Chrome. See"
+ },
+ {
+  "id": 111,
+  "en": "to open the browser flow and paste the authorization code in your terminal."
+ },
+ {
+  "id": 112,
+  "en": "to reload from disk without restarting your session (the CLI\nprints a summary of added, updated, and removed skills), or start a fresh\nconversation."
+ },
+ {
+  "id": 113,
+  "en": "to remove the output entirely. When multiple"
+ },
+ {
+  "id": 114,
+  "en": "to replace it:"
+ },
+ {
+  "id": 115,
+  "en": "to return to the Agent Manager list."
+ },
+ {
+  "id": 116,
+  "en": "to return."
+ },
+ {
+  "id": 117,
+  "en": "to run one prompt on another model without changing your default."
+ },
+ {
+  "id": 118,
+  "en": "to search, download, or copy the path."
+ },
+ {
+  "id": 119,
+  "en": "to send model requests directly to the Gemini API using"
+ },
+ {
+  "id": 120,
+  "en": "to share them in version control,\nor save personal agents under"
+ },
+ {
+  "id": 121,
+  "en": "to show"
+ },
+ {
+  "id": 122,
+  "en": "to show a block message)."
+ },
+ {
+  "id": 123,
+  "en": "to use across all\nprojects."
+ },
+ {
+  "id": 124,
+  "en": "to use across all projects."
+ },
+ {
+  "id": 125,
+  "en": "to view and upload personal\nskills."
+ },
+ {
+  "id": 126,
+  "en": "to view stdout logs, or\nstop runaway terminal processes safely."
+ },
+ {
+  "id": 127,
+  "en": "tool with"
+ },
+ {
+  "id": 128,
+  "en": "turns both off ("
+ },
+ {
+  "id": 129,
+  "en": "up to the repository root."
+ },
+ {
+  "id": 130,
+  "en": "upfront (progressive disclosure); agent reads the full rule when your task matches."
+ },
+ {
+  "id": 131,
+  "en": "use the same one-level scan depth as"
+ },
+ {
+  "id": 132,
+  "en": "uses a root"
+ },
+ {
+  "id": 133,
+  "en": "using\ncamelCase field names."
+ },
+ {
+  "id": 134,
+  "en": "value (such as camelCase"
+ },
+ {
+  "id": 135,
+  "en": "voice dictation in the CLI"
+ },
+ {
+  "id": 136,
+  "en": "when\nthe task matches (or when you mention or invoke the skill), and then follows the\ninstructions."
+ },
+ {
+  "id": 137,
+  "en": "when names match."
+ },
+ {
+  "id": 138,
+  "en": "when you don’t need frontmatter)."
+ },
+ {
+  "id": 139,
+  "en": "when you want a rule to activate only for\nmatching files or tasks."
+ },
+ {
+  "id": 140,
+  "en": "windows using"
+ },
+ {
+  "id": 141,
+  "en": "with YAML frontmatter and task\ninstructions:"
+ },
+ {
+  "id": 142,
+  "en": "with YAML frontmatter declaring a"
+ },
+ {
+  "id": 143,
+  "en": "with a short note on\nwhen to read it."
+ },
+ {
+  "id": 144,
+  "en": "with all prior context intact."
+ },
+ {
+  "id": 145,
+  "en": "with up to"
+ },
+ {
+  "id": 146,
+  "en": "without deleting its entry."
+ },
+ {
+  "id": 147,
+  "en": "without descending into deeper folders. To register\ncustom agents stored outside"
+ },
+ {
+  "id": 148,
+  "en": "wrap handlers in"
+ },
+ {
+  "id": 149,
+  "en": "—run"
+ },
+ {
+  "id": 150,
+  "en": "—with prepaid credits on Team/Workspace, or Google Cloud Anthropic terms on Gemini Enterprise—or Google Cloud console opt-in on Enterprise; see"
+ }
+]

@@ -210,6 +210,7 @@ https://antigravity.google/privacy/
 https://antigravity.google/product/antigravity-2/
 https://antigravity.google/product/antigravity-cli/
 https://antigravity.google/product/antigravity-ide/
+https://antigravity.google/product/antigravity-mobile/
 https://antigravity.google/product/antigravity-sdk/
 https://antigravity.google/releases/
 https://antigravity.google/terms/
@@ -234,3 +235,4 @@ https://antigravity.google/use-cases/science/
 https://antigravity.google/use-cases/specialized-engineering/
 https://antigravity.google/use-cases/tech-debt/
 https://antigravity.google/use-cases/technical-program-management/
+https://antigravity.google/year-in-antigravity/

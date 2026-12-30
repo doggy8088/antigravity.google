@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 0,
+  "en": "Antigravity projects, workspaces, and Git worktrees | Docs"
+ },
+ {
+  "id": 1,
+  "en": "Antigravity reads each skill’s name and description on every turn and loads the\nfull instructions only when a task matches or when you run"
+ },
+ {
+  "id": 2,
+  "en": "Antigravity rules, skills, hooks, and MCP paths | Docs"
+ },
+ {
+  "id": 3,
+  "en": "Antigravity scans only immediate"
+ },
+ {
+  "id": 4,
+  "en": "Antigravity settings: desktop, CLI, mobile, and IDEs | Docs"
+ },
+ {
+  "id": 5,
+  "en": "Antigravity themes, color schemes, and wallpapers | Docs"
+ },
+ {
+  "id": 6,
+  "en": "Antigravity truncates any single rule file over 24,000 bytes (measured after expanding"
+ },
+ {
+  "id": 7,
+  "en": "App panels"
+ },
+ {
+  "id": 8,
+  "en": "Appearance, layout, and notifications"
+ },
+ {
+  "id": 9,
+  "en": "Apply persistent coding standards and architectural constraints across every conversation."
+ },
+ {
+  "id": 10,
+  "en": "Approve the pending fast-path action shown in the inline notification above the prompt box (for example,"
+ },
+ {
+  "id": 11,
+  "en": "Approves the pending subagent action shown in the status alert."
+ },
+ {
+  "id": 12,
+  "en": "Ask Antigravity to review your changes so it activates the skill\nautomatically, or type"
+ },
+ {
+  "id": 13,
+  "en": "Ask Antigravity to run a security audit so it invokes"
+ },
+ {
+  "id": 14,
+  "en": "Authenticate:"
+ },
+ {
+  "id": 15,
+  "en": "Author custom"
+ },
+ {
+  "id": 16,
+  "en": "Autocomplete\nlists every running or finished subagent and disambiguates duplicate handles\nwith"
+ },
+ {
+  "id": 17,
+  "en": "Automate navigation, console and network inspection, and visual checks in the App’s built-in browser (parallel tabs and handoff), Mobile Remote Control streaming, or local Chrome 144+ with"
+ },
+ {
+  "id": 18,
+  "en": "Automatic activation"
+ },
+ {
+  "id": 19,
+  "en": "Available across all projects in the Antigravity App, CLI, and IDE. Takes precedence over"
+ },
+ {
+  "id": 20,
+  "en": "Back to changelog"
+ },
+ {
+  "id": 21,
+  "en": "Base plan quotas cover first-party Google Gemini models only. Third-party partner models such as Claude require"
+ },
+ {
+  "id": 22,
+  "en": "Before a tool executes."
+ },
+ {
+  "id": 23,
+  "en": "Before each model invocation."
+ },
+ {
+  "id": 24,
+  "en": "Behavior when exceeded"
+ },
+ {
+  "id": 25,
+  "en": "Branch a thread from the latest response or an earlier turn in the App or CLI ("
+ },
+ {
+  "id": 26,
+  "en": "Branch the active conversation"
+ },
+ {
+  "id": 27,
+  "en": "Broad tasks that divide cleanly across independent files or investigation tracks"
+ },
+ {
+  "id": 28,
+  "en": "Browse Google Antigravity capabilities across Antigravity App, Mobile, Web, CLI, and IDE extensions, including Remote Agents, MCP, skills, and browser use."
+ },
+ {
+  "id": 29,
+  "en": "Browse active pre-flight and post-format script hooks."
+ },
+ {
+  "id": 30,
+  "en": "Browse, connect, and manage Google Workspace, GitHub, Build with Google, and developer plugins across remote runs and paired machines."
+ },
+ {
+  "id": 31,
+  "en": "Browser\ngame"
+ },
+ {
+  "id": 32,
+  "en": "Browser web UI"
+ },
+ {
+  "id": 33,
+  "en": "Build with agents anywhere. Start, steer, and approve remote and local sessions on Android, iOS, and iPadOS."
+ },
+ {
+  "id": 34,
+  "en": "Built and refined in Remote Agents from the booking prompt in"
+ },
+ {
+  "id": 35,
+  "en": "Built for Android phones, foldables, and tablets"
+ },
+ {
+  "id": 36,
+  "en": "Built for iPhone, iPhone Duo, and iPad"
+ },
+ {
+  "id": 37,
+  "en": "Built in Remote Agents from the orbital slingshot prompt in"
+ },
+ {
+  "id": 38,
+  "en": "Bundle scripts and reference files"
+ },
+ {
+  "id": 39,
+  "en": "Bundled inside installed"
+ },
+ {
+  "id": 40,
+  "en": "By default, Antigravity waits up to 5 minutes ("
+ },
+ {
+  "id": 41,
+  "en": "CLI artifacts"
+ },
+ {
+  "id": 42,
+  "en": "CLI settings and status line"
+ },
+ {
+  "id": 43,
+  "en": "Call out look-alike tasks"
+ },
+ {
+  "id": 44,
+  "en": "Cancel a subagent"
+ },
+ {
+  "id": 45,
+  "en": "Cancel the selected running subagent in the"
+ },
+ {
+  "id": 46,
+  "en": "Chat beside your code and attach selections or @terminal output in VS Code, Visual Studio, Eclipse, and Antigravity IDE."
+ },
+ {
+  "id": 47,
+  "en": "Check in on agents and build from anywhere while it installs."
+ },
+ {
+  "id": 48,
+  "en": "Choose the right delegation pattern"
+ },
+ {
+  "id": 49,
+  "en": "Choose your Antigravity surface to install a pre-configured server or connect a custom one:"
+ },
+ {
+  "id": 50,
+  "en": "Choose your preferred reasoning model (persists across sessions). Use"
+ },
+ {
+  "id": 51,
+  "en": "Clear the stored OAuth token for an authenticated server (confirm with"
+ },
+ {
+  "id": 52,
+  "en": "Close highlights"
+ },
+ {
+  "id": 53,
+  "en": "Close preview"
+ },
+ {
+  "id": 54,
+  "en": "Close the inline action menu or exit the"
+ },
+ {
+  "id": 55,
+  "en": "Compact system prompt:"
+ },
+ {
+  "id": 56,
+  "en": "Compare Gemini and partner reasoning models in Google Antigravity, set Low to Extra thinking levels, configure Orchestrator, or use a Gemini API key."
+ },
+ {
+  "id": 57,
+  "en": "Compare Google Antigravity across the desktop App, CLI, Mobile, Web, IDE extensions, and Python SDK, and pick the fastest quickstart for your workflow."
+ },
+ {
+  "id": 58,
+  "en": "Compare personal Google Antigravity plans (Free, Google AI Plus, Pro, and Ultra), baseline rate limits, AI credit overages, and quota tracking."
+ },
+ {
+  "id": 59,
+  "en": "Complete sign-in in your browser and copy the authorization code."
+ },
+ {
+  "id": 60,
+  "en": "Composer dictation"
+ },
+ {
+  "id": 61,
+  "en": "Configure Antigravity CLI with /config or settings.json, use everyday terminal shortcuts and prompt prefixes, and jump to the full CLI reference."
+ },
+ {
+  "id": 62,
+  "en": "Configure agent metadata, allowed tools, model tier, and command execution\npolicies in the YAML frontmatter at the top of your"
+ },
+ {
+  "id": 63,
+  "en": "Configure global and workspace preferences, /config and settings.json keys, layouts, permissions, and model defaults across Antigravity surfaces."
+ },
+ {
+  "id": 64,
+  "en": "Configure lifecycle hooks in hooks.json to run custom scripts and shell commands before or after tool calls, model invocations, and session boundaries."
+ },
+ {
+  "id": 65,
+  "en": "Configure local ADC and set your quota project before connecting:"
+ },
+ {
+  "id": 66,
+  "en": "Confirm the"
+ },
+ {
+  "id": 67,
+  "en": "Connect a custom server"
+ },
+ {
+  "id": 68,
+  "en": "Connect local"
+ },
+ {
+  "id": 69,
+  "en": "Connect local stdio and remote Streamable HTTP Model Context Protocol (MCP) servers with OAuth, access policies, and lazy or eager tool loading."
+ },
+ {
+  "id": 70,
+  "en": "Connect local tools, databases, and APIs with the Model Context Protocol (MCP), or render interactive HTML views."
+ },
+ {
+  "id": 71,
+  "en": "Connect remote machines and extend agent behavior with reusable configuration primitives and plugins:"
+ },
+ {
+  "id": 72,
+  "en": "Connect your first MCP server"
+ },
+ {
+  "id": 73,
+  "en": "Connected plugins"
+ },
+ {
+  "id": 74,
+  "en": "Continue the exact same conversations, GitHub repositories, frontier models, and Orchestrator presets across mobile, desktop, CLI, and web."
+ },
+ {
+  "id": 75,
+  "en": "Control agent file, command, web, and MCP tool access with allow, ask, and deny rules across Antigravity App, CLI, sandbox, and Remote Agents."
+ },
+ {
+  "id": 76,
+  "en": "Controls messages sent while the agent is working:"
+ },
+ {
+  "id": 77,
+  "en": "Controls whether the agent waits for review when asking for feedback on an artifact such as an implementation plan:"
+ },
+ {
+  "id": 78,
+  "en": "Coordinates named workers and a verifier on one shared message board with"
+ },
+ {
+  "id": 79,
+  "en": "Core session and execution flags"
+ },
+ {
+  "id": 80,
+  "en": "Create a folder for the skill:"
+ },
+ {
+  "id": 81,
+  "en": "Create or edit rule files directly on disk, or inspect loaded rules in the\nAntigravity App:"
+ },
+ {
+  "id": 82,
+  "en": "Create or manage rules from the agent side panel:"
+ },
+ {
+  "id": 83,
+  "en": "Create the agents directory in your workspace:"
+ },
+ {
+  "id": 84,
+  "en": "Create your first custom subagent"
+ },
+ {
+  "id": 85,
+  "en": "Create your first skill"
+ },
+ {
+  "id": 86,
+  "en": "Cross-tool Agent Skills location loaded across all workspaces."
+ },
+ {
+  "id": 87,
+  "en": "Custom status line script. See"
+ },
+ {
+  "id": 88,
+  "en": "Custom terminal title script. See"
+ },
+ {
+  "id": 89,
+  "en": "Customize Google Antigravity with /theme plugins, light and dark presets, wallpapers, and imported or custom JSON color schemes for Antigravity CLI."
+ },
+ {
+  "id": 90,
+  "en": "Customize these shortcuts interactively with"
+ },
+ {
+  "id": 91,
+  "en": "Cycle through server actions:"
+ },
+ {
+  "id": 92,
+  "en": "Dashboard and push triage"
+ },
+ {
+  "id": 93,
+  "en": "Default attachment to the"
+ },
+ {
+  "id": 94,
+  "en": "Define reusable custom subagents as Markdown ("
+ },
+ {
+  "id": 95,
+  "en": "Delegate parallel tasks to clean-context child agents. Track them in App"
+ },
+ {
+  "id": 96,
+  "en": "Delegate work to specialist helper agents with isolated context, custom Markdown frontmatter, tool allowlists, model tiers, and parallel workspaces."
+ },
+ {
+  "id": 97,
+  "en": "Desktop workspace with Knowledge Work layouts, SSH hosts, side panels, split view, built-in browser, PDF viewer, notebooks, VCS review, voice mode, MCP Apps, and automations."
+ },
+ {
+  "id": 98,
+  "en": "Detailed description used by the planner to decide when to delegate tasks to this agent."
+ },
+ {
+  "id": 99,
+  "en": "Detailed domain guides that shouldn’t consume tokens on unrelated tasks."
+ },
+ {
+  "id": 100,
+  "en": "Developer tools > Antigravity > Model availability"
+ },
+ {
+  "id": 101,
+  "en": "Dictate prompts and inline feedback using natural speech. Select your surface below; your choice applies across the docs."
+ },
+ {
+  "id": 102,
+  "en": "Diff viewer (/diff)"
+ },
+ {
+  "id": 103,
+  "en": "Direct single-turn call:"
+ },
+ {
+  "id": 104,
+  "en": "Disables automatic macOS mapping of"
+ },
+ {
+  "id": 105,
+  "en": "Disables both limits."
+ },
+ {
+  "id": 106,
+  "en": "Displays periodic quality feedback surveys after task completions."
+ },
+ {
+  "id": 107,
+  "en": "Displays usage tips while the agent generates responses."
+ },
+ {
+  "id": 108,
+  "en": "Done"
+ },
+ {
+  "id": 109,
+  "en": "Download from"
+ },
+ {
+  "id": 110,
+  "en": "Driftline WebGL2 orbital slingshot puzzle game showing spinning 3D-shaded planets including a ringed gas giant with curved ring shadows, an ocean-and-cloud world, a cratered moon, a golden relativistic gravity well, and tumbling faceted asteroids over a painterly twilight nebula, with a probe leaving a luminous golden ribbon into a rotating brass capture ring across three charts beside a telemetry and public leaderboard rail"
+ },
+ {
+  "id": 111,
+  "en": "Each handler object supports these fields:"
+ },
+ {
+  "id": 112,
+  "en": "Each top-level entry in"
+ },
+ {
+  "id": 113,
+  "en": "Edit either config file using the"
+ },
+ {
+  "id": 114,
+  "en": "Editor, input, history, and session behavior"
+ },
+ {
+  "id": 115,
+  "en": "Eligible personal, Workspace pay-as-you-go, Gemini Team, Gemini Enterprise (with"
+ },
+ {
+  "id": 116,
+  "en": "Enable:"
+ },
+ {
+  "id": 117,
+  "en": "Endpoint URL of a remote Streamable HTTP MCP server ("
+ },
+ {
+  "id": 118,
+  "en": "Every background subagent moves through three states:"
+ },
+ {
+  "id": 119,
+  "en": "Every hook receives these system metadata fields on"
+ },
+ {
+  "id": 120,
+  "en": "Every key you can set in"
+ },
+ {
+  "id": 121,
+  "en": "Example:"
+ },
+ {
+  "id": 122,
+  "en": "Executable path or command name that launches a local"
+ },
+ {
+  "id": 123,
+  "en": "Execution, permissions, and safety"
+ },
+ {
+  "id": 124,
+  "en": "Explore all highlights"
+ },
+ {
+  "id": 125,
+  "en": "Explore highlights (E)"
+ },
+ {
+  "id": 126,
+  "en": "Explore the"
+ },
+ {
+  "id": 127,
+  "en": "External editor for opening artifacts and files and composing prompts ("
+ },
+ {
+  "id": 128,
+  "en": "Extra CLI paths and plugin bundles"
+ },
+ {
+  "id": 129,
+  "en": "Extra models for the Gemini API key setup. See"
+ },
+ {
+  "id": 130,
+  "en": "Find where Google Antigravity loads rules, skills, subagents, plugins, hooks, and MCP servers across .agents/ and ~/.gemini/, plus precedence rules."
+ },
+ {
+  "id": 131,
+  "en": "Finished its task, sent results to the parent agent, and paused. Sending a message wakes the subagent back to"
+ },
+ {
+  "id": 132,
+  "en": "Fires before a tool executes."
+ },
+ {
+  "id": 133,
+  "en": "Fires once when a conversation session starts, before the first model\ninvocation."
+ },
+ {
+  "id": 134,
+  "en": "Fix common Antigravity CLI issues including agy command not found, keyring lockouts, SSH clipboard paste failures, and self-updater lock errors."
+ },
+ {
+  "id": 135,
+  "en": "Flags accepted by"
+ },
+ {
+  "id": 136,
+  "en": "Focused background tasks such as research sweeps, security audits, or parallel builds"
+ },
+ {
+  "id": 137,
+  "en": "Folders you chose to trust when prompted. Managed automatically by the CLI."
+ },
+ {
+  "id": 138,
+  "en": "Follow any on-screen prompts to finish setup."
+ },
+ {
+  "id": 139,
+  "en": "Follow these guidelines when authoring skills:"
+ },
+ {
+  "id": 140,
+  "en": "For a deeper side-by-side guide, see"
+ },
+ {
+  "id": 141,
+  "en": "For server-side redirect URIs, Dynamic Client Registration, and"
+ },
+ {
+  "id": 142,
+  "en": "Forward delete (only when the prompt box isn’t empty)."
+ },
+ {
+  "id": 143,
+  "en": "Generating the Amber Dusk custom color scheme in Antigravity CLI with Gemini Neon and activating it live from the /theme Color Scheme picker."
+ },
+ {
+  "id": 144,
+  "en": "Get Antigravity Mobile"
+ },
+ {
+  "id": 145,
+  "en": "Get Team Premium"
+ },
+ {
+  "id": 146,
+  "en": "Get Team Premium →"
+ },
+ {
+  "id": 147,
+  "en": "Get Team Standard"
+ },
+ {
+  "id": 148,
+  "en": "Get Team Standard →"
+ },
+ {
+  "id": 149,
+  "en": "Get started with Antigravity (desktop, CLI, IDEs) | Docs"
+ },
+ {
+  "id": 150,
+  "en": "Global configuration:"
+ },
+ {
+  "id": 151,
+  "en": "Global rules apply across all projects on your workstation:"
+ },
+ {
+  "id": 152,
+  "en": "Global safety preset:"
+ },
+ {
+  "id": 153,
+  "en": "Global wildcard matching any MCP tool across all connected servers."
+ },
+ {
+  "id": 154,
+  "en": "Google Antigravity - Antigravity Mobile"
+ },
+ {
+  "id": 155,
+  "en": "Google Antigravity FAQ: plans, accounts, and support | Docs"
+ },
+ {
+  "id": 156,
+  "en": "Google Antigravity docs: desktop, CLI, mobile, and IDEs"
+ },
+ {
+  "id": 157,
+  "en": "Google Antigravity extension for Visual Studio Code | Docs"
+ },
+ {
+  "id": 158,
+  "en": "Google Antigravity features: desktop, CLI, and IDEs | Docs"
+ },
+ {
+  "id": 159,
+  "en": "Google Antigravity plans, quotas, and AI credits | Docs"
+ },
+ {
+  "id": 160,
+  "en": "Google Play or the App Store"
+ },
+ {
+  "id": 161,
+  "en": "Group folders with scoped permissions and Git worktrees (App), launch remote repos or paired worktrees (Mobile), or scope CLI sessions with"
+ },
+ {
+  "id": 162,
+  "en": "HTTP proxy for sandboxed terminal commands. See"
+ },
+ {
+  "id": 163,
+  "en": "Handler objects that run before Antigravity calls the model."
+ },
+ {
+  "id": 164,
+  "en": "Handler objects that run immediately after each model invocation completes."
+ },
+ {
+  "id": 165,
+  "en": "Handler objects that run once when a conversation session starts, before the first model invocation."
+ },
+ {
+  "id": 166,
+  "en": "Handler objects that run when the execution loop terminates."
+ },
+ {
+  "id": 167,
+  "en": "Headless print and structured output flags"
+ },
+ {
+  "id": 168,
+  "en": "Higher token cost:"
+ },
+ {
+  "id": 169,
+  "en": "Highlights"
+ },
+ {
+  "id": 170,
+  "en": "Hook matchers compare against the active tool name verbatim ("
+ },
+ {
+  "id": 171,
+  "en": "Hooks read JSON event data from"
+ },
+ {
+  "id": 172,
+  "en": "Hooks receive JSON input on"
+ },
+ {
+  "id": 173,
+  "en": "Hooks run custom scripts or shell commands at deterministic checkpoints in\nAntigravity’s execution loop so you can gate risky commands, run linters, redact\ntool output, or inject context automatically. For guidance on when to use hooks\nversus"
+ },
+ {
+  "id": 174,
+  "en": "Host full-stack web apps on Google Cloud Run from"
+ },
+ {
+  "id": 175,
+  "en": "Hover over a supported server (or open its details) and click"
+ },
+ {
+  "id": 176,
+  "en": "How it coordinates"
+ },
+ {
+  "id": 177,
+  "en": "How subagents run"
+ },
+ {
+  "id": 178,
+  "en": "If Antigravity can’t write a server’s tool schema files to disk during initialization, it falls back to eager loading for all enabled tools on that server."
+ },
+ {
+  "id": 179,
+  "en": "If a file in"
+ },
+ {
+  "id": 180,
+  "en": "If a remote server requires your own OAuth client ID (configured in"
+ },
+ {
+  "id": 181,
+  "en": "If you need to configure shell paths or reinstall the binary, run"
+ },
+ {
+  "id": 182,
+  "en": "Ignored"
+ },
+ {
+  "id": 183,
+  "en": "Image preview"
+ },
+ {
+  "id": 184,
+  "en": "Immediately after each model invocation."
+ },
+ {
+  "id": 185,
+  "en": "In addition to the shared paths above, the CLI reads"
+ },
+ {
+  "id": 186,
+  "en": "In inline rendering, clears terminal scrollback when the CLI redraws the conversation (such as after resizing the window)."
+ },
+ {
+  "id": 187,
+  "en": "Injected steps stay in the conversation"
+ },
+ {
+  "id": 188,
+  "en": "Injects full content into the system prompt on every turn."
+ },
+ {
+  "id": 189,
+  "en": "Injects only path and"
+ },
+ {
+  "id": 190,
+  "en": "Inline Supercomplete and Tab-to-Jump navigation in the standalone Antigravity IDE."
+ },
+ {
+  "id": 191,
+  "en": "Inline server actions inside"
+ },
+ {
+  "id": 192,
+  "en": "Input ("
+ },
+ {
+  "id": 193,
+  "en": "Input (stdin):"
+ },
+ {
+  "id": 194,
+  "en": "Inserts a newline without submitting."
+ },
+ {
+  "id": 195,
+  "en": "Inside the Review panel, approves all generated artifacts in one action (built-in shortcut)."
+ },
+ {
+  "id": 196,
+  "en": "Inspect active hooks"
+ },
+ {
+  "id": 197,
+  "en": "Inspect active skills from the"
+ },
+ {
+  "id": 198,
+  "en": "Inspect progress"
+ },
+ {
+  "id": 199,
+  "en": "Inspect reasoning logs"
+ },
+ {
+  "id": 200,
+  "en": "Install Antigravity in your editor and configure individual or enterprise sign-in."
+ },
+ {
+  "id": 201,
+  "en": "Install Google Antigravity in IntelliJ IDEA, PyCharm, WebStorm, GoLand, CLion, and Rider 2026.2.1+ via JetBrains AI Agents with Google or Enterprise."
+ },
+ {
+  "id": 202,
+  "en": "Install Google Antigravity in VS Code, Visual Studio, Eclipse, JetBrains IDEs, Android Studio, Xcode, and Zed using full-panel extensions or ACP."
+ },
+ {
+  "id": 203,
+  "en": "Install Google Antigravity on desktop, web, mobile, CLI, IDE extensions, or Python SDK, sign in, create a project, and run your first agent task."
+ },
+ {
+  "id": 204,
+  "en": "Install and sign in"
+ },
+ {
+  "id": 205,
+  "en": "Install from the MCP store"
+ },
+ {
+  "id": 206,
+  "en": "Install from your shell (agy plugin)"
+ },
+ {
+  "id": 207,
+  "en": "Install namespaced bundles of skills, agents, rules, MCP servers, and hooks (/plugin)."
+ },
+ {
+  "id": 208,
+  "en": "Install popular MCP servers across databases, developer tools, CI/CD, design, security, cloud, and productivity services through"
+ },
+ {
+  "id": 209,
+  "en": "Install supported servers from the built-in MCP Store, or add custom entries in"
+ },
+ {
+  "id": 210,
+  "en": "Install the official Google Antigravity extension in VS Code to run agents in the editor side panel, review inline diffs, and inspect interactive plans."
+ },
+ {
+  "id": 211,
+  "en": "Interrupts the agent’s active turn. When nothing is running, press twice to exit the CLI."
+ },
+ {
+  "id": 212,
+  "en": "Introduces parallel tool execution, multimodal file reading, non-interactive subagent execution, and broad reliability fixes across session authentication, tool calls, and permission handling."
+ },
+ {
+  "id": 213,
+  "en": "Invoke and inspect skills in the Antigravity App"
+ },
+ {
+  "id": 214,
+  "en": "Invoke and manage skills by surface"
+ },
+ {
+  "id": 215,
+  "en": "JSON payload and print"
+ },
+ {
+  "id": 216,
+  "en": "Jump from the main prompt to the Detail View of the next subagent awaiting tool approval; confirm or reject, then press"
+ },
+ {
+  "id": 217,
+  "en": "Jumps the active viewport to the top or bottom."
+ },
+ {
+  "id": 218,
+  "en": "Keep each skill focused"
+ },
+ {
+  "id": 219,
+  "en": "Keep skills within limits"
+ },
+ {
+  "id": 220,
+  "en": "Keeps the defaults."
+ },
+ {
+  "id": 221,
+  "en": "Key stdout fields"
+ },
+ {
+  "id": 222,
+  "en": "Keyboard shortcuts cheatsheet"
+ },
+ {
+  "id": 223,
+  "en": "Knowledge Work layouts"
+ },
+ {
+  "id": 224,
+  "en": "Language-, framework-, or directory-specific conventions."
+ },
+ {
+  "id": 225,
+  "en": "Leave on"
+ },
+ {
+  "id": 226,
+  "en": "Lifecycle events at a glance"
+ },
+ {
+  "id": 227,
+  "en": "Lifecycle states"
+ },
+ {
+  "id": 228,
+  "en": "Limit file access to project folders with approvals, OS terminal sandboxing (App"
+ },
+ {
+  "id": 229,
+  "en": "Linden Rehearsal music studio room booking app showing a daily four-room hourly schedule grid color-coded in spruce, cobalt, ochre, and vermilion with privacy-safe Booked slots (no customer names shown while signed out), inline date, size, and gear filters, hatched maintenance blocks, a selected two-hour Room B slot, a reservation panel with an editorial Room B studio photo, a checked Zildjian cymbal add-on totaling $96, a Reserve Room B button, and a Sign in with Google button in the header"
+ },
+ {
+  "id": 230,
+  "en": "Link references one level deep"
+ },
+ {
+  "id": 231,
+  "en": "List all configured MCP servers with transport type, status, and command or URL."
+ },
+ {
+  "id": 232,
+  "en": "Live context"
+ },
+ {
+  "id": 233,
+  "en": "Long-horizon, multi-milestone projects such as repository migrations"
+ },
+ {
+  "id": 234,
+  "en": "Look up Antigravity CLI interactive slash commands, keyboard shortcuts, startup flags, shell subcommands, update commands,"
+ },
+ {
+  "id": 235,
+  "en": "Look up Antigravity CLI slash commands, keyboard shortcuts, startup flags, agy subcommands, update commands, settings.json keys, and environment variables."
+ },
+ {
+  "id": 236,
+  "en": "MCP server authoring guide"
+ },
+ {
+  "id": 237,
+  "en": "MCP servers and MCP Apps"
+ },
+ {
+  "id": 238,
+  "en": "MCP servers can expose dozens of tools with large JSON schemas. Sending every schema on every model turn increases token usage and latency, so Antigravity supports"
+ },
+ {
+  "id": 239,
+  "en": "Manage active hooks"
+ },
+ {
+  "id": 240,
+  "en": "Manage agents with"
+ },
+ {
+  "id": 241,
+  "en": "Manage agents with /agents"
+ },
+ {
+  "id": 242,
+  "en": "Manage rules by surface"
+ },
+ {
+  "id": 243,
+  "en": "Manage skills"
+ },
+ {
+  "id": 244,
+  "en": "Markdown, syntax-highlighted code cells, execution counts, and inline outputs; toggle"
+ },
+ {
+  "id": 245,
+  "en": "Match your task to the lightest multi-agent pattern:"
+ },
+ {
+  "id": 246,
+  "en": "Matcher groups that run after a tool completes."
+ },
+ {
+  "id": 247,
+  "en": "Matcher groups that run before a tool executes."
+ },
+ {
+  "id": 248,
+  "en": "Matcher target"
+ },
+ {
+  "id": 249,
+  "en": "Matches every tool on the specified server."
+ },
+ {
+  "id": 250,
+  "en": "Matches one specific tool on one server."
+ },
+ {
+  "id": 251,
+  "en": "Missing frontmatter or invalid trigger"
+ },
+ {
+  "id": 252,
+  "en": "Monitor agents on Android, iOS, and iPadOS with Antigravity Mobile: steer Remote Agents and Remote Control sessions, review diffs, and approve actions."
+ },
+ {
+  "id": 253,
+  "en": "Monitor and steer subagents by surface"
+ },
+ {
+  "id": 254,
+  "en": "Monitor shell background tasks with"
+ },
+ {
+  "id": 255,
+  "en": "Monitor shell background tasks with /tasks"
+ },
+ {
+  "id": 256,
+  "en": "Monitor, message, and stop subagents"
+ },
+ {
+  "id": 257,
+  "en": "Move from one-handed review on Pixel 11 Pro to a two-pane Material 3 workspace with a draggable divider on unfolded Pixel 11 Pro Fold, 600dp+ foldables, and Android tablets."
+ },
+ {
+  "id": 258,
+  "en": "Moves highlighted selection up or down by one item."
+ },
+ {
+  "id": 259,
+  "en": "Moves the insertion cursor to the end of the line."
+ },
+ {
+  "id": 260,
+  "en": "Moves the insertion cursor to the start of the line."
+ },
+ {
+  "id": 261,
+  "en": "Multi-agent reasoning and remote workflow slash commands"
+ },
+ {
+  "id": 262,
+  "en": "Name of the tool being executed (for example,"
+ },
+ {
+  "id": 263,
+  "en": "Native Android 14+, iOS 26+, and iPadOS 26+ dashboard for Remote Agents and Remote Control with two-pane split view, push triage, and live browser streaming."
+ },
+ {
+  "id": 264,
+  "en": "Native OS integrations"
+ },
+ {
+  "id": 265,
+  "en": "Navigate and search"
+ },
+ {
+  "id": 266,
+  "en": "Negative integer (such as"
+ },
+ {
+  "id": 267,
+  "en": "Never loads automatically; added only when you"
+ },
+ {
+  "id": 268,
+  "en": "Number of steps in the trajectory."
+ },
+ {
+  "id": 269,
+  "en": "OAuth client:"
+ },
+ {
+  "id": 270,
+  "en": "Object settings configured in dedicated guides"
+ },
+ {
+  "id": 271,
+  "en": "Official Marketplace plugins (such as Google Drive or Gmail) manage sign-in under"
+ },
+ {
+  "id": 272,
+  "en": "On-demand invocation:"
+ },
+ {
+  "id": 273,
+  "en": "Once installed, the server’s tools and resources are available to the editor automatically."
+ },
+ {
+  "id": 274,
+  "en": "Once when a session starts, before the first model call."
+ },
+ {
+  "id": 275,
+  "en": "One hard, tangled problem such as a race condition or deep bug"
+ },
+ {
+  "id": 276,
+  "en": "Open 64-bit Linux hosts in"
+ },
+ {
+  "id": 277,
+  "en": "Open a side-panel terminal from"
+ },
+ {
+  "id": 278,
+  "en": "Open and navigate"
+ },
+ {
+  "id": 279,
+  "en": "Open local PDFs from chat or"
+ },
+ {
+  "id": 280,
+  "en": "Open outputs as side-panel tabs, jump from"
+ },
+ {
+  "id": 281,
+  "en": "Open the inline action menu for the selected server, or confirm the highlighted action."
+ },
+ {
+  "id": 282,
+  "en": "Open the specified path in your default system editor."
+ },
+ {
+  "id": 283,
+  "en": "Optional settings in the"
+ },
+ {
+  "id": 284,
+  "en": "Optional. Controls execution flow after injection:"
+ },
+ {
+  "id": 285,
+  "en": "Optional. Controls execution flow before calling the model:"
+ },
+ {
+  "id": 286,
+  "en": "Optional. Defaults to"
+ },
+ {
+  "id": 287,
+  "en": "Optional. Error message if termination was caused by a system error."
+ },
+ {
+  "id": 288,
+  "en": "Optional. Explanation shown to the agent or to you for the decision."
+ },
+ {
+  "id": 289,
+  "en": "Optional. Only"
+ },
+ {
+  "id": 290,
+  "en": "Optional. Replacement arguments shallow-merged at the top level into"
+ },
+ {
+  "id": 291,
+  "en": "Optional. Replaces the tool output before the agent sees it (for example, to redact a secret). Set to"
+ },
+ {
+  "id": 292,
+  "en": "Optional. Resource strings (for example,"
+ },
+ {
+  "id": 293,
+  "en": "Optional. Runtime error message if the tool call failed; empty if successful."
+ },
+ {
+  "id": 294,
+  "en": "Optional. Steps to inject after the invocation completes (same schema as"
+ },
+ {
+  "id": 295,
+  "en": "Optional. Steps to inject into the conversation trajectory at session start (same schema as"
+ },
+ {
+  "id": 296,
+  "en": "Optional. Steps to inject into the conversation trajectory before calling the model."
+ },
+ {
+  "id": 297,
+  "en": "Orbital slingshot game"
+ },
+ {
+  "id": 298,
+  "en": "Organize multi-folder workspaces, scoped permissions, isolated Git worktrees, and remote repos across Antigravity App, CLI, and Remote Agents."
+ },
+ {
+  "id": 299,
+  "en": "Other options:"
+ },
+ {
+  "id": 300,
+  "en": "Output ("
+ },
+ {
+  "id": 301,
+  "en": "Output (stdout):"
+ },
+ {
+  "id": 302,
+  "en": "Over SSH and availability"
+ },
+ {
+  "id": 303,
+  "en": "Override terminal rendering and macOS shortcut behavior for Antigravity CLI with these environment variables:"
+ },
+ {
+  "id": 304,
+  "en": "Package reusable SKILL.md instruction folders loaded on demand for specific tasks."
+ },
+ {
+  "id": 305,
+  "en": "Pair a computer with"
+ },
+ {
+  "id": 306,
+  "en": "Pair a planner model with a faster executor ("
+ },
+ {
+  "id": 307,
+  "en": "Pair workstations in seconds with the built-in QR scanner over encrypted WebRTC, gated by your device's biometric or screen lock by default."
+ },
+ {
+  "id": 308,
+  "en": "Parallel tool execution, multimodal file reading, non-interactive subagents, and session, permission, and authentication fixes."
+ },
+ {
+  "id": 309,
+  "en": "Pass startup flags to"
+ },
+ {
+  "id": 310,
+  "en": "Paste the code into"
+ },
+ {
+  "id": 311,
+  "en": "Pastes text, image files, or clipboard blocks into the prompt."
+ },
+ {
+  "id": 312,
+  "en": "Pause (Space)"
+ },
+ {
+  "id": 313,
+  "en": "Pause auto-advance"
+ },
+ {
+  "id": 314,
+  "en": "Per-file limit"
+ },
+ {
+  "id": 315,
+  "en": "Permanently terminated and can’t be woken. Temporary Git worktrees are cleaned up automatically while historical transcripts remain readable in JSONL logs."
+ },
+ {
+  "id": 316,
+  "en": "Personal (all projects)"
+ },
+ {
+  "id": 317,
+  "en": "Personal (all workspaces)"
+ },
+ {
+  "id": 318,
+  "en": "Personal (cross-tool)"
+ },
+ {
+  "id": 319,
+  "en": "Pick where your agents run"
+ },
+ {
+  "id": 320,
+  "en": "Place"
+ },
+ {
+  "id": 321,
+  "en": "Plug-ins"
+ },
+ {
+  "id": 322,
+  "en": "Plugins:"
+ },
+ {
+  "id": 323,
+  "en": "Positive integer:"
+ },
+ {
+  "id": 324,
+  "en": "Preview a running app or read documentation beside chat, and point the agent directly to page content."
+ },
+ {
+  "id": 325,
+  "en": "Primary"
+ },
+ {
+  "id": 326,
+  "en": "Private push notifications"
+ },
+ {
+  "id": 327,
+  "en": "Progress animation speed:"
+ },
+ {
+  "id": 328,
+  "en": "Project ID or project name for this CLI session."
+ },
+ {
+  "id": 329,
+  "en": "Projects, forking, permissions and sandbox, Orchestrator, subagents, Dynamic Workflows, browser use, voice transcription, Remote Control, Remote Agents, plugins, and app hosting."
+ },
+ {
+  "id": 330,
+  "en": "Prompt history entries kept on disk and trimmed on exit:"
+ },
+ {
+  "id": 331,
+  "en": "Protected local sessions"
+ },
+ {
+  "id": 332,
+  "en": "Put workspace skills in"
+ },
+ {
+  "id": 333,
+  "en": "Quick Settings tiles, Share sheet /"
+ },
+ {
+  "id": 334,
+  "en": "Read the announcement and docs"
+ },
+ {
+  "id": 335,
+  "en": "Read the docs"
+ },
+ {
+  "id": 336,
+  "en": "Receives the"
+ },
+ {
+  "id": 337,
+  "en": "Reconnect and reload the server, or enable and start a disabled server."
+ },
+ {
+  "id": 338,
+  "en": "Redoes the last undone edit."
+ },
+ {
+  "id": 339,
+  "en": "Register a local"
+ },
+ {
+  "id": 340,
+  "en": "Register the matching redirect URI on your OAuth client (register both if the server also runs with"
+ },
+ {
+  "id": 341,
+  "en": "Release checklists, audit rubrics, and on-demand review standards."
+ },
+ {
+  "id": 342,
+  "en": "Remote MCP servers authenticate with OAuth 2.0, Google Application Default Credentials, or custom HTTP headers."
+ },
+ {
+  "id": 343,
+  "en": "Remote MCP servers must use the Streamable HTTP transport. Set the endpoint in"
+ },
+ {
+  "id": 344,
+  "en": "Remote work and extensibility"
+ },
+ {
+  "id": 345,
+  "en": "Rename the active session thread."
+ },
+ {
+  "id": 346,
+  "en": "Render SEP-1865 interactive HTML views inline, in the side panel, full-page from the sidebar, or as custom file viewers inside a strict CSP iframe."
+ },
+ {
+  "id": 347,
+  "en": "Replaces both the connection and per-tool-call limits (for example,"
+ },
+ {
+  "id": 348,
+  "en": "Reports results directly to the parent agent with isolated context."
+ },
+ {
+  "id": 349,
+  "en": "Reserve eager loading for frequently used tools where skipping a schema read outweighs sending the full declaration on every turn."
+ }
+]
