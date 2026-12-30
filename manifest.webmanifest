@@ -1,0 +1,40 @@
+{
+  "name": "Google Antigravity",
+  "short_name": "Antigravity",
+  "description": "Build, verify, and run Gemini-powered AI agents with Google Antigravity.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/image/antigravity-logo.png",
+      "sizes": "276x276",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "prefer_related_applications": true,
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity",
+      "id": "com.google.android.apps.antigravity"
+    },
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/app/google-antigravity/id6825611661",
+      "id": "6825611661"
+    }
+  ]
+}
