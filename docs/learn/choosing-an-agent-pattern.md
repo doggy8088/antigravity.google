@@ -155,25 +155,25 @@ Antigravity SDK
 
 標題為“執行 Orchestrator”的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-427)[Antigravity CLICLI](#tab-panel-428)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)開啟訊息框下方的模型選單並挑選 **Orchestrator** (將預設值 儲存在 **設定** > **模型** > **Orchestrator 設定**).在 Antigravity App 中挑選 Orchestrator，並從模型選單選擇規劃模型。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在你的終端機（命令列視窗）中，執行 `/model` 並選擇 **Orchestrator**。請參閱 [選擇模型](/docs/models#orchestrator) 用於快速鍵 與選項。在 Antigravity CLI 中開啟 /model、選取 Orchestrator，並選擇規劃模型。
+[Antigravity 應用程式應用程式](#tab-panel-379)[Antigravity CLICLI](#tab-panel-380)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)開啟訊息框下方的模型選單並挑選 **Orchestrator** (將預設值 儲存在 **設定** > **模型** > **Orchestrator 設定**).在 Antigravity App 中挑選 Orchestrator，並從模型選單選擇規劃模型。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在你的終端機（命令列視窗）中，執行 `/model` 並選擇 **Orchestrator**。請參閱 [選擇模型](/docs/models#orchestrator) 用於快速鍵 與選項。在 Antigravity CLI 中開啟 /model、選取 Orchestrator，並選擇規劃模型。
 
 ### 執行 Boost（`/boost`)
 
 標題為“執行 Boost (/boost)”的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-429)[Antigravity CLICLI](#tab-panel-430)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-3)類型 `/boost <task>` 在訊息方塊中。用 /boost 將棘手的錯誤交給專家輔助程式，並在 Antigravity App 中重新檢查修正。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-4)類型 `/boost <task>` 在提示詞處。請參閱 [`/boost`](/docs/boost) 用於核准 快速鍵。背景專家輔助程式，透過 Antigravity CLI 中的 /boost 修復並驗證棘手的錯誤。
+[Antigravity 應用程式應用程式](#tab-panel-381)[Antigravity CLICLI](#tab-panel-382)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-3)類型 `/boost <task>` 在訊息方塊中。用 /boost 將棘手的錯誤交給專家輔助程式，並在 Antigravity App 中重新檢查修正。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-4)類型 `/boost <task>` 在提示詞處。請參閱 [`/boost`](/docs/boost) 用於核准 快速鍵。背景專家輔助程式，透過 Antigravity CLI 中的 /boost 修復並驗證棘手的錯誤。
 
 ### 執行 Swarm（`/swarm`)
 
 標題為“執行 Swarm (/swarm)”的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-431)[Antigravity CLICLI](#tab-panel-432)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-5)類型 `/swarm <task>` 並按一下 **開啟群體 UI** 以遵循 **看板**, **成員**，與 **圖表**.在 Antigravity App 中追蹤 Board 與 Graph 分頁的 /swarm 更新（加速播放）。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-6)類型 `/swarm <task>`，然後執行 `/swarm board` 以檢視即時看板。請參閱 [`/swarm`](/docs/swarm) 用於快速鍵。在 Antigravity CLI 中啟動 /swarm，並以 /swarm board 瀏覽即時看板（成員、貼文與所選訊息）。
+[Antigravity 應用程式應用程式](#tab-panel-383)[Antigravity CLICLI](#tab-panel-384)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-5)類型 `/swarm <task>` 並按一下 **開啟群體 UI** 以遵循 **看板**, **成員**，與 **圖表**.在 Antigravity App 中追蹤 Board 與 Graph 分頁的 /swarm 更新（加速播放）。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-6)類型 `/swarm <task>`，然後執行 `/swarm board` 以檢視即時看板。請參閱 [`/swarm`](/docs/swarm) 用於快速鍵。在 Antigravity CLI 中啟動 /swarm，並以 /swarm board 瀏覽即時看板（成員、貼文與所選訊息）。
 
 ### 執行動態工作流程（`/run-workflow`)
 
 標題為“執行動態工作流程 (/run-workflow)”的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-433)[Antigravity CLICLI](#tab-panel-434)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-7)類型 `/run-workflow <task>` 在訊息框中，若出現提示請核准產生的指令碼， 並展開工作流程步驟以追蹤每個階段與代理卡片。請參閱 [動態工作流程](/docs/dynamic-workflows) 用於模型選項與儲存 可重用指令碼。`/run-workflow Review every file in docs/ for broken links or missing summaries, and return a one-line pass/fail note per file.`在 Antigravity App 中啟動 /run-workflow、核准生成的指令碼，並追蹤 Discover 與 Review 階段（加速播放）。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-8)類型 `/run-workflow <task>` 在提示詞處，如有提示請核准產生的指令碼，並按下 Ctrl + O (或開啟 `/tasks`) 以檢視 階段與代理。請參閱 [動態工作流程](/docs/dynamic-workflows) 用於 快速鍵與儲存指令碼。`/run-workflow Review every file in docs/ for broken links or missing summaries, and return a one-line pass/fail note per file.`在 Antigravity CLI 中啟動 /run-workflow、核准指令碼，並按下 Ctrl+O 展開階段與代理（加速播放）。
+[Antigravity 應用程式應用程式](#tab-panel-385)[Antigravity CLICLI](#tab-panel-386)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-7)類型 `/run-workflow <task>` 在訊息框中，若出現提示請核准產生的指令碼， 並展開工作流程步驟以追蹤每個階段與代理卡片。請參閱 [動態工作流程](/docs/dynamic-workflows) 用於模型選項與儲存 可重用指令碼。`/run-workflow Review every file in docs/ for broken links or missing summaries, and return a one-line pass/fail note per file.`在 Antigravity App 中啟動 /run-workflow、核准生成的指令碼，並追蹤 Discover 與 Review 階段（加速播放）。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-8)類型 `/run-workflow <task>` 在提示詞處，如有提示請核准產生的指令碼，並按下 Ctrl + O (或開啟 `/tasks`) 以檢視 階段與代理。請參閱 [動態工作流程](/docs/dynamic-workflows) 用於 快速鍵與儲存指令碼。`/run-workflow Review every file in docs/ for broken links or missing summaries, and return a one-line pass/fail note per file.`在 Antigravity CLI 中啟動 /run-workflow、核准指令碼，並按下 Ctrl+O 展開階段與代理（加速播放）。
 
 ---
 

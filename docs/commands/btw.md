@@ -9,16 +9,17 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
-IDE 擴充功能
-Antigravity IDE
+CLI
+IDE
 # 旁問指令（/btw）
 
 「旁問指令（/btw）」章節
 
 使用 `/btw` 提出快速問題，同時讓代理繼續工作。側邊 問題可以讀取檔案並搜尋工作區以查核答案，且 其執行的任何操作都不會新增至您的主要對話。
 
-[Antigravity 應用程式應用程式](#tab-panel-317)[Antigravity CLICLI](#tab-panel-318)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在 Antigravity App 中，/btw 會開啟「旁問」分頁，搜尋程式碼、讀取兩個檔案，並在主要任務持續執行時回答。加速的部分會顯示速度徽章。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在 Antigravity CLI 中，/btw 卡片會在每個工具呼叫執行時顯示，隨後顯示「Called 4 tools」摘要與答案，同時主要任務持續執行。加速的部分會顯示速度徽章。
+[Antigravity 應用程式應用程式](#tab-panel-293)[Antigravity CLICLI](#tab-panel-294)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在 Antigravity App 中，/btw 會開啟「旁問」分頁，搜尋程式碼、讀取兩個檔案，並在主要任務持續執行時回答。加速的部分會顯示速度徽章。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在 Antigravity CLI 中，/btw 卡片會在每個工具呼叫執行時顯示，隨後顯示「Called 4 tools」摘要與答案，同時主要任務持續執行。加速的部分會顯示速度徽章。
 
 ## 總覽
 
@@ -56,7 +57,7 @@ Antigravity IDE
 
 「提出附帶問題」章節
 
-[Antigravity 應用程式應用程式](#tab-panel-313)[Antigravity CLICLI](#tab-panel-314)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-3)在 Antigravity App 中，每個側邊問題都會以 **旁問** 分頁中的 [側邊面板](/docs/side-panel).  在已傳送至少一則訊息的對話中，輸入 `/btw` 後面接著您的問題，然後按下 Enter: `/btw Where's the retry logic for API calls, and what's the max retry count?` A **旁問** 分頁會以根據您的問題產生的簡短標題開啟。其 第一則訊息會顯示 **開始自** 或 **開始於** 以及側邊問題分支來源的主要對話中的訊息。工具呼叫 （例如搜尋與檔案讀取）會顯示為步驟。側邊問題完成後， 這些步驟會收合為 **適用於** 您可以展開的摘要。   選用：如要提出後續問題，請在分頁底部的編輯器中輸入。 後續問題會繼續該旁問，而非主要對話。  您也可以透過下列方式開始側邊問題： **新分頁**：按一下 **新分頁** (**+**) 在側邊面板中，然後點選 **旁問**。主要對話已有訊息後，即可使用此選項。 **選取的文字**：在對話中選取文字，然後點選 **詢問 /btw** 將其引用至新的側邊問題。 若要停止執行中的側邊問題，請按一下 **停止側邊問題** 在分頁標頭中。 如果工具呼叫需要您的核准，要求會顯示在分頁中，與對話中相同。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-4)在 Antigravity CLI 中，輸入 `/btw` 後面接著您在提示詞方塊中的 問題。如果您尚未開始對話，CLI 會建立一個對話：`/btw Which port and timeouts does server.go configure? Read the file to check.`A `/btw` 卡片會在主要對話繼續進行時於提示詞方塊上方開啟。 卡片會顯示每個執行中的工具呼叫（`✓` 完成， `⋯` 執行中， `✗` 失敗）。 答案就緒後，工具呼叫會收合為摘要行，例如 `Called 4 tools (3 read_file, 1 run_command)`.請注意下列事項： **每張卡片一個問題**：每個 `/btw` 會開始主要對話的全新 分支，且看不到先前的側邊問題。 **一次一個**：如果你在第一個旁問完成前又提出另一個旁問，CLI 會請你稍候或按下 Esc 取消執行中的 項目。 **無核准提示**：需要你核准的工具呼叫，例如 尚未允許的 Shell 指令，會遭到拒絕。如果旁問仍在等待核准，它會停止並請你改在 主要對話中提問。 **僅限互動式工作階段**: `/btw` 於無頭模式不可用 (`-p` 或 `--print`）或在 [遠端代理](/docs/remote-agents) 工作階段。
+[Antigravity 應用程式應用程式](#tab-panel-289)[Antigravity CLICLI](#tab-panel-290)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-3)在 Antigravity App 中，每個側邊問題都會以 **旁問** 分頁中的 [側邊面板](/docs/side-panel).  在已傳送至少一則訊息的對話中，輸入 `/btw` 後面接著您的問題，然後按下 Enter: `/btw Where's the retry logic for API calls, and what's the max retry count?` A **旁問** 分頁會以根據您的問題產生的簡短標題開啟。其 第一則訊息會顯示 **開始自** 或 **開始於** 以及側邊問題分支來源的主要對話中的訊息。工具呼叫 （例如搜尋與檔案讀取）會顯示為步驟。側邊問題完成後， 這些步驟會收合為 **適用於** 您可以展開的摘要。   選用：如要提出後續問題，請在分頁底部的編輯器中輸入。 後續問題會繼續該旁問，而非主要對話。  您也可以透過下列方式開始側邊問題： **新分頁**：按一下 **新分頁** (**+**) 在側邊面板中，然後點選 **旁問**。主要對話已有訊息後，即可使用此選項。 **選取的文字**：在對話中選取文字，然後點選 **詢問 /btw** 將其引用至新的側邊問題。 若要停止執行中的側邊問題，請按一下 **停止側邊問題** 在分頁標頭中。 如果工具呼叫需要您的核准，要求會顯示在分頁中，與對話中相同。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-4)在 Antigravity CLI 中，輸入 `/btw` 後面接著您在提示詞方塊中的 問題。如果您尚未開始對話，CLI 會建立一個對話：`/btw Which port and timeouts does server.go configure? Read the file to check.`A `/btw` 卡片會在主要對話繼續進行時於提示詞方塊上方開啟。 卡片會顯示每個執行中的工具呼叫（`✓` 完成， `⋯` 執行中， `✗` 失敗）。 答案就緒後，工具呼叫會收合為摘要行，例如 `Called 4 tools (3 read_file, 1 run_command)`.請注意下列事項： **每張卡片一個問題**：每個 `/btw` 會開始主要對話的全新 分支，且看不到先前的側邊問題。 **一次一個**：如果你在第一個旁問完成前又提出另一個旁問，CLI 會請你稍候或按下 Esc 取消執行中的 項目。 **無核准提示**：需要你核准的工具呼叫，例如 尚未允許的 Shell 指令，會遭到拒絕。如果旁問仍在等待核准，它會停止並請你改在 主要對話中提問。 **僅限互動式工作階段**: `/btw` 於無頭模式不可用 (`-p` 或 `--print`）或在 [遠端代理](/docs/remote-agents) 工作階段。
 
 ## 管理旁問
 
@@ -64,7 +65,7 @@ Antigravity IDE
 
 在 Antigravity App 中，旁問會與對話一起儲存，直到你將其刪除為止。在 Antigravity CLI 中， `/btw` 答案會保留在目前的 工作階段中。
 
-[Antigravity 應用程式應用程式](#tab-panel-315)[Antigravity CLICLI](#tab-panel-316)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-5)重新開啟或重新命名旁問[標題為「重新開啟或重新命名旁問」的區段](#reopen-or-rename-a-side-question)關閉 **旁問** 分頁不會刪除側邊問題。若要重新開啟， 請執行下列任一操作： 在 [**總覽** 面板](/docs/side-panel#the-overview-panel)，點選 **側邊問題** 區段。 按一下 **新分頁** (**+**) 在側邊面板中搜尋該旁問。 符合的結果會顯示在 **側邊問題**. 若要重新命名側邊問題，請在分頁標頭中按兩下其名稱，輸入新名稱， 然後按下 Enter.提升或刪除旁問[標題為「提升或刪除旁問」的區段](#promote-or-delete-a-side-question)若要將側邊問題轉換為完整對話，請等待其完成， 然後按一下 **延續為新對話** 在分頁標題列中。若系統詢問你 要在哪裡建立對話，例如目前資料夾或新的 worktree， 請選擇其中一個。Antigravity 會開啟新對話並關閉側邊問題 分頁。你無法提升仍在執行中的側邊問題，也無法提升你在子代理對話中提出的側邊問題。若要永久刪除側邊問題，請按一下 **刪除旁問** 在分頁 標頭中，然後按一下 **刪除** 以確認。此操作無法復原。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-6)重新開啟先前的 `/btw` 答案[「重新開啟先前的 /btw 回應」章節](#reopen-previous-btw-answers)若要重新開啟最新的 `/btw` 在不提出新問題的情況下顯示卡片，執行 `/btw` 不帶引數：`/btw`卡片導覽控制項[「卡片導覽控制」章節](#card-navigation-controls)當 `/btw` 在 CLI 中可見卡片時，使用以下快速鍵： 金鑰動作Tab展開截斷的答案或收合展開的卡片。↑ / ↓當答案超過檢視區高度時，在展開的卡片內以一行向上或向下捲動。否則，這些按鍵保留其一般的提示詞記錄行為。PgUp / PgDn在展開的卡片內以一頁向上或向下捲動。← / →循環切換上一個與下一個 `/btw` 目前工作階段中的回應。Esc關閉 `/btw` 卡片，或取消仍在執行中的側邊問題。Enter關閉 `/btw` 卡片，或在提示詞方塊為空時取消執行中的側邊問題。如果您已輸入提示詞， Enter 照常提交。複製 `/btw` 回應複製到剪貼簿[「將 /btw 回應複製到剪貼簿」章節](#copy-a-btw-response-to-the-clipboard)若要複製最新 `/btw` 答案，而非主要代理的上一個回應， 請執行：`/copy btw`CLI 會複製畫面上答案的完整 Markdown，若您已關閉卡片，則複製最新 答案的完整 Markdown，即使卡片已收合或 捲動亦然。
+[Antigravity 應用程式應用程式](#tab-panel-291)[Antigravity CLICLI](#tab-panel-292)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-5)重新開啟或重新命名旁問[標題為「重新開啟或重新命名旁問」的區段](#reopen-or-rename-a-side-question)關閉 **旁問** 分頁不會刪除側邊問題。若要重新開啟， 請執行下列任一操作： 在 [**總覽** 面板](/docs/side-panel#the-overview-panel)，點選 **側邊問題** 區段。 按一下 **新分頁** (**+**) 在側邊面板中搜尋該旁問。 符合的結果會顯示在 **側邊問題**. 若要重新命名側邊問題，請在分頁標頭中按兩下其名稱，輸入新名稱， 然後按下 Enter.提升或刪除旁問[標題為「提升或刪除旁問」的區段](#promote-or-delete-a-side-question)若要將側邊問題轉換為完整對話，請等待其完成， 然後按一下 **延續為新對話** 在分頁標題列中。若系統詢問你 要在哪裡建立對話，例如目前資料夾或新的 worktree， 請選擇其中一個。Antigravity 會開啟新對話並關閉側邊問題 分頁。你無法提升仍在執行中的側邊問題，也無法提升你在子代理對話中提出的側邊問題。若要永久刪除側邊問題，請按一下 **刪除旁問** 在分頁 標頭中，然後按一下 **刪除** 以確認。此操作無法復原。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-6)重新開啟先前的 `/btw` 答案[「重新開啟先前的 /btw 回應」章節](#reopen-previous-btw-answers)若要重新開啟最新的 `/btw` 在不提出新問題的情況下顯示卡片，執行 `/btw` 不帶引數：`/btw`卡片導覽控制項[「卡片導覽控制」章節](#card-navigation-controls)當 `/btw` 在 CLI 中可見卡片時，使用以下快速鍵： 金鑰動作Tab展開截斷的答案或收合展開的卡片。↑ / ↓當答案超過檢視區高度時，在展開的卡片內以一行向上或向下捲動。否則，這些按鍵保留其一般的提示詞記錄行為。PgUp / PgDn在展開的卡片內以一頁向上或向下捲動。← / →循環切換上一個與下一個 `/btw` 目前工作階段中的回應。Esc關閉 `/btw` 卡片，或取消仍在執行中的側邊問題。Enter關閉 `/btw` 卡片，或在提示詞方塊為空時取消執行中的側邊問題。如果您已輸入提示詞， Enter 照常提交。複製 `/btw` 回應複製到剪貼簿[「將 /btw 回應複製到剪貼簿」章節](#copy-a-btw-response-to-the-clipboard)若要複製最新 `/btw` 答案，而非主要代理的上一個回應， 請執行：`/copy btw`CLI 會複製畫面上答案的完整 Markdown，若您已關閉卡片，則複製最新 答案的完整 Markdown，即使卡片已收合或 捲動亦然。
 
 ## 後續步驟
 

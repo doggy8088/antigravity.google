@@ -9,8 +9,11 @@ Antigravity CLI
 IDE 擴充功能
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity Mobile
+行動裝置
 Antigravity CLI
+CLI
 IDE 擴充功能
 # 驗證
 

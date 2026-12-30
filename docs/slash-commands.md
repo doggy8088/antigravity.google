@@ -11,11 +11,13 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity Mobile
+行動裝置
 Antigravity CLI
+CLI
 網頁
-IDE 擴充功能
-Antigravity IDE
+IDE
 # 斜線指令總覽
 
 「斜線指令總覽」章節

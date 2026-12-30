@@ -7,7 +7,9 @@ Antigravity 應用程式
 Antigravity CLI
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
+CLI
 # 從 Claude Code 遷移
 
 標題為「Migrate from Claude Code」的章節

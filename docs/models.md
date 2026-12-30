@@ -11,11 +11,13 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity Mobile
+行動裝置
 Antigravity CLI
+CLI
 網頁
-IDE 擴充功能
-Antigravity IDE
+IDE
 # 選擇模型
 
 「選擇模型」章節
@@ -73,7 +75,7 @@ Claude 模型
 | ![](/assets/image/icons/models/gemini.png)[Gemini Carbon](/blog/gemini-4-carbon-in-google-antigravity) | ❌ | ✅† | ✅ | ✅ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini Helium](/blog/gemini-helium-in-google-antigravity) | ✅ | ✅ | ✅ | ✅ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini Hydrogen](/blog/gemini-4-hydrogen-in-google-antigravity) | ✅ | ✅ | ✅ | ✅ |
-| ![](/assets/image/icons/models/orchestrator.svg)[Orchestrator](/docs/models#orchestrator) | ❌ | ✅† | ✅ | ✅‡ |
+| [Orchestrator](/docs/models#orchestrator) | ❌ | ✅† | ✅ | ✅‡ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini Argon](/blog/gemini-4-argon-in-google-antigravity) | ❌ | ❌ | ❌ | ✅ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini 3.8 Flash](/blog/gemini-3-8-flash-in-google-antigravity) | ❌ | ❌ | ❌ | ✅ |
 | ![](/assets/image/icons/models/gemini.png)[Gemini 3.7 Flash](/blog/gemini-3-7-flash-in-google-antigravity) | ❌ | ❌ | ❌ | ✅ |
@@ -149,7 +151,7 @@ Claude 模型
 
 標題為「選取 Orchestrator」的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-482)[Antigravity Mobile行動裝置](#tab-panel-483)[Antigravity CLICLI](#tab-panel-484)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)  點按對話提示詞方塊下方的模型選取器。   按一下 **Orchestrator** 使用您進行中的 **協調器模型** 來自 **設定** > **模型** > **Orchestrator 設定** （顯示在…旁邊 **Orchestrator**), 或將滑鼠停留在 **Orchestrator** 僅為目前對話挑選規劃者模型與 思考層級。  在 Antigravity App 中選取 Orchestrator：開啟提示詞方塊下方的模型選擇器，將游標停留在 Orchestrator 上的 New 徽章以檢視其摘要，開啟 Orchestrator 子選單以選擇 Gemini Carbon High 作為對話的規劃器，然後輸入任務。如要變更預設 **協調器模型** 和 **執行器模型** 套用於所有 新的 Orchestrator 對話，請開啟 **設定** > **模型** *(標示為 **模型 & 用量** 於 `v2.42`)* 並更新 **Orchestrator 設定**:![Antigravity App 中 Settings > Models 下方的 Orchestrator Settings，顯示 Orchestrator Model 與 Executor Model 選取器。](/assets/image/docs/models/orchestrator-settings-v3.png)與其他模型一樣，Orchestrator 會在對話其餘期間 保持選取，直到你選擇其他模型為止。自訂 orchestrator 與 執行器模型選擇適用於本機對話，以及託管服務上的個人 Google 帳戶 [遠端代理](/docs/remote-agents); 商業與企業 託管的遠端工作階段不支援自訂選取。Antigravity Mobile[標題為「Antigravity Mobile」的章節](#sr-tab-2)開啟 **Android**, **iOS**，與 **iPadOS**，你可以直接從撰寫器模型工作表切換模型與思考等級 (在支援時為 Low、Medium、High、Extra 或 Max)，適用於兩者 **遠端** 和 **遠端控制** 執行： **遠端執行**：點選行動撰寫器中的模型選取器，並挑選任何方案符合資格的預設 **Orchestrator** 選項（例如 **Orchestrator（Neon）** 或 **Orchestrator (Carbon)**) 與獨立的前沿模型並列。 **已配對的 Remote Control 執行**：透過下列方式連線至已配對的桌面、Googlebook 或 CLI 電腦 [遠端控制](/docs/remote-control/?tab=mobile)，點選模型選取器，選擇 **Orchestrator**, 並 (在符合資格的方案上) 自訂該對話的規劃器模型和思考程度. Antigravity CLI[「Antigravity CLI」章節](#sr-tab-3)在 Antigravity CLI 中選取 Orchestrator：以 Tab 完成 /model、反白 Orchestrator、以左右方向鍵選擇 Gemini Carbon 作為 Planner、按 Tab 檢閱 Executor 列上的 Gemini Helium 與 Gemini Hydrogen、以 Enter 確認，並檢查 /effort 不適用於它。你可以透過下列任一方式選取 Orchestrator：  **互動式選取器**：執行 `/model`，醒目顯示 **Orchestrator**，使用 ← / → 變更角色或投入程度，請按下 Tab 在兩者之間移動 **規劃工具**, **執行器**, 以及其程度 控制項, 並按下 Enter. 您的選擇會跨工作階段保留 （需要 `v1.5.28+` 在企業與公司方案上）。   **啟動時**：傳入 `gemini-pro-orchestrator` (或另一個 Orchestrator 識別碼, 來自 `agy models`) 當你啟動 CLI 或執行它於 [無頭模式](/docs/cli/headless). 在支援版本的本機工作階段中， Orchestrator 會使用您已儲存的 `/model` 規劃者與執行者角色（或您的 方案預設值）： `agy --model gemini-pro-orchestrator
+[Antigravity 應用程式應用程式](#tab-panel-434)[Antigravity Mobile行動裝置](#tab-panel-435)[Antigravity CLICLI](#tab-panel-436)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)  點按對話提示詞方塊下方的模型選取器。   按一下 **Orchestrator** 使用您進行中的 **協調器模型** 來自 **設定** > **模型** > **Orchestrator 設定** （顯示在…旁邊 **Orchestrator**), 或將滑鼠停留在 **Orchestrator** 僅為目前對話挑選規劃者模型與 思考層級。  在 Antigravity App 中選取 Orchestrator：開啟提示詞方塊下方的模型選擇器，將游標停留在 Orchestrator 上的 New 徽章以檢視其摘要，開啟 Orchestrator 子選單以選擇 Gemini Carbon High 作為對話的規劃器，然後輸入任務。如要變更預設 **協調器模型** 和 **執行器模型** 套用於所有 新的 Orchestrator 對話，請開啟 **設定** > **模型** *(標示為 **模型 & 用量** 於 `v2.42`)* 並更新 **Orchestrator 設定**:![Antigravity App 中 Settings > Models 下方的 Orchestrator Settings，顯示 Orchestrator Model 與 Executor Model 選取器。](/assets/image/docs/models/orchestrator-settings-v3.png)與其他模型一樣，Orchestrator 會在對話其餘期間 保持選取，直到你選擇其他模型為止。自訂 orchestrator 與 執行器模型選擇適用於本機對話，以及託管服務上的個人 Google 帳戶 [遠端代理](/docs/remote-agents); 商業與企業 託管的遠端工作階段不支援自訂選取。Antigravity Mobile[標題為「Antigravity Mobile」的章節](#sr-tab-2)開啟 **Android**, **iOS**，與 **iPadOS**，你可以直接從撰寫器模型工作表切換模型與思考等級 (在支援時為 Low、Medium、High、Extra 或 Max)，適用於兩者 **遠端** 和 **遠端控制** 執行： **遠端執行**：點選行動撰寫器中的模型選取器，並挑選任何方案符合資格的預設 **Orchestrator** 選項（例如 **Orchestrator（Neon）** 或 **Orchestrator (Carbon)**) 與獨立的前沿模型並列。 **已配對的 Remote Control 執行**：透過下列方式連線至已配對的桌面、Googlebook 或 CLI 電腦 [遠端控制](/docs/remote-control/?tab=mobile)，點選模型選取器，選擇 **Orchestrator**, 並 (在符合資格的方案上) 自訂該對話的規劃器模型和思考程度. Antigravity CLI[「Antigravity CLI」章節](#sr-tab-3)在 Antigravity CLI 中選取 Orchestrator：以 Tab 完成 /model、反白 Orchestrator、以左右方向鍵選擇 Gemini Carbon 作為 Planner、按 Tab 檢閱 Executor 列上的 Gemini Helium 與 Gemini Hydrogen、以 Enter 確認，並檢查 /effort 不適用於它。你可以透過下列任一方式選取 Orchestrator：  **互動式選取器**：執行 `/model`，醒目顯示 **Orchestrator**，使用 ← / → 變更角色或投入程度，請按下 Tab 在兩者之間移動 **規劃工具**, **執行器**, 以及其程度 控制項, 並按下 Enter. 您的選擇會跨工作階段保留 （需要 `v1.5.28+` 在企業與公司方案上）。   **啟動時**：傳入 `gemini-pro-orchestrator` (或另一個 Orchestrator 識別碼, 來自 `agy models`) 當你啟動 CLI 或執行它於 [無頭模式](/docs/cli/headless). 在支援版本的本機工作階段中， Orchestrator 會使用您已儲存的 `/model` 規劃者與執行者角色（或您的 方案預設值）： `agy --model gemini-pro-orchestrator
 agy -p "Add input validation to the signup form and run the tests." --model gemini-pro-orchestrator`  執行 `agy models` 以列出您帳戶可用的每個模型識別碼。 由於 Orchestrator 規劃器與執行器的 effort 等級是在內部設定 `/model`，獨立 `--effort` 和 `/effort` 不適用於它；執行 `/effort` 在選取 Orchestrator 時，會回報 effort 無法 針對其調整，例如 `Effort isn't adjustable for Orchestrator (Neon).`
 
 ### 何時使用 Orchestrator
@@ -232,7 +234,7 @@ Orchestrator 在對話中維持單一代理，並在每個回合內於規劃與�
 
 Antigravity 在技術堆疊的各部分使用不可自訂的其他模型：
 
-- **[Nano Banana 2](/blog/nano-banana-pro)**：當代理產生 UI 模型、產生圖片以填充網頁或應用程式、建立系統或架構圖，或執行其他生成式圖片任務時，由生成式圖片工具使用。
+- **[Nano Banana Pro](/blog/nano-banana-pro)**：當代理產生 UI 模型、產生圖片以填充網頁或應用程式、建立系統或架構圖，或執行其他生成式圖片任務時，由生成式圖片工具使用。
 
 上一個
 驗證

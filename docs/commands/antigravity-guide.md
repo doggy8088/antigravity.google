@@ -7,7 +7,9 @@ Antigravity 應用程式
 Antigravity CLI
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
+CLI
 # Antigravity 指南指令（/antigravity-guide）
 
 標題為「Antigravity 指南指令（/antigravity-guide）」的章節

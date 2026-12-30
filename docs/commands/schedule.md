@@ -9,9 +9,10 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
-IDE 擴充功能
-Antigravity IDE
+CLI
+IDE
 # 排程指令（/schedule）
 
 「排程指令（/schedule）」章節
@@ -36,7 +37,7 @@ Antigravity IDE
 
 類型 `/schedule` 後接代理應喚醒的時間與應執行的 事項。代理會解讀自然語言、持續時間或五欄位 cron 運算式，並為您填入工具參數。
 
-[Antigravity 應用程式應用程式](#tab-panel-325)[Antigravity CLICLI](#tab-panel-326)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在撰寫器中輸入指令：`/schedule in 10 minutes, check whether the deploy to staging finished and summarize any errors`排程會在對話中以…的形式顯示 **計時** 或 **已排程** 其狀態從…更新的步驟 **待處理** 至 **已觸發**，或來自 **使用中** 至 **已完成**，在其執行時。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在互動式提示中輸入指令：`/schedule every weekday at 9am, run git fetch, list stale local branches, and summarize open PR reviews`排程計時器與定期工作會與背景殼層指令並列顯示 在 `/tasks` 面板與狀態列的任務計數。
+[Antigravity 應用程式應用程式](#tab-panel-301)[Antigravity CLICLI](#tab-panel-302)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在撰寫器中輸入指令：`/schedule in 10 minutes, check whether the deploy to staging finished and summarize any errors`排程會在對話中以…的形式顯示 **計時** 或 **已排程** 其狀態從…更新的步驟 **待處理** 至 **已觸發**，或來自 **使用中** 至 **已完成**，在其執行時。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在互動式提示中輸入指令：`/schedule every weekday at 9am, run git fetch, list stale local branches, and summarize open PR reviews`排程計時器與定期工作會與背景殼層指令並列顯示 在 `/tasks` 面板與狀態列的任務計數。
 
 ## 排程類型
 

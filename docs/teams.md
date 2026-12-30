@@ -20,17 +20,17 @@ Team Standard
 
 每席位訂閱，附每位使用者配額（與 Gemini 代理共用），適合剛起步的團隊。
 
-[購買 Team Standard →](https://workspace.google.com/solutions/routing?uj=agy&uj=entrypoint-xpaxs-agymarketinggtstandard)
+[取得 Team Standard →](https://workspace.google.com/solutions/routing?uj=agy&uj=entrypoint-xpaxs-agymarketinggtstandard)
 
 Team Premium
 
 每席位訂閱，附 **5 倍用量** 每位使用者，適用於高流量工程團隊。
 
-[購買 Team Premium →](https://workspace.google.com/solutions/routing?uj=agy&uj=entrypoint-xpaxs-agymarketinggtpremium)
+[取得 Team Premium →](https://workspace.google.com/solutions/routing?uj=agy&uj=entrypoint-xpaxs-agymarketinggtpremium)
 
 | 功能 | 運作方式 |
 | --- | --- |
-| **5 小時與每週配額** | 每個授權席位均包含獨立的 **5-hour** 和 **每週** Gemini 配額由 Antigravity 與 Gemini 代理共用。兩個視窗都會在你送出第一個提示詞時開始，並在到期時重設為已使用 0%（在 Antigravity 中剩餘 100%）。 |
+| **5 小時與每週配額** | 每個授權席位均包含獨立的 **5 小時** 和 **每週** Gemini 配額由 Antigravity 與 Gemini 代理共用。兩個視窗都會在你送出第一個提示詞時開始，並在到期時重設為已使用 0%（在 Antigravity 中剩餘 100%）。 |
 | **查看即時用量** | 開啟 **設定** > **模型** （或 **檢視用量** 在模型選取器中）於 Antigravity App 中，或執行 [`/usage`](/docs/cli/commands/usage) 在 Antigravity CLI 中。請參閱 [模型可用性](/docs/faq#how-do-i-access-third-party-models-with-a-work-account). |
 | **隨用隨付超額用量** | 在 Gemini Admin Console 中新增共用預付點數——或使用以下方式疊加 Gemini Team 方案 [Workspace 隨用隨付](/docs/workspace#set-up-pay-as-you-go). 開啟時，達到限制會自動溢出至預付點數；關閉時，請求會暫停，直到顯示的重設時間。 |
 
@@ -38,7 +38,7 @@ Team Premium
 
 標題為「設定 Gemini Team 方案」的區段
 
-1. **訂閱 Team Standard 或 Team Premium** 選擇 **[購買 Team Standard](https://workspace.google.com/solutions/routing?uj=agy&uj=entrypoint-xpaxs-agymarketinggtstandard)** 或 **[購買 Team Premium](https://workspace.google.com/solutions/routing?uj=agy&uj=entrypoint-xpaxs-agymarketinggtpremium)** 並使用您的以下登入 `@yourcompany.com` 工作電子郵件。不需要現有的 Google Workspace 訂閱或 Google Cloud 專案。
+1. **訂閱 Team Standard 或 Team Premium** 選擇 **[取得 Team Standard](https://workspace.google.com/solutions/routing?uj=agy&uj=entrypoint-xpaxs-agymarketinggtstandard)** 或 **[取得 Team Premium](https://workspace.google.com/solutions/routing?uj=agy&uj=entrypoint-xpaxs-agymarketinggtpremium)** 並使用您的以下登入 `@yourcompany.com` 工作電子郵件。不需要現有的 Google Workspace 訂閱或 Google Cloud 專案。
 2. **確認 Antigravity 存取已開啟** 開啟或關閉 Antigravity 由以下位置管理 [Google Admin 主控台](https://admin.google.com) 下方 **應用程式 > 其他 Google 服務 > Google Cloud Platform > AI 開發者工具設定**。確認允許存取 **AI 開發人員工具** (預設啟用，除非管理員已將其關閉）。
 3. **指派席位並設定政策** 開啟 **[Gemini Admin Console](https://gemini.admin.google.com)** 指派席位（合計最多 200 個）並管理 [Antigravity 安全性、功能與模型政策](/docs/business/gemini-admin-console)—包括允許的模型、權限預設（**要求審查**, **自動**，或 **Turbo**), Remote Control、Hosted remote agents、瀏覽器存取與 MCP 伺服器。
 4. **登入 Antigravity** 團隊成員安裝支援的用戶端，並使用以下方式登入 **使用 Google 繼續** 使用其 `@yourcompany.com` 帳戶（見 [登入步驟](/docs/workspace#sign-in-with-a-workspace-account)).

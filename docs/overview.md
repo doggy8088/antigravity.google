@@ -10,6 +10,7 @@ Antigravity 應用程式
 
 在以下範圍執行 Gemini 驅動的程式設計代理 **Antigravity 應用程式** （桌面版）， [Antigravity Mobile](/docs/mobile/overview/), [Antigravity Web](https://antigravity.google.com)、Antigravity CLI、IDE 擴充功能與 Python SDK。準備好開始建置了嗎？直接前往 [開始使用](/docs/getting-started/) 或 [驗證](/docs/install/)，或在下方預覽每個介面。
 
+介面
 ![Antigravity App 工作區，顯示左側專案側邊欄、附瀏覽器驗證的代理對話、含 Gemini 4 Neon Medium 的訊息框，以及右側顯示 antigravity.google 的內建瀏覽器](/assets/image/docs/getting-started-redesign/app-hero-browser-dark.png?v=41ffc0be)
 
 主要工作區：左側可收合的專案欄、中央依時間排序的代理驗證串流，以及右側即時的內建瀏覽器側邊面板。

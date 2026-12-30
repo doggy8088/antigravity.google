@@ -9,9 +9,10 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
-IDE 擴充功能
-Antigravity IDE
+CLI
+IDE
 # 目標指令（/goal）
 
 「目標指令（/goal）」章節
@@ -39,7 +40,7 @@ The `/goal` 指令將代理置於 **目標模式** 適用於目前的請求：
 
 類型 `/goal` 後接您希望代理追求的目標。撰寫 目標時請使用明確、可驗證的完成條件，讓代理在 結束前知道應檢查哪些證據。
 
-[Antigravity 應用程式應用程式](#tab-panel-321)[Antigravity CLICLI](#tab-panel-322)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在撰寫器中輸入指令：`/goal Migrate the auth package from session cookies to OAuth2 and make sure all unit and integration tests pass`An **進行中目標** 指示器顯示於撰寫器上方，目標執行 時。對話中較早的目標列於側邊面板 並附其 **使用中**, **已完成**，或 **已取消** 狀態。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在互動式提示中輸入指令：`/goal Migrate the auth package from session cookies to OAuth2 and make sure all unit and integration tests pass`代理會在終端機中跨回合持續工作。使用 `/tasks` 監控它沿途啟動的任何背景殼層命令、計時器或子代理。
+[Antigravity 應用程式應用程式](#tab-panel-297)[Antigravity CLICLI](#tab-panel-298)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在撰寫器中輸入指令：`/goal Migrate the auth package from session cookies to OAuth2 and make sure all unit and integration tests pass`An **進行中目標** 指示器顯示於撰寫器上方，目標執行 時。對話中較早的目標列於側邊面板 並附其 **使用中**, **已完成**，或 **已取消** 狀態。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在互動式提示中輸入指令：`/goal Migrate the auth package from session cookies to OAuth2 and make sure all unit and integration tests pass`代理會在終端機中跨回合持續工作。使用 `/tasks` 監控它沿途啟動的任何背景殼層命令、計時器或子代理。
 
 ## 目標模式的運作方式
 

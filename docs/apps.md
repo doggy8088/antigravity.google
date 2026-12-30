@@ -9,27 +9,28 @@ Antigravity CLI
 網頁
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity Mobile
+行動裝置
 Antigravity CLI
+CLI
 網頁
 # 部署並託管 App
 
 標題為「部署與代管應用程式」的章節
 
-將提示詞轉換成即時、可分享的 Web 應用程式——具備專屬 HTTPS 連結、已儲存 資料與 Google 登入——無需設定伺服器或開啟 Google Cloud 主控台。 **Antigravity Apps** 可直接從下列項目發佈網頁應用程式、網站與 API [遠端代理](/docs/remote-agents)，最多可達 **10 個免費即時應用程式** 且符合資格的個人帳戶在 Google AI Pro 或 Google AI Ultra 上無需信用卡。
+將提示詞變成具有 HTTPS、已儲存資料與 Google Sign-In 的即時 Web 應用程式——無需設定伺服器。 **Antigravity Apps** 從以下位置部署 Web 應用程式、網站 與 API [遠端代理](/docs/remote-agents) 最多包含 **10 個免費用即時 應用程式** （免信用卡），適用於符合資格的 Google AI Pro 與 Ultra 帳號。
 
-[預約入口網站](#tab-panel-289)[瀏覽器遊戲](#tab-panel-290)預約入口網站[標題為「預約入口網站」的章節](#sr-tab-1)![Kiln and Clay 陶藝工作室預約 App，顯示工作室主視覺照片、類別與日期篩選、兩張週二課程卡片（含即時剩餘名額），以及「使用 Google 登入」按鈕](/assets/image/docs/apps/apps-example-booking.jpg)*在 Remote Agents 中根據預約入口網站提示詞建置的範例 App，位於 [範例提示詞](#example-prompts).*瀏覽器遊戲[標題為「瀏覽器遊戲」的章節](#sr-tab-2)*在 Remote Agents 中根據軌道彈弓提示詞建置的範例遊戲，位於 [範例提示詞](#example-prompts).*
+[預約入口網站](#tab-panel-265)[瀏覽器遊戲](#tab-panel-266)預約入口網站[標題為「預約入口網站」的章節](#sr-tab-1)![Linden Rehearsal 音樂工作室房間預訂 App，顯示每日四間房的每小時時程格線，以雲杉綠、鈷藍、赭石與朱紅區分顏色，並具備隱私安全的已預訂時段（登出時不顯示客戶姓名）、內嵌日期、大小與器材篩選、斜線標示的維護時段、選取的兩小時 Room B 時段、預訂面板（含編輯風格的 Room B 工作室照片）、已勾選的 Zildjian 銅鈸加購項目（總計 $96）、Reserve Room B 按鈕，以及標頭中的 Sign in with Google 按鈕](/assets/image/docs/apps/apps-example-booking.webp)*在 Remote Agents 中，依下列預訂提示詞打造並精修 [範例提示詞](#example-prompts).*瀏覽器遊戲[標題為「瀏覽器遊戲」的章節](#sr-tab-2)*在 Remote Agents 中，依下列軌道彈弓提示詞打造 [範例提示詞](#example-prompts).*
 
 不要只停留在靜態預覽，你可以發佈多使用者 App，讓它 持續上線並在多次造訪間儲存變更：
 
-- **小型企業工具**: 具有擁有者 排程檢視的課程或預約入口網站、報價與發票建立工具，或訂單與庫存追蹤工具。
+- **小型企業工具**：具備 擁有者行程檢視、報價與發票建立工具，或訂單與庫存 追蹤工具的房間、課程或預約入口網站。
 - **團隊與社群中心**: 具有 投票功能的客戶意見回饋與產品藍圖看板、志工班次報名表，或具有 互動式地圖的社區指南。
 - **與親友共用的應用程式**: 具有共用 行程與分攤費用的團體旅遊規劃工具、活動 RSVP 網站，或家庭食譜盒。
 - **網站、API 與互動趣味內容**: 個人作品集、以 Node.js、Python 或 Go 撰寫的 REST API，或具有共用 排行榜的動畫瀏覽器遊戲。
 
 描述您想建置的內容，Antigravity 會在聊天中處理 Google Cloud 設定\n：託管（Google Cloud Run）、自訂 `.cloud.run` 位址、具有範圍存取規則的常駐 資料庫（Cloud Firestore），以及 Google 登入 （Firebase Authentication）。如果應用程式超出 **Google Cloud Starter Tier**、您可以 就地升級，無須重新部署。
-
----
 
 ## 開始使用
 
@@ -50,17 +51,40 @@ Antigravity CLI
 
 ![Apps sidecar 新手引導卡片，提示您連接 Google Cloud，以取得即時 HTTPS URL、Cloud Run 代管、資料庫、登入，以及最多 10 個無須信用卡的免費應用程式](/assets/image/docs/apps/apps-connect-google-cloud.png)
 
----
-
 ## 範例提示詞
 
 標題為「提示詞範例」的章節
 
 選擇一個類別，並在新對話中從獨立提示詞開始。按一下 **在應用程式中開啟** (然後切換 **這部電腦** 至 **遠端** 傳送前），或 開啟下拉箭頭並選擇 **網頁應用程式** (在行動裝置上, 點按 **在網頁中開啟** 直接）以直接啟動 [遠端代理](/docs/remote-agents) 工作階段 在您的瀏覽器中。因為 `.cloud.run` 子網域在全域範圍內必須唯一， Antigravity 會要求您在對應前先選擇可用的名稱。
 
-[業務](#tab-panel-286)[團隊與群組](#tab-panel-287)[純屬娛樂](#tab-panel-288)業務[標題為「商務」的章節](#sr-tab-3)**小型企業預約入口網站**: 公開排程、Google Sign-In、已儲存的 預約，以及擁有者檢視（在以下位置預覽 **預約入口網站** 分頁）。`Build a class booking web app for a neighborhood ceramics studio with a weekly schedule, category filters, and live open-spot counts, and seed sample classes. Let visitors browse without signing in, sign in with Google to reserve or cancel spots, and give my Google Account as the studio owner a schedule view to manage bookings and class capacity, saving data in Cloud Firestore. Deploy it live to Google Cloud Run and suggest a custom .cloud.run domain to map.`**報價與發票產生器**: 無需登入或資料庫——發布第一個應用程式的最快方式。`Build an interactive quote and invoice builder for freelancers with editable line items, quantities, tax and discount controls, a live formatted preview, and a print-ready layout, with no sign-in or database required. Deploy it live to Google Cloud Run and share the HTTPS URL.`團隊與群組[標題為「團隊與群組」的章節](#sr-tab-4)**客戶意見回饋與產品藍圖看板**: 公開瀏覽、每位使用者一次投票， 以及擁有者管理的狀態欄。`Build a public customer feedback and roadmap board where visitors can browse and filter feature requests, sign in with Google to submit ideas and upvote items once per user, and let the board owner (my Google Account) move requests across Planned, In progress, and Shipped. Store data in Cloud Firestore, deploy it live to Google Cloud Run, and suggest a custom .cloud.run domain to map.`**共用群組旅行規劃器**: 以電子郵件邀請的成員、共用行程、 打包清單與分攤費用。`Build a collaborative group trip planner where I can create a trip and invite friends by Google Account email. After signing in with Google, invited trip members can join, add stops to a day-by-day itinerary, check off a shared packing list, and log and split expenses with calculated running balances. Save data in Cloud Firestore scoped to signed-in trip members, deploy it live to Google Cloud Run, and suggest a custom .cloud.run domain to map.`純屬娛樂[標題為「純屬好玩」的章節](#sr-tab-5)**動畫軌道彈弓遊戲**: 立即遊玩公開排行榜， 或使用 Google 登入以儲存您每關的最佳成績（在以下位置預覽 **瀏覽器遊戲** 分頁）。`Build an animated orbital slingshot puzzle game on HTML5 Canvas where players drag to aim and launch a probe around glowing planets, gravity wells, and drifting asteroids into a target beacon across six handcrafted levels, with a curved trajectory preview, particle trails, and star ratings. Let visitors play right away and view the public leaderboard without signing in, and sign in with Google to save their own best score per level (display name and score only, no email addresses) in Cloud Firestore. Deploy it live to Google Cloud Run and suggest a custom .cloud.run domain to map.`
+[業務](#tab-panel-262)[團隊與群組](#tab-panel-263)[純屬娛樂](#tab-panel-264)業務[標題為「商務」的章節](#sr-tab-3)**小型企業預約入口網站**: 公開排程、Google Sign-In、已儲存的 預約，以及擁有者檢視（在以下位置預覽 **預約入口網站** 分頁）。`Build a room booking web app for an independent music rehearsal studio with a daily room-and-hour schedule grid, size and gear filters, and live slot availability, seeded with four realistic rooms and sample bookings.
 
----
+Visual style:
+- Crisp editorial studio app on a warm alabaster canvas (#F7F6F2) with elevated white hairline-bordered panels, a clean sans-serif font, tabular numerals, and tight 4-6px corners.
+- Color-code each room column with a distinct mixing-console accent stripe and softly tinted booked blocks (deep spruce, signal cobalt, warm ochre, and studio vermilion), alongside warm-stone hatched maintenance blocks.
+- Generate cohesive natural-light editorial photography for each room to display at the top of the reservation panel.
+- Keep the layout compact and flat—no hero banner, summary stat cards, or gradients.
+
+Layout:
+- Open straight into a single-row navigation bar (four-bar geometric logo mark, plain text links, and a single Sign in with Google button) and a compact date stepper with inline filters.
+- Use a two-column split with the room timetable on the left and a selected-slot reservation panel on the right showing the room photo, duration, optional backline add-ons, itemized total, and a primary Reserve button—all visible above the fold.
+
+Auth, data, and deployment:
+- Let visitors browse availability without signing in, showing only "Booked" and the time range for other customers' slots (no names, emails, or add-ons), and prompt them to sign in with Google when reserving or canceling their own slots.
+- Give my Google Account as the studio owner a schedule view with full customer names (seeded with ordinary names) and booking details to manage reservations and block out maintenance hours, backed by Cloud Firestore with scoped security rules.
+- Deploy it live to Google Cloud Run and suggest a custom .cloud.run domain to map.`**報價與發票產生器**: 無需登入或資料庫——發布第一個應用程式的最快方式。`Build an interactive quote and invoice builder for freelancers with editable line items, quantities, tax and discount controls, a live formatted preview, and a print-ready layout, with no sign-in or database required. Deploy it live to Google Cloud Run and share the HTTPS URL.`團隊與群組[標題為「團隊與群組」的章節](#sr-tab-4)**客戶意見回饋與產品藍圖看板**: 公開瀏覽、每位使用者一次投票， 以及擁有者管理的狀態欄。`Build a public customer feedback and roadmap board where visitors can browse and filter feature requests, sign in with Google to submit ideas and upvote items once per user, and let the board owner (my Google Account) move requests across Planned, In progress, and Shipped. Store data in Cloud Firestore, deploy it live to Google Cloud Run, and suggest a custom .cloud.run domain to map.`**共用群組旅行規劃器**: 以電子郵件邀請的成員、共用行程、 打包清單與分攤費用。`Build a collaborative group trip planner where I can create a trip and invite friends by Google Account email. After signing in with Google, invited trip members can join, add stops to a day-by-day itinerary, check off a shared packing list, and log and split expenses with calculated running balances. Save data in Cloud Firestore scoped to signed-in trip members, deploy it live to Google Cloud Run, and suggest a custom .cloud.run domain to map.`純屬娛樂[標題為「純屬好玩」的章節](#sr-tab-5)**軌道彈弓遊戲**：立即遊玩並登上公開排行榜，或以 Google 登入， 以儲存你每張圖表的最佳分數（於 **瀏覽器 遊戲** 分頁）。`Build a 3D-shaded orbital slingshot puzzle game on HTML5 WebGL2 (with a Canvas 2D overlay and fallback) called Driftline across six handcrafted, verified-solvable charts.
+
+Visual style:
+- Painterly aerospace illustration: a deep Prussian-indigo nebula with warm amber and dusty-rose dust lanes, subtle film grain, and spectral stars instead of a flat dark-slate neon look.
+- Continuously spinning, procedurally textured 3D planets with directional sunlight, crescent terminators, and soft atmospheric rim scattering: an ocean-and-cloud world with scrolling clouds, a banded amber gas giant with tilted translucent multi-band rings and the planet's curved shadow sliced across them, a cratered moon, and a golden-ivory relativistic gravity well with a dark photon shadow, plus tumbling faceted 3D asteroids.
+
+Gameplay and HUD:
+- Drag back from a sunlit brass-and-ivory spacecraft probe to aim with a marching dotted trajectory preview curve, radial delta-v tension arc, and capture-lock reticle, leaving a tapered luminous golden flight ribbon with fading ion motes and a crisp golden ring burst on capture.
+- Use an understated editorial HUD fitting 1440x900 with a single-row header (plain 01–06 chart tabs, mute and reset buttons, and Sign in with Google) and a narrow right-hand telemetry and public leaderboard rail seeded with ordinary display names (no email addresses).
+
+Auth, data, and deployment:
+- Let visitors play right away and view the public leaderboard without signing in, and sign in with Google to save their best score per chart in Cloud Firestore.
+- Deploy it live to Google Cloud Run and suggest a custom .cloud.run domain to map.`
 
 ## 包含什麼
 
@@ -127,8 +151,6 @@ The **應用程式** sidecar 包含下列控制項：
 
 **要帶入您自己的程式碼嗎？** App 必須監聽 `0.0.0.0:${PORT:-8080}` 在 Cloud Run 中（Antigravity 會自動為它建置的應用程式設定此項）。Starter Tier 直接上傳支援 Node.js（`nodejs24` / `nodejs22`), Python (`python314` / `python313`), 和 Go (`go126`，或 `osonly24` 適用於預先編譯的二進位檔）。
 
----
-
 ## 疑難排解
 
 「疑難排解」章節
@@ -142,8 +164,6 @@ The **應用程式** sidecar 包含下列控制項：
 | **現有存放庫無法在 Starter Tier 上啟動** | Starter Tier 直接上傳您預先建置的工作區（`--no-build`). 請確認 `.gcloudignore` 不排除執行階段相依性，例如 `node_modules/` 或建置輸出資料夾。 |
 | **`.cloud.run` 網域遭拒** | 確認子網域為 6–63 個小寫字母、數字或連字號，且不以以下字元開頭或結尾 `-`, 尚未被其他應用程式佔用, 並遵循保留名稱規則於 [自訂 `.cloud.run` 網域](#custom-cloudrun-domains). |
 | **變更以下項目後 Google 登入失敗 `.cloud.run` 網域** | 對應或變更 `.cloud.run` 該位置的網域 **應用程式** sidecar 不會自動更新 Firebase Auth。請在聊天中要求 Antigravity 授權新網域，然後等待最多一分鐘讓其傳播。 |
-
----
 
 ## 後續步驟
 

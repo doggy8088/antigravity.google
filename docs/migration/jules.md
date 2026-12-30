@@ -8,7 +8,9 @@ Antigravity CLI
 網頁
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
+CLI
 網頁
 # 從 Jules 遷移
 

@@ -30,7 +30,7 @@ IDE 擴充功能
 
 JetBrains IDE、Android Studio 與 Zed 提供從以下位置一鍵安裝 [ACP Registry](https://agentclientprotocol.com/get-started/registry)，它會啟動 `agy acp --process-per-session` 自動完成。若你想執行本機，請使用下方的自訂代理設定 `agy` 直接使用二進位檔或自訂 [旗標](#flags)。每個自訂設定都會註冊同一個指令： `agy` 搭配該引數 `acp`.
 
-[VS Code](#tab-panel-388)[Zed](#tab-panel-389)[JetBrains IDEs](#tab-panel-390)[Android Studio](#tab-panel-391)[Xcode](#tab-panel-392)[其他用戶端](#tab-panel-393)VS Code[標題為「VS Code」的章節](#sr-tab-1)VS Code 不原生支援 ACP。請安裝社群 [ACP 用戶端](https://marketplace.visualstudio.com/items?itemName=formulahendry.acp-client) 擴充功能，然後將 Antigravity 新增至您的使用者 `settings.json`:`{
+[VS Code](#tab-panel-340)[Zed](#tab-panel-341)[JetBrains IDEs](#tab-panel-342)[Android Studio](#tab-panel-343)[Xcode](#tab-panel-344)[其他用戶端](#tab-panel-345)VS Code[標題為「VS Code」的章節](#sr-tab-1)VS Code 不原生支援 ACP。請安裝社群 [ACP 用戶端](https://marketplace.visualstudio.com/items?itemName=formulahendry.acp-client) 擴充功能，然後將 Antigravity 新增至您的使用者 `settings.json`:`{
   "acp.agents": {
     "Antigravity": {
       "command": "agy",

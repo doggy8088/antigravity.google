@@ -11,11 +11,13 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity Mobile
+行動裝置
 Antigravity CLI
+CLI
 網頁
-IDE 擴充功能
-Antigravity IDE
+IDE
 # 產出物
 
 「產出物」章節
@@ -30,7 +32,7 @@ An **產出物** 是代理為完成任務並向您傳達進度與思路而建立
 
 產出物主要產生於您與以下對象規劃工作時 [`/plan`](/docs/plan)，並可在 Antigravity App、Antigravity Mobile 與 Antigravity CLI 中存取。
 
-[Antigravity 應用程式應用程式](#tab-panel-291)[Antigravity Mobile行動裝置](#tab-panel-292)[Antigravity CLICLI](#tab-panel-293)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)桌面應用程式具備視覺化側邊欄與審查窗格，專為顯示、組織與管理豐富的產出物而最佳化： **計畫、差異與媒體**：檢視互動式計畫、審查視覺化程式碼差異、在內建檢視器中閱讀 PDF，並直接在側邊面板播放音訊、影片與瀏覽器錄影（每個串流檔案上限 200 MB）。 **匯出為 PDF**：在已算繪的 Markdown 產出物上，開啟產出物標頭中的溢位選單並選擇 **匯出為 PDF** 以儲存或列印格式化的副本。 **互動式 HTML**：開啟代理建構的互動式小工具，例如使用 [`/generative_ui`](/docs/commands/generative-ui)，並在側邊面板中使用。按 Cmd + F （macOS）或 Ctrl + F （Windows 與 Linux）在檢視中搜尋，或選取文字以選擇 **留言** 或 **加入聊天**. **從磁碟重新整理**：按一下 **重新整理** 在產出物標頭中，以在外部編輯後重新載入最新內容。 Antigravity Mobile[標題為「Antigravity Mobile」的章節](#sr-tab-2)Antigravity Mobile 在 Android、iOS 與 iPadOS 上原生算繪交付成果，讓您隨時隨地驗證進度： **豐富的檢視器**：檢視 Markdown 計畫、語法醒目提示的程式碼區塊、LaTeX 數學式、輪播、互動式 HTML 嵌入、內嵌 PDF (Android 上為 Jetpack PDF；iOS 上為 PDFKit)、內嵌影片播放、可縮放圖片，以及 **檢視變更** 統一 diff——然後透過原生下列方式匯出 **儲存** 或 **分享**. **摺疊裝置、平板電腦、iPhone Duo 與 iPad 分割檢視**: 在展開的 Android 摺疊式裝置、Android 平板、展開的 iPhone Duo 與 iPad 上，於對話旁的持久右側檢視器中開啟產出物與程式碼差異。 **行內產出物留言與引用**：選取 Markdown 產出物中的段落以加入內嵌 **評論** (排入審查佇列或立即傳送)，或選取代理回覆中的文字並點選 **引用** 將該段落暫存於撰寫器上方。（如需內嵌 diff 行註解，請在桌面 Antigravity App 中開啟同步的對話。） Antigravity CLI[「Antigravity CLI」章節](#sr-tab-3)在終端機介面中，TUI 將產出物檢閱分成兩個互動層： **產出物選取器** 覆疊層（具備核准狀態、內嵌預覽與可摺疊媒體抽屜的核對清單選單）與 **產出物詳細檢視器** （全螢幕檢視器，支援逐行留言、標題大綱與 Mermaid 圖表渲染）。開啟產出物選擇器（`/artifact`)[標題為「開啟產出物選擇器（/artifact）」的區段](#open-the-artifact-picker-artifact)當代理產生或修改需要核准的交付成果時，你的終端機狀態列會出現通知（`/artifact to review`）。執行 `/artifact` （或按下 Ctrl + R 在提示詞方塊中）開啟全螢幕 **產出物選取器**:`                                                                                                    10 artifacts · /artifact to review
+[Antigravity 應用程式應用程式](#tab-panel-267)[Antigravity Mobile行動裝置](#tab-panel-268)[Antigravity CLICLI](#tab-panel-269)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)桌面應用程式具備視覺化側邊欄與審查窗格，專為顯示、組織與管理豐富的產出物而最佳化： **計畫、差異與媒體**：檢視互動式計畫、審查視覺化程式碼差異、在內建檢視器中閱讀 PDF，並直接在側邊面板播放音訊、影片與瀏覽器錄影（每個串流檔案上限 200 MB）。 **匯出為 PDF**：在已算繪的 Markdown 產出物上，開啟產出物標頭中的溢位選單並選擇 **匯出為 PDF** 以儲存或列印格式化的副本。 **互動式 HTML**：開啟代理建構的互動式小工具，例如使用 [`/generative_ui`](/docs/commands/generative-ui)，並在側邊面板中使用。按 Cmd + F （macOS）或 Ctrl + F （Windows 與 Linux）在檢視中搜尋，或選取文字以選擇 **留言** 或 **加入聊天**. **從磁碟重新整理**：按一下 **重新整理** 在產出物標頭中，以在外部編輯後重新載入最新內容。 Antigravity Mobile[標題為「Antigravity Mobile」的章節](#sr-tab-2)Antigravity Mobile 在 Android、iOS 與 iPadOS 上原生算繪交付成果，讓您隨時隨地驗證進度： **豐富的檢視器**：檢視 Markdown 計畫、語法醒目提示的程式碼區塊、LaTeX 數學式、輪播、互動式 HTML 嵌入、內嵌 PDF (Android 上為 Jetpack PDF；iOS 上為 PDFKit)、內嵌影片播放、可縮放圖片，以及 **檢視變更** 統一 diff——然後透過原生下列方式匯出 **儲存** 或 **分享**. **摺疊裝置、平板電腦、iPhone Duo 與 iPad 分割檢視**: 在展開的 Android 摺疊式裝置、Android 平板、展開的 iPhone Duo 與 iPad 上，於對話旁的持久右側檢視器中開啟產出物與程式碼差異。 **行內產出物留言與引用**：選取 Markdown 產出物中的段落以加入內嵌 **評論** (排入審查佇列或立即傳送)，或選取代理回覆中的文字並點選 **引用** 將該段落暫存於撰寫器上方。（如需內嵌 diff 行註解，請在桌面 Antigravity App 中開啟同步的對話。） Antigravity CLI[「Antigravity CLI」章節](#sr-tab-3)在終端機介面中，TUI 將產出物檢閱分成兩個互動層： **產出物選取器** 覆疊層（具備核准狀態、內嵌預覽與可摺疊媒體抽屜的核對清單選單）與 **產出物詳細檢視器** （全螢幕檢視器，支援逐行留言、標題大綱與 Mermaid 圖表渲染）。開啟產出物選擇器（`/artifact`)[標題為「開啟產出物選擇器（/artifact）」的區段](#open-the-artifact-picker-artifact)當代理產生或修改需要核准的交付成果時，你的終端機狀態列會出現通知（`/artifact to review`）。執行 `/artifact` （或按下 Ctrl + R 在提示詞方塊中）開啟全螢幕 **產出物選取器**:`                                                                                                    10 artifacts · /artifact to review
 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 >
 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────

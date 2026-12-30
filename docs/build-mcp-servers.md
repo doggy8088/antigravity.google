@@ -9,9 +9,10 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
-IDE 擴充功能
-Antigravity IDE
+CLI
+IDE
 # 建置 MCP 伺服器
 
 標題為「建置 MCP 伺服器」的區段

@@ -9,9 +9,10 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
-IDE 擴充功能
-Antigravity IDE
+CLI
+IDE
 # 建置外掛
 
 標題為「Build plugins」的章節

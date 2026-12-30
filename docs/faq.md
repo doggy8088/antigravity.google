@@ -91,7 +91,7 @@ Antigravity 應用程式
 
 - **Google Workspace（無論是否具備 Gemini Team 方案）**：您的管理員開啟 **隨用隨付** 並在以下新增預付額度 [Gemini Admin Console](https://gemini.admin.google.com) (**用量 & 花費**), 然後在以下項目下啟用第三方模型： **開發人員工具 > Antigravity** （請參閱 [Google Workspace 帳號](/docs/workspace#set-up-pay-as-you-go)). 用量直接從您組織的預付額度餘額計費。
 - **獨立的 Gemini Team 方案（Team Standard 或 Team Premium）**：基本方案配額僅涵蓋 Google Gemini 模型。若要解鎖第三方模型，您的管理員須 啟用 **隨用隨付** 使用預付額度，位於 [Gemini Admin Console](https://gemini.admin.google.com) （請參閱 [Gemini Team 方案](/docs/teams)).
-- **Google Cloud 與 Gemini Enterprise**：將 Antigravity 連接到符合資格且已啟用隨用隨付的 Google Cloud 帳單專案（請參閱 [Gemini Enterprise 方案](/docs/enterprise) 或 [Gemini API](/docs/gemini-api)). 對於在 Gemini Admin Console 中管理的 Gemini Enterprise，管理員可啟用第三方模型，並在可用時接受 Google Cloud 第三方模型條款。
+- **Google Cloud 與 Gemini Enterprise**：將 Antigravity 連接到符合資格且已啟用隨用隨付的 Google Cloud 帳單專案（請參閱 [Gemini Enterprise 方案](/docs/enterprise) 或 [Gemini API](/docs/gemini-api)）。對於在 Gemini Admin Console 中管理的 Gemini Enterprise，管理員會啟用隨用隨付，並在 **開發人員工具 > Antigravity > 模型可用性**， 並接受 Anthropic 的 Google Cloud 第三方模型條款。
 
 ### Google Workspace 使用者可在哪裡找到更多資訊？
 

@@ -6,8 +6,7 @@ IDE 擴充功能
 IDE 擴充功能
 Antigravity IDE
 適用於：
-IDE 擴充功能
-Antigravity IDE
+IDE
 # 在編輯器中檢視變更
 
 標題為「Review changes in the editor」的章節

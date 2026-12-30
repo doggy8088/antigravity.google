@@ -8,8 +8,7 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
-IDE 擴充功能
-Antigravity IDE
+IDE
 # 實作計畫
 
 「實作計畫」章節

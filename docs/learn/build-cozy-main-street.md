@@ -9,14 +9,17 @@ Antigravity CLI
 網頁
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity Mobile
+行動裝置
 Antigravity CLI
+CLI
 網頁
 # 打造並代管您自己的可分享主街道
 
 標題為「建置並託管你自己可分享的主街」的區段
 
-打造與發佈 **Cozy Main Street**，一個共用虛擬街區，您可以在其中 裝飾自己手繪的店面，並分享即時連結，讓朋友 造訪您的商店並在隔壁開店。使用 [遠端代理](/docs/remote-agents) 在 Web、桌面 [Antigravity 應用程式](/docs/getting-started), [Antigravity Mobile](/docs/mobile/overview)，或 [Antigravity CLI](/docs/cli/using)，一個起始提示詞會解開我們可下載的 [入門素材包](/assets/docs/learn/cozy-main-street-assets.zip) （或 生成您自己的 [Nano Banana](/blog/nano-banana-3) 繪本風格美術），並將 完成的網站部署到自訂 `.cloud.run` 網址，附 **[Antigravity Apps](/docs/apps)**，符合資格的 Starter Tier 帳戶無需信用卡。
+打造與發佈 **Cozy Main Street**，一個共用虛擬街區，您可以在其中 裝飾自己手繪的店面，並分享即時連結，讓朋友 造訪您的商店並在隔壁開店。使用 [遠端代理](/docs/remote-agents) 在 Web、桌面 [Antigravity 應用程式](/docs/getting-started), [Antigravity Mobile](/docs/mobile/overview)，或 [Antigravity CLI](/docs/cli/using)，一個起始提示詞會解開我們可下載的 [入門素材包](/assets/docs/learn/cozy-main-street-assets.zip) （或 生成您自己的 [Nano Banana 3](/blog/nano-banana-3) 繪本風格美術），並將 完成的網站部署到自訂 `.cloud.run` 網址，附 **[Antigravity Apps](/docs/apps)**，符合資格的 Starter Tier 帳戶無需信用卡。
 
 與朋友一起打造虛擬街道：連接 Google Cloud：Remote Agents 中的 Antigravity Apps，使用可下載的素材包（或自訂 Nano Banana 美術素材）執行一個起始提示詞，部署到 Google Cloud Starter Tier 的即時 .cloud.run 連結，搖響店鋪鈴、留下門口小點心、下載明信片、用 Google 登入在隔壁開店，並在雪日節慶、雨天黃昏、金色秋日與花開春季之間切換。影片有聲音。
 
@@ -87,8 +90,8 @@ Google Antigravity 的每個部分在此工作流程中都扮演特定角色：
 
 若要從零建置、部署與自訂 Cozy Main Street，請依照以下 步驟：
 
-1. **開始 Remote Agents 聊天並連接 Google Cloud。** 這會讓你的 雲端工作區登入；在步驟 3 之前不會建立任何內容： [Antigravity Web網頁](#tab-panel-413)[Antigravity 應用程式應用程式](#tab-panel-414)[Antigravity Mobile行動裝置](#tab-panel-415)[Antigravity CLICLI](#tab-panel-416)開啟 [antigravity.google.com](https://antigravity.google.com) 並以你的個人 Google 帳戶登入（每個 Web 聊天都會自動在 Remote Agents 中執行）。Antigravity 會提示你連接 **Google Cloud： Antigravity 應用程式** 在聊天中內嵌，當它準備部署時，或你可以在以下位置提前 連接它 **外掛程式 > Marketplace**.在以下位置開始新聊天 **Antigravity 應用程式** 並將訊息框下方的執行階段選擇器 從以下切換 **這部電腦** 至 **遠端**。Antigravity 會提示您連接 **Google Cloud：Antigravity 應用程式** 在聊天中內嵌，當它準備部署時，或你可以提前在以下位置連接它 **外掛程式 > Marketplace**.開啟 Google Antigravity 行動 App，使用你的個人 Google 帳戶登入，並確認 **遠端** 已選取。Antigravity 會提示你 連接 **Google Cloud：Antigravity 應用程式** 在聊天中內嵌，當它準備 部署時，或你可以提前在以下位置連接它 **設定 > 管理 外掛程式** (Android) 或 **設定 > 外掛程式** (iOS 和 iPadOS).從以下位置安裝 CLI [下載頁面](/download) 如有需要，啟動雲端 Remote Agents 聊天，並連接 **Google Cloud：Antigravity 應用程式** 來自 雲端外掛程式面板（這會在你的瀏覽器開啟 Google 登入；CLI 不會 在聊天中呈現內嵌外掛程式連接卡片）：`agy --remote-agent`在工作階段內，執行 `/plugin` 並連接 **Google Cloud：Antigravity Apps**.
-2. **選擇您的美術素材路徑並傳送起始提示詞。** 在下方挑選美術分頁， 然後為你的介面啟動提示詞：  **Antigravity App：** 按一下 **在應用程式中開啟**，然後確認 **遠端** 在送出前於訊息框下方 選取，讓 **Antigravity Apps** 可以 發佈你的網站。 **Antigravity Web：** 開啟旁邊的選單 **在應用程式中開啟** 並選擇 **網頁應用程式** (`antigravity.google.com`). **Antigravity Mobile 或 CLI：** 按一下 **複製提示詞** 並將它貼到你的 Remote Agents 聊天中。  [使用入門資產包（建議）](#tab-panel-411)[產生您自己的美術素材](#tab-panel-412)最快打造方式，零圖片產生呼叫，使用 30 張手繪 **Nano Banana 3** 在以下中的插圖 [cozy-main-street-assets.zip](/assets/docs/learn/cozy-main-street-assets.zip):`Build Cozy Main Street (Node.js, no Dockerfile) and deploy live to Google Cloud Starter Tier on .cloud.run:
+1. **開始 Remote Agents 聊天並連接 Google Cloud。** 這會讓你的 雲端工作區登入；在步驟 3 之前不會建立任何內容： [Antigravity Web網頁](#tab-panel-365)[Antigravity 應用程式應用程式](#tab-panel-366)[Antigravity Mobile行動裝置](#tab-panel-367)[Antigravity CLICLI](#tab-panel-368)開啟 [antigravity.google.com](https://antigravity.google.com) 並以你的個人 Google 帳戶登入（每個 Web 聊天都會自動在 Remote Agents 中執行）。Antigravity 會提示你連接 **Google Cloud： Antigravity 應用程式** 在聊天中內嵌，當它準備部署時，或你可以在以下位置提前 連接它 **外掛程式 > Marketplace**.在以下位置開始新聊天 **Antigravity 應用程式** 並將訊息框下方的執行階段選擇器 從以下切換 **這部電腦** 至 **遠端**。Antigravity 會提示您連接 **Google Cloud：Antigravity 應用程式** 在聊天中內嵌，當它準備部署時，或你可以提前在以下位置連接它 **外掛程式 > Marketplace**.開啟 Google Antigravity 行動 App，使用你的個人 Google 帳戶登入，並確認 **遠端** 已選取。Antigravity 會提示你 連接 **Google Cloud：Antigravity 應用程式** 在聊天中內嵌，當它準備 部署時，或你可以提前在以下位置連接它 **設定 > 管理 外掛程式** (Android) 或 **設定 > 外掛程式** (iOS 和 iPadOS).從以下位置安裝 CLI [下載頁面](/download) 如有需要，啟動雲端 Remote Agents 聊天，並連接 **Google Cloud：Antigravity 應用程式** 來自 雲端外掛程式面板（這會在你的瀏覽器開啟 Google 登入；CLI 不會 在聊天中呈現內嵌外掛程式連接卡片）：`agy --remote-agent`在工作階段內，執行 `/plugin` 並連接 **Google Cloud：Antigravity Apps**.
+2. **選擇您的美術素材路徑並傳送起始提示詞。** 在下方挑選美術分頁， 然後為你的介面啟動提示詞：  **Antigravity App：** 按一下 **在應用程式中開啟**，然後確認 **遠端** 在送出前於訊息框下方 選取，讓 **Antigravity Apps** 可以 發佈你的網站。 **Antigravity Web：** 開啟旁邊的選單 **在應用程式中開啟** 並選擇 **網頁應用程式** (`antigravity.google.com`). **Antigravity Mobile 或 CLI：** 按一下 **複製提示詞** 並將它貼到你的 Remote Agents 聊天中。  [使用入門資產包（建議）](#tab-panel-363)[產生您自己的美術素材](#tab-panel-364)最快打造方式，零圖片產生呼叫，使用 30 張手繪 **Nano Banana 3** 在以下中的插圖 [cozy-main-street-assets.zip](/assets/docs/learn/cozy-main-street-assets.zip):`Build Cozy Main Street (Node.js, no Dockerfile) and deploy live to Google Cloud Starter Tier on .cloud.run:
 - Art: Download and unpack https://antigravity.google/assets/docs/learn/cozy-main-street-assets.zip into public/assets/ (or unpack the uploaded zip) and follow manifest.json (storefrontLayoutAnchors, perShopSignAnchors, shopkeeperAccessoryCoordinateSpace, and shopkeeperAccessoryAnchors with overflow visible on the sprite container) for all 30 WebPs instead of generating images.
 - Street: 6 festive twilight starter shops (keep the storefront art and sky unobstructed: never overlay window-item pills or badges over the windows, and shrink-to-fit long shop names inside the brass signboard), a 4-season switcher (snow/rain/leaves/petals), and an Open Your Shop button.
 - Builder: 8 shop types, fill-in-the-blank names, palettes, 3 window items, Today's Special, pose toggle (Outside Waving default, or Inside Window), Snowy Holiday decor (Christmas tree, Hanukkah menorah, twinkling lights, wreath), and accessories (Santa hat, Hanukkah scarf, reindeer antlers).

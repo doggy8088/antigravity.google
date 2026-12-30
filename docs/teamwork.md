@@ -9,9 +9,10 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
-IDE 擴充功能
-Antigravity IDE
+CLI
+IDE
 # Teamwork 代理團隊（/teamwork）
 
 標題為「Teamwork agent teams (/teamwork)」的章節
@@ -178,7 +179,7 @@ Teamwork 包含內建防護措施，確保平行代理工作維持安全、可�
 
 選取您的介面以啟動 Teamwork 工作階段：
 
-[Antigravity 應用程式應用程式](#tab-panel-550)[Antigravity CLICLI](#tab-panel-551)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)開始新對話並呼叫 `/teamwork` 搭配你的目標：`/teamwork Migrate our REST API service from Express to Fastify, including full test coverage, TypeScript typing, and benchmark validation.`您的代理會開始第 1 階段的範圍界定訪談，並產生提示詞產出物。一旦您核准提示詞，多代理團隊便開始自主執行。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在終端機介面中，執行 `/teamwork` 於提示詞處：`/teamwork Design and implement a cycle-accurate memory controller with lockstep simulation tests.`您可以監控啟用中的子代理，並使用以下方式直接跳至等待核准的子代理 Alt + J，或即時檢查專案計畫中的里程碑進度 與進度產出物。
+[Antigravity 應用程式應用程式](#tab-panel-502)[Antigravity CLICLI](#tab-panel-503)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)開始新對話並呼叫 `/teamwork` 搭配你的目標：`/teamwork Migrate our REST API service from Express to Fastify, including full test coverage, TypeScript typing, and benchmark validation.`您的代理會開始第 1 階段的範圍界定訪談，並產生提示詞產出物。一旦您核准提示詞，多代理團隊便開始自主執行。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在終端機介面中，執行 `/teamwork` 於提示詞處：`/teamwork Design and implement a cycle-accurate memory controller with lockstep simulation tests.`您可以監控啟用中的子代理，並使用以下方式直接跳至等待核准的子代理 Alt + J，或即時檢查專案計畫中的里程碑進度 與進度產出物。
 
 ---
 

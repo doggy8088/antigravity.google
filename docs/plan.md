@@ -9,9 +9,10 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
-IDE 擴充功能
-Antigravity IDE
+CLI
+IDE
 # 計畫（/plan）
 
 「計畫（/plan）」章節
@@ -67,7 +68,7 @@ The `/plan` 指令在以下開發情境中特別有價值：
 
 您可以呼叫 `/plan` 使用特定任務提示詞，或不帶引數以開始開放式探索工作階段。
 
-[Antigravity 應用程式應用程式](#tab-panel-488)[Antigravity CLICLI](#tab-panel-489)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)類型 `/plan` 後接您的目標，輸入於提示詞輸入區：`/plan Refactor our authentication middleware to support OIDC token verification with JWKS caching`若要在沒有預定義提示詞的情況下，為目前的工作區內容啟動互動式探索工作階段：`/plan`代理會檢查您目前的使用中檔案與最近的對話歷程， 然後提出釐清問題以協助制定計畫。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)類型 `/plan` 直接輸入互動式提示詞：`/plan Add rate limiting middleware to all public API endpoints using Redis token buckets`您也可以執行 `/plan` 不帶引數：`/plan`CLI 會進入規劃模式、執行程式碼庫分析，並直接在終端機介面中呈現 結構化計畫。
+[Antigravity 應用程式應用程式](#tab-panel-440)[Antigravity CLICLI](#tab-panel-441)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)類型 `/plan` 後接您的目標，輸入於提示詞輸入區：`/plan Refactor our authentication middleware to support OIDC token verification with JWKS caching`若要在沒有預定義提示詞的情況下，為目前的工作區內容啟動互動式探索工作階段：`/plan`代理會檢查您目前的使用中檔案與最近的對話歷程， 然後提出釐清問題以協助制定計畫。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)類型 `/plan` 直接輸入互動式提示詞：`/plan Add rate limiting middleware to all public API endpoints using Redis token buckets`您也可以執行 `/plan` 不帶引數：`/plan`CLI 會進入規劃模式、執行程式碼庫分析，並直接在終端機介面中呈現 結構化計畫。
 
 ---
 

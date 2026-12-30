@@ -7,14 +7,16 @@ Antigravity 應用程式
 Antigravity CLI
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
+CLI
 # 分叉對話
 
 標題為「分叉對話」的章節
 
 將現有對話分支為新的獨立對話，讓你 測試替代做法、並排比較兩種實作，或 倒回較早回合，而不修改原始討論串。
 
-[Antigravity 應用程式應用程式](#tab-panel-364)[Antigravity CLICLI](#tab-panel-365)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在 Antigravity App 中，在已完成的回合開啟「分叉對話」選單，選擇「在新的 Git Worktree 中分叉」以在隔離的工作副本中建立分支，傳送後續提示詞，並點擊「分叉自」橫幅並排比較兩個討論串。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在 Antigravity CLI 中，執行 /fork 將目前工作階段分支為新對話，嘗試替代變更，並執行 /resume 搭配原對話 ID 切換回來。
+[Antigravity 應用程式應用程式](#tab-panel-316)[Antigravity CLICLI](#tab-panel-317)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在 Antigravity App 中，在已完成的回合開啟「分叉對話」選單，選擇「在新的 Git Worktree 中分叉」以在隔離的工作副本中建立分支，傳送後續提示詞，並點擊「分叉自」橫幅並排比較兩個討論串。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)在 Antigravity CLI 中，執行 /fork 將目前工作階段分支為新對話，嘗試替代變更，並執行 /resume 搭配原對話 ID 切換回來。
 
 ## 總覽
 
@@ -31,7 +33,7 @@ Antigravity CLI
 
 標題為「分叉對話」的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-366)[Antigravity CLICLI](#tab-panel-367)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-3)你可以從任何已完成代理回合的動作工具列、 對話標題，或左側邊欄的對話清單分叉對話。 從以下三個位置之一開啟分叉選單：  **任何已完成回合**：在你要 建立分支的代理回覆底部，點擊 **分叉對話** （旁邊的分支圖示 **複製** 與回饋按鈕）。從較早回合分叉只會保留 該回合之前的對話記錄。 **對話標頭**：在對話右上方，點擊 **更多動作** (**⋮**）並指向 **分叉**。這會從 最新步驟建立分支，包括回合執行期間（任何進行中的步驟都會 在新分支中取消）。 **左側欄**：將滑鼠停在側邊欄的對話上，點擊 **更多選項** (**⋮**）或在該列上按右鍵，並指向 **分叉** 從其最新步驟分支該對話。   選擇分支對話應在哪裡工作：  **在目前資料夾中分叉**：在同一專案資料夾中持續工作， 不複製或倒回檔案。 **在新的 Git Worktree 中分叉**：適用於 Git 儲存庫。從目前 commit 在同一專案中建立新的 Git worktree，並將未提交（已暫存、未暫存與未追蹤）的變更複製進去，不 修改原始資料夾。   在新對話中傳送你的下一個提示詞。Antigravity 會以以下內容開啟分叉 **分叉自** 頂部的橫幅與可摺疊的 **對話已建立分支** 分支點處的通知。 選擇資料夾或 worktree 目的地[標題為「選擇資料夾或 worktree 目的地」的章節](#choose-a-folder-or-worktree-destination)分叉選單中的目的地取決於你的專案資料夾與你作用中的 [介面版面配置](/docs/settings#interface-layout): 選單選項當它出現時最新回合分叉較早回合分叉**在目前資料夾中分叉**所有資料夾（Git 儲存庫與一般資料夾）。顯示為 **在這個資料夾中分叉對話** 在 Knowledge Work 版面中。在同一資料夾與專案中分支對話。不複製或變更任何檔案。僅倒回對話記錄。資料夾中的檔案維持原狀。**在新的 Git Worktree 中分叉**預設 Software Engineering 版面配置中的 Git 儲存庫。在同一專案中從目前的 commit 建立新的 Git worktree，並將你未提交的變更（已暫存、未暫存與未追蹤）複製進去，原資料夾保持不變。從目前的 commit 建立新的 Git worktree，並複製你目前未提交的變更，而不是倒回檔案，因此 worktree 可能包含分叉回合之後的編輯。在父對話與分叉對話之間導覽[標題為「在父對話與分叉對話之間導覽」的章節](#navigate-between-parent-and-forked-conversations)每個分叉對話都會顯示一個 **分叉自** 下方的橫幅 對話標題： **開啟並排分割檢視**：點擊 **分叉自** 橫幅列，檢視 左側的原始對話與右側的分叉對話 。 **返回原始對話**：點擊 內的父對話標題 **分叉自** 橫幅即可直接開啟原始對話。 若原始對話已刪除，橫幅會顯示 *已刪除的對話*. **檢查分叉通知**：展開 **對話已建立分支** 在對話中的分支 點，檢視父對話 ID、分叉的 產出物目錄，以及任何資料夾或 worktree 附註。 延續 `/btw` 將側邊問題作為對話[標題為「將 /btw 旁支問題延續為對話」的章節](#continue-a-btw-side-question-as-a-conversation)當 [`/btw` 側邊問題](/docs/commands/btw) 在以下位置完成 [側邊面板](/docs/side-panel) 且你想將它轉為完整對話， 請點擊 **延續為新對話** 在分頁標題列中。若你的專案是 Git 存放庫，請選擇 **在目前工作區延續** 或 **在共用 工作區延續**。Antigravity 會從側邊 問題的歷史記錄建立新的頂層對話，帶入任何未傳送草稿或附件，並關閉 側邊問題分頁。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-4)在互動式 CLI 工作階段中，執行 `/fork` （或其別名 `/branch`）將 使用中的對話分支為新的對話 ID：`# Branch the current conversation in the same project and folder
+[Antigravity 應用程式應用程式](#tab-panel-318)[Antigravity CLICLI](#tab-panel-319)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-3)你可以從任何已完成代理回合的動作工具列、 對話標題，或左側邊欄的對話清單分叉對話。 從以下三個位置之一開啟分叉選單：  **任何已完成回合**：在你要 建立分支的代理回覆底部，點擊 **分叉對話** （旁邊的分支圖示 **複製** 與回饋按鈕）。從較早回合分叉只會保留 該回合之前的對話記錄。 **對話標頭**：在對話右上方，點擊 **更多動作** (**⋮**）並指向 **分叉**。這會從 最新步驟建立分支，包括回合執行期間（任何進行中的步驟都會 在新分支中取消）。 **左側欄**：將滑鼠停在側邊欄的對話上，點擊 **更多選項** (**⋮**）或在該列上按右鍵，並指向 **分叉** 從其最新步驟分支該對話。   選擇分支對話應在哪裡工作：  **在目前資料夾中分叉**：在同一專案資料夾中持續工作， 不複製或倒回檔案。 **在新的 Git Worktree 中分叉**：適用於 Git 儲存庫。從目前 commit 在同一專案中建立新的 Git worktree，並將未提交（已暫存、未暫存與未追蹤）的變更複製進去，不 修改原始資料夾。   在新對話中傳送你的下一個提示詞。Antigravity 會以以下內容開啟分叉 **分叉自** 頂部的橫幅與可摺疊的 **對話已建立分支** 分支點處的通知。 選擇資料夾或 worktree 目的地[標題為「選擇資料夾或 worktree 目的地」的章節](#choose-a-folder-or-worktree-destination)分叉選單中的目的地取決於你的專案資料夾與你作用中的 [介面版面配置](/docs/settings#interface-layout): 選單選項當它出現時最新回合分叉較早回合分叉**在目前資料夾中分叉**所有資料夾（Git 儲存庫與一般資料夾）。顯示為 **在這個資料夾中分叉對話** 在 Knowledge Work 版面中。在同一資料夾與專案中分支對話。不複製或變更任何檔案。僅倒回對話記錄。資料夾中的檔案維持原狀。**在新的 Git Worktree 中分叉**預設 Software Engineering 版面配置中的 Git 儲存庫。在同一專案中從目前的 commit 建立新的 Git worktree，並將你未提交的變更（已暫存、未暫存與未追蹤）複製進去，原資料夾保持不變。從目前的 commit 建立新的 Git worktree，並複製你目前未提交的變更，而不是倒回檔案，因此 worktree 可能包含分叉回合之後的編輯。在父對話與分叉對話之間導覽[標題為「在父對話與分叉對話之間導覽」的章節](#navigate-between-parent-and-forked-conversations)每個分叉對話都會顯示一個 **分叉自** 下方的橫幅 對話標題： **開啟並排分割檢視**：點擊 **分叉自** 橫幅列，檢視 左側的原始對話與右側的分叉對話 。 **返回原始對話**：點擊 內的父對話標題 **分叉自** 橫幅即可直接開啟原始對話。 若原始對話已刪除，橫幅會顯示 *已刪除的對話*. **檢查分叉通知**：展開 **對話已建立分支** 在對話中的分支 點，檢視父對話 ID、分叉的 產出物目錄，以及任何資料夾或 worktree 附註。 延續 `/btw` 將側邊問題作為對話[標題為「將 /btw 旁支問題延續為對話」的章節](#continue-a-btw-side-question-as-a-conversation)當 [`/btw` 側邊問題](/docs/commands/btw) 在以下位置完成 [側邊面板](/docs/side-panel) 且你想將它轉為完整對話， 請點擊 **延續為新對話** 在分頁標題列中。若你的專案是 Git 存放庫，請選擇 **在目前工作區延續** 或 **在共用 工作區延續**。Antigravity 會從側邊 問題的歷史記錄建立新的頂層對話，帶入任何未傳送草稿或附件，並關閉 側邊問題分頁。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-4)在互動式 CLI 工作階段中，執行 `/fork` （或其別名 `/branch`）將 使用中的對話分支為新的對話 ID：`# Branch the current conversation in the same project and folder
 /fork
 
 # Branch using the /branch alias

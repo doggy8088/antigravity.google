@@ -6,8 +6,7 @@ IDE 擴充功能
 IDE 擴充功能
 Antigravity IDE
 適用於：
-IDE 擴充功能
-Antigravity IDE
+IDE
 # 編輯器代理側邊面板
 
 標題為「編輯器代理側邊面板」的區段

@@ -9,9 +9,10 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
-IDE 擴充功能
-Antigravity IDE
+CLI
+IDE
 # 瀏覽器指令（/browser）
 
 「瀏覽器指令（/browser）」章節
@@ -33,7 +34,7 @@ Antigravity IDE
 
 類型 `/browser` 後接任務。描述清楚的結束條件，讓 子代理知道何時回傳，例如「回報 X 是否渲染」或「擷取 Y 的螢幕截圖」。
 
-[Antigravity 應用程式應用程式](#tab-panel-311)[Antigravity CLICLI](#tab-panel-312)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)類型 `/browser` 在訊息方塊中（或在符合資格的 Antigravity App 帳戶上， 且內建瀏覽器已啟用時，以白話提出要求）：`/browser Open http://localhost:3000, resize to a 390px-wide mobile viewport, verify the navigation drawer opens and closes, and capture a screenshot of each state`當內建瀏覽器啟用時，它會開啟側邊面板分頁，你可以在其中 即時觀看子代理或點選 **停止** 接管，或按一下對話中子代理的 名稱以檢視其步驟記錄：在 Antigravity App 中執行瀏覽器子代理（在符合資格的帳戶上使用 /browser 或自然語言）：觀看子代理在內建瀏覽器分頁中開啟 localhost:5174/checkout，以即時動畫游標重現計算錯誤，並在套用程式碼修正後驗證更新後的總額。若要為螢幕截圖加上註解，請要求代理將其儲存至對話的 產出物，或按一下 **將螢幕截圖加入對話** 在瀏覽器工具列中。如需 平行分頁與登入交接示範，請參閱 [瀏覽器使用](/docs/browser) 和 [螢幕截圖](/docs/screenshots).Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)請確認已啟用 Chrome 遠端偵錯（請參閱 [設定 Chrome](#set-up-chrome))，然後在互動式 提示詞中輸入指令：`/browser Open http://localhost:3000/dashboard, verify that the analytics charts render, and report any console errors`按下 Alt + J 或執行 [`/agents`](/docs/cli/commands/agents) 以切換至子代理的對話並觀看其工作，或按下 Ctrl + K 以核准來自您主要對話的網站 請求。
+[Antigravity 應用程式應用程式](#tab-panel-287)[Antigravity CLICLI](#tab-panel-288)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)類型 `/browser` 在訊息方塊中（或在符合資格的 Antigravity App 帳戶上， 且內建瀏覽器已啟用時，以白話提出要求）：`/browser Open http://localhost:3000, resize to a 390px-wide mobile viewport, verify the navigation drawer opens and closes, and capture a screenshot of each state`當內建瀏覽器啟用時，它會開啟側邊面板分頁，你可以在其中 即時觀看子代理或點選 **停止** 接管，或按一下對話中子代理的 名稱以檢視其步驟記錄：在 Antigravity App 中執行瀏覽器子代理（在符合資格的帳戶上使用 /browser 或自然語言）：觀看子代理在內建瀏覽器分頁中開啟 localhost:5174/checkout，以即時動畫游標重現計算錯誤，並在套用程式碼修正後驗證更新後的總額。若要為螢幕截圖加上註解，請要求代理將其儲存至對話的 產出物，或按一下 **將螢幕截圖加入對話** 在瀏覽器工具列中。如需 平行分頁與登入交接示範，請參閱 [瀏覽器使用](/docs/browser) 和 [螢幕截圖](/docs/screenshots).Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)請確認已啟用 Chrome 遠端偵錯（請參閱 [設定 Chrome](#set-up-chrome))，然後在互動式 提示詞中輸入指令：`/browser Open http://localhost:3000/dashboard, verify that the analytics charts render, and report any console errors`按下 Alt + J 或執行 [`/agents`](/docs/cli/commands/agents) 以切換至子代理的對話並觀看其工作，或按下 Ctrl + K 以核准來自您主要對話的網站 請求。
 
 ## 設定 Chrome
 

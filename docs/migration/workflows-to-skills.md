@@ -69,7 +69,7 @@ The `/migrate-workflows` 指令僅在 Antigravity App 中可用，Antigravity CL
 
 若您偏好手動遷移工作流程，或想將單體式提示詞重構為模組化技能套件，請依下列步驟操作：
 
-1. 建立技能目錄[「建立技能目錄」章節](#create-the-skill-directory) 在工作區或全域設定目錄中，建立以工作流程命名的新資料夾 `skills/`: [工作區技能](#tab-panel-463)[全域技能](#tab-panel-464)`mkdir -p .agents/skills/deploy-staging``mkdir -p ~/.gemini/config/skills/deploy-staging`
+1. 建立技能目錄[「建立技能目錄」章節](#create-the-skill-directory) 在工作區或全域設定目錄中，建立以工作流程命名的新資料夾 `skills/`: [工作區技能](#tab-panel-415)[全域技能](#tab-panel-416)`mkdir -p .agents/skills/deploy-staging``mkdir -p ~/.gemini/config/skills/deploy-staging`
 2. 建立並填入 `SKILL.md`[「建立並填寫 SKILL.md」章節](#create-and-populate-skillmd) 將您現有的工作流程 Markdown 檔案移至 `SKILL.md` 於新的 資料夾內： `mv .agents/workflows/deploy-staging.md .agents/skills/deploy-staging/SKILL.md`
 3. 標準化 YAML 前置資訊[「標準化 YAML 前置資訊」章節](#standardize-the-yaml-frontmatter) 確認您的 `SKILL.md` 以標準開頭 `name` 和 `description` frontmatter 欄位。描述應清楚說明 **什麼** 技能的作用與 **當** 代理應使用它： `---
 name: deploy-staging

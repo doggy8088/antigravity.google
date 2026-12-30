@@ -9,8 +9,11 @@ Antigravity CLI
 網頁
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity Mobile
+行動裝置
 Antigravity CLI
+CLI
 網頁
 # 遠端工作
 
@@ -60,20 +63,20 @@ Antigravity 有三種名稱相似的跨電腦選項。忽略「remote」 這個�
 
 標題為「透過 SSH 連線」的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-447)[Antigravity CLICLI](#tab-panel-448)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在側邊欄中（需要 **軟體工程** 版面配置），點擊 **建立新 專案** > **SSH 主機…**，輸入你的伺服器詳細資料並登入。請參閱 [透過 SSH 連線](/docs/ssh) 以取得設定協助。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)遠端 App 視窗僅供 App 使用。從終端機（命令列視窗）， 在伺服器上安裝 CLI，並以以下方式連接 `ssh`，並執行 `agy`:`ssh user@host
+[Antigravity 應用程式應用程式](#tab-panel-399)[Antigravity CLICLI](#tab-panel-400)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)在側邊欄中（需要 **軟體工程** 版面配置），點擊 **建立新 專案** > **SSH 主機…**，輸入你的伺服器詳細資料並登入。請參閱 [透過 SSH 連線](/docs/ssh) 以取得設定協助。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)遠端 App 視窗僅供 App 使用。從終端機（命令列視窗）， 在伺服器上安裝 CLI，並以以下方式連接 `ssh`，並執行 `agy`:`ssh user@host
 agy`請參閱 [透過 SSH 登入](/docs/install?tab=cli#remote-ssh-oauth-flow) 和 [透過 SSH 進行語音聽寫](/docs/cli/commands/voice) 以取得登入與麥克風提示。
 
 ### 遠端控制
 
 「遠端控制」章節
 
-[Antigravity 應用程式應用程式](#tab-panel-449)[Antigravity CLICLI](#tab-panel-450)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-3)開啟 **設定** > **環境**，開啟 **啟用遠端控制**，並在以下位置挑選 你的電腦 [antigravity.google.com](https://antigravity.google.com)。 請參閱 [遠端控制](/docs/remote-control) 以進行疑難排解。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-4)執行 `/remote-control` 在即時的 `agy` 聊天並在你的 瀏覽器中開啟列印的連結（`/remote-control off` 中斷連接）。若要使用常開的電腦，請執行 `agy remote-control start`。請參閱 [遠端控制](/docs/remote-control?tab=cli).在 Antigravity CLI 中開啟 Remote Control，並在瀏覽器中繼續。
+[Antigravity 應用程式應用程式](#tab-panel-401)[Antigravity CLICLI](#tab-panel-402)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-3)開啟 **設定** > **環境**，開啟 **啟用遠端控制**，並在以下位置挑選 你的電腦 [antigravity.google.com](https://antigravity.google.com)。 請參閱 [遠端控制](/docs/remote-control) 以進行疑難排解。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-4)執行 `/remote-control` 在即時的 `agy` 聊天並在你的 瀏覽器中開啟列印的連結（`/remote-control off` 中斷連接）。若要使用常開的電腦，請執行 `agy remote-control start`。請參閱 [遠端控制](/docs/remote-control?tab=cli).在 Antigravity CLI 中開啟 Remote Control，並在瀏覽器中繼續。
 
 ### 遠端代理
 
 標題為「遠端代理」的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-451)[Antigravity CLICLI](#tab-panel-452)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-5)在訊息框專案選單中，點擊 **新專案** > **遠端**，附加 GitHub 儲存庫、Google Drive 檔案或上傳檔案，並開始聊天（或開啟 [antigravity.google.com](https://antigravity.google.com) 無需安裝）。請參閱 [遠端代理](/docs/remote-agents) 用於限制與 外掛程式。![Antigravity App 中的「建立專案」對話框，已選取 Remote 分頁並顯示 Add Resource 按鈕](/assets/image/docs/remote-agents/app-create-remote-project.png)Antigravity CLI[「Antigravity CLI」章節](#sr-tab-6)執行 `agy --remote-agent` 以開始雲端聊天， `/projects` 以附加檔案，並 `agy --remote-agent -c` 以繼續你上次的聊天。請參閱 [遠端代理](/docs/remote-agents?tab=cli) 以了解版本與不支援的 指令。![Antigravity CLI Projects 連線選單，顯示 Google Drive、GitHub 與 Upload Files](/assets/image/docs/remote-agents/cli-projects-connections.png)
+[Antigravity 應用程式應用程式](#tab-panel-403)[Antigravity CLICLI](#tab-panel-404)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-5)在訊息框專案選單中，點擊 **新專案** > **遠端**，附加 GitHub 儲存庫、Google Drive 檔案或上傳檔案，並開始聊天（或開啟 [antigravity.google.com](https://antigravity.google.com) 無需安裝）。請參閱 [遠端代理](/docs/remote-agents) 用於限制與 外掛程式。![Antigravity App 中的「建立專案」對話框，已選取 Remote 分頁並顯示 Add Resource 按鈕](/assets/image/docs/remote-agents/app-create-remote-project.png)Antigravity CLI[「Antigravity CLI」章節](#sr-tab-6)執行 `agy --remote-agent` 以開始雲端聊天， `/projects` 以附加檔案，並 `agy --remote-agent -c` 以繼續你上次的聊天。請參閱 [遠端代理](/docs/remote-agents?tab=cli) 以了解版本與不支援的 指令。![Antigravity CLI Projects 連線選單，顯示 Google Drive、GitHub 與 Upload Files](/assets/image/docs/remote-agents/cli-projects-connections.png)
 
 離開工作（或一個 [多代理執行](/docs/learn/choosing-an-agent-pattern)) 在你離開時持續進行？接著，在以下位置設定安全界限 [權限與無人值守執行](/docs/learn/permissions-and-unattended-runs).
 

@@ -48,6 +48,15 @@ Antigravity App 中的開發人員可選擇所選預設集或更嚴格的預設�
 - **瀏覽器存取**：開啟 **瀏覽器** 開啟或關閉 *(預設啟用)*，設定 **瀏覽器 JavaScript** (**已停用**, **要求審查**，或 **允許** [預設]——適用於以 Chrome 為基礎的 `/browser` 工作階段），並使用下列項目限制代理導覽 **允許的 URL**. 同時控制 [內建瀏覽器與瀏覽器代理](/docs/browser) 在 Antigravity App 與 Chrome DevTools 中 `/browser` 存取權。
 - **MCP 伺服器**：開啟 **MCP 伺服器** 開啟或關閉，並可選擇 **允許的伺服器設定** JSON 允許清單。
 
+### 外掛程式
+
+章節標題為「外掛程式」
+
+開啟 **Gemini 企業版** 在 Gemini Admin Console 中管理的方案， **外掛程式** 卡片控制項 [代理外掛程式](/docs/plugins) 與市集存取權 *（兩者預設皆啟用）*:
+
+- **允許外掛程式**：允許或封鎖開發人員新增封裝代理、技能與連接器的外掛程式。
+- **市集**：允許或封鎖開發人員瀏覽並安裝來自以下來源的外掛程式 [市集](/docs/marketplace).
+
 ### 語音聽寫
 
 標題為「語音聽寫」的章節
@@ -77,7 +86,9 @@ Antigravity App 中的開發人員可選擇所選預設集或更嚴格的預設�
 | 設定 | 包含的模型 |
 | --- | --- |
 | **所有 Gemini 模型** *（預設）* | 第一方 Gemini 模型（**Gemini Carbon**, **Gemini Neon**, **Gemini Helium**，與 **Gemini Hydrogen**). *(**Gemini Argon** 僅可在 Google Cloud 主控台與 Gemini Platform API 中使用。）* |
-| **所有模型，包括第三方模型** | 第一方 Gemini 模型以及 **Claude Sonnet 5.5（thinking）** 和 **Claude Opus 5.5（thinking）** 於 **Gemini Team 方案** 和 **Google Workspace pay-as-you-go** (預設關閉；透過預付額度隨用隨付，位於 [Antigravity 服務條款](/terms)，無需另行點擊接受 Anthropic 條款）。第三方模型不適用於免費試用期，或在 Gemini Admin Console 中管理的 Gemini Enterprise 方案——請使用 [Google Cloud 控制台](/docs/enterprise) Enterprise 第三方模型的路徑。 |
+| **所有模型，包括第三方模型** | 第一方 Gemini 模型以及 **Claude Sonnet 5.5（thinking）** 和 **Claude Opus 5.5（thinking）** *（預設關閉；需要隨用隨付）*:
+• **Gemini Team 方案與 Google Workspace 隨用隨付**：使用以下項目的預付點數 [Antigravity 服務條款](/terms) （無需另外點選接受 Anthropic 條款）。
+• **Gemini Enterprise（Gemini Admin Console）**：開啟 **允許所有模型** 或其下的個別模型 **第三方模型（Anthropic）**，啟用隨用隨付，並接受 Anthropic 的 Google Cloud 第三方模型條款。 |
 | **僅選取的模型** | 允許特定模型與思考等級；不允許的模型會從模型選擇器中移除。 |
 
 **[Orchestrator](/docs/models#orchestrator)** 會自動出現在 App 與 CLI 的以下位置 **所有 Gemini 模型** 和 **所有模型，包括第三方模型** (並在 **僅選取的模型** 在 Gemini Enterprise 上，只要至少允許一個符合資格的規劃模型與一個符合資格的執行模型）。自訂規劃與執行選取可在本機工作階段中使用，適用於 **Antigravity 應用程式 `v2.40.0+`** 和 **CLI `v1.5.28+`**.

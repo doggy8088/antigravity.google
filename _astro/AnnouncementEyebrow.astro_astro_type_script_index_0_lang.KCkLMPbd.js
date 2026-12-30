@@ -1,0 +1,1 @@
+import"./announcement-pill-controller.DQpbYhD1.js";

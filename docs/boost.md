@@ -9,9 +9,10 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
-IDE 擴充功能
-Antigravity IDE
+CLI
+IDE
 # 提升深度推理（/boost）
 
 「強化深度推理（/boost）」章節
@@ -98,7 +99,7 @@ The `/boost` 斜線命令會啟動隨需多代理推理管線，專為具挑戰�
 
 您可以在所有 Antigravity 介面上呼叫 Boost。
 
-[Antigravity 應用程式應用程式](#tab-panel-297)[Antigravity CLICLI](#tab-panel-298)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)類型 `/boost` 後接您的任務提示詞，可在任何對話回合中輸入：`/boost Investigate the race condition in the session cache and implement a thread-safe fix with tests.`Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)類型 `/boost` 直接輸入終端機使用者介面（TUI）提示框：`/boost Optimize the matrix transposition algorithm to use SIMD vectorization and benchmark throughput.`
+[Antigravity 應用程式應用程式](#tab-panel-273)[Antigravity CLICLI](#tab-panel-274)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)類型 `/boost` 後接您的任務提示詞，可在任何對話回合中輸入：`/boost Investigate the race condition in the session cache and implement a thread-safe fix with tests.`Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)類型 `/boost` 直接輸入終端機使用者介面（TUI）提示框：`/boost Optimize the matrix transposition algorithm to use SIMD vectorization and benchmark throughput.`
 
 ---
 

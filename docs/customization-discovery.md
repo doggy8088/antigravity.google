@@ -9,9 +9,10 @@ IDE 擴充功能
 Antigravity IDE
 適用於：
 Antigravity 應用程式
+應用程式
 Antigravity CLI
-IDE 擴充功能
-Antigravity IDE
+CLI
+IDE
 # 自訂項目探索
 
 標題為「Customization discovery」的章節
@@ -218,7 +219,7 @@ Antigravity 取代 `{user}` 搭配您來自下列位置的使用者名稱： `US
 
 標題為「Check what Antigravity loaded」的章節
 
-[Antigravity 應用程式應用程式](#tab-panel-329)[Antigravity CLICLI](#tab-panel-330)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)若要查看適用於專案的所有內容，請執行下列步驟： 按一下 **設定** 於左側邊欄底部。 在 **專案**, 選取專案。如果未列出，請按一下 **全部顯示**. 捲動至 **自訂項目** 區段。 此區段顯示您的自訂項目使用了多少權杖，後面接著下列清單： **技能**, **規則**, **外掛程式**，與 **自訂代理**. 內建技能、您個人資料夾中的 技能與自訂代理，以及您的個人 `AGENTS.md` 和 `GEMINI.md` 檔案（每個都列為 **user_global**）具有 **全域** 徽章 並出現在其清單頂部。其他技能、規則和自訂代理， 包括下列位置中的規則： `~/.gemini/config/rules/`，沒有徽章，除非 專案有多個資料夾；此時專案的項目會顯示其資料夾名稱。 外掛程式一律顯示一個 **全域** 或 **工作區** 徽章。以下範例 顯示了 **技能** 和 **規則** 清單，適用於 `bookmarks-api` 專案：![Antigravity 應用程式設定中 bookmarks-api 專案的「Customizations」區段，顯示「Skills」清單的結尾，其中 write-commit-message 標示為「Global」，其後是工作區技能 add-endpoint、migrate-schema 與 seed-data；「Rules」清單中 user_global 標示為「Global」，其後是 AGENTS.md、api-conventions.md、api-keys.md 與 plain-language.md](/assets/image/docs/customization-discovery/app-project-customizations.png)若要查看個人自訂項目的來源，請執行下列步驟： 按一下 **外掛程式** 在左側邊欄中。 按一下 **已安裝**. 在 **技能 & 規則** 清單，將滑鼠懸停在該項目的 **全域** 徽章。若要 先縮小清單範圍，請按一下 **全部** 並依下列條件篩選： **類型** (**技能** 或 **規則**）或 **來源** (**內建** 或 **全域**). 工具提示會顯示 **安裝於** 後面接著該項目的位置，或 **包含於** 後面接著列出它的資訊清單：![Antigravity App 中「自訂」頁面的「已安裝」分頁，顯示「技能與規則」清單頂部，包含「全部」篩選按鈕、agy-customizations 和 antigravity-guide 技能上的「內建」徽章，以及 fix-lint-errors「全域」徽章上的工具提示「Included by ~/.gemini/config/skills.json」](/assets/image/docs/customization-discovery/app-installed-source-tooltip.png)Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)執行 `/skills` 以列出可用的技能，依來源分組。 清單還包含不會在 Antigravity CLI 中以斜線指令執行的內建技能，例如 `migrate-workflows`，僅在 Antigravity App 中執行：![Antigravity CLI 中的 /skills 面板，列出工作區技能 add-endpoint 與 migrate-schema、內建技能、來自 ~/.gemini/config/skills 的 write-commit-message、來自 /home/developer/team-config/skills 的 fix-lint-errors，以及來自 tools/agent-skills 的 seed-data](/assets/image/docs/customization-discovery/cli-skills-panel.png)按下 ↑/↓ 反白一個技能，並按 Enter 檢視其說明、路徑與指示。請按 Esc 返回 清單，再按一次即可關閉面板。其他自訂項目有各自的指令： `/agents` 列出自訂代理， `/hooks` 顯示掛鉤、 `/mcp` 開啟 **MCP 伺服器** 面板，且 `/plugin` 開啟 **外掛程式** 面板。
+[Antigravity 應用程式應用程式](#tab-panel-305)[Antigravity CLICLI](#tab-panel-306)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-1)若要查看適用於專案的所有內容，請執行下列步驟： 按一下 **設定** 於左側邊欄底部。 在 **專案**, 選取專案。如果未列出，請按一下 **全部顯示**. 捲動至 **自訂項目** 區段。 此區段顯示您的自訂項目使用了多少權杖，後面接著下列清單： **技能**, **規則**, **外掛程式**，與 **自訂代理**. 內建技能、您個人資料夾中的 技能與自訂代理，以及您的個人 `AGENTS.md` 和 `GEMINI.md` 檔案（每個都列為 **user_global**）具有 **全域** 徽章 並出現在其清單頂部。其他技能、規則和自訂代理， 包括下列位置中的規則： `~/.gemini/config/rules/`，沒有徽章，除非 專案有多個資料夾；此時專案的項目會顯示其資料夾名稱。 外掛程式一律顯示一個 **全域** 或 **工作區** 徽章。以下範例 顯示了 **技能** 和 **規則** 清單，適用於 `bookmarks-api` 專案：![Antigravity 應用程式設定中 bookmarks-api 專案的「Customizations」區段，顯示「Skills」清單的結尾，其中 write-commit-message 標示為「Global」，其後是工作區技能 add-endpoint、migrate-schema 與 seed-data；「Rules」清單中 user_global 標示為「Global」，其後是 AGENTS.md、api-conventions.md、api-keys.md 與 plain-language.md](/assets/image/docs/customization-discovery/app-project-customizations.png)若要查看個人自訂項目的來源，請執行下列步驟： 按一下 **外掛程式** 在左側邊欄中。 按一下 **已安裝**. 在 **技能 & 規則** 清單，將滑鼠懸停在該項目的 **全域** 徽章。若要 先縮小清單範圍，請按一下 **全部** 並依下列條件篩選： **類型** (**技能** 或 **規則**）或 **來源** (**內建** 或 **全域**). 工具提示會顯示 **安裝於** 後面接著該項目的位置，或 **包含於** 後面接著列出它的資訊清單：![Antigravity App 中「自訂」頁面的「已安裝」分頁，顯示「技能與規則」清單頂部，包含「全部」篩選按鈕、agy-customizations 和 antigravity-guide 技能上的「內建」徽章，以及 fix-lint-errors「全域」徽章上的工具提示「Included by ~/.gemini/config/skills.json」](/assets/image/docs/customization-discovery/app-installed-source-tooltip.png)Antigravity CLI[「Antigravity CLI」章節](#sr-tab-2)執行 `/skills` 以列出可用的技能，依來源分組。 清單還包含不會在 Antigravity CLI 中以斜線指令執行的內建技能，例如 `migrate-workflows`，僅在 Antigravity App 中執行：![Antigravity CLI 中的 /skills 面板，列出工作區技能 add-endpoint 與 migrate-schema、內建技能、來自 ~/.gemini/config/skills 的 write-commit-message、來自 /home/developer/team-config/skills 的 fix-lint-errors，以及來自 tools/agent-skills 的 seed-data](/assets/image/docs/customization-discovery/cli-skills-panel.png)按下 ↑/↓ 反白一個技能，並按 Enter 檢視其說明、路徑與指示。請按 Esc 返回 清單，再按一次即可關閉面板。其他自訂項目有各自的指令： `/agents` 列出自訂代理， `/hooks` 顯示掛鉤、 `/mcp` 開啟 **MCP 伺服器** 面板，且 `/plugin` 開啟 **外掛程式** 面板。
 
 ## 變更何時生效
 
@@ -226,7 +227,7 @@ Antigravity 取代 `{user}` 搭配您來自下列位置的使用者名稱： `US
 
 Antigravity 在每個回合前都會重新讀取您的規則與技能，因此新增或編輯的 檔案會套用到您的下一則訊息，無需重新啟動。
 
-[Antigravity 應用程式應用程式](#tab-panel-327)[Antigravity CLICLI](#tab-panel-328)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-3)Antigravity App 會重新整理下列位置的自訂項目清單： **設定** 以及在 **外掛程式** 在您開啟它們時的頁面。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-4)若要更新 `/skills` 清單與斜線指令，在您新增、編輯或 移除技能後，請開始新對話或執行下列指令：`/skills reload`CLI 會摘要說明變更內容，例如： `Reloaded 12 skills: 1 added, 0 updated, 0 removed.`
+[Antigravity 應用程式應用程式](#tab-panel-303)[Antigravity CLICLI](#tab-panel-304)Antigravity 應用程式[「Antigravity App」章節](#sr-tab-3)Antigravity App 會重新整理下列位置的自訂項目清單： **設定** 以及在 **外掛程式** 在您開啟它們時的頁面。Antigravity CLI[「Antigravity CLI」章節](#sr-tab-4)若要更新 `/skills` 清單與斜線指令，在您新增、編輯或 移除技能後，請開始新對話或執行下列指令：`/skills reload`CLI 會摘要說明變更內容，例如： `Reloaded 12 skills: 1 added, 0 updated, 0 removed.`
 
 ## 若自訂項目無法載入
 
