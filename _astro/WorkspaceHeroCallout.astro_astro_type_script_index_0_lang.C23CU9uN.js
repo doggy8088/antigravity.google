@@ -1,0 +1,1 @@
+import{n as e}from"./workspaceGeoGate.C7kuYJKd.js";e(),document.addEventListener(`astro:page-load`,()=>{e()});

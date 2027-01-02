@@ -837,6 +837,79 @@ Antigravity 2.0 發布錯誤修正。
 
 ## Antigravity CLI
 
+### [v1.6.7](/releases?tab=cli&version=1.6.7)
+
+最新
+2026年12月31日
+
+### 對話清理篩選、更安全的工具核准、更新的快速鍵與錯誤修正
+
+Antigravity CLI 1.6.7 新增對話清理篩選與安全性預設值，改進 swarm 配額處理與模型排序，在工具核准中推出跳脫控制字元渲染與標準化小寫快速鍵提示，改善內容安全性錯誤訊息與刪除效能，並廣泛修正 Vim 模式、Agent View、worktree 清理、Auto 模式權限、Windows 輸入處理與遠端工作階段問題。
+
+多項改善(10)
+
+修正(48)
+
+### [v1.6.6](/releases?tab=cli&version=1.6.6)
+
+2026年12月30日
+
+### 啟動更快、Remote Control WebRTC 改進、通知更完善，以及 CLI 修正。
+
+Antigravity CLI 1.6.6 改善互動式啟動速度、透過 WebRTC 的 Remote Control 回應速度、終端機通知時機與地區不符合資格的錯誤處理，同時廣泛修正工作區符號連結、引用、Vim 模式、語音聽寫、外掛程式、工作階段恢復、無頭執行與終端機渲染問題。
+
+多項改善(5)
+
+修正(50)
+
+### [v1.6.5](/releases?tab=cli&version=1.6.5)
+
+2026年12月29日
+
+### 串流與 /resume 更快、模型配額分桶中繼資料，以及廣泛的驗證與遠端修正
+
+Antigravity CLI 1.6.5 新增供自訂狀態列使用的模型配額分桶中繼資料，改善無頭串流與大型歷史記錄的 /resume 效能，放寬 /swarm 佔位符提及，並解決 Gemini API 工作階段、MCP 伺服器、驗證、終端機輸入、無頭指令，以及遠端代理與 Remote Control 可靠性等廣泛問題。
+
+多項改善(4)
+
+修正(52)
+
+### [v1.6.4](/releases?tab=cli&version=1.6.4)
+
+2026年12月24日
+
+### 終端機標題設定、無頭工作階段控制、提示詞滑鼠支援與錯誤修正
+
+Antigravity CLI 1.6.4 新增內建終端機標題設定、無頭工作階段可見性控制與全螢幕提示詞的滑鼠點選支援，同時提供 Remote Control 模型同步、MCP 與外掛程式安全性強化、更廣泛的外掛程式驗證，並廣泛修正 Vim 模式、終端機渲染、MCP 工具與 Git worktree 問題。
+
+多項改善(15)
+
+修正(46)
+
+### [v1.6.3](/releases?tab=cli&version=1.6.3)
+
+2026年12月23日
+
+### 遠端 /diff 支援、改進的對話標題與錯誤，以及 TUI 與 Windows 修正
+
+Antigravity CLI 1.6.3 新增 --remote-agent 工作階段的 /diff 與遠端 VCS 狀態支援，改善自動對話標題、錯誤訊息與 Agent View 摘要，並解決許多權限、TUI、MCP、外掛程式、Git worktree 與 Windows 穩定性問題。
+
+多項改善(4)
+
+修正(22)
+
+### [v1.6.2](/releases?tab=cli&version=1.6.2)
+
+2026年12月22日
+
+### 遠端倒回、平行工具執行、外掛程式掛鉤審查，以及廣泛的 CLI 穩定性修正
+
+Antigravity CLI 1.6.2 新增遠端代理工作階段倒回支援、平行工具呼叫執行、外掛程式掛鉤安全性審查、更廣泛的子代理模型選擇與更高的媒體上限，同時廣泛修正安全性、MCP、Windows 與 Web UI 問題。
+
+多項改善(22)
+
+修正(67)
+
 模型發表
 ·
 2026年12月18日
@@ -847,9 +920,56 @@ Gemini Helium 現已適用於所有方案，包括 Gemini 商業帳戶，具備�
 
 Gemini Helium： 在 Antigravity 部落格閱讀
 
+### [v1.6.1](/releases?tab=cli&version=1.6.1)
+
+2026年12月18日
+
+### Agent Plugins 1.1.0、純媒體提示詞、多模態 read_file、安全性與驗證修正
+
+Antigravity CLI 1.6.1 新增具可攜式掛鉤的 Agent Plugins 1.1.0、純媒體提示詞、多模態 read_file 支援與 CLI 內方案升級，同時廣泛強化安全性、改善終端機與效能，並修正 OAuth 權杖重新整理、MCP 工作階段、Windows TLS Proxy 與 CLI 穩定性問題。
+
+多項改善(21)
+
+修正(28)
+
+### [v1.6.0](/releases?tab=cli&version=1.6.0)
+
+2026年12月17日
+
+### Agent View、共用本機 CLI 伺服器、Web UI 中樞、自訂主題與可靠性修正
+
+Antigravity CLI 1.6.0 推出 Agent View、可用於可分離背景工作階段的共用本機 CLI 伺服器、透過 --hub 提供的本機 Web UI 託管，以及使用者自訂主題，同時廣泛改善安全性、效能、語音聽寫、雲端對話與 swarm 可靠性並修正問題。
+
+多項改善(23)
+
+修正(30)
+
+### [v1.5.32](/releases?tab=cli&version=1.5.32)
+
+2026年12月16日
+
+### MDM 管理員治理、WebRTC 韌性、媒體處理升級與穩定性修正
+
+Antigravity CLI 1.5.32 新增透過 MDM 部署的管理員治理控制，改善 Remote Control WebRTC 韌性、媒體附件處理與權限安全性，並解決終端機 UX、工作區處理、Remote Control、ADC 驗證與 MCP 整合等數十個問題。
+
+多項改善(14)
+
+修正(40)
+
+### [v1.5.31](/releases?tab=cli&version=1.5.31)
+
+2026年12月15日
+
+### ACP /usage、預設推理強度、安全性強化與 Remote Control 修正
+
+Antigravity CLI 1.5.31 為 agy acp 新增 /usage 支援，模型選擇時遵循各系列的預設推理強度，強化多模態處理、子代理記憶體效率，以及工具權限與終端機安全性，並解決 MCP 生命週期管理、外掛程式、遠端代理工作階段與 Remote Control 等方面的問題。
+
+多項改善(9)
+
+修正(28)
+
 ### [v1.5.30](/releases?tab=cli&version=1.5.30)
 
-最新
 2026年12月12日
 
 ### MCP 外掛程式的內建 Python 備援、百分比上下文指示器，以及安全性強化

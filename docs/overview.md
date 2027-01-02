@@ -35,7 +35,7 @@ Antigravity 應用程式
 
 產出物指南
 
-![Antigravity App，顯示 Implementation Plan 產出物與建議的程式碼差異，位於對話串旁，並有 Proceed 核准按鈕](/assets/image/docs/getting-started-redesign/app-implementation-plan.png?v=e50ea2fe)
+![Antigravity App，顯示 Implementation Plan 產出物與建議的程式碼差異，位於對話串旁，並有 Proceed 核准按鈕](/assets/image/docs/getting-started-redesign/app-implementation-plan.png?v=91bfdccf)
 
 在點擊 Proceed 前，於結構化實作計畫中審查提議的變更與行內程式碼差異。
 
@@ -182,7 +182,7 @@ CLI 代理
 
 群體指南
 
-![在 Google Chrome 中以 agy --hub 提供的 Antigravity CLI Web UI，位於 localhost:4400，左側顯示 checkout-api Idempotency-Key 任務與已驗證的單元測試，右側為多檔案 Review 差異面板](/assets/image/docs/cli/cli-hub-workspace.png?v=50c5e8e3)
+![在 Google Chrome 中以 agy --hub 提供的 Antigravity CLI Web UI，位於 localhost:4400，左側顯示 checkout-api Idempotency-Key 任務與已驗證的單元測試，右側為多檔案 Review 差異面板](/assets/image/docs/cli/cli-hub-workspace.png?v=796ef0c7)
 
 執行 agy --hub，即可在任何瀏覽器中於 http://localhost:4400 開啟 Antigravity 的視覺化工作區——非常適合無介面 Linux、WSL、容器、ssh -L devbox 或非 VS Code 編輯器。
 
